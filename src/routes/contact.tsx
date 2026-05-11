@@ -31,7 +31,7 @@ function ContactPage() {
       <section className="bg-surface py-16 md:py-20">
         <Container className="text-center">
           <span className="inline-block rounded-full bg-accent-soft px-3 py-1 text-xs font-semibold uppercase tracking-wider text-accent">Contact Us</span>
-          <h1 className="mx-auto mt-3 max-w-3xl text-4xl font-extrabold text-foreground text-balance md:text-5xl">Get your free junk removal quote</h1>
+          <h1 className="mx-auto mt-3 max-w-3xl text-4xl font-extrabold text-foreground text-balance md:text-5xl">Want to get rid of junk?</h1>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
             Tell us what you need removed — we'll respond fast with an honest, upfront quote.
           </p>

@@ -30,9 +30,9 @@ export function Navbar() {
         scrolled ? "bg-background/85 backdrop-blur shadow-soft" : "bg-background/60 backdrop-blur-sm"
       }`}
     >
-      <Container className="flex h-16 items-center justify-between md:h-20">
+      <Container className="flex h-24 items-center justify-between md:h-36">
         <Link to="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
-          <img src={logo} alt="Junk Services Dubai logo" className="h-9 w-auto md:h-11" width={200} height={64} />
+          <img src={logo} alt="Junk Services Dubai logo" className="h-18 w-auto md:h-28" width={400} height={128} />
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
