@@ -14,10 +14,10 @@ import dubai from "@/assets/dubai.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Junk Removal Dubai | Same-Day Pickup & Disposal — Junk Services Dubai" },
-      { name: "description", content: "Professional junk removal in Dubai. Same-day furniture, appliance, garbage and waste pickup. Free quote on WhatsApp." },
-      { property: "og:title", content: "Junk Removal Dubai | Same-Day Pickup" },
-      { property: "og:description", content: "Same-day junk, garbage & furniture removal across Dubai. Fast, affordable, eco-friendly." },
+      { title: "Junk Removal Dubai | #1 Garbage & Waste Removal Service in Dubai" },
+      { name: "description", content: "Fast & affordable junk removal dubai. Same-day garbage removal, furniture disposal, villa clearance & waste collection. Get a free quote for junk pickup near you!" },
+      { property: "og:title", content: "Junk Removal Dubai | Same-Day Garbage & Waste Pickup" },
+      { property: "og:description", content: "Professional junk removal services in Dubai. Same-day garbage, furniture & trash removal. Eco-friendly waste collection across all Dubai areas." },
       { property: "og:image", content: `${SITE.url}/og.jpg` },
     ],
     scripts: [
@@ -39,12 +39,12 @@ export const Route = createFileRoute("/")({
 });
 
 const FEATURES = [
-  { icon: FaClock, title: "Same Day Service", desc: "Book today, gone today — across all Dubai." },
-  { icon: FaTags, title: "Affordable Pricing", desc: "Transparent, upfront quotes with no hidden fees." },
-  { icon: FaShieldAlt, title: "Professional Team", desc: "Uniformed, insured and background-checked crews." },
-  { icon: FaLeaf, title: "Eco-Friendly Disposal", desc: "We donate, recycle and dispose of waste responsibly." },
-  { icon: FaThumbsUp, title: "Reliable Service", desc: "On-time arrivals and clean job sites — every time." },
-  { icon: FaTruck, title: "Fast Response", desc: "Quote in minutes via WhatsApp. Crew on the way." },
+  { icon: FaClock, title: "Same Day Junk Removal", desc: "Book today, gone today — reliable same day junk removal dubai across all areas." },
+  { icon: FaTags, title: "Affordable Junk Pickup", desc: "Transparent, upfront quotes for junk pickup dubai with no hidden fees." },
+  { icon: FaShieldAlt, title: "Professional Team", desc: "Uniformed, insured and background-checked crews for office clearance dubai." },
+  { icon: FaLeaf, title: "Waste Removal Dubai", desc: "We donate, recycle and dispose of garden waste removal dubai and trash responsibly." },
+  { icon: FaThumbsUp, title: "Reliable Junk Hauling", desc: "On-time junk hauling dubai and clean job sites — every single time." },
+  { icon: FaTruck, title: "Fast Garbage Removal", desc: "Quick garbage removal service dubai. Quote in minutes via WhatsApp. Crew on the way." },
 ];
 
 const TESTIMONIALS = [
@@ -66,14 +66,14 @@ function HomePage() {
             transition={{ duration: 0.6 }}
           >
             <span className="inline-flex items-center gap-2 rounded-full bg-accent-soft px-3 py-1 text-xs font-semibold text-accent">
-              <span className="h-2 w-2 rounded-full bg-accent" /> Available 7 days a week
+              <span className="h-2 w-2 rounded-full bg-accent" /> Available 7 days a week for junk removal near me
             </span>
             <h1 className="mt-5 text-4xl font-extrabold leading-tight text-foreground text-balance md:text-6xl">
               Professional Junk Removal{" "}
-              <span className="text-primary">Services in Dubai</span>
+              <span className="text-primary">& Garbage Removal Dubai</span>
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              Fast, affordable, and same-day junk pickup, garbage removal, furniture disposal, and waste collection services across Dubai.
+              The #1 choice for same-day junk pickup dubai. We specialize in garbage removal dubai, furniture removal dubai, appliance disposal, and complete waste removal dubai for homes and offices.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={waLink()} target="_blank" rel="noopener" className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-accent px-6 text-sm font-semibold text-accent-foreground shadow-soft transition hover:opacity-90">
@@ -84,7 +84,7 @@ function HomePage() {
               <div className="flex items-center gap-1 text-amber-500">
                 {[...Array(5)].map((_, i) => <FaStar key={i} />)}
               </div>
-              <span>5.0 from 200+ happy customers</span>
+              <span>Trusted for rubbish removal dubai by 200+ happy customers</span>
             </div>
           </motion.div>
           <motion.div
@@ -96,14 +96,14 @@ function HomePage() {
             <div className="absolute -inset-4 -z-10 rounded-[2rem] gradient-hero opacity-20 blur-2xl" />
             <img
               src={hero}
-              alt="Junk removal team loading furniture into a truck in Dubai"
+              alt="Professional junk removal dubai team loading furniture into a truck"
               width={1600}
               height={1024}
               className="aspect-[4/3] w-full rounded-3xl object-cover shadow-pop"
             />
             <div className="absolute -bottom-5 -left-5 hidden rounded-2xl border border-border bg-card p-4 shadow-card md:block">
               <p className="text-2xl font-bold text-primary">1,200+</p>
-              <p className="text-xs text-muted-foreground">Pickups completed</p>
+              <p className="text-xs text-muted-foreground">Junk collections completed</p>
             </div>
           </motion.div>
         </Container>
@@ -114,15 +114,15 @@ function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Our Services"
-            title="Junk removal services across Dubai"
-            subtitle="From a single mattress to a full villa clearance — one trusted team, fair prices, and same-day availability."
+            title="Comprehensive junk removal services dubai"
+            subtitle="From appliance disposal dubai to full villa clearance dubai — one trusted team for all your garbage removal dubai needs."
           />
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {SERVICES.slice(0, 9).map((s, i) => <ServiceCard key={s.slug} service={s} index={i} />)}
           </div>
           <div className="mt-10 text-center">
             <Link to="/services" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
-              See all services <HiArrowRight />
+              View all junk removal dubai services <HiArrowRight />
             </Link>
           </div>
         </Container>
@@ -133,8 +133,8 @@ function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Why Choose Us"
-            title="Dubai's most trusted junk removal team"
-            subtitle="Premium service, transparent prices, and friendly local crews — that's the Junk Services Dubai standard."
+            title="Dubai's most trusted junk collection dubai team"
+            subtitle="Premium waste collection dubai, transparent prices, and friendly local crews — that's the Junk Services Dubai standard."
           />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {FEATURES.map((f, i) => (
@@ -157,16 +157,55 @@ function HomePage() {
         </Container>
       </section>
 
+      {/* LOCAL TRUST SECTION */}
+      <section className="py-16 md:py-24">
+        <Container className="grid gap-12 md:grid-cols-2 items-center">
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="relative"
+          >
+            <img
+              src={dubai}
+              alt="Dubai skyline - local junk removal dubai service"
+              className="rounded-3xl shadow-pop aspect-video object-cover"
+            />
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+          >
+            <h2 className="text-3xl font-bold text-foreground md:text-4xl">Local Experts in Rubbish Removal Dubai</h2>
+            <p className="mt-4 text-muted-foreground">
+              As a locally owned business, we understand the specific needs of Dubai residents and businesses. Whether it's <strong>villa clearance dubai</strong> in Arabian Ranches or <strong>office clearance dubai</strong> in Business Bay, we provide a seamless experience. 
+            </p>
+            <p className="mt-4 text-muted-foreground">
+              Our <strong>general junk collection dubai</strong> covers everything from old mattresses to bulky garden waste. We are committed to keeping Dubai clean with professional <strong>waste removal dubai</strong> practices.
+            </p>
+            <ul className="mt-6 space-y-3">
+              {["Licensed Junk Removal Dubai", "Eco-friendly Trash Removal Dubai", "Affordable Furniture Disposal"].map((item) => (
+                <li key={item} className="flex items-center gap-2 text-sm font-medium">
+                  <span className="flex h-5 w-5 items-center justify-center rounded-full bg-primary text-[10px] text-white">✓</span>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </motion.div>
+        </Container>
+      </section>
+
       {/* AREAS */}
-      <section className="relative overflow-hidden py-16 md:py-24">
+      <section className="relative overflow-hidden py-16 md:py-24 bg-surface">
         <div className="absolute inset-0 -z-10">
-          <img src={dubai} alt="" className="h-full w-full object-cover opacity-[0.07]" loading="lazy" />
+          <img src={dubai} alt="" className="h-full w-full object-cover opacity-[0.03]" loading="lazy" />
         </div>
         <Container>
           <SectionHeading
             eyebrow="Areas We Serve"
-            title="Junk removal across all of Dubai"
-            subtitle="From Dubai Marina to Mirdif — wherever you are, we're nearby."
+            title="Junk removal near me in Dubai"
+            subtitle="From Dubai Marina to Mirdif — wherever you are, our junk pickup dubai crews are nearby."
           />
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             {AREAS.map((a, i) => (
@@ -184,19 +223,19 @@ function HomePage() {
           </div>
           <div className="mt-10 text-center">
             <Link to="/areas" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
-              View all areas <HiArrowRight />
+              View all areas for waste collection dubai <HiArrowRight />
             </Link>
           </div>
         </Container>
       </section>
 
       {/* TESTIMONIALS */}
-      <section className="bg-surface py-16 md:py-24">
+      <section className="py-16 md:py-24">
         <Container>
           <SectionHeading
             eyebrow="Customer Stories"
             title="What Dubai residents say"
-            subtitle="Real reviews from real customers across the emirate."
+            subtitle="Real reviews from real customers across the emirate who chose our junk removal services dubai."
           />
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {TESTIMONIALS.map((t, i) => (
@@ -228,39 +267,39 @@ function HomePage() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 md:py-24">
+      <section className="py-16 md:py-24 bg-surface">
         <Container>
           <SectionHeading
             eyebrow="FAQ"
-            title="Frequently asked questions"
-            subtitle="Quick answers about pricing, scheduling, and what we remove."
+            title="Junk removal dubai frequently asked questions"
+            subtitle="Quick answers about pricing, scheduling, and what we handle for waste collection dubai."
           />
           <FAQ />
         </Container>
       </section>
 
       {/* CONTACT */}
-      <section id="contact" className="bg-surface py-16 md:py-24">
+      <section id="contact" className="py-16 md:py-24">
         <Container className="grid gap-10 md:grid-cols-2">
           <div>
             <SectionHeading
               eyebrow="Get In Touch"
-              title="Get your free quote today"
-              subtitle="Tell us what you need removed and we'll send you a fast, no-obligation quote."
+              title="Get your free junk removal dubai quote"
+              subtitle="Tell us what you need removed and we'll send you a fast, no-obligation quote for trash removal dubai."
               center={false}
             />
             <div className="mt-8 space-y-4 text-sm">
               <a href={telLink} className="flex items-center gap-3 rounded-2xl border border-border bg-card p-4 transition hover:border-primary">
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary-soft text-primary"><FaTruck /></div>
                 <div>
-                  <p className="font-semibold text-foreground">Call us</p>
+                  <p className="font-semibold text-foreground">Call us for junk pickup dubai</p>
                   <p className="text-muted-foreground">{SITE.phoneDisplay}</p>
                 </div>
               </a>
               <a href={waLink()} target="_blank" rel="noopener" className="flex items-center gap-3 rounded-2xl border border-border bg-card p-4 transition hover:border-accent">
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent-soft text-accent"><FaWhatsapp /></div>
                 <div>
-                  <p className="font-semibold text-foreground">WhatsApp</p>
+                  <p className="font-semibold text-foreground">WhatsApp for junk hauling dubai</p>
                   <p className="text-muted-foreground">Quote in minutes</p>
                 </div>
               </a>
