@@ -1,12 +1,5 @@
 {
-  "rewrites": [
-    {
-      "source": "/(api/.*|sitemap\\.xml)",
-      "destination": "/$1"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/"
-    }
-  ]
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".output/public"
 }
