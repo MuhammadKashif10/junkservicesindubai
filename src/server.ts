@@ -64,13 +64,15 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
   return brandedErrorResponse();
 }
 
-export default async function fetch(request: Request) {
-  try {
-    const handler = await getServerEntry();
-    const response = await handler.fetch(request);
-    return await normalizeCatastrophicSsrResponse(response);
-  } catch (error) {
-    console.error(error);
-    return brandedErrorResponse();
-  }
-}
+export default {
+  async fetch(request: Request) {
+    try {
+      const handler = await getServerEntry();
+      const response = await handler.fetch(request);
+      return await normalizeCatastrophicSsrResponse(response);
+    } catch (error) {
+      console.error(error);
+      return brandedErrorResponse();
+    }
+  },
+};
