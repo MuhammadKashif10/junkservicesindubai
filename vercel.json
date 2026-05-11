@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/(api/.*|sitemap\\.xml)",
+      "destination": "/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
+  ]
+}
