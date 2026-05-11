@@ -91,7 +91,7 @@ function AboutPage() {
         <Container>
           <div className="rounded-3xl gradient-hero px-8 py-12 text-center text-primary-foreground shadow-pop md:px-16 md:py-16">
             <h2 className="text-3xl font-bold text-balance md:text-4xl">Ready to declutter your space?</h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm opacity-90 md:text-base">Get a free quote in minutes — call, WhatsApp or fill in our contact form.</p>
+            <p className="mx-auto mt-3 max-w-xl text-sm opacity-90 md:text-base">Get started in minutes — call, WhatsApp or fill in our contact form.</p>
             <div className="mt-7 flex flex-wrap justify-center gap-3">
               <a href={waLink()} target="_blank" rel="noopener" className="rounded-full border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur hover:bg-white/20">WhatsApp Now</a>
             </div>

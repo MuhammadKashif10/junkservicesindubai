@@ -8,10 +8,10 @@ import { SITE, waLink, telLink } from "@/lib/site";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: `Contact Us | Get a Free Junk Removal Quote — ${SITE.name}` },
-      { name: "description", content: "Contact Junk Services Dubai for a fast, free junk removal quote. Call, WhatsApp, or send us a message — we respond in minutes." },
+      { title: `Contact Us | Book Our Junk Removal Services — ${SITE.name}` },
+      { name: "description", content: "Contact Junk Services Dubai for a fast junk removal service. Call, WhatsApp, or send us a message — we respond in minutes." },
       { property: "og:title", content: `Contact ${SITE.name}` },
-      { property: "og:description", content: "Get a free junk removal quote in Dubai — call, WhatsApp or send us a message." },
+      { property: "og:description", content: "Book professional junk removal in Dubai — call, WhatsApp or send us a message." },
       { property: "og:image", content: `${SITE.url}/og.jpg` },
     ],
   }),
@@ -20,7 +20,7 @@ export const Route = createFileRoute("/contact")({
 
 const CARDS = [
   { icon: FaPhoneAlt, title: "Call Us", text: SITE.phoneDisplay, href: telLink },
-  { icon: FaWhatsapp, title: "WhatsApp", text: "Quote in minutes", href: waLink() },
+  { icon: FaWhatsapp, title: "WhatsApp", text: "Fast response", href: waLink() },
   { icon: FaEnvelope, title: "Email", text: SITE.email, href: `mailto:${SITE.email}` },
   { icon: FaClock, title: "Hours", text: "Open 7 days · 8am–10pm" },
 ];
@@ -33,7 +33,7 @@ function ContactPage() {
           <span className="inline-block rounded-full bg-accent-soft px-3 py-1 text-xs font-semibold uppercase tracking-wider text-accent">Contact Us</span>
           <h1 className="mx-auto mt-3 max-w-3xl text-4xl font-extrabold text-foreground text-balance md:text-5xl">Want to get rid of junk?</h1>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            Tell us what you need removed — we'll respond fast with an honest, upfront quote.
+            Tell us what you need removed — we'll respond fast with honest, upfront pricing.
           </p>
         </Container>
       </section>
@@ -68,7 +68,7 @@ function ContactPage() {
       <section className="py-12 md:py-16">
         <Container className="grid gap-10 md:grid-cols-2">
           <div>
-            <SectionHeading eyebrow="Send a Message" title="We'll get back fast" subtitle="Most quotes go out within 15 minutes during business hours." center={false} />
+            <SectionHeading eyebrow="Send a Message" title="We'll get back fast" subtitle="Most responses go out within 15 minutes during business hours." center={false} />
             <div className="mt-6 overflow-hidden rounded-3xl border border-border shadow-soft">
               <iframe
                 title="Dubai map"

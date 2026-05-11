@@ -15,7 +15,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Junk Removal Dubai | #1 Garbage & Waste Removal Service in Dubai" },
-      { name: "description", content: "Fast & affordable junk removal dubai. Same-day garbage removal, furniture disposal, villa clearance & waste collection. Get a free quote for junk pickup near you!" },
+      { name: "description", content: "Fast & affordable junk removal dubai. Same-day garbage removal, furniture disposal, villa clearance & waste collection. Book professional junk pickup near you!" },
       { property: "og:title", content: "Junk Removal Dubai | Same-Day Garbage & Waste Pickup" },
       { property: "og:description", content: "Professional junk removal services in Dubai. Same-day garbage, furniture & trash removal. Eco-friendly waste collection across all Dubai areas." },
       { property: "og:image", content: `${SITE.url}/og.jpg` },
@@ -40,11 +40,11 @@ export const Route = createFileRoute("/")({
 
 const FEATURES = [
   { icon: FaClock, title: "Same Day Junk Removal", desc: "Book today, gone today — reliable same day junk removal dubai across all areas." },
-  { icon: FaTags, title: "Affordable Junk Pickup", desc: "Transparent, upfront quotes for junk pickup dubai with no hidden fees." },
+  { icon: FaTags, title: "Affordable Junk Pickup", desc: "Transparent, upfront pricing for junk pickup dubai with no hidden fees." },
   { icon: FaShieldAlt, title: "Professional Team", desc: "Uniformed, insured and background-checked crews for office clearance dubai." },
   { icon: FaLeaf, title: "Waste Removal Dubai", desc: "We donate, recycle and dispose of garden waste removal dubai and trash responsibly." },
   { icon: FaThumbsUp, title: "Reliable Junk Hauling", desc: "On-time junk hauling dubai and clean job sites — every single time." },
-  { icon: FaTruck, title: "Fast Garbage Removal", desc: "Quick garbage removal service dubai. Quote in minutes via WhatsApp. Crew on the way." },
+  { icon: FaTruck, title: "Fast Garbage Removal", desc: "Quick garbage removal service dubai. Fast response via WhatsApp. Crew on the way." },
 ];
 
 const TESTIMONIALS = [
@@ -284,8 +284,8 @@ function HomePage() {
           <div>
             <SectionHeading
               eyebrow="Get In Touch"
-              title="Get your free junk removal dubai quote"
-              subtitle="Tell us what you need removed and we'll send you a fast, no-obligation quote for trash removal dubai."
+              title="Book your junk removal dubai service"
+              subtitle="Tell us what you need removed and we'll send you clear pricing information for trash removal dubai."
               center={false}
             />
             <div className="mt-8 space-y-4 text-sm">
@@ -300,7 +300,7 @@ function HomePage() {
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent-soft text-accent"><FaWhatsapp /></div>
                 <div>
                   <p className="font-semibold text-foreground">WhatsApp for junk hauling dubai</p>
-                  <p className="text-muted-foreground">Quote in minutes</p>
+                  <p className="text-muted-foreground">Fast response</p>
                 </div>
               </a>
             </div>

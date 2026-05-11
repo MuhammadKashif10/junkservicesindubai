@@ -71,7 +71,7 @@ function ServicesPage() {
         <Container>
           <div className="rounded-3xl gradient-hero px-8 py-12 text-center text-primary-foreground shadow-pop md:px-16 md:py-16">
             <h2 className="text-3xl font-bold text-balance md:text-4xl">Need junk gone today?</h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm opacity-90 md:text-base">Send us a quick photo on WhatsApp for an instant quote.</p>
+            <p className="mx-auto mt-3 max-w-xl text-sm opacity-90 md:text-base">Send us a quick photo on WhatsApp for instant pricing information.</p>
             <div className="mt-7 flex flex-wrap justify-center gap-3">
               <a href={waLink()} target="_blank" rel="noopener" className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-primary hover:opacity-90">WhatsApp Now</a>
               <Link to="/contact" className="rounded-full border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur hover:bg-white/20">Contact Form</Link>

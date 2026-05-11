@@ -41,7 +41,7 @@ export default async function handler(req: any, res: any) {
   });
 
   const html = `
-    <h2>New junk removal quote request</h2>
+    <h2>New junk removal service request</h2>
     <table cellpadding="6" style="font-family:Arial,sans-serif;font-size:14px">
       <tr><td><b>Name</b></td><td>${escapeHtml(data.name)}</td></tr>
       <tr><td><b>Phone</b></td><td>${escapeHtml(data.phone)}</td></tr>
@@ -56,7 +56,7 @@ export default async function handler(req: any, res: any) {
       from: `"Junk Services Dubai" <${user}>`,
       to: admin,
       replyTo: data.email,
-      subject: `New quote request from ${data.name} (${data.area})`,
+      subject: `New service request from ${data.name} (${data.area})`,
       html,
       text: `Name: ${data.name}\nPhone: ${data.phone}\nEmail: ${data.email}\nArea: ${data.area}\n\nMessage:\n${data.message}`,
     });

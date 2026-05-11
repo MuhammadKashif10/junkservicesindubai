@@ -20,7 +20,7 @@ export const SITE = {
     "Professional junk removal dubai services. Fast, affordable & same-day garbage removal, furniture disposal, waste collection, and junk pickup across all Dubai areas.",
 };
 
-export const waLink = (msg = "Hi! I'd like a free quote for junk removal in Dubai.") =>
+export const waLink = (msg = "Hi, I'd like to avail your Junk services.") =>
   `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(msg)}`;
 export const telLink = `tel:${SITE.phone}`;
 
@@ -51,7 +51,7 @@ export const AREAS = [
 ];
 
 export const FAQS = [
-  { q: "How much does junk removal dubai cost?", a: "Pricing for junk removal dubai depends on volume. Most single-item junk pickup dubai starts from AED 150. For a precise waste removal dubai quote, send us a photo on WhatsApp." },
+  { q: "How much does junk removal dubai cost?", a: "Pricing for junk removal dubai depends on volume. Most single-item junk pickup dubai starts from AED 150. For precise waste removal dubai pricing, send us a photo on WhatsApp." },
   { q: "Do you offer same day junk removal dubai?", a: "Yes! We specialize in same day junk removal dubai. If you're searching for junk removal near me, we can often have a crew at your door within hours." },
   { q: "What types of junk collection dubai do you provide?", a: "We offer general junk collection dubai, including furniture removal dubai, appliance disposal dubai, and office clearance dubai across all areas." },
   { q: "Are you a licensed garbage removal service dubai?", a: "Yes, we are a professional garbage removal service dubai. we ensure all waste collection dubai and rubbish removal dubai is handled according to local regulations." },
