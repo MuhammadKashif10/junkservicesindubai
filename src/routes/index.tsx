@@ -14,10 +14,10 @@ import dubai from "@/assets/dubai.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Junk Removal Dubai | #1 Garbage & Waste Removal Service in Dubai" },
-      { name: "description", content: "Fast & affordable junk removal dubai. Same-day garbage removal, furniture disposal, villa clearance & waste collection. Book professional junk pickup near you!" },
-      { property: "og:title", content: "Junk Removal Dubai | Same-Day Garbage & Waste Pickup" },
-      { property: "og:description", content: "Professional junk removal services in Dubai. Same-day garbage, furniture & trash removal. Eco-friendly waste collection across all Dubai areas." },
+      { title: "Junk Removal Dubai | Same-Day Garbage & Waste Removal" },
+      { name: "description", content: "Book a trusted junk removal service dubai for same-day junk pickup, garbage removal, furniture removal, appliance removal, garden waste, and house clearance." },
+      { property: "og:title", content: "Junk Removal Dubai | Same-Day Junk Pickup & Waste Removal" },
+      { property: "og:description", content: "Professional junk removal company dubai for garbage removal, furniture removal, rubbish removal, waste collection, and same-day pickup across Dubai." },
       { property: "og:image", content: `${SITE.url}/og.jpg` },
     ],
     scripts: [
@@ -39,18 +39,18 @@ export const Route = createFileRoute("/")({
 });
 
 const FEATURES = [
-  { icon: FaClock, title: "Same Day Junk Removal", desc: "Book today, gone today — reliable same day junk removal dubai across all areas." },
-  { icon: FaTags, title: "Affordable Junk Pickup", desc: "Transparent, upfront pricing for junk pickup dubai with no hidden fees." },
-  { icon: FaShieldAlt, title: "Professional Team", desc: "Uniformed, insured and background-checked crews for office clearance dubai." },
-  { icon: FaLeaf, title: "Waste Removal Dubai", desc: "We donate, recycle and dispose of garden waste removal dubai and trash responsibly." },
-  { icon: FaThumbsUp, title: "Reliable Junk Hauling", desc: "On-time junk hauling dubai and clean job sites — every single time." },
-  { icon: FaTruck, title: "Fast Garbage Removal", desc: "Quick garbage removal service dubai. Fast response via WhatsApp. Crew on the way." },
+  { icon: FaClock, title: "Same Day Junk Removal", desc: "Book today, gone today with reliable same day junk removal dubai across all major areas." },
+  { icon: FaTags, title: "Fair, Upfront Pricing", desc: "Clear quotes for cheap junk removal dubai without surprise fees or vague add-ons." },
+  { icon: FaShieldAlt, title: "Professional Local Team", desc: "Uniformed crews from a trusted junk removal company dubai serving homes, villas, and businesses." },
+  { icon: FaLeaf, title: "Responsible Waste Removal", desc: "Eco-aware waste removal dubai for garden waste, household junk, and recyclable items." },
+  { icon: FaThumbsUp, title: "Reliable Junk Collection", desc: "On-time junk collection dubai and clean job sites from booking to final sweep." },
+  { icon: FaTruck, title: "Fast Garbage Removal", desc: "Quick garbage removal dubai and rubbish removal dubai with fast WhatsApp response." },
 ];
 
 const TESTIMONIALS = [
-  { name: "Sarah M.", area: "Dubai Marina", text: "Booked in the morning, gone by lunch. The team was polite and the price was fair. Highly recommend!", rating: 5 },
-  { name: "Ahmed K.", area: "Business Bay", text: "Cleared my entire apartment in a few hours. Best junk removal service I've used in Dubai.", rating: 5 },
-  { name: "Priya R.", area: "JVC", text: "Great communication on WhatsApp and a flat, affordable price. Will use again.", rating: 5 },
+  { name: "Sarah M.", area: "Dubai Marina", text: "Booked same-day junk pickup in the morning and everything was gone by lunch. Polite team and fair pricing.", rating: 5 },
+  { name: "Ahmed K.", area: "Business Bay", text: "Cleared my entire apartment in a few hours. Best junk removal dubai service I've used.", rating: 5 },
+  { name: "Priya R.", area: "JVC", text: "Great communication on WhatsApp for furniture removal dubai and a flat, affordable price. Will use again.", rating: 5 },
 ];
 
 function HomePage() {
@@ -66,14 +66,14 @@ function HomePage() {
             transition={{ duration: 0.6 }}
           >
             <span className="inline-flex items-center gap-2 rounded-full bg-accent-soft px-3 py-1 text-xs font-semibold text-accent">
-              <span className="h-2 w-2 rounded-full bg-accent" /> Available 7 days a week for junk removal near me
+              <span className="h-2 w-2 rounded-full bg-accent" /> Same-day help for junk removal near me in Dubai
             </span>
             <h1 className="mt-5 text-4xl font-extrabold leading-tight text-foreground text-balance md:text-6xl">
-              Professional Junk Removal{" "}
+              Best Junk Removal Dubai{" "}
               <span className="text-primary">& Garbage Removal Dubai</span>
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              The #1 choice for same-day junk pickup dubai. We specialize in garbage removal dubai, furniture removal dubai, appliance disposal, and complete waste removal dubai for homes and offices.
+              Book a reliable junk removal service dubai for same day junk removal dubai, junk pickup dubai, furniture removal dubai, appliance removal dubai, and complete waste removal dubai for homes, villas, and businesses.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={waLink()} target="_blank" rel="noopener" className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-accent px-6 text-sm font-semibold text-accent-foreground shadow-soft transition hover:opacity-90">
@@ -84,7 +84,7 @@ function HomePage() {
               <div className="flex items-center gap-1 text-amber-500">
                 {[...Array(5)].map((_, i) => <FaStar key={i} />)}
               </div>
-              <span>Trusted for rubbish removal dubai by 200+ happy customers</span>
+              <span>Trusted for rubbish removal dubai and waste collection dubai by 200+ happy customers</span>
             </div>
           </motion.div>
           <motion.div
@@ -103,7 +103,7 @@ function HomePage() {
             />
             <div className="absolute -bottom-5 -left-5 hidden rounded-2xl border border-border bg-card p-4 shadow-card md:block">
               <p className="text-2xl font-bold text-primary">1,200+</p>
-              <p className="text-xs text-muted-foreground">Junk collections completed</p>
+              <p className="text-xs text-muted-foreground">Junk collection jobs completed</p>
             </div>
           </motion.div>
         </Container>
@@ -114,8 +114,8 @@ function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Our Services"
-            title="Comprehensive junk removal services dubai"
-            subtitle="From appliance disposal dubai to full villa clearance dubai — one trusted team for all your garbage removal dubai needs."
+            title="Complete junk removal dubai services"
+            subtitle="From appliance removal dubai and furniture removal dubai to full house clearance dubai, one trusted team handles your garbage removal dubai needs."
           />
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {SERVICES.slice(0, 9).map((s, i) => <ServiceCard key={s.slug} service={s} index={i} />)}
@@ -133,8 +133,8 @@ function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Why Choose Us"
-            title="Dubai's most trusted junk collection dubai team"
-            subtitle="Premium waste collection dubai, transparent prices, and friendly local crews — that's the Junk Services Dubai standard."
+            title="A junk removal company dubai residents trust"
+            subtitle="Premium waste collection dubai, transparent prices, and friendly local crews make us a practical choice for fast, reliable clearouts."
           />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {FEATURES.map((f, i) => (
@@ -179,13 +179,13 @@ function HomePage() {
           >
             <h2 className="text-3xl font-bold text-foreground md:text-4xl">Local Experts in Rubbish Removal Dubai</h2>
             <p className="mt-4 text-muted-foreground">
-              As a locally owned business, we understand the specific needs of Dubai residents and businesses. Whether it's <strong>villa clearance dubai</strong> in Arabian Ranches or <strong>office clearance dubai</strong> in Business Bay, we provide a seamless experience. 
+              As a locally owned team, we understand the specific needs of Dubai residents and businesses. Whether it's <strong>house clearance dubai</strong> in Arabian Ranches or <strong>junk removal dubai</strong> in Business Bay, we provide a seamless experience. 
             </p>
             <p className="mt-4 text-muted-foreground">
-              Our <strong>general junk collection dubai</strong> covers everything from old mattresses to bulky garden waste. We are committed to keeping Dubai clean with professional <strong>waste removal dubai</strong> practices.
+              Our <strong>junk collection dubai</strong> covers everything from old mattresses and bulky furniture to garden waste. We keep clearouts simple with professional <strong>waste removal dubai</strong> and responsible disposal practices.
             </p>
             <ul className="mt-6 space-y-3">
-              {["Licensed Junk Removal Dubai", "Eco-friendly Trash Removal Dubai", "Affordable Furniture Disposal"].map((item) => (
+              {["Licensed Junk Removal Dubai", "Eco-friendly Rubbish Removal Dubai", "Affordable Furniture Removal Dubai"].map((item) => (
                 <li key={item} className="flex items-center gap-2 text-sm font-medium">
                   <span className="flex h-5 w-5 items-center justify-center rounded-full bg-primary text-[10px] text-white">✓</span>
                   {item}
@@ -205,7 +205,7 @@ function HomePage() {
           <SectionHeading
             eyebrow="Areas We Serve"
             title="Junk removal near me in Dubai"
-            subtitle="From Dubai Marina to Mirdif — wherever you are, our junk pickup dubai crews are nearby."
+            subtitle="From Dubai Marina to Mirdif, our junk pickup dubai crews are nearby for same-day collection whenever possible."
           />
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             {AREAS.map((a, i) => (
@@ -235,7 +235,7 @@ function HomePage() {
           <SectionHeading
             eyebrow="Customer Stories"
             title="What Dubai residents say"
-            subtitle="Real reviews from real customers across the emirate who chose our junk removal services dubai."
+            subtitle="Real reviews from customers who chose our junk removal service dubai for quick, tidy clearouts."
           />
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {TESTIMONIALS.map((t, i) => (
@@ -272,7 +272,7 @@ function HomePage() {
           <SectionHeading
             eyebrow="FAQ"
             title="Junk removal dubai frequently asked questions"
-            subtitle="Quick answers about pricing, scheduling, and what we handle for waste collection dubai."
+            subtitle="Quick answers about pricing, scheduling, cheap junk removal dubai options, and what we handle for waste collection dubai."
           />
           <FAQ />
         </Container>
@@ -285,7 +285,7 @@ function HomePage() {
             <SectionHeading
               eyebrow="Get In Touch"
               title="Book your junk removal dubai service"
-              subtitle="Tell us what you need removed and we'll send you clear pricing information for trash removal dubai."
+              subtitle="Tell us what you need removed and we'll send clear pricing for junk pickup dubai, rubbish removal dubai, or full house clearance dubai."
               center={false}
             />
             <div className="mt-8 space-y-4 text-sm">
@@ -299,7 +299,7 @@ function HomePage() {
               <a href={waLink()} target="_blank" rel="noopener" className="flex items-center gap-3 rounded-2xl border border-border bg-card p-4 transition hover:border-accent">
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent-soft text-accent"><FaWhatsapp /></div>
                 <div>
-                  <p className="font-semibold text-foreground">WhatsApp for junk hauling dubai</p>
+                  <p className="font-semibold text-foreground">WhatsApp for same day junk removal dubai</p>
                   <p className="text-muted-foreground">Fast response</p>
                 </div>
               </a>

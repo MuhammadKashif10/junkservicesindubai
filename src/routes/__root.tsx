@@ -50,7 +50,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: `${SITE.name} | Junk Removal Dubai – Same-Day Pickup` },
       { name: "description", content: SITE.tagline },
-      { name: "keywords", content: "junk removal dubai, garbage removal dubai, junk removal near me, waste removal dubai, junk collection dubai, same day junk removal dubai, junk pickup dubai, furniture removal dubai, appliance disposal dubai, office clearance dubai, garden waste removal dubai, general junk collection dubai, house clearance dubai, villa clearance dubai, rubbish removal dubai, trash removal dubai, waste collection dubai, junk hauling dubai, garbage removal service dubai, junk removal services dubai" },
+      { name: "keywords", content: "junk removal dubai, garbage removal dubai, junk removal near me, waste removal dubai, junk collection dubai, same day junk removal dubai, junk pickup dubai, furniture removal dubai, appliance disposal dubai, garden waste removal dubai, general junk collection dubai, house clearance dubai, villa clearance dubai, rubbish removal dubai, trash removal dubai, waste collection dubai, junk hauling dubai, garbage removal service dubai, junk removal services dubai" },
       { name: "author", content: SITE.name },
       { name: "robots", content: "index, follow" },
       { property: "og:site_name", content: SITE.name },
