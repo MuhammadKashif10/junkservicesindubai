@@ -134,7 +134,7 @@ function HomePage() {
           <SectionHeading
             eyebrow="Why Choose Us"
             title="A junk removal company dubai residents trust"
-            subtitle="Premium waste collection dubai, transparent prices, and friendly local crews make us a practical choice for fast, reliable clearouts."
+            subtitle="Premium waste collection dubai, transparent prices, and friendly local crews make our Dubai junk removal a practical choice for fast, reliable clearouts."
           />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {FEATURES.map((f, i) => (
@@ -179,7 +179,7 @@ function HomePage() {
           >
             <h2 className="text-3xl font-bold text-foreground md:text-4xl">Local Experts in Rubbish Removal Dubai</h2>
             <p className="mt-4 text-muted-foreground">
-              As a locally owned team, we understand the specific needs of Dubai residents and businesses. Whether it's <strong>house clearance dubai</strong> in Arabian Ranches or <strong>junk removal dubai</strong> in Business Bay, we provide a seamless experience. 
+              As a locally owned team offering complete <strong>junk removal services in Dubai</strong>, we understand the specific needs of local residents and businesses. Whether it's <strong>house clearance dubai</strong> in Arabian Ranches or <strong>villa clearance dubai</strong> in Business Bay, we provide a seamless experience.
             </p>
             <p className="mt-4 text-muted-foreground">
               Our <strong>junk collection dubai</strong> covers everything from old mattresses and bulky furniture to garden waste. We keep clearouts simple with professional <strong>waste removal dubai</strong> and responsible disposal practices.
