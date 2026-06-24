@@ -1,5 +1,6 @@
 import type { StaticImageData } from "next/image";
 import { junkRemovalContent, furnitureRemovalContent, sofaRemovalContent, applianceDisposalContent, houseClearanceContent, sameDayContent, garbageRemovalContent, wasteRemovalContent, gardenWasteContent } from "./serviceContent";
+import { dubaiMarinaContent } from "./areaContent";
 import furniture from "@/assets/furniture.jpg";
 import appliance from "@/assets/appliance.jpg";
 import garbage from "@/assets/garbage.jpg";
@@ -106,7 +107,7 @@ export type Area = {
 // Phase 2 can address each area at /areas/[slug]. Slugs are stable, lowercase,
 // hyphenated derivations of the display name.
 export const AREAS: Area[] = [
-  { name: "Dubai Marina", slug: "dubai-marina" },
+  { name: "Dubai Marina", slug: "dubai-marina", ...dubaiMarinaContent },
   { name: "Palm Jumeirah", slug: "palm-jumeirah" },
   { name: "Downtown Dubai", slug: "downtown-dubai" },
   { name: "JVC", slug: "jvc" },
