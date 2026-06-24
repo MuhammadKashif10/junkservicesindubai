@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { FaWhatsapp, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 import { Container } from "./Container";
+import { FooterMap } from "./FooterMap";
 import { SITE, SERVICES, AREAS, serviceUrl, areaUrl, waLink, telLink } from "@/lib/site";
 import logo from "@/assets/logo.png";
 
@@ -58,6 +59,11 @@ export function Footer() {
           </ul>
         </div>
       </Container>
+      <div className="border-t border-border">
+        <Container className="py-8">
+          <FooterMap />
+        </Container>
+      </div>
       <div className="border-t border-border py-6">
         <Container className="flex flex-col items-center justify-between gap-2 text-xs text-muted-foreground md:flex-row">
           <p>© {new Date().getFullYear()} {SITE.name}. All rights reserved.</p>
