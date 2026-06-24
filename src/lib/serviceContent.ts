@@ -930,3 +930,438 @@ export const junkRemovalContent: ServiceContent = {
     },
   ],
 };
+
+// ─── Garbage Removal Dubai ───────────────────────────────────────────────────
+export const garbageRemovalContent: ServiceContent = {
+  seoTitle: "Garbage Removal Dubai | Same-Day Rubbish & Trash Pickup",
+  seoDescription:
+    "Same-day garbage removal in Dubai for household rubbish, bagged trash, kitchen waste and overflow bins. Insured crews collect and dispose cleanly. WhatsApp us to book a pickup.",
+  intro:
+    "Garbage removal in Dubai is the collection and responsible disposal of everyday household rubbish — bagged trash, kitchen waste, overflow bins and the bags left over after a clear-out or event. Our crews collect it quickly, often the same day, and dispose of it cleanly so it never piles up. Book a Pickup on WhatsApp or Call Now to arrange collection.",
+  body: [
+    { kind: "h2", text: "Why Dubai Households and Businesses Trust Us" },
+    {
+      kind: "p",
+      spans: [
+        "Rubbish that sits around quickly turns into a smell and pest problem, so prompt, clean collection matters. We are a local, fully insured junk removal team that handles household and small-business garbage across Dubai every day. Our uniformed crews bag, lift and load rubbish for you, tidy the spot where the bins or bags were standing, and take everything for responsible disposal in line with Dubai Municipality waste guidance. Whether it's a single overflow of bin bags or a regular build-up after a busy week, we keep the job clean and the pricing a flat rate agreed before we arrive — no surprises and no mess left behind.",
+      ],
+    },
+    { kind: "h2", text: "Common Reasons for Garbage Removal" },
+    {
+      kind: "ul",
+      items: [
+        "Bin bags and household rubbish piling up faster than the regular collection clears them.",
+        "Leftover bags and trash after a move, a clear-out or a deep clean.",
+        "Rubbish after a party, gathering or busy weekend that needs to go quickly.",
+        "A small shop, café or office with more daily refuse than the bins can hold.",
+        "Overflowing bin stores in apartment buildings and shared compounds.",
+        "A one-off mountain of bags you'd rather not load into your own car.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: ["If your situation isn't listed, it almost certainly still fits — send a photo and we'll arrange collection."],
+    },
+    { kind: "h2", text: "How Garbage Removal Works" },
+    {
+      kind: "ol",
+      items: [
+        "Tell us what's there. Send a photo of the bags or bins and your area, with a rough idea of how many.",
+        "Get a flat price. We confirm an upfront price based on the amount of rubbish and access — no hidden charges.",
+        "We collect it. Our crew bags loose rubbish where needed, lifts everything and clears the spot.",
+        "We dispose of it cleanly. The rubbish is taken straight for responsible disposal, leaving the area tidy.",
+      ],
+    },
+    { kind: "h2", text: "What You Get" },
+    {
+      kind: "ul",
+      items: [
+        "Same-day garbage collection across Dubai whenever crews are available",
+        "Flat, upfront pricing with no hidden charges",
+        "Clean, hygienic handling that leaves no mess or smell behind",
+        "One-off pickups or repeat collections for busy homes and businesses",
+        "Insured, uniformed crews who bag and load everything for you",
+        "Responsible disposal in line with Dubai Municipality waste guidance",
+      ],
+    },
+    { kind: "h2", text: "Garbage We Collect" },
+    {
+      kind: "groups",
+      items: [
+        { label: "Household rubbish", text: "general bin bags, kitchen waste and everyday domestic trash" },
+        { label: "After-event waste", text: "party leftovers, packaging and bottles from gatherings" },
+        { label: "Clear-out bags", text: "the bags and loose rubbish left over after a clean or move" },
+        { label: "Small-business refuse", text: "daily rubbish from shops, cafés and small offices" },
+        { label: "Overflow", text: "extra bags that won't fit your regular bins or bin store" },
+      ],
+    },
+    {
+      kind: "p",
+      spans: ["We handle everyday, non-hazardous rubbish — if it's bagged or loose household and office trash, we'll take it."],
+    },
+    { kind: "h2", text: "Garbage Removal Across Dubai" },
+    {
+      kind: "p",
+      spans: ["We collect garbage across every Dubai community, for homes and small businesses alike."],
+    },
+    {
+      kind: "p",
+      spans: [
+        "At home, that's clearing a week's worth of overflow bin bags from an apartment in Dubai Marina, tidying a bin store at a villa compound in Arabian Ranches, or removing party rubbish from a townhouse in Jumeirah Village Circle.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For businesses, we take daily refuse from a café in Business Bay, packaging and bottles from a retail unit in Downtown Dubai, or office bin overflow from a serviced building on Palm Jumeirah.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: ["Wherever you are in Dubai, the bagging, lifting and disposal are handled by our team."],
+    },
+    { kind: "h2", text: "Related Services" },
+    {
+      kind: "p",
+      spans: [
+        "Once the rubbish is gone, the bigger stuff might still need clearing. For larger and recurring loads, see ",
+        { text: "Waste Removal Dubai", href: "/services/waste-removal-dubai" },
+        "; for old furniture, our ",
+        { text: "Furniture Removal Dubai", href: "/services/furniture-removal-dubai" },
+        " service helps; and when it all has to go today, ",
+        { text: "Same-Day Junk Removal Dubai", href: "/services/same-day-junk-removal-dubai" },
+        " gets a crew to you fast.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Garbage Pickup",
+    paragraphs: [
+      [
+        "Rubbish piling up? Tell us how much you've got and where you are, and our Dubai crew will clear it — bagging, lifting and hauling it away cleanly at a flat, upfront price, often the same day. No mess, no smell, no hassle left behind.",
+      ],
+      [
+        "WhatsApp Us a photo for fast pricing, Call Now to speak with our team, or Schedule a Pickup at a time that suits you. Need it gone right away? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Garbage Removal in Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Garbage Removal in Business Bay", slug: "business-bay" },
+    { anchor: "Garbage Removal in Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Garbage Removal in JVC", slug: "jvc" },
+    { anchor: "Garbage Removal on Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  faqs: [
+    {
+      q: "Do you collect bagged rubbish as well as loose garbage?",
+      a: "Yes. We take both — neatly bagged household rubbish and loose trash that hasn't been bagged yet. Our crew bags up anything loose on the spot before loading, so you don't have to. Just point us to the rubbish and tell us roughly how much there is.",
+    },
+    {
+      q: "Can you arrange regular garbage collection for my home or business?",
+      a: "Yes. As well as one-off pickups, we set up repeat garbage collections for busy households, shops, cafés and offices in Dubai. Tell us how often the rubbish builds up and we'll agree a schedule and a flat price so it's cleared before it overflows.",
+    },
+    {
+      q: "How quickly can you remove garbage before it starts to smell?",
+      a: "Usually the same day where a crew is free near you, which is exactly why people call us for rubbish that's already turning. Send a photo and your area, and we'll confirm the soonest slot so the garbage is gone before it becomes a smell or pest problem.",
+    },
+    {
+      q: "Do you clean up the area after removing the rubbish?",
+      a: "Yes. Once the bags and loose rubbish are loaded, our crew clears any stray debris and tidies the spot where the bins or bags were standing. You're left with a clean area, not a stained patch or scattered scraps where the garbage used to be.",
+    },
+    {
+      q: "Is there a minimum amount of garbage you'll collect?",
+      a: "No strict minimum — we'll come for anything from a few overflow bags to a large one-off build-up. Smaller loads are priced accordingly, and you'll always know the flat price before we start, so even a quick bin-store clear-out is straightforward to book.",
+    },
+  ],
+};
+
+// ─── Waste Removal Dubai ─────────────────────────────────────────────────────
+export const wasteRemovalContent: ServiceContent = {
+  seoTitle: "Waste Removal Dubai | General & Commercial Waste Collection",
+  seoDescription:
+    "Reliable waste removal in Dubai for homes and businesses — general waste collection, mixed and bulk loads, one-off or recurring. Responsible disposal at a flat price. WhatsApp us to book.",
+  intro:
+    "Waste removal in Dubai is the collection and responsible disposal of general, non-hazardous waste for homes and businesses — from mixed household waste to larger and recurring commercial loads. We collect bagged and loose waste by the load, on a one-off or regular basis, and dispose of it properly. Book a Pickup on WhatsApp or Call Now to arrange collection.",
+  body: [
+    { kind: "h2", text: "Why Dubai Households and Businesses Trust Us" },
+    {
+      kind: "p",
+      spans: [
+        "Waste has a way of building up faster than a normal collection can handle, especially for a busy business. We are a local, fully insured junk removal team that clears general, non-hazardous waste across Dubai by the load, for households, offices, shops and building managers. Our uniformed crews handle bagged and loose waste, lift and load it for you, and take it for responsible disposal in line with Dubai Municipality waste guidance. We work on both one-off collections and regular schedules, with a flat price agreed before we arrive based on the volume we take and how easy it is to reach — so whether it's a single bulk load or a weekly pickup, the cost is clear from the start.",
+      ],
+    },
+    { kind: "h2", text: "Common Reasons for Waste Removal" },
+    {
+      kind: "ul",
+      items: [
+        "A build-up of general household waste that's too much for the regular bins.",
+        "Offices, shops and restaurants generating more waste than their collection covers.",
+        "A one-off bulk load of mixed waste after a clear-out, sale or stock change.",
+        "Building and facilities managers needing waste cleared from shared areas.",
+        "Regular, scheduled waste collection to keep a busy site under control.",
+        "Mixed loads of bagged and loose waste that need clearing in one go.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: ["If your situation isn't listed, it almost certainly still fits — send a photo and we'll arrange collection."],
+    },
+    { kind: "h2", text: "How Waste Removal Works" },
+    {
+      kind: "ol",
+      items: [
+        "Tell us the volume. Share photos and a rough idea of how much waste there is and where it's stored.",
+        "Get a flat price. We quote upfront by the load, based on volume and access — one-off or per collection.",
+        "We collect the load. Our crew gathers bagged and loose waste, lifts and loads the lot.",
+        "We dispose of it responsibly. The waste is taken to approved facilities, with recyclables separated where possible.",
+      ],
+    },
+    { kind: "h2", text: "What You Get" },
+    {
+      kind: "ul",
+      items: [
+        "General, non-hazardous waste cleared by the load across Dubai",
+        "One-off collections or regular scheduled pickups for businesses",
+        "Flat, upfront pricing based on volume and access",
+        "Insured, uniformed crews who load bagged and loose waste for you",
+        "Capacity for larger and mixed waste loads in a single visit",
+        "Responsible disposal with recycling separated where possible",
+      ],
+    },
+    { kind: "h2", text: "Waste We Collect" },
+    {
+      kind: "groups",
+      items: [
+        { label: "General household waste", text: "mixed bagged and loose domestic waste" },
+        { label: "Commercial waste", text: "office, retail and restaurant waste, excluding hazardous materials" },
+        { label: "Bulk loads", text: "larger one-off volumes from clear-outs and stock changes" },
+        { label: "Mixed waste", text: "combined loads of general waste, packaging and odds and ends" },
+        { label: "Communal waste", text: "waste cleared from shared building and compound areas" },
+      ],
+    },
+    {
+      kind: "p",
+      spans: ["We handle general, non-hazardous waste only — if it's everyday household or business waste, we can collect it by the load."],
+    },
+    { kind: "h2", text: "Waste Removal Across Dubai" },
+    {
+      kind: "p",
+      spans: ["We collect waste across every Dubai community, for homes, businesses and building managers alike."],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For homes, that might be a bulk load of mixed household waste from an apartment in Dubai Marina, or a compound's communal waste cleared at a villa community in Arabian Ranches.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For businesses, we run regular waste collections for a restaurant in Business Bay, clear retail waste from a unit in Downtown Dubai, and handle scheduled pickups for a serviced building on Palm Jumeirah and offices around Jumeirah Village Circle.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: ["Wherever you are in Dubai, the collecting, lifting, loading and disposal are handled by our team."],
+    },
+    { kind: "h2", text: "Related Services" },
+    {
+      kind: "p",
+      spans: [
+        "Some waste needs a more specific service. For everyday bin bags and household rubbish, see ",
+        { text: "Garbage Removal Dubai", href: "/services/garbage-removal-dubai" },
+        "; for green garden waste, our ",
+        { text: "Garden Waste Removal Dubai", href: "/services/garden-waste-removal-dubai" },
+        " service is the right fit; and for bulky unwanted items, ",
+        { text: "Junk Removal Dubai", href: "/services/junk-removal-dubai" },
+        " covers the rest.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Waste Pickup",
+    paragraphs: [
+      [
+        "Waste building up at home or work? Tell us roughly how much there is and where it's stored, and our Dubai crew will clear it by the load — lifting, loading and disposing of it responsibly at a flat, upfront price. One-off or on a regular schedule, we keep it under control.",
+      ],
+      [
+        "WhatsApp Us a photo for fast pricing, Call Now to speak with our team, or Schedule a Pickup that fits your routine. Managing a busy site? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Waste Removal in Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Waste Removal in Business Bay", slug: "business-bay" },
+    { anchor: "Waste Removal in Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Waste Removal in JVC", slug: "jvc" },
+    { anchor: "Waste Removal on Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  faqs: [
+    {
+      q: "What's the difference between your waste removal and garbage removal?",
+      a: "Garbage removal is for everyday bin bags and household rubbish, while waste removal covers larger and mixed loads by the volume — including ongoing commercial waste. If you've got more than a few bags, or you need a regular collection for a business, waste removal is usually the right service.",
+    },
+    {
+      q: "Can you set up a recurring waste collection schedule?",
+      a: "Yes. We arrange regular waste collections for offices, restaurants, shops and building managers across Dubai, on a schedule that matches how fast your waste builds up. We agree a flat price per collection up front, so your waste is cleared consistently without it ever overflowing.",
+    },
+    {
+      q: "Do you handle large or bulk waste loads in one visit?",
+      a: "Yes. We size the crew and vehicle to the load, so a single bulk pile of mixed waste from a clear-out or stock change can be cleared in one visit. Share photos and a rough volume and we'll confirm the right setup and a flat price before we arrive.",
+    },
+    {
+      q: "What types of waste can't you take?",
+      a: "We handle general, non-hazardous waste only. That means we can't take hazardous materials such as chemicals, paints, solvents, batteries or medical waste. If you're unsure about something in the load, send a photo and we'll tell you straight away whether it's something we can collect.",
+    },
+    {
+      q: "Is waste removal priced by weight or by volume?",
+      a: "By volume and access, not by weight. We look at how much space the waste takes up and how easy it is to reach, then agree a flat price before we start. There's no weighbridge and no per-kilo charge, so you know the full cost up front whatever the load contains.",
+    },
+  ],
+};
+
+// ─── Garden Waste Removal Dubai ──────────────────────────────────────────────
+export const gardenWasteContent: ServiceContent = {
+  seoTitle: "Garden Waste Removal Dubai | Green Waste & Garden Clearance",
+  seoDescription:
+    "Garden waste removal in Dubai for grass, hedge and tree trimmings, leaves, soil and old plant pots. Insured crews clear and dispose of green waste at a flat price. WhatsApp us to book.",
+  intro:
+    "Garden waste removal in Dubai is the collection and responsible disposal of green waste — grass cuttings, hedge and tree trimmings, leaves, weeds, soil and old plant pots — from villas, gardens and outdoor spaces. Our crews clear and load it all, leaving your garden tidy, often the same day. Book a Pickup on WhatsApp or Call Now to arrange collection.",
+  body: [
+    { kind: "h2", text: "Why Dubai Households and Businesses Trust Us" },
+    {
+      kind: "p",
+      spans: [
+        "Garden waste is bulky, heavy and awkward to bag, and it doesn't belong in your normal bins. We are a local, fully insured junk removal team that clears green waste from villas, gardens and outdoor spaces across Dubai. Our uniformed crews rake up, gather and load grass cuttings, branches, leaves and soil for you, then take it all for responsible disposal in line with Dubai Municipality waste guidance, with green waste sent for composting or recycling where possible. Pricing is a flat rate agreed before we arrive based on the volume and access, so clearing the garden after a trim, a planting job or a seasonal tidy is simple and affordable.",
+      ],
+    },
+    { kind: "h2", text: "Common Reasons for Garden Waste Removal" },
+    {
+      kind: "ul",
+      items: [
+        "Grass cuttings, hedge trimmings and prunings piling up after garden maintenance.",
+        "A seasonal tidy or major clear-out leaving more green waste than the bins can hold.",
+        "Leaves, weeds and dead plants cleared from beds, lawns and pathways.",
+        "Old soil, sand and plant pots left over from a landscaping or planting project.",
+        "Branches and offcuts after trimming or removing trees and large shrubs.",
+        "A villa garden or outdoor space being cleared before a move or handover.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: ["If your situation isn't listed, it almost certainly still fits — send a photo and we'll arrange collection."],
+    },
+    { kind: "h2", text: "How Garden Waste Removal Works" },
+    {
+      kind: "ol",
+      items: [
+        "Show us the garden. Send photos of the green waste and your area, with a rough idea of the volume.",
+        "Get a flat price. We quote upfront based on how much green waste there is and the access — no hidden charges.",
+        "We clear and load. Our crew gathers cuttings, branches, leaves and soil and loads it all for you.",
+        "We dispose of it responsibly. Green waste is taken for composting or recycling where possible, leaving your garden tidy.",
+      ],
+    },
+    { kind: "h2", text: "What You Get" },
+    {
+      kind: "ul",
+      items: [
+        "Same-day garden waste collection across Dubai whenever crews are available",
+        "Flat, upfront pricing based on volume and access",
+        "Insured, uniformed crews who rake, gather and load everything",
+        "Clearance of grass, branches, leaves, soil and old pots in one visit",
+        "A tidy garden, lawn or outdoor space left clean behind us",
+        "Responsible disposal with composting or recycling where possible",
+      ],
+    },
+    { kind: "h2", text: "Garden Waste We Remove" },
+    {
+      kind: "groups",
+      items: [
+        { label: "Lawn and hedge", text: "grass cuttings, hedge trimmings and prunings" },
+        { label: "Trees and branches", text: "branches, offcuts and woody trimmings from trees and shrubs" },
+        { label: "Beds and borders", text: "leaves, weeds, dead plants and general garden debris" },
+        { label: "Soil and aggregates", text: "old soil, sand and spent compost from planting projects" },
+        { label: "Pots and planters", text: "old plant pots, planters and broken garden containers" },
+      ],
+    },
+    {
+      kind: "p",
+      spans: ["If it came out of the garden and it's green or natural waste, we'll clear it and take it away."],
+    },
+    { kind: "h2", text: "Garden Waste Removal Across Dubai" },
+    {
+      kind: "p",
+      spans: ["We clear garden waste across every Dubai community with outdoor space, from villa lawns to landscaped compounds."],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That might be a lawn full of grass cuttings at a villa in Arabian Ranches, hedge and tree trimmings from a townhouse garden in Jumeirah Village Circle, or pots and soil cleared from a balcony in Dubai Marina.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For businesses and communities, we clear green waste from landscaped grounds around Business Bay, planters and trimmings from a development in Downtown Dubai, or seasonal garden clearances for a compound on Palm Jumeirah.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: ["Wherever the garden is in Dubai, the raking, gathering, loading and disposal are handled by our team."],
+    },
+    { kind: "h2", text: "Related Services" },
+    {
+      kind: "p",
+      spans: [
+        "Gardens often come with more than just green waste. For old patio furniture and BBQs, see ",
+        { text: "Furniture Removal Dubai", href: "/services/furniture-removal-dubai" },
+        "; when a whole property and its garden are being emptied, ",
+        { text: "House & Villa Clearance Dubai", href: "/services/house-clearance-dubai" },
+        " covers it; and for a general mixed clear-out, ",
+        { text: "Junk Removal Dubai", href: "/services/junk-removal-dubai" },
+        " handles the rest.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Garden Waste Pickup",
+    paragraphs: [
+      [
+        "Garden full of cuttings, branches or old soil? Tell us what's there and where you are, and our Dubai crew will clear it — raking, gathering, loading and hauling the green waste away at a flat, upfront price, often the same day. You're left with a clean, tidy garden.",
+      ],
+      [
+        "WhatsApp Us a photo for fast pricing, Call Now to speak with our team, or Schedule a Pickup at a time that suits you. Planning a bigger tidy? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Garden Waste Removal in Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Garden Waste Removal in JVC", slug: "jvc" },
+    { anchor: "Garden Waste Removal in Business Bay", slug: "business-bay" },
+    { anchor: "Garden Waste Removal in Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Garden Waste Removal on Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  faqs: [
+    {
+      q: "Do you remove tree branches and large prunings as well as grass?",
+      a: "Yes. We clear grass cuttings, leaves and weeds along with heavier green waste like branches, hedge trimmings and woody offcuts from trees and shrubs. Our crew gathers and loads it all, so you don't need to cut anything smaller or bag it up before we arrive.",
+    },
+    {
+      q: "Can you take old soil, sand and plant pots from a landscaping job?",
+      a: "Yes. Leftover soil, sand, spent compost and old plant pots from a planting or landscaping project are all fine. Soil and aggregates are heavy, so send a photo and a rough amount and we'll send the right crew and confirm a flat price before we start.",
+    },
+    {
+      q: "Do I need to bag the garden waste before you collect it?",
+      a: "No. You can leave grass, leaves and trimmings loose — our crew rakes up and gathers everything on site, then loads it for you. Bagging beforehand can speed things up if you'd like, but it's never required for a garden waste collection.",
+    },
+    {
+      q: "What happens to the green waste after you collect it?",
+      a: "Garden waste is taken for responsible disposal in line with Dubai Municipality waste guidance, with green waste sent for composting or recycling where possible. Natural material like grass, leaves and branches is kept separate from general rubbish so it can be processed properly rather than just dumped.",
+    },
+    {
+      q: "Can you clear an entire overgrown garden, not just trimmings?",
+      a: "Yes. As well as routine cuttings, we clear full and overgrown gardens — weeds, dead plants, old pots, soil and accumulated debris — in one visit. Share photos of the space and we'll confirm the crew size and a flat price to get it cleared and tidy.",
+    },
+  ],
+};
