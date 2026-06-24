@@ -13,6 +13,16 @@ import {
   theSpringsContent,
   emiratesHillsContent,
   dipContent,
+  motorCityContent,
+  dubaiSouthContent,
+  internetCityContent,
+  theGreensContent,
+  damacHillsContent,
+  mudonContent,
+  creekHarbourContent,
+  sportsCityContent,
+  arabianRanches2Content,
+  alBarariContent,
 } from "./areaContent";
 import furniture from "@/assets/furniture.jpg";
 import appliance from "@/assets/appliance.jpg";
@@ -133,8 +143,8 @@ export const AREAS: Area[] = [
   { name: "Al Quoz", slug: "al-quoz" },
   { name: "Mirdif", slug: "mirdif" },
   { name: "International City", slug: "international-city" },
-  { name: "Motor City", slug: "motor-city" },
-  { name: "Sports City", slug: "sports-city" },
+  { name: "Motor City", slug: "motor-city", ...motorCityContent },
+  { name: "Sports City", slug: "sports-city", ...sportsCityContent },
   { name: "Discovery Gardens", slug: "discovery-gardens" },
   // Phase 4 expansion areas (added with authored content)
   { name: "Dubai Hills Estate", slug: "dubai-hills-estate", ...dubaiHillsContent },
@@ -142,6 +152,14 @@ export const AREAS: Area[] = [
   { name: "The Springs", slug: "the-springs", ...theSpringsContent },
   { name: "Emirates Hills", slug: "emirates-hills", ...emiratesHillsContent },
   { name: "Dubai Investment Park", slug: "dubai-investment-park", ...dipContent },
+  { name: "Dubai South", slug: "dubai-south", ...dubaiSouthContent },
+  { name: "Dubai Internet City", slug: "dubai-internet-city", ...internetCityContent },
+  { name: "The Greens", slug: "the-greens", ...theGreensContent },
+  { name: "Damac Hills", slug: "damac-hills", ...damacHillsContent },
+  { name: "Mudon", slug: "mudon", ...mudonContent },
+  { name: "Dubai Creek Harbour", slug: "dubai-creek-harbour", ...creekHarbourContent },
+  { name: "Arabian Ranches 2", slug: "arabian-ranches-2", ...arabianRanches2Content },
+  { name: "Al Barari", slug: "al-barari", ...alBarariContent },
 ];
 
 // Homepage / brand-level FAQ set. Service- and area-specific sets live on
