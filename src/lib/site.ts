@@ -1,3 +1,4 @@
+import type { StaticImageData } from "next/image";
 import furniture from "@/assets/furniture.jpg";
 import appliance from "@/assets/appliance.jpg";
 import garbage from "@/assets/garbage.jpg";
@@ -29,7 +30,7 @@ export type Service = {
   title: string;
   short: string;
   description: string;
-  image: string;
+  image: StaticImageData;
 };
 
 export const SERVICES: Service[] = [
@@ -43,10 +44,31 @@ export const SERVICES: Service[] = [
   { slug: "same-day-junk-removal-dubai", title: "Same Day Junk Removal", short: "Express same day junk removal dubai for urgent pickups.", description: "Need same day junk removal dubai? Our crews are ready for urgent junk pickup dubai and immediate rubbish removal dubai.", image: hero },
 ];
 
-export const AREAS = [
-  "Dubai Marina", "Palm Jumeirah", "Downtown Dubai", "JVC", "Business Bay",
-  "Al Barsha", "Deira", "Jumeirah", "Arabian Ranches", "Silicon Oasis",
-  "Al Quoz", "Mirdif", "International City", "Motor City", "Sports City", "Discovery Gardens",
+export type Area = {
+  name: string;
+  slug: string;
+};
+
+// Decision #1: AREAS converted from string[] to { name, slug }[] so that
+// Phase 2 can address each area at /areas/[slug]. Slugs are stable, lowercase,
+// hyphenated derivations of the display name.
+export const AREAS: Area[] = [
+  { name: "Dubai Marina", slug: "dubai-marina" },
+  { name: "Palm Jumeirah", slug: "palm-jumeirah" },
+  { name: "Downtown Dubai", slug: "downtown-dubai" },
+  { name: "JVC", slug: "jvc" },
+  { name: "Business Bay", slug: "business-bay" },
+  { name: "Al Barsha", slug: "al-barsha" },
+  { name: "Deira", slug: "deira" },
+  { name: "Jumeirah", slug: "jumeirah" },
+  { name: "Arabian Ranches", slug: "arabian-ranches" },
+  { name: "Silicon Oasis", slug: "silicon-oasis" },
+  { name: "Al Quoz", slug: "al-quoz" },
+  { name: "Mirdif", slug: "mirdif" },
+  { name: "International City", slug: "international-city" },
+  { name: "Motor City", slug: "motor-city" },
+  { name: "Sports City", slug: "sports-city" },
+  { name: "Discovery Gardens", slug: "discovery-gardens" },
 ];
 
 export const FAQS = [

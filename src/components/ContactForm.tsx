@@ -1,3 +1,5 @@
+"use client";
+
 import { useState } from "react";
 import { toast } from "sonner";
 import { AREAS } from "@/lib/site";
@@ -49,7 +51,7 @@ export function ContactForm() {
             className="h-11 rounded-xl border border-input bg-background px-3 text-sm text-foreground outline-none ring-ring transition focus:ring-2"
           >
             <option value="" disabled>Select your area</option>
-            {AREAS.map((a) => <option key={a} value={a}>{a}</option>)}
+            {AREAS.map((a) => <option key={a.slug} value={a.name}>{a.name}</option>)}
             <option value="Other">Other</option>
           </select>
         </div>

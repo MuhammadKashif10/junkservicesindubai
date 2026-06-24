@@ -1,5 +1,8 @@
+import { NextResponse } from "next/server";
 import { z } from "zod";
 import nodemailer from "nodemailer";
+
+export const runtime = "nodejs";
 
 const Schema = z.object({
   name: z.string().trim().min(2).max(100),
@@ -14,15 +17,11 @@ function escapeHtml(str: string) {
   return str.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
 }
 
-export default async function handler(req: any, res: any) {
-  if (req.method !== "POST") {
-    return res.status(405).json({ error: "Method not allowed" });
-  }
-
-  const body = req.body;
+export async function POST(req: Request) {
+  const body = await req.json().catch(() => null);
   const parsed = Schema.safeParse(body);
   if (!parsed.success) {
-    return res.status(400).json({ error: "Please fill in all fields correctly." });
+    return NextResponse.json({ error: "Please fill in all fields correctly." }, { status: 400 });
   }
   const data = parsed.data;
 
@@ -32,7 +31,10 @@ export default async function handler(req: any, res: any) {
 
   if (!user || !pass || !admin) {
     console.error("Email env vars not configured: EMAIL_USER / EMAIL_PASS / ADMIN_EMAIL");
-    return res.status(503).json({ error: "Email service not configured yet. Please WhatsApp us at +971 56 805 0326." });
+    return NextResponse.json(
+      { error: "Email service not configured yet. Please WhatsApp us at +971 56 805 0326." },
+      { status: 503 },
+    );
   }
 
   const transporter = nodemailer.createTransport({
@@ -60,9 +62,9 @@ export default async function handler(req: any, res: any) {
       html,
       text: `Name: ${data.name}\nPhone: ${data.phone}\nEmail: ${data.email}\nArea: ${data.area}\n\nMessage:\n${data.message}`,
     });
-    return res.status(200).json({ ok: true });
+    return NextResponse.json({ ok: true });
   } catch (e) {
     console.error("sendMail failed", e);
-    return res.status(500).json({ error: "Could not send right now. Please WhatsApp us." });
+    return NextResponse.json({ error: "Could not send right now. Please WhatsApp us." }, { status: 500 });
   }
 }

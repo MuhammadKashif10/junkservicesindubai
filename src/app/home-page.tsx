@@ -1,4 +1,6 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+"use client";
+
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { FaWhatsapp, FaStar, FaTruck, FaLeaf, FaClock, FaShieldAlt, FaThumbsUp, FaTags } from "react-icons/fa";
 import { HiArrowRight } from "react-icons/hi";
@@ -7,36 +9,9 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
 import { FAQ } from "@/components/FAQ";
 import { ContactForm } from "@/components/ContactForm";
-import { SITE, SERVICES, AREAS, FAQS, waLink, telLink } from "@/lib/site";
+import { SITE, SERVICES, AREAS, waLink, telLink } from "@/lib/site";
 import hero from "@/assets/hero.jpg";
 import dubai from "@/assets/dubai.jpg";
-
-export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Junk Removal Dubai | Same-Day Garbage & Waste Removal" },
-      { name: "description", content: "Book a trusted junk removal service dubai for same-day junk pickup, garbage removal, furniture removal, appliance removal, garden waste, and house clearance." },
-      { property: "og:title", content: "Junk Removal Dubai | Same-Day Junk Pickup & Waste Removal" },
-      { property: "og:description", content: "Professional junk removal company dubai for garbage removal, furniture removal, rubbish removal, waste collection, and same-day pickup across Dubai." },
-      { property: "og:image", content: `${SITE.url}/og.jpg` },
-    ],
-    scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: FAQS.map((f) => ({
-            "@type": "Question",
-            name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
-    ],
-  }),
-  component: HomePage,
-});
 
 const FEATURES = [
   { icon: FaClock, title: "Same Day Junk Removal", desc: "Book today, gone today with reliable same day junk removal dubai across all major areas." },
@@ -53,7 +28,7 @@ const TESTIMONIALS = [
   { name: "Priya R.", area: "JVC", text: "Great communication on WhatsApp for furniture removal dubai and a flat, affordable price. Will use again.", rating: 5 },
 ];
 
-function HomePage() {
+export function HomePage() {
   return (
     <>
       {/* HERO */}
@@ -95,7 +70,7 @@ function HomePage() {
           >
             <div className="absolute -inset-4 -z-10 rounded-[2rem] gradient-hero opacity-20 blur-2xl" />
             <img
-              src={hero}
+              src={hero.src}
               alt="Professional junk removal dubai team loading furniture into a truck"
               width={1600}
               height={1024}
@@ -121,7 +96,7 @@ function HomePage() {
             {SERVICES.slice(0, 9).map((s, i) => <ServiceCard key={s.slug} service={s} index={i} />)}
           </div>
           <div className="mt-10 text-center">
-            <Link to="/services" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
+            <Link href="/services" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
               View all junk removal dubai services <HiArrowRight />
             </Link>
           </div>
@@ -167,7 +142,7 @@ function HomePage() {
             className="relative"
           >
             <img
-              src={dubai}
+              src={dubai.src}
               alt="Dubai skyline - local junk removal dubai service"
               className="rounded-3xl shadow-pop aspect-video object-cover"
             />
@@ -199,7 +174,7 @@ function HomePage() {
       {/* AREAS */}
       <section className="relative overflow-hidden py-16 md:py-24 bg-surface">
         <div className="absolute inset-0 -z-10">
-          <img src={dubai} alt="" className="h-full w-full object-cover opacity-[0.03]" loading="lazy" />
+          <img src={dubai.src} alt="" className="h-full w-full object-cover opacity-[0.03]" loading="lazy" />
         </div>
         <Container>
           <SectionHeading
@@ -210,19 +185,19 @@ function HomePage() {
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             {AREAS.map((a, i) => (
               <motion.span
-                key={a}
+                key={a.slug}
                 initial={{ opacity: 0, scale: 0.92 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.3, delay: i * 0.02 }}
                 className="rounded-full border border-border bg-card px-4 py-2 text-sm font-medium text-foreground shadow-soft transition hover:border-primary hover:text-primary"
               >
-                {a}
+                {a.name}
               </motion.span>
             ))}
           </div>
           <div className="mt-10 text-center">
-            <Link to="/areas" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
+            <Link href="/areas" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
               View all areas for waste collection dubai <HiArrowRight />
             </Link>
           </div>

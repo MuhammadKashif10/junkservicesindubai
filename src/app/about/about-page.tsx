@@ -1,24 +1,12 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+"use client";
+
 import { motion } from "framer-motion";
 import { FaCheckCircle } from "react-icons/fa";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
-import { SITE, waLink } from "@/lib/site";
+import { waLink } from "@/lib/site";
 import hero from "@/assets/hero.jpg";
 import furniture from "@/assets/furniture.jpg";
-
-export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: [
-      { title: `About Us | ${SITE.name} — Trusted Junk Removal in Dubai` },
-      { name: "description", content: "Learn about Junk Services Dubai — the team, our mission, and why thousands of Dubai residents trust us for fast, eco-friendly junk removal." },
-      { property: "og:title", content: `About ${SITE.name}` },
-      { property: "og:description", content: "Trusted junk removal team serving all of Dubai with same-day service and transparent prices." },
-      { property: "og:image", content: `${SITE.url}/og.jpg` },
-    ],
-  }),
-  component: AboutPage,
-});
 
 const VALUES = [
   "On-time, every time",
@@ -29,7 +17,7 @@ const VALUES = [
   "Same-day service across Dubai",
 ];
 
-function AboutPage() {
+export function AboutPage() {
   return (
     <>
       <section className="bg-surface py-16 md:py-24">
@@ -48,7 +36,7 @@ function AboutPage() {
           </div>
           <motion.img
             initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6 }}
-            src={hero} width={1600} height={1024}
+            src={hero.src} width={1600} height={1024}
             alt="Junk Services Dubai team at work"
             className="aspect-[4/3] w-full rounded-3xl object-cover shadow-pop"
           />
@@ -72,7 +60,7 @@ function AboutPage() {
 
       <section className="bg-surface py-16 md:py-24">
         <Container className="grid items-center gap-12 md:grid-cols-2">
-          <img src={furniture} width={1024} height={768} loading="lazy" alt="Professional Dubai movers" className="aspect-[4/3] rounded-3xl object-cover shadow-card" />
+          <img src={furniture.src} width={1024} height={768} loading="lazy" alt="Professional Dubai movers" className="aspect-[4/3] rounded-3xl object-cover shadow-card" />
           <div>
             <SectionHeading eyebrow="Why Customers Trust Us" title="A team you can count on" center={false} />
             <ul className="mt-6 grid gap-3 sm:grid-cols-2">

@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import Link from "next/link";
 import { FaWhatsapp, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 import { Container } from "./Container";
 import { SITE, SERVICES, AREAS, waLink, telLink } from "@/lib/site";
@@ -9,7 +9,7 @@ export function Footer() {
     <footer className="mt-20 border-t border-border bg-surface">
       <Container className="grid gap-10 py-14 md:grid-cols-4">
         <div className="md:col-span-1">
-          <img src={logo} alt={SITE.name} className="h-20 w-auto" width={300} height={96} loading="lazy" />
+          <img src={logo.src} alt={SITE.name} className="h-20 w-auto" width={300} height={96} loading="lazy" />
           <p className="mt-4 text-sm text-muted-foreground">{SITE.tagline}</p>
           <div className="mt-5 space-y-2 text-sm">
             <a href={telLink} className="flex items-center gap-2 text-foreground hover:text-primary">
@@ -30,11 +30,11 @@ export function Footer() {
         <div>
           <h4 className="text-sm font-semibold text-foreground">Company</h4>
           <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
-            <li><Link to="/" className="hover:text-primary">Home</Link></li>
-            <li><Link to="/about" className="hover:text-primary">About Us</Link></li>
-            <li><Link to="/services" className="hover:text-primary">Services</Link></li>
-            <li><Link to="/areas" className="hover:text-primary">Areas We Serve</Link></li>
-            <li><Link to="/contact" className="hover:text-primary">Contact</Link></li>
+            <li><Link href="/" className="hover:text-primary">Home</Link></li>
+            <li><Link href="/about" className="hover:text-primary">About Us</Link></li>
+            <li><Link href="/services" className="hover:text-primary">Services</Link></li>
+            <li><Link href="/areas" className="hover:text-primary">Areas We Serve</Link></li>
+            <li><Link href="/contact" className="hover:text-primary">Contact</Link></li>
           </ul>
         </div>
 
@@ -43,7 +43,7 @@ export function Footer() {
           <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
             {SERVICES.slice(0, 7).map((s) => (
               <li key={s.slug}>
-                <Link to="/services" className="hover:text-primary">{s.title}</Link>
+                <Link href="/services" className="hover:text-primary">{s.title}</Link>
               </li>
             ))}
           </ul>
@@ -53,7 +53,7 @@ export function Footer() {
           <h4 className="text-sm font-semibold text-foreground">Areas</h4>
           <ul className="mt-4 grid grid-cols-2 gap-x-3 gap-y-2 text-sm text-muted-foreground">
             {AREAS.slice(0, 12).map((a) => (
-              <li key={a}><Link to="/areas" className="hover:text-primary">{a}</Link></li>
+              <li key={a.slug}><Link href="/areas" className="hover:text-primary">{a.name}</Link></li>
             ))}
           </ul>
         </div>

@@ -1,21 +1,19 @@
-import { createFileRoute } from "@tanstack/react-router";
+import type { Metadata } from "next";
 import { FaWhatsapp, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt, FaClock } from "react-icons/fa";
+import { pageMeta } from "@/lib/seo";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ContactForm } from "@/components/ContactForm";
 import { SITE, waLink, telLink } from "@/lib/site";
 
-export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      { title: `Contact Us | Book Our Junk Removal Services — ${SITE.name}` },
-      { name: "description", content: "Contact Junk Services Dubai for a fast junk removal service. Call, WhatsApp, or send us a message — we respond in minutes." },
-      { property: "og:title", content: `Contact ${SITE.name}` },
-      { property: "og:description", content: "Book professional junk removal in Dubai — call, WhatsApp or send us a message." },
-      { property: "og:image", content: `${SITE.url}/og.jpg` },
-    ],
-  }),
-  component: ContactPage,
+export const metadata: Metadata = pageMeta({
+  title: `Contact Us | Book Our Junk Removal Services — ${SITE.name}`,
+  description:
+    "Contact Junk Services Dubai for a fast junk removal service. Call, WhatsApp, or send us a message — we respond in minutes.",
+  path: "/contact",
+  ogTitle: `Contact ${SITE.name}`,
+  ogDescription:
+    "Book professional junk removal in Dubai — call, WhatsApp or send us a message.",
 });
 
 const CARDS = [
@@ -25,7 +23,7 @@ const CARDS = [
   { icon: FaClock, title: "Hours", text: "Open 7 days · 8am–10pm" },
 ];
 
-function ContactPage() {
+export default function ContactPage() {
   return (
     <>
       <section className="bg-surface py-16 md:py-20">
@@ -42,7 +40,7 @@ function ContactPage() {
         <Container>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {CARDS.map((c) => {
-              const Comp = (c.href ? "a" : "div") as any;
+              const Comp = (c.href ? "a" : "div") as "a";
               return (
                 <Comp
                   key={c.title}

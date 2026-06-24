@@ -1,30 +1,18 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+"use client";
+
 import { motion } from "framer-motion";
 import { FaMapMarkerAlt } from "react-icons/fa";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
-import { SITE, AREAS, waLink } from "@/lib/site";
+import { AREAS, waLink } from "@/lib/site";
 import dubai from "@/assets/dubai.jpg";
 
-export const Route = createFileRoute("/areas")({
-  head: () => ({
-    meta: [
-      { title: `Areas We Serve | Junk Removal Dubai — ${SITE.name}` },
-      { name: "description", content: "Junk Services Dubai serves all major Dubai areas — Marina, Downtown, Palm Jumeirah, JVC, Business Bay, Al Barsha, Arabian Ranches and more." },
-      { property: "og:title", content: "Junk Removal Areas in Dubai" },
-      { property: "og:description", content: "We serve every major neighbourhood in Dubai with same-day junk removal." },
-      { property: "og:image", content: `${SITE.url}/og.jpg` },
-    ],
-  }),
-  component: AreasPage,
-});
-
-function AreasPage() {
+export function AreasPage() {
   return (
     <>
       <section className="relative overflow-hidden bg-surface py-16 md:py-24">
         <div className="absolute inset-0 -z-10">
-          <img src={dubai} alt="" className="h-full w-full object-cover opacity-[0.1]" />
+          <img src={dubai.src} alt="" className="h-full w-full object-cover opacity-[0.1]" />
         </div>
         <Container className="text-center">
           <span className="inline-block rounded-full bg-accent-soft px-3 py-1 text-xs font-semibold uppercase tracking-wider text-accent">Areas We Serve</span>
@@ -43,7 +31,7 @@ function AreasPage() {
           <div className="mt-10 grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
             {AREAS.map((a, i) => (
               <motion.div
-                key={a}
+                key={a.slug}
                 initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -54,7 +42,7 @@ function AreasPage() {
                   <FaMapMarkerAlt />
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-foreground">Junk Removal {a}</p>
+                  <p className="text-sm font-semibold text-foreground">Junk Removal {a.name}</p>
                   <p className="text-xs text-muted-foreground">Same-day service available</p>
                 </div>
               </motion.div>

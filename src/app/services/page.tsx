@@ -1,4 +1,6 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { pageMeta } from "@/lib/seo";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
@@ -6,35 +8,34 @@ import { FAQ } from "@/components/FAQ";
 import { SITE, SERVICES, FAQS, waLink } from "@/lib/site";
 import hero from "@/assets/hero.jpg";
 
-export const Route = createFileRoute("/services")({
-  head: () => ({
-    meta: [
-      { title: `Services | Junk, Furniture, Garbage & Waste Removal Dubai — ${SITE.name}` },
-      { name: "description", content: "Full list of junk removal services in Dubai: furniture, appliance, garbage, garden waste, mattress, electronics, house and villa clearance — same-day available." },
-      { property: "og:title", content: `Junk Removal Services in Dubai` },
-      { property: "og:description", content: "All our Dubai junk removal services in one place. Same-day pickup available." },
-      { property: "og:image", content: `${SITE.url}/og.jpg` },
-    ],
-    scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: FAQS.map((f) => ({
-            "@type": "Question", name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
-    ],
-  }),
-  component: ServicesPage,
+export const metadata: Metadata = pageMeta({
+  title: `Services | Junk, Furniture, Garbage & Waste Removal Dubai — ${SITE.name}`,
+  description:
+    "Full list of junk removal services in Dubai: furniture, appliance, garbage, garden waste, mattress, electronics, house and villa clearance — same-day available.",
+  path: "/services",
+  ogTitle: "Junk Removal Services in Dubai",
+  ogDescription:
+    "All our Dubai junk removal services in one place. Same-day pickup available.",
 });
 
-function ServicesPage() {
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQS.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
+
+export default function ServicesPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
+
       <section className="relative overflow-hidden bg-surface py-16 md:py-24">
         <Container className="grid items-center gap-12 md:grid-cols-2">
           <div>
@@ -47,7 +48,7 @@ function ServicesPage() {
               <a href={waLink()} target="_blank" rel="noopener" className="rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground shadow-soft hover:opacity-90">WhatsApp Now</a>
             </div>
           </div>
-          <img src={hero} alt="Junk removal services in Dubai" width={1600} height={1024} className="aspect-[4/3] w-full rounded-3xl object-cover shadow-pop" />
+          <img src={hero.src} alt="Junk removal services in Dubai" width={1600} height={1024} className="aspect-[4/3] w-full rounded-3xl object-cover shadow-pop" />
         </Container>
       </section>
 
@@ -74,7 +75,7 @@ function ServicesPage() {
             <p className="mx-auto mt-3 max-w-xl text-sm opacity-90 md:text-base">Send us a quick photo on WhatsApp for instant pricing information.</p>
             <div className="mt-7 flex flex-wrap justify-center gap-3">
               <a href={waLink()} target="_blank" rel="noopener" className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-primary hover:opacity-90">WhatsApp Now</a>
-              <Link to="/contact" className="rounded-full border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur hover:bg-white/20">Contact Form</Link>
+              <Link href="/contact" className="rounded-full border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur hover:bg-white/20">Contact Form</Link>
             </div>
           </div>
         </Container>

@@ -1,4 +1,7 @@
-import { Link } from "@tanstack/react-router";
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { HiMenu, HiX } from "react-icons/hi";
@@ -13,7 +16,12 @@ const NAV = [
   { to: "/contact", label: "Contact" },
 ];
 
+function isActive(pathname: string, to: string) {
+  return to === "/" ? pathname === "/" : pathname.startsWith(to);
+}
+
 export function Navbar() {
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -31,17 +39,18 @@ export function Navbar() {
       }`}
     >
       <Container className="flex h-24 items-center justify-between md:h-36">
-        <Link to="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
-          <img src={logo} alt="Junk Services Dubai logo" className="h-18 w-auto md:h-28" width={400} height={128} />
+        <Link href="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
+          <img src={logo.src} alt="Junk Services Dubai logo" className="h-18 w-auto md:h-28" width={400} height={128} />
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
           {NAV.map((n) => (
             <Link
               key={n.to}
-              to={n.to}
-              activeOptions={{ exact: n.to === "/" }}
-              className="text-sm font-medium text-foreground/80 transition-colors hover:text-primary [&.active]:text-primary"
+              href={n.to}
+              className={`text-sm font-medium transition-colors hover:text-primary ${
+                isActive(pathname, n.to) ? "text-primary" : "text-foreground/80"
+              }`}
             >
               {n.label}
             </Link>
@@ -69,10 +78,13 @@ export function Navbar() {
               {NAV.map((n) => (
                 <Link
                   key={n.to}
-                  to={n.to}
+                  href={n.to}
                   onClick={() => setOpen(false)}
-                  activeOptions={{ exact: n.to === "/" }}
-                  className="rounded-lg px-3 py-3 text-base font-medium text-foreground/80 hover:bg-muted [&.active]:bg-primary-soft [&.active]:text-primary"
+                  className={`rounded-lg px-3 py-3 text-base font-medium hover:bg-muted ${
+                    isActive(pathname, n.to)
+                      ? "bg-primary-soft text-primary"
+                      : "text-foreground/80"
+                  }`}
                 >
                   {n.label}
                 </Link>
