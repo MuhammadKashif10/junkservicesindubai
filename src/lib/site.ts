@@ -31,6 +31,11 @@ export type Service = {
   short: string;
   description: string;
   image: StaticImageData;
+  // Phase 2 content slots — populated during the separate content pass.
+  // Templates fall back to deterministic placeholders when these are absent.
+  seoTitle?: string;
+  seoDescription?: string;
+  intro?: string;
 };
 
 export const SERVICES: Service[] = [
@@ -47,6 +52,10 @@ export const SERVICES: Service[] = [
 export type Area = {
   name: string;
   slug: string;
+  // Phase 2 content slots — populated during the separate content pass.
+  seoTitle?: string;
+  seoDescription?: string;
+  intro?: string;
 };
 
 // Decision #1: AREAS converted from string[] to { name, slug }[] so that
@@ -78,3 +87,22 @@ export const FAQS = [
   { q: "Are you a licensed garbage removal service dubai?", a: "Yes, we are a professional garbage removal dubai team. We manage waste collection dubai and rubbish removal dubai responsibly and follow local disposal requirements." },
   { q: "Where can I find junk removal near me in Dubai?", a: "We serve all major areas. Whether you need a junk removal company dubai in Marina, Downtown, JVC, or Mirdif, our local crews are nearby." },
 ];
+
+// ─── Phase 2: routing + internal-linking helpers ───────────────────────────
+// Single source of truth for spoke URLs so routes, sitemap, breadcrumbs, and
+// internal links never drift.
+export const serviceUrl = (slug: string) => `/services/${slug}`;
+export const areaUrl = (slug: string) => `/areas/${slug}`;
+
+export const getService = (slug: string): Service | undefined =>
+  SERVICES.find((s) => s.slug === slug);
+export const getArea = (slug: string): Area | undefined =>
+  AREAS.find((a) => a.slug === slug);
+
+/** Other services for "related services" cross-linking (silo siblings). */
+export const otherServices = (slug: string, count = 3): Service[] =>
+  SERVICES.filter((s) => s.slug !== slug).slice(0, count);
+
+/** Other areas for "nearby areas" cross-linking. */
+export const otherAreas = (slug: string, count = 6): Area[] =>
+  AREAS.filter((a) => a.slug !== slug).slice(0, count);

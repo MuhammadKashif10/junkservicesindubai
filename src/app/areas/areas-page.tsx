@@ -1,10 +1,11 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { FaMapMarkerAlt } from "react-icons/fa";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
-import { AREAS, waLink } from "@/lib/site";
+import { AREAS, areaUrl, waLink } from "@/lib/site";
 import dubai from "@/assets/dubai.jpg";
 
 export function AreasPage() {
@@ -36,15 +37,19 @@ export function AreasPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.35, delay: (i % 8) * 0.04 }}
-                className="group flex items-center gap-3 rounded-2xl border border-border bg-card p-5 shadow-soft transition hover:-translate-y-0.5 hover:border-primary hover:shadow-card"
               >
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-soft text-primary group-hover:bg-primary group-hover:text-primary-foreground">
-                  <FaMapMarkerAlt />
-                </div>
-                <div>
-                  <p className="text-sm font-semibold text-foreground">Junk Removal {a.name}</p>
-                  <p className="text-xs text-muted-foreground">Same-day service available</p>
-                </div>
+                <Link
+                  href={areaUrl(a.slug)}
+                  className="group flex items-center gap-3 rounded-2xl border border-border bg-card p-5 shadow-soft transition hover:-translate-y-0.5 hover:border-primary hover:shadow-card"
+                >
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-soft text-primary group-hover:bg-primary group-hover:text-primary-foreground">
+                    <FaMapMarkerAlt />
+                  </div>
+                  <div>
+                    <p className="text-sm font-semibold text-foreground">Junk Removal {a.name}</p>
+                    <p className="text-xs text-muted-foreground">Same-day service available</p>
+                  </div>
+                </Link>
               </motion.div>
             ))}
           </div>

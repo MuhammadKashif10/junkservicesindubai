@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { FaWhatsapp, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 import { Container } from "./Container";
-import { SITE, SERVICES, AREAS, waLink, telLink } from "@/lib/site";
+import { SITE, SERVICES, AREAS, serviceUrl, areaUrl, waLink, telLink } from "@/lib/site";
 import logo from "@/assets/logo.png";
 
 export function Footer() {
@@ -43,7 +43,7 @@ export function Footer() {
           <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
             {SERVICES.slice(0, 7).map((s) => (
               <li key={s.slug}>
-                <Link href="/services" className="hover:text-primary">{s.title}</Link>
+                <Link href={serviceUrl(s.slug)} className="hover:text-primary">{s.title}</Link>
               </li>
             ))}
           </ul>
@@ -53,7 +53,7 @@ export function Footer() {
           <h4 className="text-sm font-semibold text-foreground">Areas</h4>
           <ul className="mt-4 grid grid-cols-2 gap-x-3 gap-y-2 text-sm text-muted-foreground">
             {AREAS.slice(0, 12).map((a) => (
-              <li key={a.slug}><Link href="/areas" className="hover:text-primary">{a.name}</Link></li>
+              <li key={a.slug}><Link href={areaUrl(a.slug)} className="hover:text-primary">{a.name}</Link></li>
             ))}
           </ul>
         </div>
