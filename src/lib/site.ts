@@ -1,6 +1,6 @@
 import type { StaticImageData } from "next/image";
 import { junkRemovalContent, furnitureRemovalContent, sofaRemovalContent, applianceDisposalContent, houseClearanceContent, sameDayContent, garbageRemovalContent, wasteRemovalContent, gardenWasteContent } from "./serviceContent";
-import { dubaiMarinaContent } from "./areaContent";
+import { dubaiMarinaContent, downtownDubaiContent } from "./areaContent";
 import furniture from "@/assets/furniture.jpg";
 import appliance from "@/assets/appliance.jpg";
 import garbage from "@/assets/garbage.jpg";
@@ -109,7 +109,7 @@ export type Area = {
 export const AREAS: Area[] = [
   { name: "Dubai Marina", slug: "dubai-marina", ...dubaiMarinaContent },
   { name: "Palm Jumeirah", slug: "palm-jumeirah" },
-  { name: "Downtown Dubai", slug: "downtown-dubai" },
+  { name: "Downtown Dubai", slug: "downtown-dubai", ...downtownDubaiContent },
   { name: "JVC", slug: "jvc" },
   { name: "Business Bay", slug: "business-bay" },
   { name: "Al Barsha", slug: "al-barsha" },
