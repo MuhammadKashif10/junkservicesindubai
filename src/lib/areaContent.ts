@@ -304,7 +304,6 @@ export const businessBayContent: AreaContent = {
     { anchor: "Downtown Dubai", slug: "downtown-dubai" },
     { anchor: "Dubai Marina", slug: "dubai-marina" },
     { anchor: "Jumeirah", slug: "jumeirah" },
-    { anchor: "Al Quoz", slug: "al-quoz" },
     { anchor: "JVC", slug: "jvc" },
   ],
   faqs: [
@@ -409,9 +408,7 @@ export const jvcContent: AreaContent = {
   relatedAreas: [
     { anchor: "Sports City", slug: "sports-city" },
     { anchor: "Motor City", slug: "motor-city" },
-    { anchor: "Al Barsha", slug: "al-barsha" },
     { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
-    { anchor: "Discovery Gardens", slug: "discovery-gardens" },
   ],
   faqs: [
     {
@@ -515,7 +512,6 @@ export const palmJumeirahContent: AreaContent = {
   relatedAreas: [
     { anchor: "Dubai Marina", slug: "dubai-marina" },
     { anchor: "Jumeirah", slug: "jumeirah" },
-    { anchor: "Al Barsha", slug: "al-barsha" },
     { anchor: "Downtown Dubai", slug: "downtown-dubai" },
     { anchor: "Business Bay", slug: "business-bay" },
   ],
@@ -619,11 +615,9 @@ export const dubaiHillsContent: AreaContent = {
     ],
   },
   relatedAreas: [
-    { anchor: "Al Quoz", slug: "al-quoz" },
     { anchor: "Business Bay", slug: "business-bay" },
     { anchor: "Arabian Ranches", slug: "arabian-ranches" },
     { anchor: "JVC", slug: "jvc" },
-    { anchor: "Al Barsha", slug: "al-barsha" },
   ],
   faqs: [
     {
@@ -729,7 +723,6 @@ export const arabianRanchesContent: AreaContent = {
     { anchor: "The Springs", slug: "the-springs" },
     { anchor: "Motor City", slug: "motor-city" },
     { anchor: "Sports City", slug: "sports-city" },
-    { anchor: "Mirdif", slug: "mirdif" },
   ],
   faqs: [
     {
@@ -833,9 +826,7 @@ export const jumeirahContent: AreaContent = {
   relatedAreas: [
     { anchor: "Business Bay", slug: "business-bay" },
     { anchor: "Downtown Dubai", slug: "downtown-dubai" },
-    { anchor: "Al Quoz", slug: "al-quoz" },
     { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
-    { anchor: "Al Barsha", slug: "al-barsha" },
   ],
   faqs: [
     {
@@ -937,7 +928,6 @@ export const alFurjanContent: AreaContent = {
     ],
   },
   relatedAreas: [
-    { anchor: "Discovery Gardens", slug: "discovery-gardens" },
     { anchor: "JVC", slug: "jvc" },
     { anchor: "The Springs", slug: "the-springs" },
     { anchor: "Sports City", slug: "sports-city" },
@@ -1153,7 +1143,6 @@ export const emiratesHillsContent: AreaContent = {
     { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
     { anchor: "Arabian Ranches", slug: "arabian-ranches" },
     { anchor: "Dubai Marina", slug: "dubai-marina" },
-    { anchor: "Al Barsha", slug: "al-barsha" },
   ],
   faqs: [
     {
@@ -1256,10 +1245,8 @@ export const dipContent: AreaContent = {
   },
   relatedAreas: [
     { anchor: "Al Furjan", slug: "al-furjan" },
-    { anchor: "Discovery Gardens", slug: "discovery-gardens" },
     { anchor: "Sports City", slug: "sports-city" },
     { anchor: "Motor City", slug: "motor-city" },
-    { anchor: "Al Quoz", slug: "al-quoz" },
   ],
   faqs: [
     {
@@ -1469,7 +1456,6 @@ export const dubaiSouthContent: AreaContent = {
   relatedAreas: [
     { anchor: "Al Furjan", slug: "al-furjan" },
     { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
-    { anchor: "Discovery Gardens", slug: "discovery-gardens" },
     { anchor: "Mudon", slug: "mudon" },
     { anchor: "Damac Hills", slug: "damac-hills" },
   ],
@@ -1575,7 +1561,6 @@ export const internetCityContent: AreaContent = {
   relatedAreas: [
     { anchor: "Dubai Marina", slug: "dubai-marina" },
     { anchor: "The Greens", slug: "the-greens" },
-    { anchor: "Al Barsha", slug: "al-barsha" },
     { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
     { anchor: "Business Bay", slug: "business-bay" },
   ],
@@ -1681,7 +1666,6 @@ export const theGreensContent: AreaContent = {
   relatedAreas: [
     { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
     { anchor: "Dubai Marina", slug: "dubai-marina" },
-    { anchor: "Al Barsha", slug: "al-barsha" },
     { anchor: "Business Bay", slug: "business-bay" },
     { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
   ],
@@ -1999,7 +1983,6 @@ export const creekHarbourContent: AreaContent = {
   relatedAreas: [
     { anchor: "Downtown Dubai", slug: "downtown-dubai" },
     { anchor: "Business Bay", slug: "business-bay" },
-    { anchor: "Deira", slug: "deira" },
     { anchor: "Jumeirah", slug: "jumeirah" },
     { anchor: "Dubai Marina", slug: "dubai-marina" },
   ],
@@ -2318,7 +2301,6 @@ export const alBarariContent: AreaContent = {
     { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
     { anchor: "Arabian Ranches", slug: "arabian-ranches" },
     { anchor: "Emirates Hills", slug: "emirates-hills" },
-    { anchor: "Mirdif", slug: "mirdif" },
     { anchor: "The Springs", slug: "the-springs" },
   ],
   faqs: [
@@ -2531,7 +2513,6 @@ export const jumeirah1Content: AreaContent = {
     { anchor: "Jumeirah 2", slug: "jumeirah-2" },
     { anchor: "Downtown Dubai", slug: "downtown-dubai" },
     { anchor: "Business Bay", slug: "business-bay" },
-    { anchor: "Al Quoz", slug: "al-quoz" },
   ],
   faqs: [
     {
@@ -2635,7 +2616,6 @@ export const jumeirah2Content: AreaContent = {
   relatedAreas: [
     { anchor: "Jumeirah", slug: "jumeirah" },
     { anchor: "Jumeirah 1", slug: "jumeirah-1" },
-    { anchor: "Al Barsha", slug: "al-barsha" },
     { anchor: "Business Bay", slug: "business-bay" },
     { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
   ],
@@ -2954,7 +2934,6 @@ export const productionCityContent: AreaContent = {
     { anchor: "JVC", slug: "jvc" },
     { anchor: "Motor City", slug: "motor-city" },
     { anchor: "Sports City", slug: "sports-city" },
-    { anchor: "Discovery Gardens", slug: "discovery-gardens" },
     { anchor: "Al Furjan", slug: "al-furjan" },
   ],
   faqs: [
@@ -3060,7 +3039,6 @@ export const greenCommunityContent: AreaContent = {
     { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
     { anchor: "Al Furjan", slug: "al-furjan" },
     { anchor: "Dubai South", slug: "dubai-south" },
-    { anchor: "Discovery Gardens", slug: "discovery-gardens" },
     { anchor: "Mudon", slug: "mudon" },
   ],
   faqs: [
@@ -3166,7 +3144,6 @@ export const theVillaContent: AreaContent = {
     { anchor: "Arabian Ranches 2", slug: "arabian-ranches-2" },
     { anchor: "Mudon", slug: "mudon" },
     { anchor: "Damac Hills 2", slug: "damac-hills-2" },
-    { anchor: "Silicon Oasis", slug: "silicon-oasis" },
     { anchor: "Nad Al Sheba", slug: "nad-al-sheba" },
   ],
   faqs: [
@@ -3695,7 +3672,6 @@ export const nadAlShebaContent: AreaContent = {
   relatedAreas: [
     { anchor: "Meydan", slug: "meydan" },
     { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
-    { anchor: "Mirdif", slug: "mirdif" },
     { anchor: "Downtown Dubai", slug: "downtown-dubai" },
     { anchor: "The Villa", slug: "the-villa" },
   ],
