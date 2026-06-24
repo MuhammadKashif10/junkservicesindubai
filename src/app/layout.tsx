@@ -60,6 +60,30 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
+const ORGANIZATION_ID = `${SITE.url}/#organization`;
+
+// Brand-level Organization entity, linked to the LocalBusiness via @id so
+// crawlers and AI answer engines resolve the business as a single entity.
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": ORGANIZATION_ID,
+  name: SITE.name,
+  url: SITE.url,
+  email: SITE.email,
+  sameAs: [
+    "https://www.google.com/maps/dir//Junk+removal+service+dubai,+19th+St+-+Al+Safa+1+-+Al+Safa+-+Dubai+-+United+Arab+Emirates/@31.4310656,74.2490112,14z/data=!4m8!4m7!1m0!1m5!1m1!1s0x3e5f69af4048796f:0xcd05e3c3fe4f820a!2m2!1d55.2407944!2d25.17363",
+    "https://www.facebook.com/share/1JbSHknboq/",
+  ],
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: SITE.phone,
+    contactType: "customer service",
+    areaServed: "AE",
+    availableLanguage: ["English"],
+  },
+};
+
 // Enriched LocalBusiness entity rendered server-side so crawlers and AI
 // answer engines receive it in the initial HTML.
 const localBusinessJsonLd = {
@@ -75,8 +99,8 @@ const localBusinessJsonLd = {
   description: SITE.tagline,
   address: {
     "@type": "PostalAddress",
+    streetAddress: "19th St - Al Safa 1",
     addressLocality: "Dubai",
-    addressRegion: "Dubai",
     addressCountry: "AE",
   },
   geo: {
@@ -104,6 +128,7 @@ const localBusinessJsonLd = {
       closes: "22:00",
     },
   ],
+  parentOrganization: { "@id": ORGANIZATION_ID },
 };
 
 export default function RootLayout({
@@ -123,6 +148,12 @@ export default function RootLayout({
         <link
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationJsonLd),
+          }}
         />
         <script
           type="application/ld+json"
