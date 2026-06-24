@@ -314,3 +314,158 @@ export const sofaRemovalContent: ServiceContent = {
     },
   ],
 };
+
+// ─── Appliance Disposal Dubai ────────────────────────────────────────────────
+export const applianceDisposalContent: ServiceContent = {
+  seoTitle: "Appliance Disposal Dubai | Same-Day Fridge & Washer Removal",
+  seoDescription:
+    "Same-day appliance disposal in Dubai for fridges, freezers, washing machines, ovens, dishwashers and air conditioners. Insured crews disconnect, lift and haul. WhatsApp us to book a pickup.",
+  intro:
+    "Appliance disposal in Dubai is the collection, removal and responsible disposal of old refrigerators, freezers, washing machines, ovens, dishwashers and air conditioners from homes, villas and offices. Our crews disconnect, lift and haul every unit for you — often the same day. Book a Pickup on WhatsApp or Call Now to reserve a slot.",
+  body: [
+    { kind: "h2", text: "Why Dubai Households and Businesses Trust Us" },
+    {
+      kind: "p",
+      spans: [
+        "Old appliances are heavy, plumbed-in and sometimes still hold gas or refrigerant, so removing them safely takes more than muscle. We are a local, fully insured junk removal team that disconnects and hauls white goods across Dubai every day. Our uniformed crews safely unplug power, detach water hoses and drain lines before lifting a fridge, washing machine or oven out of your kitchen, protecting floors and worktops as they go. Pricing is a flat rate agreed before we arrive, with no surprises on the day. Every appliance we collect is taken for responsible disposal or recycling in line with Dubai Municipality waste guidance, and working units are passed on for reuse where possible.",
+      ],
+    },
+    { kind: "h2", text: "Common Reasons for Appliance Disposal" },
+    {
+      kind: "ul",
+      items: [
+        "A new fridge, washing machine or oven is being delivered and the old one needs to go the same day.",
+        "An appliance has broken down or stopped working and isn't worth repairing.",
+        "Moving out or end-of-tenancy, leaving white goods behind in the kitchen or laundry.",
+        "Upgrading or refreshing a kitchen and clearing out the old appliances.",
+        "Replacing a faulty air conditioner or removing units from an unused room.",
+        "Office or pantry upgrades that leave old fridges, water coolers or microwaves behind.",
+        "Landlords swapping out tired appliances between tenants.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If your reason isn't on the list, it almost certainly still fits — send a photo and we'll arrange collection.",
+      ],
+    },
+    { kind: "h2", text: "How Appliance Disposal Works" },
+    {
+      kind: "ol",
+      items: [
+        "Send the details. Message a photo of the fridge, washer or appliance you want gone, with the size, floor and access.",
+        "Get a flat price. We confirm upfront pricing based on the appliance, quantity and access — no hidden charges.",
+        "We disconnect and lift. Our crew safely unplugs power, detaches water and drain hoses, and carries each unit out — defrosting isn't required.",
+        "We load and dispose. The appliance is loaded and taken for responsible disposal or recycling, with working units passed on for reuse.",
+      ],
+    },
+    { kind: "h2", text: "What You Get" },
+    {
+      kind: "ul",
+      items: [
+        "Same-day appliance pickup across Dubai whenever crews are available",
+        "Flat, upfront pricing with no hidden charges",
+        "Safe disconnection of power, water and drain lines by insured crews",
+        "Single-appliance collections or full-kitchen and office clearouts",
+        "Careful handling of heavy white goods through lifts and stairwells",
+        "Responsible disposal and recycling, with reuse of working units",
+      ],
+    },
+    { kind: "h2", text: "Appliances We Remove" },
+    {
+      kind: "groups",
+      items: [
+        { label: "Refrigeration", text: "refrigerators, fridge-freezers, chest freezers and ice makers" },
+        { label: "Laundry", text: "washing machines, tumble dryers and washer-dryer combos" },
+        { label: "Cooking", text: "ovens, cookers, range cookers, hobs and microwaves" },
+        { label: "Dishwashing", text: "freestanding and built-in dishwashers" },
+        { label: "Climate control", text: "window, split and portable air conditioners" },
+        { label: "Office and pantry", text: "office fridges, water coolers, vending units and pantry appliances" },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If your appliance isn't listed, ask us — if it's a household or office appliance, we almost certainly take it.",
+      ],
+    },
+    { kind: "h2", text: "Appliance Disposal Across Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "We collect appliances in every Dubai community, reaching both homes and businesses quickly.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Residential scenarios: removing an old American-style fridge from a high-floor apartment in Dubai Marina, disconnecting and hauling a washing machine and dryer from a villa in Arabian Ranches, clearing a faulty oven from a studio at end-of-tenancy in JVC, or taking out a split air conditioner from a townhouse in Jumeirah.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Commercial scenarios: clearing a pantry fridge and water cooler from an office in Business Bay, removing tired microwaves and a dishwasher from a café in Downtown Dubai, or collecting surplus appliances from a serviced apartment on Palm Jumeirah.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Wherever you are in Dubai, the disconnection, lifting, loading and disposal are all handled by our team.",
+      ],
+    },
+    { kind: "h2", text: "Related Services" },
+    {
+      kind: "p",
+      spans: [
+        "Appliance disposal often comes up during a bigger clearout. If old furniture also needs to go, see ",
+        { text: "Furniture Removal Dubai", href: "/services/furniture-removal-dubai" },
+        ". For a whole property emptied room by room, ",
+        { text: "House & Villa Clearance Dubai", href: "/services/house-clearance-dubai" },
+        " handles it in one visit. And when the appliance needs to be gone today, ",
+        { text: "Same-Day Junk Removal Dubai", href: "/services/same-day-junk-removal-dubai" },
+        " gets a crew to you fast.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book an Appliance Pickup",
+    paragraphs: [
+      [
+        "Ready to get that old fridge, washing machine or air conditioner out of the way? Our Dubai crew can collect it today and handle the disconnection, lifting, loading and responsible disposal — from a single appliance to a full kitchen or office. Send a photo and we'll confirm a flat price before we arrive.",
+      ],
+      [
+        "WhatsApp Us a photo for fast pricing, Call Now to speak with our team, or Book a Pickup at a time that suits you. Prefer to send the details in writing? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Appliance Disposal in Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Appliance Disposal in Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Appliance Disposal in Business Bay", slug: "business-bay" },
+    { anchor: "Appliance Disposal in JVC", slug: "jvc" },
+    { anchor: "Appliance Disposal in Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  faqs: [
+    {
+      q: "Do I need to disconnect my washing machine or dishwasher before pickup?",
+      a: "No. Our Dubai crew disconnects the water supply, drain hose and power for you before removing a washing machine or dishwasher. Just keep the taps accessible and let us know if the unit is built in, so we arrive ready to uninstall and lift it out safely.",
+    },
+    {
+      q: "Can you remove a fridge or freezer that hasn't been defrosted?",
+      a: "Yes. You don't need to defrost the fridge or freezer before we arrive — our crew manages any water and removes the unit as it is. We take refrigerators, fridge-freezers and chest freezers across Dubai and handle each one for responsible disposal or recycling.",
+    },
+    {
+      q: "Do you remove built-in or integrated ovens and dishwashers?",
+      a: "Yes. We uninstall built-in and integrated appliances, including ovens, hobs and dishwashers, detaching them from the kitchen cabinetry and disconnecting power or water first. Send a photo of the unit and its surround so we confirm access and a flat price before the crew arrives to arrange collection.",
+    },
+    {
+      q: "Can you take a wall-mounted or split air conditioner unit?",
+      a: "Yes. We remove window, portable and split air conditioners across Dubai, including the indoor and outdoor units. Our crew disconnects each unit safely before removal. Tell us the air conditioner type and location when you book a pickup so we send a crew equipped for the job.",
+    },
+    {
+      q: "What happens to my old appliances after collection?",
+      a: "After collection, appliances are taken for responsible disposal or recycling in line with Dubai Municipality waste guidance. Any unit still in working order is passed on for reuse where possible, so your old fridge, washer or microwave is cleared properly rather than left to dump.",
+    },
+  ],
+};
