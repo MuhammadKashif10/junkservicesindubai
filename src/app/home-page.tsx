@@ -9,9 +9,13 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
 import { FAQ } from "@/components/FAQ";
 import { ContactForm } from "@/components/ContactForm";
-import { SITE, SERVICES, AREAS, FAQS, waLink, telLink } from "@/lib/site";
+import { SITE, SERVICES, AREAS, FAQS, areaUrl, waLink, telLink } from "@/lib/site";
 import hero from "@/assets/hero.jpg";
 import dubai from "@/assets/dubai.jpg";
+
+// Animated Next.js Link — keeps the chip's framer-motion entrance while
+// rendering a real, crawlable <a href> for each area spoke.
+const MotionLink = motion.create(Link);
 
 const FEATURES = [
   { icon: FaClock, title: "Same Day Junk Removal", desc: "Book today, gone today with reliable same day junk removal dubai across all major areas." },
@@ -184,8 +188,9 @@ export function HomePage() {
           />
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             {AREAS.map((a, i) => (
-              <motion.span
+              <MotionLink
                 key={a.slug}
+                href={areaUrl(a.slug)}
                 initial={{ opacity: 0, scale: 0.92 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
@@ -193,7 +198,7 @@ export function HomePage() {
                 className="rounded-full border border-border bg-card px-4 py-2 text-sm font-medium text-foreground shadow-soft transition hover:border-primary hover:text-primary"
               >
                 {a.name}
-              </motion.span>
+              </MotionLink>
             ))}
           </div>
           <div className="mt-10 text-center">
