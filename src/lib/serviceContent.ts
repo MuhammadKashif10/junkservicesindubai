@@ -622,3 +622,154 @@ export const houseClearanceContent: ServiceContent = {
     },
   ],
 };
+
+// ─── Same-Day Junk Removal Dubai ─────────────────────────────────────────────
+export const sameDayContent: ServiceContent = {
+  seoTitle: "Same-Day Junk Removal Dubai | Fast Pickup Within Hours",
+  seoDescription:
+    "Urgent same-day junk removal in Dubai — a crew to you within hours for furniture, appliances, mixed loads and general junk. Flat pricing, no rush surcharge. WhatsApp us to book today.",
+  intro:
+    "Same-day junk removal in Dubai is an urgent collection service that gets a crew to you within hours — often the same day you call — to haul away almost any unwanted items. From a single bulky piece to a mixed load of household or office junk, we lift, load and clear it fast. Book a Pickup on WhatsApp or Call Now to reserve today's slot.",
+  body: [
+    { kind: "h2", text: "Why Dubai Households and Businesses Trust Us" },
+    {
+      kind: "p",
+      spans: [
+        "When something has to be gone today, speed only helps if the crew turns up and does the job properly. We are a local, fully insured junk removal team with crews positioned across Dubai, so a same-day request is rarely far from an available team. We confirm an upfront, flat price within minutes — even at short notice — and there is no rush surcharge for collecting today rather than next week. Our uniformed crews lift and load everything for you, sweep up afterwards, and take it all for responsible disposal, recycling or donation in line with Dubai Municipality waste guidance. Fast when you need it, reliable every time, and the same fair pricing whether it's urgent or planned.",
+      ],
+    },
+    { kind: "h2", text: "Common Reasons for Same-Day Junk Removal" },
+    {
+      kind: "ul",
+      items: [
+        "A last-minute move or handover where the junk has to be gone today.",
+        "A sale completion, viewing or inspection with no time to spare.",
+        "A bulky item blocking a hallway, lift or parking spot that needs clearing now.",
+        "An office or retail space that has to be cleared before opening or a deadline.",
+        "Another service that fell through, leaving you needing a fast replacement.",
+        "A weekend or short-notice clearout you simply want done today.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If your situation isn't listed, it almost certainly still fits — send a photo and we'll arrange collection today.",
+      ],
+    },
+    { kind: "h2", text: "How Same-Day Junk Removal Works" },
+    {
+      kind: "ol",
+      items: [
+        "Message us now. Send a photo of the items and your area, and tell us you need it today.",
+        "Get a fast flat price. We confirm availability and an upfront price within minutes — no waiting around.",
+        "We come to you. The nearest available crew heads over, often within a few hours.",
+        "We clear it on the spot. We lift, load and sweep up, then take everything for responsible disposal, recycling or donation.",
+      ],
+    },
+    { kind: "h2", text: "What You Get" },
+    {
+      kind: "ul",
+      items: [
+        "Collection often within hours, the same day you call",
+        "Flat, upfront pricing with no rush surcharge",
+        "Insured, uniformed crews positioned across Dubai for fast response",
+        "Single items or full mixed loads cleared in one visit",
+        "Evening and weekend slots subject to availability",
+        "Responsible disposal, recycling and donation of usable items",
+      ],
+    },
+    { kind: "h2", text: "What We Take Same-Day" },
+    {
+      kind: "groups",
+      items: [
+        { label: "Household junk", text: "bags, boxes, clutter, old toys and general household items" },
+        { label: "Furniture and appliances", text: "sofas, beds, tables, fridges and washing machines" },
+        { label: "Office and commercial", text: "desks, chairs, files and shop or café clear-outs" },
+        { label: "Garden and outdoor", text: "garden waste, BBQs and balcony or patio items" },
+        { label: "Bulky single items", text: "a single mattress, wardrobe or appliance blocking your space" },
+      ],
+    },
+    {
+      kind: "p",
+      spans: ["If it can be lifted and loaded, we can usually take it the same day — just ask."],
+    },
+    { kind: "h2", text: "Same-Day Junk Removal Across Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "Our crews are spread across Dubai, so a same-day request is rarely far from an available team.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Residential scenarios: clearing a pile of moving-day junk from an apartment in Dubai Marina, collecting a broken wardrobe blocking a hallway in JVC, removing a mixed load before a viewing at a villa in Arabian Ranches, or a quick balcony clear-out at a townhouse in Jumeirah.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Commercial scenarios: emptying a retail unit before opening in Downtown Dubai, clearing desks and boxes from an office relocating in Business Bay, or a fast café clear-out on Palm Jumeirah ahead of reopening.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Wherever you are in Dubai, we aim to get a crew to you the same day and clear the lot.",
+      ],
+    },
+    { kind: "h2", text: "Related Services" },
+    {
+      kind: "p",
+      spans: [
+        "Need a specific job rather than a quick clear-out? For individual pieces, see ",
+        { text: "Furniture Removal Dubai", href: "/services/furniture-removal-dubai" },
+        ". To take away old white goods, ask about ",
+        { text: "Appliance Disposal Dubai", href: "/services/appliance-disposal-dubai" },
+        ". And for a whole property emptied in one go, ",
+        { text: "House & Villa Clearance Dubai", href: "/services/house-clearance-dubai" },
+        " covers it room by room.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Same-Day Pickup",
+    paragraphs: [
+      [
+        "Need it gone today? Tell us what you've got and where you are, and our nearest Dubai crew will aim to collect it within hours — lifting, loading and clearing the lot at a flat, upfront price. The sooner you message, the more likely we can fit you in today.",
+      ],
+      [
+        "WhatsApp Us a photo for fast pricing, Call Now to grab today's slot, or Book a Pickup at a time that suits you. Need it scheduled instead? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Same-Day Junk Removal in Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Same-Day Junk Removal in Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Same-Day Junk Removal in Business Bay", slug: "business-bay" },
+    { anchor: "Same-Day Junk Removal in JVC", slug: "jvc" },
+    { anchor: "Same-Day Junk Removal in Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  faqs: [
+    {
+      q: "How quickly can you collect my junk on the same day?",
+      a: "In many cases within a few hours of your call, depending on crew availability and your area. We position teams across Dubai for fast response, so once you send a photo and your location we'll confirm the soonest slot we can reach you today and a flat price.",
+    },
+    {
+      q: "How late in the day can I book a same-day pickup?",
+      a: "You can request a same-day pickup right up until early evening, and crews run until late where availability allows. The earlier you message, the better the chance of a slot today — late-evening requests may roll to first thing the next morning if teams are fully booked.",
+    },
+    {
+      q: "Is same-day junk removal more expensive than a scheduled pickup?",
+      a: "No. We charge a flat, upfront price based on volume, items and access — not on how fast you need us. There's no rush surcharge for same-day collection in Dubai. You'll know the price before we set off, whether you book for today or later in the week.",
+    },
+    {
+      q: "Can you take a mix of different items in one same-day visit?",
+      a: "Yes. Same-day jobs are often mixed loads — furniture, appliances, bags, boxes and general junk together. Our crew sorts and loads it all in one visit and takes it for responsible disposal, recycling or donation. Just send a photo so we can send the right vehicle and crew.",
+    },
+    {
+      q: "Do you offer same-day junk removal for offices and businesses?",
+      a: "Yes. We handle same-day commercial collections across Dubai — offices, shops, cafés and serviced units — and work around your hours to keep disruption low. Tell us your deadline and access when you book and we'll get a crew there in time to clear the space today.",
+    },
+  ],
+};
