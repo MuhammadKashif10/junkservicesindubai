@@ -23,6 +23,19 @@ import {
   sportsCityContent,
   arabianRanches2Content,
   alBarariContent,
+  damacHills2Content,
+  jumeirah1Content,
+  jumeirah2Content,
+  d3Content,
+  jumeirahGolfEstatesContent,
+  productionCityContent,
+  greenCommunityContent,
+  theVillaContent,
+  bluewatersContent,
+  difcContent,
+  jbrContent,
+  meydanContent,
+  nadAlShebaContent,
 } from "./areaContent";
 import furniture from "@/assets/furniture.jpg";
 import appliance from "@/assets/appliance.jpg";
@@ -160,6 +173,20 @@ export const AREAS: Area[] = [
   { name: "Dubai Creek Harbour", slug: "dubai-creek-harbour", ...creekHarbourContent },
   { name: "Arabian Ranches 2", slug: "arabian-ranches-2", ...arabianRanches2Content },
   { name: "Al Barari", slug: "al-barari", ...alBarariContent },
+  // Phase 4 final expansion batch
+  { name: "Damac Hills 2", slug: "damac-hills-2", ...damacHills2Content },
+  { name: "Jumeirah 1", slug: "jumeirah-1", ...jumeirah1Content },
+  { name: "Jumeirah 2", slug: "jumeirah-2", ...jumeirah2Content },
+  { name: "Dubai Design District", slug: "dubai-design-district", ...d3Content },
+  { name: "Jumeirah Golf Estates", slug: "jumeirah-golf-estates", ...jumeirahGolfEstatesContent },
+  { name: "Dubai Production City", slug: "dubai-production-city", ...productionCityContent },
+  { name: "Green Community Village", slug: "green-community-village", ...greenCommunityContent },
+  { name: "The Villa", slug: "the-villa", ...theVillaContent },
+  { name: "Bluewaters Island", slug: "bluewaters-island", ...bluewatersContent },
+  { name: "DIFC", slug: "difc", ...difcContent },
+  { name: "Jumeirah Beach Residence", slug: "jbr", ...jbrContent },
+  { name: "Meydan", slug: "meydan", ...meydanContent },
+  { name: "Nad Al Sheba", slug: "nad-al-sheba", ...nadAlShebaContent },
 ];
 
 // Homepage / brand-level FAQ set. Service- and area-specific sets live on
