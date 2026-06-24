@@ -1,4 +1,5 @@
 import type { StaticImageData } from "next/image";
+import { furnitureRemovalContent, sofaRemovalContent } from "./serviceContent";
 import furniture from "@/assets/furniture.jpg";
 import appliance from "@/assets/appliance.jpg";
 import garbage from "@/assets/garbage.jpg";
@@ -28,6 +29,24 @@ export const telLink = `tel:${SITE.phone}`;
 // Shared FAQ shape used by the homepage, service spokes, and area spokes.
 export type FAQ = { q: string; a: string };
 
+// ─── Authored body content model ───────────────────────────────────────────
+// Inline span: plain text, or an in-content link (used for "Related Services"
+// prose that links to other service spokes). Renders verbatim.
+export type Inline = string | { text: string; href: string };
+
+// Ordered content blocks that make up the gold-standard authored body
+// (Trust → Common Reasons → Process → Benefits → Items → Across Dubai →
+// Related Services). The hero intro, FAQ, and CTA are stored separately.
+export type ContentBlock =
+  | { kind: "h2"; text: string }
+  | { kind: "p"; spans: Inline[] }
+  | { kind: "ul"; items: string[] }
+  | { kind: "ol"; items: string[] }
+  | { kind: "groups"; items: { label: string; text: string }[] };
+
+export type CTAContent = { heading: string; paragraphs: Inline[][] };
+export type LinkRef = { anchor: string; slug: string };
+
 export type Service = {
   slug: string;
   title: string;
@@ -39,6 +58,13 @@ export type Service = {
   seoTitle?: string;
   seoDescription?: string;
   intro?: string;
+  // Authored gold-standard body. When present the spoke renders the full
+  // multi-section layout; when absent it falls back to the lean auto layout.
+  body?: ContentBlock[];
+  // Approved internal-link set (curated anchors → area spokes).
+  relatedAreas?: LinkRef[];
+  // Approved CTA section copy (heading + paragraphs).
+  cta?: CTAContent;
   // Service-specific FAQ set (frozen template = 5). When present, the spoke
   // renders the FAQ section AND emits FAQPage schema from these exact items.
   faqs?: FAQ[];
@@ -47,7 +73,8 @@ export type Service = {
 export const SERVICES: Service[] = [
   { slug: "junk-removal-dubai", title: "Junk Removal Dubai", short: "Professional junk removal dubai for homes, villas, and businesses.", description: "Top-rated junk removal dubai services. We haul away any unwanted items, providing the most reliable junk pickup dubai residents trust.", image: hero },
   { slug: "garbage-removal-dubai", title: "Garbage Removal Dubai", short: "Reliable garbage removal dubai with quick local pickup.", description: "Looking for garbage removal dubai? We provide fast and efficient garbage removal service dubai for residential and commercial properties.", image: garbage },
-  { slug: "furniture-removal-dubai", title: "Furniture Removal Dubai", short: "Fast furniture removal dubai for sofas, beds, and bulky items.", description: "Professional furniture removal dubai. We handle old sofas, beds, and heavy items with our expert furniture removal dubai team.", image: furniture },
+  { slug: "furniture-removal-dubai", title: "Furniture Removal Dubai", short: "Fast furniture removal dubai for sofas, beds, and bulky items.", description: "Professional furniture removal dubai. We handle old sofas, beds, and heavy items with our expert furniture removal dubai team.", image: furniture, ...furnitureRemovalContent },
+  { slug: "sofa-removal-dubai", title: "Sofa Removal Dubai", short: "Same-day sofa removal dubai for couches, sectionals, recliners and sofa beds.", description: "Sofa removal dubai for couches, sectionals, recliners and sofa beds — insured crews dismantle, lift and haul from any apartment, villa or office.", image: furniture, ...sofaRemovalContent },
   { slug: "appliance-disposal-dubai", title: "Appliance Disposal Dubai", short: "Fridge, washer, and appliance removal dubai made simple.", description: "Eco-friendly appliance removal dubai. We pick up and recycle old appliances, offering practical appliance disposal dubai for homes and villas.", image: appliance },
   { slug: "waste-removal-dubai", title: "Waste Removal Dubai", short: "Complete waste removal dubai and waste collection dubai solutions.", description: "Reliable waste removal dubai and waste collection dubai services. We manage all types of rubbish removal dubai and trash removal dubai.", image: garbage },
   { slug: "garden-waste-removal-dubai", title: "Garden Waste Removal Dubai", short: "Green garden waste removal dubai.", description: "Fast garden waste removal dubai. We clear branches, leaves, and debris, providing expert garden waste removal dubai services.", image: garden },
