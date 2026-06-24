@@ -89,6 +89,15 @@ export type Area = {
   seoTitle?: string;
   seoDescription?: string;
   intro?: string;
+  // Authored gold-standard body. When present the area spoke renders the full
+  // multi-section layout; when absent it falls back to the lean auto layout.
+  // Same mechanism (ContentBlock/CTAContent/LinkRef) as Service.
+  body?: ContentBlock[];
+  // Approved CTA section copy (heading + paragraphs).
+  cta?: CTAContent;
+  // Curated "nearby areas" internal-link set (anchor → area spoke). Falls back
+  // to auto `otherAreas()` when absent.
+  relatedAreas?: LinkRef[];
   // Area-specific FAQ set — same mechanism as Service.faqs.
   faqs?: FAQ[];
 };
