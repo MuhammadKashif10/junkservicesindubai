@@ -1,4 +1,4 @@
-import { SITE, type Service, type Area } from "./site";
+import { SITE, type Service, type Area, type FAQ } from "./site";
 
 // Stable @id so spoke schema can reference the single LocalBusiness entity
 // declared in app/layout.tsx instead of redeclaring the business each time.
@@ -15,6 +15,24 @@ export function breadcrumbJsonLd(crumbs: Crumb[]) {
       position: i + 1,
       name: c.name,
       item: c.path === "/" ? SITE.url : `${SITE.url}${c.path}`,
+    })),
+  };
+}
+
+/**
+ * FAQPage schema from any FAQ set (homepage, service spoke, or area spoke).
+ * Returns null for an empty/absent set so callers can skip rendering entirely
+ * and never emit an empty FAQPage.
+ */
+export function faqPageJsonLd(faqs: FAQ[] | undefined) {
+  if (!faqs || faqs.length === 0) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
     })),
   };
 }

@@ -7,8 +7,9 @@ import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { FAQ } from "@/components/FAQ";
 import { pageMeta } from "@/lib/seo";
-import { areaServiceJsonLd } from "@/lib/schema";
+import { areaServiceJsonLd, faqPageJsonLd } from "@/lib/schema";
 import {
   SITE,
   SERVICES,
@@ -129,6 +130,20 @@ export default async function AreaDetailPage({
           </div>
         </Container>
       </section>
+
+      {/* FAQ — renders only when the area has its own FAQ set (content pass) */}
+      {area.faqs && area.faqs.length > 0 && (
+        <section className="py-14 md:py-20">
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(area.faqs)) }}
+          />
+          <Container>
+            <SectionHeading eyebrow="FAQ" title="Frequently Asked Questions" />
+            <FAQ items={area.faqs} />
+          </Container>
+        </section>
+      )}
 
       {/* CTA */}
       <section className="pb-16 md:pb-24">

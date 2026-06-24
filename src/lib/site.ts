@@ -25,6 +25,9 @@ export const waLink = (msg = "Hi, I'd like to avail your Junk services.") =>
   `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(msg)}`;
 export const telLink = `tel:${SITE.phone}`;
 
+// Shared FAQ shape used by the homepage, service spokes, and area spokes.
+export type FAQ = { q: string; a: string };
+
 export type Service = {
   slug: string;
   title: string;
@@ -36,6 +39,9 @@ export type Service = {
   seoTitle?: string;
   seoDescription?: string;
   intro?: string;
+  // Service-specific FAQ set (frozen template = 5). When present, the spoke
+  // renders the FAQ section AND emits FAQPage schema from these exact items.
+  faqs?: FAQ[];
 };
 
 export const SERVICES: Service[] = [
@@ -56,6 +62,8 @@ export type Area = {
   seoTitle?: string;
   seoDescription?: string;
   intro?: string;
+  // Area-specific FAQ set — same mechanism as Service.faqs.
+  faqs?: FAQ[];
 };
 
 // Decision #1: AREAS converted from string[] to { name, slug }[] so that
@@ -80,7 +88,9 @@ export const AREAS: Area[] = [
   { name: "Discovery Gardens", slug: "discovery-gardens" },
 ];
 
-export const FAQS = [
+// Homepage / brand-level FAQ set. Service- and area-specific sets live on
+// their own records via the optional `faqs` field above.
+export const FAQS: FAQ[] = [
   { q: "How much does junk removal dubai cost?", a: "Pricing for junk removal dubai depends on volume, access, and item type. For cheap junk removal dubai with clear rates, send us a photo on WhatsApp for a quick quote." },
   { q: "Do you offer same day junk removal dubai?", a: "Yes. We provide same day junk removal dubai whenever crews are available, with fast junk pickup dubai for homes, villas, and apartments." },
   { q: "What types of junk collection dubai do you provide?", a: "We handle junk collection dubai for furniture removal dubai, appliance removal dubai, garden waste removal dubai, waste removal dubai, and house clearance dubai across Dubai." },

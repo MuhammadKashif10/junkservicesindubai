@@ -9,7 +9,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
 import { FAQ } from "@/components/FAQ";
 import { ContactForm } from "@/components/ContactForm";
-import { SITE, SERVICES, AREAS, waLink, telLink } from "@/lib/site";
+import { SITE, SERVICES, AREAS, FAQS, waLink, telLink } from "@/lib/site";
 import hero from "@/assets/hero.jpg";
 import dubai from "@/assets/dubai.jpg";
 
@@ -249,7 +249,7 @@ export function HomePage() {
             title="Junk removal dubai frequently asked questions"
             subtitle="Quick answers about pricing, scheduling, cheap junk removal dubai options, and what we handle for waste collection dubai."
           />
-          <FAQ />
+          <FAQ items={FAQS} />
         </Container>
       </section>
 

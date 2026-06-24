@@ -18,24 +18,12 @@ export const metadata: Metadata = pageMeta({
     "All our Dubai junk removal services in one place. Same-day pickup available.",
 });
 
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: FAQS.map((f) => ({
-    "@type": "Question",
-    name: f.q,
-    acceptedAnswer: { "@type": "Answer", text: f.a },
-  })),
-};
-
+// NOTE: The FAQPage schema lives on the homepage (the canonical home for this
+// brand-level FAQ set). The hub still displays the accordion for UX but does
+// NOT re-emit FAQPage, avoiding duplicate structured data across two URLs.
 export default function ServicesPage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-      />
-
       <section className="relative overflow-hidden bg-surface py-16 md:py-24">
         <Container className="grid items-center gap-12 md:grid-cols-2">
           <div>
@@ -64,7 +52,7 @@ export default function ServicesPage() {
       <section className="bg-surface py-16 md:py-24">
         <Container>
           <SectionHeading eyebrow="FAQ" title="Service questions, answered" />
-          <FAQ />
+          <FAQ items={FAQS} />
         </Container>
       </section>
 
