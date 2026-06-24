@@ -773,3 +773,160 @@ export const sameDayContent: ServiceContent = {
     },
   ],
 };
+
+// ─── Junk Removal Dubai (CORE PARENT / PILLAR PAGE) ──────────────────────────
+export const junkRemovalContent: ServiceContent = {
+  seoTitle: "Junk Removal Dubai | Household, Office & Bulky Item Pickup",
+  seoDescription:
+    "Full-spectrum junk removal in Dubai for household clutter, office junk, bulky items and mixed loads. Insured crews sort, lift and haul at a flat price. WhatsApp us to book a pickup.",
+  intro:
+    "Junk removal in Dubai is a full-spectrum collection service for almost any unwanted, non-hazardous items — from everyday household clutter and bulky single pieces to complete office and commercial clear-outs. Whatever the mix, our crews sort, lift, load and haul it away for you, then dispose of it responsibly. It's the simplest way to reclaim space at home or work. Book a Pickup on WhatsApp or Call Now to get started.",
+  body: [
+    { kind: "h2", text: "Why Dubai Households and Businesses Trust Us" },
+    {
+      kind: "p",
+      spans: [
+        "As Dubai's general junk removal service, we're the single team to call when you're not sure who else handles it. We are a local, fully insured company clearing household, office and commercial junk across the city every day. Whether it's one bulky item or a truckload of mixed clutter, our uniformed crews do all the sorting, lifting and loading, protect your floors and lifts, and leave the space clean. Pricing is a flat rate agreed before we arrive — based on the volume we take, the type of items and how easy they are to reach — so there are no surprises. Everything is taken for responsible disposal, recycling or donation, and we cover every community from the towers of Dubai Marina to the villas of Arabian Ranches.",
+      ],
+    },
+    { kind: "h2", text: "Common Reasons for Junk Removal" },
+    {
+      kind: "ul",
+      items: [
+        "Decluttering a home, garage or store room that's filled up over time.",
+        "Clearing general junk after a move, an upgrade or a spring clean.",
+        "Removing bulky single items that are too big for normal waste collection.",
+        "Offices, shops and cafés clearing surplus stock, fittings or old equipment.",
+        "Property owners and managers tidying a unit between tenants.",
+        "A build-up of mixed items that no single specialist service quite covers.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If your reason isn't on the list, it almost certainly still fits — send a photo and we'll arrange collection.",
+      ],
+    },
+    { kind: "h2", text: "How Junk Removal Works" },
+    {
+      kind: "ol",
+      items: [
+        "Tell us what you've got. Send photos of the items and your area, and roughly how much there is.",
+        "Get a flat price. We confirm an upfront price based on volume, item type and access — agreed before we start.",
+        "We do the heavy work. Our crew sorts, lifts and loads everything, from a single item to a full load.",
+        "We clear and tidy. We sweep the area and take it all away for responsible disposal, recycling or donation.",
+      ],
+    },
+    { kind: "h2", text: "What You Get" },
+    {
+      kind: "ul",
+      items: [
+        "One team for almost any non-hazardous junk, at home or at work",
+        "Flat, upfront pricing based on volume, items and access",
+        "Insured, uniformed crews who handle all the lifting and loading",
+        "Single items, mixed loads or full clear-outs in one visit",
+        "Coverage across every Dubai community, with same-day where available",
+        "Responsible disposal, recycling and donation of usable items",
+      ],
+    },
+    { kind: "h2", text: "Junk We Remove" },
+    {
+      kind: "groups",
+      items: [
+        { label: "Household junk", text: "general clutter, old furniture, mattresses, toys, bags and boxes" },
+        { label: "Office and commercial", text: "desks, chairs, shelving, surplus stock and shop fittings" },
+        { label: "Bulky items", text: "single large pieces too big for normal waste collection" },
+        { label: "Garden and outdoor", text: "garden waste, BBQs, planters and patio clutter" },
+        { label: "Mixed loads", text: "the leftover mix of items that no single service quite covers" },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "We focus on everyday, non-hazardous junk — if it's clutter taking up space, we can almost certainly take it.",
+      ],
+    },
+    { kind: "h2", text: "Junk Removal Across Dubai" },
+    {
+      kind: "p",
+      spans: ["We remove junk right across Dubai, for homes, businesses and everything in between."],
+    },
+    {
+      kind: "p",
+      spans: [
+        "At home, that might be a single apartment declutter in Dubai Marina, a garage full of mixed clutter at a villa in Arabian Ranches, or a quick clear-out before a viewing in Jumeirah Village Circle.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For businesses, we clear surplus desks and stock from offices in Business Bay, tired fittings from a retail unit in Downtown Dubai, or back-of-house clutter from a serviced building on Palm Jumeirah.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "We also take on larger non-hazardous loads — such as surplus pallets, packaging and old fixtures from warehouses and storage units — provided the items are safe to lift and load.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Wherever you are in Dubai, the sorting, lifting, loading and disposal are all handled by our team.",
+      ],
+    },
+    { kind: "h2", text: "Related Services" },
+    {
+      kind: "p",
+      spans: [
+        "Sometimes the job is more specific than a general clear-out. When it's mainly old furniture, our ",
+        { text: "Furniture Removal Dubai", href: "/services/furniture-removal-dubai" },
+        " service is the right fit; for old white goods, see ",
+        { text: "Appliance Disposal Dubai", href: "/services/appliance-disposal-dubai" },
+        "; and when an entire property needs emptying, ",
+        { text: "House & Villa Clearance Dubai", href: "/services/house-clearance-dubai" },
+        " handles it room by room.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Junk Pickup",
+    paragraphs: [
+      [
+        "Got junk taking up space at home or work? Tell us what you've got and where you are, and our Dubai crew will clear it — sorting, lifting, loading and hauling it all away at a flat, upfront price. From a single item to a full load, it's the easy way to get your space back.",
+      ],
+      [
+        "WhatsApp Us a photo for fast pricing, Call Now to speak with our team, or Book a Pickup at a time that suits you. Prefer to put it in writing? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Junk Removal in Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Junk Removal in Business Bay", slug: "business-bay" },
+    { anchor: "Junk Removal in Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Junk Removal in JVC", slug: "jvc" },
+    { anchor: "Junk Removal on Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  faqs: [
+    {
+      q: "What counts as junk that you'll remove?",
+      a: "Almost any non-hazardous, unwanted item taking up space — old furniture, appliances, mattresses, boxes, general clutter, office and shop items, and bulky single pieces. If you can point at it and want it gone, we can usually take it. The main exceptions are hazardous materials, which we don't handle.",
+    },
+    {
+      q: "Do I need to sort or bag the junk before you arrive?",
+      a: "No. You can leave everything as it is — our crew sorts, gathers and loads it for you, room by room if needed. Bagging or stacking items beforehand can speed things up, but it's never required. Just show us what's going and we handle the rest.",
+    },
+    {
+      q: "Can you take a mix of different junk in one visit?",
+      a: "Yes, and most jobs are mixed. A single load might combine furniture, appliances, garden waste, boxes and general clutter, and we clear it together in one visit. Send a photo of roughly what you've got so we send a vehicle and crew sized for the job.",
+    },
+    {
+      q: "How is junk removal priced in Dubai?",
+      a: "We price on a flat, upfront basis once we understand three things: the volume we'll take, the type of items, and how easy they are to reach. You're told the price before we start — there's no charge by the hour and nothing added once the work is done.",
+    },
+    {
+      q: "Can junk removal be done on the same day?",
+      a: "Often, yes — where a crew is free near you we can collect the same day you call. Same-day isn't guaranteed at busy times, so the earlier you message the better. If today is full, we'll book the soonest slot that works for you.",
+    },
+  ],
+};
