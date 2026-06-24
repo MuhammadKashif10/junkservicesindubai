@@ -1,6 +1,19 @@
 import type { StaticImageData } from "next/image";
 import { junkRemovalContent, furnitureRemovalContent, sofaRemovalContent, applianceDisposalContent, houseClearanceContent, sameDayContent, garbageRemovalContent, wasteRemovalContent, gardenWasteContent } from "./serviceContent";
-import { dubaiMarinaContent, downtownDubaiContent } from "./areaContent";
+import {
+  dubaiMarinaContent,
+  downtownDubaiContent,
+  businessBayContent,
+  jvcContent,
+  palmJumeirahContent,
+  dubaiHillsContent,
+  arabianRanchesContent,
+  jumeirahContent,
+  alFurjanContent,
+  theSpringsContent,
+  emiratesHillsContent,
+  dipContent,
+} from "./areaContent";
 import furniture from "@/assets/furniture.jpg";
 import appliance from "@/assets/appliance.jpg";
 import garbage from "@/assets/garbage.jpg";
@@ -108,14 +121,14 @@ export type Area = {
 // hyphenated derivations of the display name.
 export const AREAS: Area[] = [
   { name: "Dubai Marina", slug: "dubai-marina", ...dubaiMarinaContent },
-  { name: "Palm Jumeirah", slug: "palm-jumeirah" },
+  { name: "Palm Jumeirah", slug: "palm-jumeirah", ...palmJumeirahContent },
   { name: "Downtown Dubai", slug: "downtown-dubai", ...downtownDubaiContent },
-  { name: "JVC", slug: "jvc" },
-  { name: "Business Bay", slug: "business-bay" },
+  { name: "JVC", slug: "jvc", ...jvcContent },
+  { name: "Business Bay", slug: "business-bay", ...businessBayContent },
   { name: "Al Barsha", slug: "al-barsha" },
   { name: "Deira", slug: "deira" },
-  { name: "Jumeirah", slug: "jumeirah" },
-  { name: "Arabian Ranches", slug: "arabian-ranches" },
+  { name: "Jumeirah", slug: "jumeirah", ...jumeirahContent },
+  { name: "Arabian Ranches", slug: "arabian-ranches", ...arabianRanchesContent },
   { name: "Silicon Oasis", slug: "silicon-oasis" },
   { name: "Al Quoz", slug: "al-quoz" },
   { name: "Mirdif", slug: "mirdif" },
@@ -123,6 +136,12 @@ export const AREAS: Area[] = [
   { name: "Motor City", slug: "motor-city" },
   { name: "Sports City", slug: "sports-city" },
   { name: "Discovery Gardens", slug: "discovery-gardens" },
+  // Phase 4 expansion areas (added with authored content)
+  { name: "Dubai Hills Estate", slug: "dubai-hills-estate", ...dubaiHillsContent },
+  { name: "Al Furjan", slug: "al-furjan", ...alFurjanContent },
+  { name: "The Springs", slug: "the-springs", ...theSpringsContent },
+  { name: "Emirates Hills", slug: "emirates-hills", ...emiratesHillsContent },
+  { name: "Dubai Investment Park", slug: "dubai-investment-park", ...dipContent },
 ];
 
 // Homepage / brand-level FAQ set. Service- and area-specific sets live on
