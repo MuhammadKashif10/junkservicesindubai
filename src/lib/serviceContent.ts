@@ -469,3 +469,156 @@ export const applianceDisposalContent: ServiceContent = {
     },
   ],
 };
+
+// ─── House & Villa Clearance Dubai ───────────────────────────────────────────
+export const houseClearanceContent: ServiceContent = {
+  seoTitle: "House & Villa Clearance Dubai | Full Property Clearouts",
+  seoDescription:
+    "Same-day and scheduled house and villa clearance in Dubai. Full end-of-tenancy, estate and landlord clearouts — sorted, donated and left handover-ready. WhatsApp us to book a clearance.",
+  intro:
+    "House and villa clearance in Dubai is the complete clearing of a property — every room, from a single apartment to a full villa — including furniture, appliances and belongings. We sort, lift and haul it all, then leave the space swept and handover-ready, often the same day. Book a Pickup on WhatsApp or Call Now to reserve a slot.",
+  body: [
+    { kind: "h2", text: "Why Dubai Households and Businesses Trust Us" },
+    {
+      kind: "p",
+      spans: [
+        "Clearing a whole property is a different job from a single pickup, and it's one we run every day across Dubai. We are a local, fully insured junk removal team that brings multiple crews and larger vehicles to full-villa and multi-room clearouts, so even a large property is handled in one visit. Our uniformed crews work room by room, sorting belongings for reuse, donation, recycling or disposal as they go, and treat estate and end-of-tenancy clearances with discretion and care. Pricing is a flat rate agreed for the whole job before we arrive, with no surprises on the day. When we finish, the apartment or villa is left swept and handover-ready, in line with Dubai Municipality waste guidance — not buried in bags of junk.",
+      ],
+    },
+    { kind: "h2", text: "Common Reasons for House & Villa Clearance" },
+    {
+      kind: "ul",
+      items: [
+        "End-of-tenancy move-out where the whole apartment or villa must be returned empty and broom-clean.",
+        "Landlords and property managers turning a property around between tenants.",
+        "Estate clearance after a relocation, downsizing or bereavement.",
+        "Selling or handing over a villa that needs to be fully emptied first.",
+        "Major decluttering of a multi-room home or an entire villa.",
+        "Clearing a part-furnished property of leftover furniture, appliances and belongings.",
+        "Offices or serviced apartments being stripped before a new occupant moves in.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If your situation isn't listed, it almost certainly still fits — share a few photos and we'll arrange collection.",
+      ],
+    },
+    { kind: "h2", text: "How House & Villa Clearance Works" },
+    {
+      kind: "ol",
+      items: [
+        "Walk us through it. Share photos or a quick video of each room, with the property type, location and access.",
+        "Get a flat clearance price. We quote upfront for the whole job based on volume, rooms and access — no hidden charges.",
+        "We clear room by room. Our crew works through the property, sorting as we go and carrying everything out for you.",
+        "We leave it ready. The property is left swept and handover-ready, with items taken for reuse, donation, recycling or disposal.",
+      ],
+    },
+    { kind: "h2", text: "What You Get" },
+    {
+      kind: "ul",
+      items: [
+        "Same-day or scheduled clearance across Dubai for apartments, villas and offices",
+        "Flat, upfront pricing for the whole property — no hidden charges",
+        "Multiple insured crews for full-villa and multi-room clearouts",
+        "Sorting for reuse, donation and recycling, not just disposal",
+        "Discreet, respectful handling for estate and end-of-tenancy clearances",
+        "A swept, handover-ready space when we leave",
+      ],
+    },
+    { kind: "h2", text: "What We Clear" },
+    {
+      kind: "groups",
+      items: [
+        { label: "Living spaces", text: "sofas, tables, cabinets, carpets, curtains and general household clutter" },
+        { label: "Bedrooms", text: "beds, mattresses, wardrobes and personal belongings" },
+        { label: "Kitchen", text: "white goods, cookers, crockery and cupboard contents" },
+        { label: "Storage and utility", text: "maid's rooms, store rooms, garages and laundry areas" },
+        { label: "Outdoor", text: "balcony, garden and terrace furniture and garden waste" },
+        { label: "Office and commercial", text: "desks, chairs, files and fit-out leftovers" },
+      ],
+    },
+    {
+      kind: "p",
+      spans: ["From a single room to an entire villa, if it needs to be cleared, we handle it."],
+    },
+    { kind: "h2", text: "House & Villa Clearance Across Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "We clear properties in every Dubai community, for homeowners, tenants, landlords and property managers alike.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Residential scenarios: a full end-of-tenancy clearance of an apartment in Dubai Marina, emptying a five-bedroom villa in Arabian Ranches ahead of a sale, clearing a studio at short notice in JVC, or a discreet estate clearance for a family relocating from a townhouse in Jumeirah.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Property-management scenarios: turning around a rental between tenants in Business Bay, stripping a part-furnished apartment for a landlord in Downtown Dubai, or clearing several serviced units in one visit on Palm Jumeirah.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Wherever the property is in Dubai, the sorting, lifting, loading and disposal are all handled by our team.",
+      ],
+    },
+    { kind: "h2", text: "Related Services" },
+    {
+      kind: "p",
+      spans: [
+        "A full clearance often brings together every other service we offer. For specific pieces, see ",
+        { text: "Furniture Removal Dubai", href: "/services/furniture-removal-dubai" },
+        ". To clear out old white goods, ask about ",
+        { text: "Appliance Disposal Dubai", href: "/services/appliance-disposal-dubai" },
+        ". And when the whole job has to happen today, ",
+        { text: "Same-Day Junk Removal Dubai", href: "/services/same-day-junk-removal-dubai" },
+        " gets a crew to you fast.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Property Clearance",
+    paragraphs: [
+      [
+        "Need a property cleared, fast and without the stress? Our Dubai crews can empty a single room or an entire villa, sort everything for reuse, donation or disposal, and leave the space swept and handover-ready. Share a few photos and we'll confirm a flat price for the whole job.",
+      ],
+      [
+        "WhatsApp Us photos for fast pricing, Call Now to speak with our team, or Schedule a Pickup at a time that suits you. Managing several properties? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "House & Villa Clearance in Dubai Marina", slug: "dubai-marina" },
+    { anchor: "House & Villa Clearance in Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "House & Villa Clearance in Business Bay", slug: "business-bay" },
+    { anchor: "House & Villa Clearance in JVC", slug: "jvc" },
+    { anchor: "House & Villa Clearance in Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  faqs: [
+    {
+      q: "Can you clear an entire villa in a single day?",
+      a: "Yes. For full villa clearance in Dubai we send multiple crews and larger vehicles, so even a five- or six-bedroom property is usually cleared in one day. Share photos or a video of each room and we'll confirm the crew size, timing and a flat price before we start.",
+    },
+    {
+      q: "Do you handle end-of-tenancy clearances before a handover deadline?",
+      a: "Yes. We schedule end-of-tenancy and move-out clearances around your handover date, clearing the apartment or villa completely and leaving it swept and ready for inspection. Tell us your checkout deadline when you book and we'll time the clearance so the property is empty in good time.",
+    },
+    {
+      q: "What happens to everything you clear from the property?",
+      a: "During a house clearance we sort as we go — usable furniture and belongings are set aside for donation or reuse, recyclables are separated, and the rest is taken for responsible disposal under Dubai Municipality waste guidance. You're left with an empty, swept property rather than bags of junk.",
+    },
+    {
+      q: "Can property managers and landlords book recurring clearances between tenants?",
+      a: "Yes. We work with landlords, agents and property managers across Dubai on regular turnaround clearances. We can coordinate key collection and building access, clear part-furnished or fully furnished units, and leave each property ready for the next tenant. Ask us about arranging repeat collections.",
+    },
+    {
+      q: "Do you clear storage rooms, maid's rooms and balconies too, or just the main rooms?",
+      a: "Every space. A full property clearance covers the bedrooms and living areas plus the kitchen, maid's room, store rooms, garage, balcony and garden. Nothing is left behind — if it's inside or attached to the property and needs to go, our crew clears it and leaves the space empty.",
+    },
+  ],
+};

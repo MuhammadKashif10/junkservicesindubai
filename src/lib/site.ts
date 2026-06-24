@@ -1,5 +1,5 @@
 import type { StaticImageData } from "next/image";
-import { furnitureRemovalContent, sofaRemovalContent, applianceDisposalContent } from "./serviceContent";
+import { furnitureRemovalContent, sofaRemovalContent, applianceDisposalContent, houseClearanceContent } from "./serviceContent";
 import furniture from "@/assets/furniture.jpg";
 import appliance from "@/assets/appliance.jpg";
 import garbage from "@/assets/garbage.jpg";
@@ -78,7 +78,7 @@ export const SERVICES: Service[] = [
   { slug: "appliance-disposal-dubai", title: "Appliance Disposal Dubai", short: "Fridge, washer, and appliance removal dubai made simple.", description: "Eco-friendly appliance removal dubai. We pick up and recycle old appliances, offering practical appliance disposal dubai for homes and villas.", image: appliance, ...applianceDisposalContent },
   { slug: "waste-removal-dubai", title: "Waste Removal Dubai", short: "Complete waste removal dubai and waste collection dubai solutions.", description: "Reliable waste removal dubai and waste collection dubai services. We manage all types of rubbish removal dubai and trash removal dubai.", image: garbage },
   { slug: "garden-waste-removal-dubai", title: "Garden Waste Removal Dubai", short: "Green garden waste removal dubai.", description: "Fast garden waste removal dubai. We clear branches, leaves, and debris, providing expert garden waste removal dubai services.", image: garden },
-  { slug: "house-clearance-dubai", title: "House & Villa Clearance", short: "Full house clearance dubai and villa clearouts.", description: "Specialized villa clearance dubai and house clearance dubai. Our team handles large-scale junk collection dubai with ease.", image: clearance },
+  { slug: "house-clearance-dubai", title: "House & Villa Clearance Dubai", short: "Full house clearance dubai and villa clearouts.", description: "Specialized villa clearance dubai and house clearance dubai. Our team handles large-scale junk collection dubai with ease.", image: clearance, ...houseClearanceContent },
   { slug: "same-day-junk-removal-dubai", title: "Same Day Junk Removal", short: "Express same day junk removal dubai for urgent pickups.", description: "Need same day junk removal dubai? Our crews are ready for urgent junk pickup dubai and immediate rubbish removal dubai.", image: hero },
 ];
 
