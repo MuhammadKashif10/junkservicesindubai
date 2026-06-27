@@ -32,7 +32,7 @@ export async function POST(req: Request) {
   if (!user || !pass || !admin) {
     console.error("Email env vars not configured: EMAIL_USER / EMAIL_PASS / ADMIN_EMAIL");
     return NextResponse.json(
-      { error: "Email service not configured yet. Please WhatsApp us at +971 56 805 0326." },
+      { error: "Email service not configured yet. Please WhatsApp us at +971 56 725 6386." },
       { status: 503 },
     );
   }

@@ -50,9 +50,9 @@ export const SITE = {
   name: "Junk Services Dubai",
   domain: "junkservicesindubai.com",
   url: "https://junkservicesindubai.com",
-  phone: "+971568050326",
-  phoneDisplay: "+971 56 805 0326",
-  whatsapp: "971568050326",
+  phone: "+971567256386",
+  phoneDisplay: "+971 56 725 6386",
+  whatsapp: "971567256386",
   email: "info@junkservicesindubai.com",
   address: "Dubai, United Arab Emirates",
   tagline:
