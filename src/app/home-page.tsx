@@ -1,7 +1,5 @@
-"use client";
-
 import Link from "next/link";
-import { motion } from "framer-motion";
+import Image from "next/image";
 import { FaWhatsapp, FaStar, FaTruck, FaLeaf, FaClock, FaShieldAlt, FaThumbsUp, FaTags } from "react-icons/fa";
 import { HiArrowRight } from "react-icons/hi";
 import { Container } from "@/components/Container";
@@ -12,10 +10,6 @@ import { ContactForm } from "@/components/ContactForm";
 import { SITE, SERVICES, AREAS, FAQS, areaUrl, waLink, telLink } from "@/lib/site";
 import hero from "@/assets/hero.jpg";
 import dubai from "@/assets/dubai.jpg";
-
-// Animated Next.js Link — keeps the chip's framer-motion entrance while
-// rendering a real, crawlable <a href> for each area spoke.
-const MotionLink = motion.create(Link);
 
 const FEATURES = [
   { icon: FaClock, title: "Same Day Junk Removal", desc: "Book today, gone today with reliable same day junk removal dubai across all major areas." },
@@ -39,11 +33,7 @@ export function HomePage() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 -z-10 gradient-hero opacity-[0.03]" />
         <Container className="grid items-center gap-12 py-14 md:grid-cols-2 md:py-24">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-          >
+          <div className="animate-in fade-in slide-in-from-bottom-5 duration-700">
             <span className="inline-flex items-center gap-2 rounded-full bg-accent-soft px-3 py-1 text-xs font-semibold text-accent">
               <span className="h-2 w-2 rounded-full bg-accent" /> Same-day help for junk removal near me in Dubai
             </span>
@@ -65,26 +55,21 @@ export function HomePage() {
               </div>
               <span>Trusted for rubbish removal dubai and waste collection dubai by 200+ happy customers</span>
             </div>
-          </motion.div>
-          <motion.div
-            initial={{ opacity: 0, scale: 0.96 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="relative"
-          >
+          </div>
+          <div className="relative animate-in fade-in zoom-in-95 duration-700">
             <div className="absolute -inset-4 -z-10 rounded-[2rem] gradient-hero opacity-20 blur-2xl" />
-            <img
-              src={hero.src}
+            <Image
+              src={hero}
               alt="Professional junk removal dubai team loading furniture into a truck"
-              width={1600}
-              height={1024}
+              priority
+              sizes="(max-width: 768px) 100vw, 50vw"
               className="aspect-[4/3] w-full rounded-3xl object-cover shadow-pop"
             />
             <div className="absolute -bottom-5 -left-5 hidden rounded-2xl border border-border bg-card p-4 shadow-card md:block">
               <p className="text-2xl font-bold text-primary">1,200+</p>
               <p className="text-xs text-muted-foreground">Junk collection jobs completed</p>
             </div>
-          </motion.div>
+          </div>
         </Container>
       </section>
 
@@ -117,20 +102,17 @@ export function HomePage() {
           />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {FEATURES.map((f, i) => (
-              <motion.div
+              <div
                 key={f.title}
-                initial={{ opacity: 0, y: 16 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-60px" }}
-                transition={{ duration: 0.4, delay: i * 0.05 }}
-                className="rounded-2xl border border-border bg-card p-6 shadow-soft transition hover:-translate-y-1 hover:shadow-card"
+                style={{ animationDelay: `${i * 50}ms` }}
+                className="rounded-2xl border border-border bg-card p-6 shadow-soft transition animate-in fade-in slide-in-from-bottom-4 duration-500 hover:-translate-y-1 hover:shadow-card"
               >
                 <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-soft text-primary">
                   <f.icon className="h-6 w-6" />
                 </div>
                 <h3 className="mt-4 text-lg font-semibold">{f.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.desc}</p>
-              </motion.div>
+              </div>
             ))}
           </div>
         </Container>
@@ -139,23 +121,15 @@ export function HomePage() {
       {/* LOCAL TRUST SECTION */}
       <section className="py-16 md:py-24">
         <Container className="grid gap-12 md:grid-cols-2 items-center">
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            className="relative"
-          >
-            <img
-              src={dubai.src}
+          <div className="relative animate-in fade-in slide-in-from-left-5 duration-500">
+            <Image
+              src={dubai}
               alt="Dubai skyline - local junk removal dubai service"
-              className="rounded-3xl shadow-pop aspect-video object-cover"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="aspect-video w-full rounded-3xl object-cover shadow-pop"
             />
-          </motion.div>
-          <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-          >
+          </div>
+          <div className="animate-in fade-in slide-in-from-right-5 duration-500">
             <h2 className="text-3xl font-bold text-foreground md:text-4xl">Local Experts in Rubbish Removal Dubai</h2>
             <p className="mt-4 text-muted-foreground">
               As a locally owned team offering complete <strong>junk removal services in Dubai</strong>, we understand the specific needs of local residents and businesses. Whether it's <strong>house clearance dubai</strong> in Arabian Ranches or <strong>villa clearance dubai</strong> in Business Bay, we provide a seamless experience.
@@ -171,14 +145,14 @@ export function HomePage() {
                 </li>
               ))}
             </ul>
-          </motion.div>
+          </div>
         </Container>
       </section>
 
       {/* AREAS */}
       <section className="relative overflow-hidden py-16 md:py-24 bg-surface">
         <div className="absolute inset-0 -z-10">
-          <img src={dubai.src} alt="" className="h-full w-full object-cover opacity-[0.03]" loading="lazy" />
+          <Image src={dubai} alt="" fill sizes="100vw" className="object-cover opacity-[0.03]" />
         </div>
         <Container>
           <SectionHeading
@@ -188,17 +162,14 @@ export function HomePage() {
           />
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             {AREAS.map((a, i) => (
-              <MotionLink
+              <Link
                 key={a.slug}
                 href={areaUrl(a.slug)}
-                initial={{ opacity: 0, scale: 0.92 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.3, delay: i * 0.02 }}
-                className="rounded-full border border-border bg-card px-4 py-2 text-sm font-medium text-foreground shadow-soft transition hover:border-primary hover:text-primary"
+                style={{ animationDelay: `${i * 20}ms` }}
+                className="rounded-full border border-border bg-card px-4 py-2 text-sm font-medium text-foreground shadow-soft transition animate-in fade-in zoom-in-95 duration-300 hover:border-primary hover:text-primary"
               >
                 {a.name}
-              </MotionLink>
+              </Link>
             ))}
           </div>
           <div className="mt-10 text-center">
@@ -219,13 +190,10 @@ export function HomePage() {
           />
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {TESTIMONIALS.map((t, i) => (
-              <motion.figure
+              <figure
                 key={t.name}
-                initial={{ opacity: 0, y: 16 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: i * 0.08 }}
-                className="rounded-2xl border border-border bg-card p-6 shadow-soft"
+                style={{ animationDelay: `${i * 80}ms` }}
+                className="rounded-2xl border border-border bg-card p-6 shadow-soft animate-in fade-in slide-in-from-bottom-4 duration-500"
               >
                 <div className="flex items-center gap-1 text-amber-500">
                   {[...Array(t.rating)].map((_, k) => <FaStar key={k} />)}
@@ -240,7 +208,7 @@ export function HomePage() {
                     <p className="text-xs text-muted-foreground">{t.area}</p>
                   </div>
                 </figcaption>
-              </motion.figure>
+              </figure>
             ))}
           </div>
         </Container>
@@ -285,7 +253,7 @@ export function HomePage() {
               </a>
             </div>
           </div>
-          <ContactForm />
+          <ContactForm areas={AREAS.map((a) => a.name)} />
         </Container>
       </section>
     </>

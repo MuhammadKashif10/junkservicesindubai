@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ContactForm } from "@/components/ContactForm";
-import { SITE, waLink, telLink } from "@/lib/site";
+import { SITE, AREAS, waLink, telLink } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
   title: `Contact Us | Book Our Junk Removal Services — ${SITE.name}`,
@@ -82,7 +82,7 @@ export default function ContactPage() {
               <FaMapMarkerAlt className="text-primary" /> {SITE.address}
             </div>
           </div>
-          <ContactForm />
+          <ContactForm areas={AREAS.map((a) => a.name)} />
         </Container>
       </section>
     </>

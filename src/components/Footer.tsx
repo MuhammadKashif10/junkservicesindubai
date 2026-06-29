@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { FaWhatsapp, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 import { Container } from "./Container";
 import { FooterMap } from "./FooterMap";
@@ -10,7 +11,7 @@ export function Footer() {
     <footer className="mt-20 border-t border-border bg-surface">
       <Container className="grid gap-10 py-14 md:grid-cols-4">
         <div className="md:col-span-1">
-          <img src={logo.src} alt={SITE.name} className="h-20 w-auto" width={300} height={96} loading="lazy" />
+          <Image src={logo} alt={SITE.name} sizes="120px" className="h-20 w-auto" />
           <p className="mt-4 text-sm text-muted-foreground">{SITE.tagline}</p>
           <div className="mt-5 space-y-2 text-sm">
             <a href={telLink} className="flex items-center gap-2 text-foreground hover:text-primary">

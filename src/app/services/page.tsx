@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { pageMeta } from "@/lib/seo";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -36,7 +37,7 @@ export default function ServicesPage() {
               <a href={waLink()} target="_blank" rel="noopener" className="rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground shadow-soft hover:opacity-90">WhatsApp Now</a>
             </div>
           </div>
-          <img src={hero.src} alt="Junk removal services in Dubai" width={1600} height={1024} className="aspect-[4/3] w-full rounded-3xl object-cover shadow-pop" />
+          <Image src={hero} alt="Junk removal services in Dubai" priority sizes="(max-width: 768px) 100vw, 50vw" className="aspect-[4/3] w-full rounded-3xl object-cover shadow-pop" />
         </Container>
       </section>
 

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import { FaWhatsapp, FaPhoneAlt, FaMapMarkerAlt } from "react-icons/fa";
 import { HiArrowRight } from "react-icons/hi";
 import { Container } from "@/components/Container";
@@ -91,7 +92,7 @@ export default async function AreaDetailPage({
       {/* HERO */}
       <section className="relative overflow-hidden bg-surface py-14 md:py-20">
         <div className="absolute inset-0 -z-10">
-          <img src={dubai.src} alt="" className="h-full w-full object-cover opacity-[0.06]" />
+          <Image src={dubai} alt="" fill priority sizes="100vw" className="object-cover opacity-[0.06]" />
         </div>
         <Container className="text-center">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-accent-soft px-3 py-1 text-xs font-semibold uppercase tracking-wider text-accent">

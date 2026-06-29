@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import { HiMenu, HiX } from "react-icons/hi";
 import { Container } from "./Container";
 import logo from "@/assets/logo.png";
@@ -40,7 +40,12 @@ export function Navbar() {
     >
       <Container className="flex h-24 items-center justify-between md:h-36">
         <Link href="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
-          <img src={logo.src} alt="Junk Services Dubai logo" className="h-18 w-auto md:h-28" width={400} height={128} />
+          <Image
+            src={logo}
+            alt="Junk Services Dubai logo"
+            sizes="(max-width: 768px) 108px, 168px"
+            className="h-18 w-auto md:h-28"
+          />
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
@@ -66,33 +71,26 @@ export function Navbar() {
         </button>
       </Container>
 
-      <AnimatePresence>
-        {open && (
-          <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            className="overflow-hidden border-t border-border bg-background md:hidden"
-          >
-            <Container className="flex flex-col gap-1 py-4">
-              {NAV.map((n) => (
-                <Link
-                  key={n.to}
-                  href={n.to}
-                  onClick={() => setOpen(false)}
-                  className={`rounded-lg px-3 py-3 text-base font-medium hover:bg-muted ${
-                    isActive(pathname, n.to)
-                      ? "bg-primary-soft text-primary"
-                      : "text-foreground/80"
-                  }`}
-                >
-                  {n.label}
-                </Link>
-              ))}
-            </Container>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {open && (
+        <div className="animate-in fade-in slide-in-from-top-2 overflow-hidden border-t border-border bg-background duration-200 md:hidden">
+          <Container className="flex flex-col gap-1 py-4">
+            {NAV.map((n) => (
+              <Link
+                key={n.to}
+                href={n.to}
+                onClick={() => setOpen(false)}
+                className={`rounded-lg px-3 py-3 text-base font-medium hover:bg-muted ${
+                  isActive(pathname, n.to)
+                    ? "bg-primary-soft text-primary"
+                    : "text-foreground/80"
+                }`}
+              >
+                {n.label}
+              </Link>
+            ))}
+          </Container>
+        </div>
+      )}
     </header>
   );
 }

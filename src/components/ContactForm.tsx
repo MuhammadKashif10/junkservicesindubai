@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { toast } from "sonner";
-import { AREAS } from "@/lib/site";
+import { toast, Toaster } from "sonner";
 
-export function ContactForm() {
+// `areas` is passed in from the Server Component parent so this Client Component
+// never imports the heavy AREAS dataset (which carries every area's body copy).
+export function ContactForm({ areas }: { areas: string[] }) {
   const [loading, setLoading] = useState(false);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -33,6 +34,8 @@ export function ContactForm() {
   }
 
   return (
+    <>
+    <Toaster position="top-center" richColors />
     <form onSubmit={onSubmit} className="grid gap-4 rounded-3xl border border-border bg-card p-6 shadow-card md:p-8">
       <input type="text" name="company" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />
 
@@ -51,7 +54,7 @@ export function ContactForm() {
             className="h-11 rounded-xl border border-input bg-background px-3 text-sm text-foreground outline-none ring-ring transition focus:ring-2"
           >
             <option value="" disabled>Select your area</option>
-            {AREAS.map((a) => <option key={a.slug} value={a.name}>{a.name}</option>)}
+            {areas.map((a) => <option key={a} value={a}>{a}</option>)}
             <option value="Other">Other</option>
           </select>
         </div>
@@ -76,6 +79,7 @@ export function ContactForm() {
         {loading ? "Sending..." : "Send Message"}
       </button>
     </form>
+    </>
   );
 }
 

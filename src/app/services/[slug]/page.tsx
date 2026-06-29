@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import { FaWhatsapp, FaPhoneAlt, FaMapMarkerAlt } from "react-icons/fa";
 import { HiArrowRight } from "react-icons/hi";
 import { Container } from "@/components/Container";
@@ -88,11 +89,11 @@ export default async function ServiceDetailPage({
               </a>
             </div>
           </div>
-          <img
-            src={service.image.src}
+          <Image
+            src={service.image}
             alt={service.title}
-            width={1024}
-            height={768}
+            priority
+            sizes="(max-width: 768px) 100vw, 50vw"
             className="aspect-[4/3] w-full rounded-3xl object-cover shadow-pop"
           />
         </Container>

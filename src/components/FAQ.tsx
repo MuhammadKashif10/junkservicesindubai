@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import { HiPlus } from "react-icons/hi";
 import type { FAQ as FAQItem } from "@/lib/site";
 
@@ -10,6 +9,9 @@ import type { FAQ as FAQItem } from "@/lib/site";
  * so the same component renders the homepage, service, and area FAQ sets.
  * Each question is an <h3> wrapping the toggle button (WAI-ARIA accordion
  * pattern) so the page keeps a valid, crawlable heading hierarchy.
+ *
+ * Expand/collapse uses a pure-CSS grid-rows transition (0fr → 1fr) so the panel
+ * animates height smoothly without framer-motion in the bundle.
  */
 export function FAQ({ items }: { items: FAQItem[] }) {
   const [open, setOpen] = useState<number | null>(0);
@@ -36,19 +38,15 @@ export function FAQ({ items }: { items: FAQItem[] }) {
                 />
               </button>
             </h3>
-            <AnimatePresence initial={false}>
-              {isOpen && (
-                <motion.div
-                  initial={{ height: 0, opacity: 0 }}
-                  animate={{ height: "auto", opacity: 1 }}
-                  exit={{ height: 0, opacity: 0 }}
-                  transition={{ duration: 0.25 }}
-                  className="overflow-hidden"
-                >
-                  <p className="px-5 pb-5 text-sm leading-relaxed text-muted-foreground">{f.a}</p>
-                </motion.div>
-              )}
-            </AnimatePresence>
+            <div
+              className={`grid transition-all duration-300 ease-out ${
+                isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+              }`}
+            >
+              <div className="overflow-hidden">
+                <p className="px-5 pb-5 text-sm leading-relaxed text-muted-foreground">{f.a}</p>
+              </div>
+            </div>
           </div>
         );
       })}

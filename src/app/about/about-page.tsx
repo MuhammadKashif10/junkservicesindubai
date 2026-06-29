@@ -1,6 +1,4 @@
-"use client";
-
-import { motion } from "framer-motion";
+import Image from "next/image";
 import { FaCheckCircle } from "react-icons/fa";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -34,11 +32,12 @@ export function AboutPage() {
               <a href={waLink()} target="_blank" rel="noopener" className="inline-flex h-12 items-center rounded-full bg-accent px-6 text-sm font-semibold text-accent-foreground shadow-soft hover:opacity-90">WhatsApp Us</a>
             </div>
           </div>
-          <motion.img
-            initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6 }}
-            src={hero.src} width={1600} height={1024}
+          <Image
+            src={hero}
+            priority
+            sizes="(max-width: 768px) 100vw, 50vw"
             alt="Junk Services Dubai team at work"
-            className="aspect-[4/3] w-full rounded-3xl object-cover shadow-pop"
+            className="aspect-[4/3] w-full rounded-3xl object-cover shadow-pop animate-in fade-in zoom-in-95 duration-700"
           />
         </Container>
       </section>
@@ -60,7 +59,7 @@ export function AboutPage() {
 
       <section className="bg-surface py-16 md:py-24">
         <Container className="grid items-center gap-12 md:grid-cols-2">
-          <img src={furniture.src} width={1024} height={768} loading="lazy" alt="Professional Dubai movers" className="aspect-[4/3] rounded-3xl object-cover shadow-card" />
+          <Image src={furniture} sizes="(max-width: 768px) 100vw, 50vw" alt="Professional Dubai movers" className="aspect-[4/3] w-full rounded-3xl object-cover shadow-card" />
           <div>
             <SectionHeading eyebrow="Why Customers Trust Us" title="A team you can count on" center={false} />
             <ul className="mt-6 grid gap-3 sm:grid-cols-2">
