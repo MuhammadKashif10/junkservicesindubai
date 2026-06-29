@@ -10,7 +10,7 @@ export function FooterMap() {
   return (
     <div className="grid gap-5 sm:grid-cols-[1fr_260px] sm:items-center">
       <div>
-        <h4 className="text-sm font-semibold text-foreground">Find Us in Dubai</h4>
+        <h2 className="text-sm font-semibold text-foreground">Find Us in Dubai</h2>
         <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
           Our operations team is based in Al Safa, Dubai. We provide junk removal
           services across all Dubai communities.

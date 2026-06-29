@@ -48,7 +48,7 @@ export function Navbar() {
           />
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-8 md:flex">
           {NAV.map((n) => (
             <Link
               key={n.to}
@@ -63,7 +63,10 @@ export function Navbar() {
         </nav>
 
         <button
+          type="button"
           aria-label="Toggle menu"
+          aria-expanded={open}
+          aria-controls="mobile-menu"
           className="rounded-lg p-2 text-foreground md:hidden"
           onClick={() => setOpen((v) => !v)}
         >
@@ -71,26 +74,32 @@ export function Navbar() {
         </button>
       </Container>
 
-      {open && (
-        <div className="animate-in fade-in slide-in-from-top-2 overflow-hidden border-t border-border bg-background duration-200 md:hidden">
-          <Container className="flex flex-col gap-1 py-4">
-            {NAV.map((n) => (
-              <Link
-                key={n.to}
-                href={n.to}
-                onClick={() => setOpen(false)}
-                className={`rounded-lg px-3 py-3 text-base font-medium hover:bg-muted ${
-                  isActive(pathname, n.to)
-                    ? "bg-primary-soft text-primary"
-                    : "text-foreground/80"
-                }`}
-              >
-                {n.label}
-              </Link>
-            ))}
-          </Container>
-        </div>
-      )}
+      {/* Always rendered so `aria-controls="mobile-menu"` always resolves; the
+          `hidden` attribute removes it from layout + the a11y tree when closed
+          (visually identical to not rendering it). */}
+      <nav
+        id="mobile-menu"
+        aria-label="Mobile"
+        hidden={!open}
+        className="animate-in fade-in slide-in-from-top-2 overflow-hidden border-t border-border bg-background duration-200 md:hidden"
+      >
+        <Container className="flex flex-col gap-1 py-4">
+          {NAV.map((n) => (
+            <Link
+              key={n.to}
+              href={n.to}
+              onClick={() => setOpen(false)}
+              className={`rounded-lg px-3 py-3 text-base font-medium hover:bg-muted ${
+                isActive(pathname, n.to)
+                  ? "bg-primary-soft text-primary"
+                  : "text-foreground/80"
+              }`}
+            >
+              {n.label}
+            </Link>
+          ))}
+        </Container>
+      </nav>
     </header>
   );
 }

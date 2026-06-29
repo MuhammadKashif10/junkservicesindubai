@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
 import { HiPlus } from "react-icons/hi";
 import type { FAQ as FAQItem } from "@/lib/site";
 
@@ -15,6 +15,7 @@ import type { FAQ as FAQItem } from "@/lib/site";
  */
 export function FAQ({ items }: { items: FAQItem[] }) {
   const [open, setOpen] = useState<number | null>(0);
+  const uid = useId();
 
   if (!items || items.length === 0) return null;
 
@@ -22,13 +23,17 @@ export function FAQ({ items }: { items: FAQItem[] }) {
     <div className="mx-auto mt-10 max-w-3xl space-y-3">
       {items.map((f, i) => {
         const isOpen = open === i;
+        const triggerId = `${uid}-trigger-${i}`;
+        const panelId = `${uid}-panel-${i}`;
         return (
           <div key={f.q} className="rounded-2xl border border-border bg-card shadow-soft">
             <h3 className="m-0">
               <button
+                id={triggerId}
                 onClick={() => setOpen(isOpen ? null : i)}
                 className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
                 aria-expanded={isOpen}
+                aria-controls={panelId}
               >
                 <span className="text-base font-semibold text-foreground">{f.q}</span>
                 <HiPlus
@@ -39,6 +44,9 @@ export function FAQ({ items }: { items: FAQItem[] }) {
               </button>
             </h3>
             <div
+              id={panelId}
+              role="region"
+              aria-labelledby={triggerId}
               className={`grid transition-all duration-300 ease-out ${
                 isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
               }`}

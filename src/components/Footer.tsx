@@ -30,7 +30,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h4 className="text-sm font-semibold text-foreground">Company</h4>
+          <h2 className="text-sm font-semibold text-foreground">Company</h2>
           <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
             <li><Link href="/" className="hover:text-primary">Home</Link></li>
             <li><Link href="/about" className="hover:text-primary">About Us</Link></li>
@@ -41,7 +41,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h4 className="text-sm font-semibold text-foreground">Top Services</h4>
+          <h2 className="text-sm font-semibold text-foreground">Top Services</h2>
           <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
             {SERVICES.slice(0, 7).map((s) => (
               <li key={s.slug}>
@@ -52,7 +52,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h4 className="text-sm font-semibold text-foreground">Areas</h4>
+          <h2 className="text-sm font-semibold text-foreground">Areas</h2>
           <ul className="mt-4 grid grid-cols-2 gap-x-3 gap-y-2 text-sm text-muted-foreground">
             {AREAS.slice(0, 12).map((a) => (
               <li key={a.slug}><Link href={areaUrl(a.slug)} className="hover:text-primary">{a.name}</Link></li>

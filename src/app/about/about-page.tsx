@@ -50,7 +50,7 @@ export function AboutPage() {
             { title: "Our Promise", body: "Show up on time, treat your space with respect, and leave it cleaner than we found it." },
           ].map((c) => (
             <div key={c.title} className="rounded-2xl border border-border bg-card p-6 shadow-soft">
-              <h3 className="text-lg font-semibold text-primary">{c.title}</h3>
+              <h2 className="text-lg font-semibold text-primary">{c.title}</h2>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{c.body}</p>
             </div>
           ))}
