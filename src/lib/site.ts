@@ -48,12 +48,12 @@ import hero from "@/assets/hero.jpg";
 
 export const SITE = {
   name: "Junk Services Dubai",
-  domain: "junkservicesindubai.com",
-  url: "https://junkservicesindubai.com",
+  domain: "junkserviceindubai.com",
+  url: "https://www.junkserviceindubai.com",
   phone: "+971567256386",
   phoneDisplay: "+971 56 725 6386",
   whatsapp: "971567256386",
-  email: "info@junkservicesindubai.com",
+  email: "info@junkserviceindubai.com",
   address: "Dubai, United Arab Emirates",
   tagline:
     "Professional junk removal dubai services. Fast, affordable & same-day garbage removal, furniture disposal, waste collection, and junk pickup across all Dubai areas.",
