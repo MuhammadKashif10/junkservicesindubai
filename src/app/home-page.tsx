@@ -7,7 +7,9 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
 import { FAQ } from "@/components/FAQ";
 import { ContactForm } from "@/components/ContactForm";
+import { BlogCard } from "@/components/blog/BlogCard";
 import { SITE, SERVICES, AREAS, FAQS, areaUrl, waLink, telLink } from "@/lib/site";
+import { latestPosts } from "@/lib/blog";
 import hero from "@/assets/hero.jpg";
 import dubai from "@/assets/dubai.jpg";
 
@@ -27,6 +29,7 @@ const TESTIMONIALS = [
 ];
 
 export function HomePage() {
+  const posts = latestPosts(3);
   return (
     <>
       {/* HERO */}
@@ -213,6 +216,27 @@ export function HomePage() {
           </div>
         </Container>
       </section>
+
+      {/* LATEST ARTICLES — hidden until the blog has published posts */}
+      {posts.length > 0 && (
+        <section className="py-16 md:py-24">
+          <Container>
+            <SectionHeading
+              eyebrow="From the Blog"
+              title="Latest junk removal tips & guides"
+              subtitle="Practical advice on decluttering, disposal and clearing your space across Dubai."
+            />
+            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {posts.map((p, i) => <BlogCard key={p.slug} post={p} index={i} />)}
+            </div>
+            <div className="mt-10 text-center">
+              <Link href="/blog" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
+                View All Articles <HiArrowRight />
+              </Link>
+            </div>
+          </Container>
+        </section>
+      )}
 
       {/* FAQ */}
       <section className="py-16 md:py-24 bg-surface">

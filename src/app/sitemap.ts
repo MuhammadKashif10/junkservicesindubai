@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE, SERVICES, AREAS, serviceUrl, areaUrl } from "@/lib/site";
+import { BLOG_POSTS, blogUrl } from "@/lib/blog";
 
 type Entry = {
   path: string;
@@ -16,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/", changeFrequency: "weekly", priority: 1.0 },
     { path: "/services", changeFrequency: "weekly", priority: 0.8 },
     { path: "/areas", changeFrequency: "weekly", priority: 0.8 },
+    { path: "/blog", changeFrequency: "weekly", priority: 0.7 },
     { path: "/about", changeFrequency: "weekly", priority: 0.8 },
     { path: "/contact", changeFrequency: "weekly", priority: 0.8 },
   ];
@@ -32,7 +34,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...serviceRoutes, ...areaRoutes].map((r) => ({
+  // Blog articles (none in Phase 1; every future article lands here automatically).
+  const blogRoutes: Entry[] = BLOG_POSTS.map((p) => ({
+    path: blogUrl(p.slug),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  }));
+
+  return [...staticRoutes, ...serviceRoutes, ...areaRoutes, ...blogRoutes].map((r) => ({
     url: r.path === "/" ? SITE.url : `${SITE.url}${r.path}`,
     lastModified,
     changeFrequency: r.changeFrequency,
