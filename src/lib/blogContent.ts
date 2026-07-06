@@ -3141,6 +3141,779 @@ export const applianceRemovalDubai: BlogPost = {
   ],
 };
 
+// ─── Garbage Removal Dubai: Professional Collection for Homes & Businesses ────
+export const garbageRemovalDubai: BlogPost = {
+  slug: "garbage-removal-dubai",
+  title:
+    "Garbage Removal Dubai: Professional Collection for Homes & Businesses",
+  excerpt:
+    "How professional garbage removal in Dubai works for homes and businesses — household, villa and apartment collection, office and commercial waste, same-day pickup, responsible disposal, recycling and Dubai Municipality compliance.",
+  seoTitle: "Garbage Removal Dubai | Home & Business Waste Collection",
+  seoDescription:
+    "Professional garbage removal in Dubai for homes, villas, apartments and offices. Insured crews collect, lift and responsibly dispose of your waste — often same day. WhatsApp us to book a pickup.",
+  featuredImage: "/blog/garbage-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Row of colour-coded waste and recycling bins for professional garbage removal in Dubai, serving homes and businesses",
+  category: "Guides",
+  tags: [
+    "garbage removal Dubai",
+    "garbage collection Dubai",
+    "rubbish removal Dubai",
+    "commercial garbage removal Dubai",
+    "same day garbage removal Dubai",
+    "household waste collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-06",
+  updatedAt: "2026-07-06",
+  intro:
+    "Garbage builds up in every Dubai home and business faster than anyone expects. A weekly shop leaves a mountain of packaging, a growing family outpaces the kitchen bin, an apartment move ends with more bags than the chute was ever meant to hold, and an office generates boxes, old files and pantry waste day after day. Standard municipal bins and building chutes cope with the routine, everyday rubbish — but the moment you have bulky items, a big clear-out, or simply more waste than a communal point can take, you need proper garbage removal. This guide explains how garbage removal in Dubai actually works for homes and businesses alike: what the service covers, how villas, apartments and offices each differ, how a typical collection runs from booking to disposal, where your rubbish responsibly ends up, and how to stay on the right side of Dubai Municipality rules. Whether you are clearing a studio in JVC or an entire office floor in Business Bay, you will know exactly what to expect before you message anyone.",
+  quickAnswer:
+    "Garbage removal in Dubai is a collection service where an insured crew gathers, lifts and responsibly disposes of household, villa, apartment, office and commercial waste — often the same day. You share what needs clearing on WhatsApp, agree a flat price based on volume and access, and the crew hauls everything away and recycles whatever it can.",
+  body: [
+    { kind: "h2", text: "What Is Garbage Removal in Dubai?" },
+    {
+      kind: "p",
+      spans: [
+        "Garbage removal is an on-demand collection service: an insured crew comes to your home or business, gathers up the waste, loads it into a vehicle and takes it away for responsible disposal and recycling. It goes well beyond what your regular bins can handle. Where the municipal system deals with routine daily rubbish, a dedicated ",
+        { text: "garbage removal service in Dubai", href: "/services/waste-removal-dubai" },
+        " is what you call when you have a volume problem — bags that will not fit down the chute, a garden or terrace piled with old bags, a post-move overflow, or a full clear-out that would take a communal bin a week to swallow.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It is worth separating this from the alternatives people reach for first. It is not skip hire, which leaves a container on your plot for days and asks you to fill it yourself. It is not Dubai Municipality's scheduled bulky-waste run, which follows its own calendar and usually expects you to move items to the collection point. A professional ",
+        { text: "junk and garbage removal crew", href: "/services/junk-removal-dubai" },
+        " gives you a booked slot, does the gathering and lifting, and clears everything in a single visit — whether that is ten bags of household rubbish or an office floor's worth of waste. When people search for rubbish removal Dubai, trash removal Dubai or garbage collection Dubai, this door-to-door service is what they mean.",
+      ],
+    },
+
+    { kind: "h2", text: "Household Garbage Removal in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "Most garbage removal jobs start at home. Everyday life in Dubai generates a surprising amount of waste — grocery packaging, online-delivery boxes, kitchen rubbish, old bags of clutter from the storeroom, and the leftovers of every spring clean and seasonal sort-out. Household garbage removal handles all of it, from a few extra bags the bin room cannot take to a complete decluttering of a villa. The service adapts to where you live, and in a city as varied as Dubai that matters, because a townhouse in Arabian Ranches and a high-floor apartment in Dubai Marina present very different collection challenges.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garbage-removal-dubai-household-bins.webp",
+      alt: "Row of household and communal waste bins on a Dubai residential street, ready for professional garbage collection",
+      caption:
+        "From communal bin points to a full clear-out, household garbage removal covers whatever your regular bins can't take.",
+    },
+    { kind: "h3", text: "Villa Garbage Removal" },
+    {
+      kind: "p",
+      spans: [
+        "In villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", ",
+        { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" },
+        " and ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ", access is usually straightforward — a driveway close to the door and space for a vehicle — but the volume tends to be higher. Villas have gardens, maids' rooms, storerooms and garages, and they generate garbage in bulk: bags from a big tidy-up, an accumulation of packaging, and often bulky household items mixed in. A seasonal clear-out or an end-of-tenancy handover can fill a vehicle on its own, which is why villas suit a single scheduled collection that takes everything at once, frequently alongside a wider ",
+        { text: "house and villa clearance in Dubai", href: "/services/house-clearance-dubai" },
+        ", rather than a string of trips to the communal bins.",
+      ],
+    },
+    { kind: "h3", text: "Apartment Garbage Removal" },
+    {
+      kind: "p",
+      spans: [
+        "In apartment-dense towers across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", ",
+        { text: "JBR", href: "/areas/jbr" },
+        " and ",
+        { text: "Jumeirah Village Circle", href: "/areas/jvc" },
+        ", the challenge is vertical rather than about volume. Building chutes and bin rooms are sized for daily rubbish, not for the bags left over from a move, a renovation of your belongings, or a full flat clear-out — and most towers forbid leaving waste in corridors or beside the bins even briefly. Here the crew usually needs the service lift booked within its permitted hours, or has to carry bags down the stairwell. Sharing your floor and your building's access rules when you book lets the crew arrive with the right plan and clear everything cleanly, without a run-in with building management.",
+      ],
+    },
+
+    { kind: "h2", text: "Office & Commercial Garbage Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Businesses generate garbage constantly, and unlike a home they often cannot let it pile up without it becoming a health, safety or reputation problem. Offices, shops, cafés, clinics and other commercial spaces all need a reliable way to clear waste that outgrows their standard bins — whether that is a one-off surge or a recurring build-up. Commercial garbage removal is built around minimal disruption: crews that work around your hours, clear quickly, and leave the space presentable for staff and customers.",
+      ],
+    },
+    { kind: "h3", text: "Office Garbage Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Offices in commercial hubs like ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", ",
+        { text: "DIFC", href: "/areas/difc" },
+        " and ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " produce a steady stream of waste — packaging, shredded and boxed paper, pantry and kitchen rubbish, and the overflow that follows every team move, desk reshuffle or archive purge. Office garbage collection clears all of it in one visit, and because towers here run tight loading-bay and service-lift schedules, a professional crew coordinates access so the collection does not disrupt the working day. For offices moving out or clearing an old floor, garbage removal folds neatly into a larger ",
+        { text: "office and furniture removal", href: "/services/furniture-removal-dubai" },
+        " job.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garbage-removal-dubai-office-collection.webp",
+      alt: "Office recycling bin filled with paper and cardboard waste, ready for commercial garbage collection in Dubai",
+      caption:
+        "Offices generate a steady flow of paper, packaging and pantry waste — commercial collection clears it without disrupting the working day.",
+    },
+    { kind: "h3", text: "Commercial Garbage Removal" },
+    {
+      kind: "p",
+      spans: [
+        "Beyond offices, commercial garbage removal covers the many businesses that generate more waste than a standard bin allows — retail units clearing stockroom packaging, cafés and restaurants dealing with boxes and general rubbish, salons and clinics, and stores resetting between fit-outs of their displays. The common thread is that a build-up of garbage is bad for business: it blocks storerooms, breaches tenancy and mall rules, and looks unprofessional to customers. A dependable ",
+        { text: "commercial waste removal service", href: "/services/waste-removal-dubai" },
+        " keeps it under control with prompt, scheduled or on-call collections, disposing of everything responsibly and giving business owners one less thing to manage.",
+      ],
+    },
+
+    { kind: "h2", text: "How Garbage Removal Works, Step by Step" },
+    {
+      kind: "p",
+      spans: [
+        "For all the different property types it covers, booking a garbage collection is refreshingly simple. A reliable Dubai company follows the same four steps whether it is ten bags from an apartment or an entire office floor:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Send photos and details. WhatsApp a picture of what needs clearing, roughly how much there is, and your area, floor and any access notes — service-lift booking, loading bay, gate pass or parking.",
+        "Get a flat, upfront price. The company assesses the volume and access from your photos and confirms a single flat price and the earliest slot — often the same day.",
+        "The crew collects and loads. An insured team arrives on time, gathers and carries the garbage out — from any floor — and loads it, protecting your floors, walls and shared corridors as they go.",
+        "It's disposed of responsibly. The waste is taken away, sorted where possible, and routed to recycling or approved disposal, and your space is left clear and clean.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "There is no minimum. A few stubborn bags are as welcome as a full clear-out, and because the quote is built from your photos rather than a phone guess, the price you agree is the price you pay — with nothing added on the day.",
+      ],
+    },
+
+    { kind: "h2", text: "Same-Day Garbage Collection in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "Garbage often has to disappear on a deadline. A tenancy handover is tomorrow and the flat must be clear; a landlord inspection is this afternoon; a shop or office needs the storeroom emptied before it reopens; a weekend clear-out has left a pile that cannot sit until next week. This is exactly where ",
+        { text: "same-day junk and garbage removal in Dubai", href: "/services/same-day-junk-removal-dubai" },
+        " earns its place. Message a company early with photos, agree a flat price, and the nearest available crew can often reach you within a few hours to clear everything.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Same-day timing depends on a few honest factors: how early in the day you book, how much crew coverage your area has, and your building's access rules — a service-lift window or loading-bay slot can shape the exact arrival hour. What it should not depend on is a surcharge. A trustworthy company charges the same flat rate for a same-day collection as for a scheduled one; there is no rush premium simply for needing it today. Booking in the morning rather than late evening gives you the best chance of an afternoon slot, especially around weekends and month-end when demand across Dubai peaks.",
+      ],
+    },
+
+    { kind: "h2", text: "The Heavy Lifting: Bulky Waste and Awkward Loads" },
+    {
+      kind: "p",
+      spans: [
+        "Not all garbage fits in a bag. A real clear-out usually turns up the awkward things a bin was never meant to hold — a broken chair, an old mattress, packaging from a large appliance, bags of dense storeroom clutter, or a mix of bulky items and general rubbish. Dragging these down a stairwell or wrestling them into a lift is where people strain their backs, scuff the walls and risk a deposit dispute. It is also where a communal bin point simply refuses to help.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This is the real value of a professional crew. They do the heavy lifting for you, carrying bulky waste and heavy bags out as a coordinated team — using proper technique on the stairs, protecting your floors, walls, lift interior and shared corridors, and loading efficiently so nothing is left behind. When the clear-out includes larger pieces, garbage removal overlaps naturally with ",
+        { text: "furniture removal in Dubai", href: "/services/furniture-removal-dubai" },
+        ", so the whole lot — bags and bulky items together — leaves in one visit rather than becoming an ordeal you tackle alone.",
+      ],
+    },
+
+    { kind: "h2", text: "Responsible Disposal and Recycling" },
+    {
+      kind: "p",
+      spans: [
+        "Where your garbage ends up matters as much as how it leaves your home or business. A responsible company does not simply drive everything to landfill. Mixed waste is sorted where practical, and the recoverable material — cardboard and paper, plastics, glass, and metals — is separated out and routed to recycling rather than buried. Usable items in good condition can be set aside for reuse or donation instead of being thrown away at all. Only what is genuinely unusable goes for final disposal.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garbage-removal-dubai-recycling.webp",
+      alt: "Hands sorting recyclable plastics, bottles and packaging from household waste for recycling in Dubai",
+      caption:
+        "Responsible garbage removal means sorting out cardboard, plastics, glass and metal for recycling — not sending everything to landfill.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "This is more than a nice-to-have. Recycling recovers materials that would otherwise be lost and keeps them out of the ground, supporting the wider sustainability targets the UAE has set for waste reduction. It is entirely fair — and a good test of any company — to ask where your garbage will end up before you book. A straight answer about sorting, recycling and approved disposal is one of the clearest signs you are dealing with a legitimate operator rather than someone who will tip it on an empty plot and leave the problem, and any fine, with you.",
+      ],
+    },
+
+    { kind: "h2", text: "Dubai Municipality Compliance and Legal Disposal" },
+    {
+      kind: "p",
+      spans: [
+        "Garbage disposal in Dubai is regulated, and for good reason. Dubai Municipality sets the rules for how waste is stored, transported and disposed of, and it must be handled by legitimate operators using proper vehicles and taken to approved facilities — not fly-tipped on an empty plot, dumped by the roadside, or crammed into communal bins it does not belong in. Illegal dumping is easy to trace and can bring significant fines, and for a business it can mean trouble with the landlord or the free zone as well.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A responsible removal company works entirely within that framework. It uses licensed vehicles, disposes of waste at approved sites, and — for landlords, property managers and businesses that need it — can provide a record of collection for compliance purposes. Choosing a compliant crew is not just about doing the right thing environmentally; it is what keeps the legal responsibility for your waste off your shoulders and safely with a professional who handles it correctly.",
+      ],
+    },
+
+    { kind: "h2", text: "Common Garbage Removal Mistakes to Avoid" },
+    {
+      kind: "p",
+      spans: [
+        "Most garbage-removal problems come down to a handful of avoidable mistakes. Steer clear of these and the whole job stays fast, legal and painless:",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Overloading the chute or communal bins — building chutes and shared bins are for daily rubbish, and cramming a clear-out into them blocks them for neighbours and often breaks building rules.",
+        "Leaving bags in the corridor or beside the bins — most towers forbid it, it is a fire and hygiene hazard, and dumped waste is easy to trace back to you.",
+        "Booking an unlicensed budget van that fly-tips — a suspiciously low rate can mean your garbage is dumped illegally on an empty plot, and the fine lands on you.",
+        "Not sorting anything for recycling or donation — sending usable items and recyclable material straight to landfill wastes both the material and, sometimes, money.",
+        "Underestimating the volume — guessing over the phone leads to surprises; sending photos gets you an accurate flat price and the right-sized crew and vehicle first time.",
+        "Ignoring access and timing — forgetting to book the service lift or loading bay can stall a collection, so flag your floor and building rules when you book.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Avoiding these is mostly about using a proper collection route from the start. A licensed crew that quotes a flat price from photos, does the lifting and disposes compliantly removes every one of these risks in a single booking.",
+      ],
+    },
+
+    { kind: "h2", text: "Tips for Faster Garbage Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A little preparation turns a good collection into a quick one. These simple steps help the crew clear your garbage faster and keep the whole visit smooth:",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Send clear photos when you book — good pictures of everything that needs to go get you an accurate flat price and a crew sized for the job, with no delays on arrival.",
+        "Book early in the day — a morning message gives you the best chance of a same-day or early-afternoon slot before crews fill up.",
+        "Bag and gather what you can — loose rubbish grouped in one spot, ready to go, is far quicker to load than waste scattered across rooms.",
+        "Reserve the service lift or loading bay in advance — pre-booked access within permitted hours is the single biggest time-saver in Dubai's towers.",
+        "Share your floor and access notes upfront — gate passes, parking and building rules told at booking mean the crew arrives fully prepared.",
+        "Keep recyclables and donatable items separate — pointing them out lets the crew route them correctly without slowing the collection down.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Garbage removal in Dubai is an on-demand pickup — an insured crew gathers, lifts and responsibly disposes of the waste your regular bins and chutes can't take.",
+    "It covers homes and businesses alike: household, villa and apartment garbage plus office and commercial waste, from a few extra bags to a full clear-out.",
+    "Villas suit a single scheduled collection of a high volume; apartments hinge on service-lift access and building rules; offices need collection timed around the working day.",
+    "The crew does the heavy lifting, so bulky waste and awkward loads leave alongside the bags in one visit — no dragging things down the stairwell yourself.",
+    "Same-day collection is widely available with no rush surcharge; booking early in the morning gives the best chance of an afternoon slot.",
+    "Responsible companies sort waste for recycling and reuse and dispose in line with Dubai Municipality rules — never fly-tipping, which is illegal and traceable.",
+    "Clear photos, pre-booked lift access and grouped bags make every collection faster and the flat price more accurate.",
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Service in Dubai for Garbage Removal",
+    intro:
+      "Garbage that outgrows your bins is exactly the kind of job worth handing to a crew that does it every day. Here is what you get with us for homes and businesses alike.",
+    points: [
+      {
+        title: "Homes and Businesses, One Crew",
+        description:
+          "From a villa clear-out in Arabian Ranches to an office floor in Business Bay, our insured teams handle household, apartment, office and commercial garbage with the same reliable, on-time service.",
+      },
+      {
+        title: "We Do All the Heavy Lifting",
+        description:
+          "Bags, bulky items and awkward loads — our crews carry it all out of any apartment or villa, down stairs or via the service lift, protecting your floors, walls and shared corridors.",
+      },
+      {
+        title: "Flat Price, No Rush Surcharge",
+        description:
+          "We quote a single flat price from your photos and charge the same for a same-day collection as for a scheduled one. The number we agree is the number you pay, with nothing added on the day.",
+      },
+      {
+        title: "Responsible, Compliant Disposal",
+        description:
+          "We sort for recycling and reuse and dispose at approved facilities in line with Dubai Municipality rules — never fly-tipping — and can provide a collection record for landlords and businesses.",
+      },
+    ],
+  },
+  faqs: [
+    {
+      q: "What is garbage removal in Dubai?",
+      a: "Garbage removal is an on-demand collection service where an insured crew comes to your home or business, gathers the waste your regular bins and chutes can't take, lifts and loads it, and hauls it away for responsible disposal and recycling. It covers everything from a few extra bags to a full household or office clear-out.",
+    },
+    {
+      q: "How much does garbage removal cost in Dubai?",
+      a: "There is no fixed rate — the price depends on the volume of garbage, the type of property, and how easy the access is. A few bags from a ground-floor villa cost far less than an office floor cleared via a service lift. Send photos on WhatsApp for a flat, upfront price before the crew arrives.",
+    },
+    {
+      q: "Do you collect garbage from both homes and businesses?",
+      a: "Yes. We handle household, villa and apartment garbage as well as office and commercial waste for shops, cafés, clinics and other businesses. Whether it is a one-off clear-out or a recurring build-up, the same insured crew collects, lifts and disposes of it responsibly.",
+    },
+    {
+      q: "Can I get same-day garbage collection in Dubai?",
+      a: "Usually, yes. If you message early with photos and your location, a nearby crew can often reach you within a few hours — ideal before a tenancy handover, landlord inspection or reopening. Same-day collection should cost the same flat rate as a scheduled slot, with no rush surcharge.",
+    },
+    {
+      q: "Do you remove bulky items along with the bags?",
+      a: "We do. A real clear-out often includes awkward, bulky waste a bin can't take — a broken chair, an old mattress, large packaging. Our crew does the heavy lifting and takes the bulky items and the bags together in one visit, folding in furniture removal when there are larger pieces.",
+    },
+    {
+      q: "Is my garbage recycled or sent to landfill?",
+      a: "A responsible company sorts it. We separate recoverable cardboard, paper, plastic, glass and metal for recycling, set aside usable items for reuse or donation, and send only what is genuinely unusable for final disposal. It is fair to ask any company where your garbage ends up before you book.",
+    },
+    {
+      q: "Can you collect garbage from a high-floor apartment?",
+      a: "Yes. Where a chute or bin room can't handle the volume, we book the building's service lift within its permitted hours or carry the bags down the stairwell using proper technique, protecting the walls and corridors. Just share your floor and your tower's access rules when you book so we arrive prepared.",
+    },
+    {
+      q: "Is professional garbage removal in Dubai legal and compliant?",
+      a: "It is, when done properly. Dubai Municipality requires waste to be handled by legitimate operators and taken to approved facilities. We use licensed vehicles, dispose at approved sites, and can provide a record of collection for landlords and businesses — keeping the legal responsibility for the waste off your shoulders.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Garbage does not have to become the pile of bags the chute won't take or the storeroom clutter no one wants to tackle. Once you know that professional garbage removal in Dubai handles the volume, the heavy lifting and the responsible disposal for you, clearing a home or a business stops being a chore and becomes a single message and a booked slot.",
+    ],
+    [
+      "When the rubbish has outgrown your bins — at home, in a villa, in an apartment or across an office — our ",
+      { text: "garbage and waste removal", href: "/services/waste-removal-dubai" },
+      " team will collect it, do the lifting, and take it away for recycling or Dubai Municipality-compliant disposal, for a few bags or a full clear-out, anywhere in the city.",
+    ],
+  ],
+  cta: {
+    heading: "Garbage to clear? Book a pickup today.",
+    paragraphs: [
+      [
+        "Skip the overloaded chute and the trips to the communal bins. WhatsApp us photos of the garbage you want gone, along with your area and floor, and our insured Dubai crew will confirm a flat, upfront price and, where crews are free, collect the same day. Book a Pickup and we handle the gathering, the heavy lifting and the responsible, compliant disposal — for homes and businesses across the city.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "junk-removal-dubai-complete-guide",
+    "office-junk-removal-dubai",
+    "same-day-junk-removal-dubai",
+  ],
+};
+
+// ─── Waste Collection Dubai: Reliable Waste Pickup for Residential & Commercial ─
+export const wasteCollectionDubai: BlogPost = {
+  slug: "waste-collection-dubai",
+  title:
+    "Waste Collection Dubai: Reliable Waste Pickup for Residential & Commercial Properties",
+  excerpt:
+    "How reliable waste collection in Dubai works for residential and commercial properties — the waste types covered, villa, apartment, office and business pickup, scheduled vs one-off collection, recycling, responsible disposal and Dubai Municipality compliance.",
+  seoTitle: "Waste Collection Dubai | Residential & Commercial Pickup",
+  seoDescription:
+    "Reliable waste collection in Dubai for homes and businesses. Insured crews clear general, recyclable, bulky and garden waste — one-off or scheduled, often same day. WhatsApp us to arrange a collection.",
+  featuredImage: "/blog/waste-collection-dubai-featured.webp",
+  featuredImageAlt:
+    "Green and white waste collection bins beside a sunlit wall in Dubai, ready for reliable residential and commercial waste pickup",
+  category: "Guides",
+  tags: [
+    "waste collection Dubai",
+    "waste pickup Dubai",
+    "residential waste collection Dubai",
+    "commercial waste collection Dubai",
+    "waste disposal Dubai",
+    "same day waste collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-06",
+  updatedAt: "2026-07-06",
+  intro:
+    "Waste is one of the few certainties of life in Dubai. A household fills bags faster than bin day comes around, a villa's garden sheds clippings every week, an office runs through packaging and paper by the crate, and a busy café or shop generates far more than its standard bins can ever hold. For the routine, day-to-day rubbish, the building chute and municipal bins do their job. But the moment waste starts to build up — after a move, a big sort-out, a delivery, an event, or simply because a property produces more than the communal system can absorb — you need a dedicated waste collection service that comes to you, clears it properly, and takes it away for responsible disposal. This guide is a complete, practical look at how waste collection in Dubai works for both residential and commercial properties: the types of waste covered, how villas, apartments, offices and businesses each differ, the difference between scheduled and one-off pickups, where your waste actually ends up, and how to choose a reliable, compliant company you can trust to turn up and do it right.",
+  quickAnswer:
+    "Waste collection in Dubai is a service where an insured crew comes to your property — residential or commercial — gathers general, recyclable, bulky and garden waste and takes it away for responsible disposal and recycling. You can book a one-off pickup or a scheduled collection: share the details on WhatsApp, agree a flat price, and the crew clears it, often the same day.",
+  body: [
+    { kind: "h2", text: "What Is Waste Collection in Dubai?" },
+    {
+      kind: "p",
+      spans: [
+        "Waste collection is a professional service that picks up unwanted waste from your property and disposes of it responsibly, going well beyond the daily rubbish your standard bins are built for. An insured crew comes to your home or business, gathers the waste — bagged rubbish, recyclables, bulky items, garden cuttings and more — loads it into a vehicle, and takes it away to be sorted, recycled or disposed of at approved facilities. It is the difference between waiting for a bin that is already full and having a team arrive, clear everything in one visit, and leave your space tidy.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It is worth being clear about what it is not. It is not skip hire, which drops a container on your plot and leaves the filling and the labour to you. It is not the municipal kerbside round, which follows a fixed schedule and only takes what fits its system. A dedicated ",
+        { text: "waste collection and removal service in Dubai", href: "/services/waste-removal-dubai" },
+        " gives you a booked slot, does all the gathering and lifting, and adapts to whatever the property produces — from a single overflow pickup to a regular commercial collection. When people search for waste pickup Dubai, rubbish collection Dubai or waste disposal Dubai, this door-to-door service is what they have in mind.",
+      ],
+    },
+
+    { kind: "h2", text: "Types of Waste We Collect" },
+    {
+      kind: "p",
+      spans: [
+        "One of the biggest advantages of a professional service over a communal bin is range. A good waste collection company takes almost any non-hazardous waste a property generates, and knows how to route each type correctly rather than tipping it all into one load.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/waste-collection-dubai-general-waste-bin.webp",
+      alt: "Clean wheelie bin used for reliable general waste collection from residential and commercial properties in Dubai",
+      caption:
+        "From general bagged rubbish to recyclables, bulky items and garden waste, a professional collection takes far more than a communal bin ever will.",
+    },
+    { kind: "h3", text: "General & Mixed Waste" },
+    {
+      kind: "p",
+      spans: [
+        "This is the everyday rubbish that simply outgrows the bin — bagged household waste, packaging, kitchen and pantry waste, and the mixed leftovers of a clear-out or a move. It is the most common collection of all, and the bread and butter of any reliable ",
+        { text: "junk and waste removal crew", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h3", text: "Recyclable Waste" },
+    {
+      kind: "p",
+      spans: [
+        "Cardboard, paper, plastics, glass and metals all have value and should be recovered rather than buried. A responsible crew separates these where practical so they can be routed to recycling, which matters at home and matters even more for the volumes an office or shop produces.",
+      ],
+    },
+    { kind: "h3", text: "Bulky Waste" },
+    {
+      kind: "p",
+      spans: [
+        "Broken furniture, old mattresses, large packaging and the awkward items a bin will never take are collected alongside the bags. Because bulky waste needs proper lifting, it overlaps naturally with ",
+        { text: "furniture removal in Dubai", href: "/services/furniture-removal-dubai" },
+        ", so the whole lot leaves together in one visit rather than in separate trips.",
+      ],
+    },
+    { kind: "h3", text: "Garden & Green Waste" },
+    {
+      kind: "p",
+      spans: [
+        "Villas and landscaped communities generate a steady stream of grass clippings, hedge trimmings, branches and leaves, especially after a garden tidy-up. Green waste is bulky and awkward to bag, and a collection service clears it cleanly so it does not sit piling up by the wall in the Dubai heat.",
+      ],
+    },
+
+    { kind: "h2", text: "Residential Waste Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Most collections begin at home, and Dubai's homes are anything but uniform. A townhouse with a garden and a high-floor apartment in a tower present completely different jobs, and a reliable service plans for each. Residential waste collection covers the extra bags a bin room cannot take, the aftermath of a move or a spring clean, and the recurring overflow of a busy family home.",
+      ],
+    },
+    { kind: "h3", text: "Villa Waste Collection" },
+    {
+      kind: "p",
+      spans: [
+        "In villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", ",
+        { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" },
+        " and ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ", access is usually easy but the volume is high. Villas have gardens, maids' rooms, storerooms and garages, and they generate waste in bulk — bags from a big tidy-up, garden green waste, and often bulky items mixed in. A seasonal clear-out or an end-of-tenancy handover can fill a vehicle on its own, which is why villas suit a single scheduled collection that takes everything at once, frequently alongside a wider ",
+        { text: "house and villa clearance in Dubai", href: "/services/house-clearance-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h3", text: "Apartment Waste Collection" },
+    {
+      kind: "p",
+      spans: [
+        "In apartment towers across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", ",
+        { text: "JBR", href: "/areas/jbr" },
+        " and ",
+        { text: "Jumeirah Village Circle", href: "/areas/jvc" },
+        ", the challenge is vertical. Chutes and bin rooms are sized for daily rubbish, not for the bags left after a move or a full clear-out, and most buildings forbid leaving waste in corridors or beside the bins. Here a crew usually needs the service lift booked within permitted hours, or carries bags down the stairwell. Sharing your floor and your building's access rules when you book lets the crew arrive with the right plan and clear everything without a run-in with building management.",
+      ],
+    },
+
+    { kind: "h2", text: "Commercial Waste Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Businesses cannot let waste pile up the way a home sometimes can — it becomes a hygiene, safety and reputation problem quickly. Commercial waste collection is built around reliability and minimal disruption: dependable pickups, timed around business hours, that keep storerooms clear and premises presentable for staff and customers. It suits both a one-off surge and a recurring, scheduled arrangement.",
+      ],
+    },
+    { kind: "h3", text: "Office Waste Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Offices in commercial hubs like ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", ",
+        { text: "DIFC", href: "/areas/difc" },
+        " and ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " produce a constant flow of packaging, boxed and shredded paper, pantry waste and the overflow that follows every team move or archive purge. A collection service clears it in scheduled visits, coordinating loading-bay and service-lift access so it never disrupts the working day. When an office is moving or clearing a floor, waste collection folds neatly into a larger ",
+        { text: "office and furniture removal", href: "/services/furniture-removal-dubai" },
+        " job.",
+      ],
+    },
+    { kind: "h3", text: "Retail, F&B & Other Businesses" },
+    {
+      kind: "p",
+      spans: [
+        "Beyond offices, reliable collection keeps shops, cafés, restaurants, salons and clinics running. Retail units clear stockroom packaging, F&B outlets deal with boxes and general waste daily, and every business owner knows that a build-up blocks storerooms, breaches mall or tenancy rules, and looks unprofessional. A dependable commercial ",
+        { text: "waste removal partner", href: "/services/waste-removal-dubai" },
+        " keeps it all under control with prompt, scheduled or on-call collections and responsible disposal, so it is one less thing to manage.",
+      ],
+    },
+
+    { kind: "h2", text: "Scheduled vs One-Off Waste Pickup" },
+    {
+      kind: "p",
+      spans: [
+        "Waste collection comes in two shapes, and choosing the right one keeps things simple and cost-effective. A one-off pickup is perfect for a specific event — a move, a decluttering, a garden clear-out, or a sudden overflow — where you need everything gone once and do not need it repeated. You book it, the crew clears it, and that is that.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A scheduled collection, by contrast, suits properties that generate waste steadily and predictably: a busy villa, an office, a shop or a café that needs a dependable rhythm rather than a one-time clear. A regular slot means the waste never has a chance to build up, storerooms stay clear, and you are not scrambling for a pickup at the last minute. Many customers combine the two — a scheduled arrangement for the routine flow and a one-off booking whenever something larger comes up. A good company is happy to work either way and will help you decide what fits your property best.",
+      ],
+    },
+
+    { kind: "h2", text: "Same-Day & On-Demand Waste Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Sometimes waste cannot wait for the next scheduled round. A tenancy handover is tomorrow, a landlord inspection is this afternoon, a shop needs its storeroom cleared before it reopens, or an event has left a pile that has to go today. This is where on-demand, ",
+        { text: "same-day waste and junk collection in Dubai", href: "/services/same-day-junk-removal-dubai" },
+        " proves its worth. Message a company early with photos, agree a flat price, and the nearest available crew can often reach you within a few hours to clear everything.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Same-day timing depends on a few honest factors: how early you book, how much crew coverage your area has, and your building's access rules — a service-lift window or loading-bay slot can shape the exact arrival hour. What it should not depend on is a surcharge. A trustworthy company charges the same flat rate for a same-day pickup as for a scheduled one, with no rush premium simply for needing it today. Booking in the morning gives you the best chance of an afternoon slot, especially around weekends and month-end when demand across Dubai peaks.",
+      ],
+    },
+
+    { kind: "h2", text: "Waste Segregation and Recycling" },
+    {
+      kind: "p",
+      spans: [
+        "The best waste collection does not treat every load as landfill. Segregation — separating waste into general, recyclable and reusable streams — is what turns a simple pickup into responsible waste management. Cardboard and paper, plastics, glass and metals are sorted out and routed to recycling, and items in good condition can be set aside for reuse or donation rather than thrown away at all. Only what is genuinely unusable goes for final disposal.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/waste-collection-dubai-recycling-sorting.webp",
+      alt: "Waste collection team sorting recyclable glass, plastic and packaging into separate bins in Dubai",
+      caption:
+        "Segregation is what turns a pickup into responsible waste management — recoverable material is sorted out for recycling, not buried.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "This matters most where volumes are high. A single household's recycling is worthwhile; an office, shop or café's is significant, and separating it properly keeps a great deal of material out of landfill. Choosing a crew that segregates and recycles is also a mark of professionalism — it shows the waste is being handled thoughtfully rather than simply moved from your property to the nearest dump.",
+      ],
+    },
+
+    { kind: "h2", text: "Responsible Disposal and Where Your Waste Goes" },
+    {
+      kind: "p",
+      spans: [
+        "Where your waste ends up matters as much as how it leaves your property. After collection and segregation, recoverable material is taken to recycling and recovery facilities, reusable items are diverted for donation or resale, and only the genuine residue goes for approved final disposal. A responsible company does not fly-tip on an empty plot or overload municipal bins — it uses proper vehicles and takes waste to legitimate, approved sites.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/waste-collection-dubai-recycling-facility.webp",
+      alt: "Aerial view of a recycling and recovery facility in Dubai where collected waste is processed and baled for recycling",
+      caption:
+        "After collection, recoverable material is routed to recycling and recovery facilities — keeping it out of landfill and supporting the UAE's sustainability targets.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "It is entirely fair — and a good test of any company — to ask where your waste will go before you book. A clear answer about segregation, recycling and approved disposal is one of the strongest signs you are dealing with a legitimate operator. Keeping recyclable material in circulation and out of the ground also supports the wider sustainability targets the UAE has set for waste reduction, which is good for the emirate as well as for your conscience.",
+      ],
+    },
+
+    { kind: "h2", text: "Dubai Municipality Compliance" },
+    {
+      kind: "p",
+      spans: [
+        "Waste collection in Dubai is regulated, and rightly so. Dubai Municipality sets the rules for how waste is stored, transported and disposed of, and it must be handled by legitimate operators using proper vehicles and taken to approved facilities — never dumped by the roadside, tipped on an empty plot, or crammed into bins it does not belong in. Illegal dumping is easy to trace and can bring significant fines, and for a business it can also mean trouble with the landlord, the mall or the free zone.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A reliable collection company works entirely within that framework. It uses licensed vehicles, disposes of waste at approved sites, and — for landlords, property managers and businesses that need it — can provide a record of collection for compliance purposes. Choosing a compliant provider keeps the legal responsibility for your waste off your shoulders and safely with a professional who handles it correctly, which is one of the most underrated reasons to use a proper service in the first place.",
+      ],
+    },
+
+    { kind: "h2", text: "How to Choose a Reliable Waste Collection Company" },
+    {
+      kind: "p",
+      spans: [
+        "Reliability is the whole point of a collection service — a crew that does not turn up is worse than no booking at all. A handful of signs separate a dependable company from a risky one, and they are easy to check before you commit:",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Clear, flat pricing from photos — a trustworthy company quotes a single upfront price from pictures, so there are no surprises when the crew arrives.",
+        "Licensed and insured — proper licensing and insurance protect your property and mean the waste is disposed of legally at approved sites.",
+        "A straight answer on disposal — a company that can tell you how it segregates, recycles and disposes is one that does it properly.",
+        "Punctual, communicative crews — reliable timekeeping and a quick WhatsApp reply are the clearest day-to-day signs of a professional operation.",
+        "Flexible booking — the ability to handle both one-off and scheduled collections, and same-day pickups without a surcharge, shows real capacity.",
+        "Genuine local coverage — a company that actually works your area arrives faster and understands your building's access and community rules.",
+      ],
+    },
+
+    { kind: "h2", text: "Common Waste Collection Mistakes to Avoid" },
+    {
+      kind: "p",
+      spans: [
+        "Most waste-collection problems come down to a few avoidable mistakes. Steer clear of these and every pickup stays fast, legal and smooth:",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Overloading the chute or communal bins — they are for daily rubbish, and forcing a clear-out into them blocks them for neighbours and often breaks building rules.",
+        "Leaving waste in the corridor or beside the bins — most buildings forbid it, it is a fire and hygiene hazard, and dumped waste is easy to trace back to you.",
+        "Using an unlicensed operator that fly-tips — a suspiciously low rate can mean your waste is dumped illegally on an empty plot, with the fine landing on you.",
+        "Letting commercial waste build up — leaving a business's waste to accumulate risks tenancy breaches, pests and a poor impression on customers.",
+        "Not segregating anything — sending recyclable and reusable material straight to disposal wastes both the material and the opportunity to recycle.",
+        "Forgetting access and timing — not booking the service lift or loading bay can stall a collection, so flag your floor and building rules when you book.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Avoiding these is mostly about using a proper collection route from the start. A licensed crew that quotes a flat price from photos, turns up on time, does the lifting and disposes compliantly removes every one of these risks in a single booking.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Waste collection in Dubai is a come-to-you service — an insured crew clears general, recyclable, bulky and garden waste that your regular bins and chutes can't take.",
+    "It serves both residential and commercial properties: villas, apartments, offices, shops, cafés and clinics, from a one-off overflow to a full clear-out.",
+    "You can book a one-off pickup for a specific event or a scheduled collection for a property that produces waste steadily — or combine both.",
+    "Villas suit a single high-volume scheduled collection; apartments hinge on service-lift access; commercial premises need collection timed around business hours.",
+    "Same-day and on-demand pickup is widely available with no rush surcharge, and booking early gives the best chance of an afternoon slot.",
+    "Responsible companies segregate waste for recycling and reuse and dispose at approved facilities in line with Dubai Municipality rules — never fly-tipping.",
+    "Choose a licensed, insured, punctual company that quotes a flat price from photos and can tell you exactly where your waste ends up.",
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Service in Dubai for Waste Collection",
+    intro:
+      "Reliable waste collection is about a crew that turns up, clears everything and disposes of it properly — every time. Here is what you get with us for residential and commercial properties alike.",
+    points: [
+      {
+        title: "Residential and Commercial, One Team",
+        description:
+          "From a villa garden clear-out in Arabian Ranches to a scheduled office collection in Business Bay, our insured crews handle every waste type for homes and businesses with the same dependable, on-time service.",
+      },
+      {
+        title: "One-Off or Scheduled, Your Choice",
+        description:
+          "Book a single pickup for a move or a clear-out, or set up a regular scheduled collection so waste never builds up. We adapt to your property's rhythm rather than forcing you into a fixed plan.",
+      },
+      {
+        title: "Flat Price, No Rush Surcharge",
+        description:
+          "We quote a single flat price from your photos and charge the same for a same-day pickup as for a scheduled one. The number we agree is the number you pay, with nothing added on the day.",
+      },
+      {
+        title: "Segregated, Compliant Disposal",
+        description:
+          "We separate recyclables and reusable items and dispose at approved facilities in line with Dubai Municipality rules — never fly-tipping — and can provide a collection record for landlords and businesses.",
+      },
+    ],
+  },
+  faqs: [
+    {
+      q: "What is waste collection in Dubai?",
+      a: "Waste collection is a come-to-you service where an insured crew gathers the waste your standard bins and chutes can't take — general rubbish, recyclables, bulky items and garden waste — and takes it away for responsible disposal and recycling. It covers both residential and commercial properties, as a one-off pickup or a scheduled collection.",
+    },
+    {
+      q: "Do you handle both residential and commercial waste collection?",
+      a: "Yes. We collect waste from villas, apartments and family homes as well as offices, shops, cafés, salons and clinics. Whether it is a one-off clear-out or a recurring commercial arrangement, the same insured crew clears, lifts and disposes of the waste responsibly, timed to suit your property.",
+    },
+    {
+      q: "Can I book a one-off pickup or only a scheduled collection?",
+      a: "Either. A one-off pickup is ideal for a move, a decluttering, a garden clear-out or a sudden overflow. A scheduled collection suits a property that produces waste steadily, like an office or a café. Many customers combine both — a regular slot for routine waste and a one-off booking for anything larger.",
+    },
+    {
+      q: "What types of waste do you collect?",
+      a: "We collect general and mixed household or business rubbish, recyclable cardboard, paper, plastic, glass and metal, bulky items like old furniture and mattresses, and garden green waste such as clippings and branches. We handle non-hazardous waste and route each type correctly for recycling or approved disposal.",
+    },
+    {
+      q: "How much does waste collection cost in Dubai?",
+      a: "There is no fixed rate — the price depends on the volume and type of waste, whether it is a one-off or scheduled collection, the property type, and how easy the access is. A few bags cost far less than a full villa clear-out. Send photos on WhatsApp for a flat, upfront price before the crew arrives.",
+    },
+    {
+      q: "Can you collect waste the same day?",
+      a: "Usually, yes. If you message early with photos and your location, a nearby crew can often reach you within a few hours — ideal before a tenancy handover, inspection or reopening. Same-day collection should cost the same flat rate as a scheduled slot, with no rush surcharge.",
+    },
+    {
+      q: "What happens to my waste after collection — is it recycled?",
+      a: "A responsible company segregates it. We separate recoverable cardboard, paper, plastic, glass and metal for recycling, set aside usable items for reuse or donation, and send only what is genuinely unusable for approved final disposal. It is fair to ask any company where your waste ends up before you book.",
+    },
+    {
+      q: "Is your waste collection Dubai Municipality compliant?",
+      a: "It is. Dubai Municipality requires waste to be handled by legitimate operators and taken to approved facilities. We use licensed vehicles, dispose at approved sites, and can provide a record of collection for landlords, property managers and businesses — keeping the legal responsibility for the waste off your shoulders.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Waste does not have to become the bags the chute won't take, the garden pile drying out by the wall, or the storeroom overflow that eats into your business. Once you know that reliable waste collection in Dubai handles every waste type, on your schedule, with responsible disposal built in, keeping a property clear stops being a chore and becomes a single message and a booked slot.",
+    ],
+    [
+      "Whether it is a one-off pickup or a regular collection, for a villa, an apartment, an office or a shop, our ",
+      { text: "waste collection and removal", href: "/services/waste-removal-dubai" },
+      " team will turn up on time, clear it, and take it away for recycling or Dubai Municipality-compliant disposal — anywhere in the city.",
+    ],
+  ],
+  cta: {
+    heading: "Need reliable waste collection? Arrange a pickup today.",
+    paragraphs: [
+      [
+        "Stop working around an overflowing bin. WhatsApp us photos of the waste you need cleared, along with your area, floor and whether it's a one-off or a regular collection, and our insured Dubai crew will confirm a flat, upfront price and, where crews are free, collect the same day. Schedule a Pickup and we handle the gathering, the lifting and the responsible, compliant disposal — for residential and commercial properties across the city.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "garbage-removal-dubai",
+    "junk-removal-dubai-complete-guide",
+    "office-junk-removal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
   completeGuideJunkRemovalDubai,
   junkRemovalCostDubai,
@@ -3151,4 +3924,6 @@ export const blogPosts: BlogPost[] = [
   warehouseJunkRemovalDubai,
   mattressRemovalDubai,
   applianceRemovalDubai,
+  garbageRemovalDubai,
+  wasteCollectionDubai,
 ];
