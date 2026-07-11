@@ -26,7 +26,8 @@ export type ArticleBlock =
   | ContentBlock // h2 | p | ul | ol | groups (reused verbatim)
   | { kind: "h3"; text: string }
   | { kind: "quote"; text: string; cite?: string }
-  | { kind: "image"; src: string | StaticImageData; alt: string; caption?: string };
+  | { kind: "image"; src: string | StaticImageData; alt: string; caption?: string }
+  | { kind: "table"; headers: string[]; rows: string[][]; caption?: string };
 
 export type BlogPost = {
   slug: string;
@@ -177,6 +178,8 @@ function blockText(b: ArticleBlock): string {
       return b.items.map((g) => `${g.label} ${g.text}`).join(" ");
     case "image":
       return b.caption ?? "";
+    case "table":
+      return [...b.headers, ...b.rows.flat(), b.caption ?? ""].join(" ");
   }
 }
 

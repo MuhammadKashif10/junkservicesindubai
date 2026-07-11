@@ -112,6 +112,44 @@ export function ArticleContent({ blocks }: { blocks: ArticleBlock[] }) {
                 )}
               </figure>
             );
+          case "table":
+            return (
+              <figure key={i} className="mt-8">
+                <div className="overflow-x-auto rounded-2xl border border-border shadow-soft">
+                  <table className="w-full border-collapse text-left text-sm">
+                    <thead>
+                      <tr className="bg-surface">
+                        {b.headers.map((h, j) => (
+                          <th
+                            key={j}
+                            className="border-b border-border px-4 py-3 font-semibold text-foreground"
+                          >
+                            {h}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {b.rows.map((row, r) => (
+                        <tr key={r} className="even:bg-surface/50">
+                          {row.map((cell, c) => (
+                            <td
+                              key={c}
+                              className="border-b border-border px-4 py-3 align-top leading-relaxed text-muted-foreground last:border-0"
+                            >
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                {b.caption && (
+                  <figcaption className="mt-2 text-center text-sm text-muted-foreground">{b.caption}</figcaption>
+                )}
+              </figure>
+            );
         }
       })}
     </div>
