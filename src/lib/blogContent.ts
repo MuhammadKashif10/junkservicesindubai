@@ -9212,6 +9212,385 @@ export const bedRemovalDubai: BlogPost = {
   ],
 };
 
+// ─── Wardrobe Removal Dubai: Easy Collection of Old Wardrobes & Cabinets ───────
+export const wardrobeRemovalDubai: BlogPost = {
+  slug: "wardrobe-removal-dubai",
+  title: "Wardrobe Removal Dubai: Easy Collection of Old Wardrobes & Cabinets",
+  excerpt:
+    "A practical guide to wardrobe removal in Dubai — easy collection of freestanding, sliding-door, fitted and flat-pack wardrobes, chests and cabinets from apartments, villas and offices, how a crew dismantles and carries each part, preparing your bedroom, and responsible donation, resale and recycling.",
+  seoTitle: "Wardrobe Removal Dubai | Old Wardrobe & Cabinet Collection",
+  seoDescription:
+    "Professional wardrobe removal in Dubai — an insured crew dismantles and hauls away old wardrobes, cabinets, chests and closets from any apartment, villa or office. Flat, upfront price, same-day slots, responsible donation and recycling. WhatsApp us to book a pickup.",
+  featuredImage: "/blog/wardrobe-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Tall wooden wardrobes and a cabinet in a Dubai home ready for professional wardrobe removal and cabinet collection",
+  category: "Guides",
+  tags: [
+    "wardrobe removal Dubai",
+    "old wardrobe removal Dubai",
+    "wardrobe disposal Dubai",
+    "cabinet removal Dubai",
+    "wardrobe pickup Dubai",
+    "furniture collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-14",
+  updatedAt: "2026-07-14",
+  intro:
+    "A wardrobe is one of the biggest single things anyone has to clear out of a Dubai home. It is tall, heavy and built as one large box, and — like a bed — it rarely comes back out through the door it first went in by. A double or triple wardrobe that was carried into the bedroom in flat panels and built in place becomes an immovable wall the moment you try to shift it whole. A family upgrading the master bedroom in Dubai Marina is left with a mirrored sliding-door unit that will not fit down the corridor; a tenant leaving a villa in Arabian Ranches has fitted wardrobes and a spare-room cabinet to clear before handover; a serviced apartment in Business Bay refreshes its rooms and needs old closets gone before the new joinery arrives. In every case the problem is the same: how do you take apart something this large, carry the parts safely out of a managed building, and dispose of it responsibly — without cracking a mirror, gouging the walls or breaking the rules. That is exactly what professional wardrobe removal in Dubai is for. Rather than trying to walk a two-metre cabinet through a doorway it will never clear, you book a pickup and an insured crew dismantles the wardrobe, wraps and carries each panel, and hauls it all away — then donates, resells or recycles it wherever it can. This guide covers every kind of wardrobe and cabinet a crew removes, how the panels come apart, how apartment and villa pickups differ, how to prepare your room, and how donation, recycling and Dubai Municipality disposal rules work.",
+  quickAnswer:
+    "Wardrobe removal in Dubai is a collection service where an insured crew dismantles, carries and hauls away old wardrobes, cabinets, chests and closets from apartments, villas and offices. You share a photo on WhatsApp, agree a flat, upfront price, and the crew handles the disassembly and heavy lifting — often the same day — donating or reselling units in good condition and recycling the rest at Dubai Municipality-approved facilities.",
+  body: [
+    { kind: "h2", text: "What Is Wardrobe Removal in Dubai?" },
+    {
+      kind: "p",
+      spans: [
+        "Wardrobe removal is a dedicated collection service for one of the largest and heaviest items in any bedroom. A crew comes to your property, takes the wardrobe apart into its doors, side panels, shelves and rails, wraps and moves each component through doorways, stairwells and service lifts, loads it onto a vehicle, and takes it away for donation, resale, recycling or approved disposal. It is a specialised branch of ",
+        { text: "furniture removal in Dubai", href: "/services/furniture-removal-dubai" },
+        " geared to the two things that make wardrobes different from most bulky items: their sheer height and footprint, and the fact that they almost always have to be dismantled — and mirrored doors carefully handled — before they can leave the room.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It helps to separate a single-item pickup from a full clearout. This guide is about the wardrobe or cabinet itself — the unit you want gone. When a whole bedroom, home or office also needs its other furniture, appliances and general clutter cleared in the same visit, that broader job falls under ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " or wider ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        ". The two often combine, but knowing the difference helps you brief the crew accurately.",
+      ],
+    },
+
+    { kind: "h2", text: "Wardrobes, Cabinets and Closets We Remove" },
+    {
+      kind: "p",
+      spans: [
+        "\"Wardrobe\" covers a wide range of builds, and a capable crew is equipped for all of them in one visit. When you book, describe what you have so the team brings the right tools, wrapping and vehicle for the job.",
+      ],
+    },
+    { kind: "h3", text: "Freestanding Wooden Wardrobes" },
+    {
+      kind: "p",
+      spans: [
+        "The classic two- or three-door wooden wardrobe is the most common pickup. Old wardrobe removal is routine for a trained crew but genuinely hard to do alone: the unit is tall, top-heavy and joined by dozens of screws and cam locks, and a fully built cabinet simply will not turn the corner out of most Dubai bedrooms. The crew unscrews the doors, lifts out the shelves and rail, separates the side and back panels, and carries the wardrobe out in flat, manageable parts rather than forcing a built box through a doorway.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/wardrobe-removal-dubai-wardrobe-contents.webp",
+      alt: "Clothes on hangers being cleared from a wardrobe before wardrobe removal and furniture collection in Dubai",
+      caption:
+        "Clear the rail and shelves first — an empty wardrobe is faster, safer and cleaner for the crew to dismantle and carry out.",
+    },
+    { kind: "h3", text: "Sliding-Door and Mirrored Wardrobes" },
+    {
+      kind: "p",
+      spans: [
+        "Sliding-door wardrobes — often with full-length mirrored panels — are hugely popular in space-tight Dubai apartments because the doors don't swing into the room. They bring an extra consideration: the mirrored doors are heavy sheets of glass that must be lifted off their tracks and wrapped before anything else moves, so nothing cracks in a corridor or lift. A professional collection means removing the doors safely first, then dismantling the carcass behind them.",
+      ],
+    },
+    { kind: "h3", text: "Fitted and Built-In Wardrobes" },
+    {
+      kind: "p",
+      spans: [
+        "Fitted wardrobes are screwed to the wall and built into an alcove, so they cannot simply be lifted out — they have to be unfastened from the wall and taken apart panel by panel in place. This is common in villa master bedrooms and dressing rooms across Dubai, and it is the job people most often underestimate. A crew detaches the unit from its fixings, dismantles the internal rails, drawers and shelving, and clears the alcove so a new fit-out or a fresh wall can go in.",
+      ],
+    },
+    { kind: "h3", text: "Cabinets, Chests and Flat-Pack Units" },
+    {
+      kind: "p",
+      spans: [
+        "Beyond the wardrobe itself, crews clear the wider storage set: chests of drawers, tallboys, bedside cabinets, shoe cabinets and standalone closets, along with the flat-pack particleboard units that are so common in rented apartments. Cabinet removal is a routine part of a bedroom refresh or an end-of-tenancy clear-out, and a crew removes the whole set in one visit alongside wider ",
+        { text: "old furniture removal", href: "/blog/old-furniture-removal-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Why Wardrobes Have to Come Apart First" },
+    {
+      kind: "p",
+      spans: [
+        "A wardrobe is not one solid object — it is a set of large panels screwed and cam-locked together, and that is exactly why it cannot simply be carried out whole. A built double or triple unit is taller and wider than almost every bedroom doorway in Dubai, and a rigid carcass will not pivot around the tight turn from a bedroom into a corridor or onto a landing. Trying to force an assembled wardrobe through a door is how walls get gouged, panels get cracked, and mirrored doors shatter.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Handled properly, the wardrobe is taken apart before anything is moved: mirrored or heavy doors are lifted off and wrapped, the internal rails and shelves come out, and the side, back and top panels are separated and carried out flat. This is faster, cleaner and far safer than muscling a whole cabinet through the building — and it protects your walls, your lift and the unit itself if it is going on to be donated or resold. It is skilled, methodical work, and it is the core of what a professional wardrobe pickup actually does.",
+      ],
+    },
+    {
+      kind: "quote",
+      text: "A wardrobe is a flat-pack in reverse. Getting one out cleanly is about taking the panels apart properly first — not forcing a built cabinet through a doorway it will never fit.",
+      cite: "Junk Services Dubai",
+    },
+
+    { kind: "h2", text: "Wardrobe Types at a Glance" },
+    {
+      kind: "p",
+      spans: [
+        "Every wardrobe is a little different, and the type shapes the disassembly, the number of parts and the care needed. This quick comparison covers the units a crew handles most across Dubai homes.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Wardrobe type", "Common in", "How it comes apart", "Removal note"],
+      rows: [
+        ["Freestanding wooden", "Apartments and villas", "Unscrew doors, panels and shelves", "Tall and top-heavy; carried out flat"],
+        ["Sliding-door / mirrored", "Space-tight apartments", "Lift doors off the track first", "Glass doors wrapped before anything moves"],
+        ["Fitted / built-in", "Villa master bedrooms", "Unfasten from the wall, panel by panel", "Screwed to the wall; taken apart in place"],
+        ["Chest of drawers / tallboy", "Bedrooms and dressing rooms", "Remove drawers, then lift the carcass", "Heavier than it looks when full"],
+        ["Flat-pack particleboard", "Rented apartments", "Unscrew cam locks; panels rarely reused", "Often only fit for recycling once apart"],
+      ],
+      caption:
+        "How common wardrobe and cabinet types come apart and what to plan for — your crew confirms the approach from a photo before the visit.",
+    },
+
+    { kind: "h2", text: "Apartment Wardrobe Collection vs Villa Wardrobe Pickup" },
+    {
+      kind: "p",
+      spans: [
+        "Where your wardrobe lives shapes how it is collected. The unit may be identical, but a high-floor apartment and a two-storey villa present very different access challenges — and a crew that works across Dubai plans for both.",
+      ],
+    },
+    { kind: "h3", text: "Apartment Wardrobe Collection" },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai tower, the dismantled wardrobe has to travel from the bedroom, into the service lift and out to the vehicle — all within the building's rules. An apartment wardrobe collection means taking the unit apart in the room so the panels and doors fit the lift and doorways, wrapping any mirrored doors so nothing cracks in a shared corridor, booking the service lift with building management where required, and protecting the walls on the way out. Towers across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", ",
+        { text: "JBR", href: "/areas/jbr" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " each run slightly differently, and an experienced crew already knows how to work with tower management rather than around it.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/wardrobe-removal-dubai-bedroom-clearance.webp",
+      alt: "Premium Dubai apartment bedroom with fitted storage ready for wardrobe collection and bedroom clearance",
+      caption:
+        "In apartments, the wardrobe is dismantled in the room so the panels and mirrored doors fit the service lift and clear the doorways cleanly.",
+    },
+    { kind: "h3", text: "Villa Wardrobe Pickup" },
+    {
+      kind: "p",
+      spans: [
+        "Villas trade lift constraints for stairs, multiple bedrooms and often several wardrobes at once — including fitted units screwed into dressing rooms. A villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " may have a master fitted wardrobe, children's-room closets and a guest-room cabinet spread across two floors. Villa wardrobe pickup is about manpower and safe technique — unfastening built-in units and carrying tall panels down a turning staircase without scraping walls — and clearing several wardrobes in one coordinated visit.",
+      ],
+    },
+
+    { kind: "h2", text: "How Wardrobe Removal Works, Step by Step" },
+    {
+      kind: "p",
+      spans: [
+        "Booking a wardrobe pickup is quick and predictable, whether it is a single unit or a whole villa of closets. From first message to a cleared bedroom, the process runs like this:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Share a photo and details — send a picture of the wardrobe, its size and type, whether it is fitted or mirrored, your floor and building, and any access notes such as a service-lift booking on WhatsApp.",
+        "Get a flat, upfront price — a single price confirmed from the size, type and access, agreed before the crew begins, with no surprises on the day.",
+        "Choose a slot — pick a time that suits you, often the same day or next day, and we confirm the visit.",
+        "The crew dismantles, wraps and loads — an insured team removes the doors, unfastens any wall fixings, takes the carcass apart, wraps each panel, and carries it out through doorways, stairs or the service lift, protecting your walls and floors.",
+        "Responsible disposal — wardrobes in good condition are routed for donation or resale, and the rest are recycled or disposed of at Dubai Municipality-approved facilities.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing Your Bedroom for Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A crew does the heavy work, including the disassembly, but a little preparation makes the pickup faster and cleaner. Before the team arrives, run through this reader checklist:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Empty the wardrobe — clear the hanging rail, shelves and any hooks so the unit is completely empty before the crew arrives.",
+        "Clear the drawers — empty any chest, tallboy or internal drawers, and check the top of the wardrobe for stored boxes and bags.",
+        "Set aside anything you're keeping — separate clothes, hangers or fittings you want to keep so nothing leaves by mistake.",
+        "Take clear photos — a picture of the wardrobe and the route out lets the crew confirm the price and bring the right team and tools.",
+        "Flag mirrors and fixings — tell us if the unit has mirrored doors or is screwed to the wall, so the crew brings the right wrapping and approach.",
+        "Clear the path — move side tables, lamps, rugs and other obstacles out of the route between the bedroom and the door.",
+        "Book the lift — for an apartment, reserve the service lift and any loading slot with building management for your chosen time.",
+      ],
+    },
+
+    { kind: "h2", text: "Where Your Old Wardrobe Goes: Donation, Resale and Recycling" },
+    {
+      kind: "p",
+      spans: [
+        "A responsible pickup does not send every wardrobe to a landfill. A solid unit in good, clean condition still has plenty of life left, so the first question is always whether it can be reused — donated to someone who needs it, or passed on for resale — rather than thrown away. Where a wardrobe is worn, broken or made of particleboard that will not survive a second build, it is separated into materials instead: timber, board and metal fittings are sent for recycling, and the components are diverted from disposal wherever possible.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/wardrobe-removal-dubai-donation.webp",
+      alt: "Wooden cabinet and furniture pieces prepared for donation and resale representing responsible furniture collection in Dubai",
+      caption:
+        "Solid wardrobes and cabinets in good condition are routed for donation or resale first, keeping usable furniture in circulation.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Handled this way, old wardrobe removal keeps usable furniture in circulation and valuable material out of general waste. It is the same responsible-disposal standard behind our broader ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " work, and it is what separates a professional collection from someone simply dragging a cabinet to the nearest skip.",
+      ],
+    },
+
+    { kind: "h2", text: "Dubai Municipality Disposal Guidelines" },
+    {
+      kind: "p",
+      spans: [
+        "What happens to your wardrobe after it leaves is the real test of a pickup. Bulky furniture in Dubai cannot be left beside the communal bins or dumped on an empty plot — both are against Dubai Municipality rules, are traceable, and can carry significant fines, and for tenants can also mean trouble with building management. A large wardrobe left in a corridor or loading bay is exactly the kind of bulky item that draws a warning from the tower quickly. Disposal is meant to go through licensed collectors using proper vehicles, with items taken to Dubai Municipality-approved facilities where reusable furniture is diverted for donation and the rest is sorted for recycling and disposal. A professional company works within that framework, takes the responsibility for your old wardrobe off your hands, and can provide a record of collection where you need one — keeping you on the right side of the rules and out of a dispute with your landlord or tower management.",
+      ],
+    },
+
+    { kind: "h2", text: "Wardrobe Removal Across Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "A dependable service covers the whole city while staying close to each community. Whether you are clearing an apartment in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " or ",
+        { text: "JBR", href: "/areas/jbr" },
+        ", a high-rise home in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", or a villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ", a crew is rarely far away and understands how these towers and communities work. That reach also means wardrobe removal can be combined with wider furniture and ",
+        { text: "same-day junk removal", href: "/services/same-day-junk-removal-dubai" },
+        " in one visit — the same standard whether it is a single cabinet or a whole home of wardrobes.",
+      ],
+    },
+
+    { kind: "h2", text: "What Wardrobe Removal Costs in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "There is no single fixed rate for wardrobe removal, because no two pickups are identical. The price reflects the size and type of unit — a single chest of drawers versus a large mirrored sliding-door wardrobe or a fitted unit screwed to the wall — the access at your property, and whether you need other furniture cleared at the same time. A freestanding wardrobe from an accessible ground-floor room is a simpler job than a built-in unit dismantled in place or several cabinets carried down from an upper villa floor. Rather than a vague estimate, the honest approach is a flat, upfront price: send a photo and your building details on WhatsApp, and the price is confirmed and fixed before the crew starts, so there is nothing added on the day.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Wardrobe removal in Dubai is a dedicated pickup — an insured crew dismantles, wraps, carries and hauls away old wardrobes, cabinets, chests and closets, so you never wrestle a tall unit apart or drag it down a stairwell yourself.",
+    "Crews handle every type: freestanding wooden wardrobes, sliding-door and mirrored units, fitted built-in wardrobes, and chests, tallboys and flat-pack cabinets.",
+    "Wardrobes almost always have to be taken apart first — a built double unit is taller and wider than most doorways, and forcing it through is how walls, panels and mirrors get damaged.",
+    "Mirrored doors are heavy glass that must be lifted off and wrapped first; fitted units are unfastened from the wall and dismantled panel by panel in place.",
+    "Prepare by emptying the rail, shelves and drawers, setting aside anything you're keeping, and flagging mirrors or wall fixings before the crew arrives.",
+    "Wardrobes in good condition are donated or resold first; worn, broken or particleboard units are recycled as timber, board and metal.",
+    "Dubai Municipality rules require disposal through licensed collectors to approved facilities — a compliant crew handles the responsibility for you.",
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Service in Dubai for Wardrobe Removal",
+    intro:
+      "When you need a bulky wardrobe gone cleanly, without the scraped walls, the cracked mirror or the half-dismantled carcass on the floor, you want a crew that handles the disassembly, the wrapping, the lifting and the responsible disposal. Here is what you get with us across Dubai.",
+    points: [
+      {
+        title: "Skilled Disassembly Handled for You",
+        description:
+          "Our insured crews remove doors, unfasten built-in units from the wall, take out rails and drawers, and separate the panels — the fiddly, methodical work that turns an impossible-to-move wardrobe into flat parts that carry out cleanly.",
+      },
+      {
+        title: "Careful, Mirror-Safe Carrying",
+        description:
+          "We lift mirrored and glass doors off first, wrap each panel, and carry tall carcasses out through tight doorways, stairwells and service lifts — protecting your walls, floors and the unit itself if it is going on to be donated.",
+      },
+      {
+        title: "Same-Day and Flexible Slots",
+        description:
+          "Need it gone today? We offer same-day and next-day pickups and can work around your schedule, including after-hours slots for serviced apartments and buildings with strict access windows.",
+      },
+      {
+        title: "Donation, Recycling and Compliant Disposal",
+        description:
+          "We route wardrobes in good condition for donation or resale, recycle timber, board and metal fittings, work entirely within Dubai Municipality rules, and never fly-tip — with a record of collection available for your files or your landlord.",
+      },
+    ],
+  },
+  faqs: [
+    {
+      q: "How do I book wardrobe removal in Dubai?",
+      a: "Message us on WhatsApp with a photo of the wardrobe, its size and type, whether it is fitted or has mirrored doors, your floor and building, and any access notes such as a service-lift booking. We confirm a flat, upfront price from the size, type and access, and schedule a slot that suits you — often the same day or next day. Our insured crew then dismantles, wraps, carries and hauls the wardrobe away, so all you do is empty it and point.",
+    },
+    {
+      q: "Do you dismantle the wardrobe, or do I need to take it apart first?",
+      a: "We take it apart for you — disassembly is a core part of the service. Our crew removes the doors, unfastens any wall fixings, takes out the rails and shelves, and separates the panels, then carries each part out flat. You do not need to dismantle anything or own any tools; just empty the wardrobe and clear the drawers before we arrive, and we handle the rest.",
+    },
+    {
+      q: "Can you remove a fitted or built-in wardrobe?",
+      a: "Yes. Fitted wardrobes screwed into an alcove or dressing room are among the units we handle most, especially in villas. Our crew unfastens the unit from the wall, dismantles the internal rails, drawers and shelving, and takes the carcass apart panel by panel in place, then clears the alcove so a new fit-out or a fresh wall can go in. This built-in work is exactly the kind of job that is awkward to do yourself and routine for a trained team.",
+    },
+    {
+      q: "Can you handle wardrobes with heavy mirrored sliding doors?",
+      a: "Yes. Mirrored and sliding-door wardrobes are common in Dubai apartments, and our crew handles the glass safely. We lift the mirrored doors off their tracks and wrap them before anything else moves, so nothing cracks in a corridor or lift, then dismantle the carcass behind them. Handling heavy glass doors is precisely the part that is risky to attempt alone and standard for our teams.",
+    },
+    {
+      q: "Do you offer same-day wardrobe pickup in Dubai?",
+      a: "In most cases, yes. We keep slots open for same-day and next-day wardrobe removal across Dubai, subject to crew availability and your building's access rules. If you need a wardrobe gone quickly — before new joinery is fitted, a move, or an end-of-tenancy handover — send a photo on WhatsApp and we will confirm the earliest slot we can reach you.",
+    },
+    {
+      q: "Can you collect a wardrobe from a high-floor apartment?",
+      a: "Yes. Apartment wardrobe collection is a core part of what we do. We take the unit apart in the room so the panels and doors fit your doorways and the service lift, wrap any mirrored doors, coordinate any lift booking with building management, and protect the shared corridors as we carry the parts out. We work with your tower's rules and access windows, so the pickup goes smoothly without a run-in with building security.",
+    },
+    {
+      q: "What happens to my old wardrobe after collection?",
+      a: "A wardrobe in good, clean condition is routed for donation or resale first, so it can be reused rather than thrown away. Where a unit is worn, broken or made of particleboard that will not survive a second build, it is separated into materials — timber, board and metal fittings are sent for recycling and the components are diverted from disposal wherever possible. This is why a wardrobe should never be left by the bins, and why choosing a compliant operator that uses Dubai Municipality-approved facilities matters.",
+    },
+    {
+      q: "How much does wardrobe removal in Dubai cost?",
+      a: "There is no fixed rate — the price depends on the size and type of wardrobe, whether it is fitted or mirrored, the access at your property, and whether you need other furniture cleared at the same time. A single chest of drawers from an accessible room costs far less than a large fitted wardrobe dismantled in place or several units carried down from an upper villa floor. Send a photo and your building details on WhatsApp for a flat, upfront price that is confirmed and fixed before the crew begins.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An old wardrobe should not sit half-emptied in the corner of a room because moving it feels impossible — or end up dumped where it breaks the rules and the fines can follow. Whether it is a single chest of drawers, a large mirrored sliding-door unit, or a fitted wardrobe screwed into a villa dressing room, a professional pickup turns a tall, bolted-together job into a scheduled slot and a cleared bedroom — with the unit taken apart properly, good cabinets donated, the rest recycled, and disposal handled to Dubai Municipality standards.",
+    ],
+    [
+      "When you are ready, our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " team collects wardrobes, cabinets and closets from apartments, villas and offices right across Dubai, ready to handle the disassembly, the building access and the responsible disposal. WhatsApp Us a photo of your wardrobe, and Schedule a Pickup at a flat, upfront price.",
+    ],
+  ],
+  cta: {
+    heading: "Old wardrobe to shift? Schedule a Pickup and we'll take it apart and carry it out.",
+    paragraphs: [
+      [
+        "Don't wrestle a tall cabinet apart or risk cracking a mirrored door on the stairs. WhatsApp Us a photo of your wardrobe along with your building and floor, and our insured crew will confirm a flat, upfront price and the earliest slot we can reach you — often the same day. Book a Pickup and we handle the disassembly, the wrapping, the lift and doorway access, the loading, and the responsible donation, recycling and Dubai Municipality-compliant disposal — easy wardrobe removal across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "bed-removal-dubai",
+    "old-furniture-removal-dubai",
+    "furniture-disposal-dubai",
+  ],
+};
+
 // ─── Electronics Disposal Dubai: Responsible Removal of E-Waste & Old Devices ──
 export const electronicsDisposalDubai: BlogPost = {
   slug: "electronics-disposal-dubai",
@@ -9557,7 +9936,775 @@ export const electronicsDisposalDubai: BlogPost = {
   ],
 };
 
+// ─── TV Disposal Dubai: Responsible Collection & Recycling of Old Televisions ──
+export const tvDisposalDubai: BlogPost = {
+  slug: "tv-disposal-dubai",
+  title:
+    "TV Disposal Dubai: Responsible Collection & Recycling of Old Televisions",
+  excerpt:
+    "A practical guide to TV disposal in Dubai — responsible collection and recycling of old LED, LCD, OLED, smart and CRT televisions from homes and offices, why screens are fragile and regulated e-waste, how to wipe a smart TV and prepare it, and Dubai Municipality-compliant recycling.",
+  seoTitle: "TV Disposal Dubai | Old Television Removal & Recycling",
+  seoDescription:
+    "Responsible TV disposal in Dubai — an insured crew collects and recycles old LED, LCD, OLED, smart and CRT televisions from any home or office, with careful screen handling, certified recycling and Dubai Municipality-compliant disposal. WhatsApp us to book a pickup.",
+  featuredImage: "/blog/tv-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Old television left in an empty room ready for responsible TV disposal and television recycling in Dubai",
+  category: "Guides",
+  tags: [
+    "TV disposal Dubai",
+    "old TV disposal Dubai",
+    "television removal Dubai",
+    "TV recycling Dubai",
+    "electronics disposal Dubai",
+    "TV pickup Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-14",
+  updatedAt: "2026-07-14",
+  intro:
+    "A television is one of the trickiest things to get rid of in any Dubai home. It is large and fragile, it is heavier than it looks, and — unlike a bag of household rubbish — it is regulated e-waste that the law says cannot simply go in the bin. Screens replace faster than almost any other appliance: a family in Dubai Marina upgrades the living-room set to a bigger 4K panel and is left with a perfectly heavy old one leaning against the wall; a villa in Jumeirah clears a bedroom of an ageing LCD and a dusty CRT from the store room; an office or hotel in Business Bay refreshes its meeting rooms and lobby and needs a dozen wall-mounted screens gone before the new ones are fitted. In every case the question is the same: how do you get a bulky, breakable screen down off a wall or out of a cabinet, carry it safely out of a managed building, and dispose of it in a way that is legal and responsible — without cracking the panel or breaking the rules. That is exactly what professional TV disposal in Dubai is for. Rather than wrestling a large screen into a lift or risking a fine by leaving it beside the bins, you book a pickup and an insured crew unmounts the TV, wraps and carries it out, and hauls it away — then routes it for certified recycling and Dubai Municipality-compliant disposal. This guide covers every kind of television a crew removes, why screens need careful handling, how home and office pickups differ, how to wipe and prepare a smart TV, and how recycling and the local rules work.",
+  quickAnswer:
+    "TV disposal in Dubai is a collection service where an insured crew removes and recycles old televisions — LED, LCD, OLED, smart and older CRT sets — from homes and offices. You share a photo on WhatsApp, agree a flat, upfront price, and the crew unmounts the screen, wraps and carries it out — often the same day — before routing it for certified recycling and Dubai Municipality-compliant disposal, with any smart-TV accounts and data handled responsibly.",
+  body: [
+    { kind: "h2", text: "What Is TV Disposal in Dubai?" },
+    {
+      kind: "p",
+      spans: [
+        "TV disposal is a dedicated collection service for one of the bulkiest and most fragile pieces of e-waste in any home or workplace. A crew comes to your property, unmounts the television from its wall bracket or lifts it out of its cabinet, wraps the screen, carries it through doorways, stairwells and service lifts, loads it onto a vehicle, and takes it away for certified recycling and approved disposal. It is a specialised branch of ",
+        { text: "electronics disposal in Dubai", href: "/blog/electronics-disposal-dubai" },
+        " — itself part of wider ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        " — geared to the two things that make a TV different from ordinary bulky waste: a large, breakable panel that must not be cracked, and the fact that a television is regulated e-waste containing materials that have to be recovered rather than dumped.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It helps to separate a single-item pickup from a full clearout. This guide is about the television itself — the screen you want gone. When a whole living room, home or office also needs its furniture, appliances and general clutter cleared in the same visit, that broader job falls under ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " or wider ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        ". The two often combine — a room refresh is rarely just the TV — but knowing the difference helps you brief the crew accurately.",
+      ],
+    },
+
+    { kind: "h2", text: "Televisions We Remove" },
+    {
+      kind: "p",
+      spans: [
+        "\"TV\" covers a wide range of sets, from wafer-thin modern panels to heavy older boxes, and a capable crew is equipped for all of them in one visit. When you book, describe what you have so the team brings the right wrapping, tools and vehicle for the job.",
+      ],
+    },
+    { kind: "h3", text: "LED, LCD and OLED Flat-Screen TVs" },
+    {
+      kind: "p",
+      spans: [
+        "Modern flat-screen televisions — LED, LCD and OLED panels — are the most common pickup. They look light, but a large screen is awkward, top-heavy and surprisingly easy to crack if it flexes or is set down on an edge. LED and LCD TV disposal is routine for a trained crew but genuinely risky to do alone, especially with a big panel coming off a high wall mount. The crew supports the screen flat, wraps it, and carries it out without stressing the glass.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/tv-disposal-dubai-flat-screen.webp",
+      alt: "Large wall-mounted flat-screen smart TV in a Dubai home ready for TV disposal and television recycling",
+      caption:
+        "Large LED, LCD and OLED panels look light but crack easily — a crew unmounts and wraps each screen before it moves.",
+    },
+    { kind: "h3", text: "Smart TVs and Connected Screens" },
+    {
+      kind: "p",
+      spans: [
+        "Most modern sets are smart TVs, signed into streaming, shopping and account apps and often paired to your home network. That makes them more like a computer than an old television: before a smart TV leaves, it should be signed out and factory-reset so your accounts and viewing data do not go with it. A responsible collection treats a connected screen with that in mind, and we always recommend you wipe it first — the same care you would give ",
+        { text: "electronics disposal", href: "/blog/electronics-disposal-dubai" },
+        " for any device that stores your information.",
+      ],
+    },
+    { kind: "h3", text: "Older CRT and Plasma Televisions" },
+    {
+      kind: "p",
+      spans: [
+        "Plenty of Dubai homes and store rooms still hide an older set — a bulky CRT box or an early plasma. These are far heavier than they look: a CRT contains leaded glass and a heavy tube, while plasma screens are dense and fragile. Old TV disposal for these units is exactly the kind of job that should not go to the general bin, both because of the weight and because the leaded glass must be processed correctly. A crew lifts and loads them safely and routes them to an approved recycler.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/tv-disposal-dubai-old-tvs.webp",
+      alt: "Old CRT television set representing old TV disposal and television recycling in Dubai",
+      caption:
+        "Older CRT and plasma sets are far heavier than they look and contain leaded glass — handled and processed, never binned.",
+    },
+    { kind: "h3", text: "Office, Hotel and Commercial Screens" },
+    {
+      kind: "p",
+      spans: [
+        "Beyond the household set, crews clear screens in bulk: meeting-room and lobby displays, digital signage, hotel-room TVs and the monitors that sit alongside them. Businesses replace these during fit-outs, refreshes and relocations, and a crew removes the whole batch in one visit — coordinating service-lift and loading-bay access as part of the job, often alongside wider ",
+        { text: "office junk removal", href: "/blog/office-junk-removal-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Why Screens Need Careful Handling" },
+    {
+      kind: "p",
+      spans: [
+        "A television is not just another bulky item — it is a large sheet of glass and electronics that fails the moment it is handled carelessly, and that is exactly why it should not be dragged out or balanced in a lift on its own. A modern panel can crack from a small flex or a knock on a doorframe, an OLED or plasma screen is even less forgiving, and a heavy CRT can injure someone who lifts it the wrong way. Getting a screen down off a wall mount, in particular, is a two-person job that goes wrong quickly when it is attempted solo on a stool.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "There is a second reason care matters: what is inside. Televisions contain circuit boards, backlights, leaded glass in older sets and other materials that make them regulated e-waste, not general rubbish — and the same boards hold valuable metals like copper worth recovering. Handled properly, the screen is unmounted, wrapped and carried out flat, then sent for correct recycling rather than crushed in a bin lorry where the glass shatters and the materials are lost.",
+      ],
+    },
+    {
+      kind: "quote",
+      text: "A TV is a big sheet of glass wrapped around regulated e-waste. Getting one out cleanly is about supporting the panel and wrapping it — not tipping it into a lift and hoping.",
+      cite: "Junk Services Dubai",
+    },
+
+    { kind: "h2", text: "TV Types at a Glance" },
+    {
+      kind: "p",
+      spans: [
+        "Every set is a little different, and the type shapes the handling, the weight and the preparation. This quick comparison covers the televisions a crew handles most across Dubai homes and offices.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["TV type", "Common in", "Main concern", "Prep step"],
+      rows: [
+        ["LED / LCD flat-screen", "Living rooms, bedrooms", "Large panel cracks if it flexes", "Unmount and note the screen size"],
+        ["OLED panel", "Premium living rooms", "Very thin; easy to damage", "Handle flat; keep the original box if you have it"],
+        ["Smart TV", "Most modern homes", "Accounts and viewing data", "Sign out and factory-reset first"],
+        ["CRT / plasma", "Store rooms, older homes", "Heavy; leaded or dense glass", "Note the weight and location for access"],
+        ["Office / commercial screens", "Offices, hotels, signage", "Volume and wall mounts", "Confirm how many and where they're fixed"],
+      ],
+      caption:
+        "The main concern and a simple prep step for each type of television — your crew confirms the details from a photo before the visit.",
+    },
+
+    { kind: "h2", text: "Home TV Collection vs Office Screen Pickup" },
+    {
+      kind: "p",
+      spans: [
+        "Where your TV lives shapes how it is collected. The screen may be identical, but a family living room and a floor of office displays present very different jobs — and a crew that works across Dubai plans for both.",
+      ],
+    },
+    { kind: "h3", text: "Home TV Collection" },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai apartment or villa, the TV usually has to come off a wall mount or out of a media unit, then travel through the home, into the service lift and out to the vehicle — all within the building's rules. A home TV collection means unmounting the screen safely, wrapping it so nothing cracks in a shared corridor, booking the service lift with building management where required, and protecting the walls on the way out. Homes across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", ",
+        { text: "JBR", href: "/areas/jbr" },
+        " and ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " each run slightly differently, and an experienced crew already knows how to work with tower management rather than around it.",
+      ],
+    },
+    { kind: "h3", text: "Office and Commercial Screen Pickup" },
+    {
+      kind: "p",
+      spans: [
+        "Offices, hotels and retail spaces bring volume and coordination instead of a single screen. A workplace in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " or ",
+        { text: "DIFC", href: "/areas/difc" },
+        " may have meeting-room displays, lobby signage and dozens of desk monitors to clear during a fit-out or move. Office screen pickup is about handling the batch safely, unmounting fixed displays, coordinating service-lift and loading-bay access, and — where the screens are connected or store data — clearing them responsibly, with a record of collection where a business needs one.",
+      ],
+    },
+
+    { kind: "h2", text: "How TV Disposal Works, Step by Step" },
+    {
+      kind: "p",
+      spans: [
+        "Booking a TV pickup is quick and predictable, whether it is a single screen or a whole office of displays. From first message to a cleared wall, the process runs like this:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Share a photo and details — send a picture of the TV, its size and type, whether it is wall-mounted, your floor and building, and any access notes such as a service-lift booking on WhatsApp.",
+        "Get a flat, upfront price — a single price confirmed from the size, type and access, agreed before the crew begins, with no surprises on the day.",
+        "Choose a slot — pick a time that suits you, often the same day or next day, and we confirm the visit.",
+        "The crew unmounts, wraps and loads — an insured team takes the screen off the wall or out of the unit, wraps it, and carries it out through doorways, stairs or the service lift, protecting your walls and floors.",
+        "Responsible disposal — the television is routed for certified recycling, with any leaded glass and materials handled correctly at Dubai Municipality-approved facilities.",
+      ],
+    },
+
+    { kind: "h2", text: "How to Prepare Your TV for Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A crew does the heavy work, including the unmounting, but a few minutes of preparation protects your data and makes the pickup faster and safer. Before the team arrives, run through this checklist:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Sign out and factory-reset a smart TV — log out of streaming, shopping and account apps and reset the set so your data does not leave with it.",
+        "Unplug and unhook cables — switch off at the wall, unplug the power and disconnect any HDMI, aerial and soundbar cables.",
+        "Gather the accessories — round up the remote, power lead, wall bracket and any streaming stick or set-top box so they go in the same collection.",
+        "Keep the box if you have it — for an OLED or a screen you hope can be reused, the original packaging protects the panel best.",
+        "Note the mount and location — tell us if the TV is wall-mounted and on which floor, so the crew brings the right tools and manpower.",
+        "Clear the path — move media units, consoles and other obstacles out of the route between the screen and the door.",
+        "Book the lift — for an apartment or office, reserve the service lift and any loading slot with building management for your chosen time.",
+      ],
+    },
+
+    { kind: "h2", text: "Where Your Old TV Goes: Recycling and Recovery" },
+    {
+      kind: "p",
+      spans: [
+        "A responsible pickup does not send your television to a landfill. A TV is a surprisingly rich recycling stream — a single set contains steel, aluminium, copper, plastics, circuit boards, glass and, in older units, leaded components — and much of it can be recovered once the screen is processed correctly. The set is dismantled so the metals and materials are separated for recycling, the circuit boards are handled as e-waste, and the hazardous parts, such as the leaded glass in a CRT, are dealt with safely rather than left to shatter in general waste.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/tv-disposal-dubai-recycling.webp",
+      alt: "Television circuit board and components sorted for TV recycling and electronics materials recovery in Dubai",
+      caption:
+        "Inside every TV is a rich recycling stream — copper, aluminium, boards and glass recovered once the set is processed correctly.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Handled this way, old TV disposal keeps valuable material in circulation and hazardous substances out of the environment. It is the same responsible-disposal standard behind our broader ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " work, and it is what separates a professional, compliant collection from someone simply hauling a screen to the nearest skip.",
+      ],
+    },
+
+    { kind: "h2", text: "Dubai Regulations and Municipality Disposal Guidelines" },
+    {
+      kind: "p",
+      spans: [
+        "What happens to your television after it leaves is the real test of a pickup. TVs are treated as regulated e-waste in Dubai, not general rubbish — a screen cannot be left beside the communal bins or dumped on an empty plot, both of which are against Dubai Municipality rules, are traceable, and can carry significant fines, and for tenants can also mean trouble with building management. Because televisions contain circuit boards, leaded glass and other hazardous parts, they carry an extra layer of environmental responsibility on top of the bulky-waste rules. Disposal is meant to go through licensed collectors and approved e-waste recyclers, with sets taken to Dubai Municipality-approved facilities where the hazards are contained and the materials are recycled. For an office or hotel clearing screens in volume, this also matters for compliance, which is why a record of collection is often needed. A professional company works within that framework, takes the legal and environmental responsibility off your hands, and can provide that record where you need one.",
+      ],
+    },
+
+    { kind: "h2", text: "TV Disposal Across Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "A dependable service covers the whole city while staying close to each community and business district. Whether you are clearing a home in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " or ",
+        { text: "JBR", href: "/areas/jbr" },
+        ", a villa in ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ", or an office in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " or ",
+        { text: "DIFC", href: "/areas/difc" },
+        ", a crew is rarely far away and understands how these towers and offices work. That reach also means TV disposal can be combined with wider electronics, appliance and ",
+        { text: "same-day junk removal", href: "/services/same-day-junk-removal-dubai" },
+        " in one visit — the same standard whether it is a single old set or a whole office of screens.",
+      ],
+    },
+
+    { kind: "h2", text: "What TV Disposal Costs in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "There is no single fixed rate for TV disposal, because no two pickups are identical. The price reflects the size and type of set — a single flat-screen versus a heavy CRT or a batch of office displays — whether it is wall-mounted, the access at your property, and whether you need other electronics or furniture cleared at the same time. A single TV from an accessible living room is a simpler job than a large screen unmounted from a high wall or a dozen displays carried out of a high-rise office. Rather than a vague estimate, the honest approach is a flat, upfront price: send a photo and your building details on WhatsApp, and the price is confirmed and fixed before the crew starts, so there is nothing added on the day.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "TV disposal in Dubai is a dedicated e-waste pickup — an insured crew unmounts, wraps, carries and hauls away old televisions, then routes them for certified recycling and compliant disposal.",
+    "Crews handle every type: LED, LCD and OLED flat-screens, smart TVs, older CRT and plasma sets, and office, hotel and commercial screens.",
+    "A television is a large, fragile panel that cracks easily and is heavier than it looks — getting one down off a wall mount safely is the part that goes wrong when it is attempted alone.",
+    "A smart TV is more like a computer: sign out and factory-reset it before collection so your accounts and viewing data do not leave with the screen.",
+    "TVs are regulated e-waste in Dubai — circuit boards and leaded CRT glass are hazardous if dumped, while copper and other metals are worth recovering, so they must be recycled, not binned.",
+    "Prepare by wiping a smart TV, unplugging cables, gathering the remote and bracket, and noting whether the set is wall-mounted.",
+    "Dubai Municipality rules require disposal through licensed collectors to approved e-waste recyclers, with a record of collection for businesses that need one.",
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Service in Dubai for TV Disposal",
+    intro:
+      "When you need an old television gone safely — without a cracked panel, a strained back or the risk of breaking the rules — you want a crew that handles the unmounting, the careful carrying, the data-safe smart-TV handling and the certified recycling. Here is what you get with us across Dubai.",
+    points: [
+      {
+        title: "Safe Unmounting and Screen-Safe Carrying",
+        description:
+          "Our insured crews take televisions off wall brackets and out of media units, wrap each screen, and carry it out flat through tight doorways, stairwells and service lifts — the fragile, top-heavy work you should never attempt alone.",
+      },
+      {
+        title: "Data-Safe Smart-TV Handling",
+        description:
+          "Modern sets are signed into accounts and store viewing data, so we treat a smart TV with your privacy in mind and always recommend you sign out and factory-reset it first, with a record of collection available where you need one.",
+      },
+      {
+        title: "Household and Office, Same-Day Slots",
+        description:
+          "From a single living-room TV to a whole office or hotel of screens, we collect at any scale and offer same-day and next-day pickups, including after-hours slots for offices and buildings with strict access windows.",
+      },
+      {
+        title: "Certified Recycling and Compliant Disposal",
+        description:
+          "We route every television to Dubai Municipality-approved e-waste recyclers, so leaded glass and hazardous parts are handled safely and the valuable metals are recovered — never fly-tipped or sent to a landfill.",
+      },
+    ],
+  },
+  faqs: [
+    {
+      q: "How do I book TV disposal in Dubai?",
+      a: "Message us on WhatsApp with a photo of the TV, its size and type, whether it is wall-mounted, your floor and building, and any access notes such as a service-lift booking. We confirm a flat, upfront price from the size, type and access, and schedule a slot that suits you — often the same day or next day. Our insured crew then unmounts, wraps, carries and hauls the television away, so all you do is point to it.",
+    },
+    {
+      q: "Do you take my old TV off the wall mount for me?",
+      a: "Yes — unmounting is part of the service. Our crew takes the screen off its wall bracket safely, supporting the panel so it does not flex or crack, then wraps and carries it out. Getting a large screen down from a high mount is a two-person job that is risky to attempt on a stool alone, and it is routine for a trained team. Just let us know when you book that the TV is wall-mounted.",
+    },
+    {
+      q: "Should I wipe my smart TV before you collect it?",
+      a: "Yes, we recommend it. A smart TV is signed into streaming, shopping and account apps and stores your viewing data, so before collection you should sign out of your accounts and run a factory reset from the settings menu. We handle every connected screen with your privacy in mind and can provide a record of collection where you need one, but wiping the set first is the best way to be sure your accounts do not leave with it.",
+    },
+    {
+      q: "Do you take old CRT and plasma televisions?",
+      a: "Yes. Older CRT and plasma sets are among the televisions we collect most — and they genuinely need professional handling. A CRT is very heavy and contains leaded glass, while a plasma screen is dense and fragile, so neither belongs in the general bin. We lift and load them safely from any home or office and route them to a Dubai Municipality-approved recycler for correct processing.",
+    },
+    {
+      q: "Can you clear all the TVs from an office or hotel?",
+      a: "Yes. Clearing screens in volume is a core part of what we do — meeting-room and lobby displays, digital signage, hotel-room TVs and desk monitors, removed during a fit-out, refresh or relocation. We unmount fixed displays, coordinate service-lift and loading-bay access, handle any connected or data-bearing screens responsibly, and can provide a record of collection for your compliance records. It is often combined with wider office junk removal in the same visit.",
+    },
+    {
+      q: "Do you offer same-day TV pickup in Dubai?",
+      a: "In most cases, yes. We keep slots open for same-day and next-day TV disposal across Dubai, subject to crew availability and your building's access rules. If you need a screen gone quickly — before a new TV is delivered, a move, or an end-of-tenancy handover — send a photo on WhatsApp and we will confirm the earliest slot we can reach you.",
+    },
+    {
+      q: "What happens to my old television after collection?",
+      a: "Rather than going to a landfill, your TV is taken for responsible processing where it is dismantled so the steel, aluminium, copper and plastics are recycled, the circuit boards are handled as e-waste, and the hazardous parts — such as the leaded glass in a CRT — are dealt with safely. This is why a television should never be left by the bins, and why choosing a compliant operator that uses Dubai Municipality-approved facilities matters.",
+    },
+    {
+      q: "How much does TV disposal in Dubai cost?",
+      a: "There is no fixed rate — the price depends on the size and type of TV, whether it is wall-mounted, the access at your property, and whether you need other electronics or furniture cleared at the same time. A single flat-screen from an accessible living room costs far less than a heavy CRT or a batch of office displays carried out of a high-rise. Send a photo and your building details on WhatsApp for a flat, upfront price that is confirmed and fixed before the crew begins.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An old television should not lean against the wall for weeks because moving it feels awkward — or end up beside the bins where it breaks the rules and the fines can follow. Whether it is a big new-generation panel you have replaced, a heavy CRT from the store room, or a whole office of screens, a professional pickup turns a fragile, regulated job into a scheduled slot and a cleared wall — with the screen unmounted and wrapped, your smart-TV data handled responsibly, the materials recycled, and disposal handled to Dubai Municipality standards.",
+    ],
+    [
+      "When you are ready, our ",
+      { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+      " team collects and recycles televisions from homes and offices right across Dubai, ready to handle the unmounting, the building access and the certified, responsible recycling. WhatsApp Us a photo of your TV, and Schedule a Pickup at a flat, upfront price.",
+    ],
+  ],
+  cta: {
+    heading: "Old TV to clear? Schedule a Pickup and we'll unmount, wrap and recycle it.",
+    paragraphs: [
+      [
+        "Don't wrestle a big screen into the lift or risk a fine by binning it. WhatsApp Us a photo of your television along with your building and floor, and our insured crew will confirm a flat, upfront price and the earliest slot we can reach you — often the same day. Book a Pickup and we handle the unmounting, the wrapping, the lift and doorway access, the loading, and the certified, Dubai Municipality-compliant recycling — responsible TV disposal across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "electronics-disposal-dubai",
+    "appliance-removal-dubai",
+    "office-junk-removal-dubai",
+  ],
+};
+
+// ─── Dryer Removal Dubai: Safe Collection & Responsible Appliance Disposal ─────
+export const dryerRemovalDubai: BlogPost = {
+  slug: "dryer-removal-dubai",
+  title:
+    "Dryer Removal Dubai: Safe Collection & Responsible Appliance Disposal",
+  excerpt:
+    "A practical guide to dryer removal in Dubai — safe collection of vented, condenser, heat-pump and combined washer-dryer units from apartments, villas and offices, why lint, refrigerant and the stacked-over-washer setup change how a dryer is handled, how to prepare one for pickup, and responsible recycling and Dubai Municipality-compliant disposal.",
+  seoTitle: "Dryer Removal Dubai | Safe Tumble Dryer Collection",
+  seoDescription:
+    "Professional dryer removal in Dubai — an insured crew safely unstacks, disconnects and hauls old tumble dryers, condenser, heat-pump and washer-dryer units from any apartment, villa or office, with responsible recycling and Dubai Municipality-compliant disposal. WhatsApp us to book a pickup.",
+  featuredImage: "/blog/dryer-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Stacked washer-and-dryer unit in a Dubai home laundry being prepared for professional dryer removal and appliance collection",
+  category: "Guides",
+  tags: [
+    "dryer removal Dubai",
+    "old dryer removal Dubai",
+    "dryer pickup Dubai",
+    "dryer disposal Dubai",
+    "appliance recycling Dubai",
+    "home appliance collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-14",
+  updatedAt: "2026-07-14",
+  intro:
+    "A tumble dryer is one of those appliances that sits quietly in a laundry cupboard for years — until the day you need it gone. It runs hot, it is bulkier than it is heavy, and in most Dubai homes it lives stacked on top of the washing machine or wedged into a fitted utility niche where there is barely room to open the door. When it stops heating, starts tripping the socket, or is simply being replaced, the old unit becomes an awkward problem: a family upgrading in a Dubai Marina apartment is left with a dead dryer balanced two metres up on its bracket; a tenant handing back a villa in Arabian Ranches has to clear a utility room before the final inspection; an office in Business Bay refreshing a staff laundry needs several machines gone before the new ones arrive. In every case the question is the same — how do you get a hot, dusty, top-heavy appliance down from a stacked bracket and out of a high-floor apartment or a villa laundry safely, and dispose of it legally and responsibly. That is exactly what professional dryer removal in Dubai is built for. Instead of climbing a stool to wrestle a machine off its perch, you book a pickup and an insured crew unstacks it, disconnects the power and any vent hose, carries it out and hauls it away — then routes the metal, motor and, where fitted, the refrigerant for correct recovery and approved disposal. This guide covers every type of dryer a crew removes, why lint and refrigerant matter, how apartment and villa pickups differ, and how recycling and Dubai Municipality disposal practices work.",
+  quickAnswer:
+    "Dryer removal in Dubai is a collection service where an insured crew safely unstacks, disconnects, carries and hauls away old tumble dryers, condenser, heat-pump and combined washer-dryer units from apartments, villas and offices. You share a photo on WhatsApp, agree a flat, upfront price, and the crew handles the bracket, the vent hose, the heavy lifting and the loading — often the same day — before the metal, motor, refrigerant and materials are recycled and recovered at Dubai Municipality-approved facilities.",
+  body: [
+    { kind: "h2", text: "What Is Dryer Removal in Dubai?" },
+    {
+      kind: "p",
+      spans: [
+        "Dryer removal is a dedicated collection service for one of the most awkwardly placed appliances in any home or workplace. A crew comes to your property, safely takes the dryer down from its stacking bracket or shelf, disconnects the power and any vent hose, empties the condenser water tank if there is one, moves the unit through doorways and service lifts, loads it, and takes it away for recycling and approved disposal. It is a specialised branch of ",
+        { text: "appliance disposal in Dubai", href: "/services/appliance-disposal-dubai" },
+        " geared to the three things that make a dryer different from other bulky items: the fine lint it holds throughout, the vent or condenser system it relies on, and — on modern heat-pump models — a sealed refrigerant circuit that must be handled like the one inside a fridge or air conditioner.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It helps to separate a single-appliance pickup from a full clearout. This guide is about the dryer itself — the unit you want gone. When a whole utility room, home or office also needs its other appliances, furniture and clutter cleared in the same visit, that broader job falls under ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " or wider ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        ". The two often combine — a dryer rarely leaves alone at end of tenancy — but knowing the difference helps you brief the crew accurately.",
+      ],
+    },
+
+    { kind: "h2", text: "Dryers and Laundry Equipment We Remove" },
+    {
+      kind: "p",
+      spans: [
+        "\"Dryer\" covers a wider range of machines than most people expect, and a capable crew is equipped for all of them in one visit. When you book, describe what you have so the team brings the right manpower, straps, trolley and vehicle — and knows whether a stacked unit has to be brought down first.",
+      ],
+    },
+    { kind: "h3", text: "Vented Tumble Dryers" },
+    {
+      kind: "p",
+      spans: [
+        "The traditional vented dryer pushes hot, moist air out through a hose or a wall duct, and is common in older villas and townhouses with an external wall to vent through. Old dryer removal here means disconnecting that vent hose or unclipping the ducting first, then bringing the unit out — and because these machines shed lint into the duct over years of use, a crew handles them expecting dust.",
+      ],
+    },
+    { kind: "h3", text: "Condenser and Heat-Pump Dryers" },
+    {
+      kind: "p",
+      spans: [
+        "In most Dubai apartments there is nowhere to vent outside, so condenser and heat-pump dryers dominate. Instead of expelling moist air, they collect the water in a removable reservoir tank or drain it through a small hose. Heat-pump models go further and use a sealed refrigerant circuit — much like a compact air conditioner — which makes them heavier, more valuable to recover correctly, and important not to dump. A crew empties the water tank, checks for a drain hose, and flags a heat-pump unit for refrigerant-aware handling.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/dryer-removal-dubai-tumble-dryer.webp",
+      alt: "Row of front-load tumble dryers representing tumble dryer disposal and laundry equipment collection in Dubai",
+      caption:
+        "From a single home tumble dryer to a room of stacked units, every machine type is collected and routed for recycling in one visit.",
+    },
+    { kind: "h3", text: "Combined Washer-Dryers and Stacked Sets" },
+    {
+      kind: "p",
+      spans: [
+        "Two setups dominate space-tight Dubai homes: the combined washer-dryer — a single machine that both washes and dries — and the stacked set, where a separate dryer sits on a bracket directly above the washer. Both save floor space, and both add a wrinkle to removal. A washer-dryer combo is denser and needs draining like a washing machine, while a stacked dryer has to be unstacked from height before anything else can move. A crew brings the units down in the right order and clears the niche so a new machine can be installed.",
+      ],
+    },
+    { kind: "h3", text: "Commercial and Building-Laundry Dryers" },
+    {
+      kind: "p",
+      spans: [
+        "Beyond the household machine, crews also clear the heavier laundry set-up: stacked washer-and-dryer towers, and the semi-commercial dryers found in building laundry rooms, staff accommodation, gyms and small laundromats. Businesses clear these during fit-outs and relocations, and a crew removes the whole set in one visit, coordinating service-lift and loading-bay access alongside wider ",
+        { text: "office junk removal", href: "/blog/office-junk-removal-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Why a Dryer Isn't Just Another Box" },
+    {
+      kind: "p",
+      spans: [
+        "A dryer looks like the easy half of the laundry pair — no plumbing, no drum full of water — but it brings its own quirks. The first is where it sits. Because floor space is precious in Dubai, dryers are so often stacked above the washer or built into a high niche that the real difficulty is bringing the unit down safely, not carrying it on the floor. Reaching up to unclip a machine that weighs as much as a person, then lowering it without dropping it on the washer below, is the part that goes wrong when it is attempted alone.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The second is what is inside. Years of use pack fine lint through the machine and, on vented models, along the duct — messy if a unit is simply tipped and dragged. Condenser dryers hold water in a tank to be emptied first, and heat-pump dryers carry a sealed refrigerant charge that, like a fridge or an air conditioner, must not be released or crushed in a skip. None of this makes a dryer hard for a trained crew — it simply means the machine should be brought down, disconnected and carried properly, then sent for correct recovery.",
+      ],
+    },
+    {
+      kind: "quote",
+      text: "With a dryer, the hard part is usually getting it down from the bracket, not out the door — and the responsible part is where the refrigerant and metal end up.",
+      cite: "Junk Services Dubai",
+    },
+
+    { kind: "h2", text: "Dryer Types at a Glance" },
+    {
+      kind: "p",
+      spans: [
+        "Every machine is a little different, and the type shapes the manpower, the exit plan and the preparation. This quick comparison covers the units a crew handles most across Dubai homes and buildings.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Dryer type", "Where it's usually found", "Typical weight", "Key removal consideration"],
+      rows: [
+        ["Vented tumble dryer", "Older villas and townhouses", "25–35 kg", "Disconnect the vent hose or wall duct first"],
+        ["Condenser dryer", "Apartments without external venting", "30–45 kg", "Empty the water tank or clear the drain hose"],
+        ["Heat-pump dryer", "Newer, efficient apartment homes", "40–55 kg", "Sealed refrigerant — flag for correct recovery"],
+        ["Washer-dryer combo", "Space-tight apartments", "70–90 kg", "Drain like a washer; often built-in"],
+        ["Stacked washer + dryer", "Utility niches, staff accommodation", "Dryer on a bracket at height", "Unstack safely from height before carrying"],
+      ],
+      caption:
+        "Indicative weights and access notes by dryer type — your crew confirms the plan from a photo before the visit.",
+    },
+
+    { kind: "h2", text: "Apartment Appliance Collection vs Villa Appliance Pickup" },
+    {
+      kind: "p",
+      spans: [
+        "Where your dryer lives shapes how it is collected. The machine may be identical, but a high-floor apartment and a two-storey villa present very different access challenges — and a crew that works across Dubai plans for both.",
+      ],
+    },
+    { kind: "h3", text: "Apartment Appliance Collection" },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai tower, the dryer usually has to come down off a stacking bracket first, then travel from your utility cupboard, into the service lift and out to the vehicle — all within the building's rules. An apartment appliance collection means unstacking the unit safely, measuring it against the doorways and lift, booking the service lift with building management where required, and protecting shared corridors on the way out. Towers across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", ",
+        { text: "JBR", href: "/areas/jbr" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " each run slightly differently, and an experienced crew already knows how to work with tower management rather than around it.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/dryer-removal-dubai-laundry-equipment.webp",
+      alt: "Home and building laundry machines lined up, showing apartment appliance collection and dryer pickup in Dubai",
+      caption:
+        "In apartments, a stacked dryer is brought down from its bracket first so nothing slips in a shared corridor or service lift on the way out.",
+    },
+    { kind: "h3", text: "Villa Appliance Pickup" },
+    {
+      kind: "p",
+      spans: [
+        "Villas trade lift constraints for stairs, larger utility rooms and often more than one machine. A villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " may have a main dryer plus a washer or an old vented unit in a laundry room or maids' quarters, sometimes on an upper floor. Villa appliance pickup is about manpower and safe technique — moving a bulky, top-heavy unit down a turning staircase without scraping walls or knocking anyone off balance — and clearing multiple appliances in one visit.",
+      ],
+    },
+
+    { kind: "h2", text: "How Dryer Removal Works, Step by Step" },
+    {
+      kind: "p",
+      spans: [
+        "Booking a dryer pickup is quick and predictable, whether it is a single machine or several. From first message to a cleared laundry niche, the process runs like this:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Share a photo and details — send a picture of the dryer, whether it is stacked or built in, your floor and building, and any access notes such as a service-lift booking on WhatsApp.",
+        "Get a flat, upfront price — a single price confirmed from the size, type and access, agreed before the crew begins, with no surprises on the day.",
+        "Choose a slot — pick a time that suits you, often the same day or next day, and we confirm the visit.",
+        "The crew unstacks, disconnects and loads — an insured team brings the unit down from its bracket, unplugs it, disconnects the vent hose or empties the water tank, straps it, and carries it out, protecting your walls and floors.",
+        "Responsible disposal — the metal, motor and, on heat-pump units, the refrigerant are recovered and recycled, and only the genuine residue is disposed of at Dubai Municipality-approved facilities.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing Your Dryer for Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A crew does the heavy work, but a little preparation makes the pickup faster, safer and cleaner — and keeps lint and water off your floor. Before the team arrives, run through this checklist:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Empty the drum — remove any last load and check the door seal and filter area for stray items.",
+        "Empty the water tank — on a condenser or heat-pump dryer, pull out the reservoir and pour it away, or run the drain hose into the floor drain so nothing spills in transit.",
+        "Clean out the lint filter — pop the lint trap so loose fluff doesn't scatter as the machine is tilted and moved.",
+        "Switch off and unplug — turn off the socket and unplug the machine; if it is a gas or hard-wired unit, leave the final disconnection to the crew.",
+        "Note the vent connection — for a vented dryer, point out the wall duct or hose so the crew can disconnect it cleanly rather than tugging it loose.",
+        "Take clear photos — a picture of the machine, whether it is stacked, and the route out lets the crew confirm the price and bring the right team and vehicle.",
+        "Clear the path — move laundry baskets, mats and other obstacles out of the route between the machine and the door.",
+        "Book the lift — for an apartment, reserve the service lift and any loading slot with building management for your chosen time.",
+      ],
+    },
+
+    { kind: "h2", text: "Where Your Old Dryer Goes: Responsible Recycling" },
+    {
+      kind: "p",
+      spans: [
+        "A responsible pickup does not send your old dryer to a landfill or, worse, leave it dumped. A tumble dryer is a rich mix of recoverable materials — a steel drum and cabinet, an electric motor, a heating element or heat exchanger, copper wiring, a control board, plastics and rubber — and much of it can be recycled once the unit is processed correctly. On a heat-pump dryer there is the added step of recovering the sealed refrigerant safely before the machine is stripped, exactly as you would for a fridge or an air conditioner. The unit is then dismantled so the metals are recycled, the motor and electronics are handled as e-waste, and the refrigerant is captured rather than vented.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/dryer-removal-dubai-recycling.webp",
+      alt: "Sorted recycling streams for metal, plastic and materials representing responsible appliance recycling in Dubai",
+      caption:
+        "End-of-life dryers are dismantled so steel, motors and copper are recycled and any refrigerant is recovered — never dumped by the bins.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Handled this way, old dryer disposal keeps valuable material in circulation and both electronics and refrigerant out of general waste — the same responsible-disposal standard behind our broader ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " work, and it is what separates a professional collection from someone simply hauling a machine to the nearest skip.",
+      ],
+    },
+
+    { kind: "h2", text: "Dubai Municipality Disposal Practices" },
+    {
+      kind: "p",
+      spans: [
+        "What happens to your machine after it leaves is the real test of a pickup. Bulky appliances in Dubai cannot be left beside the communal bins or dumped on an empty plot — both are against Dubai Municipality rules, are traceable, and can carry significant fines, and for tenants can also mean trouble with building management. Because a dryer contains a motor, a control board and other electronic parts — and, on a heat-pump model, refrigerant — it falls under electrical and electronic waste handling on top of the bulky-waste rules. Disposal is meant to go through licensed collectors using proper vehicles, with units taken to Dubai Municipality-approved facilities where the appliance is dismantled and sorted for recovery. A professional company works within that framework, takes the legal and environmental responsibility off your hands, and can provide a record of collection where you need one — keeping you on the right side of the rules and out of a dispute with your landlord or tower management.",
+      ],
+    },
+
+    { kind: "h2", text: "Dryer Removal Across Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "A dependable service covers the whole city while staying genuinely close to each community. Whether you are clearing an apartment in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " or ",
+        { text: "JBR", href: "/areas/jbr" },
+        ", a high-rise home in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", or a villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ", a crew is rarely far away and understands how these towers and communities work. That reach also means dryer removal can be combined with wider appliance and ",
+        { text: "same-day junk removal", href: "/services/same-day-junk-removal-dubai" },
+        " in one visit — the same standard whether it is a single machine or a whole laundry of equipment.",
+      ],
+    },
+
+    { kind: "h2", text: "What Dryer Removal Costs in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "There is no single fixed rate for dryer removal, because no two pickups are identical. The price reflects the size and type of unit — a compact vented dryer versus a heavy heat-pump machine or a stacked washer-and-dryer set — the access at your property, and whether other appliances need clearing at the same time. A single dryer from an accessible utility room is a simpler job than one brought down from a high stacking bracket in a tower or carried from an upper villa floor. Rather than a vague estimate, the honest approach is a flat, upfront price: send a photo and your building details on WhatsApp, and the price is confirmed and fixed before the crew starts, so there is nothing added on the day.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Dryer removal in Dubai is a dedicated pickup — an insured crew safely unstacks, disconnects, carries and hauls away old tumble dryers, condenser, heat-pump and washer-dryer units, so you never wrestle a top-heavy machine off a bracket yourself.",
+    "Crews handle every type: vented, condenser and heat-pump tumble dryers, combined washer-dryers, stacked washer-and-dryer towers and semi-commercial laundry machines.",
+    "With a dryer, the hard part is usually bringing it down from a stacking bracket or high niche safely, not carrying it once it is on the floor.",
+    "Vented dryers are disconnected from a wall duct, condenser dryers have a water tank to empty, and heat-pump dryers carry a sealed refrigerant that must be recovered — never crushed in a skip.",
+    "Prepare by emptying the drum and water tank, cleaning the lint filter, unplugging the machine and pointing out any vent connection.",
+    "Old dryers are dismantled so steel, the motor and copper are recycled, electronics are handled as e-waste, and refrigerant is captured — never dumped by the bins.",
+    "Dubai Municipality practices require disposal through licensed collectors to approved facilities — a compliant crew handles the legal and environmental responsibility for you.",
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Service in Dubai for Dryer Removal",
+    intro:
+      "When you need a hot, top-heavy dryer gone safely — without the scraped washer beneath it, the scattered lint, or the risk of breaking the rules — you want a crew that handles the unstacking, the disconnection, the lifting and the responsible disposal. Here is what you get with us.",
+    points: [
+      {
+        title: "Safe Unstacking and Disconnection",
+        description:
+          "Our insured crews bring a stacked dryer down from its bracket, unplug it, disconnect the vent hose or empty the water tank, and flag heat-pump units for refrigerant recovery — so nothing slips, spills or is handled the wrong way.",
+      },
+      {
+        title: "Bulky, Awkward Lifting Handled",
+        description:
+          "We strap and carry vented, condenser, heat-pump and combined units out through tight niches, doorways, stairwells and service lifts — the top-heavy, from-height work you should never attempt alone — protecting your walls, floors and back.",
+      },
+      {
+        title: "Same-Day and Flexible Slots",
+        description:
+          "Need it gone today? We offer same-day and next-day pickups and can work around your schedule, including after-hours slots for offices and buildings with strict access windows.",
+      },
+      {
+        title: "Recycling and Dubai Municipality-Compliant Disposal",
+        description:
+          "We dismantle machines so metals, motors and copper are recycled, electronics are handled as e-waste and any refrigerant is recovered, work entirely within Dubai Municipality practices, and never fly-tip — with a record of collection available for your files or your landlord.",
+      },
+    ],
+  },
+  faqs: [
+    {
+      q: "How do I book dryer removal in Dubai?",
+      a: "Message us on WhatsApp with a photo of the dryer, whether it is stacked above the washer or built into a niche, your floor and building, and any access notes such as a service-lift booking. We confirm a flat, upfront price from the size, type and access, and schedule a slot that suits you — often the same day or next day. Our insured crew then unstacks, disconnects, carries and hauls the unit away, so all you do is point to it.",
+    },
+    {
+      q: "Do I need to disconnect the dryer before you arrive?",
+      a: "It helps but is not essential — our crew can do it for you. If you can, unplug the machine, empty the drum and, on a condenser or heat-pump dryer, pull out and empty the water tank. Clean the lint filter and point out any wall vent duct so we can disconnect it cleanly. For a stacked or hard-wired unit, leave the bracket and the final disconnection to us so nothing is pulled loose or dropped.",
+    },
+    {
+      q: "Can you take a dryer that is stacked on top of the washing machine?",
+      a: "Yes — stacked sets are one of the most common dryer jobs in Dubai. Our crew safely brings the dryer down from its bracket first, without scraping or knocking the washer beneath it, then carries it out. Reaching up to unclip a machine that weighs as much as a person and lowering it cleanly is exactly the kind of from-height work that is risky to attempt alone and routine for a trained team.",
+    },
+    {
+      q: "Do you remove heat-pump and condenser dryers as well as vented ones?",
+      a: "Yes, we handle all three. Vented dryers are disconnected from the wall duct or hose first; condenser dryers have their water tank emptied; and heat-pump dryers are flagged for safe refrigerant recovery because, like a fridge or air conditioner, they contain a sealed refrigerant charge that must be captured rather than released. Whatever type you have, we bring the right handling to the collection.",
+    },
+    {
+      q: "What happens to my old dryer after collection?",
+      a: "Rather than going to a landfill, your dryer is taken for responsible processing where it is dismantled so the steel drum and cabinet, the motor, the copper wiring and other materials are recycled, the control board and electronics are handled as e-waste, and any refrigerant is recovered. This is why a dryer should never be dumped by the bins, and why choosing a compliant operator that uses Dubai Municipality-approved facilities matters.",
+    },
+    {
+      q: "Do you offer same-day dryer pickup in Dubai?",
+      a: "In most cases, yes. We keep slots open for same-day and next-day dryer removal across Dubai, subject to crew availability and your building's access rules. If you need a machine gone quickly — before a new one is delivered, a move, or an end-of-tenancy handover — send a photo on WhatsApp and we will confirm the earliest slot we can reach you.",
+    },
+    {
+      q: "Can you collect a dryer from a high-floor apartment?",
+      a: "Yes. Apartment appliance collection is a core part of what we do. We bring a stacked unit down from its bracket safely, measure it against your doorways and the service lift, coordinate any lift booking with building management, and protect the shared corridors as we carry it out. We work with your tower's rules and access windows, so the pickup goes smoothly without a run-in with building security.",
+    },
+    {
+      q: "How much does dryer removal in Dubai cost?",
+      a: "There is no fixed rate — the price depends on the size and type of dryer, whether it is stacked or built in, the access at your property, and whether you need other appliances cleared at the same time. A single vented dryer from an accessible utility room is a simpler job than a heat-pump machine brought down from a high bracket in a tower. Send a photo and your building details on WhatsApp for a flat, upfront price that is confirmed and fixed before the crew begins.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An old dryer should not sit dead on its bracket for months because bringing it down feels risky — or end up dumped where it breaks the rules and the fines can follow. Whether it is a vented unit from a villa, a condenser or heat-pump machine in an apartment, a combined washer-dryer, or a stack of laundry equipment, a professional pickup turns a top-heavy, awkward job into a scheduled slot and a cleared space — with the machine unstacked, the metals and motor recycled, any refrigerant recovered, and disposal handled to Dubai Municipality standards.",
+    ],
+    [
+      "When you are ready, our ",
+      { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+      " team collects dryers and laundry equipment from apartments, villas and offices right across Dubai, ready to handle the unstacking, the disconnection, the building access and the responsible disposal. WhatsApp Us a photo of your machine, and Schedule a Pickup at a flat, upfront price.",
+    ],
+  ],
+  cta: {
+    heading: "Old dryer to shift? Schedule a Pickup and we'll bring it down and carry it out.",
+    paragraphs: [
+      [
+        "Don't climb a stool to wrestle a machine off its bracket or drag a bulky unit down the stairs. WhatsApp Us a photo of your dryer along with your building and floor, and our insured crew will confirm a flat, upfront price and the earliest slot we can reach you — often the same day. Book a Pickup and we handle the unstacking, the disconnection, the lift and doorway access, the loading, and the responsible, Dubai Municipality-compliant recycling and disposal — safe dryer removal across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JBR", slug: "jbr" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "washing-machine-removal-dubai",
+    "appliance-removal-dubai",
+    "household-appliance-pickup-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  tvDisposalDubai,
+  wardrobeRemovalDubai,
+  dryerRemovalDubai,
   electronicsDisposalDubai,
   bedRemovalDubai,
   washingMachineRemovalDubai,
