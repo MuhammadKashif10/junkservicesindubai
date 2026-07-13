@@ -10701,7 +10701,1133 @@ export const dryerRemovalDubai: BlogPost = {
   ],
 };
 
+// ─── Dining Table Removal Dubai: Safe Pickup & Responsible Furniture Disposal ──
+export const diningTableRemovalDubai: BlogPost = {
+  slug: "dining-table-removal-dubai",
+  title:
+    "Dining Table Removal Dubai: Safe Pickup & Responsible Furniture Disposal",
+  excerpt:
+    "A practical guide to dining table removal in Dubai — safe pickup of wooden, glass and marble dining tables and chairs from apartments and villas, why the tabletop material and the disassembly change how a table is handled, how to prepare a set for collection, and responsible recycling and donation where a table still has life left in it.",
+  seoTitle: "Dining Table Removal Dubai | Safe Pickup & Disposal",
+  seoDescription:
+    "Professional dining table removal in Dubai — an insured crew safely dismantles and hauls wooden, glass and marble dining tables and chairs from any apartment or villa, with responsible recycling and donation where suitable. WhatsApp us to book a pickup.",
+  featuredImage: "/blog/dining-table-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Solid wooden dining table with matching chairs and a bench in a Dubai villa dining room being cleared for professional dining table removal",
+  category: "Guides",
+  tags: [
+    "dining table removal Dubai",
+    "table removal Dubai",
+    "dining furniture removal Dubai",
+    "table disposal Dubai",
+    "old dining table removal Dubai",
+    "furniture collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-13",
+  updatedAt: "2026-07-13",
+  intro:
+    "A dining table is one of the largest single pieces of furniture in most Dubai homes, and one of the most awkward to move out. It is heavy and wide, it usually will not fit through a doorway or lift in one piece, and the moment you try to shift it alone you discover how unforgiving a solid-wood top or a slab of glass can be. When a family upgrades to a larger set, when a table is scratched, wobbling or simply out of style, or when a tenant is handing back a villa before the final inspection, the old table and its chairs become a genuine problem: a six-seater stranded in a Dubai Marina apartment because it cannot make the turn out of the door; a heavy marble-topped table that two people cannot safely lift in an Arabian Ranches villa; a set left behind by a departing tenant in Business Bay before handover. In every case the question is the same — how do you get a big, heavy, fragile table and its chairs out of a high-floor apartment or a two-storey villa without damaging the piece or the walls, and dispose of it responsibly rather than by the bins. That is exactly what professional dining table removal in Dubai is built for. Instead of wrestling a tabletop down a stairwell, you book a pickup and an insured crew dismantles the set, carries every piece out and hauls it away — then routes each table for reuse, donation or recycling by condition. This guide covers every type of table and chair a crew removes, why the material matters, how apartment and villa pickups differ, and how recycling and donation work in practice.",
+  quickAnswer:
+    "Dining table removal in Dubai is a collection service where an insured crew dismantles, carries and hauls away old dining tables and chairs — wooden, glass and marble — from apartments and villas. You share a photo on WhatsApp, agree a flat, upfront price, and the crew handles the legs, the glass and the heavy lifting, often the same day. Good tables go for reuse or donation; the rest are recycled rather than dumped.",
+  body: [
+    { kind: "h2", text: "What Is Dining Table Removal in Dubai?" },
+    {
+      kind: "p",
+      spans: [
+        "Dining table removal is a dedicated collection service for one of the bulkiest and most awkward items in any home. A crew comes to your property, unbolts or unscrews the legs where the table is designed to come apart, lifts a glass or stone top off its base safely, moves every piece through doorways, stairwells and service lifts, and takes the whole set away for reuse, donation or recycling. It is a focused branch of ",
+        { text: "furniture removal in Dubai", href: "/services/furniture-removal-dubai" },
+        " geared to what makes a dining table different from a smaller item: its size and weight, and a tabletop that is often fragile glass or heavy marble, needing quite different handling from the timber frame beneath it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It helps to separate a single-set pickup from a full clearout. This guide is about the dining table and chairs — the set you want gone. When a whole home also needs its other furniture, appliances and clutter cleared in the same visit, that broader job falls under ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " or wider ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        ". The two often combine — a dining set rarely leaves alone at end of tenancy — but knowing the difference helps you brief the crew accurately.",
+      ],
+    },
+
+    { kind: "h2", text: "Dining Tables and Chairs We Remove" },
+    {
+      kind: "p",
+      spans: [
+        "\"Dining table\" covers a wide range of pieces, and a capable crew is equipped for all of them in one visit. When you book, describe what you have so the team brings the right manpower, tools and vehicle — and knows in advance whether it is dealing with glass, stone or a table that has to be taken apart before it will move.",
+      ],
+    },
+    { kind: "h3", text: "Wooden Dining Tables" },
+    {
+      kind: "p",
+      spans: [
+        "Solid-wood and veneered tables are the most common by far in Dubai homes, from compact four-seaters to long extendable eight- and ten-seaters. Old dining table removal here usually means unscrewing the legs, folding down any extension leaf, and carrying the top and base separately — a solid-oak or acacia top is deceptively heavy, and moving it in one piece down a stairwell is where corners get chipped and walls get scraped. A crew brings blankets and straps to protect both the piece and your home.",
+      ],
+    },
+    { kind: "h3", text: "Glass Dining Tables" },
+    {
+      kind: "p",
+      spans: [
+        "Glass-topped tables look light but demand the most care of any dining set. The top is usually a heavy sheet of tempered glass sitting on a metal or wooden frame or a sculpted base, and it must be lifted off, wrapped and carried on its edge — never flat and never dragged — because a knock to a corner can shatter the whole panel. A crew separates the glass from its base, wraps it properly, and handles it as the fragile, weighty piece it is, so it leaves your home in one safe load rather than in pieces on the floor.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/dining-table-removal-dubai-wooden-dining-set.webp",
+      alt: "Solid wooden dining table with matching wooden chairs and glassware, representing wooden dining table and chair removal in Dubai",
+      caption:
+        "From a compact four-seater to a long extendable set with a full run of chairs, every dining set is dismantled and carried out in one visit.",
+    },
+    { kind: "h3", text: "Marble and Stone Dining Tables" },
+    {
+      kind: "p",
+      spans: [
+        "Marble, granite and sintered-stone tables are increasingly popular in Dubai's newer apartments and villas — and they are the heaviest tables a crew handles. A single marble top can weigh far more than the base and often more than two people should ever lift by hand, so it is unbolted from its pedestal, team-lifted using the right technique, and never levered or slid across a floor where it could crack. Stone is valuable and unforgiving, making a marble table a clear case for a proper crew.",
+      ],
+    },
+    { kind: "h3", text: "Dining Chairs, Benches and Full Sets" },
+    {
+      kind: "p",
+      spans: [
+        "The table rarely leaves alone. Most pickups include the matching chairs — upholstered, wooden or metal — and often a bench, plus sometimes a sideboard that came with the set. Chairs are quick to move but bulky in number: a run of six or eight fills a vehicle faster than the table itself. A crew clears the whole set in one visit, stacking and protecting the chairs alongside the table so you are left with an empty, ready room.",
+      ],
+    },
+
+    { kind: "h2", text: "Why a Dining Table Isn't a Simple Lift" },
+    {
+      kind: "p",
+      spans: [
+        "A dining table looks like a straightforward carry — four legs and a flat top — but it brings its own quirks. The first is size. Built to seat a family, it is wider and longer than almost any doorway or lift it has to pass through. The piece assembled inside the room usually has to be taken apart again to leave it, and a table that is simply tilted and forced through a door is how frames crack and architraves get gouged.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The second is the top. A solid-wood top is heavy in a way that surprises people halfway down a staircase; a glass top is fragile and dangerous if it flexes or catches an edge; and a marble top is both heavy and brittle, unforgiving of a single knock. None of this makes a dining table hard for a trained crew — it simply means the set is taken apart properly, each piece carried the right way round, and the fragile materials wrapped and handled with care.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/dining-table-removal-dubai-glass-table.webp",
+      alt: "Glass-topped dining table with chairs in a modern Dubai living space, representing safe glass dining table removal",
+      caption:
+        "A tempered-glass top is lifted off its base, wrapped and carried on edge — never flat or dragged — so it leaves in one piece.",
+    },
+    {
+      kind: "quote",
+      text: "With a dining table, the hard part is rarely lifting the weight — it's getting a wide top and a slab of glass or marble out of the room in one piece, without a chip, a crack or a scraped wall.",
+      cite: "Junk Services Dubai",
+    },
+
+    { kind: "h2", text: "Dining Table Types at a Glance" },
+    {
+      kind: "p",
+      spans: [
+        "Every table is a little different, and the type shapes the manpower, the tools and the way it is carried out. This quick comparison covers the dining sets a crew handles most across Dubai homes.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Table type", "Where it's usually found", "Typical weight", "Key removal consideration"],
+      rows: [
+        ["Wooden four-seater", "Apartments and small villas", "20–35 kg", "Unscrew the legs and carry the top separately"],
+        ["Extendable wooden six/eight-seater", "Family villas and townhouses", "35–60 kg", "Fold down the leaf; solid tops are heavier than they look"],
+        ["Glass-topped table", "Modern apartments", "30–50 kg", "Lift the glass off, wrap it and carry it on edge"],
+        ["Marble or stone table", "Newer villas and premium apartments", "60–120 kg+", "Unbolt the top; team lift — never slide or lever"],
+        ["Full set with chairs and bench", "Any dining room", "Adds bulk, not weight", "Chairs fill the vehicle fast; cleared in one load"],
+      ],
+      caption:
+        "Indicative weights and handling notes by table type — your crew confirms the plan from a photo before the visit.",
+    },
+
+    { kind: "h2", text: "Apartment Collection vs Villa Furniture Removal" },
+    {
+      kind: "p",
+      spans: [
+        "Where your dining set lives shapes how it is collected. The table may be identical, but a high-floor apartment and a two-storey villa present very different access challenges — and a crew that works across Dubai plans for both.",
+      ],
+    },
+    { kind: "h3", text: "Apartment Collection" },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai tower, the dining set has to travel from your unit, into the service lift and out to the vehicle — all within the building's rules. An apartment collection means measuring the table against your doorways and the lift, taking it apart where it will not fit, booking the service lift where required, and protecting shared corridors on the way out. Towers across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", ",
+        { text: "JBR", href: "/areas/jbr" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " each run slightly differently, and an experienced crew works with tower management rather than around it.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/dining-table-removal-dubai-apartment-dining-set.webp",
+      alt: "Compact modern dining table and chairs in a Dubai apartment with marble flooring, showing apartment dining set collection",
+      caption:
+        "In apartments, a set is measured and, where needed, dismantled so it clears the doorway and lift without a scrape.",
+    },
+    { kind: "h3", text: "Villa Furniture Removal" },
+    {
+      kind: "p",
+      spans: [
+        "Villas trade lift constraints for stairs, wider rooms and often a larger, heavier table. A home in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " may have a solid eight- or ten-seater, a marble-topped table, or a formal dining room on an upper floor. Villa furniture removal is about manpower and safe technique — moving a long, heavy top down a turning staircase without scraping the walls — and clearing the table, the chairs and any matching pieces in one visit.",
+      ],
+    },
+
+    { kind: "h2", text: "How Dining Table Removal Works, Step by Step" },
+    {
+      kind: "p",
+      spans: [
+        "Booking a dining table pickup is quick and predictable, whether it is a single table or a full set with chairs. From first message to a cleared, empty room, the process runs like this:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Share a photo and details — send a picture of the table and chairs, the tabletop material, whether it comes apart, your floor and building, and any access notes on WhatsApp.",
+        "Get a flat, upfront price — confirmed from the size, material and access before the crew begins, with no surprises on the day.",
+        "Choose a slot — pick a time that suits you, often the same day or next day, and we confirm the visit.",
+        "The crew dismantles and loads — an insured team unscrews the legs, lifts and wraps a glass or marble top, stacks the chairs and carries every piece out, protecting your walls and floors.",
+        "Responsible disposal — good tables are set aside for reuse or donation, while the rest are broken down so wood, metal, glass and stone are recycled at approved facilities.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing Your Dining Table for Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A crew does the heavy work, but a little preparation makes the pickup faster, safer and cleaner. Before the team arrives, run through this checklist:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Clear the tabletop — remove the runner, mats, centrepiece and anything stored on or under the table so it is ready to lift.",
+        "Empty any drawers or shelves — some dining tables and sideboards have storage; empty it so nothing shifts or breaks in transit.",
+        "Point out how it comes apart — if the table unscrews or the leaf folds down, show the crew, and leave the tools nearby if you have them.",
+        "Flag a glass or marble top — tell the crew in advance so they bring the right wrapping and manpower and handle it edge-first.",
+        "Gather the chairs and matching pieces — stack the chairs and bring the bench or sideboard together so the whole set clears in one go.",
+        "Take clear photos — a picture of the table, the material and the route out lets the crew confirm the price and bring the right vehicle.",
+        "Clear the path — move rugs, side tables and other obstacles out of the route between the dining room and the door.",
+        "Book the lift — for an apartment, reserve the service lift and any loading slot with building management for your chosen time.",
+      ],
+    },
+
+    { kind: "h2", text: "Where Your Old Dining Table Goes: Recycling and Donation" },
+    {
+      kind: "p",
+      spans: [
+        "A responsible pickup does not send your old dining set straight to a landfill or, worse, leave it dumped by the bins. The first question a good crew asks is whether the table still has life left in it. A solid wooden table with a few scratches, a sturdy set of chairs, or a sound glass table is exactly the kind of furniture another household, a charity or a community group can put back into daily use. Where a set is still serviceable, donation and reuse keep a good table out of the waste stream entirely.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "When a table really has reached the end of its life — a cracked marble top, a shattered glass panel, a broken frame — it is broken down so its materials are recovered rather than buried. Timber and board are separated for wood recycling, metal legs and fittings go for scrap-metal recovery, glass is handled as glass, and stone is directed to the right stream. Handled this way, old table disposal keeps recoverable material out of general waste — the same responsible-disposal standard behind our broader ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " work, and it is what separates a professional collection from someone simply hauling a set to the nearest skip.",
+      ],
+    },
+
+    { kind: "h2", text: "Dubai Municipality Disposal Practices" },
+    {
+      kind: "p",
+      spans: [
+        "What happens to your table after it leaves is the real test of a pickup. Bulky furniture in Dubai cannot be left beside the communal bins or dumped on an empty plot — both are against Dubai Municipality rules, are traceable, and can carry significant fines, and for tenants can also mean trouble with building management. A dining table is precisely the kind of oversized item those rules target, because it will not fit in a household bin and blocks shared areas if it is left out. Disposal is meant to go through licensed collectors using proper vehicles, with items taken to Dubai Municipality-approved facilities where they are sorted for reuse or recycling. A professional company works within that framework, takes the legal and environmental responsibility off your hands, and can provide a record of collection where you need one.",
+      ],
+    },
+
+    { kind: "h2", text: "Dining Table Removal Across Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "A dependable service covers the whole city while staying genuinely close to each community. Whether you are clearing an apartment in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " or ",
+        { text: "JBR", href: "/areas/jbr" },
+        ", a high-rise home in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", or a villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ", a crew is rarely far away and knows how these towers and communities work. That reach also means dining table removal can be combined with wider furniture and ",
+        { text: "same-day junk removal", href: "/services/same-day-junk-removal-dubai" },
+        " in one visit — a single table or a whole dining room of furniture.",
+      ],
+    },
+
+    { kind: "h2", text: "What Dining Table Removal Costs in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "There is no single fixed rate for dining table removal, because no two pickups are identical. The price reflects the size and material of the table — a compact wooden four-seater versus a heavy marble-topped set or a long extendable table with eight chairs — the access at your property, and whether other furniture needs clearing at the same time. A single table from a ground-floor room is a simpler job than a marble set carried down from an upper villa floor. Rather than a vague estimate, the honest approach is a flat, upfront price: send a photo and your building details on WhatsApp, and the price is fixed before the crew starts, so nothing is added on the day.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Dining table removal in Dubai is a dedicated pickup — an insured crew dismantles, carries and hauls away old dining tables and chairs, so you never wrestle a wide, heavy top down a stairwell yourself.",
+    "Crews handle every type: wooden four- to ten-seaters, extendable tables, glass-topped tables, marble and stone tables, plus the matching chairs, benches and sideboards.",
+    "The hard part is usually getting a wide top and a fragile glass or heavy marble panel out of the room in one piece, not lifting the weight once it is apart.",
+    "Wooden tables are unscrewed and carried in pieces, glass tops are lifted off and carried on edge, and marble tops are unbolted and team-lifted — never slid or levered.",
+    "Prepare by clearing the tabletop, emptying any storage, pointing out how the table comes apart, flagging a glass or marble top, and stacking the chairs.",
+    "Tables in good condition are offered for reuse or donation; the rest are broken down so wood, metal, glass and stone are recycled — never dumped by the bins.",
+    "Dubai Municipality practices require disposal through licensed collectors to approved facilities — a compliant crew handles the legal and environmental responsibility for you.",
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Service in Dubai for Dining Table Removal",
+    intro:
+      "When you need a big, heavy dining set gone safely — without the chipped top, the shattered glass, the scraped stairwell, or the risk of breaking the rules — you want a crew that handles the dismantling, the fragile lifting and the responsible disposal. Here is what you get with us.",
+    points: [
+      {
+        title: "Safe Dismantling and Fragile Handling",
+        description:
+          "Our insured crews unscrew legs, fold down leaves, and lift and wrap glass and marble tops the right way — carrying fragile panels on edge and team-lifting stone so nothing chips, cracks or shatters on the way out.",
+      },
+      {
+        title: "Bulky, Awkward Lifting Handled",
+        description:
+          "We carry wide wooden, glass and marble tables and full runs of chairs out through tight doorways, stairwells and service lifts — the heavy, oversized work you should never attempt alone — protecting your walls, floors and back.",
+      },
+      {
+        title: "Same-Day and Flexible Slots",
+        description:
+          "Need it gone today? We offer same-day and next-day pickups and can work around your schedule, including after-hours slots for buildings with strict access windows.",
+      },
+      {
+        title: "Reuse, Donation and Responsible Disposal",
+        description:
+          "We offer serviceable tables and chairs for reuse or donation, break down the rest so wood, metal, glass and stone are recycled, work entirely within Dubai Municipality practices, and never fly-tip — with a record of collection available for your files or your landlord.",
+      },
+    ],
+  },
+  faqs: [
+    {
+      q: "How do I book dining table removal in Dubai?",
+      a: "Message us on WhatsApp with a photo of the table and chairs, the tabletop material (wood, glass or marble), whether the table comes apart, and your floor and building. We confirm a flat, upfront price from the size, material and access, and schedule a slot that suits you — often the same day or next day. Our insured crew then dismantles, wraps, carries and hauls the set away, so all you do is point to it.",
+    },
+    {
+      q: "Do I need to take the dining table apart before you arrive?",
+      a: "No — our crew does the dismantling for you. If you know how the table comes apart, such as legs that unscrew or an extension leaf that folds down, just point it out and leave any tools nearby. It also helps to clear the tabletop and stack the chairs so the set is ready to lift. For a glass or marble top, leave it in place and let us wrap and carry it, as those tops need the right handling.",
+    },
+    {
+      q: "Can you remove a glass dining table safely?",
+      a: "Yes — glass tables are a routine part of what we do. A tempered-glass top is heavy and fragile, so our crew lifts it off its base first, wraps it properly and carries it on its edge rather than flat or dragged, which is exactly how a glass panel stays in one piece. Tell us in advance that the top is glass so we bring the right wrapping and enough manpower to handle it carefully.",
+    },
+    {
+      q: "Do you take heavy marble and stone dining tables?",
+      a: "Yes. Marble, granite and sintered-stone tables are the heaviest tables we handle, and they are a clear case for a proper crew. We unbolt the top from its pedestal, team-lift it using the right technique, and never slide or lever it across a floor where it could crack. A stone top can weigh more than two people should ever lift by hand, so leave it to a crew that is equipped for the weight.",
+    },
+    {
+      q: "Can you collect the dining chairs and a matching sideboard too?",
+      a: "Absolutely — most pickups are the full set. We clear the table, the chairs, any bench, and matching pieces like a sideboard or buffet in the same visit. Chairs are quick to move but fill a vehicle fast in a run of six or eight, so telling us the full set up front lets us bring the right vehicle and leave you with a completely empty, ready room.",
+    },
+    {
+      q: "What happens to my old dining table after collection?",
+      a: "The first thing we check is whether the set still has life left in it. A sound wooden table, a sturdy set of chairs or a good glass table is offered for reuse or donation so another household can use it. When a table has genuinely reached the end — a cracked stone top, shattered glass, a broken frame — it is broken down so timber, metal, glass and stone are recycled at approved facilities rather than sent to landfill or dumped.",
+    },
+    {
+      q: "Do you offer same-day dining table pickup in Dubai?",
+      a: "In most cases, yes. We keep slots open for same-day and next-day dining table removal across Dubai, subject to crew availability and your building's access rules. If you need a set gone quickly — before a new one is delivered, a move, or an end-of-tenancy handover — send a photo on WhatsApp and we will confirm the earliest slot we can reach you.",
+    },
+    {
+      q: "How much does dining table removal in Dubai cost?",
+      a: "There is no fixed rate — the price depends on the size and material of the table, whether it comes apart, the access at your property, and whether you need other furniture cleared at the same time. A compact wooden four-seater from an accessible room is a simpler job than a marble set carried down from an upper villa floor. Send a photo and your building details on WhatsApp for a flat, upfront price that is confirmed and fixed before the crew begins.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An old dining set should not sit unused because moving it feels like a two-person job that turns into a four-person struggle — or end up dumped where it breaks the rules and fines can follow. Whether it is a solid wooden eight-seater, a glass-topped table, a heavy marble set, or a full run of chairs and a sideboard, a professional pickup turns a big, awkward job into a scheduled slot and a cleared room — the set dismantled, the fragile tops carried safely, the good pieces offered for reuse or donation, and everything else recycled to Dubai Municipality standards.",
+    ],
+    [
+      "When you are ready, our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " team collects dining tables and chairs from apartments and villas right across Dubai, ready to handle the dismantling, the glass and marble, the building access and the responsible disposal. WhatsApp Us a photo of your set, and Schedule a Pickup at a flat, upfront price.",
+    ],
+  ],
+  cta: {
+    heading: "Old dining set to shift? Schedule a Pickup and we'll take it apart and carry it out.",
+    paragraphs: [
+      [
+        "Don't strain your back on a heavy top or risk a shattered glass table on the stairs. WhatsApp Us a photo of your dining table and chairs along with your building and floor, and our insured crew will confirm a flat, upfront price and the earliest slot we can reach you — often the same day. Book a Pickup and we handle the dismantling, the fragile lifting, the doorway and lift access, the loading, and the responsible reuse, donation and recycling — safe dining table removal across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JBR", slug: "jbr" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "furniture-removal-dubai",
+    "sofa-removal-dubai",
+    "old-furniture-removal-dubai",
+  ],
+};
+
+// ─── Office Desk Removal Dubai: Professional Office Furniture Collection ────
+export const officeDeskRemovalDubai: BlogPost = {
+  slug: "office-desk-removal-dubai",
+  title: "Office Desk Removal Dubai: Professional Office Furniture Collection",
+  excerpt:
+    "A practical guide to office desk removal in Dubai — collection of workstation clusters, executive desks, glass-top desks and reception counters from offices and home offices, why bolted desk runs and cable management change the job, and responsible resale, donation and recycling.",
+  seoTitle: "Office Desk Removal Dubai | Professional Collection",
+  seoDescription:
+    "Professional office desk removal in Dubai — an insured crew dismantles and hauls workstation clusters, executive, glass-top and reception desks from any office or home office, with responsible resale, donation and recycling. WhatsApp us to book a pickup.",
+  featuredImage: "/blog/office-desk-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Row of modern office workstation desks and ergonomic chairs in a Dubai office cleared during professional office desk removal",
+  category: "Guides",
+  tags: [
+    "office desk removal Dubai",
+    "office desk disposal Dubai",
+    "commercial desk removal Dubai",
+    "office furniture pickup Dubai",
+    "desk collection Dubai",
+    "office clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-13",
+  updatedAt: "2026-07-13",
+  intro:
+    "A desk is the one piece of office furniture almost every business has too many of the moment it stops needing them. A tenant hands back a DIFC suite and the bench desks are still bolted together in runs of four; a Business Bay startup swaps its old laminate desks for a standing-desk fit-out and the old ones have to go before the new stock arrives; a home-office worker in a Dubai Marina apartment upgrades and is left wondering how a heavy L-shaped desk is supposed to leave through a standard doorway. Unlike a chair or a filing box, a desk rarely comes apart the way you expect — bench runs are bolted through shared legs and threaded with cable trays, executive desks hide their weight in a solid wood or laminate carcass, and a glass-top desk can crack the moment it is tilted the wrong way. Office desk removal in Dubai is the dedicated service built around exactly that problem. Instead of your team spending a weekend with a screwdriver, you book a collection and an insured crew unbolts the desks, separates tops from frames and legs, carries every piece out through the service lift or loading bay, and routes each desk for resale, donation or recycling depending on its condition. This guide covers the desk types a crew removes, why a desk is more involved than it looks, how home-office and commercial collections differ, and how responsible disposal and Dubai Municipality compliance work in practice.",
+  quickAnswer:
+    "Office desk removal in Dubai is a collection service where an insured crew unbolts, dismantles, carries and hauls away old office desks — bench workstations, executive desks, glass-top and reception desks — from offices and home offices. You share photos and floor details on WhatsApp, agree a flat, upfront price, and the crew clears the desks, often after hours, diverting usable ones for resale or donation and recycling the rest.",
+  body: [
+    { kind: "h2", text: "What Is Office Desk Removal in Dubai?" },
+    {
+      kind: "p",
+      spans: [
+        "Office desk removal is a focused collection service for the desks a business or home worker no longer needs. A crew arrives, unbolts bench runs and workstation clusters, separates a glass or laminate top from its frame, carries every piece out — including down stairwells or via a building's service lift — and takes it away for resale, donation, recycling or approved disposal. It is a specialised branch of ",
+        { text: "office furniture removal in Dubai", href: "/blog/office-furniture-removal-dubai" },
+        ", zeroed in on what makes a desk different from a chair or a cabinet: it is frequently bolted to its neighbours, wired with cable management, and built around a top that is heavier or more fragile than it looks.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It helps to separate a desk-only pickup from a wider clearance. This guide is about the desks themselves — single, paired or in bench runs. When an office also needs its chairs, meeting tables, partitions and storage cleared in the same visit, that broader job is covered by our guide to ",
+        { text: "office furniture removal", href: "/blog/office-furniture-removal-dubai" },
+        ", and when IT equipment, e-waste and general clutter are involved too, that falls under ",
+        { text: "office junk removal", href: "/blog/office-junk-removal-dubai" },
+        ". The three jobs often combine, but knowing the difference helps you brief the crew accurately and get an accurate price.",
+      ],
+    },
+
+    { kind: "h2", text: "Office Desks We Remove" },
+    {
+      kind: "p",
+      spans: [
+        "\"Office desk\" covers a wide range of pieces, and a capable crew is equipped for all of them in one visit. Whether it is a single office furniture pickup or a floor-wide collection, when you book, describe what you have and how many, so the team brings the right manpower, tools and vehicle for the job.",
+      ],
+    },
+    { kind: "h3", text: "Workstation and Bench Desks" },
+    {
+      kind: "p",
+      spans: [
+        "Bench desks and modular workstation clusters make up the bulk of most commercial desk removal jobs. They are usually bolted together in runs of two, four or six and linked by shared legs, cable trays and power modules, so office desk disposal here means unbolting each bay, disconnecting the cable management, and carrying the frames and tops out separately rather than dragging a whole run across the floor.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-desk-removal-dubai-bench-workstations.webp",
+      alt: "Row of bolted bench workstation desks with privacy screens and cable management in a Dubai office being cleared",
+      caption:
+        "Bench and workstation clusters are unbolted bay by bay and their cable trays disconnected before the frames and tops come apart.",
+    },
+    { kind: "h3", text: "Executive and Manager Desks" },
+    {
+      kind: "p",
+      spans: [
+        "Executive desks — solid wood, veneered or heavy laminate, often with a matching credenza or return unit — are deceptively heavy single pieces. A desk collection team checks whether the top lifts off the pedestals or drawers before carrying it, since forcing a one-piece executive desk through a doorway is how corners get chipped and door frames get scraped.",
+      ],
+    },
+    { kind: "h3", text: "Glass-Top and Reception Desks" },
+    {
+      kind: "p",
+      spans: [
+        "Glass-top desks and curved or custom-built reception counters need the most careful handling of any desk type. A glass panel is lifted off its frame, wrapped and carried on its edge rather than flat, and a reception counter is often built in sections on site and has to be unbolted and separated the same way it was assembled, rather than levered out as one solid block.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-desk-removal-dubai-reception-desk.webp",
+      alt: "White reception desk counter with wood-panel base and office chairs in a Dubai office lobby prepared for desk removal",
+      caption:
+        "A built-in reception counter is unbolted and separated section by section — the same way it went together on install day.",
+    },
+    { kind: "h3", text: "Home-Office and Single Desks" },
+    {
+      kind: "p",
+      spans: [
+        "Not every desk collection is a commercial floor. A single L-shaped or corner desk in a Dubai Marina or JVC apartment, left behind after a home-office upgrade or a move, is just as awkward to shift alone — often too wide for a standard doorway in one piece and heavier than its size suggests. The same dismantle-first approach applies at home-office scale, just with one desk instead of forty.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-desk-removal-dubai-single-workstation.webp",
+      alt: "Single wooden home-office desk with chair and laptop in a Dubai apartment ready for office desk pickup",
+      caption:
+        "A single home-office desk gets the same dismantle-and-protect treatment as a forty-desk floor — just scaled down.",
+    },
+
+    { kind: "h2", text: "Why an Office Desk Isn't a Simple Lift" },
+    {
+      kind: "p",
+      spans: [
+        "A desk looks like a flat top on four legs, but three things make it more involved than it appears. The first is that desks are rarely freestanding — bench runs share legs and are bolted through a common frame, so one desk cannot be pulled free without unbolting its neighbours first. The second is cable management: power modules, trunking and data cabling are threaded through and under most modern desks, and cutting or yanking a cable run is how a floor is left with a mess or, worse, a damaged building system.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The third is the top itself. A solid or veneered top is heavier than it looks once it is separated from its frame; a glass top is fragile and dangerous if it flexes on the way out; and a reception counter's finished panels scratch and chip easily if they are dragged rather than carried. None of this makes a desk hard for a trained crew — it means the run is unbolted properly, the cabling disconnected first, and the tops carried the right way round.",
+      ],
+    },
+    {
+      kind: "quote",
+      text: "With office desks, the real work is almost never the lifting — it's unbolting a run cleanly, freeing the cable management first, and getting a glass or laminate top out without a scratch.",
+      cite: "Junk Services Dubai",
+    },
+
+    { kind: "h2", text: "Office Desk Types at a Glance" },
+    {
+      kind: "p",
+      spans: [
+        "Every desk is a little different, and the type shapes the manpower, the tools and the time on site. This quick comparison covers the desks a crew handles most across Dubai offices and home offices.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Desk type", "Where it's usually found", "Typical handling need", "Key removal consideration"],
+      rows: [
+        ["Single home-office desk", "Apartments and home offices", "Unscrew legs, carry top separately", "Often wider than the doorway in one piece"],
+        ["Bench workstation (per bay)", "Open-plan commercial floors", "Unbolt from the run, disconnect cabling", "Shared legs mean neighbouring bays must be freed first"],
+        ["Executive desk", "Private offices and managers' rooms", "Lift top off pedestals, team-carry", "Heavier than it looks once separated from drawers"],
+        ["Glass-top desk", "Modern offices and meeting rooms", "Lift glass off frame, wrap, carry on edge", "Cracks if tilted flat or dragged"],
+        ["Reception counter", "Lobbies and front-of-house", "Unbolt section by section", "Built in place; must come apart the way it was assembled"],
+      ],
+      caption:
+        "Indicative handling notes by desk type — your crew confirms the plan from a photo or floor count before the visit.",
+    },
+
+    { kind: "h2", text: "Home-Office Collection vs Commercial Desk Removal" },
+    {
+      kind: "p",
+      spans: [
+        "Where your desk sits shapes how it is collected. A single desk and a forty-bay open floor are the same category of job, but the logistics around them are very different — whether it is a home-office pickup or a full office clearance, a crew that works across Dubai plans for both.",
+      ],
+    },
+    { kind: "h3", text: "Home-Office Desk Collection" },
+    {
+      kind: "p",
+      spans: [
+        "In an apartment, a desk has to travel from your unit into the service lift and out to the vehicle, within the building's rules. That means measuring the desk against your doorways and lift, taking it apart where it will not fit, and booking the service lift where required. Towers across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " each run their own access rules, and a crew that knows the buildings gets a single desk out without a scrape.",
+      ],
+    },
+    { kind: "h3", text: "Commercial Desk Removal" },
+    {
+      kind: "p",
+      spans: [
+        "A managed tower in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " or ",
+        { text: "DIFC", href: "/areas/difc" },
+        " runs on loading-bay bookings, service-lift slots, security passes and building insurance documentation — and a floor of forty bolted bench desks is a different scale of job to a single home desk. Commercial desk removal is about coordinating that access, scheduling around trading hours, and clearing a whole floor's worth of desks and cabling in one coordinated visit.",
+      ],
+    },
+
+    { kind: "h2", text: "How Office Desk Removal Works, Step by Step" },
+    {
+      kind: "p",
+      spans: [
+        "Booking a desk pickup is quick and predictable, whether it is one desk or a full floor. From first message to a cleared space, the process runs like this:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Share photos and a count — send pictures of the desks, roughly how many, whether they are bolted in runs, your floor and building, and any access notes on WhatsApp.",
+        "Get a flat, upfront price — confirmed from the desk count, type and access before the crew begins, with no surprises on the day.",
+        "Choose a slot — pick a time that suits you, often the same day, next day or an after-hours slot for a commercial floor.",
+        "The crew dismantles and clears — an insured team disconnects cabling, unbolts the runs, separates tops from frames, and carries every piece out.",
+        "Responsible disposal — usable desks are set aside for resale or donation, while the rest are broken down so timber, laminate, metal and glass are recycled at approved facilities.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing Your Office Desk for Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A crew does the heavy work, but a little preparation makes the pickup faster, safer and more accurately priced. Before the team arrives, run through this checklist:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Clear the desktop — remove monitors, keyboards, files and anything stored on or under the desk so it is ready to lift.",
+        "Empty drawers and pedestals — take out documents, valuables and personal items so nothing shifts or is lost in transit.",
+        "Back up and disconnect IT first — remove laptops, monitors and data-bearing devices, and let the crew handle the cable management itself.",
+        "Point out how the desk comes apart — if you know the top lifts off or the legs unscrew, show the crew and leave any tools nearby.",
+        "Flag glass or custom-built pieces — tell the crew in advance about a glass top or a built-in reception counter so they bring the right wrapping and manpower.",
+        "Confirm the count and layout — a rough number of desks and whether they are bolted in runs lets the crew bring the right team and vehicle.",
+        "Clear the path — move chairs, bins and other obstacles out of the route between the desks and the door or lift.",
+        "Book the lift or loading bay — reserve the service lift or loading-bay slot with building management for your chosen time.",
+      ],
+    },
+
+    { kind: "h2", text: "Where Your Old Office Desk Goes: Resale, Donation and Recycling" },
+    {
+      kind: "p",
+      spans: [
+        "A responsible pickup does not send your old desks straight to landfill or leave them dumped by the bins. The first question a good crew asks is whether a desk still has life left in it. A sturdy laminate desk, a solid executive desk with a few scuffs, or a sound glass-top desk is exactly the kind of furniture another business, a start-up or a school can put back into daily use. Where desks are still serviceable, resale and donation keep good furniture out of the waste stream entirely.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "When a desk has genuinely reached the end of its life — a cracked laminate top, a shattered glass panel, a broken frame — it is broken down so its materials are recovered rather than buried. Timber and board go for wood recycling, metal legs and frames go for scrap-metal recovery, and glass is handled as glass. Handled this way, office desk disposal keeps recoverable material out of general waste — the same responsible-disposal standard behind our broader ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " work, and it is what separates a professional collection from someone simply hauling desks to the nearest skip.",
+      ],
+    },
+
+    { kind: "h2", text: "Dubai Municipality Disposal Practices" },
+    {
+      kind: "p",
+      spans: [
+        "What happens to your desks after they leave is the real test of a pickup. Bulky office furniture in Dubai cannot be left beside communal bins, in a building's loading bay, or dumped on an empty plot — all of that is against Dubai Municipality rules, is traceable, and can carry significant fines, and for a business can also mean trouble with the landlord or tower management. A stack of old desks is precisely the kind of oversized item those rules target, because it will not fit in a standard bin and blocks shared areas if left out. Disposal is meant to go through licensed collectors using proper vehicles, with items taken to Dubai Municipality-approved facilities where they are sorted for reuse or recycling. A professional company works within that framework, takes the legal and environmental responsibility off your hands, and can provide a record of collection for your files, your landlord or your sustainability reporting.",
+      ],
+    },
+
+    { kind: "h2", text: "Office Desk Removal Across Dubai's Business Districts" },
+    {
+      kind: "p",
+      spans: [
+        "A dependable service covers the whole city while staying genuinely close to each commercial hub. Whether you are clearing a floor of workstations in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " or ",
+        { text: "DIFC", href: "/areas/difc" },
+        ", a headquarters in ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        ", a tech office in ",
+        { text: "Dubai Internet City", href: "/areas/dubai-internet-city" },
+        ", or a studio in ",
+        { text: "Dubai Design District", href: "/areas/dubai-design-district" },
+        ", a crew is rarely far away and already knows how these towers and free zones work. That reach also means desk removal can be combined with wider ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " and ",
+        { text: "same-day junk removal", href: "/services/same-day-junk-removal-dubai" },
+        " in one visit — a single desk or a whole floor's worth.",
+      ],
+    },
+
+    { kind: "h2", text: "What Office Desk Removal Costs in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "There is no single fixed rate for office desk removal, because no two pickups are identical. The price reflects the number and type of desks — a single home-office desk versus a forty-bay bench run or a custom reception counter — the access at your property or building, and whether the collection needs to happen after hours. A single desk from an accessible apartment is a simpler job than a floor of bolted workstations with cable management to disconnect. Rather than a vague estimate, the honest approach is a flat, upfront price: send photos and your floor details on WhatsApp, and the price is fixed before the crew starts, so nothing is added on the day.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Office desk removal in Dubai is a dedicated pickup — an insured crew unbolts, dismantles, carries and hauls away old office desks, so your team never spends a weekend with a screwdriver.",
+    "Crews handle every type: bench and workstation clusters, executive desks, glass-top desks, reception counters, and single home-office desks.",
+    "The real work is usually unbolting a shared desk run and freeing the cable management first, not lifting the weight once it is apart.",
+    "Bench desks are unbolted bay by bay, executive tops are lifted off their pedestals, and glass tops are lifted, wrapped and carried on edge — never dragged flat.",
+    "Prepare by clearing the desktop, emptying drawers, disconnecting your own IT first, and confirming the desk count and layout.",
+    "Desks in good condition are offered for resale or donation; the rest are broken down so timber, laminate, metal and glass are recycled — never dumped by the bins.",
+    "Dubai Municipality practices require disposal through licensed collectors to approved facilities — a compliant crew handles the legal and environmental responsibility for you.",
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Service in Dubai for Office Desk Removal",
+    intro:
+      "When you need desks gone safely — without a chipped executive top, a shattered glass panel, a cable-management mess, or the risk of breaking the rules — you want a crew that handles the unbolting, the fragile lifting and the responsible disposal. Here is what you get with us.",
+    points: [
+      {
+        title: "Safe Dismantling, Cabling Handled Right",
+        description:
+          "Our insured crews disconnect cable management, unbolt shared desk runs bay by bay, and lift and wrap glass and laminate tops the right way — so nothing chips, cracks or gets left in a tangle.",
+      },
+      {
+        title: "Single Desks to Whole Floors",
+        description:
+          "From one home-office desk to a forty-bay commercial floor, we scale the crew and vehicle to the job — the same careful handling whether it's an apartment or a business tower.",
+      },
+      {
+        title: "Same-Day and After-Hours Slots",
+        description:
+          "Need it gone today? We offer same-day and next-day pickups, plus after-hours and weekend slots for commercial floors that cannot pause trading.",
+      },
+      {
+        title: "Resale, Donation and Responsible Disposal",
+        description:
+          "We offer serviceable desks for resale or donation, break down the rest so timber, laminate, metal and glass are recycled, work entirely within Dubai Municipality practices, and never fly-tip — with a record of collection available for your files.",
+      },
+    ],
+  },
+  faqs: [
+    {
+      q: "How do I book office desk removal in Dubai?",
+      a: "Message us on WhatsApp with photos of the desks, roughly how many, whether they are bolted together in runs, and your floor and building. We confirm a flat, upfront price from the count, type and access, and schedule a slot that suits you — often the same day, next day, or after hours for a commercial floor. Our insured crew then disconnects cabling, dismantles and hauls the desks away.",
+    },
+    {
+      q: "Do I need to unbolt or disconnect the desks myself before you arrive?",
+      a: "No — our crew handles the unbolting and cable disconnection. It does help to remove your own laptops, monitors and data-bearing devices beforehand, and to point out how a desk comes apart if you know, such as a top that lifts off. For bolted bench runs, just leave the desks as they are and our team will separate each bay safely.",
+    },
+    {
+      q: "Can you remove a glass-top office desk safely?",
+      a: "Yes — glass-top desks are a routine part of what we do. The glass panel is heavy and fragile, so our crew lifts it off its frame first, wraps it properly, and carries it on its edge rather than flat or dragged, which is exactly how a glass top stays in one piece. Tell us in advance that the desk has a glass top so we bring the right wrapping and manpower.",
+    },
+    {
+      q: "Do you dismantle bolted bench and workstation desk runs?",
+      a: "Yes. Bench and workstation clusters are usually bolted together through shared legs and linked by cable trays and power modules, so a single bay cannot simply be pulled free. Our crew disconnects the cabling, unbolts each bay in turn, and separates the tops from the frames — clearing a whole run cleanly rather than forcing pieces apart.",
+    },
+    {
+      q: "Can you collect just one desk from a home office or apartment?",
+      a: "Absolutely. A single desk in an apartment or home office gets the same careful treatment as a commercial floor, just scaled down — we measure it against your doorway and lift, take it apart where needed, and carry it out without a scrape. Many of our desk collections are exactly this: one L-shaped or corner desk after a home-office upgrade or a move.",
+    },
+    {
+      q: "What happens to my old office desks after collection?",
+      a: "The first thing we check is whether a desk still has life left in it. A sturdy laminate desk, a sound executive desk or a good glass-top desk is offered for resale or donation so another business or organisation can use it. When a desk has genuinely reached the end — a cracked top, a broken frame, shattered glass — it is broken down so timber, laminate, metal and glass are recycled at approved facilities rather than sent to landfill.",
+    },
+    {
+      q: "Do you offer after-hours desk removal for commercial offices?",
+      a: "Yes. Most commercial desk removals in managed towers work best outside trading hours, so we schedule evening and weekend slots, coordinate the service lift and loading bay with building management, and leave the floor clear and ready by the next business day. Just flag that you need an after-hours slot when you book.",
+    },
+    {
+      q: "How much does office desk removal in Dubai cost?",
+      a: "There is no fixed rate — the price depends on the number and type of desks, whether they are bolted in runs, the access at your property or building, and whether the collection is after hours. A single home-office desk costs far less than a floor of bolted workstations with cabling to disconnect. Send photos and your floor details on WhatsApp for a flat, upfront price confirmed before the crew begins.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Old desks should not sit taking up a room, or a floor, because moving them feels like an unbolting job nobody has time for — or end up dumped where it breaks the rules and fines can follow. Whether it is a single home-office desk, an executive desk, a glass-top desk, or a whole floor of bolted bench workstations, a professional pickup turns a heavy, awkward job into a scheduled slot and a cleared space — the desks dismantled, the cabling handled, the fragile tops carried safely, the good pieces offered for resale or donation, and everything else recycled to Dubai Municipality standards.",
+    ],
+    [
+      "When you are ready, our ",
+      { text: "office furniture removal", href: "/blog/office-furniture-removal-dubai" },
+      " team collects desks from offices and home offices right across Dubai, ready to handle the unbolting, the cable management, the building access and the responsible disposal. WhatsApp Us a photo of your desks, and Schedule a Pickup at a flat, upfront price.",
+    ],
+  ],
+  cta: {
+    heading: "Old desks to clear? Schedule a Pickup and we'll unbolt and carry them out.",
+    paragraphs: [
+      [
+        "Don't tie up your team with a screwdriver or risk a cracked glass top on the way out. WhatsApp Us photos of your desks, a rough count, and your floor and building, and our insured crew will confirm a flat, upfront price and the earliest slot we can reach you — often the same day. Book a Pickup and we handle the unbolting, the cable management, the fragile lifting, the loading, and the responsible resale, donation and recycling — professional office desk removal across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+  ],
+  relatedArticles: [
+    "office-furniture-removal-dubai",
+    "office-junk-removal-dubai",
+    "furniture-disposal-dubai",
+  ],
+};
+
+// ─── Computer Disposal Dubai: Responsible Collection & E-Waste Recycling ────
+export const computerDisposalDubai: BlogPost = {
+  slug: "computer-disposal-dubai",
+  title: "Computer Disposal Dubai: Responsible Collection & E-Waste Recycling",
+  excerpt:
+    "A practical guide to computer disposal in Dubai — collection of home PCs, office desktops and workstations and bulk IT equipment, why data security and hazardous parts matter, a comparison of disposal routes, a preparation checklist, and Dubai Municipality-compliant e-waste recycling.",
+  seoTitle: "Computer Disposal Dubai | E-Waste Collection & Recycling",
+  seoDescription:
+    "Responsible computer disposal in Dubai — an insured crew collects home PCs, office desktops and IT equipment, handles data securely, and routes everything for certified e-waste recycling to Dubai Municipality standards. WhatsApp us to book a pickup.",
+  featuredImage: "/blog/computer-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Old desktop computer and CRT monitor set aside for computer disposal and e-waste recycling in Dubai",
+  category: "Guides",
+  tags: [
+    "computer disposal Dubai",
+    "PC disposal Dubai",
+    "desktop computer recycling Dubai",
+    "computer removal Dubai",
+    "electronic waste disposal Dubai",
+    "IT equipment disposal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-13",
+  updatedAt: "2026-07-13",
+  intro:
+    "A computer is never just another piece of clutter. It is the one item in a home or office that holds years of personal photos, passwords, banking details and client files, which is exactly why so many old PCs end up shoved in a cupboard rather than thrown out. A family in Dubai Marina upgrades to a new laptop and the old tower sits under a desk for a year because nobody wants to be the one who throws away a hard drive full of data. A start-up in Business Bay refreshes forty workstations and is left with a store room of desktops, monitors and cabling with no clear plan for where it all goes. A DIFC office decommissions a server rack during a fit-out and needs the removal handled and documented, not dumped by the loading bay. Computer disposal in Dubai is the dedicated service built around that exact problem — getting old computers, laptops and IT equipment out of your space in a way that protects your data, keeps hazardous parts out of landfill, and meets Dubai Municipality's e-waste rules. Instead of a computer gathering dust because disposing of it feels risky, you book a collection and an insured crew picks up every device, handles it responsibly, and routes it for resale, donation or certified recycling. This guide covers the home and office computers a crew removes, why data security and hazardous materials change the job, how to prepare your devices, and how responsible disposal and local compliance work in practice.",
+  quickAnswer:
+    "Computer disposal in Dubai is a collection service where an insured crew picks up old computers, laptops and IT equipment — from a single home PC to a whole office's worth of desktops, monitors and servers — and disposes of them responsibly. You share details on WhatsApp, agree a flat, upfront price, and the crew collects the devices, handles data securely, and routes everything for resale, donation or certified e-waste recycling.",
+  body: [
+    { kind: "h2", text: "What Is Computer Disposal in Dubai?" },
+    {
+      kind: "p",
+      spans: [
+        "Computer disposal is a focused collection service for computers and IT equipment that have reached the end of their working life. A crew comes to your home or workplace, collects the devices, keeps any data on them out of the wrong hands, and takes everything away for resale, donation or certified recycling. It is a specialised branch of ",
+        { text: "electronics disposal in Dubai", href: "/blog/electronics-disposal-dubai" },
+        ", zeroed in on what makes a computer different from a TV or a kitchen gadget: the data stored on its drive, and the batteries, leaded glass and circuit boards that must be recovered by licensed processors rather than sent to a landfill.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It helps to separate a computer-only pickup from a wider clearout. This guide is about the computers and IT gear themselves — desktops, laptops, monitors, servers and peripherals. When a whole home or office also needs its furniture and general clutter cleared in the same visit, that broader job falls under ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " or ",
+        { text: "office junk removal", href: "/blog/office-junk-removal-dubai" },
+        ", and when the desks themselves are coming out too, that is covered by our guide to ",
+        { text: "office desk removal", href: "/blog/office-desk-removal-dubai" },
+        ". The jobs often combine, but knowing the difference helps you brief the crew and get an accurate price.",
+      ],
+    },
+
+    { kind: "h2", text: "Computers and IT Equipment We Collect" },
+    {
+      kind: "p",
+      spans: [
+        "\"Computer disposal\" covers more than a single desktop tower. A capable crew is equipped to collect all of it in one visit — describe what you have and roughly how many when you book, so the team brings the right manpower and vehicle.",
+      ],
+    },
+    { kind: "h3", text: "Home Desktop and Laptop Computers" },
+    {
+      kind: "p",
+      spans: [
+        "Most home collections are a desktop tower, a monitor and a laptop or two, often with a drawer of chargers, cables and old peripherals collected alongside them. PC disposal at home is usually straightforward, but it is still the device most likely to hold years of personal photos, saved passwords and financial records, so it gets the same data-secure handling as a full office collection, just at a smaller scale.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/computer-disposal-dubai-home-computer.webp",
+      alt: "Old home desktop computer, CRT monitor and keyboard on a desk ready for PC disposal in Dubai",
+      caption:
+        "A home desktop and monitor get the same data-secure handling as an office collection, just scaled down to a single device.",
+    },
+    { kind: "h3", text: "Office Desktop Computers and Workstations" },
+    {
+      kind: "p",
+      spans: [
+        "Offices generate desktop computer recycling needs in bulk, usually all at once during a refresh, a move or a downsizing. Rows of workstation towers and monitors, each one potentially holding company and client data, need to be accounted for, collected and documented — not left in a store room because nobody has time to deal with them individually.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/computer-disposal-dubai-office-workstations.webp",
+      alt: "Row of office desktop computer monitors and workstations in a Dubai office cleared during computer removal",
+      caption:
+        "An office refresh produces desktop computer recycling needs in bulk — a crew collects and documents the whole batch in one visit.",
+    },
+    { kind: "h3", text: "IT Equipment: Servers, Networking Gear and Peripherals" },
+    {
+      kind: "p",
+      spans: [
+        "Beyond the desktops sits the IT equipment that keeps an office running: servers, switches, routers, UPS units, printers, scanners and cabling. IT equipment disposal is its own kind of job — these devices are often rack-mounted, heavier than they look, and just as likely to hold sensitive data as a desktop computer, so they need the same careful handling and a crew comfortable working in a server room or comms cupboard.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/computer-disposal-dubai-it-equipment.webp",
+      alt: "Stack of old computer monitors and IT equipment collected for electronic waste disposal and recycling in Dubai",
+      caption:
+        "Servers, monitors and networking gear are collected together and routed for certified e-waste recycling, not landfill.",
+    },
+
+    { kind: "h2", text: "Why Computer Disposal Needs Extra Care" },
+    {
+      kind: "p",
+      spans: [
+        "A computer is not ordinary waste, and two things set it apart from anything else a crew collects. The first is data. A hard drive, SSD or old laptop can hold years of personal photos, saved passwords, banking details and, in an office, client and company records — deleting a few files or dropping the device in a bin does not put that information beyond reach. The second is what the hardware itself contains: batteries that can catch fire if crushed, leaded glass in older CRT monitors, and circuit boards with materials that are valuable to recover but harmful if buried. Both risks mean computer disposal has to be handled by people who know what they are doing, not left to whoever is nearest the bin.",
+      ],
+    },
+    {
+      kind: "quote",
+      text: "With computer disposal, the real risk was never the lifting — it's the data on the drive and the battery inside it. Both need a crew that treats every device that way.",
+      cite: "Junk Services Dubai",
+    },
+
+    { kind: "h2", text: "Computer Disposal Options in Dubai at a Glance" },
+    {
+      kind: "p",
+      spans: [
+        "There is more than one way to get rid of an old computer, and each comes with a different trade-off between effort and data security. This comparison covers the routes people in Dubai typically consider.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Disposal route", "Data security", "Typical effort", "Best for"],
+      rows: [
+        ["Sell privately online", "Your responsibility to wipe the drive first", "High — listing, meetups, negotiating", "A single working laptop or PC in good condition"],
+        ["Donate to a charity or school", "Your responsibility to wipe the drive first", "Medium — arrange drop-off or collection", "Working computers with life left in them"],
+        ["Municipality e-waste drop-off point", "Your responsibility to wipe the drive first", "Medium — you transport the device yourself", "A small number of devices, no bulk or building access issues"],
+        ["Professional computer disposal service", "Handled securely as part of the collection", "Low — book online, insured crew collects", "Any volume, home or office, with data security handled for you"],
+      ],
+      caption:
+        "A rough guide to the trade-offs — a professional collection is the only route where data handling is built into the service itself.",
+    },
+
+    { kind: "h2", text: "Home Computer Disposal vs Office & IT Equipment Disposal" },
+    {
+      kind: "p",
+      spans: [
+        "Where your computers are and how many there are changes how the collection runs. A single laptop and a forty-desktop office refresh are the same category of job, but the logistics differ, and a crew that works across Dubai plans for both.",
+      ],
+    },
+    { kind: "h3", text: "Home Computer Collection" },
+    {
+      kind: "p",
+      spans: [
+        "In an apartment, computer removal is usually a single tower, a monitor and maybe a laptop, small enough to carry out through a standard doorway and service lift. Towers across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "JVC", href: "/areas/jvc" },
+        " each run their own building access rules, and a crew that knows the towers gets in and out quickly with minimal disruption.",
+      ],
+    },
+    { kind: "h3", text: "Office and Bulk IT Equipment Disposal" },
+    {
+      kind: "p",
+      spans: [
+        "A managed office tower in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " or a free zone workspace in ",
+        { text: "Dubai Internet City", href: "/areas/dubai-internet-city" },
+        " runs on loading-bay bookings, service-lift slots and building security passes — and a store room of forty desktops, monitors and a server rack is a different scale of job to a single home PC. Bulk IT equipment disposal is about coordinating that access, working around trading hours, and documenting exactly what was collected for the business's own records.",
+      ],
+    },
+
+    { kind: "h2", text: "How Computer Disposal Works, Step by Step" },
+    {
+      kind: "p",
+      spans: [
+        "Booking a computer pickup is quick and predictable, whether it is one laptop or a full office refresh. From first message to a cleared space, the process runs like this:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Share details and a count — send a message on WhatsApp with roughly how many devices, what they are, and your location and building access notes.",
+        "Get a flat, upfront price — confirmed from the device count, type and access before the crew begins, with no surprises on the day.",
+        "Choose a slot — pick a time that suits you, often the same day, next day, or an after-hours slot for a commercial office.",
+        "The crew collects everything — an insured team carries out desktops, laptops, monitors and IT equipment, handling data-bearing devices securely throughout.",
+        "Responsible disposal — working computers are set aside for resale or donation, while the rest are processed so drives are handled securely and materials are recovered through certified e-waste recycling.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing Your Computer for Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A crew handles the heavy lifting and the disposal, but a little preparation keeps your data safe and makes the pickup faster. Before the team arrives, run through this checklist:",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Back up anything you want to keep — copy photos, documents and files to another device or cloud storage before the computer leaves your hands.",
+        "Sign out of accounts — log out of email, cloud storage and any synced apps on the device.",
+        "Factory reset or wipe the drive where you can — if you are comfortable doing it yourself, a factory reset or secure wipe adds an extra layer of protection.",
+        "Remove personal storage devices — take out USB drives, SD cards and any external drives that are not part of the computer itself.",
+        "Gather chargers and accessories — keep a computer with its charger, mouse and keyboard together so the crew can collect it as one set.",
+        "Note company asset tags — for office equipment, record any asset numbers you need for your own IT or finance records before collection.",
+        "Confirm the count — a rough number of devices lets the crew bring the right team and vehicle, especially for a bulk office collection.",
+        "Clear the path — make sure the route from the desk or store room to the door or lift is free of obstacles.",
+      ],
+    },
+
+    { kind: "h2", text: "Where Your Old Computer Goes: Resale, Donation, Data Security and Recycling" },
+    {
+      kind: "p",
+      spans: [
+        "A responsible pickup does not send your old computers straight to landfill or leave them dumped by the bins. The first question a good crew asks is whether a device still has life left in it. A working laptop, a sound desktop, or office monitors in decent condition are exactly the kind of equipment another household, a start-up or a school can put back into use. Where devices are still serviceable, resale and donation keep working technology out of the waste stream entirely, and every device is treated as data-bearing until it has been through that process, so information is never left exposed along the way.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "When a computer has genuinely reached the end of its life — a dead motherboard, a cracked screen, hardware too old to be useful — it is broken down so its materials are recovered rather than buried. Circuit boards and metals go for scrap and materials recovery, batteries are handled separately due to fire risk, and glass from older monitors is processed correctly. Handled this way, electronic waste disposal keeps recoverable material out of general waste — the same responsible-disposal standard behind our broader ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " work, and it is what separates a professional collection from someone simply hauling old computers to the nearest skip.",
+      ],
+    },
+
+    { kind: "h2", text: "Dubai Municipality E-Waste Disposal Practices" },
+    {
+      kind: "p",
+      spans: [
+        "What happens to your computers after they leave is the real test of a pickup. Electronic waste in Dubai cannot be left beside communal bins, in a building's loading bay, or dumped on an empty plot — all of that is against Dubai Municipality rules, is traceable, and can carry significant fines, and for a business can also mean trouble with the landlord or a data-protection headache if a device is later found intact. E-waste is precisely the category those rules target, because it contains materials that are hazardous if buried and valuable if recovered properly. Disposal is meant to go through licensed collectors using proper vehicles, with devices taken to Dubai Municipality-approved facilities where they are sorted for reuse or certified recycling. A professional company works within that framework, takes the legal and environmental responsibility off your hands, and can provide a record of collection for your files, your landlord or your company's compliance reporting.",
+      ],
+    },
+
+    { kind: "h2", text: "Computer Disposal Across Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "A dependable service covers the whole city while staying genuinely close to each residential and business hub. Whether you are clearing a home PC in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " or ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        ", decommissioning an office in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " or ",
+        { text: "DIFC", href: "/areas/difc" },
+        ", or clearing a tech workspace in ",
+        { text: "Dubai Internet City", href: "/areas/dubai-internet-city" },
+        ", a crew is rarely far away and already knows how these towers and free zones work. That reach also means computer disposal can be combined with wider ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " and ",
+        { text: "same-day junk removal", href: "/services/same-day-junk-removal-dubai" },
+        " in one visit — a single laptop or a whole office refresh.",
+      ],
+    },
+
+    { kind: "h2", text: "What Computer Disposal Costs in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "There is no single fixed rate for computer disposal, because no two pickups are identical. The price reflects the number and type of devices — a single home laptop versus a forty-desktop office refresh or a server rack — the access at your property or building, and whether the collection needs to happen after hours. A single PC from an accessible apartment is a simpler job than a store room of IT equipment with asset tracking to document. Rather than a vague estimate, the honest approach is a flat, upfront price: send your device count and location on WhatsApp, and the price is fixed before the crew starts, so nothing is added on the day.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Computer disposal in Dubai is a dedicated pickup — an insured crew collects old computers and IT equipment, handles the data securely, and takes the legal and environmental responsibility off your hands.",
+    "Crews handle every type: home desktops and laptops, office workstations, and IT equipment like servers, networking gear and printers.",
+    "The real risk with an old computer is the data on the drive and the battery inside it — both need careful, professional handling, not just a lift into a van.",
+    "Prepare by backing up your files, signing out of accounts, wiping the drive where you can, and confirming the device count before collection.",
+    "Working computers are offered for resale or donation; the rest are processed so data-bearing drives are handled securely and materials are recovered through certified recycling.",
+    "Dubai Municipality practices require e-waste disposal through licensed collectors to approved facilities — a compliant crew handles that for you.",
+    "A single home PC and a forty-desktop office refresh are both routine jobs — a crew scales the team and vehicle to the size of the collection.",
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Service in Dubai for Computer Disposal",
+    intro:
+      "When you need old computers gone safely — without your data left exposed, a battery mishandled, or the risk of breaking Dubai Municipality rules — you want a crew that treats every device as data-bearing until proven otherwise. Here is what you get with us.",
+    points: [
+      {
+        title: "Data-Secure Handling, Every Device",
+        description:
+          "Every desktop, laptop and drive we collect is treated as data-bearing from the moment it leaves your hands, right through to certified recycling — so your information never gets left exposed.",
+      },
+      {
+        title: "Home PCs to Full Office Refreshes",
+        description:
+          "From one laptop to a forty-desktop office decommission, we scale the crew and vehicle to the job — the same careful handling whether it's an apartment or a business tower.",
+      },
+      {
+        title: "Same-Day and After-Hours Slots",
+        description:
+          "Need it gone today? We offer same-day and next-day pickups, plus after-hours and weekend slots for offices that cannot pause trading.",
+      },
+      {
+        title: "Resale, Donation and Certified E-Waste Recycling",
+        description:
+          "We offer working computers for resale or donation, recover materials from the rest through certified recycling, work entirely within Dubai Municipality practices, and never fly-tip — with a record of collection available for your files.",
+      },
+    ],
+  },
+  faqs: [
+    {
+      q: "How do I book computer disposal in Dubai?",
+      a: "Message us on WhatsApp with roughly how many computers or IT devices you have, what they are, and your location and building access notes. We confirm a flat, upfront price from the count, type and access, and schedule a slot that suits you — often the same day, next day, or after hours for a commercial office. Our insured crew then collects, handles the data securely, and disposes of everything responsibly.",
+    },
+    {
+      q: "Do you wipe or destroy the data on my old computer?",
+      a: "We treat every computer, laptop and drive as data-bearing throughout collection and disposal, so your information is never left exposed. For extra peace of mind, we recommend backing up what you need and running a factory reset or secure wipe yourself before collection where you are able to — our checklist covers exactly what to do.",
+    },
+    {
+      q: "Can you collect a large batch of office computers or IT equipment?",
+      a: "Yes. Bulk desktop computer recycling and IT equipment disposal — workstations, monitors, servers, networking gear and printers from an office refresh, move or decommission — is a routine part of what we do. We coordinate loading-bay and service-lift access with building management and can document what was collected for your own records.",
+    },
+    {
+      q: "Can you collect just one laptop or desktop from home?",
+      a: "Absolutely. A single home PC or laptop gets the same data-secure handling as an office collection, just scaled down. Many of our computer disposal jobs are exactly this — one desktop tower and monitor left behind after an upgrade, collected from an apartment or villa.",
+    },
+    {
+      q: "What happens to my old computer after collection?",
+      a: "The first thing we check is whether a computer still has life left in it. A working laptop, a sound desktop or good monitors are offered for resale or donation so someone else can use them. When a device has genuinely reached the end — a dead motherboard, a broken screen, obsolete hardware — it is processed so drives are handled securely and materials like circuit boards, metals and batteries are recovered through certified e-waste recycling rather than sent to landfill.",
+    },
+    {
+      q: "Do you dispose of monitors, printers and IT accessories along with computers?",
+      a: "Yes. Monitors, printers, scanners, routers, UPS units, cabling and other IT peripherals are collected alongside your computers in the same visit, so you are not left sorting through a drawer of leftover accessories afterwards.",
+    },
+    {
+      q: "Do you provide a record of disposal for compliance or landlord purposes?",
+      a: "Yes. We work within Dubai Municipality e-waste practices and can provide a record of collection for your files, your landlord, or your company's compliance and sustainability reporting — useful when you need to show equipment was disposed of responsibly rather than simply thrown away.",
+    },
+    {
+      q: "How much does computer disposal in Dubai cost?",
+      a: "There is no fixed rate — the price depends on the number and type of devices, the access at your property or building, and whether the collection is after hours. A single home laptop costs far less than a full office refresh with a server rack to document. Send your device count and location on WhatsApp for a flat, upfront price confirmed before the crew begins.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Old computers should not sit gathering dust because getting rid of them feels risky, or end up dumped where it breaks the rules and fines can follow. Whether it is a single home laptop, a desktop and monitor, or a whole office's worth of workstations and IT equipment, a professional pickup turns a job nobody wants to touch into a scheduled slot and a cleared space — your data handled securely, the good devices offered for resale or donation, and everything else recycled to Dubai Municipality standards.",
+    ],
+    [
+      "When you are ready, our ",
+      { text: "electronics disposal", href: "/blog/electronics-disposal-dubai" },
+      " team collects computers and IT equipment from homes and offices right across Dubai, ready to handle the data security, the building access and the responsible recycling. WhatsApp Us your device count, and Schedule a Pickup at a flat, upfront price.",
+    ],
+  ],
+  cta: {
+    heading: "Old computers to clear? Schedule a Pickup and we'll collect them securely.",
+    paragraphs: [
+      [
+        "Don't let old computers pile up because you're worried about the data on them. WhatsApp Us a rough count of your devices and your location, and our insured crew will confirm a flat, upfront price and the earliest slot we can reach you — often the same day. Book a Pickup and we handle the collection, the data-secure handling, the loading, and the responsible resale, donation and certified e-waste recycling — professional computer disposal across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "electronics-disposal-dubai",
+    "office-junk-removal-dubai",
+    "office-desk-removal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  computerDisposalDubai,
+  officeDeskRemovalDubai,
+  diningTableRemovalDubai,
   tvDisposalDubai,
   wardrobeRemovalDubai,
   dryerRemovalDubai,
