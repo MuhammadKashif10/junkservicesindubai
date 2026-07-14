@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { faqPageJsonLd } from "@/lib/schema";
-import { FAQS } from "@/lib/site";
+import { FAQS, SITE } from "@/lib/site";
 import { HomePage } from "./home-page";
 
 export const metadata: Metadata = pageMeta({
-  title: "Junk Removal Dubai | Same-Day Garbage & Waste Removal",
+  // Brand name included for consistency with every other page's <title> and
+  // to aid entity/brand recognition in search results.
+  title: `${SITE.name} | Junk Removal Dubai – Same-Day Pickup`,
   description:
     "Book a trusted junk removal service dubai for same-day junk pickup, garbage removal, furniture removal, appliance removal, garden waste, and house clearance.",
   path: "/",
-  ogTitle: "Junk Removal Dubai | Same-Day Junk Pickup & Waste Removal",
+  ogTitle: `${SITE.name} | Junk Removal Dubai`,
   ogDescription:
     "Professional junk removal company dubai for garbage removal, furniture removal, rubbish removal, waste collection, and same-day pickup across Dubai.",
 });

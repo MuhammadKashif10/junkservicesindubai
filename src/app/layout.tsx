@@ -5,6 +5,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { StickyCTA } from "@/components/StickyCTA";
 import { SITE, AREAS } from "@/lib/site";
+import { MAP_DIRECTIONS } from "@/lib/location";
 import "@/styles.css";
 
 // Self-hosted, preloaded, zero render-blocking fonts. next/font generates a
@@ -22,9 +23,6 @@ const poppins = Poppins({
   variable: "--font-poppins",
   display: "swap",
 });
-
-const FAVICON =
-  "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚛</text></svg>";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -53,7 +51,6 @@ export const metadata: Metadata = {
   applicationName: SITE.name,
   robots: { index: true, follow: true },
   alternates: { canonical: "/" },
-  icons: { icon: FAVICON },
   openGraph: {
     type: "website",
     siteName: SITE.name,
@@ -88,7 +85,7 @@ const organizationJsonLd = {
   url: SITE.url,
   email: SITE.email,
   sameAs: [
-    "https://www.google.com/maps/dir//Junk+removal+service+dubai,+19th+St+-+Al+Safa+1+-+Al+Safa+-+Dubai+-+United+Arab+Emirates/@31.4310656,74.2490112,14z/data=!4m8!4m7!1m0!1m5!1m1!1s0x3e5f69af4048796f:0xcd05e3c3fe4f820a!2m2!1d55.2407944!2d25.17363",
+    MAP_DIRECTIONS,
     "https://www.facebook.com/share/1JbSHknboq/",
   ],
   contactPoint: {
@@ -121,8 +118,8 @@ const localBusinessJsonLd = {
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 25.2048,
-    longitude: 55.2708,
+    latitude: 25.17363,
+    longitude: 55.2407944,
   },
   areaServed: AREAS.map((a) => ({
     "@type": "Place",

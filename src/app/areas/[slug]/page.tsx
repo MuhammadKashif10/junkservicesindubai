@@ -44,6 +44,9 @@ export async function generateMetadata({
       area.seoDescription ??
       `Same-day junk removal in ${area.name}, Dubai. Furniture, appliance, garden waste and house clearance pickup across ${area.name}.`,
     path: areaUrl(slug),
+    // Same Dubai skyline shot used on every area hero — matches on-page
+    // imagery instead of the unrelated site-wide default social card.
+    image: dubai.src,
   });
 }
 

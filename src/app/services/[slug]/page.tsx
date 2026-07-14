@@ -43,6 +43,9 @@ export async function generateMetadata({
     title: service.seoTitle ?? `${service.title} | ${SITE.name}`,
     description: service.seoDescription ?? service.description,
     path: serviceUrl(slug),
+    // Service's own hero photo as the social card, instead of the site-wide
+    // default — avoids every service page sharing an identical OG image.
+    image: service.image.src,
   });
 }
 
