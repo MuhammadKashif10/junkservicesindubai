@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { StickyCTA } from "@/components/StickyCTA";
 import { SITE, AREAS } from "@/lib/site";
 import { MAP_DIRECTIONS } from "@/lib/location";
+import { GOOGLE_REVIEWS, GOOGLE_REVIEW_COUNT, GOOGLE_AVERAGE_RATING } from "@/lib/googleReviews";
 import "@/styles.css";
 
 // Self-hosted, preloaded, zero render-blocking fonts. next/font generates a
@@ -124,6 +125,18 @@ const localBusinessJsonLd = {
   areaServed: AREAS.map((a) => ({
     "@type": "Place",
     name: a.name,
+  })),
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: GOOGLE_AVERAGE_RATING,
+    reviewCount: GOOGLE_REVIEW_COUNT,
+    bestRating: 5,
+  },
+  review: GOOGLE_REVIEWS.map((r) => ({
+    "@type": "Review",
+    author: { "@type": "Person", name: r.name },
+    reviewRating: { "@type": "Rating", ratingValue: r.rating, bestRating: 5 },
+    reviewBody: r.text,
   })),
   openingHoursSpecification: [
     {

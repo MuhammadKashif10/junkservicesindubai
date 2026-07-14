@@ -112,6 +112,22 @@
   .text-pretty { text-wrap: pretty; }
 }
 
+/* Google Reviews slider (Swiper) — bullets themed to the design system. */
+.google-reviews-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: var(--color-border);
+  opacity: 1;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.google-reviews-swiper .swiper-pagination-bullet-active {
+  background: var(--color-accent);
+  transform: scale(1.25);
+}
+.google-reviews-swiper .swiper-pagination {
+  bottom: 0;
+}
+
 /* Entrance animations are decorative — honour reduced-motion preferences. */
 @media (prefers-reduced-motion: reduce) {
   *,

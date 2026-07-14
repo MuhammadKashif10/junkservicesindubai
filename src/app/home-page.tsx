@@ -8,6 +8,7 @@ import { ServiceCard } from "@/components/ServiceCard";
 import { FAQ } from "@/components/FAQ";
 import { ContactForm } from "@/components/ContactForm";
 import { BlogCard } from "@/components/blog/BlogCard";
+import { GoogleReviews } from "@/components/GoogleReviews";
 import { SITE, SERVICES, AREAS, FAQS, areaUrl, waLink, telLink } from "@/lib/site";
 import { latestPosts } from "@/lib/blog";
 import hero from "@/assets/hero.jpg";
@@ -20,12 +21,6 @@ const FEATURES = [
   { icon: FaLeaf, title: "Responsible Waste Removal", desc: "Eco-aware waste removal dubai for garden waste, household junk, and recyclable items." },
   { icon: FaThumbsUp, title: "Reliable Junk Collection", desc: "On-time junk collection dubai and clean job sites from booking to final sweep." },
   { icon: FaTruck, title: "Fast Garbage Removal", desc: "Quick garbage removal dubai and rubbish removal dubai with fast WhatsApp response." },
-];
-
-const TESTIMONIALS = [
-  { name: "Sarah M.", area: "Dubai Marina", text: "Booked same-day junk pickup in the morning and everything was gone by lunch. Polite team and fair pricing.", rating: 5 },
-  { name: "Ahmed K.", area: "Business Bay", text: "Cleared my entire apartment in a few hours. Best junk removal dubai service I've used.", rating: 5 },
-  { name: "Priya R.", area: "JVC", text: "Great communication on WhatsApp for furniture removal dubai and a flat, affordable price. Will use again.", rating: 5 },
 ];
 
 export function HomePage() {
@@ -183,37 +178,15 @@ export function HomePage() {
         </Container>
       </section>
 
-      {/* TESTIMONIALS */}
+      {/* GOOGLE REVIEWS */}
       <section className="py-16 md:py-24">
         <Container>
           <SectionHeading
             eyebrow="Customer Stories"
             title="What Dubai residents say"
-            subtitle="Real reviews from customers who chose our junk removal service dubai for quick, tidy clearouts."
+            subtitle="Real, verified reviews from our Google Business Profile — customers who chose our junk removal service dubai for quick, tidy clearouts."
           />
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
-            {TESTIMONIALS.map((t, i) => (
-              <figure
-                key={t.name}
-                style={{ animationDelay: `${i * 80}ms` }}
-                className="rounded-2xl border border-border bg-card p-6 shadow-soft animate-in fade-in slide-in-from-bottom-4 duration-500"
-              >
-                <div className="flex items-center gap-1 text-amber-500">
-                  {[...Array(t.rating)].map((_, k) => <FaStar key={k} />)}
-                </div>
-                <blockquote className="mt-4 text-sm leading-relaxed text-foreground">"{t.text}"</blockquote>
-                <figcaption className="mt-5 flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-sm font-semibold text-primary-foreground">
-                    {t.name.charAt(0)}
-                  </div>
-                  <div>
-                    <p className="text-sm font-semibold text-foreground">{t.name}</p>
-                    <p className="text-xs text-muted-foreground">{t.area}</p>
-                  </div>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
+          <GoogleReviews />
         </Container>
       </section>
 
