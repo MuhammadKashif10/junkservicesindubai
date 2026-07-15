@@ -20,7 +20,7 @@ import { AuthorBox } from "@/components/blog/AuthorBox";
 import { ShareButtons } from "@/components/blog/ShareButtons";
 import { PrevNextNav } from "@/components/blog/PrevNextNav";
 import { pageMeta } from "@/lib/seo";
-import { blogPostingJsonLd, faqPageJsonLd } from "@/lib/schema";
+import { blogPostingJsonLd, faqPageJsonLd, webPageJsonLd, breadcrumbId } from "@/lib/schema";
 import { SITE } from "@/lib/site";
 import {
   BLOG_POSTS,
@@ -97,11 +97,32 @@ export default async function BlogArticlePage({
     keywords: post.tags,
   });
 
+  const seoTitle = post.seoTitle ?? post.title;
+  const seoDescription = post.seoDescription ?? post.excerpt;
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            webPageJsonLd({
+              path: blogUrl(slug),
+              name: seoTitle,
+              description: seoDescription,
+              breadcrumbId: breadcrumbId(blogUrl(slug)),
+              // This article's own BlogPosting node is this page's main
+              // entity; reuse its already-computed @id rather than
+              // recomputing the id format in a second place.
+              mainEntityId: articleJsonLd["@id"],
+            }),
+          ),
+        }}
       />
 
       <Breadcrumbs
@@ -185,7 +206,7 @@ export default async function BlogArticlePage({
         <section className="bg-surface py-14 md:py-20">
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(post.faqs)) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(post.faqs, blogUrl(slug))) }}
           />
           <Container>
             <SectionHeading eyebrow="FAQ" title="Frequently Asked Questions" />

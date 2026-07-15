@@ -11,7 +11,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FAQ } from "@/components/FAQ";
 import { ContentBody } from "@/components/ContentBody";
 import { pageMeta } from "@/lib/seo";
-import { serviceJsonLd, faqPageJsonLd } from "@/lib/schema";
+import { serviceJsonLd, faqPageJsonLd, webPageJsonLd, breadcrumbId, serviceEntityId } from "@/lib/schema";
 import {
   SITE,
   SERVICES,
@@ -61,11 +61,29 @@ export default async function ServiceDetailPage({
   const related = otherServices(slug, 3);
   const authored = !!service.body && service.body.length > 0;
 
+  const title = service.seoTitle ?? `${service.title} | ${SITE.name}`;
+  const description = service.seoDescription ?? service.description;
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd(service)) }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            webPageJsonLd({
+              path: serviceUrl(slug),
+              name: title,
+              description,
+              breadcrumbId: breadcrumbId(serviceUrl(slug)),
+              mainEntityId: serviceEntityId(slug),
+            }),
+          ),
+        }}
       />
 
       <Breadcrumbs
@@ -116,7 +134,7 @@ export default async function ServiceDetailPage({
             <section className="bg-surface py-14 md:py-20">
               <script
                 type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(service.faqs)) }}
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(service.faqs, serviceUrl(slug))) }}
               />
               <Container>
                 <SectionHeading eyebrow="FAQ" title="Frequently Asked Questions" />

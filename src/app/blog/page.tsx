@@ -7,15 +7,18 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BlogCard } from "@/components/blog/BlogCard";
 import { pageMeta } from "@/lib/seo";
-import { blogListingJsonLd } from "@/lib/schema";
+import { blogListingJsonLd, webPageJsonLd, breadcrumbId, BLOG_ID } from "@/lib/schema";
 import { SITE, waLink } from "@/lib/site";
 import { BLOG_POSTS, blogUrl } from "@/lib/blog";
 import dubai from "@/assets/dubai.jpg";
 
+const TITLE = `Blog | Junk Removal Tips & Guides for Dubai — ${SITE.name}`;
+const DESCRIPTION =
+  "Practical guides, tips and local advice on junk removal, decluttering, appliance disposal and responsible waste clearance across Dubai.";
+
 export const metadata: Metadata = pageMeta({
-  title: `Blog | Junk Removal Tips & Guides for Dubai — ${SITE.name}`,
-  description:
-    "Practical guides, tips and local advice on junk removal, decluttering, appliance disposal and responsible waste clearance across Dubai.",
+  title: TITLE,
+  description: DESCRIPTION,
   path: "/blog",
   ogTitle: "Junk Removal Blog | Tips & Guides for Dubai",
   ogDescription:
@@ -33,6 +36,24 @@ export default function BlogPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(listingJsonLd) }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            webPageJsonLd({
+              path: "/blog",
+              name: TITLE,
+              description: DESCRIPTION,
+              type: "CollectionPage",
+              breadcrumbId: breadcrumbId("/blog"),
+              // The Blog collection entity already exists (blogListingJsonLd,
+              // @id BLOG_ID) — reuse it rather than inventing a new one.
+              mainEntityId: BLOG_ID,
+            }),
+          ),
+        }}
       />
 
       <Breadcrumbs

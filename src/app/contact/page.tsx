@@ -1,15 +1,20 @@
 import type { Metadata } from "next";
 import { FaWhatsapp, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt, FaClock } from "react-icons/fa";
 import { pageMeta } from "@/lib/seo";
+import { webPageJsonLd, breadcrumbId, LOCALBUSINESS_ID } from "@/lib/schema";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ContactForm } from "@/components/ContactForm";
 import { SITE, AREAS, waLink, telLink } from "@/lib/site";
 
+const TITLE = `Contact Us | Book Our Junk Removal Services — ${SITE.name}`;
+const DESCRIPTION =
+  "Contact Junk Services Dubai for a fast junk removal service. Call, WhatsApp, or send us a message — we respond in minutes.";
+
 export const metadata: Metadata = pageMeta({
-  title: `Contact Us | Book Our Junk Removal Services — ${SITE.name}`,
-  description:
-    "Contact Junk Services Dubai for a fast junk removal service. Call, WhatsApp, or send us a message — we respond in minutes.",
+  title: TITLE,
+  description: DESCRIPTION,
   path: "/contact",
   ogTitle: `Contact ${SITE.name}`,
   ogDescription:
@@ -26,6 +31,29 @@ const CARDS = [
 export default function ContactPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            webPageJsonLd({
+              path: "/contact",
+              name: TITLE,
+              description: DESCRIPTION,
+              type: "ContactPage",
+              breadcrumbId: breadcrumbId("/contact"),
+              mainEntityId: LOCALBUSINESS_ID,
+            }),
+          ),
+        }}
+      />
+
+      <Breadcrumbs
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: "Contact", path: "/contact" },
+        ]}
+      />
+
       <section className="bg-surface py-16 md:py-20">
         <Container className="text-center">
           <span className="inline-block rounded-full bg-accent-soft px-3 py-1 text-xs font-semibold uppercase tracking-wider text-accent">Contact Us</span>

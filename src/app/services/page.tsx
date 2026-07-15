@@ -2,29 +2,60 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { pageMeta } from "@/lib/seo";
+import { faqPageJsonLd, webPageJsonLd, breadcrumbId } from "@/lib/schema";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FAQ } from "@/components/FAQ";
 import { SITE, SERVICES, FAQS, waLink } from "@/lib/site";
 import hero from "@/assets/hero.jpg";
 
+const TITLE = `Services | Junk, Furniture, Garbage & Waste Removal Dubai — ${SITE.name}`;
+const DESCRIPTION =
+  "Full list of junk removal services in Dubai: furniture, appliance, garbage, garden waste, mattress, electronics, house and villa clearance — same-day available.";
+
 export const metadata: Metadata = pageMeta({
-  title: `Services | Junk, Furniture, Garbage & Waste Removal Dubai — ${SITE.name}`,
-  description:
-    "Full list of junk removal services in Dubai: furniture, appliance, garbage, garden waste, mattress, electronics, house and villa clearance — same-day available.",
+  title: TITLE,
+  description: DESCRIPTION,
   path: "/services",
   ogTitle: "Junk Removal Services in Dubai",
   ogDescription:
     "All our Dubai junk removal services in one place. Same-day pickup available.",
 });
 
-// NOTE: The FAQPage schema lives on the homepage (the canonical home for this
-// brand-level FAQ set). The hub still displays the accordion for UX but does
-// NOT re-emit FAQPage, avoiding duplicate structured data across two URLs.
+// FAQPage schema is emitted here (in addition to the homepage) because this
+// page also visibly renders the same FAQ accordion — structured data must
+// match the visible content of the page it's placed on, per Google's
+// guidance, so each URL that shows the FAQ set emits its own FAQPage.
 export default function ServicesPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            webPageJsonLd({
+              path: "/services",
+              name: TITLE,
+              description: DESCRIPTION,
+              type: "CollectionPage",
+              breadcrumbId: breadcrumbId("/services"),
+              // No mainEntity: this page lists 9 distinct Service entities,
+              // not one — Organization.hasOfferCatalog already exposes the
+              // catalog itself (see app/layout.tsx).
+            }),
+          ),
+        }}
+      />
+
+      <Breadcrumbs
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: "Services", path: "/services" },
+        ]}
+      />
+
       <section className="relative overflow-hidden bg-surface py-16 md:py-24">
         <Container className="grid items-center gap-12 md:grid-cols-2">
           <div>
@@ -51,6 +82,10 @@ export default function ServicesPage() {
       </section>
 
       <section className="bg-surface py-16 md:py-24">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(FAQS, "/services")) }}
+        />
         <Container>
           <SectionHeading eyebrow="FAQ" title="Service questions, answered" />
           <FAQ items={FAQS} />

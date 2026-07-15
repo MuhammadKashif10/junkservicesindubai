@@ -2,6 +2,8 @@ import Image from "next/image";
 import { FaCheckCircle } from "react-icons/fa";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { webPageJsonLd, breadcrumbId, LOCALBUSINESS_ID } from "@/lib/schema";
 import { waLink } from "@/lib/site";
 import hero from "@/assets/hero.jpg";
 import furniture from "@/assets/furniture.jpg";
@@ -15,9 +17,34 @@ const VALUES = [
   "Same-day service across Dubai",
 ];
 
-export function AboutPage() {
+export function AboutPage({ title, description }: { title: string; description: string }) {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            webPageJsonLd({
+              path: "/about",
+              name: title,
+              description,
+              type: "AboutPage",
+              breadcrumbId: breadcrumbId("/about"),
+              // Standard AboutPage pattern: mainEntity is the entity the page
+              // describes (schema.org/AboutPage examples do the same).
+              mainEntityId: LOCALBUSINESS_ID,
+            }),
+          ),
+        }}
+      />
+
+      <Breadcrumbs
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: "About", path: "/about" },
+        ]}
+      />
+
       <section className="bg-surface py-16 md:py-24">
         <Container className="grid items-center gap-12 md:grid-cols-2">
           <div>

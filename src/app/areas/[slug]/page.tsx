@@ -12,7 +12,7 @@ import { FAQ } from "@/components/FAQ";
 import { ContentBody } from "@/components/ContentBody";
 import { AreaLocationSection } from "@/components/AreaLocationSection";
 import { pageMeta } from "@/lib/seo";
-import { areaServiceJsonLd, faqPageJsonLd } from "@/lib/schema";
+import { areaServiceJsonLd, faqPageJsonLd, webPageJsonLd, breadcrumbId, areaServiceEntityId } from "@/lib/schema";
 import {
   SITE,
   SERVICES,
@@ -77,11 +77,31 @@ export default async function AreaDetailPage({
       ? area.relatedAreas.map((a) => ({ href: areaUrl(a.slug), label: a.anchor, key: a.slug }))
       : nearby.map((a) => ({ href: areaUrl(a.slug), label: a.name, key: a.slug }));
 
+  const title = area.seoTitle ?? `Junk Removal ${area.name} | ${SITE.name}`;
+  const description =
+    area.seoDescription ??
+    `Same-day junk removal in ${area.name}, Dubai. Furniture, appliance, garden waste and house clearance pickup across ${area.name}.`;
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(areaServiceJsonLd(area)) }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            webPageJsonLd({
+              path: areaUrl(slug),
+              name: title,
+              description,
+              breadcrumbId: breadcrumbId(areaUrl(slug)),
+              mainEntityId: areaServiceEntityId(slug),
+            }),
+          ),
+        }}
       />
 
       <Breadcrumbs
@@ -142,7 +162,7 @@ export default async function AreaDetailPage({
         <section className="py-14 md:py-20">
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(area.faqs)) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(area.faqs, areaUrl(slug))) }}
           />
           <Container>
             <SectionHeading eyebrow="FAQ" title="Frequently Asked Questions" />

@@ -3,12 +3,39 @@ import Image from "next/image";
 import { FaMapMarkerAlt } from "react-icons/fa";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
-import { AREAS, areaUrl, waLink } from "@/lib/site";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { FAQ } from "@/components/FAQ";
+import { faqPageJsonLd, webPageJsonLd, breadcrumbId } from "@/lib/schema";
+import { AREAS, FAQS, areaUrl, waLink } from "@/lib/site";
 import dubai from "@/assets/dubai.jpg";
 
-export function AreasPage() {
+export function AreasPage({ title, description }: { title: string; description: string }) {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            webPageJsonLd({
+              path: "/areas",
+              name: title,
+              description,
+              type: "CollectionPage",
+              breadcrumbId: breadcrumbId("/areas"),
+              // No mainEntity: this page lists many area-specific Service
+              // entities, not one.
+            }),
+          ),
+        }}
+      />
+
+      <Breadcrumbs
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: "Areas", path: "/areas" },
+        ]}
+      />
+
       <section className="relative overflow-hidden bg-surface py-16 md:py-24">
         <div className="absolute inset-0 -z-10">
           <Image src={dubai} alt="" fill priority sizes="100vw" className="object-cover opacity-[0.1]" />
@@ -45,6 +72,18 @@ export function AreasPage() {
               </Link>
             ))}
           </div>
+        </Container>
+      </section>
+
+      {/* FAQ — visible accordion + matching FAQPage schema for this URL */}
+      <section className="py-16 md:py-24">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(FAQS, "/areas")) }}
+        />
+        <Container>
+          <SectionHeading eyebrow="FAQ" title="Area coverage questions, answered" />
+          <FAQ items={FAQS} />
         </Container>
       </section>
 

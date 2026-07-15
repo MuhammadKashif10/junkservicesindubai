@@ -4,9 +4,10 @@ import { Inter, Poppins } from "next/font/google";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { StickyCTA } from "@/components/StickyCTA";
-import { SITE, AREAS } from "@/lib/site";
+import { SITE, SERVICES, AREAS } from "@/lib/site";
 import { MAP_DIRECTIONS } from "@/lib/location";
 import { GOOGLE_REVIEWS, GOOGLE_REVIEW_COUNT, GOOGLE_AVERAGE_RATING } from "@/lib/googleReviews";
+import { ORGANIZATION_ID, LOCALBUSINESS_ID, serviceEntityId, websiteJsonLd } from "@/lib/schema";
 import "@/styles.css";
 
 // Self-hosted, preloaded, zero render-blocking fonts. next/font generates a
@@ -74,8 +75,6 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-const ORGANIZATION_ID = `${SITE.url}/#organization`;
-
 // Brand-level Organization entity, linked to the LocalBusiness via @id so
 // crawlers and AI answer engines resolve the business as a single entity.
 const organizationJsonLd = {
@@ -85,6 +84,12 @@ const organizationJsonLd = {
   name: SITE.name,
   url: SITE.url,
   email: SITE.email,
+  logo: {
+    "@type": "ImageObject",
+    url: `${SITE.url}/icon-512.png`,
+    width: 512,
+    height: 512,
+  },
   sameAs: [
     MAP_DIRECTIONS,
     "https://www.facebook.com/share/1JbSHknboq/",
@@ -96,6 +101,17 @@ const organizationJsonLd = {
     areaServed: "AE",
     availableLanguage: ["English"],
   },
+  // Catalog of the 9 core services already declared as their own Service
+  // entities (see serviceJsonLd) — referenced by @id, not redeclared, so the
+  // Organization node exposes its offerings without duplicating them.
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Junk Removal Services in Dubai",
+    itemListElement: SERVICES.map((s) => ({
+      "@type": "Offer",
+      itemOffered: { "@id": serviceEntityId(s.slug) },
+    })),
+  },
 };
 
 // Enriched LocalBusiness entity rendered server-side so crawlers and AI
@@ -103,7 +119,7 @@ const organizationJsonLd = {
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": `${SITE.url}/#localbusiness`,
+  "@id": LOCALBUSINESS_ID,
   name: SITE.name,
   url: SITE.url,
   telephone: SITE.phone,
@@ -168,6 +184,12 @@ export default function RootLayout({
         {/* Maps iframes are lazy; warm the DNS so the embed resolves faster. */}
         <link rel="dns-prefetch" href="https://maps.googleapis.com" />
         <link rel="dns-prefetch" href="https://maps.gstatic.com" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteJsonLd()),
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
