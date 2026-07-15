@@ -1,0 +1,45 @@
+"use client";
+
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay, Pagination, A11y, Keyboard } from "swiper/modules";
+import { GOOGLE_REVIEWS } from "@/lib/googleReviews";
+import { ReviewCard } from "./ReviewCard";
+
+import "swiper/css";
+import "swiper/css/pagination";
+
+// Interactive upgrade over ReviewsGrid. Lives in its own chunk and is only
+// ever loaded client-side (see GoogleReviews.tsx: next/dynamic ssr:false,
+// mounted after an IntersectionObserver reports the section is near the
+// viewport) so the Swiper JS/CSS never ships in the initial page load.
+export default function ReviewsCarousel() {
+  return (
+    <Swiper
+      modules={[Autoplay, Pagination, A11y, Keyboard]}
+      loop
+      autoplay={{ delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true }}
+      grabCursor
+      keyboard={{ enabled: true }}
+      pagination={{ clickable: true }}
+      speed={600}
+      spaceBetween={24}
+      slidesPerView={1}
+      breakpoints={{
+        640: { slidesPerView: 2 },
+        1024: { slidesPerView: 3 },
+      }}
+      a11y={{
+        prevSlideMessage: "Previous review",
+        nextSlideMessage: "Next review",
+        paginationBulletMessage: "Go to review {{index}}",
+      }}
+      className="google-reviews-swiper !pb-12 mt-10"
+    >
+      {GOOGLE_REVIEWS.map((review) => (
+        <SwiperSlide key={review.id} className="!h-auto">
+          <ReviewCard review={review} />
+        </SwiperSlide>
+      ))}
+    </Swiper>
+  );
+}

@@ -1,21 +1,59 @@
 "use client";
 
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, Pagination, A11y, Keyboard } from "swiper/modules";
+import dynamic from "next/dynamic";
+import { useEffect, useRef, useState } from "react";
 import { FaStar } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
-import { GOOGLE_REVIEWS, GOOGLE_REVIEW_COUNT, GOOGLE_AVERAGE_RATING } from "@/lib/googleReviews";
+import { GOOGLE_REVIEW_COUNT, GOOGLE_AVERAGE_RATING } from "@/lib/googleReviews";
 import { GOOGLE_BUSINESS_PROFILE_URL } from "@/lib/location";
+import { ReviewsGrid } from "./ReviewsGrid";
 
-import "swiper/css";
-import "swiper/css/pagination";
+// ssr:false — the Swiper carousel (and its JS/CSS) must never be part of the
+// server-rendered HTML or the initial client bundle. ReviewsGrid below is
+// the SSR'd, crawlable, no-JS-required content; this is a client-only
+// progressive enhancement layered on top once the section is actually seen.
+const ReviewsCarousel = dynamic(() => import("./ReviewsCarousel"), {
+  ssr: false,
+});
 
 /**
- * Dedicated Google Reviews slider for the homepage. Replaces the old fake
- * testimonials block — every review here comes verbatim from the Google
- * Business Profile listing via src/lib/googleReviews.ts.
+ * Dedicated Google Reviews section for the homepage. Every review here comes
+ * verbatim from the Google Business Profile listing via src/lib/googleReviews.ts.
+ *
+ * Renders the static ReviewsGrid on the server (and on first client paint,
+ * so there's no hydration mismatch) for SEO and immediate content. Once this
+ * section scrolls near the viewport, an IntersectionObserver swaps in the
+ * Swiper-based ReviewsCarousel — deferring that JS/CSS entirely for users
+ * who never scroll this far, and off the critical rendering path for those
+ * who do. This keeps GoogleReviews out of the homepage's initial JS bundle
+ * and out of mobile Total Blocking Time.
  */
 export function GoogleReviews() {
+  const sectionRef = useRef<HTMLDivElement>(null);
+  const [carouselEnabled, setCarouselEnabled] = useState(false);
+
+  useEffect(() => {
+    const node = sectionRef.current;
+    if (!node || carouselEnabled) return;
+
+    if (typeof IntersectionObserver === "undefined") {
+      setCarouselEnabled(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setCarouselEnabled(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "200px 0px" },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [carouselEnabled]);
+
   return (
     <div>
       <div className="mx-auto flex max-w-2xl flex-col items-center gap-2 text-center animate-in fade-in slide-in-from-bottom-4 duration-500">
@@ -30,58 +68,7 @@ export function GoogleReviews() {
         </p>
       </div>
 
-      <Swiper
-        modules={[Autoplay, Pagination, A11y, Keyboard]}
-        loop
-        autoplay={{ delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true }}
-        grabCursor
-        keyboard={{ enabled: true }}
-        pagination={{ clickable: true }}
-        speed={600}
-        spaceBetween={24}
-        slidesPerView={1}
-        breakpoints={{
-          640: { slidesPerView: 2 },
-          1024: { slidesPerView: 3 },
-        }}
-        a11y={{
-          prevSlideMessage: "Previous review",
-          nextSlideMessage: "Next review",
-          paginationBulletMessage: "Go to review {{index}}",
-        }}
-        className="google-reviews-swiper !pb-12 mt-10"
-      >
-        {GOOGLE_REVIEWS.map((review) => (
-          <SwiperSlide key={review.id} className="!h-auto">
-            <figure className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 shadow-soft transition hover:-translate-y-1 hover:shadow-card">
-              <div className="flex items-center justify-between gap-3">
-                <div className="flex items-center gap-1 text-amber-500" aria-label={`${review.rating} out of 5 stars`}>
-                  {[...Array(review.rating)].map((_, i) => (
-                    <FaStar key={i} className="h-4 w-4" />
-                  ))}
-                </div>
-                <FcGoogle className="h-6 w-6 shrink-0" aria-hidden="true" />
-              </div>
-
-              <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-foreground">
-                &ldquo;{review.text}&rdquo;
-              </blockquote>
-
-              <figcaption className="mt-5 flex items-center justify-between gap-3 border-t border-border pt-4">
-                <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-semibold text-primary-foreground">
-                    {review.name.charAt(0)}
-                  </div>
-                  <p className="text-sm font-semibold text-foreground">{review.name}</p>
-                </div>
-                <span className="inline-flex items-center gap-1 text-xs font-medium text-muted-foreground">
-                  <FcGoogle className="h-3.5 w-3.5" aria-hidden="true" /> Verified Google Review
-                </span>
-              </figcaption>
-            </figure>
-          </SwiperSlide>
-        ))}
-      </Swiper>
+      <div ref={sectionRef}>{carouselEnabled ? <ReviewsCarousel /> : <ReviewsGrid />}</div>
 
       <div className="mt-4 text-center">
         <a

@@ -44,6 +44,7 @@ export function Navbar() {
           <Image
             src={logo}
             alt="Junk Services Dubai logo"
+            priority
             sizes="(max-width: 768px) 108px, 168px"
             className="h-18 w-auto md:h-28"
           />

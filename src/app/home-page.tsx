@@ -60,6 +60,7 @@ export function HomePage() {
               src={hero}
               alt="Professional junk removal dubai team loading furniture into a truck"
               priority
+              fetchPriority="high"
               sizes="(max-width: 768px) 100vw, 50vw"
               className="aspect-[4/3] w-full rounded-3xl object-cover shadow-pop"
             />
