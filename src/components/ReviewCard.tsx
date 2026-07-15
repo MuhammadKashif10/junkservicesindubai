@@ -9,9 +9,13 @@ export function ReviewCard({ review }: { review: GoogleReview }) {
   return (
     <figure className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 shadow-soft transition hover:-translate-y-1 hover:shadow-card">
       <div className="flex items-center justify-between gap-3">
-        <div className="flex items-center gap-1 text-amber-500" aria-label={`${review.rating} out of 5 stars`}>
+        <div
+          className="flex items-center gap-1 text-amber-500"
+          role="img"
+          aria-label={`${review.rating} out of 5 stars`}
+        >
           {[...Array(review.rating)].map((_, i) => (
-            <FaStar key={i} className="h-4 w-4" />
+            <FaStar key={i} className="h-4 w-4" aria-hidden="true" />
           ))}
         </div>
         <FcGoogle className="h-6 w-6 shrink-0" aria-hidden="true" />
