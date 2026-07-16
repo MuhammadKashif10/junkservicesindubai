@@ -13595,7 +13595,735 @@ export const apartmentJunkRemovalDubai: BlogPost = {
   ],
 };
 
+// ─── Bulky Waste Collection Dubai ─────────────────────────────────────────────
+export const bulkyWasteCollectionDubai: BlogPost = {
+  slug: "bulky-waste-collection-dubai",
+  title: "Bulky Waste Collection Dubai: What Counts and How to Book It",
+  excerpt:
+    "Bulky waste is anything too big for your building's bins or chute. Here's what counts in Dubai, why it needs its own collection, and how a pickup is arranged.",
+  seoTitle: "Bulky Waste Collection Dubai | What Counts & How to Book",
+  seoDescription:
+    "Bulky waste collection in Dubai explained: which household items are too large for normal bins, how a pickup is arranged, and where the items end up afterwards.",
+  featuredImage: "/blog/bulky-waste-collection-dubai-featured.webp",
+  featuredImageAlt:
+    "Man carrying a large green sofa across a street crossing, with a box truck parked in the background",
+  category: "Guides",
+  tags: [
+    "bulky waste collection Dubai",
+    "bulky item removal Dubai",
+    "large furniture disposal Dubai",
+    "household waste Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-17",
+  updatedAt: "2026-07-17",
+  intro:
+    "Bulky waste is the category most people run into without knowing its name: the sofa that won't fit down the chute, the mattress that can't go in a bin, the fridge that has been sitting on the balcony since it stopped working. These items are handled separately from your regular household waste, which is why they tend to sit around for weeks. This guide covers what counts as bulky waste in Dubai, why it needs its own collection, how a pickup is arranged, and what happens to the items once they leave your home.",
+  quickAnswer:
+    "Bulky waste collection in Dubai covers household items too large for a normal bin or rubbish chute, such as sofas, mattresses, wardrobes and fridges. A crew collects them from inside your home, dismantles anything that needs it, and sorts the load for donation, recycling or disposal. The price is confirmed as one flat rate from photos before booking.",
+  body: [
+    { kind: "h2", text: "What Counts as Bulky Waste in Dubai?" },
+    {
+      kind: "p",
+      spans: [
+        "Bulky waste is any household item too large or too heavy to go into your building's normal waste stream. There is no precise size at which an item becomes bulky. The practical test is whether one person can carry it to the bin and fit it inside without a struggle. If the answer is no, it needs a separate collection.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Sofas, armchairs, sectionals and majlis seating.",
+        "Mattresses, bed frames, headboards and bases.",
+        "Wardrobes, chests of drawers, bookshelves and dining tables.",
+        "Fridges, freezers, washing machines, ovens and air conditioning units.",
+        "Televisions, treadmills, exercise bikes and other large electronics.",
+        "Garden furniture, barbecues, outdoor storage boxes and children's play equipment.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The common thread is that none of these can be handled by the people who empty your bins each day. A ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " crew, a truck and usually two pairs of hands are what it takes to move them.",
+      ],
+    },
+    { kind: "h2", text: "Why Bulky Items Can't Go in Your Building's Bins or Chute" },
+    {
+      kind: "p",
+      spans: [
+        "A rubbish chute is sized for bagged waste. Pushing a bulky item into one risks jamming it, which takes the chute out of service for every resident on the stack until someone clears it. Bin rooms have the same problem in a different form: a sofa left beside the bins occupies the space the bins need, and it isn't collected because the crews servicing those bins aren't equipped for it.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/bulky-waste-collection-dubai-sofa-awaiting-collection.webp",
+      alt: "Old burgundy leather sofa tipped on its side and left outdoors against a stone wall",
+      caption:
+        "A bulky item left beside a wall or bin room doesn't get collected with the regular waste. It just becomes someone's problem to move later.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Most towers and gated communities in Dubai set their own rules about this through building management, and leaving a large item in a shared area usually breaches them. Booking a collection is the shorter route than negotiating with your building after the fact.",
+      ],
+    },
+    { kind: "h2", text: "What a Bulky Waste Collection Includes" },
+    {
+      kind: "p",
+      spans: [
+        "A collection is not a kerbside pickup. The crew comes to where the item is, which means the removal starts in your bedroom or on your balcony rather than at the door.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "You send photos of the items along with your area, property type and floor.",
+        "One flat price is confirmed before anything is scheduled.",
+        "The crew arrives with the right vehicle and team size for the load.",
+        "Items are dismantled where they won't fit through a doorway, lift or stairwell.",
+        "Everything is carried out, loaded, and the space is left clear.",
+        "The load is sorted for donation, recycling or disposal after it leaves.",
+      ],
+    },
+    { kind: "h2", text: "How Access Changes a Bulky Collection: Villa vs Apartment" },
+    {
+      kind: "p",
+      spans: [
+        "The item itself is rarely the hard part. Getting it out of the building is. A three-seat sofa in a ground-floor villa with a driveway is a ten-minute job. The same sofa on a high floor in a tower depends on a service lift that has to be booked, and on whether the sofa fits in it.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/bulky-waste-collection-dubai-staircase.webp",
+      alt: "Two people in dark uniforms carrying a green sofa down a narrow indoor staircase",
+      caption:
+        "When a bulky item won't fit in the lift, the stairs are the fallback. This is the part that decides crew size, not the item's price.",
+    },
+    {
+      kind: "table",
+      headers: ["Access factor", "Villa or townhouse", "Apartment or tower"],
+      rows: [
+        ["Route out", "Front door to driveway", "Unit to service lift to loading bay"],
+        ["Main constraint", "Community gate pass or security notice", "Service lift booking window"],
+        ["Dismantling needed", "Less often, doorways are usually wider", "More often, to fit lifts and corridors"],
+        ["Best time to book", "Any scheduled slot, including same day", "Around the building's permitted lift hours"],
+      ],
+      caption:
+        "Bulky waste is priced the same way in both property types. Access is what changes how the visit is planned.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Towers in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " commonly restrict service lift use to set hours, while villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " are more likely to want notice at the gate. Mentioning which applies to you when you book is what keeps a collection to a single visit.",
+      ],
+    },
+    { kind: "h2", text: "What Happens to Bulky Items After Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Bulky waste is a poor description of what actually leaves most homes, because a good share of it isn't waste. A three-year-old sofa replaced during a redecoration has years left in it. Loads are sorted rather than tipped as one mass:",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Reusable items",
+          text: "Furniture and appliances in working, clean condition are routed for donation or reuse rather than disposal.",
+        },
+        {
+          label: "Recyclable material",
+          text: "Metal, wood, cardboard and the components inside appliances are separated into their own streams.",
+        },
+        {
+          label: "Genuine waste",
+          text: "What is left, such as broken or contaminated material, goes for disposal in line with Dubai Municipality guidance.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This matters more with bulky items than with bagged waste, because a mattress or a wardrobe takes up a large amount of landfill space for a single item. Sorting is the difference between a collection and a dump run.",
+      ],
+    },
+    { kind: "h2", text: "Booking a Bulky Waste Collection in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of what needs to go, from a couple of angles, along with your area, floor and anything the crew should know about access. That is enough to confirm a flat price and a slot. For a single sofa or a whole room of furniture, our ",
+        { text: "junk removal Dubai", href: "/services/junk-removal-dubai" },
+        " team handles the lifting, the dismantling and the sorting as part of the same booking. If the item is going today rather than this week, ",
+        { text: "same-day collection", href: "/services/same-day-junk-removal-dubai" },
+        " is usually available where the building's access allows it.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Bulky waste is any household item too large for your building's bins or rubbish chute, from sofas and mattresses to fridges and treadmills.",
+    "These items are not collected with regular waste, which is why leaving one beside the bins doesn't work.",
+    "A collection starts inside your home, and includes dismantling anything that won't fit through a doorway or lift.",
+    "Access, not the item itself, is what shapes how a bulky collection is planned in a tower versus a villa.",
+    "Usable furniture and appliances are sorted for donation or recycling rather than sent straight to disposal.",
+  ],
+  faqs: [
+    {
+      q: "What is classed as bulky waste in Dubai?",
+      a: "Any household item too large or heavy for a normal bin or rubbish chute. In practice that means furniture, mattresses, large appliances, big electronics and garden items. If one person can't carry it to the bin and fit it in, it's bulky waste.",
+    },
+    {
+      q: "Can I leave a sofa or mattress next to my building's bins?",
+      a: "No. The crews servicing those bins aren't equipped to take it, so it stays there, and most buildings in Dubai treat leaving a large item in a shared area as a breach of their rules. Book a collection instead.",
+    },
+    {
+      q: "Do I need to move the item downstairs before the crew arrives?",
+      a: "No. The crew collects from wherever the item currently sits, including a bedroom, balcony or rooftop. Moving it yourself beforehand is neither expected nor necessary.",
+    },
+    {
+      q: "What if my bulky item doesn't fit in the service lift?",
+      a: "It gets dismantled. Sofas, wardrobes and bed frames come apart far more readily than most people expect, and the stairs are used where dismantling isn't enough on its own.",
+    },
+    {
+      q: "Is bulky waste collection more expensive than regular junk removal?",
+      a: "It's priced the same way, as one flat rate based on volume and access. A single bulky item usually costs less than a multi-room clear-out because it's less volume, not because it's a different service.",
+    },
+    {
+      q: "Can bulky waste be collected on the same day?",
+      a: "Often yes, where your building's access allows it. Villas and ground-floor units are the most straightforward. Towers with restricted service lift hours are better booked a few days ahead.",
+    },
+    {
+      q: "What happens to a mattress or sofa after it's collected?",
+      a: "It's sorted rather than tipped as one load. Items in usable condition are routed for donation or reuse, materials like metal and wood are separated for recycling, and only what's genuinely unusable goes for disposal.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Bulky waste sits in homes for weeks for one reason: it falls outside every routine that handles everything else. Nothing about your building's normal waste collection is built to move a wardrobe, so the item waits until someone books the one service that is.",
+    ],
+    [
+      "When you're ready to clear it, send a photo and your building details, and our ",
+      { text: "waste removal Dubai", href: "/services/waste-removal-dubai" },
+      " team will confirm a flat price and a slot.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for Your Bulky Items",
+    paragraphs: [
+      [
+        "WhatsApp us a few photos of the sofa, mattress, wardrobe or appliance that needs to go, along with your area and floor, and we'll confirm one flat, upfront price. Our insured crew handles the lifting, the dismantling and the sorting.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "waste-collection-dubai",
+    "junk-collection-dubai",
+    "residential-junk-removal-dubai",
+  ],
+};
+
+// ─── Furniture Removal Cost Dubai ─────────────────────────────────────────────
+export const furnitureRemovalCostDubai: BlogPost = {
+  slug: "furniture-removal-cost-dubai",
+  title: "Furniture Removal Cost in Dubai: What Actually Changes the Price",
+  excerpt:
+    "Furniture removal in Dubai isn't sold off a rate card. Here's what genuinely moves the price of a piece, and why a wardrobe can cost more to clear than a sofa.",
+  seoTitle: "Furniture Removal Cost Dubai | What Changes the Price",
+  seoDescription:
+    "What drives furniture removal cost in Dubai: piece size, dismantling, access and disposal route. See why two identical sofas can be priced differently.",
+  featuredImage: "/blog/furniture-removal-cost-dubai-featured.webp",
+  featuredImageAlt:
+    "Two movers in navy uniforms lifting a green velvet sofa together in an empty room with arched windows",
+  category: "Guides",
+  tags: [
+    "furniture removal cost Dubai",
+    "furniture removal price Dubai",
+    "sofa removal cost Dubai",
+    "wardrobe removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-17",
+  updatedAt: "2026-07-17",
+  intro:
+    "Furniture removal in Dubai doesn't have a rate card, and the reason isn't evasiveness. Two identical sofas can take fifteen minutes or ninety, depending on which floor they're on and whether they fit through the door in one piece. This guide breaks down what genuinely changes the cost of removing a piece of furniture, how the pieces themselves compare, and what to send a company so the figure you're given is the figure you pay.",
+  quickAnswer:
+    "Furniture removal in Dubai is priced as one flat rate, not per item from a fixed list. The figure is shaped by how much space the piece fills in the truck, whether it needs dismantling, how hard it is to get out of the building, and where it goes afterwards. Photos give the tightest price.",
+  body: [
+    { kind: "h2", text: "Is There a Fixed Price for Furniture Removal in Dubai?" },
+    {
+      kind: "p",
+      spans: [
+        "No, and a company quoting a firm figure for a sofa before seeing it is guessing at the two things that matter most: its size and its route out. A price is built per job rather than per item, then confirmed as one flat rate before the crew is sent.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This differs from the way ",
+        { text: "junk removal is priced across a whole load", href: "/blog/junk-removal-cost-dubai" },
+        ", where the truck fraction does most of the work. With a single piece of furniture, the labour around that one item carries more weight than the volume it occupies.",
+      ],
+    },
+    { kind: "h2", text: "What Changes the Price of a Furniture Removal" },
+    { kind: "h3", text: "Footprint in the Truck" },
+    {
+      kind: "p",
+      spans: [
+        "Furniture is priced on the space it fills, not what it weighs. This surprises people with heavy items: a solid marble-topped coffee table is awkward to lift but occupies little of the vehicle, while a light three-seat sofa takes a large share of it. An L-shaped sectional is the piece most often underestimated, because it can fill as much of a truck as an entire bedroom's contents.",
+      ],
+    },
+    { kind: "h3", text: "Whether It Needs Dismantling" },
+    {
+      kind: "p",
+      spans: [
+        "Dismantling is labour, and labour is the part of a furniture job that varies most. A wardrobe assembled inside the room it stands in cannot leave it whole, so it comes apart first. Bed frames, large dining tables and modular units are the same. A crew that dismantles on site is doing work an hourly rate would bill for, which is why it belongs in the quote rather than as a surprise on the day.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/furniture-removal-cost-dubai-dismantling.webp",
+      alt: "Person sitting on the floor using a red screwdriver on the metal frame of a wooden table, with a moving box beside them",
+      caption:
+        "Dismantling is the quiet cost driver. A piece that has to come apart before it leaves the room takes a crew longer than one that walks straight out.",
+    },
+    { kind: "h3", text: "The Route Out of the Building" },
+    {
+      kind: "p",
+      spans: [
+        "The same wardrobe is a different job on the ground floor of a villa and on the twenty-eighth floor of a tower. Lifts have to be booked and have their own dimensions, corridors have corners, and stairs need more hands. Access is why two people with identical furniture in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " can be quoted differently.",
+      ],
+    },
+    { kind: "h3", text: "Where the Piece Goes Afterwards" },
+    {
+      kind: "p",
+      spans: [
+        "A sofa in clean, working condition can be routed for donation or reuse. A water-damaged one, or a mattress with a pest problem, has to be handled as waste and disposed of properly. Condition changes the disposal route, and the disposal route feeds into the price.",
+      ],
+    },
+    { kind: "h3", text: "How Many Pieces Are Going" },
+    {
+      kind: "p",
+      spans: [
+        "Per piece, a full bedroom is cheaper to clear than the same wardrobe collected on its own. The truck, the crew and the trip are already paid for by the first item, so each additional one adds less than it would as a standalone visit. Clearing everything in one booking is almost always cheaper than three separate ones.",
+      ],
+    },
+    { kind: "h2", text: "How Different Furniture Pieces Compare" },
+    {
+      kind: "table",
+      headers: ["Piece", "Truck footprint", "Usually needs dismantling?", "What tends to drive its price"],
+      rows: [
+        ["Three-seat sofa", "Large", "Rarely, legs come off if needed", "Fitting it through the door and into the lift"],
+        ["L-shaped sectional", "Very large", "Often, into its modules", "Sheer volume in the truck"],
+        ["Double wardrobe", "Large", "Almost always", "Dismantling time before it can leave the room"],
+        ["Mattress", "Medium", "No", "Condition, which decides the disposal route"],
+        ["Dining table and chairs", "Medium to large", "Table top and legs, usually", "Piece count plus the table's footprint"],
+        ["Coffee table", "Small", "No", "Little, it's usually added to a larger load"],
+      ],
+      caption:
+        "Every piece is priced within one flat rate for the whole job. This is what each contributes to that figure.",
+    },
+    {
+      kind: "image",
+      src: "/blog/furniture-removal-cost-dubai-wardrobe.webp",
+      alt: "White wardrobe with shelving and drawers standing alongside a bed in a bright modern bedroom",
+      caption:
+        "A tall wardrobe rarely leaves a room in one piece. That dismantling work is the reason it can cost more to clear than a sofa twice its size.",
+    },
+    { kind: "h2", text: "Why Photos Give a Tighter Price Than a Phone Call" },
+    {
+      kind: "p",
+      spans: [
+        "Describing a sofa over the phone loses the three things a company needs: its real size against the room, its condition, and what stands between it and the truck. A photo carries all three at once. Two or three shots from different angles, plus one of the doorway or corridor, is enough to price most ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " jobs without a site visit.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The figure that comes back should be flat and confirmed before the crew is dispatched. An estimate that moves once the team sees the job is the pattern to walk away from.",
+      ],
+    },
+    { kind: "h2", text: "What Can Push the Price Up on the Day" },
+    {
+      kind: "ul",
+      items: [
+        "Items that weren't in the photos, which change the volume the truck was planned around.",
+        "A service lift that turns out to be unavailable or unbooked, sending everything down the stairs.",
+        "Furniture found to be water damaged or infested, which changes how it must be handled.",
+        "A piece that is larger in person than it appeared, most often a sectional or a corner unit.",
+        "Access notes that didn't come up, such as a stairs-only building or parking far from the entrance.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Each of these traces back to the same root: information the company didn't have when it priced the job. A complete set of photos up front is what keeps the quoted figure and the final figure identical.",
+      ],
+    },
+    { kind: "h2", text: "Getting a Price for Your Furniture Removal" },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of each piece, a shot of the doorway or lift it has to pass through, and your area and floor. You'll get one flat price covering the lifting, the dismantling, the haulage and the sorting. Whether it's a single ",
+        { text: "sofa", href: "/services/sofa-removal-dubai" },
+        " or a full ",
+        { text: "house clearance", href: "/services/house-clearance-dubai" },
+        ", the pricing method doesn't change, only the scale does.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Furniture removal in Dubai is priced per job as one flat rate, not per item off a fixed list.",
+    "The truck footprint matters more than weight, so a light sectional can cost more than a heavy marble table.",
+    "Dismantling is the cost driver people miss, which is why a wardrobe can price higher than a larger sofa.",
+    "Clearing several pieces in one booking costs less per piece than separate visits.",
+    "Photos of both the furniture and its route out are what make a quoted price hold on the day.",
+  ],
+  faqs: [
+    {
+      q: "How much does it cost to remove a sofa in Dubai?",
+      a: "There's no fixed figure. A sofa's price depends on its size, whether it fits through the door and lift, and where it's coming from. Photos of the sofa and the doorway are enough for a company to confirm a flat rate before booking.",
+    },
+    {
+      q: "Does furniture removal cost more from a high floor?",
+      a: "Not because of the floor number itself. What raises the cost is a route that adds time, such as a lift the piece doesn't fit into or a building that sends the crew down the stairs.",
+    },
+    {
+      q: "Is it cheaper to remove furniture myself?",
+      a: "Rarely, once a van, fuel, a second pair of hands and a legal disposal route are added up. It also puts the liability for damage to walls, lifts and floors on you rather than an insured crew.",
+    },
+    {
+      q: "Do I pay extra for dismantling a wardrobe or bed?",
+      a: "No, dismantling is included in the flat price rather than billed separately. It does influence what that flat price is, since it's the labour that takes the longest on most furniture jobs.",
+    },
+    {
+      q: "Why is a corner sofa more expensive than a regular one?",
+      a: "It fills far more of the truck, and it usually has to be separated into modules to leave the room. Volume and dismantling are the two biggest price drivers, and a sectional hits both.",
+    },
+    {
+      q: "Does the condition of my furniture change the price?",
+      a: "Yes, because it changes where the item goes. A clean, working piece can be routed for donation, while water-damaged or infested furniture has to be handled as waste and disposed of properly.",
+    },
+    {
+      q: "Can I get a price without anyone visiting my home?",
+      a: "Yes. Two or three photos of the piece, plus one of the doorway or corridor it has to pass through, are enough to price most furniture jobs without a site visit.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The cost of a furniture removal in Dubai comes down to time more than anything else, and the piece itself is only part of what consumes it. A wardrobe that needs an hour of dismantling costs more than a bigger sofa that walks straight out of the door, which is why the honest answer to any pricing question starts with a photo.",
+    ],
+    [
+      "Send yours across and our ",
+      { text: "furniture removal Dubai", href: "/services/furniture-removal-dubai" },
+      " team will confirm a flat figure before anything is booked.",
+    ],
+  ],
+  cta: {
+    heading: "Get a Flat Price for Your Furniture Removal",
+    paragraphs: [
+      [
+        "WhatsApp us photos of the pieces going and the doorway or lift they have to pass through, along with your area and floor. We'll confirm one upfront price covering the lifting, dismantling and disposal. Speak With Our Team to book a slot.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "junk-removal-cost-dubai",
+    "furniture-disposal-dubai",
+    "junk-removal-quote-dubai",
+  ],
+};
+
+// ─── Air Conditioner Removal Dubai ────────────────────────────────────────────
+export const airConditionerRemovalDubai: BlogPost = {
+  slug: "air-conditioner-removal-dubai",
+  title: "Air Conditioner Removal Dubai: Clearing Old AC Units Safely",
+  excerpt:
+    "Old AC units can't go out with normal waste. Here's how air conditioner removal works in Dubai, what to arrange before collection, and where the units end up.",
+  seoTitle: "Air Conditioner Removal Dubai | Old AC Unit Collection",
+  seoDescription:
+    "Air conditioner removal in Dubai explained: why AC units need separate handling, what a technician must do before collection, and how units are recycled.",
+  featuredImage: "/blog/air-conditioner-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "White outdoor air conditioning condenser unit mounted on a rooftop parapet against a clear blue sky",
+  category: "Guides",
+  tags: [
+    "air conditioner removal Dubai",
+    "AC unit disposal Dubai",
+    "split AC removal Dubai",
+    "appliance disposal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-17",
+  updatedAt: "2026-07-17",
+  intro:
+    "An old air conditioner is one of the heavier things a Dubai household ends up needing to shift, and one of the few that can't just be carried down to the bins. AC units contain refrigerant and pressurised components, which puts them in a different category from a chair or a bookshelf. This guide covers what air conditioner removal involves, what has to happen before a unit can be collected, how the job differs between an apartment and a villa, and what the unit becomes afterwards.",
+  quickAnswer:
+    "Air conditioner removal in Dubai covers the collection and disposal of window units, portable units and disconnected split system components. The refrigerant must be recovered by a qualified AC technician before a unit is scrapped, so disconnection happens first. Collection is then priced as one flat rate from photos, with the metal recycled afterwards.",
+  body: [
+    { kind: "h2", text: "What Air Conditioner Removal Covers" },
+    {
+      kind: "p",
+      spans: [
+        "Air conditioner removal is the collection and responsible disposal of an old cooling unit once it's out of service. The units that come out of Dubai homes fall into a few types, and they don't all behave the same way on a collection.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Window units",
+          text: "Self-contained and heavy for their size, common in older buildings and villas. They come out as one piece.",
+        },
+        {
+          label: "Split systems",
+          text: "An indoor wall unit and an outdoor condenser joined by refrigerant pipework. Both parts need a technician to disconnect them before either can go.",
+        },
+        {
+          label: "Portable units",
+          text: "Free-standing floor units on castors. The most straightforward to collect, since they're already disconnected.",
+        },
+        {
+          label: "Ducted and central systems",
+          text: "Part of the building's fabric rather than the household's contents. These sit with the property's own contractors, not a junk removal crew.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Why an Old AC Unit Can't Go Out With Normal Waste" },
+    {
+      kind: "p",
+      spans: [
+        "An air conditioner is a sealed system holding refrigerant under pressure. Released into the air, refrigerant is an environmental problem rather than a neutral gas, which is why recovering it is standard practice worldwide before any unit is scrapped. That alone rules out a bin, a chute or a skip.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "There's a second reason, and it's the more practical one: an AC unit is mostly metal. Copper pipework, aluminium fins and a steel casing are all worth recovering, and none of that happens if the unit goes out with general waste.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/air-conditioner-removal-dubai-old-units.webp",
+      alt: "Large stack of old window and split air conditioning units piled outdoors, several showing rust and missing grilles",
+      caption:
+        "Old AC units are a metal stream, not general waste. Handled properly, most of what you see here is recovered rather than buried.",
+    },
+    { kind: "h2", text: "Disconnection Comes First" },
+    {
+      kind: "p",
+      spans: [
+        "This is the step that catches people out. A junk removal crew collects and disposes of an AC unit, but it doesn't disconnect a split system. Recovering refrigerant and separating the pipework is technician work, done with recovery equipment by someone qualified to use it.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/air-conditioner-removal-dubai-technician.webp",
+      alt: "Technician kneeling beside an outdoor air conditioning unit, holding a red and blue manifold gauge set connected by hoses",
+      caption:
+        "Refrigerant recovery is done with gauges and recovery equipment before a split unit is separated. This happens before the collection, not during it.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "A qualified AC technician recovers the refrigerant and disconnects the unit from its pipework and power.",
+        "The indoor and outdoor parts are left free-standing, ready to be lifted.",
+        "You send photos of the units, along with your property type, floor and where the outdoor unit sits.",
+        "One flat price is confirmed and a collection slot is booked.",
+        "The crew lifts, carries and loads both parts, then routes the metal for recycling.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Window and portable units are simpler. Once they're unplugged and out of the frame, they're ready to collect with no technician involved.",
+      ],
+    },
+    { kind: "h2", text: "AC Removal in an Apartment vs a Villa" },
+    {
+      kind: "p",
+      spans: [
+        "Where the outdoor unit sits is what shapes the job, and it varies sharply by property type in Dubai.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Factor", "Apartment or tower", "Villa or townhouse"],
+      rows: [
+        ["Where the condenser sits", "Balcony, utility recess or a shared plant area", "Roof, side yard or a ground-level slab"],
+        ["Main obstacle", "Getting a heavy unit into the service lift", "Lowering a unit down from a roof safely"],
+        ["Approval needed", "Building management, since the condenser is often in a shared area", "Community security notice at the gate"],
+        ["Crew size", "Two, working around the lift booking", "Two or more, depending on the roof access"],
+      ],
+      caption:
+        "AC removal is priced the same way in both. The condenser's position is what decides how the visit is planned.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "In towers across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", the outdoor unit often sits in a recess the building controls, so approval matters as much as the lift booking. In villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", the unit is usually accessible but may need lowering from a roof, which is a two-person job at minimum.",
+      ],
+    },
+    { kind: "h2", text: "What Happens to Old AC Units After Collection" },
+    {
+      kind: "p",
+      spans: [
+        "An AC unit is one of the better outcomes in a junk load, because so little of it is genuinely waste. Once the refrigerant has been recovered by the technician, the unit is a box of recoverable metal.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Copper pipework and coils are separated and recycled, the most valuable material in the unit.",
+        "Aluminium fins and the steel casing go into their own metal streams.",
+        "The compressor is removed and handled separately, since it holds oil.",
+        "Electrical components and control boards are treated as e-waste rather than scrap.",
+        "Plastic housings and insulation are the only meaningful part that tends to end up as disposal.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This mirrors how other large ",
+        { text: "appliances are handled after disposal", href: "/blog/appliance-removal-dubai" },
+        ", where the machine is broken into material streams rather than tipped whole.",
+      ],
+    },
+    { kind: "h2", text: "Booking an Air Conditioner Removal" },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the unit or units, mention whether a technician has already disconnected them, and tell us where the outdoor part sits. That's what a company needs to confirm a flat price and bring the right crew. Our ",
+        { text: "appliance disposal Dubai", href: "/services/appliance-disposal-dubai" },
+        " team collects AC units alongside fridges, washing machines and other large appliances, so a unit going out during a replacement can leave in the same visit as everything else.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Air conditioner removal covers window units, portable units and disconnected split system parts, but not ducted or central systems built into the property.",
+    "Refrigerant must be recovered by a qualified AC technician before a unit is scrapped, so disconnection happens before collection.",
+    "Window and portable units need no technician, only unplugging.",
+    "Where the outdoor condenser sits, on a balcony or a villa roof, is what shapes how the collection is planned.",
+    "Most of an old AC unit is recoverable metal, with copper, aluminium and steel separated for recycling.",
+  ],
+  faqs: [
+    {
+      q: "Can you take away my old air conditioner?",
+      a: "Yes, for window units, portable units and split system parts that a technician has already disconnected. The unit is collected from where it sits, loaded, and routed for metal recycling afterwards.",
+    },
+    {
+      q: "Do I need a technician before an AC unit can be collected?",
+      a: "For a split system, yes. The refrigerant has to be recovered and the pipework separated by a qualified AC technician first. Window and portable units need nothing more than unplugging.",
+    },
+    {
+      q: "Why can't an air conditioner go in a skip or bin?",
+      a: "Because it holds refrigerant under pressure, which has to be recovered rather than released, and because the unit is mostly recoverable copper, aluminium and steel that's lost once it enters general waste.",
+    },
+    {
+      q: "Can you remove the outdoor condenser from my villa roof?",
+      a: "Yes, where it's safely reachable and has already been disconnected. Roof-mounted units are lowered by a crew of two or more, so mention the position when you send photos so the right team is scheduled.",
+    },
+    {
+      q: "What happens to my old AC unit after it's collected?",
+      a: "It's broken into material streams. Copper pipework and coils, aluminium fins and the steel casing go for metal recycling, control boards are handled as e-waste, and only the plastic housing and insulation tend to end up as disposal.",
+    },
+    {
+      q: "Can an AC unit be collected at the same time as other appliances?",
+      a: "Yes, and it usually costs less that way. Clearing an AC unit alongside an old fridge or washing machine in one booking is cheaper per item than arranging separate visits.",
+    },
+    {
+      q: "Do you remove ducted or central air conditioning systems?",
+      a: "No. Ducted and central systems are part of the building rather than the household's contents, so they sit with the property's own contractors. We collect free-standing and disconnected units.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An old AC unit is a two-stage job, and knowing that up front saves a wasted visit. A technician makes it safe to move, and a removal crew makes it gone. Confusing the two is the single most common reason an AC collection has to be rebooked.",
+    ],
+    [
+      "Once your unit is disconnected, send a photo and our ",
+      { text: "appliance disposal Dubai", href: "/services/appliance-disposal-dubai" },
+      " team will confirm a flat price and a slot.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Old AC Unit",
+    paragraphs: [
+      [
+        "WhatsApp us photos of the unit, tell us whether it's already disconnected, and let us know where the outdoor part sits. We'll confirm one flat, upfront price and bring the right crew to lift it out and recycle it.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "appliance-removal-dubai",
+    "household-appliance-pickup-dubai",
+    "electronics-disposal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  bulkyWasteCollectionDubai,
+  furnitureRemovalCostDubai,
+  airConditionerRemovalDubai,
   homeJunkRemovalDubai,
   villaJunkRemovalDubai,
   apartmentJunkRemovalDubai,
