@@ -14320,7 +14320,762 @@ export const airConditionerRemovalDubai: BlogPost = {
   ],
 };
 
+// ─── Carpet Removal Dubai ─────────────────────────────────────────────────────
+export const carpetRemovalDubai: BlogPost = {
+  slug: "carpet-removal-dubai",
+  title: "Carpet Removal Dubai: Getting Rid of Old Carpets and Rugs",
+  excerpt:
+    "Old carpets are heavier and bulkier than they look. Here's how carpet removal works in Dubai, how to prepare a carpet for collection, and where it ends up.",
+  seoTitle: "Carpet Removal Dubai | Old Carpet & Rug Collection",
+  seoDescription:
+    "Carpet removal in Dubai explained: what a crew collects, how to roll and prepare a carpet, apartment vs villa access, and how old carpets are disposed of.",
+  featuredImage: "/blog/carpet-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Bright living room with a large grey area rug covering the floor between a sofa, armchairs and a coffee table",
+  category: "Guides",
+  tags: [
+    "carpet removal Dubai",
+    "rug disposal Dubai",
+    "old carpet collection Dubai",
+    "junk removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-18",
+  updatedAt: "2026-07-18",
+  intro:
+    "A carpet is one of those items that seems easy to deal with right up until you try to move it. Rolled up, a room-sized carpet is long, awkward and surprisingly heavy, and it rarely fits in a lift the way people expect. This guide covers what carpet removal involves in Dubai, how to get a carpet ready before a crew arrives, how the job changes between an apartment and a villa, and what happens to the carpet once it leaves.",
+  quickAnswer:
+    "Carpet removal in Dubai is the collection and disposal of old carpets, rugs and underlay from homes and offices. Loose carpets and rugs are rolled, tied and carried out by a two-person crew, with the job priced as one flat rate from photos. Fixed carpet that is glued or tacked down needs lifting before collection.",
+  body: [
+    { kind: "h2", text: "What Carpet Removal Covers" },
+    {
+      kind: "p",
+      spans: [
+        "Carpet removal is the collection and responsible disposal of floor coverings once they're out of use. What arrives on a booking varies a lot, and the type decides how straightforward the visit is.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Loose rugs and area rugs",
+          text: "The simplest case. They're rolled, tied and carried out with no preparation beyond moving the furniture off them.",
+        },
+        {
+          label: "Room-sized loose-lay carpet",
+          text: "Heavy once rolled, and long enough that the roll length matters more than the weight when planning access.",
+        },
+        {
+          label: "Fixed carpet with underlay",
+          text: "Glued or gripper-tacked to the floor. It has to be cut and lifted first, which is a separate job from the collection itself.",
+        },
+        {
+          label: "Office carpet tiles",
+          text: "Lifted in stacks rather than rolls. Easy to carry, but the volume adds up fast across a floorplate.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/carpet-removal-dubai-rolling-rug.webp",
+      alt: "Person kneeling on a wooden floor rolling up a woven jute area rug beside a grey sofa",
+      caption:
+        "A loose rug rolled from one end is the easiest carpet job there is. Clear the furniture first and the collection takes minutes.",
+    },
+    { kind: "h2", text: "Why an Old Carpet Can't Just Go in the Bin" },
+    {
+      kind: "p",
+      spans: [
+        "The obstacle with carpet is volume rather than hazard. A single room's carpet, once rolled, takes up more space than a week of an entire building's household waste, which is exactly why building management asks residents not to put it beside the bins.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "There's a second problem. Carpet is dense and awkward, so a roll left in a bin room blocks the space for everyone else until it's dealt with. This is the same reason ",
+        { text: "bulky waste needs its own collection", href: "/blog/bulky-waste-collection-dubai" },
+        " rather than going out with general refuse.",
+      ],
+    },
+    { kind: "h2", text: "Getting a Carpet Ready for Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A little preparation is the difference between a fifteen-minute visit and a much longer one. For a loose carpet or rug, the work is straightforward.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Clear the furniture off the carpet, or ask for it to be moved as part of the booking.",
+        "Roll the carpet from one short end rather than folding it, so it holds its shape on the stairs and in the lift.",
+        "Tie the roll in two or three places with rope or strong tape so it doesn't unravel mid-carry.",
+        "Send photos of the rolled carpet along with your floor and property type.",
+        "One flat price is confirmed and a collection slot is booked.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/carpet-removal-dubai-rolled-carpet.webp",
+      alt: "Old patterned carpet rolled tightly and lying on a bare board floor ready for collection",
+      caption:
+        "Rolled from a short end and tied, a carpet stays manageable. A folded carpet is far harder to carry and takes up more space in the lift.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fixed carpet is different. Glued or tacked carpet has to be cut into strips and lifted off the floor before anything can be collected, and the gripper rods and underlay come up with it. If that hasn't been done yet, say so when you send photos so the visit is scheduled with enough time.",
+      ],
+    },
+    { kind: "h2", text: "Carpet Removal in an Apartment vs a Villa" },
+    {
+      kind: "p",
+      spans: [
+        "Carpet is one of the few items where the shape of the load, not its weight, is what shapes the job.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Factor", "Apartment or tower", "Villa or townhouse"],
+      rows: [
+        ["Main obstacle", "Roll length versus the service lift depth", "Distance from the room to the driveway"],
+        ["Access to arrange", "Service lift booking with building management", "Community security notice at the gate"],
+        ["Handling", "Rolls may need cutting in half to fit the lift", "Full-length rolls carried out in one piece"],
+        ["Crew size", "Two, working to the lift booking window", "Two, with a shorter carry but more of them"],
+      ],
+      caption:
+        "Carpet is priced the same way in both. What changes is whether a full-length roll can physically reach the vehicle.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "In towers across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "JBR", href: "/areas/jbr" },
+        ", a long roll sometimes has to be cut down to fit the service lift, which is normal and doesn't change the price. In villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        ", carpets usually come out whole, straight to a vehicle on the driveway.",
+      ],
+    },
+    { kind: "h2", text: "What Happens to Old Carpets After Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Carpet is harder to recycle than metal or timber, because most modern carpet is a mix of synthetic fibre bonded to a backing. That doesn't mean nothing is recoverable, only that sorting matters more.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Clean rugs in good condition are set aside for reuse or donation rather than disposal.",
+        "Wool and natural-fibre carpets are separated, since they're the most straightforward to process.",
+        "Synthetic carpet and foam underlay are routed to general disposal where no recovery route exists.",
+        "Gripper rods and tack strips are separated out for their timber and metal.",
+        "Office carpet tiles are checked for reuse first, as they're often lifted in usable condition.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If a rug is still in decent shape, it's worth saying so on the booking. The same logic applies to furniture, where ",
+        { text: "donation and recycling routes", href: "/blog/junk-recycling-donation-dubai" },
+        " are checked before anything is treated as waste.",
+      ],
+    },
+    { kind: "h2", text: "Booking a Carpet Removal" },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the carpet, mention whether it's loose or fixed down, and tell us your floor and property type. That's enough to confirm a flat price and send the right crew. Our ",
+        { text: "junk removal Dubai", href: "/services/junk-removal-dubai" },
+        " team collects carpets alongside furniture and general household clutter, so a carpet going out during a move can leave in the same visit as everything else.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Carpet removal covers loose rugs, room-sized carpet, underlay and office carpet tiles.",
+    "Rolling a carpet from a short end and tying it in two or three places makes the carry far easier.",
+    "Glued or tacked carpet must be cut and lifted before it can be collected — mention this when booking.",
+    "In towers, roll length versus service lift depth is the real constraint, not weight.",
+    "Rugs in good condition are checked for reuse or donation before anything is treated as waste.",
+  ],
+  faqs: [
+    {
+      q: "Can you take away my old carpet?",
+      a: "Yes. Loose carpets, area rugs, underlay and office carpet tiles are collected from where they sit, carried out and disposed of responsibly. Send a photo of the carpet and your floor level to confirm a flat price.",
+    },
+    {
+      q: "Do I need to roll the carpet up myself?",
+      a: "It helps, but it isn't required. A rolled and tied carpet makes for a quicker visit, and the crew will roll it for you if the furniture is clear. Just mention it when booking so the right time is allowed.",
+    },
+    {
+      q: "Can you remove carpet that's glued or nailed to the floor?",
+      a: "Lifting fixed carpet is a separate job from collecting it, so tell us in advance. Once the carpet, underlay and gripper rods are up off the floor, the collection itself works exactly like any other carpet.",
+    },
+    {
+      q: "What if the carpet roll doesn't fit in the lift?",
+      a: "It's cut down into shorter sections on site. This is routine in Dubai towers where service lift depth is limited, and it doesn't change the price you were given.",
+    },
+    {
+      q: "Is old carpet recycled?",
+      a: "Partly. Rugs in good condition are set aside for reuse or donation, wool and natural fibres are separated, and gripper rods are split into timber and metal. Synthetic carpet and foam underlay usually go to general disposal.",
+    },
+    {
+      q: "Can a carpet be collected with other items?",
+      a: "Yes, and it usually works out cheaper that way. Clearing a carpet alongside furniture or appliances in one booking costs less per item than arranging separate visits.",
+    },
+    {
+      q: "Do you remove carpet from offices as well as homes?",
+      a: "Yes. Office carpet tiles and broadloom are collected the same way, and commercial jobs can be scheduled outside trading hours so the workspace isn't disrupted.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Carpet catches people out because the weight isn't the problem — the length is. A roll that's easy to lift can still be impossible to turn on a landing or fit in a lift, which is why a photo and a floor number tell a crew more than a description ever will.",
+    ],
+    [
+      "Send a photo of the carpet and our ",
+      { text: "junk removal Dubai", href: "/services/junk-removal-dubai" },
+      " team will confirm a flat price and a slot.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Old Carpet",
+    paragraphs: [
+      [
+        "WhatsApp us photos of the carpet, tell us whether it's loose or fixed down, and let us know your floor and property type. We'll confirm one flat, upfront price and bring a crew to roll it, carry it and clear it.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JBR", slug: "jbr" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "bulky-waste-collection-dubai",
+    "furniture-disposal-dubai",
+    "end-of-tenancy-junk-removal-dubai",
+  ],
+};
+
+// ─── Garden Waste Removal Dubai ───────────────────────────────────────────────
+export const gardenWasteRemovalDubai: BlogPost = {
+  slug: "garden-waste-removal-dubai",
+  title: "Garden Waste Removal Dubai: Clearing Green Waste From Villas and Terraces",
+  excerpt:
+    "Palm fronds, hedge trimmings and grass cuttings pile up fast in Dubai. Here's how garden waste removal works, what counts as green waste, and where it goes.",
+  seoTitle: "Garden Waste Removal Dubai | Green Waste Collection",
+  seoDescription:
+    "Garden waste removal in Dubai explained: what counts as green waste, why it needs its own collection, villa and terrace access, and how green waste is processed.",
+  featuredImage: "/blog/garden-waste-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Man in a blue shirt trimming a large green hedge with a long-bladed powered hedge trimmer in bright sunlight",
+  category: "Guides",
+  tags: [
+    "garden waste removal Dubai",
+    "green waste collection Dubai",
+    "palm frond disposal Dubai",
+    "waste removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-18",
+  updatedAt: "2026-07-18",
+  intro:
+    "Gardens in Dubai generate more waste than people expect, and they do it year-round rather than in one autumn rush. Palms drop fronds constantly, hedges are cut back several times a season, and a single afternoon of tidying can leave a pile that no household bin will take. This guide covers what counts as garden waste, why it needs a separate collection, how the job works in a villa garden versus an apartment terrace, and what happens to green waste after it's collected.",
+  quickAnswer:
+    "Garden waste removal in Dubai is the collection and disposal of green waste such as palm fronds, hedge and tree trimmings, grass cuttings, leaves, old plants and spent soil. It's collected loose or bagged, priced as one flat rate from photos, and kept separate from general waste so it can be composted or processed as organic material.",
+  body: [
+    { kind: "h2", text: "What Counts as Garden Waste" },
+    {
+      kind: "p",
+      spans: [
+        "Green waste is organic material from a garden, and keeping it separate from everything else is what makes it worth collecting on its own. In Dubai the mix is fairly distinctive.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Palm fronds",
+          text: "The single most common item. Long, stiff and sharp-edged, they don't compress and they don't fit in a bin.",
+        },
+        {
+          label: "Hedge and tree trimmings",
+          text: "Bulky rather than heavy. A season's cutback fills far more space than the pile suggests before it's loaded.",
+        },
+        {
+          label: "Grass cuttings and leaves",
+          text: "Heavy for their volume, especially when damp. Usually bagged rather than loose.",
+        },
+        {
+          label: "Old plants, pots and spent soil",
+          text: "Plants and soil are green waste; ceramic and plastic pots are separated out and handled with general waste.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garden-waste-removal-dubai-pruning-branches.webp",
+      alt: "Gardener using long-handled loppers to cut back branches from a young tree in a green garden",
+      caption:
+        "A single cutback session produces more volume than most gardens can store. Clearing it as you go is easier than letting it accumulate.",
+    },
+    { kind: "h2", text: "Why Garden Waste Needs Its Own Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Two reasons, and they pull in the same direction. The first is practical: green waste is bulky and doesn't compact, so even a modest pile overwhelms a household bin and ends up stacked beside it instead.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The second is what happens afterwards. Green waste is one of the few streams that has a genuinely useful end route, because organic material can be composted or processed into mulch. Mixed into general waste it loses that route entirely, which is the same reason ",
+        { text: "sorting matters across every junk load", href: "/blog/junk-recycling-donation-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garden-waste-removal-dubai-green-waste-bin.webp",
+      alt: "Wheeled garden waste bin overflowing with grass, leaves and green cuttings beside a flowering shrub",
+      caption:
+        "Green waste kept separate from general refuse can be composted. Mixed in with everything else, that route disappears.",
+    },
+    { kind: "h2", text: "How a Garden Waste Collection Works" },
+    {
+      kind: "p",
+      spans: [
+        "Garden waste is priced on volume rather than by the item, since there's no sensible way to count fronds. The sequence is short.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Gather the waste into one pile or a set of bags, somewhere the crew can reach without going through the house.",
+        "Send photos of the pile with something in frame for scale — a bin or a door works well.",
+        "One flat price is confirmed based on the volume, and a slot is booked.",
+        "The crew loads the waste, including anything too long or sharp to bag safely.",
+        "The area is swept down and the green waste is routed for composting or organic processing.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bagging helps with cuttings and leaves but isn't needed for fronds or branches, which are loaded loose. If a garden company has already done the cutting and left the waste behind, that's a normal booking too.",
+      ],
+    },
+    { kind: "h2", text: "Villa Gardens vs Apartment Terraces" },
+    {
+      kind: "p",
+      spans: [
+        "Most garden waste in Dubai comes from villas, but terraces and balconies produce their own version of the same problem on a smaller scale.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Factor", "Villa or townhouse garden", "Apartment terrace or balcony"],
+      rows: [
+        ["Typical waste", "Palm fronds, hedge cutbacks, grass, spent soil", "Potted plants, trimmings, bags of old soil"],
+        ["Main obstacle", "Volume — often several vehicle loads", "Carrying soil and pots through the apartment to the lift"],
+        ["Access to arrange", "Community security notice at the gate", "Service lift booking with building management"],
+        ["Best timing", "Early morning, before the heat", "Around the building's lift booking window"],
+      ],
+      caption:
+        "Both are priced on volume. What differs is how far the waste has to travel to reach the vehicle.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " and ",
+        { text: "Al Barari", href: "/areas/al-barari" },
+        " generate the largest garden loads, particularly after a seasonal cutback. In towers around ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", terrace clearances are smaller but need the lift booked in advance, since bags of soil are heavy and can't be carried down stairs.",
+      ],
+    },
+    { kind: "h2", text: "Where Garden Waste Goes After Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Green waste has one of the better disposal outcomes of anything a removal crew handles, provided it arrives uncontaminated.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Fronds, branches and trimmings are shredded and processed into mulch or compost feedstock.",
+        "Grass cuttings and leaves compost readily and go into the same organic stream.",
+        "Soil is separated, since it's heavy and handled differently from plant material.",
+        "Plastic and ceramic pots, trays and netting are pulled out and handled as general waste or recycling.",
+        "Anything contaminated with household rubbish is diverted, which is why keeping the pile clean matters.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That last point is worth stressing. A few bin bags of kitchen waste mixed into a green pile can push the whole load out of the organic stream, so it's better to keep the two separate and let the crew handle them as two lots.",
+      ],
+    },
+    { kind: "h2", text: "Booking a Garden Waste Removal" },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the pile with something for scale, tell us whether it's bagged or loose, and let us know if a vehicle can reach the garden directly. Our ",
+        { text: "garden waste removal Dubai", href: "/services/garden-waste-removal-dubai" },
+        " team clears green waste from villas, terraces and communal landscaping, and can take general household items in the same visit where you have both.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Garden waste covers palm fronds, hedge and tree trimmings, grass, leaves, old plants and spent soil.",
+    "Green waste is bulky and doesn't compact, so even a small pile overwhelms a household bin.",
+    "Collections are priced on volume, not per item — send a photo with something in frame for scale.",
+    "Villa gardens produce the largest loads; terrace clearances are smaller but need a lift booking.",
+    "Kept clean, green waste is shredded into mulch or compost; mixed with household rubbish, that route is lost.",
+  ],
+  faqs: [
+    {
+      q: "Do you collect palm fronds?",
+      a: "Yes, and they're the most common garden item we handle in Dubai. Fronds are loaded loose rather than bagged, since they're long, stiff and sharp-edged, and the crew brings gloves and cutting tools for them.",
+    },
+    {
+      q: "Does garden waste need to be bagged first?",
+      a: "Not necessarily. Grass cuttings and leaves are easier bagged, but fronds, branches and hedge trimmings are loaded loose. Gather everything into one reachable pile and the crew handles the rest.",
+    },
+    {
+      q: "How is garden waste priced?",
+      a: "On volume rather than per item, because there's no practical way to count trimmings. Send photos with a bin or a door in frame for scale and you'll get one flat, upfront price before the crew is scheduled.",
+    },
+    {
+      q: "Can you clear a terrace or balcony garden in an apartment?",
+      a: "Yes. Potted plants, trimmings and bags of old soil are collected the same way, though the building's service lift usually needs booking first since soil is heavy and can't safely go down stairs.",
+    },
+    {
+      q: "What happens to garden waste after collection?",
+      a: "Uncontaminated green waste is shredded and processed into mulch or compost feedstock. Soil is separated out, and plastic pots, trays and netting are pulled from the load and handled as general waste or recycling.",
+    },
+    {
+      q: "Can household rubbish go in the same load?",
+      a: "It can be collected in the same visit, but it's kept as a separate lot. Mixing household waste into a green pile can push the whole load out of the organic stream, so keep the two apart where you can.",
+    },
+    {
+      q: "Can you collect after my gardener has finished?",
+      a: "Yes, that's a common booking. Where a landscaping company has done the cutting and left the waste behind, we clear the pile as a standalone job.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Garden waste is the one stream where a small amount of care genuinely changes the outcome. Keep it clean, keep it separate, and it becomes mulch rather than landfill — which is a better result than almost anything else a removal crew collects.",
+    ],
+    [
+      "Send a photo of the pile and our ",
+      { text: "garden waste removal Dubai", href: "/services/garden-waste-removal-dubai" },
+      " team will confirm a flat price and a slot.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for Your Garden Waste",
+    paragraphs: [
+      [
+        "WhatsApp us photos of the pile with something in frame for scale, tell us whether it's bagged or loose, and let us know if a vehicle can reach the garden. We'll confirm one flat, upfront price and bring a crew to load it and sweep down after.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Al Barari", slug: "al-barari" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "villa-junk-removal-dubai",
+    "waste-collection-dubai",
+    "junk-recycling-donation-dubai",
+  ],
+};
+
+// ─── Restaurant Equipment Removal Dubai ───────────────────────────────────────
+export const restaurantEquipmentRemovalDubai: BlogPost = {
+  slug: "restaurant-equipment-removal-dubai",
+  title: "Restaurant Equipment Removal Dubai: Clearing Kitchens, Bars and Dining Rooms",
+  excerpt:
+    "Closing, refreshing or relocating a venue? Here's how restaurant equipment removal works in Dubai, what a crew can and can't take, and how to plan around trading hours.",
+  seoTitle: "Restaurant Equipment Removal Dubai | Café & Kitchen Clearance",
+  seoDescription:
+    "Restaurant equipment removal in Dubai explained: what commercial kitchen and dining items are collected, disconnection requirements, and out-of-hours scheduling.",
+  featuredImage: "/blog/restaurant-equipment-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Stainless steel commercial kitchen line in a restaurant with pans on the range and equipment along the back wall",
+  category: "Guides",
+  tags: [
+    "restaurant equipment removal Dubai",
+    "commercial kitchen clearance Dubai",
+    "cafe clearance Dubai",
+    "office junk removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-18",
+  updatedAt: "2026-07-18",
+  intro:
+    "Clearing a restaurant is a different exercise from clearing an office. The equipment is heavier, much of it is plumbed or hard-wired, and the work almost always has to happen around service rather than during it. Whether a venue is closing, changing concept or moving to a new site, the clearance itself follows a fairly predictable shape. This guide covers what a removal crew collects from a food and beverage venue, what sits outside that scope, how to schedule around trading hours, and what happens to the equipment afterwards.",
+  quickAnswer:
+    "Restaurant equipment removal in Dubai is the collection and disposal of free-standing commercial kitchen equipment, refrigeration, bar fittings, dining furniture and back-of-house items. Plumbed and hard-wired equipment must be disconnected by a qualified contractor first. Work is usually scheduled overnight or on closure days, and priced as one flat rate from an inventory and photos.",
+  body: [
+    { kind: "h2", text: "What Restaurant Equipment Removal Covers" },
+    {
+      kind: "p",
+      spans: [
+        "A venue clearance splits naturally into three zones, and each one behaves differently on the day.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Kitchen and back of house",
+          text: "Ranges, fryers, ovens, prep tables, stainless shelving, walk-in and under-counter refrigeration, dishwashers and extraction-adjacent equipment.",
+        },
+        {
+          label: "Bar and service areas",
+          text: "Back-bar fittings, bottle coolers, ice machines, coffee machines, glass washers and service counters.",
+        },
+        {
+          label: "Dining areas",
+          text: "Tables, chairs, banquette seating, booths, screens, planters and light fittings that aren't part of the building.",
+        },
+        {
+          label: "Storage and admin",
+          text: "Dry-store shelving, lockers, office desks and chairs, plus the IT equipment that goes with them.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/restaurant-equipment-removal-dubai-dining-furniture.webp",
+      alt: "Empty restaurant dining room with wooden chairs and round and rectangular tables beside a full-height glass wall",
+      caption:
+        "Dining furniture is the fastest part of a venue clearance, and the part most likely to have resale or donation value.",
+    },
+    { kind: "h2", text: "What Sits Outside a Removal Crew's Scope" },
+    {
+      kind: "p",
+      spans: [
+        "This is worth being clear about early, because it's the most common cause of a clearance stalling halfway through. A junk removal crew collects and disposes of a venue's contents. It doesn't disconnect services or take apart the building.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Gas, water and drainage connections must be capped or disconnected by a qualified contractor before equipment can move.",
+        "Hard-wired electrical equipment needs isolating and disconnecting by a licensed electrician.",
+        "Extraction canopies, ducting and fixed services are part of the premises rather than its contents.",
+        "Structural work, fixed joinery and anything built into the fabric of the unit sits with a fit-out contractor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Once equipment is free-standing and safe to move, it's a straightforward collection. The pattern mirrors ",
+        { text: "how air conditioning units are handled", href: "/blog/air-conditioner-removal-dubai" },
+        ": a qualified trade makes it safe, then a removal crew makes it gone.",
+      ],
+    },
+    { kind: "h2", text: "Planning a Clearance Around Trading Hours" },
+    {
+      kind: "p",
+      spans: [
+        "Very few venues can afford to lose a service to a clearance, so most F&B jobs run outside trading hours. Mall and hotel locations add a second layer, since deliveries and removals usually run through a goods lift on a booked slot.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Send an inventory and photos of each zone — kitchen, bar, dining and storage.",
+        "Confirm what's already been disconnected and what's still live.",
+        "Book the goods lift and loading bay slot with the mall, hotel or building management.",
+        "One flat price is confirmed against the inventory and the access window.",
+        "The crew works overnight or on a closure day, clearing zone by zone so the space stays usable.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/restaurant-equipment-removal-dubai-bar-furniture.webp",
+      alt: "Restaurant bar area with brass and glass back-bar shelving, bottle displays and a polished counter",
+      caption:
+        "Bar fittings and back-bar joinery come out after the glassware and stock are cleared, and are often the slowest zone in a venue.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Venues in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", ",
+        { text: "DIFC", href: "/areas/difc" },
+        " and ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " almost always need the loading bay booked in advance, and the booking window tends to decide the crew size rather than the other way round.",
+      ],
+    },
+    { kind: "h2", text: "Kitchen Equipment vs Dining Furniture" },
+    {
+      kind: "p",
+      spans: [
+        "The two halves of a venue clearance run at very different speeds, which is why an inventory matters more than a floor area.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Factor", "Kitchen and bar equipment", "Dining furniture"],
+      rows: [
+        ["Preparation needed", "Disconnection by a qualified contractor", "None beyond clearing table tops"],
+        ["Weight", "Heavy — ranges and refrigeration need multiple handlers", "Light to moderate, but high in volume"],
+        ["Speed", "Slow; each item is moved individually", "Fast; loaded in stacks"],
+        ["Onward route", "Mostly stainless steel recycling, some resale", "Frequently resale or donation"],
+      ],
+      caption:
+        "A venue clearance is usually planned around the kitchen, since that's what sets the timeline.",
+    },
+    { kind: "h2", text: "What Happens to Old Restaurant Equipment" },
+    {
+      kind: "p",
+      spans: [
+        "Commercial equipment has better recovery outcomes than most household junk, largely because so much of it is stainless steel and because the second-hand market for catering kit is genuinely active.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Working equipment is checked for resale first — catering kit holds value well when it's serviceable.",
+        "Stainless steel prep tables, shelving and sinks are a clean metal stream and are recycled as such.",
+        "Refrigeration is handled like any other appliance, with refrigerant recovered before the unit is scrapped.",
+        "Dining furniture in good condition goes to resale or donation rather than disposal.",
+        "Coffee machines, tills and back-office IT are treated as e-waste and handled separately.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where a venue is closing rather than upgrading, it's worth flagging anything still serviceable at the inventory stage. The same approach applies to ",
+        { text: "office clearances", href: "/blog/office-junk-removal-dubai" },
+        ", where usable furniture is separated before anything is treated as waste.",
+      ],
+    },
+    { kind: "h2", text: "Booking a Restaurant Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "Send an inventory with photos of each zone, confirm what's been disconnected, and tell us your access window and loading bay arrangements. Our ",
+        { text: "junk removal Dubai", href: "/services/junk-removal-dubai" },
+        " team handles commercial clearances alongside office and warehouse work, so a venue can be cleared in one scheduled visit rather than piecemeal.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Restaurant clearances cover free-standing kitchen equipment, bar fittings, dining furniture and back-of-house storage.",
+    "Plumbed, gas and hard-wired equipment must be disconnected by a qualified contractor before it can be moved.",
+    "Extraction, fixed services and anything built into the premises sit with a fit-out contractor, not a removal crew.",
+    "Most F&B work runs overnight or on closure days, with the goods lift and loading bay booked in advance.",
+    "Serviceable catering equipment and dining furniture are checked for resale or donation before disposal.",
+  ],
+  faqs: [
+    {
+      q: "Can you clear an entire restaurant or café?",
+      a: "Yes. Kitchen equipment, bar fittings, dining furniture, storage shelving and back-office items are cleared in one scheduled visit, provided anything plumbed or hard-wired has already been disconnected.",
+    },
+    {
+      q: "Do you disconnect gas and water before removing equipment?",
+      a: "No. Gas, water, drainage and hard-wired electrical connections must be capped or isolated by a qualified contractor first. Once equipment is free-standing and safe to move, the collection itself is straightforward.",
+    },
+    {
+      q: "Can the work be done outside trading hours?",
+      a: "Yes, and it usually is. Most venue clearances run overnight or on a closure day so service isn't disrupted. Tell us your access window when you send the inventory and the crew is scheduled around it.",
+    },
+    {
+      q: "Do you remove extraction canopies and ducting?",
+      a: "No. Extraction systems and fixed services are part of the premises rather than its contents, so they sit with a fit-out contractor. We collect free-standing equipment, furniture and loose items.",
+    },
+    {
+      q: "What happens to equipment that still works?",
+      a: "It's checked for resale first. The second-hand market for catering equipment is active, so serviceable ranges, refrigeration and coffee machines often find a buyer rather than being scrapped. Flag these on the inventory.",
+    },
+    {
+      q: "How is a restaurant clearance priced?",
+      a: "As one flat rate against an inventory and photos of each zone, with the access window factored in. You'll have the price confirmed before the crew is scheduled, with no per-hour charging on the night.",
+    },
+    {
+      q: "Can you work in a mall or hotel location?",
+      a: "Yes. These need the goods lift and loading bay booked with building management in advance, and that booking window generally sets the crew size. Let us know the arrangements when you enquire.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The venues that clear quickly are the ones where the disconnection work is finished before the crew arrives. It's the single biggest variable in an F&B clearance, and the one most often left until the night itself.",
+    ],
+    [
+      "Send an inventory and our ",
+      { text: "junk removal Dubai", href: "/services/junk-removal-dubai" },
+      " team will confirm a flat price and an out-of-hours slot.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About a Venue Clearance",
+    paragraphs: [
+      [
+        "WhatsApp us an inventory with photos of the kitchen, bar, dining and storage areas, confirm what's been disconnected, and tell us your access window. We'll confirm one flat, upfront price and schedule a crew around your trading hours.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JBR", slug: "jbr" },
+  ],
+  relatedArticles: [
+    "office-junk-removal-dubai",
+    "warehouse-junk-removal-dubai",
+    "office-furniture-removal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  carpetRemovalDubai,
+  gardenWasteRemovalDubai,
+  restaurantEquipmentRemovalDubai,
   bulkyWasteCollectionDubai,
   furnitureRemovalCostDubai,
   airConditionerRemovalDubai,
