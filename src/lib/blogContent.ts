@@ -15072,7 +15072,800 @@ export const restaurantEquipmentRemovalDubai: BlogPost = {
   ],
 };
 
+// ─── Scrap Metal Removal Dubai ───────────────────────────────────────────────
+export const scrapMetalRemovalDubai: BlogPost = {
+  slug: "scrap-metal-removal-dubai",
+  title: "Scrap Metal Removal Dubai: What Counts, What It's Worth and How Collection Works",
+  excerpt:
+    "Old bed frames, shelving, BBQs and appliances are all scrap metal. Here's what a Dubai crew collects, how ferrous and non-ferrous metal differ, and where it ends up.",
+  seoTitle: "Scrap Metal Removal Dubai | Metal Collection & Recycling",
+  seoDescription:
+    "Scrap metal removal in Dubai explained: which household and office metal is collected, ferrous vs non-ferrous, and how old metal is recycled.",
+  featuredImage: "/blog/scrap-metal-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Stacked sheets of rusted and bare steel sorted for scrap metal removal and recycling",
+  category: "Guides",
+  tags: [
+    "scrap metal removal Dubai",
+    "metal recycling Dubai",
+    "appliance removal Dubai",
+    "junk removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-19",
+  updatedAt: "2026-07-19",
+  intro:
+    "Most people don't think of what they're clearing as scrap metal. They think of it as an old bed frame, a rusted BBQ, a set of shelving from the storeroom or a washing machine that finally gave up. All of it is metal, and metal is the one waste stream that genuinely wants to be recycled: it can be melted and reformed indefinitely without losing quality. This guide covers what counts as scrap metal in a Dubai home or office, why the ferrous and non-ferrous distinction matters, what sits outside a removal crew's scope, and what actually happens to the metal once it leaves your property.",
+  quickAnswer:
+    "Scrap metal removal in Dubai is the collection of metal household and commercial items (bed frames, shelving, appliances, BBQs, gates, railings and metal furniture) for recycling rather than landfill. Items are sorted into ferrous and non-ferrous streams, and collection is priced as one flat rate from photos and an item list.",
+  body: [
+    { kind: "h2", text: "What Counts as Scrap Metal in a Home or Office" },
+    {
+      kind: "p",
+      spans: [
+        "Almost every property has more metal in it than the owner expects. It tends to accumulate in the places nobody looks: storerooms, balconies, service yards and the space behind the villa.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Furniture and fittings",
+          text: "Metal bed frames, bunk beds, filing cabinets, lockers, shelving units, metal chairs and table bases, curtain rails and blinds tracks.",
+        },
+        {
+          label: "Appliances",
+          text: "Washing machines, dryers, fridges, freezers, ovens, dishwashers and water heaters, largely steel by weight.",
+        },
+        {
+          label: "Outdoor and garden metal",
+          text: "BBQs, garden gates, railings, satellite dishes, metal planters, shade frames and old play equipment.",
+        },
+        {
+          label: "Commercial and back of house",
+          text: "Stainless steel prep tables, catering shelving, warehouse racking, server racks, trolleys and stock cages.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/scrap-metal-removal-dubai-scrap-yard.webp",
+      alt: "Large pile of mixed scrap metal at a recycling yard under an overcast sky",
+      caption:
+        "Mixed metal arrives at a yard, is separated into grades, then goes on for reprocessing rather than to landfill.",
+    },
+    { kind: "h2", text: "Ferrous vs Non-Ferrous: Why the Difference Matters" },
+    {
+      kind: "p",
+      spans: [
+        "Scrap yards price and process metal by grade, and the first split is always the same one. It's worth knowing because it explains why a small box of copper cable can matter more than a large steel bed frame.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["", "Ferrous metal", "Non-ferrous metal"],
+      rows: [
+        ["Contains iron", "Yes", "No"],
+        ["Magnet test", "A magnet sticks", "A magnet does not stick"],
+        [
+          "Common examples",
+          "Steel shelving, bed frames, appliance shells, gates, railings",
+          "Aluminium, copper, brass, stainless steel, lead",
+        ],
+        ["Weight", "Heavy for its size", "Usually lighter"],
+        ["Recovery value", "Lower per kilo, high in volume", "Higher per kilo"],
+      ],
+      caption:
+        "A fridge magnet is the whole test. If it sticks, the item is ferrous. It costs nothing to check before you enquire.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "You don't need to sort anything yourself before a collection; the crew and the yard handle grading. It simply helps to mention if there's a meaningful quantity of non-ferrous metal (copper pipe, aluminium sections, brass fittings), because it can change how a job is quoted. The same logic applies to ",
+        { text: "electronics disposal", href: "/blog/electronics-disposal-dubai" },
+        ", where the value sits in the boards rather than the casing.",
+      ],
+    },
+    { kind: "h2", text: "What We Don't Collect" },
+    {
+      kind: "p",
+      spans: [
+        "Being clear about this early saves a wasted visit. A junk removal crew clears the contents of a property, not the fabric of the building.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Construction and demolition debris, including structural steel and rebar, falls outside our scope entirely.",
+        "Air conditioning units and refrigeration must have refrigerant recovered by a qualified technician before the metal shell is collected.",
+        "Fuel tanks, gas cylinders and pressurised vessels are not accepted.",
+        "Anything containing residual chemicals, oil or paint needs to be emptied and confirmed clean first.",
+        "Vehicles, vehicle bodies and number-plated items are handled through a different route entirely.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Appliances are the common edge case. A washing machine or dryer is straightforward, but a fridge or freezer follows the same rule as ",
+        { text: "air conditioning units", href: "/blog/air-conditioner-removal-dubai" },
+        ": the gas comes out first, then the unit is scrap.",
+      ],
+    },
+    { kind: "h2", text: "How a Scrap Metal Collection Works" },
+    {
+      kind: "p",
+      spans: [
+        "Metal is heavy and awkward rather than complicated, so the planning is mostly about access and crew size rather than the items themselves.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Send photos and a rough item list. For metal, quantity and weight matter more than volume.",
+        "Confirm where the items are: ground floor, roof terrace, service yard or a storeroom down a corridor.",
+        "Flag anything that needs disconnecting, draining or degassing beforehand.",
+        "One flat price is confirmed against the list and the access route.",
+        "The crew loads, sweeps the area and takes the metal to a recycling yard rather than a transfer station.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/scrap-metal-removal-dubai-steel-stock.webp",
+      alt: "Racks of new steel tube stock in a warehouse, the end product of recycled scrap metal",
+      caption:
+        "Recycled steel returns as new stock. Metal is one of the few materials that loses nothing in the loop.",
+    },
+    { kind: "h2", text: "Where Dubai Scrap Metal Actually Goes" },
+    {
+      kind: "p",
+      spans: [
+        "This is the part that makes metal worth separating from general waste. Steel and aluminium can be recycled repeatedly without degrading, which is not true of most plastics or of the composite board in flat-pack furniture.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Items still in working order, such as a serviceable filing cabinet or shelving unit, are checked for resale or donation before anything is scrapped.",
+        "Mixed loads are separated into ferrous and non-ferrous grades at the yard.",
+        "Ferrous metal is shredded, magnetically separated and sold on for melting.",
+        "Non-ferrous metal is graded more finely, since aluminium, copper and brass are handled separately.",
+        "Appliances are stripped so their motors, boards and cabling are recovered rather than shredded whole.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If items are still usable, say so when you send photos. It's the same principle covered in our guide to ",
+        { text: "recycling and donation in Dubai", href: "/blog/junk-recycling-donation-dubai" },
+        ". Reuse always beats reprocessing, even for a material that recycles as well as metal does.",
+      ],
+    },
+    { kind: "h2", text: "Booking a Scrap Metal Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Send photos, a rough item list and a note on access. Our ",
+        { text: "junk removal Dubai", href: "/services/junk-removal-dubai" },
+        " team handles metal alongside general household and office clearances, so a mixed load (some metal, some furniture, some general junk) is one visit and one price rather than three separate jobs.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Scrap metal covers bed frames, shelving, appliances, BBQs, gates, railings and commercial racking.",
+    "A magnet is the whole ferrous/non-ferrous test. Non-ferrous metal like copper and aluminium carries more value per kilo.",
+    "Construction debris, gas cylinders, fuel tanks and un-degassed refrigeration sit outside a removal crew's scope.",
+    "You don't need to sort metal yourself; the crew and yard handle grading.",
+    "Metal recycles indefinitely without quality loss, so it should never go into a general waste load.",
+  ],
+  faqs: [
+    {
+      q: "Do you pay for scrap metal?",
+      a: "Collections are priced as a removal service rather than a purchase. Where a load is largely non-ferrous metal in meaningful quantity, that's factored into the price we confirm, so mention it when you send photos.",
+    },
+    {
+      q: "Do I need to separate the metal from other junk?",
+      a: "No. Send it as it is. Mixed loads are normal and separation happens at the yard. It only helps to flag large quantities of copper, brass or aluminium in advance.",
+    },
+    {
+      q: "Can you take an old fridge or freezer?",
+      a: "Yes, once the refrigerant has been recovered by a qualified technician. Until that's done the unit can't be moved as scrap. Washing machines, dryers and ovens have no such requirement.",
+    },
+    {
+      q: "Do you collect construction or demolition metal?",
+      a: "No. Structural steel, rebar and demolition debris fall outside our scope. We clear the contents of homes, offices and commercial units, not the building fabric.",
+    },
+    {
+      q: "How is a scrap metal collection priced?",
+      a: "As one flat rate confirmed from photos, a rough item list and the access route. Weight and access set the crew size, so those matter more than floor area. You'll have the price before anyone is scheduled.",
+    },
+    {
+      q: "Can you remove metal from a roof terrace or service yard?",
+      a: "Yes. Tell us where the items sit and whether there's lift or stair access when you enquire. That determines crew size rather than whether the job is possible.",
+    },
+    {
+      q: "What happens to metal that still works?",
+      a: "It's checked for resale or donation first. A sound filing cabinet, shelving unit or BBQ is worth more in use than as scrap, so flag anything serviceable on your item list.",
+    },
+    {
+      q: "Can you collect metal regularly from a business?",
+      a: "Yes. Workshops, warehouses and offices that generate metal steadily are often better served by a scheduled collection than by one-off bookings. Tell us the rough volume and frequency and we'll set up a recurring slot.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Metal is the easiest material in any clearance to do right. It has an established recycling route, it holds its value through reprocessing, and separating it costs the customer nothing.",
+    ],
+    [
+      "Send photos and our ",
+      { text: "junk removal Dubai", href: "/services/junk-removal-dubai" },
+      " team will confirm a flat price and a collection slot.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange a Scrap Metal Collection",
+    paragraphs: [
+      [
+        "WhatsApp us photos of the metal you need cleared, along with a rough item list and a note on access. We'll confirm one flat, upfront price and book a crew. The metal goes to a recycling yard, not to landfill.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai South", slug: "dubai-south" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "appliance-removal-dubai",
+    "electronics-disposal-dubai",
+    "junk-recycling-donation-dubai",
+  ],
+};
+
+// ─── Retail Shop Clearance Dubai ─────────────────────────────────────────────
+export const retailShopClearanceDubai: BlogPost = {
+  slug: "retail-shop-clearance-dubai",
+  title: "Retail Shop Clearance Dubai: Clearing Shop Floors, Stockrooms and Fit-Outs",
+  excerpt:
+    "Closing a unit, changing concept or handing back a mall lease? Here's how retail shop clearance works in Dubai, what a crew takes, and how to plan around mall trading hours.",
+  seoTitle: "Retail Shop Clearance Dubai | Store & Stockroom Clearance",
+  seoDescription:
+    "Retail shop clearance in Dubai explained: shop fittings, display units and stockroom racking, plus mall access rules and out-of-hours scheduling.",
+  featuredImage: "/blog/retail-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Small retail shop interior in Dubai with tables, stools, wall shelving and a glazed shopfront awaiting retail shop clearance",
+  category: "Guides",
+  tags: [
+    "retail shop clearance Dubai",
+    "shop fit-out removal Dubai",
+    "commercial clearance Dubai",
+    "office junk removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-19",
+  updatedAt: "2026-07-19",
+  intro:
+    "A retail unit almost always has to be handed back empty, and usually on a fixed date written into the lease. That combination of a hard deadline and a landlord inspection at the end of it is what makes shop clearances stressful rather than difficult. The work itself is predictable: display units, shelving, counters, stockroom racking and back-office equipment, cleared in a sequence that keeps the unit usable for as long as possible. This guide covers what a clearance crew takes, what belongs to a fit-out contractor instead, how mall access shapes the schedule, and what happens to fittings and unsold stock.",
+  quickAnswer:
+    "Retail shop clearance in Dubai is the removal of a unit's contents (display units, gondolas, shelving, counters, mannequins, stockroom racking, signage and back-office equipment) so the space can be handed back empty. Mall units are usually cleared overnight through a booked goods lift, and the job is priced as one flat rate.",
+  body: [
+    { kind: "h2", text: "What a Retail Shop Clearance Covers" },
+    {
+      kind: "p",
+      spans: [
+        "A shop divides into three areas that behave very differently on the day, and it's worth listing them separately when you send an inventory.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Shop floor",
+          text: "Gondolas, wall bays, display tables, mannequins, rails, mirrors, till counters, seating and free-standing light fittings.",
+        },
+        {
+          label: "Stockroom",
+          text: "Boxed stock, racking and shelving, stock cages, steamers, trolleys, ladders and packaging waste.",
+        },
+        {
+          label: "Back office and staff areas",
+          text: "Desks, chairs, lockers, safes, IT equipment, printers and staff-room appliances.",
+        },
+        {
+          label: "Signage and branding",
+          text: "Free-standing signage, light boxes, window graphics and any branded fittings the landlord requires removed.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/retail-shop-clearance-dubai-stockroom.webp",
+      alt: "Retail stockroom with metal shelving, stacked boxes and a stock trolley on a polished floor",
+      caption:
+        "Stockrooms are usually cleared first, because emptying them creates the staging space the shop floor clearance needs.",
+    },
+    { kind: "h2", text: "What Sits Outside a Clearance Crew's Scope" },
+    {
+      kind: "p",
+      spans: [
+        "The distinction is the same one that applies to any commercial unit: a removal crew clears contents, a fit-out contractor works on the premises themselves.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Fixed joinery built into the walls, floor or ceiling is fit-out work, not a clearance.",
+        "Hard-wired lighting tracks, illuminated signage and electrical fittings need isolating and disconnecting by a licensed electrician.",
+        "Flooring, ceiling systems, shopfront glazing and partitions are part of the unit.",
+        "Making good, meaning patching, painting and reinstating the landlord's shell specification, is a separate trade.",
+        "Anything plumbed in a staff kitchen or fitting-room area must be disconnected first.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In practice most units need both: a contractor to strip fixed elements and a crew to clear everything free-standing. Sequencing them matters more than either individually. The pattern will be familiar from ",
+        { text: "office clearances", href: "/blog/office-junk-removal-dubai" },
+        " and ",
+        { text: "restaurant equipment removal", href: "/blog/restaurant-equipment-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Working Around Mall Trading Hours" },
+    {
+      kind: "p",
+      spans: [
+        "Very few Dubai retail clearances happen during trading. Mall units almost always have to be cleared overnight, through a designated service corridor and goods lift, on a slot booked with mall management in advance.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Send an inventory and photos of the shop floor, stockroom and back office.",
+        "Confirm your handback date and the landlord's condition requirements.",
+        "Book the goods lift, service corridor and loading bay slot with mall management.",
+        "One flat price is confirmed against the inventory and the access window.",
+        "The crew works overnight, clearing the stockroom first and the shop floor last.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Units in ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        ", ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " tend to have the tightest service-corridor rules, and the booked window usually decides the crew size rather than the other way round.",
+      ],
+    },
+    { kind: "h2", text: "Shop Floor vs Stockroom" },
+    {
+      kind: "p",
+      spans: [
+        "The two halves of a retail clearance run at different speeds, which is why the sequence above isn't arbitrary.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Factor", "Shop floor", "Stockroom"],
+      rows: [
+        ["Preparation needed", "Stock and displays removed; signage isolated", "Stock boxed or palletised"],
+        ["Bulk", "Awkward shapes: gondolas, mannequins, mirrors", "Dense and heavy: racking and boxed stock"],
+        ["Speed", "Slower; items are fragile and need protecting", "Faster; loaded in volume"],
+        ["Onward route", "Resale for fixtures, recycling for the rest", "Metal recycling for racking, resale for stock"],
+      ],
+      caption:
+        "Clearing the stockroom first gives the crew somewhere to stage shop-floor items before they go down the service lift.",
+    },
+    {
+      kind: "image",
+      src: "/blog/retail-shop-clearance-dubai-racking.webp",
+      alt: "Tall steel pallet racking loaded with boxes and stock in a retail storage warehouse",
+      caption:
+        "Heavy racking is dismantled rather than carried out whole, then goes into the metal recycling stream.",
+    },
+    { kind: "h2", text: "What Happens to Shop Fittings and Stock" },
+    {
+      kind: "p",
+      spans: [
+        "Retail fittings have a better second life than most commercial waste, because the fit-out market is active and much of what's left is either steel or serviceable display equipment.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Display units, rails and gondolas in good condition are checked for resale first, since independent retailers buy them steadily.",
+        "Shelving and racking are dismantled and handled as a clean metal stream.",
+        "Mannequins, mirrors and signage are separated, since they need different handling from flat-pack fittings.",
+        "Back-office IT, tills and printers are treated as e-waste and routed separately.",
+        "Unsold stock is the client's decision: donated, returned to a supplier or disposed of, but always confirmed in advance.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Flag anything serviceable when you send the inventory rather than on the night. Once a load is mixed it's much harder to pull items back out for resale. This is the same issue covered in our guide to ",
+        { text: "office furniture removal", href: "/blog/office-furniture-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Booking a Shop Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "Send an inventory with photos of each area, your handback date, and your mall access arrangements. Our ",
+        { text: "junk removal Dubai", href: "/services/junk-removal-dubai" },
+        " team handles retail units alongside office and warehouse clearances, so a shop can be cleared in one scheduled overnight visit rather than across several days.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A shop clearance covers display units, shelving, counters, mannequins, stockroom racking, signage and back-office equipment.",
+    "Fixed joinery, hard-wired lighting, flooring and making-good are fit-out work, not clearance work.",
+    "Mall units are cleared overnight through a goods lift slot booked with mall management in advance.",
+    "Clear the stockroom first, because it creates the staging space the shop floor needs.",
+    "Display fittings and racking have strong resale and recycling routes if they're flagged before the load is mixed.",
+  ],
+  faqs: [
+    {
+      q: "Can you clear an entire retail unit in one visit?",
+      a: "Yes. Shop floor, stockroom, back office and signage are cleared in one scheduled visit, provided anything hard-wired or plumbed has already been isolated by a qualified contractor.",
+    },
+    {
+      q: "Do you work overnight in malls?",
+      a: "Yes, and for mall units it's usually the only option. Tell us your goods lift and service corridor booking when you send the inventory, and the crew is scheduled around it.",
+    },
+    {
+      q: "Do you remove fixed joinery and shopfront fittings?",
+      a: "No. Anything built into the walls, floor, ceiling or shopfront is fit-out work. We clear free-standing fittings, stock, furniture and loose items.",
+    },
+    {
+      q: "What happens to unsold stock?",
+      a: "That's entirely your call and we confirm it before the visit. Stock can be set aside for donation, held for return to a supplier, or disposed of with the rest of the load.",
+    },
+    {
+      q: "Can you dismantle stockroom racking?",
+      a: "Yes. Racking is dismantled on site rather than carried out whole, then handled as a clean metal recycling stream. Let us know the bay count and height when you enquire.",
+    },
+    {
+      q: "How is a retail clearance priced?",
+      a: "As one flat rate against an inventory, photos of each area and the access window. You'll have the price confirmed before the crew is scheduled, with no per-hour charging overnight.",
+    },
+    {
+      q: "How much notice do you need before a handback date?",
+      a: "As much as you can give, mainly because the mall's goods lift slots book out rather than because of our schedule. Once the access window is confirmed we can usually work to it.",
+    },
+    {
+      q: "Do you clear the unit in stages if we're still trading?",
+      a: "Yes. Stockroom and back-office areas can be cleared while the shop floor stays open, with the floor itself done on the final night. Tell us your trading dates and we'll split the visit accordingly.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Retail clearances go wrong on sequencing far more often than on volume. A unit with a booked lift slot, an agreed handback date and the electrical isolation already done clears in a single night.",
+    ],
+    [
+      "Send an inventory and our ",
+      { text: "junk removal Dubai", href: "/services/junk-removal-dubai" },
+      " team will confirm a flat price and an out-of-hours slot.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About a Shop Clearance",
+    paragraphs: [
+      [
+        "WhatsApp us an inventory with photos of the shop floor, stockroom and back office, tell us your handback date, and confirm your mall access arrangements. We'll confirm one flat, upfront price and schedule a crew around your trading hours.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+  ],
+  relatedArticles: [
+    "restaurant-equipment-removal-dubai",
+    "office-junk-removal-dubai",
+    "warehouse-junk-removal-dubai",
+  ],
+};
+
+// ─── Outdoor Furniture Removal Dubai ─────────────────────────────────────────
+export const outdoorFurnitureRemovalDubai: BlogPost = {
+  slug: "outdoor-furniture-removal-dubai",
+  title: "Outdoor Furniture Removal Dubai: Clearing Terraces, Balconies and Poolsides",
+  excerpt:
+    "Sun-bleached rattan, rusted frames and cracked sun loungers. Here's how outdoor furniture removal works in Dubai, why the climate shortens its life, and what happens to it after collection.",
+  seoTitle: "Outdoor Furniture Removal Dubai | Patio Furniture Pickup",
+  seoDescription:
+    "Outdoor furniture removal in Dubai: patio sets, sun loungers, rattan and teak, balcony and terrace access, and how each material is recycled.",
+  featuredImage: "/blog/outdoor-furniture-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Woven rattan outdoor chair and side table on a villa terrace beside potted palms, ready for outdoor furniture removal",
+  category: "Guides",
+  tags: [
+    "outdoor furniture removal Dubai",
+    "patio furniture disposal Dubai",
+    "garden furniture removal Dubai",
+    "furniture removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-19",
+  updatedAt: "2026-07-19",
+  intro:
+    "Outdoor furniture in Dubai has a shorter life than almost anywhere else. Between summer heat, direct sun, salt air along the coast and the fine dust that gets into every joint and cushion, a set that would last a decade in a milder climate starts failing in three or four years. Frames rust, synthetic rattan goes brittle, teak greys and cracks, and cushion foam breaks down completely. Eventually a terrace or poolside needs clearing. This guide covers what's collected, why access matters more than the furniture itself, and where each material ends up.",
+  quickAnswer:
+    "Outdoor furniture removal in Dubai is the collection of patio sets, sun loungers, rattan and teak furniture, parasols, outdoor sofas and BBQs from balconies, terraces, gardens and poolsides. Items are dismantled where access is tight, and priced as one flat rate from photos and an item list.",
+  body: [
+    { kind: "h2", text: "What Outdoor Furniture Removal Covers" },
+    {
+      kind: "p",
+      spans: [
+        "Outdoor spaces accumulate a wider mix of items than indoor rooms, and most of it is bulky rather than heavy.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Seating and dining",
+          text: "Outdoor sofas and corner sets, dining tables and chairs, bistro sets, benches, bar stools and coffee tables.",
+        },
+        {
+          label: "Poolside",
+          text: "Sun loungers, day beds, pool-edge tables, towel units and shade structures.",
+        },
+        {
+          label: "Shade and structures",
+          text: "Parasols and bases, gazebos, pergola frames, shade sails and privacy screens.",
+        },
+        {
+          label: "Everything else outdoors",
+          text: "BBQs, planters, outdoor rugs, storage boxes, children's play equipment and cushion sets.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/outdoor-furniture-removal-dubai-sun-loungers.webp",
+      alt: "Row of white and green metal sun loungers along the edge of a swimming pool",
+      caption:
+        "Poolside loungers are the most commonly replaced outdoor items in Dubai, since strapping and frames fail long before the structure does.",
+    },
+    { kind: "h2", text: "Why Dubai's Climate Shortens Outdoor Furniture's Life" },
+    {
+      kind: "p",
+      spans: [
+        "It helps to know which part has failed, because it determines whether an item is worth donating or has reached the end of its life.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "UV exposure makes synthetic rattan brittle, so it cracks and splinters rather than fading gracefully.",
+        "Heat and humidity break down cushion foam and rot the fabric from the inside out.",
+        "Salt air along the coast corrodes steel frames and fixings far faster than inland.",
+        "Fine dust works into joints, bolts and lounger mechanisms, seizing moving parts.",
+        "Powder-coated aluminium survives longest, which is why it's the most common replacement choice.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cushions are almost always the first thing to go, and often the only reason a set is being replaced. Where the frames are still sound, it's worth saying so, because the frame and the cushions can take different routes rather than the whole set going as one load.",
+      ],
+    },
+    { kind: "h2", text: "Access: Balconies, Roof Terraces and Villa Gardens" },
+    {
+      kind: "p",
+      spans: [
+        "Outdoor furniture is rarely difficult to lift. What makes a job easy or slow is the route between where it sits and where the vehicle can park.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Location", "Main constraint", "Usual approach"],
+      rows: [
+        [
+          "Apartment balcony",
+          "Narrow doors and a service lift booking",
+          "Dismantled on the balcony, carried out in parts",
+        ],
+        [
+          "Roof terrace",
+          "Stairs above the last lift stop",
+          "Broken down small; more crew, more trips",
+        ],
+        [
+          "Villa garden",
+          "Side gates and garden furniture that doesn't fit through them",
+          "Usually the fastest: direct route to the vehicle",
+        ],
+        [
+          "Shared poolside",
+          "Community access rules and resident hours",
+          "Booked with the community management first",
+        ],
+      ],
+      caption:
+        "Access, not weight, is what sets crew size on an outdoor furniture job.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Apartment terraces in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "JBR", href: "/areas/jbr" },
+        " usually need a service lift booked in advance, while villa gardens in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " are typically a straight run to the vehicle. Both are routine; they just need a different crew size.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/outdoor-furniture-removal-dubai-weathered-wicker.webp",
+      alt: "Weathered white wicker and metal outdoor chairs with worn cushions on a shaded porch",
+      caption:
+        "Wicker and rattan that has gone brittle can't be donated safely, but the metal frame underneath is still recyclable.",
+    },
+    { kind: "h2", text: "Rattan, Teak, Aluminium and Plastic" },
+    {
+      kind: "p",
+      spans: [
+        "Outdoor furniture is more mixed in material than indoor furniture, and each material has a different onward route.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Powder-coated aluminium and steel frames go into the metal recycling stream.",
+        "Teak and hardwood is the most valuable material outdoors and is usually worth restoring or reselling rather than scrapping.",
+        "Synthetic rattan over a metal frame is separated: the weave is waste, the frame is recyclable.",
+        "Moulded plastic furniture is recycled where the plastic is clean and unmixed.",
+        "Cushions, foam and fabric have no recycling route once degraded and are disposed of.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Metal frames are the reason outdoor furniture recycles better than it looks, since most sets are mostly metal by weight. That side of it is covered in more detail in our guide to ",
+        { text: "scrap metal removal", href: "/blog/scrap-metal-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "What Happens to Old Outdoor Furniture" },
+    {
+      kind: "p",
+      spans: [
+        "As with indoor furniture, reuse comes before recycling, and recycling before disposal. The difference outdoors is that condition varies far more within a single set.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Sets in usable condition are checked for donation or resale first.",
+        "Sound frames with failed cushions are separated so the frame isn't wasted.",
+        "Metal is dismantled and sent to a recycling yard.",
+        "Hardwood is set aside for reuse where it's still sound.",
+        "Degraded weave, foam and fabric are disposed of as residual waste.",
+      ],
+    },
+    { kind: "h2", text: "Booking an Outdoor Furniture Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the furniture and, just as importantly, of the route out: the balcony door, the gate or the stairs. Our ",
+        { text: "furniture removal Dubai", href: "/services/furniture-removal-dubai" },
+        " team dismantles on site where needed, so a corner sofa that won't fit through a balcony door isn't a problem.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Outdoor furniture removal covers patio sets, sun loungers, parasols, gazebos, BBQs, planters and cushions.",
+    "Dubai's UV, heat, salt air and dust shorten outdoor furniture's life to a few years rather than a decade.",
+    "Access (balcony doors, stairs, side gates, service lifts) sets the crew size, not the weight of the furniture.",
+    "Most outdoor sets are mostly metal by weight, so they recycle better than their condition suggests.",
+    "Flag sound frames with failed cushions so the frame isn't disposed of unnecessarily.",
+  ],
+  faqs: [
+    {
+      q: "Do you dismantle outdoor furniture on site?",
+      a: "Yes. Corner sofas, dining sets, gazebos and pergola frames are routinely broken down on the balcony or terrace so they fit through doors and into the lift. There's no extra charge for it.",
+    },
+    {
+      q: "Can you collect from a balcony or roof terrace?",
+      a: "Yes. Both are routine. Roof terraces above the last lift stop need more crew and more trips, so send photos of the route out when you enquire and that's factored into the price.",
+    },
+    {
+      q: "Will you take cushions as well as frames?",
+      a: "Yes. Cushions, foam and outdoor fabric are collected with the furniture. They rarely have a recycling route once degraded, so they're handled as residual waste while the frames are recycled.",
+    },
+    {
+      q: "Can old outdoor furniture be donated?",
+      a: "Sometimes. Sets that are structurally sound and safe to sit on are checked for donation or resale. Brittle, cracked rattan and corroded frames can't be passed on safely, so those are recycled instead.",
+    },
+    {
+      q: "Do you remove BBQs and gas equipment?",
+      a: "We collect BBQs, but any gas cylinder must be removed and handled separately, as cylinders aren't accepted as part of a furniture load. Charcoal BBQs need to be cold and emptied.",
+    },
+    {
+      q: "How is outdoor furniture removal priced?",
+      a: "As one flat rate confirmed from photos and an item list, with the access route factored in. You'll have the price before the crew is scheduled, with no per-hour charging on the day.",
+    },
+    {
+      q: "Can you clear a poolside in a shared community?",
+      a: "Yes, though shared areas usually need clearing booked with community management and often within set hours. Let us know the arrangements and we'll schedule the crew around them.",
+    },
+    {
+      q: "Can you take parasol bases and heavy planters?",
+      a: "Yes. Concrete-filled parasol bases and large planters are heavy for their size, so mention how many there are when you send photos, since they affect crew size more than the furniture itself does.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Outdoor furniture tends to be replaced set by set rather than piece by piece, which makes it one of the easier things to clear in a single visit, provided the route out has been thought about in advance.",
+    ],
+    [
+      "Send photos and our ",
+      { text: "furniture removal Dubai", href: "/services/furniture-removal-dubai" },
+      " team will confirm a flat price and a collection slot.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Outdoor Furniture",
+    paragraphs: [
+      [
+        "WhatsApp us photos of the furniture and the route out: the balcony door, side gate or stairs. We'll confirm one flat, upfront price, bring the tools to dismantle on site, and leave the terrace clear.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JBR", slug: "jbr" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  relatedArticles: [
+    "garden-waste-removal-dubai",
+    "furniture-disposal-dubai",
+    "villa-junk-removal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  scrapMetalRemovalDubai,
+  retailShopClearanceDubai,
+  outdoorFurnitureRemovalDubai,
   carpetRemovalDubai,
   gardenWasteRemovalDubai,
   restaurantEquipmentRemovalDubai,
