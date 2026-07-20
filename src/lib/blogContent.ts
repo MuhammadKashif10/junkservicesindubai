@@ -15862,7 +15862,913 @@ export const outdoorFurnitureRemovalDubai: BlogPost = {
   ],
 };
 
+const applianceRemovalCostDubai: BlogPost = {
+  slug: "appliance-removal-cost-dubai",
+  title: "Appliance Removal Cost in Dubai: What Sets the Price",
+  excerpt:
+    "Why a washing machine can cost more to take away than a sofa, and what genuinely moves the price of appliance removal in Dubai: weight, how the unit is connected, the route out, and how many go in one visit.",
+  seoTitle: "Appliance Removal Cost Dubai: What Sets the Price",
+  seoDescription:
+    "What appliance removal costs in Dubai and why. Weight, disconnection, building access and batching all move the price. Send photos for a flat rate.",
+  featuredImage: "/blog/appliance-removal-cost-dubai-featured.webp",
+  featuredImageAlt:
+    "Kitchen fitted with a stainless steel side-by-side fridge, over-range microwave and gas cooker",
+  category: "Guides",
+  tags: [
+    "appliance removal cost Dubai",
+    "appliance disposal price Dubai",
+    "fridge removal cost Dubai",
+    "washing machine removal cost Dubai",
+    "white goods pickup Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-20",
+  intro:
+    "Appliances are priced differently from the rest of a junk load, and the reason catches people out. A washing machine takes up less room in a truck than a three-seater sofa, yet it often costs more to take away. This guide explains what you are paying for when an appliance leaves a Dubai home, which factors move the number up or down, and how to describe the job well enough to get a firm price before anyone arrives.",
+  quickAnswer:
+    "Appliance removal in Dubai is priced per item rather than per hour, and the three biggest drivers are weight, how the unit is connected, and the route out of the building. A plug-in appliance on a ground floor sits at the low end. A plumbed-in or built-in unit carried down from a high floor costs more.",
+  body: [
+    { kind: "h2", text: "What You Are Paying For When an Appliance Is Removed" },
+    {
+      kind: "p",
+      spans: [
+        "The appliance itself is rarely the expensive part. Most of the price covers labour that happens before the item reaches the truck: disconnecting it safely, getting it through doorways and lifts without damaging walls or flooring, and carrying concentrated weight down stairs when a lift is not available.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This is where appliance pricing separates from general haulage. A load of boxes is priced by the space it fills, which is the model explained in our guide to ",
+        { text: "junk removal cost in Dubai", href: "/blog/junk-removal-cost-dubai" },
+        ". An appliance is priced by what it takes to get one dense, awkward object out of a fitted room intact.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The comparison worth making is with furniture. A wardrobe is bulky but light and comes apart into flat panels, which is why ",
+        { text: "furniture removal cost", href: "/blog/furniture-removal-cost-dubai" },
+        " tracks dismantling time. An appliance does not come apart. It has to travel as one solid unit, whatever is in the way.",
+      ],
+    },
+
+    { kind: "h2", text: "The Four Things That Move the Price Most" },
+    { kind: "h3", text: "Weight, Not Volume" },
+    {
+      kind: "p",
+      spans: [
+        "Appliances carry a lot of mass in a small footprint. A washing machine holds a concrete counterweight to stop it walking across the floor during a spin cycle, which is why it feels far heavier than its size suggests. Anything in that class needs two people regardless of how compact it looks, and a two-person lift is the floor that appliance pricing starts from.",
+      ],
+    },
+    { kind: "h3", text: "How the Appliance Is Connected" },
+    {
+      kind: "p",
+      spans: [
+        "A plug-in appliance can be unplugged and moved. A plumbed-in appliance has to be isolated and drained first. A built-in appliance has to be released from the cabinetry around it, and an integrated unit behind a cupboard door adds another step again. Each stage adds time on site, and time on site is what you are paying for.",
+      ],
+    },
+    { kind: "h3", text: "The Route Out" },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai tower the deciding factor is usually the service lift. Most buildings in Dubai Marina, Business Bay and JLT restrict bulky moves to a booked service-lift slot, often outside peak hours, and some ask for the booking to be made through the building's management portal a day or two ahead. A collection that has to work around a two-hour window is quoted differently from one that can run whenever the crew arrives.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/appliance-removal-cost-dubai-kitchen-appliance-lineup.webp",
+      alt: "Fitted kitchen with a dishwasher built into a run of units beside a freestanding cooker and extractor hood",
+      caption:
+        "A dishwasher set into a run of units costs more to remove than the same machine standing free, because it has to be released from the cabinetry first.",
+    },
+    { kind: "h3", text: "How Many Appliances Go at Once" },
+    {
+      kind: "p",
+      spans: [
+        "The trip to your building costs the same whether the crew collects one item or six. That fixed cost is spread across everything in the load, so the per-item price falls sharply once there is more than one appliance to take.",
+      ],
+    },
+
+    { kind: "h2", text: "How Common Appliances Compare on Cost" },
+    {
+      kind: "p",
+      spans: [
+        "The table below sets out why two appliances of similar size can be priced differently. Weight and connection type do most of the work.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: [
+        "Appliance",
+        "Weight for its size",
+        "Usual connection",
+        "What tends to drive its price",
+      ],
+      rows: [
+        [
+          "Fridge or freezer",
+          "Heavy and top-weighted",
+          "Plug-in, sometimes a water line",
+          "A sealed refrigerant circuit that must stay intact, plus an awkward two-person carry",
+        ],
+        [
+          "Washing machine",
+          "Very heavy",
+          "Plumbed to inlet and waste",
+          "Draining down and disconnecting without flooding the room",
+        ],
+        [
+          "Dishwasher",
+          "Moderate",
+          "Plumbed and usually built in",
+          "Freeing it from the worktop and surrounding units",
+        ],
+        [
+          "Oven or cooker",
+          "Moderate to heavy",
+          "Hard-wired, or connected to gas",
+          "Isolation by a competent person before it can be pulled out",
+        ],
+        [
+          "Water heater",
+          "Heavy, and heavier still when full",
+          "Plumbed and mounted at height",
+          "Draining down and working above head height",
+        ],
+        [
+          "Microwave or small appliance",
+          "Light",
+          "Plug-in",
+          "Very little, since the cost sits in the trip rather than the item",
+        ],
+      ],
+      caption:
+        "Connection type is the factor most people underestimate when guessing what a collection will cost.",
+    },
+
+    { kind: "h2", text: "Why Clearing a Whole Kitchen Costs Less Per Item" },
+    {
+      kind: "p",
+      spans: [
+        "Kitchen appliances tend to reach the end of their life together, because they were installed together. A villa handover or a lease renewal often produces a fridge, a washing machine, a dishwasher and an oven all going at once.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Batching them into one visit is the single most effective way to reduce what you pay per appliance. One trip, one lift booking, one crew, one set of access arrangements. Splitting the same six items across three separate collections means paying for the approach three times.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/appliance-removal-cost-dubai-built-in-dishwasher.webp",
+      alt: "Galley kitchen with a gas range, integrated dishwasher and a large fridge at the far end",
+      caption:
+        "Appliances installed together usually fail together, which makes a single batched collection cheaper per item than staggered pickups.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The same logic applies when appliances are part of a bigger clearout. If a study, a garage and a kitchen all need emptying, folding the appliances into general ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " is usually better value than treating them as a separate job.",
+      ],
+    },
+
+    { kind: "h2", text: "Disconnection: The Step People Forget to Budget For" },
+    {
+      kind: "p",
+      spans: [
+        "Removal and disconnection are two different tasks, and confusing them is the most common reason a price comes in higher than expected.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Unplugging a freestanding appliance is part of a normal collection and adds nothing to the price.",
+        "Disconnecting a plumbed appliance means closing the supply valve, draining the hose and capping the feed so the room stays dry.",
+        "Anything hard-wired or connected to gas needs isolating by a competent person before a crew can move it, and that is arranged separately from the collection.",
+        "Split and ducted air conditioning is a different job again, since the indoor unit is part of the building's fitted systems rather than a household appliance you can unplug.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Air conditioning is worth calling out because it sits on the boundary. A window or portable unit is a household appliance and comes out like any other, which our guide to ",
+        { text: "air conditioner removal", href: "/blog/air-conditioner-removal-dubai" },
+        " covers in detail. A ducted or wall-mounted split system is building fabric and falls outside this kind of collection.",
+      ],
+    },
+
+    { kind: "h2", text: "What Does Not Change the Price" },
+    {
+      kind: "p",
+      spans: [
+        "A few things worry people more than they should. None of these move the number:",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Whether the appliance still works. A dead fridge and a working one are carried identically.",
+        "Cosmetic condition. Dents, rust and missing handles make no difference to the lift or the route out.",
+        "Brand or original purchase price. An appliance is priced by what it takes to move, not what it cost new.",
+        "Whether it is clean inside, beyond being emptied and dry so it can be handled safely.",
+      ],
+    },
+    {
+      kind: "quote",
+      text: "The single biggest saving available to most households is batching. Appliances collected together cost a fraction per item of the same appliances collected one at a time.",
+    },
+
+    { kind: "h2", text: "Getting a Firm Number Before the Crew Arrives" },
+    {
+      kind: "p",
+      spans: [
+        "Appliance pricing rewards a clear brief, because almost every variable can be seen in a photograph. A picture of the appliance in place, plus one of the route it has to travel, is usually enough to confirm a flat rate.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Photograph each appliance where it currently stands, including the gap around it if it is built in.",
+        "Photograph the route out: the kitchen doorway, the hallway, the lift, or the stairs if there is no lift.",
+        "Say which floor you are on and whether the building requires a booked service-lift slot.",
+        "Confirm whether each appliance is plug-in, plumbed, hard-wired or connected to gas.",
+        "Mention anything else going in the same load, since that usually lowers the per-item cost.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That brief lets a price be confirmed before scheduling rather than adjusted on the day, which is the outcome worth aiming for. Vague enquiries get cautious pricing; specific ones get tight pricing.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Appliance removal is priced per item, driven mainly by weight, connection type and the route out of the building.",
+    "Plumbed, hard-wired and built-in appliances cost more than freestanding plug-in units because they take longer to release.",
+    "Batching several appliances into one visit is the most effective way to cut the per-item price.",
+    "Condition, brand and whether the appliance still works make no difference to what it costs to remove.",
+    "Photos of the appliance and the route out are usually enough to confirm a flat rate before booking.",
+  ],
+  faqs: [
+    {
+      q: "Is appliance removal charged per item or per hour?",
+      a: "Per item. You are given a flat rate covering the labour, the carry and the disposal route, confirmed before the crew is scheduled, so the price does not climb if the job takes longer than expected.",
+    },
+    {
+      q: "Why does a washing machine cost more to remove than a sofa?",
+      a: "Because it is far denser and cannot be dismantled. A sofa is bulky but light and often comes apart, while a washing machine carries a concrete counterweight and has to travel down as one solid piece.",
+    },
+    {
+      q: "Do you disconnect appliances, or does that need to be done first?",
+      a: "Freestanding plug-in appliances are unplugged as part of the collection. Plumbed appliances can usually be isolated and drained on site, but anything hard-wired or connected to gas needs isolating by a competent person beforehand.",
+    },
+    {
+      q: "Does it cost less if the appliance is already outside the flat?",
+      a: "Yes. If the appliance is already at ground level, in a garage or beside the loading bay, the carry disappears from the job and the price reflects that.",
+    },
+    {
+      q: "Is it cheaper to have several appliances collected together?",
+      a: "Considerably. The trip and any lift booking cost the same for one item or six, so those fixed costs spread across the load and the per-item price drops.",
+    },
+    {
+      q: "Does a broken appliance cost more to take away than a working one?",
+      a: "No. Working and non-working appliances are handled the same way and priced the same way. Condition only matters for whether the unit can be passed on for reuse rather than recycled.",
+    },
+    {
+      q: "Do high-floor apartments cost more than villas?",
+      a: "Sometimes, though not because of the height itself. The difference comes from service-lift booking windows and restricted access hours in towers, which shape when the crew can work.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Appliance pricing looks unpredictable until you see what it is actually measuring, which is the effort of getting a dense, fixed object out of a fitted room rather than the object itself. Once that clicks, the levers are obvious: batch items together, know how each one is connected, and be clear about the route out.",
+    ],
+    [
+      "Send photos and our ",
+      { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+      " team will confirm a flat rate and a collection slot.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Old Appliances",
+    paragraphs: [
+      [
+        "WhatsApp us a photo of each appliance and the route out, and tell us which floor you are on. We will confirm one flat, upfront price, bring the crew to lift it safely, and route the appliance for recycling.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "junk-removal-cost-dubai",
+    "furniture-removal-cost-dubai",
+    "appliance-removal-dubai",
+  ],
+};
+
+const houseClearanceExpatsLeavingUae: BlogPost = {
+  slug: "house-clearance-expats-leaving-uae",
+  title: "House Clearance for Expats Leaving the UAE",
+  excerpt:
+    "A departure-timed guide to clearing a Dubai home before you fly: how to split belongings into ship, sell, donate and dispose, when to book the clearance, and how to hand back an empty property without being there.",
+  seoTitle: "House Clearance for Expats Leaving the UAE | Dubai",
+  seoDescription:
+    "Leaving the UAE? Plan your Dubai house clearance around your flight date: what to ship, sell, donate or dispose of, and how to clear a home remotely.",
+  featuredImage: "/blog/house-clearance-expats-leaving-uae-featured.webp",
+  featuredImageAlt:
+    "Couple kneeling among cardboard moving boxes wrapping plates in a nearly empty living room",
+  category: "Guides",
+  tags: [
+    "house clearance for expats leaving UAE",
+    "expat departure clearance Dubai",
+    "leaving Dubai house clearance",
+    "move out clearance Dubai",
+    "villa clearance before leaving UAE",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-20",
+  intro:
+    "Leaving the UAE compresses a decade of accumulated belongings into a few weeks of decisions, and the clearance is usually the part people leave latest and regret most. This guide works backwards from your departure date: what to decide first, when each stage needs to happen, and how to leave a Dubai property empty and ready for handover even if you have already flown.",
+  quickAnswer:
+    "House clearance for expats leaving the UAE means emptying a property completely before handover, usually in the final two weeks before departure. Belongings are split into what ships, what sells, what is donated and what is disposed of. A clearance crew removes everything left, and the job can be arranged remotely if you have already flown.",
+  body: [
+    { kind: "h2", text: "Work Backwards From Your Flight, Not Your Furniture" },
+    {
+      kind: "p",
+      spans: [
+        "Most departure clearances go wrong for the same reason: people start by sorting possessions and only later discover the calendar will not accommodate the result. Shipping quotes need lead time. Buyers need time to collect. Charities need time to schedule a pickup.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Working backwards fixes this. Fix the departure date, then the handover date, then the clearance date, and only then start deciding what happens to each item. Every decision after that has a deadline attached to it, which is what stops the last week becoming a scramble.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The other reason to start early is seasonal. Departures cluster heavily around the end of the school year, so June through August is the busiest window in Dubai for movers, shippers and clearance crews alike. A clearance booked three weeks out in July has far more slot choice than one booked three days out.",
+      ],
+    },
+
+    { kind: "h2", text: "Everything You Own Falls Into One of Four Piles" },
+    {
+      kind: "p",
+      spans: [
+        "Departure clearance becomes manageable once every item is assigned to one of four destinations. The mistake is treating it as one big decision rather than four separate ones.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Ships with you",
+          text: "Anything genuinely worth the freight cost. Air freight is priced by weight and sea freight by volume, so heavy items and bulky low-value furniture are usually the first things to fall out of this pile.",
+        },
+        {
+          label: "Sold before you go",
+          text: "Furniture, appliances and electronics in good working order. This pile needs the most lead time, because it depends on other people turning up to collect.",
+        },
+        {
+          label: "Donated",
+          text: "Usable items that will not sell in time. Clothing, kitchenware, books, toys and working furniture, given to a charity or passed to colleagues and neighbours.",
+        },
+        {
+          label: "Disposed of",
+          text: "Everything worn out, broken, part-used or simply unsellable. This pile is always larger than people expect, and it is what a clearance crew is for.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/house-clearance-expats-leaving-uae-packing-bedroom.webp",
+      alt: "Man taping a large cardboard box closed in a bedroom with a suitcase and more packed boxes beside the bed",
+      caption:
+        "Deciding what ships is the first pile to settle, because freight costs shape every other decision.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "One category catches almost everyone out: part-used consumables. Opened cleaning products, half-full paint tins, pantry stock, cosmetics and cleaning chemicals cannot be shipped, will not sell and are rarely accepted as donations. Plan for them to be disposed of, and do not leave them in a cupboard for the landlord to find.",
+      ],
+    },
+
+    { kind: "h2", text: "When Each Stage Needs to Happen" },
+    {
+      kind: "p",
+      spans: [
+        "The sequence below assumes a normal notice period. Compress it if you are leaving at short notice, but keep the order, because each stage depends on the one before it.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Six to eight weeks out: decide what ships and get shipping quotes, since the answer determines the size of every other pile.",
+        "Four to six weeks out: list items for sale. This is the longest-running task and the one most likely to slip.",
+        "Three weeks out: book the clearance crew for a date after your shipment collection but before handover.",
+        "Two weeks out: arrange donation pickups for whatever has not sold, and stop buying anything that is not consumable.",
+        "One week out: shipment leaves. Live out of what remains, which should now be suitcases and a small amount of furniture.",
+        "Final two to three days: clearance crew empties the property, leaving it ready for handover inspection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The ordering that matters most is clearance after shipping. Booking the clearance before your shipment is collected leaves you with a house full of packed crates the crew cannot touch and a wasted visit.",
+      ],
+    },
+
+    { kind: "h2", text: "What Has to Be Gone Before Handover" },
+    {
+      kind: "p",
+      spans: [
+        "Most Dubai tenancies are handed back in the condition they were received, which for an unfurnished property means genuinely empty. That standard is stricter than people assume, and the items left behind are usually the same ones every time.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Furniture you assumed the next tenant would want. They will not, and it becomes your cost either way.",
+        "Appliances you bought yourself, including anything freestanding you added to the kitchen or laundry.",
+        "Curtains, blinds, shelving and mounted fittings you installed, along with the fixings.",
+        "Balcony and garden items, which are easy to overlook because they are outside the walk-through route.",
+        "Storage-room and maid's-room contents, the single most commonly forgotten space in a Dubai villa or apartment.",
+        "Bulky packaging left over from the move itself, including flattened boxes and shipping materials.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The deposit is the practical reason to get this right, and the mechanics of a handover inspection are covered in more depth in our guide to ",
+        { text: "end of tenancy junk removal", href: "/blog/end-of-tenancy-junk-removal-dubai" },
+        ". A departure clearance simply has a harder deadline attached, because you cannot come back and finish it.",
+      ],
+    },
+
+    { kind: "h2", text: "Clearing a Home You Have Already Left" },
+    {
+      kind: "p",
+      spans: [
+        "Plans change, and sometimes the flight comes before the property is empty. A remote clearance is a normal request rather than an exception, and it works when three things are arranged in advance.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Someone with access: a friend, colleague, building concierge or agent who can let the crew in and lock up afterwards.",
+        "A clear brief agreed before you fly: photos of every room, and explicit instruction on anything that must not be removed.",
+        "Confirmation on completion: photos of the emptied property sent to you so you can confirm the handover standard from wherever you are.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/house-clearance-expats-leaving-uae-loading-van.webp",
+      alt: "Man in a blue hooded top carrying a cardboard box towards the open rear doors of a white van loaded with boxes",
+      caption:
+        "A remote clearance works when access, a written brief and completion photos are agreed before you fly.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The part worth being careful about is the brief. A crew clearing an empty property has no way to distinguish a box of paperwork you meant to keep from one you meant to discard, so anything being retained should be removed, labelled or photographed before you leave.",
+      ],
+    },
+
+    { kind: "h2", text: "Villas and Apartments Clear Differently" },
+    {
+      kind: "p",
+      spans: [
+        "The property type changes the shape of the job more than the volume does.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "An apartment clearance in a tower like Dubai Marina or Business Bay is governed by the service lift. The crew works to a booked slot, moves everything through one controlled route, and the pace is set by how many trips that lift allows. Access is the constraint, not space.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A villa clearance in a community such as Arabian Ranches or The Springs has no lift constraint but far more ground to cover. Garden furniture, garage contents, storage rooms and outdoor equipment add volume that never appears in an apartment, and a villa handover tends to surface items the household forgot it owned.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/house-clearance-expats-leaving-uae-family-sorting.webp",
+      alt: "Family sorting through open cardboard boxes on the floor of a kitchen and dining area during a move",
+      caption:
+        "Villa clearances surface storage rooms and outdoor spaces that apartment clearances simply do not have.",
+    },
+
+    { kind: "h2", text: "Getting the Clearance Booked" },
+    {
+      kind: "p",
+      spans: [
+        "A departure clearance is quoted from what is left after your shipment goes, which is why an accurate brief matters more than an early one. Photograph each room as it will look on clearance day rather than as it looks now.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Include the storage room, the balcony and the garage, since those are the spaces most often left out of an enquiry and most likely to change the size of the job. Confirm your building's access rules at the same time, because a booked service-lift window shapes the schedule as much as the volume does.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Items still in good condition are checked for donation or reuse before anything is treated as waste, which is the approach set out in our guide to ",
+        { text: "recycling and donating unwanted items", href: "/blog/junk-recycling-donation-dubai" },
+        ". A departure clearance usually produces more reusable material than any other kind of job.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Plan the clearance backwards from your flight date, fixing handover and clearance dates before sorting possessions.",
+    "Assign every item to one of four piles: ships, sold, donated or disposed of.",
+    "Book the clearance for after your shipment is collected but before the handover inspection.",
+    "Storage rooms, balconies and garages are the most commonly forgotten spaces in a departure clearance.",
+    "A property can be cleared after you have flown, provided access, a written brief and completion photos are agreed first.",
+  ],
+  faqs: [
+    {
+      q: "When should I book a house clearance if I am leaving the UAE?",
+      a: "Book around three weeks before departure, for a date after your shipment is collected and two to three days before handover. That leaves room to reschedule without threatening the handover date.",
+    },
+    {
+      q: "Can you clear my home after I have already left the country?",
+      a: "Yes. A remote clearance needs someone who can provide access, a brief agreed in advance with photos of each room, and completion photos sent to you afterwards so you can confirm the property is empty.",
+    },
+    {
+      q: "What happens to furniture and appliances I cannot sell before I go?",
+      a: "Anything still in usable condition is checked for donation or reuse first, and whatever cannot be passed on is recycled or disposed of. Unsold furniture is the most common category in a departure clearance.",
+    },
+    {
+      q: "Do I need to empty the storage room and balcony as well?",
+      a: "Yes. An unfurnished property is normally handed back genuinely empty, and storage rooms, balconies, gardens and garages are included in that. They are also the spaces most often missed during a self-managed clearout.",
+    },
+    {
+      q: "What do I do with opened cleaning products and half-used paint?",
+      a: "Plan to dispose of them. Part-used consumables cannot be shipped, will not sell and are rarely accepted as donations, so they should be included in the clearance rather than left in a cupboard.",
+    },
+    {
+      q: "Is a villa clearance different from an apartment clearance?",
+      a: "Yes. An apartment clearance is shaped by service-lift access and booking windows, while a villa clearance covers more ground, including garages, storage rooms and outdoor areas that apartments do not have.",
+    },
+    {
+      q: "How long does a full departure clearance take?",
+      a: "Most apartments are cleared within a single visit, while larger villas can take longer depending on volume and access. Sending photos of every room in advance is what allows the visit to be sized accurately.",
+    },
+    {
+      q: "Should I clear the property before or after the shipping company comes?",
+      a: "After. Booking a clearance before your shipment is collected leaves the crew unable to touch packed crates awaiting freight, which wastes the visit and usually means booking a second one.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A departure clearance is a scheduling problem more than a sorting problem. The households that find it straightforward are the ones that fixed the dates first and let those dates drive the decisions, rather than sorting possessions and hoping the calendar cooperated.",
+    ],
+    [
+      "Send photos of each room and our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team will confirm a flat price and a slot that fits around your handover.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection Before You Fly",
+    paragraphs: [
+      [
+        "WhatsApp us photos of each room, including the storage room and balcony, and tell us your handover date. We will confirm one flat, upfront price, work around your building's access rules, and leave the property ready for inspection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "JBR", slug: "jbr" },
+  ],
+  relatedArticles: [
+    "end-of-tenancy-junk-removal-dubai",
+    "villa-junk-removal-dubai",
+    "junk-recycling-donation-dubai",
+  ],
+};
+
+const howToDisposeOfAFridgeInDubai: BlogPost = {
+  slug: "how-to-dispose-of-a-fridge-in-dubai",
+  title: "How to Dispose of a Fridge in Dubai",
+  excerpt:
+    "A decision guide for getting rid of an old refrigerator in Dubai: how to judge whether it can be passed on, the four routes available, why a fridge cannot go beside the bins, and how to prepare it properly.",
+  seoTitle: "How to Dispose of a Fridge in Dubai: Your Options",
+  seoDescription:
+    "Deciding what to do with an old fridge in Dubai? Compare selling, donating, retailer takeback and collection, plus how to defrost and prepare it.",
+  featuredImage: "/blog/how-to-dispose-of-a-fridge-in-dubai-featured.webp",
+  featuredImageAlt:
+    "Large stainless steel side-by-side refrigerator built into a white fitted kitchen with marble worktops",
+  category: "Guides",
+  tags: [
+    "how to dispose of a fridge in Dubai",
+    "old fridge disposal Dubai",
+    "refrigerator disposal guide",
+    "fridge recycling Dubai",
+    "getting rid of a fridge Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-20",
+  intro:
+    "An old fridge is one of the few household items you genuinely cannot deal with yourself in Dubai. It is too heavy to move alone, too large for any bin, and contains a sealed refrigerant circuit that rules out kerbside disposal. This guide walks through the decision: whether the fridge can be passed on, which of the four disposal routes fits your situation, and what has to happen before it can be taken away.",
+  quickAnswer:
+    "To dispose of a fridge in Dubai, first decide whether it still works. Working fridges can be sold, given away or donated. Non-working fridges need collection by a service that routes them for recycling, because the sealed refrigerant circuit means a fridge cannot be left beside the bins or put in general waste.",
+  body: [
+    { kind: "h2", text: "Start by Deciding Whether the Fridge Still Works" },
+    {
+      kind: "p",
+      spans: [
+        "Every other decision follows from this one, so it is worth being honest about it before looking at disposal routes at all.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A fridge that still holds temperature reliably has real value to someone in Dubai, where a constant turnover of arriving residents creates steady demand for second-hand appliances. A fridge that has stopped cooling, runs constantly, or ices up no matter what you do has effectively no resale value, and the honest answer is that it is going for recycling.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The in-between case is the one that wastes the most time. A fridge that works but is noisy, dated or cosmetically damaged will technically sell, though usually not quickly. If your handover date is close, treat a marginal fridge as a disposal item rather than gambling on a buyer appearing in time.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/how-to-dispose-of-a-fridge-in-dubai-open-fridge-night.webp",
+      alt: "Refrigerator standing open in a dark kitchen, its interior light casting a glow across the floor",
+      caption:
+        "A fridge that runs constantly or ices up repeatedly has little resale value, whatever its age.",
+    },
+
+    { kind: "h2", text: "The Four Ways to Get Rid of a Fridge in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "Each route suits a different combination of condition and timing. The table compares them on what actually differs.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Route", "Works best when", "Timing", "Who moves it"],
+      rows: [
+        [
+          "Sell privately",
+          "The fridge works well and you have several weeks",
+          "Unpredictable, often the slowest option",
+          "Usually the buyer, though many arrive without help or a vehicle",
+        ],
+        [
+          "Give away or donate",
+          "The fridge works but you are short on time",
+          "Days, once a recipient is found",
+          "Varies, and many charities do not collect large appliances",
+        ],
+        [
+          "Retailer takeback on delivery",
+          "You are buying a replacement fridge",
+          "Same day as the new delivery",
+          "The delivery team, if the service was arranged at purchase",
+        ],
+        [
+          "Book a collection",
+          "The fridge is dead, or timing is fixed",
+          "Scheduled, often same or next day",
+          "An insured crew, including the carry out of the property",
+        ],
+      ],
+      caption:
+        "Retailer takeback usually has to be arranged when the replacement is ordered, not on the delivery day itself.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The two routes people overestimate are private sale and donation. A private buyer will often agree a price and then discover they cannot get a side-by-side fridge down from a high floor without help. Many charities accept clothing and small household goods readily but cannot take large appliances, because collecting and storing them is a logistics problem rather than a willingness problem.",
+      ],
+    },
+
+    { kind: "h2", text: "Why a Fridge Cannot Go Beside the Bins" },
+    {
+      kind: "p",
+      spans: [
+        "A refrigerator is not general waste, and leaving one at a communal bin area is the wrong answer in every Dubai community.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The technical reason is the sealed refrigerant circuit running through the back and walls of the unit. That circuit has to stay intact until the appliance reaches a facility able to recover its contents properly, which is why fridges are separated from general waste streams and handled as a distinct category.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The practical reason is more immediate. Building management and community teams across Dubai treat abandoned bulky items as the resident's responsibility, and a fridge left in a bin room, corridor or parking bay is traced back to the flat it came from. In a tower it also blocks a shared space that other residents need.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "There is a safety point too. An abandoned fridge with its door still attached is a genuine hazard around children, which is why doors are removed or secured as part of proper handling rather than left as they are.",
+      ],
+    },
+
+    { kind: "h2", text: "Defrosting: Start the Day Before, Not the Morning Of" },
+    {
+      kind: "p",
+      spans: [
+        "This is the step that most often derails a collection, because a fridge unplugged an hour before pickup will still be dripping when the crew arrives. Water on a lift floor or a marble hallway is a problem nobody wants.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Empty the fridge and freezer completely, including door shelves and ice trays.",
+        "Unplug it at least 12 to 24 hours before collection, and longer if the freezer has heavy ice build-up.",
+        "Leave the doors propped open so the ice melts and the interior dries out.",
+        "Put towels underneath to catch meltwater, and check the drip tray at the back or base.",
+        "Wipe the interior dry before pickup so nothing leaks during the carry.",
+        "Tape the doors closed once it is dry, which keeps them from swinging open on stairs or in a lift.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not chip at ice with a knife or screwdriver to speed things up. The cooling lines run close to the inner surface of the freezer compartment, and puncturing one turns a routine collection into a damaged appliance that is harder to process.",
+      ],
+    },
+
+    { kind: "h2", text: "Getting It Out of a Dubai Apartment or Villa" },
+    {
+      kind: "p",
+      spans: [
+        "A fridge is the heaviest single object in most homes, and the route out deserves as much thought as the disposal route.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/how-to-dispose-of-a-fridge-in-dubai-kitchen-fridge.webp",
+      alt: "White fitted kitchen with a stainless steel side-by-side fridge beside a doorway and a narrow galley walkway",
+      caption:
+        "Measure the doorway and the turn out of the kitchen before collection day, since a side-by-side fridge rarely clears a tight corner.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "In an apartment the deciding factor is the service lift. Most Dubai towers require bulky items to move through a booked service-lift slot rather than the resident lifts, and those slots are often limited to set hours. Check your building's rule before agreeing a collection time, because the lift booking usually dictates the schedule rather than the other way round.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a villa the constraints are different. There is no lift to book, but a fridge may need to come down an internal staircase, through a utility area or out via a side gate, and the distance from the door to where a vehicle can park matters more than it does in a tower.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Measure before the day. A large side-by-side fridge frequently fits through a doorway but not around the turn immediately beyond it, and doors can be taken off the appliance to gain the extra clearance if that is known in advance.",
+      ],
+    },
+
+    { kind: "h2", text: "Choosing the Route That Fits Your Situation" },
+    {
+      kind: "p",
+      spans: [
+        "The decision comes down to two variables: whether the fridge works, and how much time you have.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Works, and you have weeks: sell it privately, and be clear in the listing about which floor it is on.",
+        "Works, but you have days: give it away or ask whether your replacement's retailer will take the old one on delivery.",
+        "Does not work, any timeline: book a collection, since there is no reuse route for a dead fridge.",
+        "Not sure whether it works: treat it as a disposal item if a fixed handover or moving date is involved.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the fridge is going out as part of a wider kitchen change, batching it with the other appliances is worth doing, and the reasons are set out in our guide to ",
+        { text: "appliance removal cost", href: "/blog/appliance-removal-cost-dubai" },
+        ". The full mechanics of a scheduled pickup, from crew size to recycling routes, are covered in ",
+        { text: "refrigerator removal in Dubai", href: "/blog/refrigerator-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Decide first whether the fridge still works, because every disposal route depends on that answer.",
+    "Working fridges can be sold, given away or taken by a retailer on delivery of a replacement.",
+    "A fridge cannot be left beside the bins, because its sealed refrigerant circuit must stay intact until proper recovery.",
+    "Defrost for 12 to 24 hours before collection and never chip at ice, which risks puncturing the cooling lines.",
+    "Check your service-lift rules and measure the doorway turn before collection day.",
+  ],
+  faqs: [
+    {
+      q: "Can I leave an old fridge next to the bins in my building?",
+      a: "No. A fridge contains a sealed refrigerant circuit and is handled as a separate waste category, and building management will trace an abandoned appliance back to the flat it came from.",
+    },
+    {
+      q: "How long before collection should I unplug and defrost the fridge?",
+      a: "At least 12 to 24 hours, and longer if there is heavy ice in the freezer. Leave the doors open with towels underneath, then wipe the interior dry so it does not leak during the carry.",
+    },
+    {
+      q: "Will a charity in Dubai take my old refrigerator?",
+      a: "Sometimes, but far less often than people expect. Many charities accept clothing and small household goods but cannot handle large appliances, because collecting, transporting and storing them is a logistical problem.",
+    },
+    {
+      q: "Can I sell a fridge that still works but looks dated?",
+      a: "Usually yes, though it may take weeks rather than days. If you are working to a fixed handover or departure date, a marginal fridge is safer treated as a disposal item than left to a buyer who may not appear.",
+    },
+    {
+      q: "Will the shop take my old fridge when they deliver the new one?",
+      a: "Often, but this normally has to be arranged when you place the order rather than requested on the delivery day. Check the terms at purchase, since delivery teams are not always equipped to take an old unit away.",
+    },
+    {
+      q: "Is it safe to chip the ice out to defrost the freezer faster?",
+      a: "No. The cooling lines sit close to the inner surface of the freezer compartment, and puncturing one damages the sealed system. Let the ice melt naturally instead.",
+    },
+    {
+      q: "Do the fridge doors need to be removed before disposal?",
+      a: "They are removed or secured as part of proper handling, mainly as a safety measure. Taking doors off can also be the only way to clear a tight doorway or hallway turn on the way out.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Getting rid of a fridge is less about finding a service and more about being honest early on about whether the appliance has a second life in it. A working fridge is worth the effort of finding a home for. A dead one only costs you time if you keep trying.",
+    ],
+    [
+      "Once the decision is made, send photos and our ",
+      { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+      " team will confirm a flat price and a collection slot.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup for Your Old Fridge",
+    paragraphs: [
+      [
+        "WhatsApp us a photo of the fridge and the doorway it has to come through, and tell us which floor you are on. We will confirm one flat, upfront price, bring a crew that can lift it safely, and route the appliance for proper recycling.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "refrigerator-removal-dubai",
+    "appliance-removal-cost-dubai",
+    "household-appliance-pickup-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  applianceRemovalCostDubai,
+  houseClearanceExpatsLeavingUae,
+  howToDisposeOfAFridgeInDubai,
   scrapMetalRemovalDubai,
   retailShopClearanceDubai,
   outdoorFurnitureRemovalDubai,
