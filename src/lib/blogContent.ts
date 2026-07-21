@@ -16765,7 +16765,895 @@ const howToDisposeOfAFridgeInDubai: BlogPost = {
   ],
 };
 
+const fullHouseClearanceDubai: BlogPost = {
+  slug: "full-house-clearance-dubai",
+  title: "Full House Clearance in Dubai: What the Job Involves",
+  excerpt:
+    "What a full house clearance covers in Dubai, how long it takes by property size, how the day runs room by room, what stays behind, and how to prepare the property before the crew arrives.",
+  seoTitle: "Full House Clearance Dubai: What the Job Involves",
+  seoDescription:
+    "How a full house clearance works in Dubai: crew size and timing by property, the room-by-room sequence, what stays behind, and how to prep the home.",
+  featuredImage: "/blog/full-house-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Two workers in dark overalls carrying a green velvet sofa across an empty room with arched windows",
+  category: "Guides",
+  tags: [
+    "full house clearance Dubai",
+    "whole property clearance Dubai",
+    "villa clearance Dubai",
+    "house clearance process",
+    "property clearout Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-21",
+  intro:
+    "A full house clearance is a different job from a pickup, and the difference is scale rather than difficulty. Instead of taking named items away, a crew empties a property of everything that is not part of the building itself. This guide covers what a full clearance includes in Dubai, how long one takes for each property size, how the day is sequenced, and what you need to do before anyone arrives.",
+  quickAnswer:
+    "A full house clearance in Dubai empties a property of all its contents: furniture, appliances, soft furnishings, storage rooms, balconies and garages included. A studio takes a couple of hours with two crew. A four or five bedroom villa usually needs a full day, several vehicle runs and a larger team working room by room.",
+  body: [
+    { kind: "h2", text: "What a Full House Clearance Covers" },
+    {
+      kind: "p",
+      spans: [
+        "The word doing the work here is full. A clearance is full when the property is handed back holding nothing but what is fixed to the building, rather than when the main rooms look tidy.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That distinction matters most in Dubai, because the spaces people forget are the ones landlords and property managers check first. A living room clears itself in the mind. A store room stacked with luggage and a balcony holding two years of unused garden chairs do not.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Every room of furniture, including bed frames, wardrobes, dining sets and sofas.",
+        "White goods and small appliances, whether working or dead.",
+        "Soft furnishings: mattresses, rugs, curtains, cushions and bedding.",
+        "Store rooms, maid's rooms, laundry rooms and walk-in wardrobes.",
+        "Balconies and terraces, including outdoor furniture, planters and shading.",
+        "Garages, garden sheds and any space the tenancy counts as part of the unit.",
+        "Loose clutter: boxes, bags, paperwork, cables, toys and half-used household supplies.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A partial clearance covers a defined subset instead, such as one bedroom, or every item on a list you supply. It costs less because the crew never has to make judgement calls about what goes.",
+      ],
+    },
+
+    { kind: "h2", text: "How Long a Full Clearance Takes by Property Size" },
+    {
+      kind: "p",
+      spans: [
+        "Property size sets the crew size and the number of vehicle runs, and those two things set the day.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Property", "Typical crew", "Time on site", "Vehicle runs"],
+      rows: [
+        ["Studio or one bedroom apartment", "2", "Two to four hours", "Usually one"],
+        ["Two to three bedroom apartment", "3 to 4", "Half a day", "One to two"],
+        ["Three to four bedroom townhouse", "4", "Most of a working day", "Two to three"],
+        ["Four to five bedroom villa", "5 to 6, sometimes two crews", "A full day, occasionally two", "Three or more"],
+      ],
+      caption:
+        "Figures assume a property that has not been part-emptied and has normal access. Floor level and lift availability change the timing more than square footage does.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Two things stretch a clearance beyond these ranges. The first is a tower with one service lift shared by every resident, where each load waits for a slot. The second is a villa with a long carry from the front door to the nearest point a vehicle can park, which turns every trip into a walk.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/full-house-clearance-dubai-cleared-room.webp",
+      alt: "Empty room with dark wooden flooring, white walls, a ceiling fan and an open interior door",
+      caption:
+        "A finished full clearance leaves rooms empty and swept, ready for an inspection rather than another round of tidying.",
+    },
+
+    { kind: "h2", text: "How the Day Runs, Room by Room" },
+    {
+      kind: "p",
+      spans: [
+        "A full clearance is sequenced deliberately. Crews do not start at the front door and work inwards, because that fills the exit route with items long before the far rooms are touched.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "A walkthrough of every room with you, confirming what goes and flagging anything staying.",
+        "Floor, wall and lift protection laid along the carry route before a single item moves.",
+        "The furthest rooms cleared first, so the exit path stays open all day.",
+        "Sorting as the crew works: reuse, recycling and general disposal separated at the point items are picked up.",
+        "Large items dismantled in place where they will not clear a doorway whole.",
+        "Loading in staged runs, with the vehicle returning rather than everything waiting for one trip.",
+        "A final sweep and a closing walkthrough of every room, including the spaces easy to forget.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai apartment the service lift booking usually dictates the shape of the day. Most towers restrict bulky movements to a booked slot and a set window of hours, so the crew works to fill each run rather than carrying items down piecemeal.",
+      ],
+    },
+
+    { kind: "h2", text: "Sorting: Where the Contents of a Home Go" },
+    {
+      kind: "p",
+      spans: [
+        "A whole property produces a mixed load, and it gets separated as it leaves rather than after it lands.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Reuse and donation",
+          text: "Furniture in sound condition, working appliances, unopened household goods and clothing in wearable condition.",
+        },
+        {
+          label: "Recycling",
+          text: "Metal bed frames, appliance casings, cardboard, paper and electronics, which are separated by material rather than by room.",
+        },
+        {
+          label: "General disposal",
+          text: "Broken furniture, stained mattresses, damaged soft furnishings and anything with no reuse or material value left.",
+        },
+        {
+          label: "Set aside for you",
+          text: "Documents, jewellery, keys, photographs and anything that looks personal, which crews stop for rather than load.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Donation absorbs less than people expect. Clothing and small household goods move readily, while large sofas and older appliances rarely find a taker in the timeframe a clearance runs to. More on how the sorting streams work is in our guide to ",
+        { text: "junk recycling and donation in Dubai", href: "/blog/junk-recycling-donation-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/full-house-clearance-dubai-sorting-boxes.webp",
+      alt: "Two people standing against a white wall carrying stacked cardboard boxes beside a large potted plant",
+      caption:
+        "Anything you want kept should be boxed and moved to one room before the day, not identified while the crew is working.",
+    },
+
+    { kind: "h2", text: "What a Full Clearance Does Not Include" },
+    {
+      kind: "p",
+      spans: [
+        "Being clear about the boundary saves a difficult conversation on the day.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Anything fixed to the building: built-in wardrobes, fitted kitchen units, sanitaryware and ducted air conditioning.",
+        "Construction, renovation or demolition debris, which is a separate waste stream we do not handle.",
+        "Deep cleaning, which is a different trade and booked separately from the clearance itself.",
+        "Landlord-owned inventory in a furnished let, unless the landlord has confirmed in writing that it goes.",
+        "Vehicles, and anything requiring specialist licensing to transport.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The furnished-let point causes the most trouble in Dubai. Furnished and part-furnished units are common, and a tenant's memory of what came with the flat is not the same document as the inventory the landlord holds. Check it before the clearance, not after.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing the Property Before the Crew Arrives" },
+    {
+      kind: "p",
+      spans: [
+        "Preparation is what keeps a full clearance to a single day, and none of it takes long.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Collect passports, contracts, certificates and anything else you would not want boxed, and take them out of the property.",
+        "Move everything you are keeping into one room and label the door, so nothing depends on a crew member guessing.",
+        "Empty and unplug the fridge and freezer at least a day ahead so they are dry when they are carried.",
+        "Wipe or remove data from computers, phones and anything else that stored it.",
+        "Confirm the service lift slot with building management, or agree a parking spot near the villa entrance.",
+        "Check the landlord's inventory if the property is furnished or part-furnished.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Summer changes the preparation slightly. Between June and September the middle of the day is hard on a long carry, so clearances in villa communities are often scheduled early, and a property with the power already disconnected is genuinely difficult to work in.",
+      ],
+    },
+
+    { kind: "h2", text: "Fitting a Full Clearance Around a Handover Date" },
+    {
+      kind: "p",
+      spans: [
+        "The clearance should finish before the handover inspection, not on the same morning. A day of buffer covers the one thing nobody plans for, which is usually a lift slot moving.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the clearance is part of a move-out, the deposit and inspection side of it is covered in our guide to ",
+        { text: "end of tenancy junk removal", href: "/blog/end-of-tenancy-junk-removal-dubai" },
+        ". If you are leaving the country, the sequencing against a flight date is set out in our guide to ",
+        { text: "house clearance for expats leaving the UAE", href: "/blog/house-clearance-expats-leaving-uae" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For pricing, a whole-property job is quoted as one figure rather than item by item, and what moves that figure is explained in our guide to ",
+        { text: "house clearance cost in Dubai", href: "/blog/house-clearance-cost-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A clearance is full when the property holds nothing but what is fixed to the building, storage rooms and balconies included.",
+    "Studios take a few hours; a four or five bedroom villa usually needs a full day and several vehicle runs.",
+    "Crews clear the furthest rooms first so the exit route stays open until the end.",
+    "Fixed joinery, renovation debris and landlord-owned inventory are outside the scope of a clearance.",
+    "Move everything you are keeping into one labelled room before the day rather than deciding while the crew works.",
+  ],
+  faqs: [
+    {
+      q: "What is the difference between a full house clearance and a partial clearance?",
+      a: "A full clearance empties the whole property of everything that is not fixed to the building. A partial clearance covers a defined subset, such as one room or a list of items you supply, and costs less because nothing is left to judgement.",
+    },
+    {
+      q: "How many crew members come for a full villa clearance?",
+      a: "Usually five or six for a four or five bedroom villa, and sometimes two crews working in parallel. Smaller apartments are handled by two or three people. Crew size is set by the volume and the carry distance rather than by the number of rooms alone.",
+    },
+    {
+      q: "Can a full clearance be split across more than one day?",
+      a: "Yes. Large villas and properties with restricted lift access are often cleared over two days, with the bulk furniture taken on the first day and the remainder on the second. Splitting the job does not change the total scope.",
+    },
+    {
+      q: "Do built-in wardrobes and fitted units get taken out too?",
+      a: "No. Anything fixed to the building is treated as part of the property, not as contents. Built-in wardrobes, fitted kitchen units and ducted air conditioning stay in place, and removing them is a different trade with a different waste stream.",
+    },
+    {
+      q: "What happens to items nobody has decided about on the day?",
+      a: "They are set aside rather than loaded. Crews stop for documents, jewellery, keys and anything that looks personal, and anything genuinely undecided is left in one place for you to confirm before the vehicle leaves.",
+    },
+    {
+      q: "Does a full clearance work if the property is on an upper floor with one lift?",
+      a: "Yes, though the lift becomes the constraint rather than the crew. Most Dubai towers require a booked service-lift slot for bulky movements, so the schedule is built around that window and the day runs in staged loads.",
+    },
+    {
+      q: "What should be taken out of the property before the crew arrives?",
+      a: "Personal documents, valuables and anything you are keeping. Move the keepers into one labelled room, and unplug the fridge a day ahead so it is dry when it is carried out.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A full clearance is straightforward to run and easy to underestimate. The properties that finish in one day are the ones where the scope was agreed at the walkthrough and the keepers were already in one room, not the ones with the least furniture.",
+    ],
+    [
+      "If you are working to a handover date, book with a day in hand and let the crew size match the property. Our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team will confirm the crew, the vehicles and one flat price for the whole job.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for a Full Property Clearance",
+    paragraphs: [
+      [
+        "Send us the property type, the number of bedrooms and a short video walkthrough on WhatsApp. We will confirm the crew size, how long the day will take and one flat price covering the whole clearance, sorting and disposal included.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Mudon", slug: "mudon" },
+  ],
+  relatedArticles: [
+    "house-clearance-cost-dubai",
+    "end-of-tenancy-junk-removal-dubai",
+    "house-clearance-expats-leaving-uae",
+  ],
+};
+
+const houseClearanceCostDubai: BlogPost = {
+  slug: "house-clearance-cost-dubai",
+  title: "House Clearance Cost in Dubai: How Pricing Works",
+  excerpt:
+    "Why a whole-property clearance is priced as one job rather than by the item or the hour, the five factors that move the figure, and what a clearance price needs to know about your property.",
+  seoTitle: "House Clearance Cost in Dubai: How Pricing Works",
+  seoDescription:
+    "What drives house clearance cost in Dubai: volume, access, sorting time, property size and timing. How whole-property pricing differs from per-item removal.",
+  featuredImage: "/blog/house-clearance-cost-dubai-featured.webp",
+  featuredImageAlt:
+    "Two worn leather armchairs and two old television sets left on a pavement against a grey wall",
+  category: "Guides",
+  tags: [
+    "house clearance cost Dubai",
+    "house clearance price Dubai",
+    "villa clearance cost",
+    "property clearance pricing",
+    "clearance quote Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-21",
+  intro:
+    "House clearance is the one junk removal job that is not priced by counting things. A crew emptying a three bedroom villa is not adding up sofas; it is estimating a volume, a carry and a day. This guide explains how whole-property clearance pricing works in Dubai, which factors move the figure up or down, and what information gets you a firm number before anyone arrives.",
+  quickAnswer:
+    "House clearance in Dubai is priced as a single job covering the whole property, not per item or per hour. The figure is built from the volume of contents, how far items must be carried, how much sorting the load needs, and how many crew and vehicle runs the property will take. Property size alone does not set it.",
+  body: [
+    { kind: "h2", text: "Why a Clearance Is Priced as One Job" },
+    {
+      kind: "p",
+      spans: [
+        "Per-item pricing works when the list is short and known. It falls apart across a whole property, because nobody can count the contents of a villa accurately in advance, and a price that changes as the count changes is not a price anyone can plan around.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "So a clearance is quoted as one figure for the whole job. That figure is an estimate of the resources the property will consume: how many crew for how long, how many vehicle runs, and what the disposal mix looks like once the load is sorted.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The practical consequence is that a clearance almost always costs less than the same contents removed piece by piece across several bookings. One mobilisation covers everything instead of paying for a crew and a vehicle to show up repeatedly.",
+      ],
+    },
+
+    { kind: "h2", text: "The Five Things That Move the Price" },
+    { kind: "h3", text: "Volume of Contents" },
+    {
+      kind: "p",
+      spans: [
+        "This is the largest single factor, and it is measured in vehicle loads rather than in items. Two properties with the same floor plan can differ by a factor of three, because one family lived lightly and the other filled a store room for six years.",
+      ],
+    },
+    { kind: "h3", text: "The Carry, Not the Floor Area" },
+    {
+      kind: "p",
+      spans: [
+        "What costs labour is the distance between the item and the vehicle. A ground floor villa with parking at the door is cheaper to clear than a same-sized villa where the vehicle has to sit at a community gate. In a tower, a booked service lift is normal; stairs-only access on an upper floor is the single most expensive access condition there is.",
+      ],
+    },
+    { kind: "h3", text: "How Much Sorting the Load Needs" },
+    {
+      kind: "p",
+      spans: [
+        "A property cleared of furniture and appliances sorts quickly. A property where every room holds mixed boxes, loose paperwork and bagged clutter takes far longer, because reuse, recycling and disposal have to be separated as the crew picks items up rather than afterwards.",
+      ],
+    },
+    { kind: "h3", text: "The Disposal Mix" },
+    {
+      kind: "p",
+      spans: [
+        "Different materials leave by different routes. A load heavy in metal and cardboard carries recovery value. A load heavy in stained mattresses, broken particle-board furniture and old soft furnishings does not, and that difference shows up in the figure.",
+      ],
+    },
+    { kind: "h3", text: "Timing and Notice" },
+    {
+      kind: "p",
+      spans: [
+        "A clearance booked with a week of notice can be scheduled efficiently. One booked for tomorrow morning, or squeezed into a narrow window before a handover inspection, needs the crew and vehicles held for that slot regardless of what else is on.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/house-clearance-cost-dubai-working-out-costs.webp",
+      alt: "Person writing figures in a spiral notebook beside a black desk calculator and an open laptop",
+      caption:
+        "Volume, carry distance and sorting time do more to the final figure than the number of bedrooms does.",
+    },
+
+    { kind: "h2", text: "Why Two Identical Properties Can Price Differently" },
+    {
+      kind: "p",
+      spans: [
+        "Bedroom count is a useful starting point and a poor final answer. It tells a crew roughly what scale of job to plan for, and nothing about the four variables that follow.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Two three-bedroom properties", "The cheaper one", "The more expensive one"],
+      rows: [
+        ["Contents", "Lightly furnished, one store room", "Full rooms plus a packed store room and balcony"],
+        ["Access", "Ground floor, vehicle at the door", "High floor, one shared service lift, booked slot"],
+        ["Load type", "Mostly large furniture and white goods", "Mixed boxes, bags and loose clutter needing sorting"],
+        ["Notice given", "Booked a week ahead", "Booked for the following morning"],
+      ],
+      caption:
+        "Same bedroom count, materially different jobs. This is why a firm price needs a walkthrough or a video rather than a room count.",
+    },
+
+    { kind: "h2", text: "Where Clearance Pricing Differs from Single-Item Removal" },
+    {
+      kind: "p",
+      spans: [
+        "The rest of this site prices smaller jobs on different logic, and mixing the two leads to the wrong expectation.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A general junk load is priced by the fraction of the truck it fills, which is set out in our guide to junk removal cost.",
+        "A single piece of furniture is priced by its own labour: dismantling, the route out and the disposal route.",
+        "An appliance is priced by weight and how it is connected, which is why a washing machine can cost more than a sofa.",
+        "A full clearance is priced by the property as a whole, and absorbs all of the above into one figure.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If your job is closer to a large load than a whole property, the truck-fraction model in our guide to ",
+        { text: "junk removal cost in Dubai", href: "/blog/junk-removal-cost-dubai" },
+        " will describe it better. For a single heavy piece, see ",
+        { text: "furniture removal cost", href: "/blog/furniture-removal-cost-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Costs People Forget to Factor In" },
+    {
+      kind: "p",
+      spans: [
+        "None of these are hidden charges. They are parts of the job that get left out of a mental estimate and then surprise people.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "The store room, balcony and garage, which are rarely pictured when someone describes their property.",
+        "Dismantling time for wardrobes and bed frames that will not clear a doorway assembled.",
+        "Protection for lifts, corridors and marble flooring, which building management often requires in Dubai towers.",
+        "A second vehicle run when the volume was described from memory rather than from a walkthrough.",
+        "Cleaning, which is a separate trade and not part of a clearance price.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/house-clearance-cost-dubai-loading-van.webp",
+      alt: "Man carrying a stack of cardboard boxes towards the open rear doors of a white van parked outside a house",
+      caption:
+        "Each additional vehicle run adds travel and loading time, which is why volume is estimated carefully before the day.",
+    },
+
+    { kind: "h2", text: "How to Get an Accurate Price Before Anyone Arrives" },
+    {
+      kind: "p",
+      spans: [
+        "A firm price needs a picture of the property, not a description of it. Five minutes of preparation is the difference between a range and a number.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Walk through every room with your phone recording, including the store room, balcony and garage.",
+        "Open cupboards and wardrobes on camera so the volume inside them is visible.",
+        "Say which floor you are on, and whether there is a service lift or stairs only.",
+        "Say where a vehicle can park and how far that is from the front door.",
+        "Name anything staying behind, and anything unusually heavy such as a safe or a piano.",
+        "Give your handover or moving date, so the schedule is priced against real notice.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "With that, a clearance can be quoted as one flat figure agreed before the crew is dispatched, which is the point of pricing the job rather than the items.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A house clearance is quoted as one figure for the whole property, not per item or per hour.",
+    "Volume, carry distance, sorting time, disposal mix and notice period are what move that figure.",
+    "Bedroom count sets the starting scale and explains none of the variation between similar properties.",
+    "Clearing a property in one booking costs less than removing the same contents across several visits.",
+    "A video walkthrough covering store rooms, balconies and access turns a price range into a firm number.",
+  ],
+  faqs: [
+    {
+      q: "Is a full clearance cheaper than booking removals room by room?",
+      a: "Yes, in almost every case. One clearance covers a single mobilisation of crew and vehicles, while room-by-room bookings pay for that mobilisation repeatedly. The saving grows with the size of the property.",
+    },
+    {
+      q: "Does the number of bedrooms decide the price?",
+      a: "No. Bedroom count sets the rough scale of the job, but volume of contents, carry distance, sorting time and notice period explain the difference between two properties of identical size.",
+    },
+    {
+      q: "Am I charged for the time a crew spends sorting rather than loading?",
+      a: "Sorting is part of the job and is built into the single figure rather than billed separately. A property full of mixed boxes and loose clutter prices higher than one holding mostly furniture, because sorting it takes longer.",
+    },
+    {
+      q: "Does the price drop if a lot of the contents can be donated or resold?",
+      a: "A load carrying genuine reuse or recovery value prices better than one that is mostly waste, but the effect is smaller than people hope. The labour of clearing the property does not change based on where items end up.",
+    },
+    {
+      q: "Does a clearance cost more if the property has already been part-emptied?",
+      a: "No, it costs less, since there is less to carry. What does not change is the fixed part of the job: the crew turning up, protecting the route and doing a full sweep of every room.",
+    },
+    {
+      q: "Are heavy one-off items like a safe or a piano priced separately?",
+      a: "They are factored into the single figure rather than charged as an extra, but they need to be mentioned in advance. Both change the crew size and sometimes the equipment brought, so finding one on the day disrupts the schedule.",
+    },
+    {
+      q: "What information do you need from me to price a clearance?",
+      a: "A video walkthrough of every room including store rooms and balconies, your floor level and lift situation, where a vehicle can park, anything staying behind, and your handover date. That is enough for one flat figure.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Clearance pricing looks opaque until you see what is being estimated. It is not a count of your belongings, it is a forecast of a day: how many people, how many runs, how far the carry, and how much of the load needs separating.",
+    ],
+    [
+      "Describe the property honestly, including the rooms you would rather not film, and the number you are given before the day is the number that holds. Our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team quotes on that basis.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About Your Clearance",
+    paragraphs: [
+      [
+        "Send a walkthrough video on WhatsApp with your floor level, parking situation and handover date. We will come back with one flat price covering crew, vehicles, sorting and disposal for the whole property.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+  ],
+  relatedArticles: [
+    "full-house-clearance-dubai",
+    "junk-removal-cost-dubai",
+    "furniture-removal-cost-dubai",
+  ],
+};
+
+const commercialJunkRemovalDubai: BlogPost = {
+  slug: "commercial-junk-removal-dubai",
+  title: "Commercial Junk Removal in Dubai: Clearing Business Premises",
+  excerpt:
+    "How commercial junk removal works across Dubai business premises: which sectors it covers, why trading hours set the schedule, the building approvals involved, and what falls outside the service.",
+  seoTitle: "Commercial Junk Removal Dubai | Business Premises",
+  seoDescription:
+    "Commercial junk removal in Dubai for shops, cafes, clinics, salons and offices. How trading hours, building approvals and access shape a business clearance.",
+  featuredImage: "/blog/commercial-junk-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Open plan office with light wooden desks, black mesh chairs and storage units on a tiled floor",
+  category: "Guides",
+  tags: [
+    "commercial junk removal Dubai",
+    "business premises clearance Dubai",
+    "shop clearance Dubai",
+    "commercial waste collection Dubai",
+    "business clearout Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-21",
+  intro:
+    "Commercial junk removal covers any business premises rather than any one sector, and the constraint is never the furniture. It is trading hours, building approvals and the fact that the space has to be usable again on Monday. This guide explains how a business clearance runs in Dubai, which premises it covers, what building management needs from you, and where the service stops.",
+  quickAnswer:
+    "Commercial junk removal in Dubai is the clearing of unwanted furniture, equipment, fixtures and general clutter from business premises: shops, cafes, clinics, salons, showrooms and offices. It is scheduled around trading hours, usually needs building management approval in advance, and is priced as one job rather than per item.",
+  body: [
+    { kind: "h2", text: "What Makes a Clearance Commercial" },
+    {
+      kind: "p",
+      spans: [
+        "The items are not what separates a commercial job from a household one. A desk is easier to move than a wardrobe. What separates them is everything around the items.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A business premises has an owner, a landlord, a building management team and often a mall or free zone authority with rules about when goods can move and through which route. It also has a trading day that the clearance must not interrupt, and staff who need the space back in working order.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Access is granted rather than assumed, and usually approved in advance.",
+        "Work is timed around opening hours instead of around the crew's convenience.",
+        "Loading happens through a service route and a designated bay, not the customer entrance.",
+        "Volumes arrive in surges: a refit, a relocation, a lease ending, an equipment upgrade.",
+        "The premises has to be presentable again immediately, not just empty.",
+      ],
+    },
+
+    { kind: "h2", text: "Which Business Premises This Covers" },
+    {
+      kind: "p",
+      spans: [
+        "Commercial junk removal spans every kind of business space in Dubai, and each type brings its own constraint.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Retail units and showrooms",
+          text: "Shelving, display fixtures, mannequins, counters and stockroom racking, usually cleared between trading days or overnight in a mall.",
+        },
+        {
+          label: "Cafes and restaurants",
+          text: "Seating, tables, counters and catering equipment, where disconnection and a tight kitchen layout drive the schedule.",
+        },
+        {
+          label: "Offices and co-working space",
+          text: "Desks, task chairs, filing cabinets, partitions and IT hardware, with data-bearing devices handled separately.",
+        },
+        {
+          label: "Clinics, salons and studios",
+          text: "Treatment furniture, reception fit-out and waiting-area seating, cleared without disturbing neighbouring units.",
+        },
+        {
+          label: "Schools and training centres",
+          text: "Classroom furniture and storage, usually cleared during term breaks when the building is empty.",
+        },
+        {
+          label: "Hotels and serviced buildings",
+          text: "Guest-room furniture and back-of-house equipment, moved through service corridors on a controlled schedule.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Three of these have their own detailed guides on this site: ",
+        { text: "office junk removal", href: "/blog/office-junk-removal-dubai" },
+        ", ",
+        { text: "retail shop clearance", href: "/blog/retail-shop-clearance-dubai" },
+        " and ",
+        { text: "restaurant equipment removal", href: "/blog/restaurant-equipment-removal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/commercial-junk-removal-dubai-cafe-interior.webp",
+      alt: "Cafe interior with round black tables, wooden-legged chairs, metal stools and hanging pendant lights",
+      caption:
+        "Food and beverage units are usually cleared after service, when seating can come out without closing the floor to customers.",
+    },
+
+    { kind: "h2", text: "Why Trading Hours Set the Schedule" },
+    {
+      kind: "p",
+      spans: [
+        "In most commercial jobs the business decides the timing before anyone discusses the contents.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai mall units generally handle bulky movements outside shopping hours, which puts retail clearances late at night or early in the morning. Office towers restrict service-lift use to booked windows. Clinics and salons work around their appointment book rather than the clock.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The pattern that causes the most trouble is a business assuming it can be cleared during the working day because the items are small. Access rules apply to the movement, not to the size of what is moving.",
+      ],
+    },
+
+    { kind: "h2", text: "Access, Approvals and Building Rules" },
+    {
+      kind: "p",
+      spans: [
+        "Commercial buildings in Dubai are managed spaces, and most of them want notice before a crew arrives.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Notify building management or the mall operations team of the date and the window you want.",
+        "Confirm which service lift or loading bay the movement uses and whether a slot must be booked.",
+        "Provide crew details and vehicle details if the building or free zone requires them for gate access.",
+        "Confirm any insurance documentation the building asks to see before work starts.",
+        "Agree protection for lifts, corridors and shared flooring along the carry route.",
+        "Confirm who holds keys or access cards outside trading hours.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Free zone premises and towers with a single shared loading bay are where this takes longest. Starting the approval a few days before the clearance is the difference between one visit and a wasted one.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/commercial-junk-removal-dubai-van-outside-building.webp",
+      alt: "White van parked on paving outside a modern grey and white commercial building",
+      caption:
+        "Vehicle access is agreed in advance, since most Dubai commercial buildings direct removals to a specific bay rather than the main entrance.",
+    },
+
+    { kind: "h2", text: "Where Business Contents Go After Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Commercial loads separate more cleanly than household ones, because the items arrive in matching sets rather than as mixed clutter.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Office and hospitality furniture in serviceable condition is routed for reuse rather than disposal.",
+        "Metal shelving, racking, desk frames and appliance casings go to metal recovery.",
+        "Cardboard, paper and packaging from a stockroom clear-out are separated as recyclable material.",
+        "Electronics and IT hardware are handled as a distinct stream rather than mixed into general waste.",
+        "Damaged upholstery, laminate furniture and worn fixtures go for general disposal.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where a business is disposing of computers or storage media, data removal is the business's responsibility to confirm before collection. How the material stream itself works is covered in our guide to ",
+        { text: "junk recycling and donation in Dubai", href: "/blog/junk-recycling-donation-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "What Commercial Junk Removal Does Not Cover" },
+    {
+      kind: "p",
+      spans: [
+        "The boundary is worth stating plainly, because business clearances sit close to work we do not take on.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Construction, renovation, demolition or fit-out strip-out debris, which is a separate waste stream we do not handle.",
+        "Anything fixed to the building fabric, including ducted air conditioning, ceilings and structural partitions.",
+        "Hazardous or regulated materials requiring specialist licensed carriage.",
+        "Data destruction as a certified service, which is a specialist trade separate from collection.",
+        "Cleaning and making good, which are booked separately from the clearance.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If a contractor has already stripped a unit and left rubble behind, that material needs a construction waste carrier rather than a junk removal crew, and asking the wrong trade delays the handback.",
+      ],
+    },
+
+    { kind: "h2", text: "Planning a Clearance Without Closing the Business" },
+    {
+      kind: "p",
+      spans: [
+        "Most commercial clearances can happen without losing a trading day, provided the sequence is set in advance.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Decide what stays, and physically separate it or label it before the crew arrives.",
+        "Clear the items nobody uses first, in a daytime visit that does not affect trading.",
+        "Book the disruptive part, meaning seating, counters and heavy furniture, for after hours.",
+        "Keep one route through the premises open for staff throughout the work.",
+        "Confirm the final walkthrough with whoever signs off the handback.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Pricing follows the same logic as any whole-space job: one figure for the work rather than a count of items. If the premises is being handed back at the end of a lease, the timing advice in our guide to ",
+        { text: "retail shop clearance", href: "/blog/retail-shop-clearance-dubai" },
+        " applies to most commercial handbacks, not only to shops.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Commercial junk removal covers all business premises: retail, food and beverage, offices, clinics, salons, schools and hotels.",
+    "Trading hours and building approvals set the schedule before the contents are discussed.",
+    "Most Dubai commercial buildings require advance notice, a designated loading route and sometimes insurance documentation.",
+    "Business loads separate cleanly into reuse, metal recovery, packaging recycling, electronics and general disposal.",
+    "Construction, renovation and fit-out strip-out debris fall outside the service and need a different carrier.",
+  ],
+  faqs: [
+    {
+      q: "What counts as commercial junk removal rather than a household collection?",
+      a: "Any collection from a business premises. The difference is not the items but the conditions: managed building access, approvals in advance, work timed around trading hours, and a space that has to be usable again immediately.",
+    },
+    {
+      q: "Does building management need to approve a collection in advance?",
+      a: "In most Dubai commercial buildings, yes. Towers, malls and free zone premises typically require notice of the date, a booked service lift or loading bay, and sometimes crew and vehicle details before access is granted.",
+    },
+    {
+      q: "Can staff keep working while the premises are cleared?",
+      a: "Usually. The items nobody uses can be cleared during the day, with heavy furniture and seating moved after hours. Keeping one clear route through the space open throughout is what makes it workable.",
+    },
+    {
+      q: "Do you handle strip-out debris left behind by a fit-out contractor?",
+      a: "No. Construction, renovation and demolition debris is a separate waste stream that needs a licensed construction waste carrier. Commercial junk removal covers loose contents, furniture, equipment and fixtures rather than building material.",
+    },
+    {
+      q: "Can a collection be booked for a fixed time slot rather than a window?",
+      a: "Yes, and for commercial work it usually has to be. Where a building restricts bulky movements to a booked lift or bay slot, the collection is scheduled to that slot rather than to an arrival window.",
+    },
+    {
+      q: "How is a one-off business clearance different from a recurring waste contract?",
+      a: "A clearance is a single job that empties a space of surplus furniture, equipment and clutter. A recurring waste contract handles routine day-to-day waste in fixed volumes. Businesses commonly need a clearance alongside a contract they already hold.",
+    },
+    {
+      q: "Can one booking cover more than one branch or location?",
+      a: "Yes. Multi-site clearances are scheduled as a sequence of visits under one job, which suits businesses closing or refitting several units. Each site still needs its own building approval and access window.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The businesses that clear a premises without losing a day are not the ones with the least to remove. They are the ones that started the building approval early and decided what stays before the crew arrived.",
+    ],
+    [
+      "Get the access window agreed first, then the scope, then the schedule. Our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " crews work to the building's rules and the trading day rather than around them.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for Your Business Premises",
+    paragraphs: [
+      [
+        "Tell us the type of premises, the building, and the window your landlord or mall operations team allows. We will confirm crew size, an access plan and one flat price for the whole clearance, sorting and disposal included.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "office-junk-removal-dubai",
+    "retail-shop-clearance-dubai",
+    "restaurant-equipment-removal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  fullHouseClearanceDubai,
+  houseClearanceCostDubai,
+  commercialJunkRemovalDubai,
   applianceRemovalCostDubai,
   houseClearanceExpatsLeavingUae,
   howToDisposeOfAFridgeInDubai,
