@@ -17650,7 +17650,884 @@ const commercialJunkRemovalDubai: BlogPost = {
   ],
 };
 
+const officeClearanceDubai: BlogPost = {
+  slug: "office-clearance-dubai",
+  title: "Office Clearance in Dubai: Emptying a Leased Office for Handback",
+  excerpt:
+    "What an office clearance involves when a lease ends in Dubai: which contents leave and which fittings stay, the handback sequence, how to phase the work around a trading business, and where the service stops.",
+  seoTitle: "Office Clearance Dubai | Lease-End Handback Guide",
+  seoDescription:
+    "How an office clearance works in Dubai at lease end: what the landlord expects back, which fittings stay, the handback sequence, and how to phase the work.",
+  featuredImage: "/blog/office-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Partly emptied open plan office floor with bench desks, pedestals, desk screens and a single task chair",
+  category: "Guides",
+  tags: [
+    "office clearance Dubai",
+    "office handback Dubai",
+    "lease end office clearance",
+    "vacating an office Dubai",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-22",
+  intro:
+    "An office clearance is what happens when a business gives a leased workspace back rather than tidies it up. Everything the tenant brought in has to come out, in a condition the landlord will accept, by a date the lease already fixed. This guide covers what leaves and what stays, the order the work runs in, and how to clear a floor that is still being worked in.",
+  quickAnswer:
+    "An office clearance in Dubai empties a leased workspace of all tenant contents so the unit can be handed back to the landlord. Furniture, storage, IT hardware and general clutter leave; ceilings, cooling, flooring and building fabric stay. It is scheduled to a handback date and usually needs a booked service lift and building management approval.",
+  body: [
+    { kind: "h2", text: "What an Office Clearance Covers" },
+    {
+      kind: "p",
+      spans: [
+        "An office clearance empties a leased workspace of everything the business put into it, so the unit can be returned to the landlord. It is a project with a lease date attached, not a collection booked because clutter built up.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That date changes the whole job. A working office can lose surplus furniture whenever it suits the team. A vacating office has one deadline, an inspection at the end of it, and rent that keeps running until the keys are accepted.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the business is staying put and only clearing surplus, our guide to ",
+        { text: "office junk removal in Dubai", href: "/blog/office-junk-removal-dubai" },
+        " describes that job better. If only desks and chairs are going, ",
+        { text: "office furniture removal", href: "/blog/office-furniture-removal-dubai" },
+        " is the closer fit.",
+      ],
+    },
+
+    { kind: "h2", text: "What the Landlord Expects Back" },
+    {
+      kind: "p",
+      spans: [
+        "Most Dubai commercial leases ask for the unit back in the condition it was handed over, allowing for fair wear. In practice the tenant's contents leave and the building fabric stays.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item in the office", "Cleared by the tenant", "Stays with the unit"],
+      rows: [
+        ["Desks, task chairs, pedestals and storage cupboards", "Yes", "No"],
+        ["Server racks, printers, monitors and IT hardware", "Yes", "No"],
+        ["Freestanding screens and loose partition panels", "Yes", "No"],
+        ["Ceiling grid, lighting and ducted cooling", "No", "Yes"],
+        ["Raised flooring, floor boxes and wall finishes", "No", "Yes"],
+        ["Fitted joinery, pantry units and built-in reception counters", "Set by the lease", "Set by the lease"],
+      ],
+      caption:
+        "The last row is where most handback arguments start. Check the fit-out approval and the original handover condition report before assuming either way.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dig out the condition report from the day the business moved in, if one exists. It is the document that settles what was already there, and it is far easier to find before the clearance than during the inspection.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-clearance-dubai-fitted-joinery-and-chairs.webp",
+      alt: "Office corner with a wall-mounted white and oak storage unit above a fitted desk with two blue mesh chairs and a small safe",
+      caption:
+        "Wall-mounted joinery like this is the grey area: some leases treat it as an improvement that stays, others require it out at handback.",
+    },
+
+    { kind: "h2", text: "The Handback Sequence" },
+    {
+      kind: "p",
+      spans: [
+        "A clearance run in the wrong order costs more and finishes later. This is the sequence that holds up.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Confirm the handback date and read what the lease says about the condition the unit returns in.",
+        "Ask building management what access a clearance gets, and book the service lift or loading bay slot.",
+        "Separate what moves with the business from what leaves for good, and label both.",
+        "Decommission IT and remove data-bearing hardware as its own controlled step.",
+        "Clear the loose contents: furniture, storage, equipment and general clutter.",
+        "Remove anything the business installed that the lease requires to come out.",
+        "Book cleaning after the clearance rather than before it.",
+        "Walk the empty unit with whoever signs off the handback.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The step businesses most often get backwards is cleaning. An office cleaned on Monday and then emptied of forty desks on Wednesday needs cleaning twice.",
+      ],
+    },
+
+    { kind: "h2", text: "Clearing a Floor That Is Still Being Worked In" },
+    {
+      kind: "p",
+      spans: [
+        "Few Dubai businesses stop trading weeks before a lease ends. Most keep working to the last few days, which means the clearance has to arrive in waves rather than all at once.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Weeks out: dead storage",
+          text: "Archive rooms, spare furniture, broken chairs and the store cupboard nobody opens. None of it is in use, so it can go during a normal working day.",
+        },
+        {
+          label: "Final week: shared areas",
+          text: "Meeting room furniture, breakout seating and pantry contents, once the team has stopped needing them.",
+        },
+        {
+          label: "Last night: workstations",
+          text: "Desks, chairs, screens and monitors, cleared after the team has left the building for the last time.",
+        },
+        {
+          label: "After the sweep: leftovers",
+          text: "Signage, whiteboards, loose cabling and everything nobody claimed when the floor was emptied.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Splitting a clearance this way spreads it across more than one booking, and it keeps the business trading until its final day rather than working around a half-empty floor.",
+      ],
+    },
+
+    { kind: "h2", text: "IT, Records and Items That Leave Separately" },
+    {
+      kind: "p",
+      spans: [
+        "Some of an office does not belong in the general clearance load at all, and sorting that out early prevents a scramble on the last day.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Data-bearing hardware, including laptops, servers, drives and copiers with internal storage, should be wiped or pulled by your own IT team before collection day.",
+        "Paper records fall under the company's own retention rules: decide what is archived off site, what is shredded, and what is recycled as plain paper.",
+        "Batteries, UPS units and lamps travel as their own stream rather than mixed into a general load.",
+        "Leased assets, from copiers to coffee machines, go back to the supplier and never into the clearance.",
+        "Anything the team wants personally should be claimed before the crew arrives, not retrieved from a loaded vehicle.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where the hardware itself ends up after collection is covered in our guide to ",
+        { text: "electronics disposal in Dubai", href: "/blog/electronics-disposal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-clearance-dubai-vacated-desk-pedestals.webp",
+      alt: "Lockable wooden office pedestals with keys in the locks beside a black task chair on grey carpet tiles",
+      caption:
+        "Locked pedestals and cupboards slow a clearance down more than anything else on the floor. Collect the keys before the day.",
+    },
+
+    { kind: "h2", text: "What an Office Clearance Does Not Include" },
+    {
+      kind: "p",
+      spans: [
+        "The boundary matters, because a business that assumes the wrong scope discovers the gap on the day the unit is due back.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Strip-out of the fit-out itself: ceilings, flooring, glazed partitions and mechanical or electrical works, all of which need a licensed construction waste carrier.",
+        "Anything fixed to the building fabric, including ducted cooling and structural walls.",
+        "Making good, meaning patching, painting and reinstatement, which is a contractor's trade rather than a removal one.",
+        "Certified data destruction, which is a specialist service booked separately from collection.",
+        "Deep cleaning, which is scheduled after the clearance finishes.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The wider sector view, including retail, food and beverage and clinic premises, sits in our guide to ",
+        { text: "commercial junk removal in Dubai", href: "/blog/commercial-junk-removal-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Booking the Clearance Around Building Rules" },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai office tower the building, not the crew, sets the start time. Getting these five things confirmed early is what turns a clearance into a single visit.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "The date, the access window and the vehicle details building management needs in advance.",
+        "Whether bulky movements are restricted to evenings, nights or weekends in that tower.",
+        "The service lift or loading bay slot, since that booking usually fixes when work can begin.",
+        "What protection the building requires on lift walls, corridors and lobby flooring.",
+        "Who holds access cards or keys outside office hours.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where a handback date has already slipped, our ",
+        { text: "same-day junk removal", href: "/services/same-day-junk-removal-dubai" },
+        " crews can work to a compressed schedule, though the building's own access rules still apply.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "An office clearance returns a leased unit to the landlord, so it is driven by a handback date rather than by clutter.",
+    "Tenant contents leave and building fabric stays; fitted joinery is the grey area the lease has to settle.",
+    "Run the sequence in order: access booking, IT decommission, contents, installed items, then cleaning last.",
+    "Phasing the work by dead storage, shared areas and then workstations lets the business trade to its final day.",
+    "Fit-out strip-out, making good and certified data destruction all fall outside the service.",
+  ],
+  faqs: [
+    {
+      q: "Who decides what has to be removed before an office is handed back?",
+      a: "The lease does, supported by the handover condition report from the start of the tenancy. Those two documents define whether the unit returns as a bare shell, in its original fit-out condition, or with tenant improvements left in place.",
+    },
+    {
+      q: "Does the office have to be returned to its original layout?",
+      a: "It depends on the lease. Many Dubai leases require anything the tenant installed to be removed and the space reinstated, while others accept approved improvements as they stand. Confirm this before the clearance is scoped, since reinstatement is a contractor's job rather than a removal one.",
+    },
+    {
+      q: "Can an office clearance run in stages instead of one day?",
+      a: "Yes, and for an occupied floor it usually should. Dead storage and spare furniture can go weeks ahead during working hours, with meeting rooms next and workstations cleared on the final night.",
+    },
+    {
+      q: "Does someone from our team need to be present during the clearance?",
+      a: "One person with authority should be, even for an after-hours job. Decisions come up on the day about items nobody labelled, and building management usually wants a named tenant contact on site while access is open.",
+    },
+    {
+      q: "What should we do with confidential paper records during a clearance?",
+      a: "Separate them before collection day and handle them under your own retention policy. Files being kept go to archive storage, sensitive files go for shredding, and only non-sensitive paper joins the recycling stream in a general clearance load.",
+    },
+    {
+      q: "What happens to office plants, artwork and pantry contents?",
+      a: "They are cleared with everything else unless you claim them first. Live plants, framed artwork and unopened pantry stock are worth offering to staff or a charity before the clearance, because once they are on the vehicle they are treated as part of the load.",
+    },
+    {
+      q: "Can you clear an office after the power and cooling have been disconnected?",
+      a: "Yes, though it changes how the work is planned. Crews bring their own lighting and the job is scheduled for cooler hours, so tell us in advance if utilities are already cut, as it affects crew size and timing.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The offices that hand back cleanly are rarely the smallest ones. They are the ones where somebody read the lease early, found out what the landlord wanted back, and booked the lift before the last week.",
+    ],
+    [
+      "Settle the condition question first, then the access window, then the contents. Our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " crews work to whatever schedule the building allows.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Office Handback",
+    paragraphs: [
+      [
+        "Send us the floor area, your handback date and the access window building management allows. We will confirm crew size, a phasing plan if the office is still in use, and one flat price covering removal, sorting and disposal.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Production City", slug: "dubai-production-city" },
+  ],
+  relatedArticles: [
+    "commercial-junk-removal-dubai",
+    "office-junk-removal-dubai",
+    "office-furniture-removal-dubai",
+  ],
+};
+
+const officeRelocationJunkRemovalDubai: BlogPost = {
+  slug: "office-relocation-junk-removal-dubai",
+  title: "Office Relocation Junk Removal in Dubai: What Does Not Move With You",
+  excerpt:
+    "A relocation creates two clearances, not one: the surplus that never travels to the new office, and the packing debris left behind after it does. How to sequence both around moving day in Dubai.",
+  seoTitle: "Office Relocation Junk Removal Dubai | What Stays",
+  seoDescription:
+    "Moving office in Dubai? What removals crews will not take, how to purge surplus before the move, and who clears the cartons and old furniture afterwards.",
+  featuredImage: "/blog/office-relocation-junk-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Deserted office with monitors, desktop towers, a large printer and partition screens left behind after a move",
+  category: "Guides",
+  tags: [
+    "office relocation junk removal Dubai",
+    "office move waste Dubai",
+    "office surplus furniture Dubai",
+    "packing debris removal Dubai",
+    "business relocation clearance",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-22",
+  intro:
+    "Every office move produces things that never arrive at the new address. Some of it is furniture the new floor plan has no room for, and some of it is the mountain of cartons and wrap created by the move itself. This guide explains how relocation junk removal works in Dubai, what a removals company will not take, and how to time both clearances around moving day.",
+  quickAnswer:
+    "Office relocation junk removal in Dubai clears what a business is not taking to its new premises: surplus desks, chairs, storage and equipment at the old site, plus the cartons, pallets and wrapping left after unpacking at the new one. It runs as two separate bookings either side of moving day rather than one.",
+  body: [
+    { kind: "h2", text: "Why a Relocation Creates Two Clearances" },
+    {
+      kind: "p",
+      spans: [
+        "A move splits naturally into what travels and what does not. The part that travels is a removals job. The part that does not is a junk removal job, and it lands twice.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The first wave is at the old office, before or immediately after the movers: furniture the new floor plan cannot absorb, equipment past its life, and years of stored material nobody wants to pay to transport. The second wave is at the new office, roughly a week later, when the packing materials have all been emptied.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Businesses that book only one of the two usually end up storing cartons in a meeting room for a month.",
+      ],
+    },
+
+    { kind: "h2", text: "What a Removals Company Will Not Take" },
+    {
+      kind: "p",
+      spans: [
+        "Movers are paid to transport, not to dispose. The line sits in a predictable place, and knowing it in advance avoids a stand-off on moving day.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Broken or unsafe furniture, which most crews decline to load rather than carry a liability.",
+        "Anything the business has decided not to keep, since a mover's price is built around the inventory going to the new address.",
+        "Bulk paper archives being disposed of rather than relocated.",
+        "Old IT hardware being retired instead of redeployed.",
+        "The empty cartons and wrapping the move itself produces, which are usually left on site.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Some removals firms will quote to take surplus away as an extra. It is worth comparing that against a straight collection, because a mover prices disposal as an add-on to a transport job rather than as its main work.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-relocation-junk-removal-dubai-packing-archive-box.webp",
+      alt: "Man in a grey waistcoat packing an archive box on a desk stacked with coloured folders and a desk phone",
+      caption:
+        "Deciding what travels is a person-by-person job. Anything unclaimed by the packing deadline is surplus by default.",
+    },
+
+    { kind: "h2", text: "Running a Pre-Move Purge" },
+    {
+      kind: "p",
+      spans: [
+        "Moving surplus costs twice: once to transport it, and again to dispose of it when the new office runs out of room. A purge before the movers arrive is the cheapest hour of the whole project.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Get the new floor plan and count what it holds: desks, storage units, meeting tables, seating.",
+        "Subtract that from what the current office has, and the difference is your surplus.",
+        "Walk the store rooms and server room, which are where the real volume hides.",
+        "Set a claim deadline for staff on personal items, plants and unofficial furniture.",
+        "Decide what is worth reusing at the new site and what has reached the end of its life.",
+        "Book the collection for the days before the movers, so the crew is not working around packed cartons.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Age is a poor test on its own. A ten-year-old steel filing cabinet may outlast a three-year-old laminate desk, so judge condition rather than purchase date.",
+      ],
+    },
+
+    { kind: "h2", text: "The Old Office After the Movers Leave" },
+    {
+      kind: "p",
+      spans: [
+        "An emptied office is rarely an empty one. What is left behind after a move follows a pattern.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Furniture that did not fit",
+          text: "Spare desks, mismatched chairs, oversized meeting tables and storage the new layout has no wall for.",
+        },
+        {
+          label: "Retired equipment",
+          text: "Old monitors, desktop towers, printers and network hardware replaced rather than relocated.",
+        },
+        {
+          label: "Store room residue",
+          text: "Marketing material, sample stock, spare cabling and the boxes that have moved office twice already.",
+        },
+        {
+          label: "Fixtures and signage",
+          text: "Wall-mounted whiteboards, branded signage and reception lettering that has no use at the new address.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the old unit is also being handed back to a landlord, that job has its own sequence and its own inspection. Our guide to ",
+        { text: "office clearance in Dubai", href: "/blog/office-clearance-dubai" },
+        " covers the handback side.",
+      ],
+    },
+
+    { kind: "h2", text: "Packing Debris at the New Office" },
+    {
+      kind: "p",
+      spans: [
+        "The second clearance is the one businesses forget to book, and it is the one staff notice most, because it sits in the middle of the new workspace.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Flat-packed and part-collapsed cartons, which take up more floor area than the contents ever did.",
+        "Bubble wrap, stretch film and packing paper, which are bulky and light rather than heavy.",
+        "Pallets and crates used for IT hardware and heavier items.",
+        "Protective board and corner guards taken off lift walls and door frames.",
+        "Redundant furniture that arrived and then turned out not to fit after all.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cardboard and film separate cleanly, so a debris collection is one of the most recyclable loads a business will ever produce. Our guide to ",
+        { text: "junk recycling and donation in Dubai", href: "/blog/junk-recycling-donation-dubai" },
+        " explains where those streams go.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-relocation-junk-removal-dubai-empty-cartons.webp",
+      alt: "Pile of empty cardboard archive and moving cartons with open flaps stacked on a concrete floor",
+      caption:
+        "A week after moving day, empty cartons occupy more of a new office than most teams expect.",
+    },
+
+    { kind: "h2", text: "Sequencing Both Clearances Around Moving Day" },
+    {
+      kind: "p",
+      spans: [
+        "Timing matters more than volume here, because both buildings restrict when bulky items can move.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["When", "Where", "What is collected"],
+      rows: [
+        ["Two to three weeks before", "Old office", "Store room contents, archives, broken furniture"],
+        ["Two to three days before", "Old office", "Surplus desks, chairs and storage not travelling"],
+        ["Moving day", "Both", "Nothing; the movers need clear access at both ends"],
+        ["Two to five days after", "Old office", "Anything left after the move, ahead of the handback inspection"],
+        ["One to two weeks after", "New office", "Cartons, wrap, pallets and protective board"],
+      ],
+      caption:
+        "Keeping collections off moving day itself is the single most useful rule, since two crews competing for one service lift slows both.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Both buildings will want notice. The new landlord is often stricter than the old one, because a business that has just moved in has no track record with the building yet.",
+      ],
+    },
+
+    { kind: "h2", text: "What Falls Outside Relocation Junk Removal" },
+    {
+      kind: "p",
+      spans: [
+        "A few parts of a move belong to other trades, and mixing them into a collection booking delays the work.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Packing and transporting the items that are being kept, which is the removals company's job.",
+        "Fit-out and strip-out works at either address, including partitions, ceilings and flooring.",
+        "Disconnecting and reconnecting IT, telecoms and ducted cooling.",
+        "Certified data destruction for drives and storage media.",
+        "Storage of surplus furniture, which is a separate service from collection.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "An office move needs two collections: surplus at the old address and packing debris at the new one.",
+    "Removals crews transport what you keep; they do not dispose of what you are leaving behind.",
+    "Size the purge against the new floor plan rather than against what feels old.",
+    "Keep both collections off moving day so crews are not competing for the same service lift.",
+    "Fit-out works, IT disconnection and certified data destruction sit outside the service.",
+  ],
+  faqs: [
+    {
+      q: "Should surplus furniture be cleared before or after the movers come?",
+      a: "Before, in almost every case. Clearing surplus first gives the movers a clean inventory and open floor space to work in, and it stops the business paying to transport items it has already decided not to keep.",
+    },
+    {
+      q: "Will our removals company take away the items we are not keeping?",
+      a: "Usually not as standard. A removals price is built around the inventory going to the new address, so disposal is either declined or quoted as an extra. A separate collection is normally the simpler arrangement.",
+    },
+    {
+      q: "What happens to the cartons and wrapping once we have unpacked?",
+      a: "They are collected as a separate load, typically one to two weeks after moving day. Cardboard, stretch film and packing paper separate cleanly, so a debris load is largely recyclable rather than general waste.",
+    },
+    {
+      q: "Is it worth moving old desks and chairs to the new office?",
+      a: "Judge condition rather than age. A steel cabinet or a solid meeting table can be worth transporting, while laminate desks with damaged edges and chairs with failing gas lifts usually cost more to move than to replace.",
+    },
+    {
+      q: "What do we do with furniture that turns out not to fit the new floor plan?",
+      a: "Book it into the post-move collection at the new address rather than storing it in a meeting room. Items that arrived and were never installed are still in good condition, so they are strong candidates for reuse or donation.",
+    },
+    {
+      q: "Can the old office be cleared while the new one is still being set up?",
+      a: "Yes, and the two run independently. They are separate sites with separate building rules, so the old office clearance can proceed on the landlord's deadline while fit-out and setup continue at the new address.",
+    },
+    {
+      q: "Do we need approval from both buildings for a relocation collection?",
+      a: "Yes. Each building manages its own access, so a collection at the old address and one at the new address each need their own notice, lift or bay booking and vehicle details.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Moves go wrong at the edges rather than in the middle. The transport is planned in detail and the disposal is assumed, which is how a business ends up paying to relocate a broken cupboard and then storing cartons behind reception for a month.",
+    ],
+    [
+      "Decide what is not travelling before the packing starts, and book the second collection while the first one is still fresh. Our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " crews handle both ends of a move.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup for Your Office Move",
+    paragraphs: [
+      [
+        "Tell us your moving date and both addresses. We will schedule the surplus collection at the old office and the packing debris collection at the new one, each around the access window its building allows.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai South", slug: "dubai-south" },
+  ],
+  relatedArticles: [
+    "office-clearance-dubai",
+    "office-furniture-removal-dubai",
+    "commercial-junk-removal-dubai",
+  ],
+};
+
+const officeClearanceCostDubai: BlogPost = {
+  slug: "office-clearance-cost-dubai",
+  title: "Office Clearance Cost in Dubai: What Sets the Price",
+  excerpt:
+    "Why an office clearance is priced as one job, the six factors that move the figure, and why the access window a building allows often matters more than the number of desks.",
+  seoTitle: "Office Clearance Cost Dubai | What Sets the Price",
+  seoDescription:
+    "What drives office clearance cost in Dubai: workstation count, access window, floor level, dismantling time and disposal mix. How commercial pricing works.",
+  featuredImage: "/blog/office-clearance-cost-dubai-featured.webp",
+  featuredImageAlt:
+    "Office with light wood desks, black leather chairs, a monitor and a glass-partitioned meeting room behind",
+  category: "Guides",
+  tags: [
+    "office clearance cost Dubai",
+    "office clearance price Dubai",
+    "commercial clearance pricing",
+    "office furniture disposal cost",
+    "business clearance budget Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-22",
+  intro:
+    "Office clearance pricing surprises businesses because it does not track the thing they instinctively count. Two offices with the same desk count can differ by half again, and the reason is usually the building rather than the furniture. This guide sets out how a commercial clearance is priced in Dubai and which six factors move the number.",
+  quickAnswer:
+    "An office clearance in Dubai is priced as one job covering the whole space rather than per desk. The figure is built from the volume of contents, the access window the building allows, the floor level and lift situation, dismantling time, the disposal mix, and how much notice the booking gets. Out-of-hours access is the biggest commercial-only factor.",
+  body: [
+    { kind: "h2", text: "How an Office Clearance Is Priced" },
+    {
+      kind: "p",
+      spans: [
+        "A clearance is quoted as one figure for the whole space. That figure is a forecast of resources: how many crew, for how many hours, across how many vehicle runs, under whatever access conditions the building imposes.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Per-item pricing works for a single desk or a handful of chairs. It falls apart across a floor, because nobody can count an office accurately in advance and a price that moves with the count is not a price a finance team can approve.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The practical result is that one clearance costs less than the same contents removed across several bookings. A single mobilisation of crew, vehicles and building approvals covers everything.",
+      ],
+    },
+
+    { kind: "h2", text: "The Six Things That Move the Figure" },
+    { kind: "h3", text: "Volume, Counted in Workstations" },
+    {
+      kind: "p",
+      spans: [
+        "Workstation count is the starting scale, because a desk, chair, pedestal and monitor travel together as a predictable unit of volume. Storage walls, meeting rooms and server rooms are then added on top.",
+      ],
+    },
+    { kind: "h3", text: "The Access Window" },
+    {
+      kind: "p",
+      spans: [
+        "This is the factor with no household equivalent. A clearance that can run in daylight during the working week is the cheapest version of the job. One restricted to nights or weekends by the building costs more, because the crew is held for a fixed window rather than scheduled efficiently across a day.",
+      ],
+    },
+    { kind: "h3", text: "Floor Level and the Lift" },
+    {
+      kind: "p",
+      spans: [
+        "What costs labour is the distance between the desk and the vehicle. A ground-floor unit with a bay at the door prices well. A high floor sharing one goods lift with other tenants prices worse, and the loading rate is set by the lift rather than by the crew.",
+      ],
+    },
+    { kind: "h3", text: "Dismantling Time" },
+    {
+      kind: "p",
+      spans: [
+        "Bolted bench runs, boardroom tables and system storage have to come apart before they leave. An office of individual desks clears far faster than the same floor area laid out as continuous bench runs.",
+      ],
+    },
+    { kind: "h3", text: "The Disposal Mix" },
+    {
+      kind: "p",
+      spans: [
+        "Office loads separate more cleanly than household ones. Steel frames, cabinets and racking carry recovery value, and serviceable furniture is routed for reuse, while damaged laminate furniture and worn task seating carry disposal cost instead.",
+      ],
+    },
+    { kind: "h3", text: "Notice and Approvals" },
+    {
+      kind: "p",
+      spans: [
+        "A clearance booked with a week of notice can be scheduled around the building's rules. One booked for tomorrow needs crew and vehicles held for that slot, and the approval chasing gets compressed into the same day.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-clearance-cost-dubai-invoices-calculator.webp",
+      alt: "Two white envelopes marked PAID and DUE in red beside a black calculator and tortoiseshell reading glasses",
+      caption:
+        "A clearance is quoted as a single figure agreed before dispatch rather than as a running tally on the day.",
+    },
+
+    { kind: "h2", text: "Why Two Offices of the Same Size Price Differently" },
+    {
+      kind: "p",
+      spans: [
+        "Floor area sets the rough scale and explains almost none of the variation between two real jobs.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Two 40-desk offices", "The cheaper one", "The more expensive one"],
+      rows: [
+        ["Access", "Daytime access, no restriction on lift use", "Nights only, one booked goods lift slot"],
+        ["Level", "Second floor, loading bay at the rear", "Twenty-second floor, shared service lift"],
+        ["Layout", "Individual desks and loose storage", "Bolted bench runs and system storage walls"],
+        ["Load", "Mostly steel-framed furniture in good order", "Damaged laminate desks and worn seating"],
+        ["Notice", "Booked ten days ahead", "Booked for the following night"],
+      ],
+      caption:
+        "Same desk count, materially different jobs. This is why a firm price needs the building details, not just the floor area.",
+    },
+
+    { kind: "h2", text: "Where Office Pricing Differs from Household Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "The logic is similar, but three variables behave differently in a commercial building.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Access is granted rather than assumed, so the window a landlord allows can move the price more than the contents do.",
+        "Office contents repeat in matched sets, which makes volume easier to estimate and dismantling time easier to predict.",
+        "Reuse value is higher, since commercial furniture is built to a heavier specification than most household furniture.",
+        "IT hardware travels as its own stream rather than being absorbed into a mixed load.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For a residential comparison, the whole-property model is set out in our guide to ",
+        { text: "house clearance cost in Dubai", href: "/blog/house-clearance-cost-dubai" },
+        ". For general loads priced by truck fraction, see ",
+        { text: "junk removal cost in Dubai", href: "/blog/junk-removal-cost-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-clearance-cost-dubai-small-private-office.webp",
+      alt: "Small private office with a fitted wooden desk, two black mesh chairs, a printer, noticeboard and wall-mounted air conditioner",
+      caption:
+        "In small offices the fitted desk often belongs to the unit rather than the tenant, which takes it out of the clearance scope and off the price.",
+    },
+
+    { kind: "h2", text: "Costs Businesses Forget to Budget For" },
+    {
+      kind: "p",
+      spans: [
+        "None of these are hidden charges. They are the parts of the job left out of an internal estimate and then queried later.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "The server room and store cupboard, which are rarely included when someone describes the floor.",
+        "Protection for lift walls, corridors and lobby flooring, which many Dubai towers require before work starts.",
+        "Waiting time when a booked lift slot is released late by building management.",
+        "A second vehicle run when the volume was described from memory rather than from a walkthrough.",
+        "Making good and deep cleaning, both of which are separate trades and not part of a clearance price.",
+      ],
+    },
+
+    { kind: "h2", text: "What to Send Us for an Accurate Price" },
+    {
+      kind: "p",
+      spans: [
+        "A firm figure needs the building as well as the contents. Five minutes of detail turns a range into a number.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "A walkthrough video of the floor, including the server room, store cupboard and pantry.",
+        "The workstation count and whether desks are individual or bolted bench runs.",
+        "Your floor level, and whether there is a goods lift or a shared passenger lift only.",
+        "The access window building management allows, and whether nights or weekends are required.",
+        "Where a vehicle can park and how far that is from the lift lobby.",
+        "Your handback or move date, so the schedule is priced against real notice.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "With that, the clearance can be quoted as one flat figure agreed before the crew is dispatched. The full process side of the job is covered in our guide to ",
+        { text: "office clearance in Dubai", href: "/blog/office-clearance-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "An office clearance is quoted as one figure for the whole space rather than per desk or per hour.",
+    "The access window a building allows is the commercial-only factor with no household equivalent.",
+    "Floor level, lift sharing and dismantling time move the price more than floor area does.",
+    "Steel-framed and serviceable office furniture carries recovery value that damaged laminate does not.",
+    "A walkthrough video plus the building's access rules is what turns a range into a firm number.",
+  ],
+  faqs: [
+    {
+      q: "Is an office clearance priced per desk or as one job?",
+      a: "As one job. Workstation count sets the starting scale, but the quoted figure covers the whole space including meeting rooms, storage, server room and pantry, so the price does not move as the count is refined.",
+    },
+    {
+      q: "Does clearing outside working hours cost more?",
+      a: "Usually yes. A night or weekend clearance holds a crew and vehicles for a fixed window rather than fitting into a normal working schedule. Where the building restricts bulky movements to those hours, the premium is unavoidable rather than optional.",
+    },
+    {
+      q: "Does our floor level change the price?",
+      a: "Yes, because the carry distance and the lift determine how fast the load leaves. A high floor sharing one goods lift with other tenants prices higher than a low floor with direct loading bay access, even for identical contents.",
+    },
+    {
+      q: "Do we pay more if the work runs past the booked access window?",
+      a: "Tell us the window in advance and the job is resourced to finish inside it. Overruns generally come from scope found on the day, such as a locked store room nobody mentioned, which is why the walkthrough matters more in commercial work than anywhere else.",
+    },
+    {
+      q: "Does a multi-floor clearance cost proportionally more than a single floor?",
+      a: "Less than proportionally. The fixed parts of the job, meaning mobilisation, building approvals and lift protection, are shared across all the floors, so the second and third floors cost less per desk than the first.",
+    },
+    {
+      q: "Are IT equipment and e-waste priced separately from furniture?",
+      a: "They are built into the single figure rather than billed apart, but they need to be listed in advance. Electronics travel as their own stream to a different disposal route, which changes how the load is separated and loaded.",
+    },
+    {
+      q: "Who covers lift protection and building access paperwork?",
+      a: "The crew supplies and fits the protection, and that is included in the quoted price. Permits, tenant approvals and any deposit the building holds against damage sit with the tenant, since the building's agreement is with you rather than with us.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Office clearance pricing reads as opaque until you see what is being forecast. It is not an inventory of your furniture, it is an estimate of a shift: how many people, in what window, through which lift, and how much of the load needs taking apart first.",
+    ],
+    [
+      "Give the building details alongside the contents and the number you are quoted is the number that holds. Our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " team prices commercial work on that basis.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About Your Office Clearance",
+    paragraphs: [
+      [
+        "Send a walkthrough video on WhatsApp with your workstation count, floor level and the access window your building allows. We will come back with one flat figure covering crew, vehicles, dismantling, sorting and disposal.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+  ],
+  relatedArticles: [
+    "office-clearance-dubai",
+    "house-clearance-cost-dubai",
+    "office-relocation-junk-removal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  officeClearanceDubai,
+  officeRelocationJunkRemovalDubai,
+  officeClearanceCostDubai,
   fullHouseClearanceDubai,
   houseClearanceCostDubai,
   commercialJunkRemovalDubai,
