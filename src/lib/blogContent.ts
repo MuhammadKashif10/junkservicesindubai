@@ -18524,7 +18524,878 @@ const officeClearanceCostDubai: BlogPost = {
   ],
 };
 
+// ─── Decluttering Services in Dubai: Sorting, Removal and Who Does What ──────
+const declutteringServicesDubai: BlogPost = {
+  slug: "decluttering-services-dubai",
+  title: "Decluttering Services in Dubai: Sorting, Removal and Who Does What",
+  excerpt:
+    "Decluttering help in Dubai splits into two separate services: deciding what stays, and removing what does not. Here is what each one covers and which you need.",
+  seoTitle: "Decluttering Services Dubai | Sorting vs Removal",
+  seoDescription:
+    "What decluttering services in Dubai cover, how organisers differ from clearance crews, the room order that works here, and how to get the discards out.",
+  featuredImage: "/blog/decluttering-services-dubai-featured.webp",
+  featuredImageAlt:
+    "Woman sitting on a rug sorting clothes into open cardboard boxes hand-labelled keep, donate and trash",
+  category: "Guides",
+  tags: [
+    "decluttering services Dubai",
+    "home decluttering Dubai",
+    "declutter and removal Dubai",
+    "clutter clearance Dubai",
+    "professional organiser Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-23",
+  intro:
+    "Most people searching for decluttering help in Dubai are after two different services without realising it: someone to help decide what goes, and someone to take it away. This guide separates the two and explains what each one covers. It also deals with the part that stalls most home clear-outs here, which is getting the discards out of a tower or a gated community once the decisions are made.",
+  quickAnswer:
+    "Decluttering services in Dubai cover two separate jobs. Professional organisers help you decide what stays and build storage systems around it. Clearance crews remove everything you have decided against, handling the lifting, building access and disposal. Junk Services Dubai provides the removal half, collecting furniture, appliances and general clutter from apartments and villas across Dubai.",
+  body: [
+    { kind: "h2", text: "What Decluttering Services Cover in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "Decluttering in Dubai is sold as one service and performed as two. The first half is decision work: going through what you own and choosing what stays. The second half is removal work: getting everything you decided against out of the building and to the right disposal route.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Working out which half you need saves money before you book anything. Plenty of households pay for help with the decisions when the decisions were never the hard part, and the volume stacked in the spare room was.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Junk Services Dubai handles the removal half. We do not sort your wardrobe or design your storage, and we say so plainly, because the two jobs need different people and price differently.",
+      ],
+    },
+
+    { kind: "h2", text: "Sorting and Removal Are Two Different Jobs" },
+    {
+      kind: "p",
+      spans: [
+        "Laid out as stages, the split becomes obvious, and so does the point where one service ends and the other begins.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Stage", "Who does it", "What it looks like"],
+      rows: [
+        [
+          "Deciding",
+          "You, or a professional organiser",
+          "Working through cupboards item by item and choosing keep, pass on or discard",
+        ],
+        [
+          "Sorting",
+          "You, or a professional organiser",
+          "Grouping the discards by destination: donation, resale, recycling or disposal",
+        ],
+        [
+          "Storing what stays",
+          "You, or a professional organiser",
+          "Shelving, labelled boxes and a layout that holds up months later",
+        ],
+        [
+          "Removing the rest",
+          "A clearance crew",
+          "Dismantling, lifting, carrying, loading and disposing of everything you let go",
+        ],
+        [
+          "Building access",
+          "A clearance crew",
+          "Management approval, service lift slot and loading bay window where a tower requires them",
+        ],
+      ],
+      caption:
+        "An organiser leaves you with a system. A clearance crew leaves you with space. Whole-home projects usually need both, though rarely on the same day.",
+    },
+
+    { kind: "h2", text: "Where a Declutter Stalls in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "Nearly every abandoned declutter fails at the same point. The decisions get made, and then the discard pile sits in a corner for weeks because there is nowhere for it to go.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai housing makes that worse rather than better. Bin rooms in residential towers are sized for household bags, not for a wardrobe carcass or a mattress. Building management will move on anything left in a corridor, a lift lobby or beside the service lift, and most gated communities apply the same rule to items left at a villa gate. There is no informal kerbside route for bulk here.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That is why the removal half is worth booking as a single job at the end rather than improvising it. Our guides to ",
+        { text: "apartment junk removal", href: "/blog/apartment-junk-removal-dubai" },
+        " and ",
+        { text: "villa junk removal", href: "/blog/villa-junk-removal-dubai" },
+        " cover how access differs between the two.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-services-dubai-overflowing-wardrobe.webp",
+      alt: "Open white wardrobe with neutral-toned clothes and bedding spilling out onto a yellow rug",
+      caption:
+        "Built-in storage that has been absorbing overflow for a few years is where most Dubai declutters start.",
+    },
+
+    { kind: "h2", text: "A Room Order That Works in Dubai Homes" },
+    {
+      kind: "p",
+      spans: [
+        "Order matters more than pace. Starting in the wrong room is why a weekend project turns into a month of half-full boxes.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Start with the storeroom or maid's room. It holds the most volume and the least sentiment, and clearing it first gives you staging space for everything after.",
+        "Move to wardrobes and built-in storage, one unit at a time, so the bedroom stays usable if you run out of energy mid-way.",
+        "Do the kitchen next, shelf by shelf, since duplicates hide behind each other rather than in plain sight.",
+        "Clear the balcony and any outdoor store, where Dubai summers tend to have already made the decision for you.",
+        "Leave living areas and bedroom furniture until last, because those are the choices you most want to sleep on.",
+        "Book one collection at the end rather than a pickup after every room.",
+      ],
+    },
+
+    { kind: "h2", text: "What Happens to What You Let Go" },
+    {
+      kind: "p",
+      spans: [
+        "A declutter produces four distinct streams, and separating them as you sort is what keeps usable things out of a landfill load.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Donation",
+          text: "Clothing, books, toys, kitchenware and furniture in serviceable condition. Dubai has an active charity and labour-camp donation network, and this stream is the largest one in most homes.",
+        },
+        {
+          label: "Resale",
+          text: "Branded furniture, appliances under a few years old and electronics still holding value. Worth listing before the clear-out rather than after, since resale needs lead time you will not have on collection day.",
+        },
+        {
+          label: "Recycling",
+          text: "Metal, cardboard, glass, plastics and e-waste. Appliances and electronics travel as their own stream because they need a different processing route.",
+        },
+        {
+          label: "Disposal",
+          text: "Broken, water-damaged, sun-damaged or heavily worn items that no charity will accept. Being honest about this category early stops it clogging the donation pile.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "How those streams are separated once a load leaves the property is covered in our guide to ",
+        { text: "junk recycling and donation in Dubai", href: "/blog/junk-recycling-donation-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-services-dubai-keep-donate-trash-boxes.webp",
+      alt: "Three open cardboard boxes labelled keep, donate and trash with clothes spilling over their sides on a wooden floor",
+      caption:
+        "Sorting into destinations rather than into one undifferentiated pile is what makes the collection quick and the donation stream usable.",
+    },
+
+    { kind: "h2", text: "When It Is Worth Bringing In a Crew" },
+    {
+      kind: "p",
+      spans: [
+        "Some declutters genuinely do not need help. These ones do.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "The discards include furniture you cannot carry down alone, or anything that has to be dismantled to clear a doorway.",
+        "You live above the ground floor and your building requires a booked service lift slot for bulky movements.",
+        "The project has been sitting half-finished for more than a few weeks, which usually means the removal step is the blocker.",
+        "You are working to a deadline, such as a handover, a sale viewing or a relocation date.",
+        "The volume runs past what a car boot can handle over a couple of trips.",
+        "Appliances or electronics are involved and need a proper recycling route rather than a bin room.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking the Removal Half" },
+    {
+      kind: "p",
+      spans: [
+        "Once the sorting is done, the collection itself is short. What makes it firm rather than approximate is the detail sent ahead of it.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Photos or a short video of the discard pile, taken once it is gathered rather than while it is still spread across rooms.",
+        "Your building and floor, and whether there is a goods lift or a passenger lift only.",
+        "Whether building management requires a permit, an approval or a booked lift slot.",
+        "Anything that needs dismantling, such as a bed frame, a wardrobe or a wall-mounted unit.",
+        "Whether items are going for donation, since those are set aside rather than mixed into the load.",
+        "Your preferred window, and whether the work has a fixed deadline behind it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For a single room the collection is usually an hour of crew time. For a whole property being emptied, our ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " team handles it as one job rather than as a series of pickups.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Decluttering help in Dubai is two services: deciding what stays, and removing what does not.",
+    "Professional organisers handle the decisions and the storage; a clearance crew handles the lifting and disposal.",
+    "Most stalled declutters fail at the discard pile, because Dubai bin rooms and building rules leave no route for bulk.",
+    "Working storeroom first and living areas last keeps the home usable while the project runs.",
+    "Sorting into donation, resale, recycling and disposal as you go is what keeps usable items out of a landfill load.",
+    "Book one collection at the end rather than a pickup after each room.",
+  ],
+  faqs: [
+    {
+      q: "Do you sort and organise the room, or only remove what I have set aside?",
+      a: "We handle the removal only. Deciding what stays and building storage systems is the work of a professional organiser, which is a separate service. Once you have made the decisions, we collect, load and dispose of everything you are letting go.",
+    },
+    {
+      q: "Can the crew take items straight out of a storeroom or wardrobe?",
+      a: "Yes. There is no need to carry anything to the door first. Tell us where the items are when you book, and the crew clears them from the room they are in, dismantling anything that will not fit through a doorway.",
+    },
+    {
+      q: "How far ahead should I book collection when decluttering a whole flat?",
+      a: "Two to three days is comfortable for most apartments. Give more notice if your building requires a permit or a booked service lift slot, since those approvals sit with building management rather than with us and set their own pace.",
+    },
+    {
+      q: "What happens to clothes, books and kitchenware that are still usable?",
+      a: "Serviceable items are set aside for donation rather than loaded with general waste. Point them out to the crew on the day, or bag them separately in advance, and they are kept out of the disposal stream.",
+    },
+    {
+      q: "Can I declutter in stages and have several collections?",
+      a: "Yes, though one collection at the end costs less than several small ones. Each visit carries its own crew and vehicle time, so a phased project is cheaper when the discards are stored in one room and cleared together.",
+    },
+    {
+      q: "Do you take small mixed loads, or only large clear-outs?",
+      a: "Both. A few bags and a broken chair is a valid booking, and so is an entire villa. Small loads are often combined with other collections in the same area, which is why sending photos when you book helps us schedule it efficiently.",
+    },
+    {
+      q: "My building will not allow items to be left in the corridor. How does that work?",
+      a: "Everything is carried from inside your unit directly to the vehicle, so nothing is staged in shared areas. Where a tower requires a lift booking or a loading bay window, tell us when you book and the collection is scheduled around it.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Decluttering gets framed as a mindset problem when it is usually a logistics one. The decisions take an afternoon. The pile of furniture, appliances and bags left over is what sits there for a month, because a Dubai apartment gives you nowhere to put it.",
+    ],
+    [
+      "Sort at your own pace, then hand the rest to someone with a truck. Our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " crews clear the discard pile in a single visit so the project actually finishes.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for Your Declutter",
+    paragraphs: [
+      [
+        "Send us photos of the pile on WhatsApp along with your building and floor. We will confirm a flat price and a collection window, set the donation items aside on the day, and leave you with the space you were clearing for.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "The Greens", slug: "the-greens" },
+  ],
+  relatedArticles: [
+    "apartment-junk-removal-dubai",
+    "junk-recycling-donation-dubai",
+    "residential-junk-removal-dubai",
+  ],
+};
+
+// ─── End of Tenancy Clearance Cost in Dubai: What You Pay For ────────────────
+const endOfTenancyClearanceCostDubai: BlogPost = {
+  slug: "end-of-tenancy-clearance-cost-dubai",
+  title: "End of Tenancy Clearance Cost in Dubai: What You Pay For",
+  excerpt:
+    "Why a move-out clearance is priced against your handover date rather than by the item, the five factors that set the figure, and what to send for a firm price.",
+  seoTitle: "End of Tenancy Clearance Cost Dubai | What You Pay",
+  seoDescription:
+    "What an end of tenancy clearance costs in Dubai and why: volume left behind, furnished or unfurnished, notice before handover, floor level and load contents.",
+  featuredImage: "/blog/end-of-tenancy-clearance-cost-dubai-featured.webp",
+  featuredImageAlt:
+    "Sofa covered with a white dust sheet beside a floor lamp and two stacked cardboard moving cartons in a bare room",
+  category: "Guides",
+  tags: [
+    "end of tenancy clearance cost Dubai",
+    "move out clearance price Dubai",
+    "tenancy handover clearance Dubai",
+    "rental clearance pricing",
+    "vacate clearance cost Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-23",
+  intro:
+    "A move-out clearance is priced differently from an ordinary clear-out because you are buying against a date you do not control. The handover is fixed, the unit has to be empty before it, and that shifts what drives the figure. This guide sets out the five factors that decide an end of tenancy clearance price in Dubai and what to send us to get a firm one.",
+  quickAnswer:
+    "An end of tenancy clearance in Dubai is priced as one figure for the whole unit rather than per item. The number is set by the volume left behind, whether the rental is furnished or unfurnished, how much notice there is before handover, the floor level and lift access, and what the load contains.",
+  body: [
+    { kind: "h2", text: "How a Move-Out Clearance Is Priced" },
+    {
+      kind: "p",
+      spans: [
+        "The price is one figure covering the whole unit. It is a forecast of resources: how many crew, for how many hours, across how many vehicle runs, inside whatever window your building and your handover date allow.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Per-item pricing suits a single sofa. It falls apart across a flat, because nobody counts a home accurately from memory, and a price that moves as the count is refined is not a price you can plan a move around.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The deadline is what separates this from a routine collection. A clear-out with no date behind it can be scheduled when a crew is already in the area. A clear-out that has to happen before Thursday cannot.",
+      ],
+    },
+
+    { kind: "h2", text: "The Five Factors That Set the Figure" },
+    { kind: "h3", text: "Volume Left Behind" },
+    {
+      kind: "p",
+      spans: [
+        "The starting scale is what stays after the movers have gone, not the size of the flat. A three-bedroom villa where almost everything is being shipped can be a smaller job than a studio where the tenant is leaving the country and taking two suitcases.",
+      ],
+    },
+    { kind: "h3", text: "Furnished or Unfurnished" },
+    {
+      kind: "p",
+      spans: [
+        "This changes the scope more than any other single fact. In a furnished rental only your own additions come out, and the landlord's furniture stays exactly as the inventory list records it. In an unfurnished rental everything you brought in has to leave, which is usually several times the volume.",
+      ],
+    },
+    { kind: "h3", text: "Notice Before Handover" },
+    {
+      kind: "p",
+      spans: [
+        "A clearance booked a week ahead can be scheduled around your building's rules and around other work in the same area. One booked for tomorrow morning holds a crew and a vehicle for that slot alone, and any building approval has to be chased inside the same day.",
+      ],
+    },
+    { kind: "h3", text: "Floor Level and Lift Access" },
+    {
+      kind: "p",
+      spans: [
+        "What costs labour is the distance between the room and the vehicle. A townhouse with a driveway prices well. A high floor sharing one service lift with residents and other movers prices worse, because the loading rate is set by the lift rather than by the crew.",
+      ],
+    },
+    { kind: "h3", text: "What the Load Contains" },
+    {
+      kind: "p",
+      spans: [
+        "Mixed household loads separate into donation, recycling and disposal streams. Serviceable furniture and working appliances carry reuse value. Water-damaged mattresses, broken flat-pack and worn seating carry disposal cost instead, which is why two identical volumes can price differently.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/end-of-tenancy-clearance-cost-dubai-carrying-table-out.webp",
+      alt: "Man in a red top carrying a dark wooden table through a doorway past a sofa wrapped in protective plastic",
+      caption:
+        "Carry distance and anything that has to be turned or dismantled to clear a doorway are what convert volume into hours.",
+    },
+
+    { kind: "h2", text: "Why the Same Flat Costs Two Different Prices" },
+    {
+      kind: "p",
+      spans: [
+        "Floor area sets the rough scale and explains almost none of the gap between two real jobs.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Two 2-bed apartments", "The cheaper one", "The more expensive one"],
+      rows: [
+        ["Furnishing", "Furnished, tenant's own items only", "Unfurnished, everything leaves"],
+        ["Notice", "Booked eight days before handover", "Booked the night before"],
+        ["Level", "Third floor, goods lift free all morning", "Thirty-first floor, one shared service lift"],
+        ["Access", "Loading bay at the tower entrance", "Street parking a long carry from the lobby"],
+        ["Load", "Sofa and beds in reusable condition", "Water-damaged mattress and broken flat-pack"],
+      ],
+      caption:
+        "Same bedroom count, materially different jobs. This is why a firm price needs the building details alongside the contents.",
+    },
+
+    { kind: "h2", text: "Where Tenancy Pricing Differs From a Normal Clear-Out" },
+    {
+      kind: "p",
+      spans: [
+        "Three things behave differently once a handover date is attached to the job.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Timing outranks volume. A modest load that has to move on a fixed morning can cost more than a larger one with a flexible week around it.",
+        "The inventory list defines the scope rather than your own judgement, because what belongs to the landlord is not yours to remove.",
+        "Peak lease turnover months compress crew availability across the whole city, so the same booking made in June and in November does not get the same schedule.",
+        "There is no second chance. Once keys are back, a missed item is a conversation with your landlord rather than a follow-up collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For a whole-property clearance without a tenancy deadline attached, the pricing model is set out in our guide to ",
+        { text: "house clearance cost in Dubai", href: "/blog/house-clearance-cost-dubai" },
+        ". For general loads priced by truck fraction, see ",
+        { text: "junk removal cost in Dubai", href: "/blog/junk-removal-cost-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Weighing the Cost Against Your Deposit" },
+    {
+      kind: "p",
+      spans: [
+        "The comparison worth making is not clearance against zero. It is clearance against what a landlord charges to deal with the same items after you have gone.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Left-behind furniture is one of the most commonly cited deposit deductions in Dubai rentals, and a landlord arranging removal after handover has no reason to shop around on your behalf. A unit still full of contents also cannot be inspected properly, which delays the whole return.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Booking the clearance yourself keeps the figure known in advance and keeps the inspection on schedule. The wider deposit picture is covered in our guide on ",
+        { text: "getting your security deposit back in Dubai", href: "/blog/how-to-get-your-security-deposit-back-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/end-of-tenancy-clearance-cost-dubai-calculator-notebook.webp",
+      alt: "Hands holding a small black calculator over an open grid notebook beside a laptop and a yellow lever arch file",
+      caption:
+        "Budget the clearance as part of the move-out rather than as an afterthought once the movers have already been paid.",
+    },
+
+    { kind: "h2", text: "What to Send Us for a Firm Price" },
+    {
+      kind: "p",
+      spans: [
+        "A few minutes of detail turns a range into a number that holds on the day.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "A walkthrough video of every room, including the storeroom, balcony and any built-in cupboards.",
+        "Whether the rental is furnished or unfurnished, and which items belong to the landlord.",
+        "Your handover date and the time of the inspection, if one is already booked.",
+        "Your floor level, and whether the building has a goods lift or a passenger lift only.",
+        "Whether building management requires a move-out permit, an NOC or a booked lift slot.",
+        "Where a vehicle can park, and how far that is from the lift lobby or front door.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "With that, the clearance is confirmed as one flat figure before the crew is dispatched. The timing side of a move-out, including when to book against your keys-back date, is covered in our ",
+        { text: "end of tenancy junk removal guide", href: "/blog/end-of-tenancy-junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A move-out clearance is quoted as one figure for the whole unit, not per item or per hour.",
+    "Notice before handover is the factor with no equivalent in an ordinary clear-out.",
+    "Furnished rentals cost less to clear because only your own additions leave the unit.",
+    "Floor level and shared service lifts move the price more than the number of bedrooms does.",
+    "Peak lease-turnover months tighten crew availability across the city, which affects scheduling.",
+    "A walkthrough video plus your handover date is what turns a range into a firm number.",
+  ],
+  faqs: [
+    {
+      q: "Does a furnished apartment cost less to clear than an unfurnished one?",
+      a: "Usually yes, and often by a wide margin. In a furnished rental only your own belongings and anything you added leave the unit, while in an unfurnished one every piece of furniture you moved in with has to go, which is several times the volume.",
+    },
+    {
+      q: "How much does booking at short notice add?",
+      a: "Short notice raises the price because a crew and vehicle are held for one fixed slot rather than scheduled across a working day. Where a building also needs a permit or lift booking, the same-day chase adds time that a week of notice would have absorbed.",
+    },
+    {
+      q: "Does clearing a villa cost more than an apartment with the same contents?",
+      a: "Not automatically. A villa usually carries extra volume from the garden, garage and storerooms, but ground-level access with a driveway removes the lift constraint that drives apartment pricing. A high-floor flat and a two-storey villa can land closer together than people expect.",
+    },
+    {
+      q: "Does it cost less if the furniture is still in good condition?",
+      a: "It can. Serviceable furniture and working appliances are routed for donation or reuse, which carries value that damaged items do not. Water-damaged mattresses and broken flat-pack sit at the other end and add disposal cost to the same volume.",
+    },
+    {
+      q: "Do I pay more for a high floor?",
+      a: "Yes, because the lift sets the loading rate rather than the crew. A high floor sharing one service lift with residents and other movers takes materially longer to clear than a low floor with direct access to a loading bay, even for identical contents.",
+    },
+    {
+      q: "Can the price change on the day if there is more than I described?",
+      a: "The quoted figure holds for the scope described. Changes come from contents nobody mentioned, most often a full storeroom, a packed balcony or built-in cupboards, which is exactly why the walkthrough video matters more here than on a normal booking.",
+    },
+    {
+      q: "Is booking a clearance cheaper than letting the landlord deal with it?",
+      a: "Generally, yes. A landlord arranging removal after handover deducts the cost from your deposit without shopping around on your behalf, and a unit that cannot be inspected because it is still full delays the return as well.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "End of tenancy pricing looks arbitrary until you see what is being forecast. It is not an inventory of your furniture. It is an estimate of a shift: how many people, through which lift, inside how narrow a window, against a date that will not move.",
+    ],
+    [
+      "Give the building details and the handover date alongside the contents and the number you are given is the number you pay. Our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team prices move-out work on exactly that basis.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup Before Your Handover Date",
+    paragraphs: [
+      [
+        "Send a walkthrough video on WhatsApp with your handover date, floor level and whether the rental is furnished. We will confirm one flat figure covering crew, vehicle, dismantling, sorting and disposal, and schedule it to leave room for the final clean.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "The Greens", slug: "the-greens" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+  ],
+  relatedArticles: [
+    "end-of-tenancy-junk-removal-dubai",
+    "house-clearance-cost-dubai",
+    "how-to-get-your-security-deposit-back-dubai",
+  ],
+};
+
+// ─── How to Get Your Security Deposit Back in Dubai ──────────────────────────
+const howToGetYourSecurityDepositBackDubai: BlogPost = {
+  slug: "how-to-get-your-security-deposit-back-dubai",
+  title: "How to Get Your Security Deposit Back in Dubai",
+  excerpt:
+    "What Dubai landlords and agents actually deduct for at handover, how to evidence the condition you left, and the order to clear, repair and clean the unit in.",
+  seoTitle: "How to Get Your Security Deposit Back in Dubai Rentals",
+  seoDescription:
+    "What causes deposit deductions in Dubai rentals, how to evidence the condition you handed back, and the clear-repair-clean order that protects your refund.",
+  featuredImage: "/blog/how-to-get-your-security-deposit-back-dubai-featured.webp",
+  featuredImageAlt:
+    "Letting agent in a red blazer holding a clipboard beside a tenant in a kitchen with a fridge, washing machine and packed cartons",
+  category: "Guides",
+  tags: [
+    "security deposit Dubai",
+    "tenancy deposit refund Dubai",
+    "handover inspection Dubai",
+    "deposit deductions Dubai",
+    "move out condition Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-23",
+  intro:
+    "Deposit deductions in Dubai come down to two things: what was left in the unit, and what condition it was handed back in. Both sit inside your control, and both are settled before the inspection rather than during it. This guide covers what agents deduct for, how to evidence the condition you left, and the order to do the work in so nothing counts against you.",
+  quickAnswer:
+    "To get your security deposit back in Dubai, hand the unit back empty of your belongings and in the condition your inventory list describes. Clear everything first, repair minor damage, then clean, then photograph the empty unit on handover day. Left-behind furniture and a unit too full to inspect are the two most common deduction triggers.",
+  body: [
+    { kind: "h2", text: "Why Deposits Get Reduced" },
+    {
+      kind: "p",
+      spans: [
+        "A security deposit in a Dubai rental is held against the condition of the property, not against your conduct as a tenant. Almost every deduction traces back to a gap between what the inventory list records and what the landlord finds on inspection day.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That gap is usually made of physical things rather than judgement calls. Furniture nobody removed. A wall with mounting holes. A missing set of access cards. Those are countable, which is why they end up on the deduction list ahead of anything debatable.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The practical consequence is that the deposit is largely decided in the days before handover, not in the ten minutes the inspection takes.",
+      ],
+    },
+
+    { kind: "h2", text: "The Deductions Tenants Are Surprised By" },
+    {
+      kind: "p",
+      spans: [
+        "The obvious ones need no explanation. These are the ones that catch people who thought they had finished.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Contents left in the storeroom, on the balcony or inside built-in cupboards, all of which are easy to forget once the main rooms look empty.",
+        "Wall damage from mounted televisions, shelves, mirrors and curtain rails, including the anchor holes rather than only the visible marks.",
+        "Landlord property that went missing during the tenancy, such as a shower head, a wardrobe shelf, remote controls or a set of keys.",
+        "Access cards, parking fobs and gate remotes, which are usually charged at replacement cost rather than a nominal fee.",
+        "A unit that is still too full to inspect, which stalls the whole process before condition is even assessed.",
+        "Alterations that were never agreed in writing, including repainting in a different colour, however much better it looks.",
+      ],
+    },
+
+    { kind: "h2", text: "Your Inventory List Is the Contract for Condition" },
+    {
+      kind: "p",
+      spans: [
+        "The inventory or check-in report attached to your tenancy contract is the document the inspection is measured against. It is the single most useful thing in your file and the one most tenants have not read since they signed.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Find it before you start clearing. It tells you which appliances and furniture belong to the landlord, what condition they were recorded in, and what was already damaged when you moved in. Anything listed as pre-existing is not yours to fix or pay for.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If no check-in report exists, your own move-in photographs become the reference instead. Send them to your agent before handover rather than producing them after a deduction has been proposed.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/how-to-get-your-security-deposit-back-dubai-property-walkthrough.webp",
+      alt: "Woman in a dark suit holding a tablet while walking through a bare room with furniture covered in protective sheeting",
+      caption:
+        "The handover inspection compares the unit against the check-in report, so knowing what that report says is worth more than any last-minute tidying.",
+    },
+
+    { kind: "h2", text: "Build the Evidence Before You Hand Over" },
+    {
+      kind: "p",
+      spans: [
+        "Evidence gathered on the day is worth far more than an argument made a fortnight later.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Photograph every room empty, in daylight, including inside cupboards, the storeroom and the balcony.",
+        "Record a slow walkthrough video on the same day, which captures context that individual photos miss.",
+        "Photograph the utility meters and note the readings, so the final bills are attributable to your tenancy and not beyond it.",
+        "Keep the clearance and cleaning receipts, which show the work was done and when.",
+        "Ask for the inspection findings in writing, itemised, rather than accepting a single deducted figure.",
+        "Confirm in writing who is holding the keys and access cards from the moment you hand them over.",
+      ],
+    },
+
+    { kind: "h2", text: "The Order That Protects the Deposit" },
+    {
+      kind: "p",
+      spans: [
+        "Doing these in the wrong sequence is the most common self-inflicted loss, because each step undoes the one before it when they are out of order.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Step", "When", "Why the order matters"],
+      rows: [
+        [
+          "Clear the unit",
+          "Three to four days before handover",
+          "Damage hidden behind furniture only becomes visible once the room is empty",
+        ],
+        [
+          "Repair minor damage",
+          "After clearing, before cleaning",
+          "Filling and touching up creates dust and marks that a clean then removes",
+        ],
+        [
+          "Deep clean",
+          "One to two days before handover",
+          "Cleaning an empty, repaired unit is faster, cheaper and produces a better result",
+        ],
+        [
+          "Photograph everything",
+          "Handover day, before keys go back",
+          "This is the record of the condition you actually returned the property in",
+        ],
+        [
+          "Inspection and keys",
+          "Handover day",
+          "Attend if you can, so anything raised is discussed while you are standing in the room",
+        ],
+      ],
+      caption:
+        "Clear, repair, clean, record, hand over. Reversing any two of these steps means paying for the same work twice.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Clearing first is the step people compress, usually into handover morning. What that costs is the chance to fix anything the furniture was hiding. Our ",
+        { text: "end of tenancy junk removal guide", href: "/blog/end-of-tenancy-junk-removal-dubai" },
+        " covers the booking timing in detail, and the ",
+        { text: "clearance pricing", href: "/blog/end-of-tenancy-clearance-cost-dubai" },
+        " side is set out separately.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/how-to-get-your-security-deposit-back-dubai-emptied-hallway.webp",
+      alt: "Emptied apartment hallway with a low fitted sideboard, gold-framed mirror and laminate flooring beside an open doorway",
+      caption:
+        "Built-in units and fitted joinery stay with the property. Confirm what is landlord-owned before anything is dismantled.",
+    },
+
+    { kind: "h2", text: "What Sits Outside Your Control" },
+    {
+      kind: "p",
+      spans: [
+        "Fair wear and tear is the reasonable deterioration a property shows from ordinary use over the length of the tenancy. Faded paint, a worn seal, minor scuffs on high-traffic flooring: these are generally the landlord's cost rather than yours, and a deduction for them is worth questioning politely and in writing.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Utility accounts are handled separately from the deposit. Landlords commonly want to see them closed and settled before releasing funds, so start that process alongside the clearance rather than after handover.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where a deduction cannot be resolved with the agent, Dubai has a formal rental dispute route through the Dubai Land Department. It is rarely needed, and the tenants who avoid it are usually the ones holding dated photographs and an itemised written response.",
+      ],
+    },
+
+    { kind: "h2", text: "Where Clearance Fits Into the Timeline" },
+    {
+      kind: "p",
+      spans: [
+        "Everything above depends on the unit being empty early enough to act on what you find. Three to four days before handover is the window that works, and it is not the same thing as moving out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "What stays behind after the movers leave is generally the awkward part of the job: the mattress nobody wants shipped, the wardrobe that will not fit the new flat, the appliances bought for this kitchen. Movers transport, they do not dispose, and building bin rooms will not take any of it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " team clears rental units against handover dates across Dubai, setting usable furniture aside for donation rather than sending it straight to landfill. If you are leaving the country rather than moving within it, our guide on ",
+        { text: "house clearance for expats leaving the UAE", href: "/blog/house-clearance-expats-leaving-uae" },
+        " covers the wider timeline.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Deposit deductions are decided in the days before handover, not during the inspection itself.",
+    "The check-in report or inventory list is the document your unit is measured against, so read it first.",
+    "Storerooms, balconies and built-in cupboards are where left-behind items most often get missed.",
+    "Clear, then repair, then clean, then photograph. Reversing any two steps means paying twice.",
+    "Dated photographs of an empty unit are the strongest evidence a tenant can hold.",
+    "Fair wear and tear is generally the landlord's cost, and a deduction for it is worth questioning in writing.",
+  ],
+  faqs: [
+    {
+      q: "Can a landlord deduct for items I left in the storeroom or on the balcony?",
+      a: "Yes. A tenant is expected to hand back the whole unit empty of their belongings, and storerooms, balconies and built-in cupboards count as part of it. These are the areas most often missed, because the main rooms look finished by the time anyone checks them.",
+    },
+    {
+      q: "What counts as fair wear and tear in a Dubai rental?",
+      a: "Fair wear and tear is the deterioration a property shows from ordinary use over the tenancy, such as faded paint, minor flooring scuffs or a worn seal. It is generally the landlord's cost. Damage from an event or from alterations you made is treated differently.",
+    },
+    {
+      q: "Do I need to remove a wall-mounted television, shelves and curtain rails?",
+      a: "Yes, unless they were listed in the check-in report as belonging to the property. Remove the fittings, then fill and touch up the anchor holes before the unit is cleaned, since bare fixing holes are one of the easiest deductions for an inspector to itemise.",
+    },
+    {
+      q: "Should I repair small wall damage myself or let the landlord charge for it?",
+      a: "Repairing it yourself is almost always cheaper. A landlord arranging the work after handover has no reason to find a competitive price on your behalf, and the cost is deducted from funds you have already paid.",
+    },
+    {
+      q: "Is a professional clean required before handover?",
+      a: "Check your tenancy contract, since some require one explicitly and ask for the receipt. Where it is not required, a clean is still worth doing, because a unit that presents well tends to attract fewer marginal deductions than one that does not.",
+    },
+    {
+      q: "How soon before handover should the unit be completely empty?",
+      a: "Three to four days. That leaves time to spot damage that furniture was hiding, repair it, and have the unit cleaned afterwards. Clearing on handover morning removes every one of those options.",
+    },
+    {
+      q: "What can I do if my landlord will not return the deposit?",
+      a: "Ask for the deductions in writing, itemised, and respond with your dated handover photographs and receipts. Most disagreements settle at that stage. Where one does not, Dubai has a formal rental dispute route through the Dubai Land Department.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A deposit is returned on evidence rather than on goodwill. The tenants who get the full amount back are not the ones who negotiated best on the day, they are the ones who emptied the unit early, fixed what the furniture had been hiding, and photographed the result before handing over the keys.",
+    ],
+    [
+      "Give yourself the few days that makes possible. Our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " crews clear rental units against handover dates so the rest of the list still has room to happen.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About Your Move-Out",
+    paragraphs: [
+      [
+        "WhatsApp us your handover date, building and floor with a short video of what is being left behind. We will confirm a flat price and book the collection early enough for repairs, cleaning and your inspection to follow in order.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JBR", slug: "jbr" },
+  ],
+  relatedArticles: [
+    "end-of-tenancy-junk-removal-dubai",
+    "end-of-tenancy-clearance-cost-dubai",
+    "house-clearance-expats-leaving-uae",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  declutteringServicesDubai,
+  endOfTenancyClearanceCostDubai,
+  howToGetYourSecurityDepositBackDubai,
   officeClearanceDubai,
   officeRelocationJunkRemovalDubai,
   officeClearanceCostDubai,
