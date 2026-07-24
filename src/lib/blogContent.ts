@@ -19392,7 +19392,905 @@ const howToGetYourSecurityDepositBackDubai: BlogPost = {
   ],
 };
 
+// ─── End of Tenancy Cleaning and Clearance in Dubai ──────────────────────────
+const endOfTenancyCleaningAndClearanceDubai: BlogPost = {
+  slug: "end-of-tenancy-cleaning-and-clearance-dubai",
+  title: "End of Tenancy Cleaning and Clearance in Dubai",
+  excerpt:
+    "Clearance and cleaning are two separate trades at a Dubai move-out, and booking them in the wrong order means paying for the same rooms twice.",
+  seoTitle: "End of Tenancy Cleaning and Clearance Dubai Explained",
+  seoDescription:
+    "Clearance and cleaning are two different jobs at a Dubai move-out. What each one covers, which has to go first, and how to schedule both around handover.",
+  featuredImage: "/blog/end-of-tenancy-cleaning-and-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Woman in a beige jacket mopping a dark hexagonal tiled floor in a bare room with a tall window behind her",
+  category: "Guides",
+  tags: [
+    "end of tenancy clearance Dubai",
+    "move out cleaning Dubai",
+    "handover preparation Dubai",
+    "tenancy clear-out Dubai",
+    "move out sequence Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-24",
+  intro:
+    "Most Dubai tenants book one contractor for the move-out and find out too late that clearance and cleaning are two different jobs done by two different teams. The clearance crew empties the unit. The cleaning team works on an empty unit. This guide sets out what each one covers, which has to happen first, and how to schedule both against a handover date without paying for the same rooms twice.",
+  quickAnswer:
+    "End of tenancy clearance and cleaning are two separate services in Dubai. Clearance removes furniture, appliances and anything you are not taking with you. Cleaning restores the surfaces underneath. Clearance has to finish first, because a cleaner cannot reach a floor under a bed or a wall behind a wardrobe. Book clearance three to four days before handover.",
+  body: [
+    { kind: "h2", text: "Clearance and Cleaning Are Two Separate Jobs" },
+    {
+      kind: "p",
+      spans: [
+        "Clearance is the removal of everything you are not leaving behind: furniture, appliances, mattresses, boxes, the contents of the storeroom and the balcony. Cleaning is the restoration of what sits underneath all of it, meaning floors, walls, kitchen units, bathrooms, windows and the inside of every built-in cupboard.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "They are almost always two different companies, and neither one covers the other's work. A clearance crew will not degrease an oven. A cleaning team will not carry a wardrobe down to a truck.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Junk Services Dubai handles the clearance half and not the cleaning half. That is worth stating plainly, because the most expensive move-out mistake in Dubai is assuming one booking covers both and finding out on the morning the cleaners are standing in a full apartment.",
+      ],
+    },
+
+    { kind: "h2", text: "Why Clearance Has to Happen First" },
+    {
+      kind: "p",
+      spans: [
+        "A cleaner cannot clean what they cannot reach. The skirting behind a wardrobe, the floor under a bed, the wall behind a sofa and the tile grout beneath a rug are all invisible until the furniture is gone.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "There is a second reason, and it costs more money than the first. Damage hides behind furniture as well as dirt. Scuffed paint, a chipped tile, a mark on a wall that a headboard has covered for two years: none of it surfaces until the room is empty, and all of it is cheaper to fix yourself than to have deducted later. Our guide on ",
+        {
+          text: "getting your security deposit back",
+          href: "/blog/how-to-get-your-security-deposit-back-dubai",
+        },
+        " covers what those deductions typically look like.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cleaning companies in Dubai price a move-out clean on the assumption that the unit is empty. Where it is not, teams commonly re-price on the spot, clean around whatever is left, or reschedule and charge for the wasted visit.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/end-of-tenancy-cleaning-and-clearance-dubai-cleaning-supplies.webp",
+      alt: "Close-up of cleaning sprays, a bleach bottle and a scrubbing brush standing in a white plastic bucket",
+      caption:
+        "A move-out clean is quoted on an empty unit. Furniture still in the rooms is the most common reason a cleaning team re-prices on arrival.",
+    },
+
+    { kind: "h2", text: "What Each Service Covers" },
+    {
+      kind: "p",
+      spans: [
+        "The boundary between the two trades is sharper than most tenants expect, and the gaps in the middle are where the arguments happen.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Task", "Clearance crew", "Cleaning team"],
+      rows: [
+        ["Furniture, appliances and mattresses taken out of the unit", "Yes", "No"],
+        ["Dismantling a bed frame or wardrobe to get it through the door", "Yes", "No"],
+        ["Bagged rubbish and leftover packing boxes removed", "Yes", "Small volumes only"],
+        ["Floors, walls, kitchen units and bathrooms cleaned", "No", "Yes"],
+        ["Inside of the oven, fridge and built-in cupboards", "No", "Yes"],
+        ["Curtains and blinds taken down", "Yes, where they are yours", "No"],
+        ["Wall brackets and hooks removed", "On request", "No"],
+        ["Filling and touching up anchor holes", "No", "No, this is a handyman job"],
+      ],
+      caption:
+        "The last three rows are where move-outs go wrong. Nobody books them, and both teams assume the other one did.",
+    },
+
+    { kind: "h2", text: "Sequencing Both Against Your Handover Date" },
+    {
+      kind: "p",
+      spans: [
+        "Everything below counts backwards from the handover slot, so confirm that in writing with your agent before booking anything else.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Fix the handover date and time with your agent in writing.",
+        "Book the clearance for three to four days before handover, which leaves room to act on whatever the furniture was hiding.",
+        "Book the service lift with building management as soon as the clearance date is set, because towers release a limited number of slots and they go early in peak months.",
+        "Deal with wall repairs the day after the clearance, while the unit is empty and before anyone cleans it.",
+        "Book the cleaning for one to two days before handover, once any filler and touch-up paint has dried.",
+        "Photograph the empty, cleaned unit on handover morning before the keys go back.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Compressing all of this into a single day is possible, and plenty of tenants do it. What it removes is the chance to fix anything you find. If the dates are already tight, our ",
+        { text: "end of tenancy junk removal guide", href: "/blog/end-of-tenancy-junk-removal-dubai" },
+        " covers how late a clearance can realistically be booked.",
+      ],
+    },
+
+    { kind: "h2", text: "The Jobs That Fall Between the Two Trades" },
+    {
+      kind: "p",
+      spans: [
+        "These are the items neither contractor quotes for, which is exactly why they end up on a deduction list.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Curtains and blinds",
+          text: "Check the inventory list first. Where they belong to you, the clearance crew takes them. Where they belong to the landlord, they stay up and the cleaners work around them.",
+        },
+        {
+          label: "Wall fixings",
+          text: "Television brackets, floating shelves and curtain rails come off during clearance. Filling and painting the holes afterwards is a separate handyman job that neither trade includes.",
+        },
+        {
+          label: "Fridge and freezer contents",
+          text: "Empty and defrost the unit before either team arrives. A cleaner will not empty a full fridge, and a clearance crew moving a loaded appliance is a spill waiting to happen.",
+        },
+        {
+          label: "The storeroom and balcony",
+          text: "Both are outside the sightline of a walkthrough and both count as part of the unit at handover. Point them out to the clearance crew rather than assuming they were noticed.",
+        },
+        {
+          label: "Paint, chemicals and batteries",
+          text: "These do not belong in a household bin and are not general waste. Our guide to Dubai's waste disposal rules covers where the separated streams go.",
+        },
+        {
+          label: "Landlord-owned furniture",
+          text: "In a furnished let, anything on the inventory stays. Removing it by mistake is a replacement charge rather than a cleaning issue.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Villas and Apartments Run on Different Clocks" },
+    {
+      kind: "p",
+      spans: [
+        "In a tower, the constraint is access rather than volume. Service lift slots, loading bay availability, security approval and permitted working hours all sit with building management, and a clearance crew cannot start without them. Buildings across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " commonly want notice before a move-out crew arrives at all.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a villa, the lift disappears as a problem and volume takes its place. A garage, a garden, a maid's room and a storeroom hold far more than a two-bedroom flat, and communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " add a gate-access step for the truck. Cleaning teams price villas on internal area, so the garden furniture and garage contents are entirely the clearance crew's problem.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Season matters too. Through the summer, crews start early to keep heavy lifting out of the midday heat, and both trades are stretched thin across the lease-turnover months when half the city moves at once. Booking two weeks out is a different experience from booking two days out in August.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/end-of-tenancy-cleaning-and-clearance-dubai-empty-living-room.webp",
+      alt: "Empty living room with pale blue walls, wood-effect flooring and a ceiling fan, looking through to a hallway",
+      caption:
+        "This is the state a cleaning team quotes against. Getting the unit to this point is the clearance crew's job, and it has to happen first.",
+    },
+
+    { kind: "h2", text: "When the Cleaner Is Booked and the Unit Is Still Full" },
+    {
+      kind: "p",
+      spans: [
+        "This is the most common version of the problem we get called about. The cleaning is confirmed, the date cannot move, and the flat still has a sofa, two wardrobes and a pile of boxes in it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It is fixable, and the fix is a ",
+        { text: "same-day collection", href: "/services/same-day-junk-removal-dubai" },
+        " slotted in ahead of the cleaners. What we need to confirm it quickly is a short video of each room, the floor the unit is on, whether the service lift is booked, and the time the cleaning team is due.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "What we cannot fix is the lift. Where a building has not released a slot, the clearance waits regardless of who else is booked, which is why the lift call goes in the same hour the clearance date is agreed.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Clearance and cleaning are two separate trades, and neither company covers the other's work.",
+    "Clearance goes first, because a cleaner cannot reach the floors and walls that furniture is standing against.",
+    "Three to four days between the clearance and the handover leaves room for repairs to happen in between.",
+    "Wall brackets, curtains, fridge contents and the storeroom fall between the two trades and get missed.",
+    "Book the service lift the same hour the clearance date is agreed, not the week of the move.",
+    "In a villa the constraint is volume; in an apartment it is building access and lift slots.",
+  ],
+  faqs: [
+    {
+      q: "Should I book the cleaner or the clearance crew first?",
+      a: "Book the clearance first, then fit the cleaning behind it. Clearance sets the date the unit is genuinely empty, and a cleaning team can only deliver a handover-standard result on an empty unit.",
+    },
+    {
+      q: "What happens if the cleaners arrive and the unit still has furniture in it?",
+      a: "Most Dubai cleaning teams will either re-price on the spot, clean only the accessible areas, or reschedule and charge for the wasted visit. None of those outcomes gets you a clean unit on the date you needed it.",
+    },
+    {
+      q: "How many days should I leave between the clearance and the clean?",
+      a: "One to two days is enough. That gap covers any wall repairs and lets filler and touch-up paint dry, so the cleaning team is not wiping dust off surfaces you have just repaired.",
+    },
+    {
+      q: "Do cleaning teams take away the rubbish they find?",
+      a: "Only small volumes, and it varies by company. Bagged waste from the clean itself is usually removed, but furniture, appliances, mattresses and boxes are outside the scope of a cleaning booking entirely.",
+    },
+    {
+      q: "Who takes down curtains, wall brackets and shelves?",
+      a: "The clearance crew removes them on request, provided the inventory list confirms they are yours rather than the landlord's. Filling and repainting the holes left behind is a handyman job that neither the clearance nor the cleaning booking covers.",
+    },
+    {
+      q: "Does the water and electricity need to be connected on clearance day?",
+      a: "Electricity does, because lifts, lighting in internal rooms and building access systems all depend on it. Cancel utilities after the clearance and the cleaning are both finished, not before.",
+    },
+    {
+      q: "Is a villa move-out sequenced differently from an apartment?",
+      a: "The order is identical, but the timings are not. A villa carries more volume across the garage, garden, maid's room and storeroom, so the clearance itself runs longer, while an apartment is governed by service lift slots that have to be booked well in advance.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A move-out that goes smoothly is not the one with the best contractors. It is the one where the two jobs were booked in the right order, with a couple of days between them for the things nobody plans for. Clear the unit, fix what the furniture was hiding, then clean, then photograph.",
+    ],
+    [
+      "Get the clearance date fixed first and the rest of the schedule arranges itself around it. Our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team works to handover dates across Dubai and sets usable furniture aside for donation rather than sending it to landfill.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup Before Your Cleaners Arrive",
+    paragraphs: [
+      [
+        "WhatsApp us your handover date, your building and floor, and a short video of each room. We will confirm a flat price and hold a slot that lands before your cleaning team, so the two jobs run in the order that works.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Greens", slug: "the-greens" },
+  ],
+  relatedArticles: [
+    "end-of-tenancy-junk-removal-dubai",
+    "end-of-tenancy-clearance-cost-dubai",
+    "how-to-get-your-security-deposit-back-dubai",
+  ],
+};
+
+// ─── Dubai Waste Disposal Rules ──────────────────────────────────────────────
+const dubaiWasteDisposalRules: BlogPost = {
+  slug: "dubai-waste-disposal-rules",
+  title: "Dubai Waste Disposal Rules: What Residents Need to Know",
+  excerpt:
+    "Waste rules in Dubai arrive in three layers: the emirate, your community, and your building. Here is what each one governs and what never belongs in a bin.",
+  seoTitle: "Dubai Waste Disposal Rules Every Resident Should Know",
+  seoDescription:
+    "How waste disposal works in Dubai: the three layers of rules covering your home, what belongs in a household bin, and which streams need a route of their own.",
+  featuredImage: "/blog/dubai-waste-disposal-rules-featured.webp",
+  featuredImageAlt:
+    "Four colour-coded waste bins in blue, green, yellow and grey standing in a row beside a path in low evening sun",
+  category: "Guides",
+  tags: [
+    "Dubai waste disposal rules",
+    "household waste Dubai",
+    "waste separation Dubai",
+    "recycling Dubai",
+    "building waste rules Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-24",
+  intro:
+    "Waste rules in Dubai confuse new residents because there is no single rulebook. Three separate layers apply to the same bin: emirate-wide expectations, your community's rules, and whatever your building management enforces on top. This guide explains what each layer governs, what belongs in a household bin, and which categories need a route of their own.",
+  quickAnswer:
+    "Dubai households put bagged general waste and separated recyclables into the bins provided at their building or community waste point. Furniture, appliances, electronics, tyres, paint, chemicals and large volumes of garden waste are all excluded and need a separate collection. Your building or community management sets the specific rules for bin access and separation.",
+  body: [
+    { kind: "h2", text: "Dubai's Waste Rules Come in Three Layers" },
+    {
+      kind: "p",
+      spans: [
+        "Most disagreements about waste in Dubai come from residents reading one layer and assuming it is the whole picture. There are three, and they stack.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Emirate level",
+          text: "The city sets the overall framework: what waste streams exist, who is licensed to carry them, and where each stream is permitted to end up. This is the layer that makes fly-tipping an offence and makes waste carriers licensed businesses rather than anyone with a pickup truck.",
+        },
+        {
+          label: "Community or developer level",
+          text: "Master developers and community management set rules for their own areas, covering where bins sit, when trucks may enter, and whether anything may be placed outside a villa. Two neighbouring communities can run these differently.",
+        },
+        {
+          label: "Building level",
+          text: "Your building's management sets the day-to-day rules you live with: bin room access hours, what the chute accepts, whether the service lift is needed for a removal, and how much notice a contractor has to give.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The practical consequence is that the answer to almost any Dubai waste question is layered too. Something can be permitted city-wide, allowed by your community, and still refused by your building.",
+      ],
+    },
+
+    { kind: "h2", text: "What Belongs in a Household Bin" },
+    {
+      kind: "p",
+      spans: [
+        "General household waste is the everyday material a home produces, bagged and closed before it goes anywhere.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Food waste and kitchen scraps, bagged and tied rather than loose.",
+        "Packaging that is soiled or mixed, such as greasy food containers.",
+        "Bathroom waste, nappies and general non-recyclable household items.",
+        "Small quantities of broken crockery or glass, wrapped so nobody handling the bag is cut.",
+        "Sweepings, dust and the ordinary residue of cleaning a home.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The test that holds up in practice is simple: if it fits in a tied bag, goes in the bin without propping the lid open, and does not need special handling, it belongs there.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/dubai-waste-disposal-rules-separating-streams.webp",
+      alt: "Person in a green sweatshirt holding mixed plastic packaging in one hand and lemon and orange peel in the other",
+      caption:
+        "Separation happens in the kitchen, not at the bin. Once recyclables are mixed into a bag of food waste, the whole bag is treated as general waste.",
+    },
+
+    { kind: "h2", text: "What Never Belongs in a Household Bin" },
+    {
+      kind: "p",
+      spans: [
+        "These categories are excluded everywhere in Dubai, regardless of which building or community you live in. Each one needs a collection of its own.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Category", "Why the bin will not take it", "Where it goes instead"],
+      rows: [
+        [
+          "Furniture, mattresses and wardrobes",
+          "Too large for the bin or chute, and the collection vehicle is not built for it",
+          "A booked bulky collection from inside your home",
+        ],
+        [
+          "Fridges, washing machines and ovens",
+          "Weight, and components that need controlled handling",
+          "An appliance collection with the recovery route handled",
+        ],
+        [
+          "Televisions, computers and small electronics",
+          "Treated as a separate recovery stream, not general waste",
+          "An electronics collection or a designated drop-off point",
+        ],
+        [
+          "Paint, solvents, cleaning chemicals and batteries",
+          "Classified as hazardous and unsafe in a mixed load",
+          "A specialist route, never the household bin",
+        ],
+        [
+          "Tyres",
+          "Excluded from general waste collection outright",
+          "A tyre-specific disposal route",
+        ],
+        [
+          "Large volumes of garden waste",
+          "Bulk and weight overwhelm a household bin",
+          "A dedicated garden waste collection",
+        ],
+      ],
+      caption:
+        "Small quantities of some categories are handled differently to bulk. A single spent battery is not the same problem as a box of them.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Construction and renovation debris sits outside this list entirely. It is a licensed waste stream of its own, handled by contractors specialising in it, and it is not something a household junk removal service is set up to carry.",
+      ],
+    },
+
+    { kind: "h2", text: "Recycling and Separated Streams" },
+    {
+      kind: "p",
+      spans: [
+        "Separated bins are provided across a large share of Dubai's communities and towers, usually splitting recyclables from general waste and sometimes breaking recyclables down further by material.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "How strictly separation is applied is set locally rather than uniformly. Some buildings run a well-signed bin room with distinct containers; others provide a single chute and handle sorting downstream. Your building management is the accurate source for which applies to you.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "What holds true everywhere is that contamination defeats the exercise. A recycling bin with a bag of food waste in it is commonly downgraded to general waste in full, so rinsing containers and keeping wet waste out of the dry stream does more than perfect sorting does.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/dubai-waste-disposal-rules-baled-plastic.webp",
+      alt: "Densely stacked white plastic drums, jerrycans and containers baled together at a recycling facility",
+      caption:
+        "Separated plastic is baled by type before it is processed. Material that arrives contaminated with food waste is diverted out of this stream.",
+    },
+
+    { kind: "h2", text: "Where Community and Building Rules Add More" },
+    {
+      kind: "p",
+      spans: [
+        "This is the layer that catches people out, because it varies street by street. In villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        ", rules commonly cover where a bin may stand, whether anything may be left outside the boundary wall, and the hours a contractor's vehicle may be in the community.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In towers across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "JVC", href: "/areas/jvc" },
+        ", the rules are about access instead: bin room opening hours, what the chute will accept by size, service lift booking for anything that will not fit in a passenger lift, and how much notice building management wants before a removal crew arrives.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Neither set of rules is published in one place. Your tenancy contract, your community handbook and your building management office are the three sources worth checking, and they are the only ones that will be current for your address.",
+      ],
+    },
+
+    { kind: "h2", text: "What to Do With Everything the Bin Will Not Take" },
+    {
+      kind: "p",
+      spans: [
+        "The excluded categories all resolve the same way: a booked collection that takes the item from inside your home and routes it to the right destination.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Work out which category the item falls into, since that determines the route rather than the size.",
+        "Check whether it is genuinely finished. Working furniture and appliances have a donation route ahead of a disposal one.",
+        "Photograph the items and note the floor, the lift situation and any access constraint.",
+        "Book a collection and confirm the building's requirements at the same time.",
+        "Keep the item inside your home until the collection is confirmed rather than moving it to the bin area in advance.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That last step matters more than it sounds. Furniture moved down to the bin area ahead of a collection becomes the building's problem rather than yours, which is covered in detail in our guide on ",
+        {
+          text: "leaving furniture by the bin",
+          href: "/blog/can-i-leave-furniture-by-the-bin-dubai",
+        },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where a whole property is being emptied rather than a few items, the same logic applies at scale. Our ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " and ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " services separate a mixed load into its streams as it is collected, which is the part a household cannot do from a bin room.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Three layers of rules apply at once: emirate, community, and your own building.",
+    "General household waste means bagged everyday material that needs no special handling.",
+    "Furniture, appliances, electronics, chemicals, tyres and bulk garden waste are excluded everywhere.",
+    "Contaminating a recycling bin with wet waste commonly downgrades the whole container.",
+    "Your tenancy contract, community handbook and building management are the only current sources for your address.",
+    "Anything the bin will not take needs a booked collection from inside the home.",
+  ],
+  faqs: [
+    {
+      q: "What counts as general household waste in Dubai?",
+      a: "General household waste is the bagged everyday material a home produces: food waste, soiled packaging, bathroom waste and ordinary cleaning residue. If it fits in a tied bag, does not prop the bin lid open and needs no special handling, it belongs in the household bin.",
+    },
+    {
+      q: "Are Dubai residents required to separate their recycling?",
+      a: "Separated bins are provided across many Dubai communities and towers, but how strictly separation is applied is set by your community or building management rather than being uniform across the city. Your building management office is the accurate source for your address.",
+    },
+    {
+      q: "Who sets the waste rules that apply to my building?",
+      a: "Your building management sets the day-to-day rules, including bin room hours, what the chute accepts and the notice a removal crew needs. They operate within the wider rules set by your community or master developer, and by the emirate above that.",
+    },
+    {
+      q: "What should I do with old electronics and used batteries?",
+      a: "Keep both out of the household bin. Electronics are treated as a separate recovery stream in Dubai, and batteries are handled as hazardous material. Both need either a designated drop-off point or a booked collection that routes them correctly.",
+    },
+    {
+      q: "Can garden waste go in the household bin?",
+      a: "Small amounts of trimmings generally can. A garden clearance cannot, because the bulk and weight of branches, palm fronds and soil overwhelm a household bin and it is excluded as a bulk stream.",
+    },
+    {
+      q: "Does a household junk removal service handle construction debris?",
+      a: "No. Construction, renovation and demolition debris is a separate licensed waste stream in Dubai and needs a contractor specialising in it. Household clearance services are not set up to carry it.",
+    },
+    {
+      q: "Where can I check the rules that currently apply to my address?",
+      a: "Start with your tenancy contract, then your community handbook, then your building management office. These are the three sources that will be specific and current for your building, and rules genuinely do differ between neighbouring communities.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The rules are less complicated than they look once you stop searching for one universal answer. Bagged everyday waste goes in the bin. Separated recyclables go in the recycling stream, clean and dry. Everything bulky, powered, chemical or bulk-organic needs a collection of its own.",
+    ],
+    [
+      "For the categories that fall outside a bin, our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " crews collect from inside the home and sort the load into its streams on the way out.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About What Your Bin Will Not Take",
+    paragraphs: [
+      [
+        "Send us a photo of the items on WhatsApp and we will tell you which stream each one belongs to and what a collection would involve. Furniture, appliances, electronics and garden waste are all routed separately rather than tipped as one mixed load.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "can-i-leave-furniture-by-the-bin-dubai",
+    "bulky-waste-collection-dubai",
+    "junk-recycling-donation-dubai",
+  ],
+};
+
+// ─── Can I Leave Furniture by the Bin in Dubai? ──────────────────────────────
+const canILeaveFurnitureByTheBinDubai: BlogPost = {
+  slug: "can-i-leave-furniture-by-the-bin-dubai",
+  title: "Can I Leave Furniture by the Bin in Dubai?",
+  excerpt:
+    "A sofa or mattress left beside your building's bins is not collected as household waste. What happens to it, who ends up paying, and what to do instead.",
+  seoTitle: "Can I Leave Furniture by the Bin in Dubai? What Happens",
+  seoDescription:
+    "Furniture left beside Dubai bins is not part of the household collection. What happens to it, who ends up carrying the cost, and the routes that do work.",
+  featuredImage: "/blog/can-i-leave-furniture-by-the-bin-dubai-featured.webp",
+  featuredImageAlt:
+    "Discarded foam mattress leaning against a low wall beside a pile of black rubbish bags and scattered litter at a kerbside",
+  category: "Guides",
+  tags: [
+    "leaving furniture by the bin Dubai",
+    "furniture disposal rules Dubai",
+    "building waste rules Dubai",
+    "bulky item disposal Dubai",
+    "fly tipping Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-24",
+  intro:
+    "No, and the reason is more practical than legal. Furniture left beside a bin in Dubai is not part of any household collection round, so it does not get taken away by the crew that empties the bins. This guide covers what happens to it instead, who ends up carrying the cost, and the routes that do work for a sofa, mattress or wardrobe.",
+  quickAnswer:
+    "You should not leave furniture beside the bins in Dubai. Household collection rounds only empty the bins themselves, so a sofa or mattress placed next to them stays where it is. Building management then arranges removal and commonly recovers the cost, either from the resident identified or from the service charge everyone pays.",
+  body: [
+    { kind: "h2", text: "What Happens When Furniture Is Left Beside the Bins" },
+    {
+      kind: "p",
+      spans: [
+        "The household collection round empties bins. That is the whole scope of it. A crew arriving to service a bin area lifts and tips the containers, and anything standing next to them is outside the job they are there to do.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "So the item stays. Usually for days, because the next round does the same thing, and the round after that. In the meantime it blocks the bin area, attracts more items from residents who read one abandoned wardrobe as permission, and in summer a discarded mattress in an unshaded bin area degrades fast.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Eventually building or community management arranges a separate removal, which is a booked collection exactly like the one the resident could have arranged in the first place. The difference is who pays for it.",
+      ],
+    },
+
+    { kind: "h2", text: "Why the Bin Service Cannot Take It" },
+    {
+      kind: "p",
+      spans: [
+        "This is a vehicle and handling constraint before it is a rules constraint. A collection truck servicing a residential bin area is built to lift standard containers on a fixed mechanism and compact bagged waste. A wardrobe does not fit that process at any point in it.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Bulky items cannot be lifted by the mechanism the truck uses on bins.",
+        "Compacting furniture damages the equipment and mixes materials that are meant to be separated.",
+        "Mattresses and upholstery are handled as their own stream rather than crushed into a general load.",
+        "Appliances need controlled handling that a bin round is not equipped for.",
+        "The crew is scheduled for a route, and unscheduled bulky items are not in the time allowed for the stop.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "bulky waste collection", href: "/blog/bulky-waste-collection-dubai" },
+        " covers what counts as bulky and how a purpose-built collection runs.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/can-i-leave-furniture-by-the-bin-dubai-dumped-sofa.webp",
+      alt: "Patterned brown and gold sofa abandoned on rough ground beside a boundary wall with a cushion fallen in front of it",
+      caption:
+        "Furniture put out beside a waste point does not enter any collection round. It stays until somebody books and pays for a separate removal.",
+    },
+
+    { kind: "h2", text: "Who Ends Up Paying" },
+    {
+      kind: "p",
+      spans: [
+        "One of two things happens, and neither is free.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Scenario", "What follows", "Who carries the cost"],
+      rows: [
+        [
+          "The resident is identified",
+          "Management arranges a separate removal and raises the charge against the unit",
+          "The resident, often while a deposit is already under review",
+        ],
+        [
+          "Nobody is identified",
+          "The removal is absorbed into the building's maintenance spend",
+          "Every owner in the building, through the service charge",
+        ],
+        [
+          "A booked collection is arranged instead",
+          "The crew carries the item out of the apartment on an agreed slot",
+          "The resident, at a price confirmed before the crew arrives",
+        ],
+      ],
+      caption:
+        "The item gets removed in all three cases. The only variable is who pays and how much notice they get.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bin areas in most Dubai towers are covered by cameras, so the first row is more common than residents expect. For a tenant approaching handover it lands at the worst possible moment, because it becomes a charge sitting against a unit whose deposit is already being reviewed.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Beyond the building, dumping waste outside a designated point is an offence in Dubai rather than a grey area, and that applies to a sofa left on a kerb as much as to anything else.",
+      ],
+    },
+
+    { kind: "h2", text: "The Rules Your Building Adds on Top" },
+    {
+      kind: "p",
+      spans: [
+        "Bin areas in Dubai towers are managed spaces rather than open ones. Access is commonly restricted to certain hours, the chute has a size limit that rules out anything rigid, and moving a large item through the building at all usually needs the service lift booked in advance.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa communities work differently and reach the same answer. Bins sit at the plot boundary or at a shared collection point, community rules commonly restrict what may be placed outside the boundary wall, and a sofa on the kerb in a community such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "Mudon", href: "/areas/mudon" },
+        " is visible to community management within hours.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The layered rule system behind all of this is set out in our guide to ",
+        { text: "Dubai's waste disposal rules", href: "/blog/dubai-waste-disposal-rules" },
+        ", including which categories are excluded from household bins across the whole emirate.",
+      ],
+    },
+
+    { kind: "h2", text: "What to Do With It Instead" },
+    {
+      kind: "p",
+      spans: [
+        "Every one of these routes takes the item from inside your home, which means nothing has to be carried down to a bin area at all.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Check whether it still works. A sofa in usable condition has a resale or donation route that a damaged one does not.",
+        "For usable items, list them or arrange a donation collection, allowing a week or so for a buyer or charity to turn up.",
+        "For anything broken, stained or dismantled, book a collection rather than waiting for a resale that will not happen.",
+        "Photograph the item, note the floor and confirm whether your building requires the service lift.",
+        "Keep it in the apartment until the collection is confirmed, because a booked crew will carry it out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The step people skip is the last one. Moving a wardrobe down to the bin area the night before a collection saves nobody any time, and it converts your item into the building's problem for as long as it sits there.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/can-i-leave-furniture-by-the-bin-dubai-carrying-sofa-out.webp",
+      alt: "Two people lifting a sofa covered in a clear plastic dust sheet inside an apartment near an open front door",
+      caption:
+        "A booked collection carries the item out of the apartment. Nothing needs to be moved to the bin area in advance.",
+    },
+
+    { kind: "h2", text: "Timing It Around a Move-Out" },
+    {
+      kind: "p",
+      spans: [
+        "Most furniture that ends up beside a bin in Dubai got there because someone ran out of time before a handover. The mattress the movers would not take, the wardrobe that will not fit the next flat, the desk nobody wants shipped.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The fix is booking the clearance three to four days before the handover rather than on the morning of it. Our guide on ",
+        {
+          text: "end of tenancy cleaning and clearance",
+          href: "/blog/end-of-tenancy-cleaning-and-clearance-dubai",
+        },
+        " covers how that timing fits alongside the cleaning, and why the two jobs cannot run on the same day.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where the date has already gone, a ",
+        { text: "same-day collection", href: "/services/same-day-junk-removal-dubai" },
+        " is a genuine option and a far cheaper one than a charge from building management plus whatever your landlord adds on top.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Household collection rounds empty bins only, so furniture placed beside them is not taken.",
+    "The constraint is the vehicle and the handling, not just the rules.",
+    "Building management arranges removal and commonly recovers the cost from the resident identified.",
+    "Where nobody is identified, the cost lands on the service charge everyone in the building pays.",
+    "Bin room access, chute size limits and service lift booking are all set by your building.",
+    "Booked collections take the item from inside the home, so nothing needs moving downstairs first.",
+  ],
+  faqs: [
+    {
+      q: "Will building management remove furniture left in the bin area?",
+      a: "Eventually, yes, but as a separate booked removal rather than part of the normal round. The cost is then recovered from the resident where one is identified, or absorbed into the building's maintenance spend and funded by the service charge.",
+    },
+    {
+      q: "Can I put a small item like a bedside table in the bin room?",
+      a: "Not usually. Bin rooms are sized and scheduled for bagged household waste, and rigid furniture blocks access to the containers regardless of how small it is. Check with your building management before assuming a small item is treated differently.",
+    },
+    {
+      q: "Is it different in a villa community where the bins are on the street?",
+      a: "The answer is the same and the reason is the same. Collection rounds service the bins rather than the ground beside them, and most Dubai villa communities also have their own rules about what may be placed outside a boundary wall.",
+    },
+    {
+      q: "Can I leave furniture outside for someone to take?",
+      a: "It is a common intention and it rarely works. An item left in a shared area is treated as dumped waste rather than as an offer, and it becomes the building's cost to clear. Arranging a donation collection or listing it for pickup reaches the same goal without that risk.",
+    },
+    {
+      q: "What if I break the furniture down into flat pieces first?",
+      a: "Dismantling helps a booked collection move faster, but it does not make the pieces general waste. A flat-packed wardrobe is still excluded from the bin and still needs a collection of its own.",
+    },
+    {
+      q: "Can I move the item down to the bin area if a collection is already booked?",
+      a: "Keep it inside your home until the crew arrives. A booked collection includes carrying the item out, so moving it down early saves nobody any time and leaves it standing in a shared area where building management treats it as dumped waste in the meantime.",
+    },
+    {
+      q: "What should I do if someone else has dumped furniture in my building's bin area?",
+      a: "Report it to building management rather than moving it yourself or adding to it. They can arrange the removal and identify who left it, and an abandoned item that sits untouched tends to attract more within days.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Leaving a sofa beside the bins feels like the fastest way to be rid of it and it is reliably the slowest. The item sits there, the building pays to move it, and the cost finds its way back to somebody, often the person who left it and often at handover.",
+    ],
+    [
+      "A booked collection takes the same item out of the apartment without any of that. Our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " crews carry it from wherever it stands, dismantle what needs dismantling, and route usable pieces to donation first.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection Instead of Leaving It Downstairs",
+    paragraphs: [
+      [
+        "Send us a photo of the item on WhatsApp with your building and floor. We will confirm a flat price and a collection slot, and the crew carries it out of the apartment so nothing ever has to go near the bin area.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "bulky-waste-collection-dubai",
+    "dubai-waste-disposal-rules",
+    "end-of-tenancy-cleaning-and-clearance-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  endOfTenancyCleaningAndClearanceDubai,
+  dubaiWasteDisposalRules,
+  canILeaveFurnitureByTheBinDubai,
   declutteringServicesDubai,
   endOfTenancyClearanceCostDubai,
   howToGetYourSecurityDepositBackDubai,
