@@ -21183,7 +21183,949 @@ const singleItemJunkRemovalDubai: BlogPost = {
   ],
 };
 
+// ─── Garage Clean Out Dubai ──────────────────────────────────────────────────
+const garageCleanOutDubai: BlogPost = {
+  slug: "garage-clean-out-dubai",
+  title: "Garage Clean Out Dubai: Clearing the Room That Collects Everything",
+  excerpt:
+    "A Dubai garage stops being a garage the moment it becomes storage. What accumulates there, what the summer heat does to it, and how a full clear-out runs from sorting to the last load.",
+  seoTitle: "Garage Clean Out Dubai | Full Clearance & Pickup",
+  seoDescription:
+    "How a garage clear-out works in Dubai: what usually comes out, what heat and humidity ruin in storage, how to sort beforehand, and how the day runs.",
+  featuredImage: "/blog/garage-clean-out-dubai-featured.webp",
+  featuredImageAlt:
+    "Garage store crammed floor to ceiling with an old fridge, a cluttered workbench, stacked plastic crates, bags and loose timber",
+  category: "Guides",
+  tags: [
+    "garage clean out Dubai",
+    "garage clearance Dubai",
+    "garage junk removal Dubai",
+    "villa garage clearing Dubai",
+    "storage clear out Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-26",
+  intro:
+    "The garage is the only room in a Dubai villa that nobody decides to fill. It happens one box at a time, until the car lives on the driveway and the shelf you built holds things you cannot name. This guide covers what usually comes out of a garage clear-out here, what the summer does to anything stored in one, and how the job runs from the first sort to the last load.",
+  quickAnswer:
+    "A garage clean out in Dubai is a single-visit clearance of stored items from a villa or townhouse garage. A crew sorts, carries and loads everything you point at, including old appliances, bikes, broken shelving and boxes. Most single garages are cleared in two to four hours, sorted afterwards for donation, recycling or disposal.",
+  body: [
+    { kind: "h2", text: "What a Garage Clean Out Covers" },
+    {
+      kind: "p",
+      spans: [
+        "A garage clear-out is a room clearance rather than a furniture pickup. The crew works through everything you have marked, carries it out past the car, and loads it in the order that keeps the doorway usable. Nothing needs to be moved to the kerb first.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "What separates a garage from any other room is that its contents were never chosen as a set. A bedroom holds bedroom things. A garage holds whatever had nowhere else to go over six or eight years, which is why the sorting decision matters more here than the lifting does.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the garage is one part of a larger job, it is usually cleared in the same visit as the rest of the property. Our guide to ",
+        { text: "villa junk removal", href: "/blog/villa-junk-removal-dubai" },
+        " covers how a whole-villa clearance is sequenced, and ",
+        { text: "house clearance", href: "/services/house-clearance-dubai" },
+        " covers full-property projects.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garage-clean-out-dubai-stored-items.webp",
+      alt: "Metal shelving rack in a garage holding old suitcases, a tin trunk, a metal flight case, cardboard boxes and two vintage lamps",
+      caption:
+        "Most garage shelving holds two categories: things being kept for a reason, and things that were put down once and never picked up again.",
+    },
+
+    { kind: "h2", text: "Why Dubai Garages Fill Faster Than Other Rooms" },
+    {
+      kind: "p",
+      spans: [
+        "Three local patterns do most of the work here, and none of them apply to a garage in a cooler city.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Moving cycles are short. Dubai leases turn over often, and each move deposits a layer of boxes that were never unpacked because the next move already felt close.",
+        "There is no basement or loft. A villa here has no cellar and no usable roof space, so the garage absorbs every storage job a house in a colder climate would spread across three places.",
+        "Nobody spends time in it. A garage in Dubai is crossed at speed between an air-conditioned car and an air-conditioned hallway, especially between June and September, so its contents go unexamined for years.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Apartment residents run into the same problem in a different container: a basement parking bay, a building storage cage or the spare room. If that is your situation, ",
+        { text: "apartment junk removal", href: "/blog/apartment-junk-removal-dubai" },
+        " is the closer fit, since the access constraints are entirely different.",
+      ],
+    },
+
+    { kind: "h2", text: "What Comes Out of a Dubai Garage Most Often" },
+    {
+      kind: "p",
+      spans: [
+        "The contents are more predictable than most people expect. After enough garages, the same six categories account for nearly everything on the truck.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "The second fridge or freezer",
+          text: "The most common single large item in a villa garage, and often the reason the clear-out gets booked. It was kept for parties, then stopped being opened. Cooling appliances go on a separate disposal route rather than a general load.",
+        },
+        {
+          label: "Bikes, scooters and sports kit",
+          text: "Children's bikes outgrown two sizes ago, a treadmill bought in January, punctured paddleboards. Metal frames are worth separating for recycling and usually are.",
+        },
+        {
+          label: "Collapsed shelving and flat-pack remains",
+          text: "Particleboard units that swelled and sagged under weight, plus the leftover panels of furniture that was dismantled during a previous move and never rebuilt.",
+        },
+        {
+          label: "Boxes never opened since the last move",
+          text: "Usually the largest volume by far. Worth opening a sample of three before the crew arrives, because the answer is normally the same across all of them.",
+        },
+        {
+          label: "Garden and outdoor items",
+          text: "Cracked plastic chairs, a broken parasol base, hose reels and dead pot plants. Sun-damaged outdoor furniture is nearly always past donation by the time it reaches the garage.",
+        },
+        {
+          label: "Tools, paint and half-used chemicals",
+          text: "Hand tools and power tools are straightforward. Paint tins, solvents, aerosols and old car batteries are not, and are set aside rather than loaded, so mention them when you book.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Garden waste and outdoor clutter can go in the same visit through ",
+        { text: "garden waste removal", href: "/services/garden-waste-removal-dubai" },
+        ", and the old freezer is handled as an appliance job under ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "What the Heat Does to Anything Stored in a Garage" },
+    {
+      kind: "p",
+      spans: [
+        "This is the part that surprises people, and it is the strongest argument for clearing a garage rather than reorganising it. A Dubai garage is shaded but not cooled, and it spends four months of the year well above the temperature at which household goods keep.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["What is stored", "What the summer does to it", "Realistic outcome"],
+      rows: [
+        [
+          "Cardboard boxes and paper",
+          "Humidity softens the board and the stacks compress under their own weight",
+          "Contents survive, boxes do not; expect to rebag rather than restack",
+        ],
+        [
+          "Flat-pack and particleboard furniture",
+          "Adhesive and board absorb moisture, then swell and delaminate at the joints",
+          "Rarely worth keeping or donating once a joint has failed",
+        ],
+        [
+          "Upholstery, mattresses and fabric",
+          "Damp air in the coastal months leaves mildew and a smell that does not wash out",
+          "Not accepted for donation; goes for material separation",
+        ],
+        [
+          "Electronics and small appliances",
+          "Heat cycling degrades capacitors and seals over a few summers",
+          "Often dead on first use; routed to a licensed recycler",
+        ],
+        [
+          "Paint, aerosols and solvents",
+          "Pressure and separation, with cans that bulge or leak",
+          "Needs a specialist route and is never put on a general load",
+        ],
+      ],
+      caption:
+        "Anything soft, glued or electronic is on a clock in an uncooled garage. Metal, ceramics and solid timber are the exceptions that genuinely keep.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The practical conclusion is worth stating plainly: a garage is not storage in this climate. It is a holding area, and things held in it for more than two or three summers usually leave as waste rather than as possessions.",
+      ],
+    },
+
+    { kind: "h2", text: "Sorting Before the Crew Arrives" },
+    {
+      kind: "p",
+      spans: [
+        "An hour of sorting the day before is what turns a four-hour job into a two-hour one, and it is the only part nobody can do for you.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Work along one wall at a time rather than by category. Category sorting in a full garage means handling everything twice.",
+        "Mark three zones on the floor: staying, going, and undecided. Keep the undecided zone small and physically separate.",
+        "Open a sample of the sealed boxes. Three is enough to tell you what the rest hold, and it is usually the same answer.",
+        "Pull anything still genuinely usable into a donation pile, since furniture and appliances in working order have a route that landfill does not.",
+        "Separate paint, solvents, aerosols and batteries into one corner and tell the crew where they are when they arrive.",
+        "Leave a clear path from the garage door to the driveway. That single metre of floor decides how fast the load moves.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The undecided pile is the one to watch. Anything that stays in it through the whole sort has already answered the question, which is the useful part of the exercise.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garage-clean-out-dubai-cleared.webp",
+      alt: "Cleared garage with a swept concrete floor, empty timber shelving along the wall, a folded ladder, a wheelbarrow and a single upright freezer",
+      caption:
+        "The point of the job is the floor. Shelving that stands empty afterwards is what stops the room refilling within a year.",
+    },
+
+    { kind: "h2", text: "How the Day Runs" },
+    {
+      kind: "p",
+      spans: [
+        "A single garage takes two to four hours depending on how much of the volume is boxed and how much is loose. A double garage with mezzanine shelving can take most of a day.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In gated communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " and ",
+        { text: "Mudon", href: "/areas/mudon" },
+        ", the vehicle needs registering with community security before the slot. That is arranged by the resident rather than the crew, and it is the single most common reason a morning start slips by an hour.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Between June and September, an early slot is worth asking for. Loading a garage in the middle of a July afternoon is slower for the crew and harder on anything with a fabric or foam component that has already had a difficult summer.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A garage clean out is a room clearance rather than an item pickup, and the sorting decision matters more than the lifting.",
+    "Dubai villas have no cellar or loft, so the garage absorbs storage that would be spread across several spaces elsewhere.",
+    "An uncooled garage ruins anything soft, glued or electronic within a few summers; metal, ceramics and solid timber keep.",
+    "A second fridge or freezer is the most common large item and goes on a separate appliance disposal route.",
+    "Paint, solvents, aerosols and car batteries are set aside rather than loaded, so flag them when booking.",
+    "Most single garages clear in two to four hours; gated-community vehicle registration is the usual cause of a late start.",
+  ],
+  faqs: [
+    {
+      q: "How long does a garage clean out take in Dubai?",
+      a: "Two to four hours for a single garage, and up to a full day for a double garage with loaded mezzanine shelving. Boxed contents move far faster than loose items, so an hour of sorting beforehand has a direct effect on the time on site.",
+    },
+    {
+      q: "Do I need to empty the shelves before the crew arrives?",
+      a: "No. The crew empties shelving, dismantles the units if they are going too, and carries everything out. What helps is marking what stays, since that is the only decision a crew cannot make on your behalf.",
+    },
+    {
+      q: "Can you take paint tins, solvents and old car batteries?",
+      a: "These are not loaded onto a general collection, because they need a specialist disposal route rather than a mixed load. Set them aside in one corner and point them out on arrival, and we will tell you what can go and what needs handling separately.",
+    },
+    {
+      q: "What happens to the old freezer that has been in the garage for years?",
+      a: "It is handled as an appliance rather than as part of the load. Cooling units are not broken up on site; they go to a route that recovers the refrigerant and recycles the metal and plastic afterwards.",
+    },
+    {
+      q: "Is it worth clearing a garage in the summer, or should I wait until winter?",
+      a: "Clearing it in summer is better for the contents, not worse. Every additional hot month degrades anything with fabric, foam, board or electronics in it, so waiting until November usually means throwing away more than you would have in July. Book an early morning slot.",
+    },
+    {
+      q: "I rent the villa. Can I clear the garage without the landlord's involvement?",
+      a: "Yes, for your own belongings. Anything that came with the property, such as fitted shelving or an appliance listed on the inventory, belongs to the landlord and should be confirmed before it goes. Tenants book the large majority of garage clear-outs in Dubai.",
+    },
+    {
+      q: "Can the car stay in the garage while you work?",
+      a: "It is better on the driveway for the duration. The crew needs a clear route from the back wall to the vehicle, and a car in the bay turns a straight carry into a series of tight turns around it, which adds time and risks paintwork.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A garage clear-out is unusual among household jobs because the result is a space rather than a tidier version of the same clutter. The value is in the empty floor and the shelving that stands bare afterwards, which is what stops the room filling again inside a year.",
+    ],
+    [
+      "Start with one wall and three zones on the floor. Once the going pile exists, book a ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " crew for the morning and let them handle the carrying.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Garage Clear-Out",
+    paragraphs: [
+      [
+        "Send a few photos of the garage on WhatsApp with your community name. We will confirm a price and a slot, register the vehicle with your gate if that is needed, and clear the room down to the floor in one visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "villa-junk-removal-dubai",
+    "full-house-clearance-dubai",
+    "bulky-waste-collection-dubai",
+  ],
+};
+
+// ─── Broken Furniture Removal Dubai ──────────────────────────────────────────
+const brokenFurnitureRemovalDubai: BlogPost = {
+  slug: "broken-furniture-removal-dubai",
+  title: "Broken Furniture Removal Dubai: When a Piece Is Past Saving",
+  excerpt:
+    "Broken furniture is a different booking from old furniture. Why a damaged piece has no donation route, what usually breaks it in Dubai, and why it often has to come apart to leave the room.",
+  seoTitle: "Broken Furniture Removal Dubai | Damaged Piece Pickup",
+  seoDescription:
+    "Broken furniture takes a different route from old furniture. What counts as past saving, what Dubai heat and water damage do, and how a damaged piece goes.",
+  featuredImage: "/blog/broken-furniture-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Kerbside pile of broken furniture beside a garage door, including a dismantled slatted bed base, a collapsed folding chair, loose timber panels and a floor lamp",
+  category: "Guides",
+  tags: [
+    "broken furniture removal Dubai",
+    "damaged furniture disposal Dubai",
+    "broken sofa removal Dubai",
+    "water damaged furniture Dubai",
+    "furniture collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-26",
+  intro:
+    "A broken wardrobe is easier to ignore than an unwanted one, because there is no decision left to make about it. It stays in the spare room with a door off its hinge for a year. This guide covers where the line between old and broken sits, what tends to break furniture in Dubai specifically, and why a damaged piece usually has to come apart before it can leave the room.",
+  quickAnswer:
+    "Broken furniture is collected in Dubai the same way intact furniture is, but it takes a different route afterwards. With no donation or resale option, a damaged piece is dismantled and separated into timber, metal, foam and glass for recycling or disposal. Crews carry the tools to take it apart on site.",
+  body: [
+    { kind: "h2", text: "What Counts as Broken Rather Than Just Old" },
+    {
+      kind: "p",
+      spans: [
+        "The distinction is not cosmetic, and it decides what happens to the piece after it leaves your door. Old furniture has somewhere to go. Broken furniture does not.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A piece is treated as broken once its structure or surface has failed rather than merely worn: a joint that no longer holds, a swollen board, a cracked frame, water damage, mould, or upholstery that has torn through to the foam. Scuffs, faded fabric and dated styling are wear, and a worn piece is often still donatable.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If what you have is dated rather than damaged, ",
+        { text: "old furniture removal", href: "/blog/old-furniture-removal-dubai" },
+        " is the closer guide, because a usable piece is worth routing to donation instead.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/broken-furniture-removal-dubai-damaged-cabinet.webp",
+      alt: "Weathered turquoise painted wooden cabinet with split timber, exposed grain and a broken drawer front hanging loose from its frame",
+      caption:
+        "Split timber and a failed drawer front put this piece past repair. Once a joint has gone, the value is in the material rather than the furniture.",
+    },
+
+    { kind: "h2", text: "Why a Broken Piece Has No Donation Route" },
+    {
+      kind: "p",
+      spans: [
+        "Charities and resale outlets in Dubai apply a working-condition test, and they apply it strictly, because a damaged donation becomes their disposal cost rather than their stock.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "So a broken piece goes to material separation instead. That is the honest answer, and it is a better outcome than a landfill load: the timber, metal, foam and glass are split apart and sent down separate streams rather than travelling together as mixed waste.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Condition", "Where it goes", "What the crew does"],
+      rows: [
+        [
+          "Working, clean, structurally sound",
+          "Donation or resale",
+          "Carried out whole and wrapped to protect it in transit",
+        ],
+        [
+          "Worn but usable",
+          "Donation where a partner will take it",
+          "Assessed on site; carried out whole where possible",
+        ],
+        [
+          "Structurally failed or water damaged",
+          "Material separation and recycling",
+          "Dismantled, with timber, metal and foam split apart",
+        ],
+        [
+          "Mould, pest activity or heavy contamination",
+          "Disposal, kept separate from the rest of the load",
+          "Wrapped before it leaves the room and loaded last",
+        ],
+      ],
+      caption:
+        "Condition decides the route, not the item. The same wardrobe can take any of these four paths depending on what has happened to it.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where things end up in more detail, including which materials genuinely get recovered, is covered in our guide to ",
+        { text: "junk recycling and donation", href: "/blog/junk-recycling-donation-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "What Breaks Furniture in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "The failure patterns here are specific enough that a crew can usually guess the cause before hearing it. Four dominate.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Water from an air-conditioning unit",
+          text: "A blocked condensate drain overflows onto whatever sits below the indoor unit. Bedside tables, wardrobe bases and the underside of a bed frame take the damage, often unnoticed for weeks until the board has already swelled.",
+        },
+        {
+          label: "Humidity in an uncooled room",
+          text: "Particleboard and MDF absorb moisture and delaminate at the joints. This happens fastest in a room where the air conditioning is switched off for a summer, which describes most spare rooms, maid's rooms and villa garages.",
+        },
+        {
+          label: "Direct sun on a balcony or terrace",
+          text: "Resin whitens and goes brittle, timber greys and splits, and fabric loses its strength long before it looks worn. A chair that survived two winters can fail in one August.",
+        },
+        {
+          label: "Repeated flat-pack moves",
+          text: "Cam-lock and dowel joints in flat-pack furniture are designed to be assembled once. Dubai's lease cycle means a wardrobe often gets taken apart and rebuilt three or four times, and the holes stop gripping.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The flat-pack point is the one worth acting on. If a unit has already moved twice, it is usually cheaper to clear it at the end of the tenancy than to pay to move a piece that will not survive being rebuilt again.",
+      ],
+    },
+
+    { kind: "h2", text: "Why Broken Furniture Usually Has to Come Apart" },
+    {
+      kind: "p",
+      spans: [
+        "An intact wardrobe can often be walked out whole by two people. A broken one frequently cannot, and the reason is structural rather than dimensional.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A piece with a failed joint cannot be tilted or lifted from one side without the rest of it folding, which makes a straight carry unsafe.",
+        "Swollen board crumbles under a strap, so it cannot be secured the way sound furniture is.",
+        "A cracked glass top or mirrored panel has to be wrapped and removed separately before anything else moves.",
+        "Torn upholstery sheds foam through a corridor and a lift, so a damaged sofa is bagged rather than carried open.",
+        "Pest-affected or mouldy items are wrapped in the room itself to keep them from contaminating a shared lift or the rest of the load.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Crews carry the tools for this, and dismantling a damaged piece on site is normal rather than an extra service. It is worth mentioning the damage at booking, because it changes how long the slot needs to be, and in a tower it changes whether protective covering goes up in the lift first.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/broken-furniture-removal-dubai-dismantled-armchair.webp",
+      alt: "Blue patterned armchair broken into separate pieces on open ground, with the seat base, backrest, side panel and a loose cushion lying apart",
+      caption:
+        "A chair in pieces is easier to remove than a chair that collapses halfway down a stairwell. Dismantling happens in the room, not on the way out.",
+    },
+
+    { kind: "h2", text: "What It Costs Against Removing an Intact Piece" },
+    {
+      kind: "p",
+      spans: [
+        "Broken furniture is not charged as damaged goods. It is priced on the same basis as anything else: the crew time it takes, the route out of the property, and the disposal it needs.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where a damaged piece does differ is that two of those three tend to be higher. Dismantling adds time on site, and material separation is a longer disposal route than handing something to a donation partner. A broken wardrobe therefore sits above a working one of the same size, though the gap is smaller than most people assume.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The full set of factors for a single piece is set out in ",
+        { text: "furniture removal cost in Dubai", href: "/blog/furniture-removal-cost-dubai" },
+        ", and whole-load pricing is covered in ",
+        { text: "junk removal cost", href: "/blog/junk-removal-cost-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Booking a Collection for Something Unsafe to Move" },
+    {
+      kind: "p",
+      spans: [
+        "If a piece is genuinely unstable, the useful instruction is to leave it alone. A wardrobe held together by its back panel is more dangerous to a resident moving it than to a crew that expects it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send a photo of the damage rather than describing it. A crew can tell from an image whether the piece needs dismantling in the room, whether glass has to come out first, and whether the job needs two people or three, which is what sets the slot length.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the piece from a distance and then close on the actual break, since the two answer different questions.",
+        "Say what the piece is made of. Solid timber, particleboard, metal and glass each change how it comes apart.",
+        "Give the floor and whether there is a service lift, so lift protection can be arranged before the slot rather than on the day.",
+        "Mention water damage, mould or pest activity explicitly. These change the wrapping the crew brings and the order the item is loaded in.",
+        "Leave the piece where it stands and stop using it. An unstable item is most dangerous to the person trying to move it alone.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In an apartment in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " or ",
+        { text: "JVC", href: "/areas/jvc" },
+        ", mention the floor and whether a service lift has to be reserved. Broken items are more likely to need protective covering in the lift, and that has to be arranged with building management before the slot rather than on the day.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A piece is broken once its structure or surface has failed, not when it has merely worn.",
+    "Damaged furniture has no donation route, so it goes to material separation instead of resale.",
+    "Air-conditioning water leaks, uncooled humidity, balcony sun and repeated flat-pack moves cause most furniture failure in Dubai.",
+    "A broken piece often has to be dismantled in the room, because a failed joint makes a straight carry unsafe.",
+    "Glass, torn upholstery and pest-affected items are wrapped before they leave the room.",
+    "Broken furniture costs slightly more than an intact piece of the same size, driven by dismantling time and the disposal route.",
+  ],
+  faqs: [
+    {
+      q: "Will you take furniture that is completely broken and cannot be used again?",
+      a: "Yes. Condition has no bearing on whether a piece is collected, only on where it goes afterwards. A wardrobe with a collapsed carcass or a sofa torn through to the foam is a routine collection, dismantled on site and separated into materials.",
+    },
+    {
+      q: "Should I break the furniture up myself to make it easier to collect?",
+      a: "No, and it usually makes the job harder. Loose panels and exposed fixings are more awkward and less safe to carry than a piece that is dismantled in a controlled order by a crew with the right tools. Leave it as it stands.",
+    },
+    {
+      q: "What happens to a sofa with mould on it?",
+      a: "It is wrapped in the room before it moves, kept separate from the rest of the load, and sent for disposal rather than recycling or donation. Mould rules out both of the better routes, and containing it matters most in a building with a shared lift.",
+    },
+    {
+      q: "Can you remove a table with a cracked or shattered glass top?",
+      a: "Yes. The glass is dealt with first, wrapped and removed as a separate item before the frame is touched, so nothing is carried through a hallway loose. Tell us it is glass when you book so the crew arrives with wrapping material.",
+    },
+    {
+      q: "My furniture was damaged by a water leak. Is that treated differently?",
+      a: "Operationally, yes. Water-damaged board is heavier than dry board and crumbles under a strap, so it is dismantled rather than carried whole, and it is usually loaded on its own to keep damp away from the rest. Photograph it before removal if you intend to claim for it.",
+    },
+    {
+      q: "Is broken flat-pack furniture worth anything as scrap?",
+      a: "The board itself has no scrap value, since particleboard and MDF cannot be recycled the way solid timber can. What is recovered is the metal: hinges, runners, rails and frames are separated out, which is why a piece is taken apart rather than crushed whole.",
+    },
+    {
+      q: "Can a broken piece be collected at the same time as a general clear-out?",
+      a: "Yes, and that is the more efficient booking. The damaged item is separated from the donatable items during loading rather than at the property, so putting a broken wardrobe on the same visit as a room clearance costs less than booking it on its own.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The thing that keeps broken furniture in a spare room for a year is not the cost of removing it. It is the sense that a damaged piece is somehow harder to deal with than a good one, when the opposite is true: there is no decision to make about where it should go.",
+    ],
+    [
+      "Photograph the damage, mention the floor, and let a ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " crew take it apart where it stands.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for a Damaged Piece",
+    paragraphs: [
+      [
+        "WhatsApp us a photo of the broken item with your area and floor. We will confirm a flat price, bring the tools to dismantle it in the room, and separate the timber, metal and foam for recycling after collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "The Greens", slug: "the-greens" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+  ],
+  relatedArticles: [
+    "old-furniture-removal-dubai",
+    "furniture-removal-cost-dubai",
+    "furniture-disposal-dubai",
+  ],
+};
+
+// ─── Freezer Removal Dubai ───────────────────────────────────────────────────
+const freezerRemovalDubai: BlogPost = {
+  slug: "freezer-removal-dubai",
+  title: "Freezer Removal Dubai: Defrosting, Draining and Getting It Out",
+  excerpt:
+    "A standalone freezer is not a fridge with a different label. What defrosting one properly involves, what to do with what is inside, and why a garage chest freezer is the hardest of them to move.",
+  seoTitle: "Freezer Removal Dubai | Chest & Upright Collection",
+  seoDescription:
+    "How freezer removal works in Dubai: the defrost and meltwater step that decides the job, what to do with spoiled contents, and why garage units are hardest.",
+  featuredImage: "/blog/freezer-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Person in a white t-shirt reaching into an open upright freezer built into white kitchen units, lifting out frozen packets from a shelf",
+  category: "Guides",
+  tags: [
+    "freezer removal Dubai",
+    "chest freezer disposal Dubai",
+    "upright freezer collection Dubai",
+    "deep freezer removal Dubai",
+    "appliance removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-26",
+  intro:
+    "A freezer is the one appliance you cannot book a crew for on the same day you decide to get rid of it. It has to be defrosted first, and a full chest freezer holds more water than most people expect. This guide covers how to prepare one, what to do with the contents, and why a freezer in a Dubai garage is the hardest version of this job.",
+  quickAnswer:
+    "Freezer removal in Dubai requires the unit to be emptied and defrosted before collection, usually 12 to 24 hours unplugged with the lid open and towels down. A crew then carries it out upright without breaking it open on site, and it goes to a route that recovers the refrigerant before the metal is recycled.",
+  body: [
+    { kind: "h2", text: "Which Freezers Get Collected" },
+    {
+      kind: "p",
+      spans: [
+        "Every domestic and light commercial format is collected, and the format is what determines how the unit leaves the room.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Chest freezers",
+          text: "The most common standalone unit in a Dubai villa, usually kept in a garage or utility room. Wide rather than tall, which makes doorways the constraint, and they hold the most ice of any format.",
+        },
+        {
+          label: "Upright and larder freezers",
+          text: "Fridge-shaped, single-purpose units with drawers or shelves inside. Easiest of the formats to move, since they tilt through a standard doorway and clear a passenger lift.",
+        },
+        {
+          label: "Drawer and under-counter freezers",
+          text: "Built into kitchen runs, so the unit has to be drawn out of its housing before it can be lifted. Worth checking whether a worktop overhangs it.",
+        },
+        {
+          label: "Deep freezers",
+          text: "Larger domestic and light commercial units, often found in villa stores and staff kitchens. Heavy enough that the route out gets planned before anything is lifted.",
+        },
+        {
+          label: "Display and glass-lid freezers",
+          text: "Retail and cafe units with a lit glass top or front. Collected as commercial appliances, with a compressor housing that frequently will not clear a standard door upright.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This guide is about standalone freezers rather than the freezer compartment of a fridge-freezer. If the unit you are removing is a combined fridge-freezer, ",
+        { text: "refrigerator removal", href: "/blog/refrigerator-removal-dubai" },
+        " covers that job, and ",
+        { text: "how to dispose of a fridge in Dubai", href: "/blog/how-to-dispose-of-a-fridge-in-dubai" },
+        " covers the decision side of it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The reason standalone freezers are worth treating separately is the contents. A fridge is emptied in five minutes because most of what is in it is perishable and gets used. A chest freezer holds months of food, which is exactly what makes the preparation harder.",
+      ],
+    },
+
+    { kind: "h2", text: "Defrosting: The Step That Decides the Job" },
+    {
+      kind: "p",
+      spans: [
+        "A freezer that has not been defrosted cannot be collected cleanly, and the problem is water rather than weight. Ice built up around the walls of a well-used chest freezer can run to several litres once it melts, and it will find the floor.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Unplug the unit and prop the lid or door open, ideally the evening before the collection slot.",
+        "Lay old towels around the base and inside the cabinet, and keep a shallow tray under the drain plug if the unit has one.",
+        "Leave it 12 to 24 hours. A lightly frosted upright clears in a few hours; a chest freezer with a thick ice wall needs overnight.",
+        "Do not chip the ice off with a knife or a screwdriver. Puncturing the interior lining releases what the disposal route is designed to capture, and it turns a recyclable unit into a problem.",
+        "Wipe the interior dry and secure the lid or tape the door shut once it is empty, so it cannot swing open on a staircase.",
+        "Take out loose baskets, wire dividers and glass shelves and stack them beside the unit.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai's ambient temperature helps here, which is the one advantage of doing this locally. A freezer left unplugged in an uncooled utility room in August defrosts considerably faster than the same unit would in a cool climate, and the overnight window is usually enough.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/freezer-removal-dubai-empty-interior.webp",
+      alt: "Interior of an emptied white freezer compartment with stacked ice cube trays on a wire shelf and a visible freezer temperature control dial",
+      caption:
+        "The target state before a crew arrives: empty, dry, defrosted, with loose trays and baskets taken out and stacked separately.",
+    },
+
+    { kind: "h2", text: "What to Do With What Is Inside" },
+    {
+      kind: "p",
+      spans: [
+        "This is the part that catches people out, and it is worth handling a day earlier than feels necessary. Frozen food is not collected with the appliance, and it cannot be left in a bin bag in a corridor in this climate.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Food still frozen solid can be moved to another freezer or given away that morning, and this is the only window in which that is realistic.",
+        "Anything that has begun to thaw should be bagged and put out with your normal household waste collection, double-bagged in the summer months.",
+        "A freezer that failed or lost power while nobody was home is a different problem. Contents will have spoiled, and the smell is the reason to bag them separately and get them out of the property before the appliance is touched.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The failed-freezer case is common in Dubai for two specific reasons: garage units run hard through the summer and fail in the months when spoilage happens fastest, and outgoing residents disconnect utilities before handover without emptying a freezer nobody had opened in weeks.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you are leaving the country and this is one item on a longer list, ",
+        { text: "house clearance for expats leaving the UAE", href: "/blog/house-clearance-expats-leaving-uae" },
+        " covers how to sequence the whole handover.",
+      ],
+    },
+
+    { kind: "h2", text: "Where Dubai Homes Keep Freezers, and Why It Matters" },
+    {
+      kind: "p",
+      spans: [
+        "The location of a freezer changes the job more than its size does. A 300-litre chest freezer in a kitchen is a straightforward two-person carry. The same unit in a villa garage often is not.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Where it sits", "What makes it harder", "What to arrange first"],
+      rows: [
+        [
+          "Villa garage",
+          "Often boxed in by stored items, and the unit has usually been there for years",
+          "Clear a route to the garage door before the slot",
+        ],
+        [
+          "Utility or laundry room",
+          "Narrow doorway and a tight turn into the corridor",
+          "Measure the doorway; remove the door leaf if the gap is close",
+        ],
+        [
+          "Maid's room or store",
+          "Smallest doors in the property, frequently with a fixed shelf above",
+          "Confirm the unit clears the frame upright",
+        ],
+        [
+          "Apartment kitchen",
+          "Service lift reservation and a protected route through a shared lobby",
+          "Book the service lift with building management in advance",
+        ],
+        [
+          "Balcony or terrace",
+          "Sun damage to the casing, and a threshold step to lift over",
+          "Check the seal and casing; expect it to be heavier than it looks",
+        ],
+      ],
+      caption:
+        "A freezer that has stood in one place for years is usually harder to extract than to lift. The route out is the part worth checking first.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The garage case deserves its own note, because it is the most common. A chest freezer in a garage in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "The Villa", href: "/areas/the-villa" },
+        " tends to be surrounded by everything that arrived after it. If that describes yours, a ",
+        { text: "garage clean out", href: "/blog/garage-clean-out-dubai" },
+        " in the same visit is usually the better booking.",
+      ],
+    },
+
+    { kind: "h2", text: "Commercial and Display Freezers" },
+    {
+      kind: "p",
+      spans: [
+        "Glass-lid display freezers, upright display cabinets and cafeteria deep freezers are collected as commercial appliances rather than household items, and two things change.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The first is scheduling: a shop or cafe freezer usually has to come out outside trading hours, and in a mall or a serviced building that means a loading-bay slot booked in advance. The second is scale, since a display unit is heavier, wider and frequently has a compressor housing that will not clear a standard doorway upright.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For a fuller kitchen or premises strip, ",
+        { text: "restaurant equipment removal", href: "/blog/restaurant-equipment-removal-dubai" },
+        " covers how a food and beverage site is cleared, and ",
+        { text: "commercial junk removal", href: "/blog/commercial-junk-removal-dubai" },
+        " covers other sectors.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/freezer-removal-dubai-display-freezers.webp",
+      alt: "Row of glass-lid commercial chest display freezers stocked with frozen products, with thick white frost built up along the interior walls",
+      caption:
+        "Frost this heavy on a display unit means a long defrost window. Commercial collections are scheduled around it rather than in spite of it.",
+    },
+
+    { kind: "h2", text: "What Happens to the Unit Afterwards" },
+    {
+      kind: "p",
+      spans: [
+        "A freezer is never broken up at the property. It is moved upright where the route allows, kept intact, and taken to a facility where the refrigerant and the insulation gases are recovered before anything is cut or crushed.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "After that recovery step, the unit is worth something as material. The cabinet and compressor are largely steel, copper and aluminium, and the compressor is the densest single piece of recoverable metal in most household appliances.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A freezer in genuine working order is a different conversation. If it cools properly and the seal is sound, it has a resale or donation route, and that is worth checking before booking a disposal. Our guide to ",
+        { text: "appliance removal cost", href: "/blog/appliance-removal-cost-dubai" },
+        " covers how a working unit changes the arithmetic.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A standalone freezer must be emptied and defrosted before collection, typically 12 to 24 hours unplugged.",
+    "Meltwater is the real risk rather than weight; towels down and a tray under the drain plug prevent floor damage.",
+    "Never chip ice off with a blade, since puncturing the lining ruins the unit's disposal route.",
+    "Frozen contents are not collected with the appliance and need dealing with a day earlier than feels necessary.",
+    "A garage chest freezer is usually harder to extract than to lift, because of what has been stacked around it.",
+    "Cooling units are kept intact until refrigerant and insulation gases are recovered, then recycled for steel and copper.",
+  ],
+  faqs: [
+    {
+      q: "How long before collection should I unplug the freezer?",
+      a: "The evening before is right for most units. A lightly frosted upright freezer clears in a few hours, while a chest freezer with a thick ice wall needs a full overnight window. Dubai's indoor temperatures speed this up compared with cooler climates.",
+    },
+    {
+      q: "What happens if the freezer has not fully defrosted when the crew arrives?",
+      a: "Partially melted ice means water on your floor and in the lift during the carry, so the crew will usually ask to reschedule rather than risk damage to a shared area. A remaining thin layer of frost is fine; standing water and a solid ice wall are not.",
+    },
+    {
+      q: "Can you take a chest freezer that is still full of spoiled food?",
+      a: "The appliance can be collected, but the contents need to come out first and go with your household waste rather than on the truck. In summer heat a sealed unit of spoiled food is best emptied and double-bagged a day ahead, then the cabinet wiped out.",
+    },
+    {
+      q: "Is a chest freezer harder to remove than an upright one?",
+      a: "Usually, for two reasons. A chest freezer is wider than a doorway is designed for and cannot be tilted through a tight turn the way an upright can, and it is normally kept in a garage or store where other items have been stacked around it over the years.",
+    },
+    {
+      q: "Do the wire baskets and shelves need to come out?",
+      a: "Yes, please take out loose baskets, dividers and any glass shelf and stack them beside the unit. Loose parts shift and rattle during a carry, and a glass shelf sliding inside a cabinet on a staircase is the most likely thing to break.",
+    },
+    {
+      q: "Can a working freezer be donated instead of scrapped?",
+      a: "Yes, if it genuinely cools and the door or lid seal is intact. A working unit has a resale or donation route that a failed one does not, so say at booking that it still works and it will be assessed for that rather than routed straight to disposal.",
+    },
+    {
+      q: "Do you remove display freezers from shops and cafes?",
+      a: "Yes, as a commercial collection. These are scheduled outside trading hours and often need a loading-bay slot arranged with building management first, since a display unit is heavier and wider than a domestic freezer and may not clear a doorway upright.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Freezer removal is one of the few household collections where the preparation matters more than the collection. The carry takes twenty minutes. The defrost takes a night, and skipping it is what turns a clean job into water down a corridor.",
+    ],
+    [
+      "Unplug it the evening before, deal with the contents first, and book an ",
+      { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+      " slot for the following morning.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup for Your Old Freezer",
+    paragraphs: [
+      [
+        "Message us on WhatsApp with the freezer type, the room it stands in and your area. We will confirm a price and a morning slot, tell you exactly how long to leave it unplugged, and carry it out without breaking it open on site.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Villa", slug: "the-villa" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+  ],
+  relatedArticles: [
+    "refrigerator-removal-dubai",
+    "how-to-dispose-of-a-fridge-in-dubai",
+    "appliance-removal-cost-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  garageCleanOutDubai,
+  brokenFurnitureRemovalDubai,
+  freezerRemovalDubai,
   weekendJunkRemovalDubai,
   junkRemovalTruckDubai,
   singleItemJunkRemovalDubai,
