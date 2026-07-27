@@ -22122,7 +22122,771 @@ const freezerRemovalDubai: BlogPost = {
   ],
 };
 
+// ─── Dishwasher Removal Dubai: Disconnecting and Collecting Built-In and Freestanding Machines ──
+export const dishwasherRemovalDubai: BlogPost = {
+  slug: "dishwasher-removal-dubai",
+  title: "Dishwasher Removal Dubai: Getting a Built-In or Freestanding Machine Out",
+  excerpt:
+    "A dishwasher is plumbed into the water supply and drain, and a built-in unit is usually screwed to the counter above it. Here's what comes apart first, and how the job changes for a fitted machine.",
+  seoTitle: "Dishwasher Removal Dubai | Built-In & Freestanding Collection",
+  seoDescription:
+    "Dishwasher removal in Dubai explained: disconnecting the water and drain, freeing a built-in machine from its cabinetry, and what happens after collection.",
+  featuredImage: "/blog/dishwasher-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Built-in dishwasher with its door ajar revealing wire racks, set into white kitchen cabinetry beside a central island",
+  category: "Guides",
+  tags: [
+    "dishwasher removal Dubai",
+    "dishwasher disposal Dubai",
+    "built-in dishwasher removal Dubai",
+    "appliance removal Dubai",
+    "kitchen appliance pickup Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-27",
+  intro:
+    "A dishwasher looks like it should slide straight out, and then you open the cabinet under the sink and find it plumbed in on two sides and screwed to the underside of the counter. This guide covers what has to be disconnected before a dishwasher can move, how a built-in machine differs from a freestanding one, and what happens to the unit once it's out.",
+  quickAnswer:
+    "Dishwasher removal in Dubai means disconnecting the cold water inlet, the drain hose and the power supply, then freeing a built-in unit from the mounting brackets under the counter before it can be eased out. Freestanding machines only need unplugging and rolling clear. A crew handles the whole sequence and takes the unit for recycling afterward.",
+  body: [
+    { kind: "h2", text: "Which Dishwashers Get Collected" },
+    {
+      kind: "p",
+      spans: [
+        "Almost every dishwasher in a Dubai kitchen falls into one of a few formats, and the format decides how much comes apart before it moves.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Built-in / integrated",
+          text: "Hidden behind a matching cabinet door, screwed to the counter above and fixed at the sides. The most common type in newer apartments and villas.",
+        },
+        {
+          label: "Semi-integrated",
+          text: "Fitted the same way as a full integrated unit, but with its own control panel visible along the top edge of the door.",
+        },
+        {
+          label: "Freestanding / slot-in",
+          text: "A standalone unit with a stainless steel or panelled front, pushed into a gap. Nothing to unscrew from the cabinetry.",
+        },
+        {
+          label: "Countertop / portable",
+          text: "Small units that sit on the counter and connect to the sink tap with an adaptor. The easiest of the four to remove.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This guide covers the dishwasher itself. If it's one machine among a full kitchen of appliances coming out together, ",
+        { text: "appliance removal in Dubai", href: "/blog/appliance-removal-dubai" },
+        " covers how a mixed load of fridges, ovens and washing machines is collected in one visit.",
+      ],
+    },
+
+    { kind: "h2", text: "Why a Dishwasher Needs More Than Unplugging" },
+    {
+      kind: "p",
+      spans: [
+        "A dishwasher isn't just wired in. It's plumbed to a cold water inlet, connected to a drain hose that usually runs into the sink's own waste pipe, and on a built-in model it's often hardwired to a dedicated circuit rather than plugged into a socket.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Turn off the isolation valve under the sink that feeds the dishwasher's water inlet.",
+        "Switch the machine off at the wall socket, or at the circuit if it's hardwired.",
+        "Disconnect the drain hose from where it joins the sink waste or the under-sink pipework, over a towel or shallow tray.",
+        "Loosen the water inlet fitting and let any residual water run into a bowl rather than the floor.",
+        "Remove the screws securing the top of the machine to the underside of the counter, if it's a built-in unit.",
+        "Ease the machine forward slowly on its rollers, checking nothing is still snagged on a hose or bracket.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Skip the water step and the most common outcome is a wet cabinet floor rather than any real damage, but it's an avoidable mess. A hardwired unit is the one part of this worth leaving to the crew rather than attempting yourself, since cutting into a live circuit is not a job to improvise.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/dishwasher-removal-dubai-under-sink-disconnect.webp",
+      alt: "Close-up of a person's hands adjusting a copper pipe fitting inside a teal-painted kitchen cabinet, disconnecting a water supply line",
+      caption:
+        "The isolation valve and drain connection usually sit inside the cabinet next to the dishwasher, not behind the machine itself.",
+    },
+
+    { kind: "h2", text: "Built-In vs Freestanding: Why Extraction Differs" },
+    {
+      kind: "table",
+      headers: ["Factor", "Built-in / integrated", "Freestanding"],
+      rows: [
+        ["Fixed to the counter", "Yes, with screws through the top edge", "No"],
+        ["Cabinet door", "A matching door panel is clipped to the machine's own front", "The machine's own front is the visible face"],
+        ["Feet adjustment", "Levelled precisely to sit flush with surrounding units", "Levelled but not fitted to a gap"],
+        ["Typical extraction time", "10 to 20 minutes once disconnected", "Under 5 minutes once disconnected"],
+      ],
+      caption:
+        "A built-in machine is fixed in three places, not one. Missing a screw is the usual reason an extraction stalls halfway.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The cabinet door on an integrated model is worth a specific mention. It's clipped or screwed to brackets on the dishwasher's own front, not part of the surrounding cabinetry, so it comes away with the machine rather than staying fixed to the kitchen.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/dishwasher-removal-dubai-built-in-rack.webp",
+      alt: "Dishwasher door fully open showing the extended upper wire rack, built into a run of white kitchen cabinetry",
+      caption: "A built-in unit sits flush with the counter line until the mounting screws above the door are removed.",
+    },
+
+    { kind: "h2", text: "Replacing an Old Dishwasher" },
+    {
+      kind: "p",
+      spans: [
+        "The most common trigger is a straight swap: a new machine is arriving and the old one needs to be gone first, ideally the same morning so there's no gap without a working dishwasher. Booking the old unit's collection for the morning of delivery is the smoothest way to run it.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Remove loose items from the racks and cutlery basket so nothing rattles or falls out during the carry.",
+        "Turn off the isolation valve under the sink the night before, if you're comfortable doing so.",
+        "Clear a path from the kitchen to the door or lift, including anything left on the floor after the old machine comes out.",
+        "Have your delivery time for the new machine ready so the visit can be timed against it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the dishwasher is coming out as part of a wider kitchen refit rather than a like-for-like swap, it's worth being clear on scope. We collect the appliance itself once it's disconnected, not cabinetry, worktops or plumbing alterations, which sit with a kitchen fitter or licensed contractor rather than a removal crew.",
+      ],
+    },
+
+    { kind: "h2", text: "Apartments, Villas and Access" },
+    {
+      kind: "p",
+      spans: [
+        "A dishwasher is light enough that access rarely becomes the obstacle it can be with a fridge or a washing machine. In an apartment in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " or ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", the unit travels through the kitchen door and into a passenger lift without issue. In a villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", the only real question is whether it exits through the kitchen or a side utility door, which is worth mentioning when you book.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The one exception is a kitchen island installation, common across newer developments in ",
+        { text: "JVC", href: "/areas/jvc" },
+        " and ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        ", where a dishwasher fitted into the island rather than a wall run can mean plumbing that approaches from below rather than the side. Flag that layout when you book so the crew brings the right approach.",
+      ],
+    },
+
+    { kind: "h2", text: "What Happens to an Old Dishwasher After Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A dishwasher is broken into material streams rather than tipped whole. The stainless steel tub, the motor, the pump and the circuit board are recovered as metal and electronic scrap, and the plastic housing is the only part that tends to end up as genuine disposal.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A machine that still runs is a different case. If it's in working order and being replaced for a bigger or newer model, it's worth mentioning at booking so it can be assessed for reuse rather than routed straight to scrap. Our guide to ",
+        { text: "appliance removal cost", href: "/blog/appliance-removal-cost-dubai" },
+        " covers how a working appliance changes the pricing.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A dishwasher is plumbed to a water inlet and a drain hose, and a built-in unit is also screwed to the underside of the counter.",
+    "The isolation valve and drain connection are usually inside the cabinet beside the machine, not behind it.",
+    "Built-in units take 10 to 20 minutes to free once disconnected; freestanding units take under 5.",
+    "A hardwired built-in machine's power connection is best left to the crew rather than attempted yourself.",
+    "Kitchen refits and cabinetry work sit outside the scope of an appliance collection.",
+    "Most of an old dishwasher is recovered as metal and electronic scrap rather than sent to disposal.",
+  ],
+  faqs: [
+    {
+      q: "Do I need a plumber before you collect my dishwasher?",
+      a: "No. Our crew disconnects the water inlet and drain hose as part of the collection. The only exception is a hardwired built-in unit's power connection, which we also handle rather than requiring you to arrange an electrician.",
+    },
+    {
+      q: "Can you remove a built-in dishwasher without damaging the cabinet door?",
+      a: "Yes. The cabinet door on an integrated model is fixed to brackets on the dishwasher's own front rather than the surrounding cabinetry, so it's unscrewed carefully and comes away with the machine.",
+    },
+    {
+      q: "How long does it take to remove a dishwasher?",
+      a: "A freestanding unit is out in a few minutes once unplugged. A built-in machine takes 10 to 20 minutes, most of it spent freeing the mounting screws under the counter and disconnecting the plumbing.",
+    },
+    {
+      q: "Do you take dishwashers that still work?",
+      a: "Yes. Mention at booking that the unit is working and it will be assessed for reuse rather than sent straight for scrap. Most working dishwashers are being replaced for size or features, not because they've failed.",
+    },
+    {
+      q: "Can you collect a dishwasher alongside other kitchen appliances?",
+      a: "Yes, and it's more efficient to. A dishwasher, oven and fridge coming out together for a kitchen swap are collected in a single visit rather than three separate ones.",
+    },
+    {
+      q: "Do you do the plumbing work for a kitchen renovation?",
+      a: "No. We collect the disconnected dishwasher itself. Cabinetry removal, worktop work and new plumbing installation are a kitchen fitter's job, not a removal crew's.",
+    },
+    {
+      q: "What happens if there's water left in the machine?",
+      a: "A small amount is normal and is caught with a towel during disconnection. It's the isolation valve step that matters most, since forgetting it is what leads to water still running through the inlet hose.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A dishwasher isn't a heavy item, but it's a connected one, and that's what turns a five-minute job into a stalled one if the water and mounting screws are missed.",
+    ],
+    [
+      "Send us a photo of the machine and whether it's built-in or freestanding, and we'll confirm a price and a slot for ",
+      { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+      " that fits around your delivery day.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Old Dishwasher",
+    paragraphs: [
+      [
+        "WhatsApp us a photo of the dishwasher, tell us if it's built-in or freestanding, and let us know your delivery date if you're swapping it out. We'll confirm one flat price and disconnect, remove and recycle it in a single visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "appliance-removal-dubai",
+    "household-appliance-pickup-dubai",
+    "washing-machine-removal-dubai",
+  ],
+};
+
+// ─── Oven Removal Dubai: Electric and Gas Ovens, Cookers and Hobs ────────────
+export const ovenRemovalDubai: BlogPost = {
+  slug: "oven-removal-dubai",
+  title: "Oven Removal Dubai: Electric and Gas Ovens, Cookers and Hobs",
+  excerpt:
+    "An electric oven is a simple unplug. A gas oven or hob is not, and treating the two the same is where problems start. Here's how oven removal works in Dubai.",
+  seoTitle: "Oven Removal Dubai | Electric & Gas Oven Collection",
+  seoDescription:
+    "Oven removal in Dubai explained: why gas ovens and hobs need isolating before collection, how built-in units differ from range cookers, and what's out of scope.",
+  featuredImage: "/blog/oven-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Built-in single oven set beneath a gas hob with an extractor fan above, in a grey and white kitchen",
+  category: "Guides",
+  tags: [
+    "oven removal Dubai",
+    "cooker removal Dubai",
+    "gas hob disposal Dubai",
+    "built-in oven collection Dubai",
+    "appliance removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-27",
+  intro:
+    "An old oven is one appliance where guessing gets people into trouble. An electric oven is a straightforward unplug and lift. A gas oven, cooker or hob is a different job, because the gas connection has to be made safe before anyone touches it. This guide covers both, how a built-in unit differs from a range cooker, and what a crew needs from you to collect one.",
+  quickAnswer:
+    "Oven removal in Dubai covers electric and gas ovens, range cookers and hobs. Electric units only need unplugging or isolating at the circuit. Gas units must have the supply isolated by a qualified gas technician first, since a junk removal crew does not disconnect a live gas line. Once safe, the unit is lifted out and recycled.",
+  body: [
+    { kind: "h2", text: "Which Ovens, Cookers and Hobs Get Collected" },
+    {
+      kind: "p",
+      spans: [
+        "Dubai kitchens carry a wide mix of cooking appliances, and the type dictates both the disconnection step and how the unit comes out of its housing.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Built-in single or double oven",
+          text: "Set into a housing at eye level or under the counter, common in villas and newer apartments. Lifted out of its cabinet once free.",
+        },
+        {
+          label: "Range cooker",
+          text: "Oven and hob combined into one freestanding unit. Heavier than a built-in oven and always a two-person lift.",
+        },
+        {
+          label: "Gas hob / cooktop",
+          text: "Set into the counter, connected to a gas supply that has to be isolated before the hob can be freed.",
+        },
+        {
+          label: "Electric or induction hob",
+          text: "Set into the counter the same way, but wired rather than piped, so isolation is a circuit rather than a gas job.",
+        },
+        {
+          label: "Countertop mini oven",
+          text: "A freestanding benchtop unit that only needs unplugging, the simplest of the group.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If your oven is one of several appliances coming out for a kitchen swap, ",
+        { text: "appliance removal in Dubai", href: "/blog/appliance-removal-dubai" },
+        " covers how a fridge, dishwasher and oven are collected together in one visit.",
+      ],
+    },
+
+    { kind: "h2", text: "Electric vs Gas: Why the Disconnection Differs" },
+    {
+      kind: "p",
+      spans: [
+        "An electric oven or hob is unplugged, or switched off and isolated at its dedicated circuit if it's hardwired. Nothing else has to happen before it can be lifted out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A gas cooker or hob is a different case. The supply has to be shut off and the connection safely capped by a qualified gas technician before the unit is disconnected from the pipework. This isn't a step our crew carries out, in the same way a split air conditioner's refrigerant line needs an ",
+        { text: "AC technician", href: "/blog/air-conditioner-removal-dubai" },
+        " rather than a removal crew. Once the gas line is made safe, we take it from there.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "A qualified gas technician shuts off and safely caps the gas connection to the cooker or hob.",
+        "You send photos of the unit, along with whether it's built-in, a range cooker or a hob, and where it sits.",
+        "One flat price is confirmed and a collection slot is booked.",
+        "The crew lifts, carries and loads the unit, handling glass or ceramic surfaces flat and padded.",
+        "The unit is broken into material streams and recycled.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/oven-removal-dubai-gas-burner-knob.webp",
+      alt: "Hand turning a control knob beside a lit gas burner with a frying pan on a black stovetop",
+      caption: "A gas hob's supply is isolated at the source before removal, not left connected until collection day.",
+    },
+
+    { kind: "h2", text: "Built-In Ovens vs Range Cookers" },
+    {
+      kind: "table",
+      headers: ["Factor", "Built-in oven", "Range cooker"],
+      rows: [
+        ["How it's fixed", "Screwed into a cabinet housing", "Freestanding, slotted between counters"],
+        ["Typical weight", "Manageable for two people", "Noticeably heavier, always a two-person lift"],
+        ["Hob included", "No, usually a separate unit above or beside it", "Yes, oven and hob in one appliance"],
+        ["Common location", "Eye-level housing or under-counter", "Ground level, between cabinetry runs"],
+      ],
+      caption: "A range cooker's extra weight is the main reason it changes how the crew approaches the lift.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Glass and ceramic hobs deserve their own mention regardless of fuel type. They're handled flat and padded rather than tilted on an edge, since a chip on the surface can spread into a crack under its own weight during transport.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/oven-removal-dubai-built-in-double-oven.webp",
+      alt: "Kitchen with a stainless steel double oven and gas cooktop built into wood cabinetry beneath an extractor hood",
+      caption: "A double oven housing is unscrewed from the cabinet frame before the unit is drawn forward.",
+    },
+
+    { kind: "h2", text: "What's Out of Scope: Kitchen Renovations" },
+    {
+      kind: "p",
+      spans: [
+        "An old oven often comes out because a kitchen is being refitted, and it's worth being clear about where the line sits. We collect the disconnected appliance itself, whether that's a straight swap or one part of a wider refit.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cabinetry removal, worktop cutting, new gas pipework and tiling are construction work and need a licensed contractor, not a junk removal crew. If your kitchen job involves both, book the appliance collection around the contractor's own schedule rather than expecting one visit to cover everything.",
+      ],
+    },
+
+    { kind: "h2", text: "Villas, Apartments and Getting the Unit Out" },
+    {
+      kind: "p",
+      spans: [
+        "A built-in oven in a villa kitchen in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " comes out through a standard kitchen door with no real obstacle. In a tower apartment in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " or ",
+        { text: "Al Furjan", href: "/areas/al-furjan" },
+        ", the same unit is a two-person carry through a corridor and into a service lift, which is worth flagging if the lift needs booking with building management.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Range cookers are the case worth planning for specifically, since the extra weight makes stairs or a tight kitchen doorway a genuinely two-person job rather than a formality.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Confirm the gas technician has isolated and capped the supply before your collection slot, if it's a gas unit.",
+        "Remove oven racks, trays and any loose grates from a hob so they don't shift during the carry.",
+        "Wipe down grease or spills so the unit can be handled cleanly.",
+        "Mention any service lift booking your building requires, so the crew arrives with the right window confirmed.",
+      ],
+    },
+
+    { kind: "h2", text: "What Happens to an Old Oven After Collection" },
+    {
+      kind: "p",
+      spans: [
+        "An oven or hob is broken into material streams once it's collected. The steel casing, oven cavity and any cast iron burner components are recycled as metal, glass panels are separated for their own recycling stream, and control boards and igniters are treated as electronic waste rather than general scrap.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you're replacing rather than removing after a breakdown, our guide to ",
+        { text: "appliance removal cost", href: "/blog/appliance-removal-cost-dubai" },
+        " covers how the price changes when the old unit still works.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Electric ovens and hobs only need unplugging or isolating at the circuit before collection.",
+    "Gas ovens, cookers and hobs need the supply isolated by a qualified gas technician first; a removal crew does not disconnect a live gas line.",
+    "A range cooker is heavier than a built-in oven and always needs two people to lift.",
+    "Glass and ceramic hobs are handled flat and padded rather than tilted, to avoid a chip spreading into a crack.",
+    "Cabinetry, worktop and gas pipework changes are construction work and sit outside an appliance collection.",
+    "Most of an old oven is recovered as metal, glass and electronic scrap rather than sent to disposal.",
+  ],
+  faqs: [
+    {
+      q: "Can you disconnect my gas oven for me?",
+      a: "No, the gas supply itself must be isolated and capped by a qualified gas technician before we collect the unit. Once that's done, we handle the lifting, carrying and recycling.",
+    },
+    {
+      q: "Is an electric oven easier to remove than a gas one?",
+      a: "Yes. An electric oven only needs unplugging or isolating at its circuit, with nothing else to arrange beforehand. A gas unit needs the technician step first.",
+    },
+    {
+      q: "Do you remove range cookers?",
+      a: "Yes, as a two-person lift given their extra weight compared with a built-in oven. Mention that it's a range cooker when you book so the right crew size is scheduled.",
+    },
+    {
+      q: "Can you take a cracked glass hob?",
+      a: "Yes. A cracked or chipped hob is collected the same way as an intact one, laid flat and padded rather than tilted, so the damage doesn't spread further during the carry.",
+    },
+    {
+      q: "Do you handle the kitchen renovation around my old oven?",
+      a: "No. We collect the disconnected appliance itself. Cabinetry, worktop and gas pipework work belongs to a licensed contractor, not a junk removal crew.",
+    },
+    {
+      q: "Can an oven be collected with other kitchen appliances?",
+      a: "Yes, and it's usually more efficient. An oven, hob, dishwasher and fridge coming out for the same refit are collected together in one visit rather than several.",
+    },
+    {
+      q: "What happens to an old oven after it's collected?",
+      a: "It's broken into material streams: the steel casing and cast iron parts go for metal recycling, glass panels are recycled separately, and control boards are treated as electronic waste.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The gas step is the one detail that changes an oven removal from a same-visit job into a two-stage one, and knowing that before you book saves a wasted trip.",
+    ],
+    [
+      "Once an electric unit is unplugged or a gas line is isolated, send us a photo and we'll confirm a price for ",
+      { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+      " and a slot that works for you.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Old Oven or Cooker",
+    paragraphs: [
+      [
+        "WhatsApp us a photo of the unit, tell us if it's electric or gas, and let us know if it's a built-in oven, a range cooker or a hob. We'll confirm one flat price and bring a crew sized for the job.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Motor City", slug: "motor-city" },
+  ],
+  relatedArticles: [
+    "appliance-removal-dubai",
+    "air-conditioner-removal-dubai",
+    "appliance-removal-cost-dubai",
+  ],
+};
+
+// ─── Water Heater Removal Dubai: Draining, Disconnecting and Collection ─────
+export const waterHeaterRemovalDubai: BlogPost = {
+  slug: "water-heater-removal-dubai",
+  title: "Water Heater Removal Dubai: Draining a Full Tank Before It Can Move",
+  excerpt:
+    "A full water heater tank is far heavier than its size suggests, and lifting one before it's drained is how floors get flooded. Here's how removal works.",
+  seoTitle: "Water Heater Removal Dubai | Tank & Wall Unit Collection",
+  seoDescription:
+    "Water heater removal in Dubai explained: why a tank must be drained before it moves, how storage and wall units differ, and what happens after collection.",
+  featuredImage: "/blog/water-heater-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "White cylindrical storage water heater tank standing beside a washing machine in a small utility storage room",
+  category: "Guides",
+  tags: [
+    "water heater removal Dubai",
+    "water heater disposal Dubai",
+    "hot water tank removal Dubai",
+    "geyser removal Dubai",
+    "appliance removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-27",
+  intro:
+    "A water heater is the appliance people most often try to lift before checking what's inside it. A full storage tank holds far more weight in water than it looks like it should, and moving one without draining it first is how a utility room floods. This guide covers how draining and disconnection work, how a storage tank differs from a compact wall unit, and where Dubai homes typically keep them.",
+  quickAnswer:
+    "Water heater removal in Dubai requires the tank to be drained and disconnected from its water and power or gas supply before it can be lifted, since a full storage tank is far heavier than an empty one. A compact wall-mounted unit only needs isolating and unplumbing. A crew handles both, then recycles the tank and internal components.",
+  body: [
+    { kind: "h2", text: "Which Water Heaters Get Collected" },
+    {
+      kind: "p",
+      spans: [
+        "Dubai homes run a mix of formats, and how much water a unit holds is what decides whether draining matters before it moves.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Electric storage tank",
+          text: "A cylindrical tank holding anywhere from around 30 to 300 litres, common in villa store rooms and apartment utility cupboards. Must be drained before it's moved.",
+        },
+        {
+          label: "Instant / tankless wall unit",
+          text: "A compact box that heats water on demand rather than storing it. Holds almost nothing, so draining isn't the issue.",
+        },
+        {
+          label: "Gas water heater",
+          text: "Works like an electric storage tank but needs its gas supply isolated by a qualified technician first, the same rule that applies to a gas oven or hob.",
+        },
+        {
+          label: "Solar-assisted tank",
+          text: "A storage tank with a roof-mounted collector feeding it and an electric element as backup, common in villa communities. Drained the same way as a standard tank.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This guide is about the standalone household unit. A building's central hot water system is part of the property's own infrastructure rather than a household appliance, and sits with the building's own contractors rather than a removal crew.",
+      ],
+    },
+
+    { kind: "h2", text: "Why a Full Tank Can't Just Be Unplugged" },
+    {
+      kind: "p",
+      spans: [
+        "A 100-litre storage tank holds 100 kilograms of water on top of its own weight, which is why lifting one before it's drained is one of the more common ways a utility room floor ends up soaked or a back gets strained.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Switch off the power at the isolation switch, or the gas supply if it's a gas unit, and let the tank cool if it's been running recently.",
+        "Close the cold water inlet valve feeding the tank.",
+        "Connect a hose to the drain valve near the base and run it to a floor drain or a large container.",
+        "Open the drain valve and, if the tank has one, the pressure relief valve to help it empty fully.",
+        "Once empty, disconnect the inlet and outlet pipe unions.",
+        "Lift the tank out once it's confirmed empty and disconnected.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A tank that's just been used will still hold hot water, so give it time to cool before opening the drain valve. This is the one step worth leaving entirely to the crew if the tank has recently been running, since a rushed drain with hot water is how scalds happen.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/water-heater-removal-dubai-plumber-disconnect.webp",
+      alt: "Plumber in blue overalls using a wrench on a metal pipe fitting during a plumbing disconnection",
+      caption: "The inlet and outlet unions are freed only after the tank has been fully drained, not before.",
+    },
+
+    { kind: "h2", text: "Where Dubai Homes Keep Them" },
+    {
+      kind: "table",
+      headers: ["Location", "What makes it harder", "What to arrange first"],
+      rows: [
+        ["Villa store or plant room", "Often boxed in among other stored items", "Clear a path to the tank before the slot"],
+        ["Apartment utility cupboard", "Tight space, sometimes above a washing machine", "Confirm the cupboard door swing and corridor width"],
+        ["Under-sink or bathroom cabinet", "Small compact units, easiest to access", "Little preparation needed beyond isolating the supply"],
+        ["Villa roof", "Solar-assisted tanks are heavier and need a two-person carry down", "Confirm safe roof access before the visit"],
+      ],
+      caption: "A compact wall unit is a straightforward job almost anywhere it sits. A full storage tank is not.",
+    },
+    {
+      kind: "image",
+      src: "/blog/water-heater-removal-dubai-wall-mounted-unit.webp",
+      alt: "Compact wall-mounted white water heater installed above a washing machine in a tiled bathroom utility corner",
+      caption: "A compact wall unit like this holds little water, so isolating the supply is usually the only prep needed.",
+    },
+
+    { kind: "h2", text: "Apartments, Villas and Booking the Job" },
+    {
+      kind: "p",
+      spans: [
+        "In a tower apartment in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " or ",
+        { text: "Al Furjan", href: "/areas/al-furjan" },
+        ", the tank has to clear a corridor and a service lift, so knowing the floor and cupboard size in advance helps the crew plan the carry. In a villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "Mudon", href: "/areas/mudon" },
+        ", access is usually more forgiving, though a roof-mounted solar tank still needs a careful, planned descent.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A water heater rarely comes out on its own. It's often part of a bathroom refit, a villa store clean-out, or a straight swap when the old tank starts leaking, so mention what else is being cleared when you book.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Note the tank's rough size or litre rating if it's marked on the unit, so the crew knows what to expect.",
+        "Isolate the power or gas supply beforehand if you can do so safely.",
+        "Clear a path to the tank, especially in a villa store room where items tend to collect around it.",
+        "Mention if the tank has been leaking, since a damaged unit can hold less water than its rated size but still needs draining first.",
+      ],
+    },
+
+    { kind: "h2", text: "What Happens to an Old Water Heater After Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Once a tank is confirmed empty, it's kept intact for transport rather than opened on site. At the recycling stage, the steel outer casing and inner tank are separated for metal recovery, the copper heating element and internal coil are recovered as high-value scrap, and the foam insulation between the layers is the only part that tends to end up as genuine disposal.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A unit that's being upgraded rather than replaced because it failed is worth flagging at booking. Our guide to ",
+        { text: "appliance removal cost", href: "/blog/appliance-removal-cost-dubai" },
+        " covers how a still-working appliance is priced differently from a broken one.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A full storage tank must be drained before it's lifted; a 100-litre tank alone adds 100 kilograms of water weight.",
+    "Compact wall-mounted units hold little water, so isolating the supply is usually the only preparation needed.",
+    "Gas water heaters need the gas supply isolated by a qualified technician first, the same rule as a gas oven or hob.",
+    "Let a recently used tank cool before draining it, since a rushed drain with hot water inside is how scalds happen.",
+    "A building's central hot water system is part of the property's own infrastructure, not a household appliance collection.",
+    "The steel tank and copper heating element are recovered as metal scrap; insulation foam is the main part that becomes disposal.",
+  ],
+  faqs: [
+    {
+      q: "Do I need to drain the tank myself before you arrive?",
+      a: "No, our crew handles the draining as part of the collection. Isolating the power or gas supply beforehand, if you can do so safely, speeds up the visit but isn't required.",
+    },
+    {
+      q: "How heavy is a full water heater tank?",
+      a: "A 100-litre tank holds around 100 kilograms of water on top of its own weight, which is why it has to be drained before anyone attempts to lift it.",
+    },
+    {
+      q: "Do you disconnect a gas water heater?",
+      a: "The gas supply itself must be isolated by a qualified gas technician first. Once that's done, we drain, disconnect and remove the tank the same way as an electric unit.",
+    },
+    {
+      q: "Can you remove a water heater from a villa roof?",
+      a: "Yes, where it's safely accessible. Roof-mounted solar-assisted tanks are heavier than a standard unit, so a crew of two or more carries it down carefully rather than treating it as a one-person job.",
+    },
+    {
+      q: "Do you remove central or building hot water systems?",
+      a: "No. Central systems are part of the building's infrastructure and sit with the property's own contractors. We collect standalone household units, whether a storage tank or a compact wall unit.",
+    },
+    {
+      q: "Is a compact wall-mounted unit easier to remove than a tank?",
+      a: "Yes, considerably. It holds little water, so there's no draining wait, and it's usually a single-person job once the supply is isolated and the pipe unions are disconnected.",
+    },
+    {
+      q: "What happens to the water heater after it's collected?",
+      a: "The steel casing and inner tank are recycled as metal, the copper heating element and coil are recovered separately as higher-value scrap, and the insulation foam is the only part that typically ends up as disposal.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A water heater is one of the few appliances where the preparation, not the lift, is what takes the time. Drain it properly and the removal itself is routine.",
+    ],
+    [
+      "Tell us whether it's a storage tank or a wall unit, isolate the supply if you can do so safely, and book a slot for ",
+      { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+      ".",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup for Your Old Water Heater",
+    paragraphs: [
+      [
+        "WhatsApp us the tank type, its rough size and where it's installed. We'll confirm a flat price and a slot, drain and disconnect it safely, and take it away for recycling.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "air-conditioner-removal-dubai",
+    "freezer-removal-dubai",
+    "appliance-removal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  dishwasherRemovalDubai,
+  ovenRemovalDubai,
+  waterHeaterRemovalDubai,
   garageCleanOutDubai,
   brokenFurnitureRemovalDubai,
   freezerRemovalDubai,
