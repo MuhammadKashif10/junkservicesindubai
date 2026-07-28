@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "dishwasher-removal-dubai",
-  "oven-removal-dubai",
-  "water-heater-removal-dubai",
+  "relocation-clearance-dubai",
+  "deceased-estate-clearance-dubai",
+  "hoarder-house-clearance-dubai",
 ];
 
 function loadContent() {

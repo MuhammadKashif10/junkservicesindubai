@@ -22883,7 +22883,789 @@ export const waterHeaterRemovalDubai: BlogPost = {
   ],
 };
 
+// ─── Relocation Clearance Dubai: Clearing What the Movers Don't Take ─────────
+export const relocationClearanceDubai: BlogPost = {
+  slug: "relocation-clearance-dubai",
+  title: "Relocation Clearance Dubai: Clearing What the Movers Don't Take",
+  excerpt:
+    "What relocation clearance covers in Dubai, how it differs from a full house clearance and from your moving company, how to sequence the two visits, and what changes between a local move and a cross-border relocation.",
+  seoTitle: "Relocation Clearance Dubai | What Movers Don't Take",
+  seoDescription:
+    "Relocation clearance in Dubai: splitting what ships with your movers from what a crew clears, how to sequence both visits, and local versus cross-border moves.",
+  featuredImage: "/blog/relocation-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Woman in an orange sweater packing a cardboard box in a sunlit, mostly empty room during a house move",
+  category: "Guides",
+  tags: [
+    "relocation clearance Dubai",
+    "moving house Dubai",
+    "relocation junk removal Dubai",
+    "house move clearance Dubai",
+    "corporate relocation Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-28",
+  updatedAt: "2026-07-28",
+  intro:
+    "Relocation clearance is the job that runs alongside a house move: clearing everything that isn't going with the movers, so the old property is left empty and the new one doesn't fill up with things you meant to leave behind. It applies to a move within Dubai just as much as a move abroad, and it is a different job from both the shipping company and a full house clearance. This guide covers what it includes, how to sequence it around your movers, and what changes between a local move and a cross-border one.",
+  quickAnswer:
+    "Relocation clearance in Dubai is a collection service that runs alongside a house move, clearing furniture, appliances and clutter that isn't going with your shipment. A crew works around your movers' visit, taking away everything you're not keeping so the old property is emptied and the new one starts uncluttered, whether you're relocating locally or abroad.",
+  body: [
+    { kind: "h2", text: "What Relocation Clearance Covers" },
+    {
+      kind: "p",
+      spans: [
+        "A house move produces two piles: what goes with you, and what doesn't. Relocation clearance handles the second pile. A crew comes to the property, separately from your movers, and takes away the furniture, appliances and general clutter you've decided not to bring, so you aren't left storing it, selling it in a rush, or leaving it for the next tenant to deal with.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It sits between two other services. Your moving or shipping company handles the items you're keeping, packing and transporting them to the new address. A ",
+        { text: "full house clearance", href: "/blog/full-house-clearance-dubai" },
+        " empties a property completely, with nothing kept back. Relocation clearance is the job in between: some things ship, and everything else gets cleared in the same visit window.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A new job posting in another city or country, with a start date to work back from.",
+        "Upgrading to a larger villa or apartment within Dubai and not carrying old furniture into the new one.",
+        "A corporate transfer with the new office confirming a fixed relocation date.",
+        "Downsizing into a smaller home once furniture no longer fits the new floor plan.",
+        "A lease ending in one community while the next one starts in another, with a short overlap to work with.",
+      ],
+    },
+
+    { kind: "h2", text: "Relocation Clearance vs a Full House Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "The difference is scope, not size. A full clearance treats every item in the property the same way: it all goes, because nothing is being kept. A relocation clearance treats the property as two categories from the start, keepers and leavers, and only the second category is the crew's job.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That distinction changes how the visit is briefed. A full clearance crew works room by room without needing your input on individual items. A relocation clearance crew needs the keep/clear split confirmed before they start, usually from a walkthrough or a labelled-room system, so nothing you're shipping gets loaded onto the wrong vehicle by mistake.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/relocation-clearance-dubai-labeled-boxes.webp",
+      alt: "Cardboard boxes labelled Kitchen stacked beside a dust-sheet-covered armchair in a Dubai apartment being packed for a move",
+      caption:
+        "Labelling what's shipping keeps the two crews working from the same plan, rather than guessing room by room.",
+    },
+
+    { kind: "h2", text: "Sequencing the Clearance Around Your Movers" },
+    {
+      kind: "p",
+      spans: [
+        "Getting the order right is what keeps a relocation from turning into two overlapping, confusing visits. Most properties follow the same sequence.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "A walkthrough confirms what's shipping, what's being sold or donated separately, and what the clearance crew is taking.",
+        "The moving company packs and removes everything on the shipping list first, working room by room.",
+        "Once the movers have left, the relocation clearance crew arrives to a property holding only what's left behind.",
+        "The crew clears furniture, appliances and loose items, sorting for resale, donation and recycling as they go.",
+        "A final sweep checks storage rooms, balconies and the garage, the spaces a shipping-day walkthrough tends to skip.",
+        "The property is handed back empty, ready for a landlord or agent inspection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A heavily cluttered property sometimes runs this in reverse. If loose junk is blocking access to the items being shipped, a short clearance pass beforehand clears the path so the movers aren't packing around obstacles on the day.",
+      ],
+    },
+
+    { kind: "h2", text: "Local Moves Within Dubai vs Cross-Border Relocations" },
+    {
+      kind: "p",
+      spans: [
+        "A relocation clearance works the same way whether the new address is ten minutes away or a different country, but the pressure points differ.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Scenario", "Timing pressure", "Coordination point", "Typical scope"],
+      rows: [
+        ["Local move within Dubai", "Lower, often a few days' overlap between leases", "Old and new building access on the same day", "Furniture and appliances not fitting the new layout"],
+        ["Cross-border relocation for work", "Fixed by a flight or a start date abroad", "Movers must finish before the clearance, no second visit possible", "Whole property, since almost nothing beyond the shipment stays"],
+        ["Corporate transfer with company movers", "Set by the employer's relocation schedule", "Company-appointed movers work to their own deadline", "Coordinated around the shipping company's packing list"],
+      ],
+      caption:
+        "A cross-border move has less room to fix a scheduling mistake than a local one, since there's no second visit once you've left.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you're leaving the UAE permanently rather than relocating to a new address, the flight-date sequencing and remote handover questions are covered in more depth in our guide to ",
+        { text: "house clearance for expats leaving the UAE", href: "/blog/house-clearance-expats-leaving-uae" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "What Typically Gets Cleared During a Relocation" },
+    {
+      kind: "p",
+      spans: [
+        "The exact list depends on what's shipping, but most relocation clearances draw from the same categories.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Furniture staying behind",
+          text: "Sofas, beds and wardrobes that won't fit the new home's layout or aren't worth shipping.",
+        },
+        {
+          label: "Appliances being replaced",
+          text: "Washing machines, fridges and other white goods left for a new landlord or swapped for new ones on arrival.",
+        },
+        {
+          label: "Garage, store room and balcony overflow",
+          text: "The accumulated items a shipping-day walkthrough often misses, from villa garages to apartment storage cages.",
+        },
+        {
+          label: "Anything the new home doesn't need",
+          text: "Duplicate furniture, outgrown children's items and fittings sized for a different floor plan.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/relocation-clearance-dubai-leftover-pile.webp",
+      alt: "Pile of assorted cardboard boxes stacked in the corner of an otherwise empty white room after a move",
+      caption:
+        "What's left once the shipment is gone is usually more than people expect, especially from garages and storage rooms.",
+    },
+
+    { kind: "h2", text: "Preparing for a Relocation Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "A little preparation keeps the two visits, movers and clearance, from tripping over each other.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Confirm your movers' exact date before booking the clearance, so the crew arrives to a property they've already left.",
+        "Mark or list what's shipping so the clearance crew never has to guess whether an item is a keeper.",
+        "Separate anything being sold or donated privately, so it isn't cleared by mistake alongside genuine waste.",
+        "Check the landlord's inventory if the property is furnished, since furnished items usually stay regardless of your own move.",
+        "Confirm service-lift booking or villa driveway access for the clearance crew's own visit, not just the movers'.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai's relocation season peaks around June to August, when the school year break lines up with new postings and lease renewals, so both moving companies and clearance crews book up faster in that window. Booking the clearance as soon as the move date is confirmed avoids losing a slot to someone who called first.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Relocation clearance handles what isn't shipping, working alongside your movers rather than replacing them.",
+    "It differs from a full house clearance because some items are kept, not all of them.",
+    "The usual order is movers first, then the clearance crew, so nothing shipping gets cleared by mistake.",
+    "A cross-border relocation has less room to fix scheduling errors than a local move within Dubai.",
+    "Storage rooms, balconies and garages are the spaces most often missed on a shipping-day walkthrough.",
+  ],
+  faqs: [
+    {
+      q: "What is relocation clearance?",
+      a: "Relocation clearance is a collection service that clears everything not going with you during a house move, furniture, appliances and general clutter, working alongside your movers rather than instead of them.",
+    },
+    {
+      q: "Do you clear the property before or after the movers arrive?",
+      a: "Usually after. The movers pack and remove everything shipping first, then the clearance crew arrives to a property holding only what's left behind. Heavily cluttered properties sometimes need a short clearance pass first to clear the movers' path.",
+    },
+    {
+      q: "Does relocation clearance only apply to moves abroad, or local moves too?",
+      a: "Both. The same job applies whether you're moving to a new address within Dubai or relocating to another country, though a cross-border move has a fixed departure date with no room for a second visit.",
+    },
+    {
+      q: "Can you keep items being sold or donated separately from the clearance?",
+      a: "Yes. Flag anything you're selling privately or donating yourself when you book, and set it aside from the general clearance pile so it isn't collected along with genuine waste.",
+    },
+    {
+      q: "What happens to furniture that belongs to the landlord in a furnished rental?",
+      a: "Landlord-owned furniture in a furnished or part-furnished property stays, regardless of your own move, unless the landlord has confirmed in writing that it can go. Check the inventory before the clearance.",
+    },
+    {
+      q: "How much notice do you need to book a relocation clearance?",
+      a: "As soon as your move date is confirmed, ideally a week or more ahead. Demand rises sharply between June and August when relocations cluster around the school year change, so early booking matters more in that window.",
+    },
+    {
+      q: "Do you clear garages and storage rooms as part of a relocation clearance?",
+      a: "Yes, and it's worth flagging them at booking. Garages, store rooms and balconies are the spaces most often left off a shipping-day walkthrough, so mentioning them upfront means the crew comes prepared for the extra volume.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A relocation runs smoother when the clearance is planned as its own visit rather than an afterthought once the moving truck has left. Confirm the mover date first, brief the crew on what's shipping, and the two jobs stop competing for the same day.",
+    ],
+    [
+      "Whether you're moving across Dubai or relocating for a new posting abroad, our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team can work around your movers' schedule and clear everything you're leaving behind in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Relocation Clearance",
+    paragraphs: [
+      [
+        "Tell us your move date and roughly what's staying behind, and we'll confirm a crew, a flat price and a slot that works around your movers, not against them.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+  ],
+  relatedArticles: [
+    "full-house-clearance-dubai",
+    "house-clearance-expats-leaving-uae",
+    "home-junk-removal-dubai",
+  ],
+};
+
+// ─── Deceased Estate Clearance Dubai: Clearing a Home With Care ──────────────
+export const deceasedEstateClearanceDubai: BlogPost = {
+  slug: "deceased-estate-clearance-dubai",
+  title: "Deceased Estate Clearance in Dubai: Clearing a Home With Care",
+  excerpt:
+    "How deceased estate clearance works in Dubai, how personal and sentimental items are handled, how it can be coordinated when family are overseas, and what the physical clearance does and doesn't cover.",
+  seoTitle: "Deceased Estate Clearance Dubai | A Guide for Families",
+  seoDescription:
+    "Deceased estate clearance in Dubai: handled with care, coordinated remotely from overseas, and what the clearance covers versus the estate's affairs.",
+  featuredImage: "/blog/deceased-estate-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Three cardboard boxes labelled Keep, Donate and Trash on a bedroom floor beside a woven basket and folded clothing",
+  category: "Guides",
+  tags: [
+    "deceased estate clearance Dubai",
+    "estate clearance Dubai",
+    "bereavement clearance Dubai",
+    "house clearance after death Dubai",
+    "probate house clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-28",
+  updatedAt: "2026-07-28",
+  intro:
+    "Clearing a home after someone has died is a task most families only face once, usually while dealing with a great deal else at the same time. This guide explains what a deceased estate clearance in Dubai involves, how personal and sentimental items are handled, and how the job can be coordinated when the family arranging it lives overseas. It also sets out what the physical clearance does and does not cover.",
+  quickAnswer:
+    "Deceased estate clearance in Dubai is the physical clearing of a home after a death, separate from the estate's legal affairs. A crew removes belongings at the family's pace, setting aside documents, valuables and anything sentimental, and the whole job can be arranged remotely if family are overseas.",
+  body: [
+    { kind: "h2", text: "What Deceased Estate Clearance Involves" },
+    {
+      kind: "p",
+      spans: [
+        "Deceased estate clearance is the physical job of emptying a home once a family member or the person handling the estate has decided it's time. A crew removes furniture, appliances and general belongings, working through the property methodically rather than rushing a job that already carries enough pressure.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It is arranged by whoever is authorised to act on the property, usually a close family member or the person named to handle the estate's affairs. The crew's role is limited to the physical clearance itself. It doesn't extend into the estate's legal or financial administration, which is covered further down this guide.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The job overlaps with a ",
+        { text: "full house clearance", href: "/blog/full-house-clearance-dubai" },
+        " in mechanics, room by room, sorted as it goes, but the pace and the handling of personal items are different, because almost everything in the property was chosen or kept by someone who isn't there to be asked about it.",
+      ],
+    },
+
+    { kind: "h2", text: "Handling Personal and Sentimental Items With Care" },
+    {
+      kind: "p",
+      spans: [
+        "Photographs, documents, jewellery and anything that looks personal are set aside rather than loaded, as standard practice on every clearance. On a deceased estate clearance, that instruction matters more than usual, and crews are briefed to stop and ask rather than assume.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Photographs, albums and video recordings.",
+        "Passports, certificates and financial documents.",
+        "Jewellery and other valuables.",
+        "Letters, cards and personal writing.",
+        "Anything else the family flags as sentimental during the walkthrough.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Families often want to go through certain rooms or drawers themselves before the crew starts, and that's entirely normal. Flagging those areas at booking means the crew works around them on the day instead of everything being emptied in one uninterrupted pass.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/deceased-estate-clearance-dubai-keepsakes-box.webp",
+      alt: "Hands sorting through an open cardboard box containing framed photographs and a pair of glasses",
+      caption:
+        "Photographs, documents and anything personal are set aside for the family, never loaded with general belongings.",
+    },
+
+    { kind: "h2", text: "Coordinating When Family Is Overseas" },
+    {
+      kind: "p",
+      spans: [
+        "Dubai's population is largely international, and it's common for the person arranging a clearance to be managing it from another country, sometimes without ever having visited the property. The job can be arranged entirely by photo and video call, without needing anyone to fly in first.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A short video walkthrough, sent on WhatsApp by whoever currently has access, gives the crew enough to confirm scope and a flat price. Building management or a trusted contact on the ground can hold keys and let the crew in, with progress photos sent back as the job runs, so nobody has to be physically present.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Share a short video walkthrough or photos of the property on WhatsApp.",
+        "Confirm the scope and a flat price from those images, no in-person visit required.",
+        "Arrange access through building management or a trusted contact holding keys.",
+        "The crew clears the property, sending progress photos as the job runs.",
+        "Sentimental items held aside are confirmed with the family, then collected or couriered as agreed.",
+      ],
+    },
+
+    { kind: "h2", text: "What the Clearance Includes" },
+    {
+      kind: "p",
+      spans: [
+        "A deceased estate clearance draws on the same categories as any whole-property job, handled at a pace that suits the family rather than a fixed schedule.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Furniture and appliances",
+          text: "Every room's furniture and white goods, whether being sold, donated or recycled.",
+        },
+        {
+          label: "General belongings",
+          text: "Clothing, books, kitchenware and everyday items with no sentimental flag attached.",
+        },
+        {
+          label: "Documents and valuables",
+          text: "Set aside for the family, never disposed of or donated without explicit confirmation.",
+        },
+        {
+          label: "Photographs and keepsakes",
+          text: "Kept together in one place for the family to review, rather than scattered through general boxes.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where the family wants some furniture donated in the person's memory, that request is easy to accommodate. More on how the donation and recycling streams work is in our guide to ",
+        { text: "junk recycling and donation in Dubai", href: "/blog/junk-recycling-donation-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/deceased-estate-clearance-dubai-donation-sorting.webp",
+      alt: "A volunteer in gloves sorting folded clothing into a cardboard box labelled Donations on a table",
+      caption:
+        "Furniture and belongings in good condition are commonly donated, an option many families prefer for a loved one's things.",
+    },
+
+    { kind: "h2", text: "Timing: A Rented Property vs an Owned One" },
+    {
+      kind: "p",
+      spans: [
+        "How much time pressure the clearance is under depends heavily on whether the property was rented or owned, and that changes the booking conversation.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Situation", "Time pressure", "What usually drives the date"],
+      rows: [
+        ["Rented apartment or villa", "Set by the landlord or agent", "A handover date agreed once the tenancy is being closed out"],
+        ["Owned property, family keeping it", "Low, no fixed deadline", "The family's own readiness to go through belongings"],
+        ["Owned property being sold or re-let", "Set by the family's own plans", "A sale date or new tenancy start once the family decides to proceed"],
+      ],
+      caption:
+        "A rented property almost always carries a landlord-driven date; an owned one gives the family more room to set their own pace.",
+    },
+
+    { kind: "h2", text: "What This Guide Doesn't Cover" },
+    {
+      kind: "p",
+      spans: [
+        "It's worth being direct about the boundary here. This guide, and the clearance service itself, covers the physical job of emptying the property. It does not cover the estate's legal or financial administration, inheritance matters, or who is entitled to what.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Those questions depend on the individual's nationality, the property's ownership structure and other specifics that a general guide can't responsibly answer. If you're unsure whether the property can be cleared yet, that's a question for the family's own legal advisor or the person handling the estate, not something to guess from an article.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "The physical clearance and the estate's legal or financial administration are two separate matters, and this service covers only the former.",
+    "Documents, valuables and anything sentimental are set aside for the family, never loaded with general belongings.",
+    "The whole job can be arranged and confirmed remotely by photo and video call if family are overseas.",
+    "A rented property usually carries a landlord-set deadline; an owned one gives the family more room to set their own pace.",
+    "Flagging rooms or drawers the family wants to go through themselves means the crew works around them, not through them.",
+  ],
+  faqs: [
+    {
+      q: "What is deceased estate clearance?",
+      a: "Deceased estate clearance is the physical job of clearing a home's furniture and belongings after a death, arranged by a family member or whoever is handling the estate. It covers the clearance itself, not the estate's legal or financial affairs.",
+    },
+    {
+      q: "Do we need to sort through everything ourselves before the crew arrives?",
+      a: "No. The crew sorts as they clear, setting aside anything personal or sentimental automatically. If you'd like to go through specific rooms or drawers yourself first, flag that at booking and the crew will work around them.",
+    },
+    {
+      q: "Can the clearance be arranged if the family lives outside the UAE?",
+      a: "Yes. The whole job can be confirmed by photo or video call, with building management or a contact on the ground holding keys. Progress photos are sent as the job runs, so nobody needs to travel to Dubai for it.",
+    },
+    {
+      q: "What happens to documents, photographs and jewellery?",
+      a: "They're set aside rather than loaded, as standard practice, and kept together in one place for the family to review afterwards. Nothing that looks personal is disposed of or donated without explicit confirmation.",
+    },
+    {
+      q: "How quickly can a deceased estate clearance be arranged?",
+      a: "As quickly or as slowly as the family needs. There's no fixed timeline unless a landlord or agent has set a handover date, and the job can be scheduled for whenever the family feels ready.",
+    },
+    {
+      q: "Does this service handle probate or the estate's legal administration?",
+      a: "No. This is a physical clearance service only. Questions about probate, inheritance or who's entitled to the estate's assets should go to the family's own legal advisor, not a clearance crew.",
+    },
+    {
+      q: "Can furniture be donated in the person's memory instead of sold?",
+      a: "Yes, and it's a common request. Tell the crew at booking if you'd like usable furniture and belongings directed to donation, and they'll be kept separate from anything going for recycling or general disposal.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "There's no version of this job that isn't difficult, but the practical side doesn't have to add to it. A crew that sets items aside without being asked, works at your pace, and can run the whole thing from a video call takes one genuine weight off a hard week.",
+    ],
+    [
+      "When you're ready, our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team can arrange a deceased estate clearance around your family's timeline, wherever you're coordinating it from.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange a Deceased Estate Clearance",
+    paragraphs: [
+      [
+        "WhatsApp us a few photos or a short video whenever you're ready, and we'll confirm one flat price and a date that works for your family, with no pressure on timing.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Mudon", slug: "mudon" },
+  ],
+  relatedArticles: [
+    "full-house-clearance-dubai",
+    "house-clearance-expats-leaving-uae",
+    "junk-recycling-donation-dubai",
+  ],
+};
+
+// ─── Hoarder House Clearance Dubai: A Careful, Judgment-Free Approach ────────
+export const hoarderHouseClearanceDubai: BlogPost = {
+  slug: "hoarder-house-clearance-dubai",
+  title: "Hoarder House Clearance in Dubai: A Careful, Judgment-Free Approach",
+  excerpt:
+    "How a hoarder house clearance in Dubai is handled differently from a standard clean-out, why the job is usually phased across several visits, how family members can arrange it, and what stays confidential throughout.",
+  seoTitle: "Hoarder House Clearance Dubai | A Careful Approach",
+  seoDescription:
+    "Hoarder house clearance in Dubai: why the job is phased across several visits, arranged discreetly by family, and how it differs from a standard clean-out.",
+  featuredImage: "/blog/hoarder-house-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Dimly lit room lined with tightly packed shelves holding stacked boxes and household items floor to ceiling",
+  category: "Guides",
+  tags: [
+    "hoarder house clearance Dubai",
+    "hoarding cleanup Dubai",
+    "heavy clutter clearance Dubai",
+    "discreet house clearance Dubai",
+    "severe clutter removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-28",
+  updatedAt: "2026-07-28",
+  intro:
+    "A home where belongings have built up over many years needs a different approach from a standard clean-out, more time, more care, and no judgment about how it got that way. This guide explains how a hoarder house clearance in Dubai is handled, why it's usually phased across several visits rather than done in a single day, and how a family member can arrange one on someone else's behalf. It also covers what stays confidential throughout.",
+  quickAnswer:
+    "Hoarder house clearance in Dubai clears a property with a large volume of accumulated belongings, phased across multiple visits rather than one day, with items sorted into keep, donate and dispose. Crews work without judgment on the volume, and family members can arrange the job on a relative's behalf.",
+  body: [
+    { kind: "h2", text: "What a Hoarder House Clearance Involves" },
+    {
+      kind: "p",
+      spans: [
+        "This is a clearance for a property where belongings have accumulated far beyond a normal clutter level, sometimes filling rooms, blocking doorways, or covering surfaces that haven't been seen in years. The volume is the defining feature, not the reason it happened, and the crew's job is to clear it safely and methodically.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Doorways, hallways or stairwells partially blocked by stored items.",
+        "Furniture or flooring no longer visible under years of accumulated belongings.",
+        "A room that hasn't been usable for its original purpose in a long time.",
+        "A volume too large to move safely in a single working day.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It shares the same end goal as a ",
+        { text: "full house clearance", href: "/blog/full-house-clearance-dubai" },
+        ", an empty property, but almost nothing about the pace or the approach is the same. A standard clearance is briefed once and cleared in a day. This kind of job is planned in stages, because moving that much volume safely, and giving anyone involved time to adjust, takes longer than a single visit allows.",
+      ],
+    },
+
+    { kind: "h2", text: "Why This Job Is Handled Differently" },
+    {
+      kind: "p",
+      spans: [
+        "Volume changes the physical work. Pathways need clearing before anything else can move, floors and stairwells can be genuinely obstructed, and a crew often can't tell what's underneath a pile until they reach it, so the pace has to allow for that.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It also changes how the crew behaves. There's no commentary on how a property got this way, no rushing anyone into decisions they're not ready to make, and no assumption that a large volume of belongings means everything in it is worthless. Crews experienced with these jobs treat the volume as a logistics problem to solve, not something to remark on.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/hoarder-house-clearance-dubai-overflowing-wardrobe.webp",
+      alt: "Person in white leggings pushing against an overstuffed wardrobe with clothing spilling out of the doors",
+      caption:
+        "Accumulation this heavy usually didn't happen in one room, and it doesn't get cleared in one pass either.",
+    },
+
+    { kind: "h2", text: "Working With Family, Not Just the Resident" },
+    {
+      kind: "p",
+      spans: [
+        "It's common for an adult child, sibling or other relative to be the one arranging this clearance, sometimes because the person living in the property isn't in a position to organise it themselves, and sometimes because they've asked for help doing it. Either way, the job can be booked by whoever has agreed authority over the property.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where the resident is involved in the decisions, the crew works at whatever pace keeps them comfortable, pausing on individual items rather than pushing through a fixed schedule. Where a family member is coordinating on someone else's behalf, from another city or from within Dubai, the same photo and video-call booking process used for other clearances applies here too.",
+      ],
+    },
+
+    { kind: "h2", text: "How the Job Is Phased" },
+    {
+      kind: "p",
+      spans: [
+        "Rather than one long day, these clearances are usually broken into stages that match how the property can realistically be worked through.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "An initial walkthrough or video call assesses the volume and agrees which areas to start with.",
+        "The first visit clears access routes, doorways, stairwells and any genuinely blocked exits, so the property is safe to move through.",
+        "Following visits work room by room, sorting as the crew goes rather than bagging everything as one undifferentiated load.",
+        "Items needing a decision are set aside in one place, rather than the crew guessing or the family being rushed.",
+        "A final visit handles the last rooms and a full sweep, once the bulk of the volume has already been cleared.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "How many visits a property needs depends on its volume and layout. A single overloaded room might clear in a day, while a whole villa can reasonably take several sessions spread across a couple of weeks.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Scale", "Typical visits", "Rough timeframe"],
+      rows: [
+        ["A single overloaded room", "1", "One day"],
+        ["Several rooms in an apartment", "2 to 3", "Under a week"],
+        ["A whole apartment or townhouse", "3 to 5", "One to two weeks"],
+        ["A whole villa", "4 to 6 or more", "Two to three weeks"],
+      ],
+      caption:
+        "Rough guidance only. Access, how much is being sorted for donation, and the family's own pace all move these figures.",
+    },
+
+    { kind: "h2", text: "What Gets Sorted vs Cleared" },
+    {
+      kind: "p",
+      spans: [
+        "Sorting still happens on a job like this, and it usually matters more here than on a standard clearance, since a heavier volume also means more items worth keeping or donating.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Kept",
+          text: "Anything the resident or family flags to keep, set aside in one place rather than mixed back into the pile.",
+        },
+        {
+          label: "Donated",
+          text: "Furniture, clothing and household goods in usable condition, directed to donation rather than disposal by default.",
+        },
+        {
+          label: "Recycled or disposed of",
+          text: "Genuinely damaged, unusable or expired items, sorted by material where that's possible.",
+        },
+        {
+          label: "Referred to a specialist",
+          text: "Anything needing licensed handling, such as a pest issue found during the clearance, flagged rather than treated by the crew.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/hoarder-house-clearance-dubai-overflowing-laundry.webp",
+      alt: "Two overflowing laundry baskets piled with folded clothing and towels at the foot of a bed",
+      caption:
+        "A useful amount of what's cleared from a heavily accumulated home is still in good condition and worth donating.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If a property also needs its general waste volume dealt with once the main clearance is done, our guide to ",
+        { text: "bulky waste collection in Dubai", href: "/blog/bulky-waste-collection-dubai" },
+        " covers how larger, ongoing collections work.",
+      ],
+    },
+
+    { kind: "h2", text: "Discretion Throughout the Job" },
+    {
+      kind: "p",
+      spans: [
+        "Confidentiality matters more on this kind of clearance than almost any other. Nothing about the booking, the visit, or the volume involved is discussed with anyone beyond the people who arranged it, and that includes neighbours, building staff and anyone else on site.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That same discretion extends to how the crew communicates on the day, low-key, professional, and focused entirely on the work rather than drawing attention to it.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Volume, not the reason behind it, is what makes this job different from a standard clearance.",
+    "These clearances are usually phased across several visits rather than completed in a single day.",
+    "Family members can arrange and coordinate the job on a relative's behalf, including remotely.",
+    "Sorting into keep, donate and dispose still happens, and often matters more here given the volume involved.",
+    "Discretion is treated as a standing requirement, not an optional extra, throughout the entire job.",
+  ],
+  faqs: [
+    {
+      q: "What is a hoarder house clearance?",
+      a: "It's a clearance for a property with a large volume of accumulated belongings, handled with more time and care than a standard clean-out. The job is usually phased across several visits, with items sorted rather than treated as a single undifferentiated load.",
+    },
+    {
+      q: "Does the clearance happen in one visit or several?",
+      a: "Usually several. Access routes and blocked areas are cleared first for safety, then the crew works room by room across follow-up visits, with the number of sessions depending on the property's volume and layout.",
+    },
+    {
+      q: "Can a family member arrange this on someone else's behalf?",
+      a: "Yes. It's common for a relative to coordinate the clearance, whether the resident is involved in the decisions or not able to organise it themselves. Booking works the same way, by photo, video call or an in-person walkthrough.",
+    },
+    {
+      q: "Is the crew judgmental about the volume or how it built up?",
+      a: "No. Crews experienced with these jobs treat the volume as a logistics problem to solve, not something to comment on. There's no rushing anyone into decisions and no assumptions made about what's worth keeping.",
+    },
+    {
+      q: "What happens if blocked exits or a pest issue are found during the clearance?",
+      a: "Blocked exits and access routes are cleared first, before anything else, for safety. A genuine pest issue is flagged and referred to a licensed specialist rather than treated by the clearance crew, since that's outside what a removal team handles.",
+    },
+    {
+      q: "Can items still be sorted into keep, donate and dispose?",
+      a: "Yes, and it usually matters more here than on a lighter job, since a larger volume often includes more items worth keeping or donating. Anything flagged to keep is set aside in one place rather than mixed back into the pile.",
+    },
+    {
+      q: "Is a hoarder house clearance more expensive than a standard clearance?",
+      a: "It's usually priced higher than a standard clearance because of the extra time, sorting and staged visits involved, but there's no fixed rate. Send photos or a video on WhatsApp and we'll confirm a flat price for the full job.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A property like this doesn't need to be cleared in a single overwhelming day, and trying to force that pace usually makes the job harder, not faster. Phasing it properly, with sorting done along the way, gets a better result for everyone involved.",
+    ],
+    [
+      "If you're arranging this for yourself or a family member, our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team can plan the visits around what the property and the people involved need.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange a Hoarder House Clearance",
+    paragraphs: [
+      [
+        "WhatsApp us a few photos or a short video, whatever you're comfortable sharing, and we'll talk through a phased plan and a flat price with complete discretion.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+    { anchor: "Mudon", slug: "mudon" },
+  ],
+  relatedArticles: [
+    "full-house-clearance-dubai",
+    "deceased-estate-clearance-dubai",
+    "garage-clean-out-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  relocationClearanceDubai,
+  deceasedEstateClearanceDubai,
+  hoarderHouseClearanceDubai,
   dishwasherRemovalDubai,
   ovenRemovalDubai,
   waterHeaterRemovalDubai,
