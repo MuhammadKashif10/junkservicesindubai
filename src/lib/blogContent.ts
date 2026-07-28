@@ -23662,7 +23662,722 @@ export const hoarderHouseClearanceDubai: BlogPost = {
   ],
 };
 
+// ─── Partial House Clearance Dubai ───────────────────────────────────────────
+export const partialHouseClearanceDubai: BlogPost = {
+  slug: "partial-house-clearance-dubai",
+  title: "Partial House Clearance in Dubai: Clearing One Room Without Emptying the Whole Property",
+  excerpt:
+    "What a partial house clearance covers, the three ways it's usually scoped, how the price compares to a full clearance, and when clearing one room or a defined list of items is the better fit.",
+  seoTitle: "Partial House Clearance Dubai | One Room or Zone",
+  seoDescription:
+    "Partial house clearance in Dubai: what counts as partial, how pricing compares to a full clearance, and when clearing one room or a list of items fits best.",
+  featuredImage: "/blog/partial-house-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty white room with several stacked cardboard boxes of different sizes and no furniture",
+  category: "Guides",
+  tags: [
+    "partial house clearance Dubai",
+    "single room clearance Dubai",
+    "room clearance Dubai",
+    "partial clearance pricing Dubai",
+    "villa room clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-29",
+  updatedAt: "2026-07-29",
+  intro:
+    "A partial house clearance in Dubai clears a defined part of a property, a single room, one zone of a villa, or a specific list of items, rather than the whole home. This guide covers the three ways a partial clearance is usually scoped, how the price compares to a full property clearance, and the situations where clearing part of a home is the more practical choice. Sorting for donation, resale and recycling works the same way it does on a full clearance, just across a smaller footprint.",
+  quickAnswer:
+    "A partial house clearance in Dubai clears a defined section of a property, such as one bedroom, a single zone like a garage, or a specific list of items, rather than the entire home. It costs less than a full clearance because the crew works from a fixed scope instead of judging what stays and what goes room by room.",
+  body: [
+    { kind: "h2", text: "What Counts as a Partial House Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "A partial clearance covers whatever you define as in scope before the crew arrives, and nothing outside it. That might be a single bedroom being converted to a home office, a storeroom that has become unusable, or a specific list of items you want gone while everything else in the property stays exactly where it is.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The difference from a full clearance is the scope, not the process. A crew still turns up, still sorts as it goes, and still hauls everything out the same way. The property just keeps most of its contents in place, with only the agreed area or item list cleared.",
+      ],
+    },
+
+    { kind: "h2", text: "The Three Ways a Partial Clearance Is Usually Scoped" },
+    {
+      kind: "ul",
+      items: [
+        "Room-based: one bedroom, a home office, a majlis or a single reception room, cleared completely from floor to ceiling.",
+        "Zone-based: a garage, a storeroom, a maid's room, a balcony or a garden, treated as a self-contained area.",
+        "List-based: a defined set of items across a property, such as an old sofa, a wardrobe and a stack of boxes, with everything else left untouched.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/partial-house-clearance-dubai-living-room-boxes.webp",
+      alt: "Living room with a yellow sofa, a backpack and stacked cardboard boxes while wall shelves and art remain in place",
+      caption: "A single living room cleared and packed while the rest of the apartment stays exactly as it was.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Most bookings fall into one of these three, and mixing them is fine too. A homeowner converting a spare bedroom into a gym might scope the room itself plus a specific list of items stored in the garage that no longer fit anywhere else.",
+      ],
+    },
+
+    { kind: "h2", text: "How Pricing Compares to a Full Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "A partial clearance is priced on the volume and access of the agreed scope alone, not the property as a whole. A single room clears faster and for less than a multi-room job, because the crew spends the visit on one defined area instead of working through an entire home.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Scope", "Typical crew time", "How it's priced"],
+      rows: [
+        ["Single room or zone", "1 to 2 hours", "Flat rate for that room's volume and access"],
+        ["Two to three rooms or zones", "2 to 4 hours", "Flat rate scaled to combined volume"],
+        ["Defined item list only", "Under 1 hour for a small list", "Priced per item or as a small flat job"],
+        ["Whole property", "Half a day to a full day", "Flat rate for the entire clearance"],
+      ],
+      caption:
+        "Rough guidance only. Stairs, lift access and how much needs dismantling all move these figures.",
+    },
+
+    { kind: "h2", text: "When a Partial Clearance Is the Better Fit" },
+    {
+      kind: "p",
+      spans: [
+        "A partial clearance makes sense whenever most of a property is staying put and only one area or a defined set of items needs to go.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Converting a single room: a nursery becoming a home office, or a guest room becoming storage.",
+        "Clearing a garage or storeroom that has filled up over the years, without touching the rest of the villa.",
+        "A tenant handing back one furnished room while keeping their own furniture in the rest of the apartment.",
+        "Clearing old furniture and belongings out of one room before a contractor starts work on it.",
+        "An elderly relative moving into one room of a family home, which needs clearing before the move-in date.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A partial clearance is also a common way to start a bigger project. Some households scope one room first while they're still working out the rest of a ",
+        { text: "downsizing move", href: "/blog/downsizing-house-clearance-dubai" },
+        ", rather than committing to the whole property in one booking.",
+      ],
+    },
+
+    { kind: "h2", text: "What Happens to Items From a Partial Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "Sorting works the same way on a partial clearance as it does on a full one. Nothing in the scoped area is treated as automatic waste.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Kept back",
+          text: "Anything you flag to stay in the scoped area, left exactly where it is rather than swept up with the rest.",
+        },
+        {
+          label: "Donated or resold",
+          text: "Furniture and belongings in usable condition, set aside for donation or resale by default.",
+        },
+        {
+          label: "Recycled",
+          text: "Materials that can be separated and recovered, sorted out from the general load.",
+        },
+        {
+          label: "Disposed of",
+          text: "Genuinely unusable items, taken for responsible disposal.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/partial-house-clearance-dubai-sorted-box.webp",
+      alt: "Open cardboard box holding folded clothing beside a sunlit window with a small potted plant",
+      caption: "Sorting for donation and resale still happens on a partial clearance, just across a smaller footprint.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tell the crew at booking whether anything in the scoped area should be kept rather than sorted automatically. This matters most when a partial clearance covers a mix of items you want gone and a few pieces you're keeping in the same room.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking a Partial Clearance" },
+    {
+      kind: "ol",
+      items: [
+        "Define the scope. A room, a zone, or a list, and share photos or a short video so we know exactly what's included.",
+        "Confirm anything staying. Flag furniture or items in the same space that should not be touched.",
+        "Get a flat price. We quote for the agreed scope only, with no charge for the rest of the property.",
+        "The crew clears the defined area. Sorting, lifting and hauling happen the same visit, usually within a couple of hours for a single room or zone.",
+      ],
+    },
+
+    { kind: "h2", text: "Partial Clearance Across Apartments and Villas" },
+    {
+      kind: "p",
+      spans: [
+        "The scope works the same regardless of property type, though access changes the logistics. A single room in a high-rise apartment usually means booking the service lift and a shorter carry to the loading bay. A garage or storeroom in a villa usually means direct driveway access, which keeps the job faster even when the volume is similar.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the whole property eventually needs clearing rather than just one room, our guide to ",
+        { text: "full house clearance in Dubai", href: "/blog/full-house-clearance-dubai" },
+        " covers the whole-property process. And where the zone in question is specifically a garage, our ",
+        { text: "garage clean-out guide", href: "/blog/garage-clean-out-dubai" },
+        " goes into more depth on that scenario.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A partial clearance covers a defined room, zone or item list, not the whole property.",
+    "The three common scopes are room-based, zone-based and list-based, and can be combined.",
+    "Pricing follows the scope's volume and access, not the size of the whole home.",
+    "Sorting for donation, resale and recycling works the same as it does on a full clearance.",
+    "Flag anything staying in the same space, so the crew knows what to leave untouched.",
+  ],
+  faqs: [
+    {
+      q: "What is a partial house clearance?",
+      a: "A partial house clearance clears a defined part of a property, such as one room, one zone like a garage, or a specific list of items, while the rest of the home stays untouched. It's priced and scheduled around that agreed scope alone.",
+    },
+    {
+      q: "How is a partial clearance priced compared to a full one?",
+      a: "A partial clearance is priced on the volume and access of the agreed scope only, which is why a single room or zone typically costs less than clearing an entire property. Share photos of the space and we'll confirm a flat price for that scope.",
+    },
+    {
+      q: "Can I keep some items in the same room while others are cleared?",
+      a: "Yes. Tell the crew at booking which items in the scoped area are staying, and they'll clear around them rather than sorting everything in the room automatically.",
+    },
+    {
+      q: "Does a partial clearance still include sorting for donation and recycling?",
+      a: "Yes. Items in usable condition are set aside for donation or resale, recyclables are separated, and only genuine waste goes for disposal, the same process used on a full property clearance.",
+    },
+    {
+      q: "How long does a partial clearance take?",
+      a: "A single room or zone usually takes one to two hours, depending on volume and access. A defined item list with only a few pieces can often be cleared in under an hour.",
+    },
+    {
+      q: "Can a partial clearance turn into a full clearance later?",
+      a: "Yes. Many partial clearances happen ahead of a bigger move or downsizing project, and the rest of the property can be booked separately whenever you're ready to clear it.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Clearing one room or a defined list of items doesn't need to involve the rest of the property, and pricing it that way keeps the job proportionate to what's being cleared.",
+    ],
+    [
+      "If the scope grows to cover the whole property, our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team can requote for the full job at any point.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Partial House Clearance",
+    paragraphs: [
+      [
+        "Share photos of the room, zone or items you need cleared and we'll confirm a flat price for that scope alone.",
+      ],
+      [
+        "WhatsApp Us to book, Call Now to talk through the details, or Schedule a Pickup for a time that works for you.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+  ],
+  relatedArticles: [
+    "full-house-clearance-dubai",
+    "garage-clean-out-dubai",
+    "downsizing-house-clearance-dubai",
+  ],
+};
+
+// ─── Same-Day House Clearance Dubai ──────────────────────────────────────────
+export const sameDayHouseClearanceDubai: BlogPost = {
+  slug: "same-day-house-clearance-dubai",
+  title: "Same-Day House Clearance in Dubai: What's Possible When You Call Today",
+  excerpt:
+    "What same-day house clearance in Dubai covers, how late in the day you can still book one, what determines whether a property clears in one visit, and how sorting works without advance planning.",
+  seoTitle: "Same Day House Clearance Dubai | What's Possible Today",
+  seoDescription:
+    "Same-day house clearance in Dubai: how late you can book, what determines whether a property clears in one visit, and how sorting works without planning ahead.",
+  featuredImage: "/blog/same-day-house-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Two movers in overalls carrying labelled cardboard boxes through a bright, mostly empty room with arched windows",
+  category: "Guides",
+  tags: [
+    "same day house clearance Dubai",
+    "urgent house clearance Dubai",
+    "emergency clearance Dubai",
+    "fast villa clearance Dubai",
+    "last minute clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-29",
+  updatedAt: "2026-07-29",
+  intro:
+    "Same-day house clearance in Dubai clears an occupied property, a full apartment or an entire villa, on the same day you call rather than on a scheduled date. This guide covers how late you can realistically book one, what determines whether a property finishes in a single visit, and how sorting works when there's no time to plan the job in advance. It also covers what changes between an apartment and a villa on a same-day booking.",
+  quickAnswer:
+    "Same-day house clearance in Dubai clears a property within hours of booking rather than on a scheduled date, for apartments and villas alike. How much finishes in one visit depends on the property's size, access and volume, and sorting happens in real time rather than after advance planning, so flagging what stays matters more than usual.",
+  body: [
+    { kind: "h2", text: "What Same-Day House Clearance Means" },
+    {
+      kind: "p",
+      spans: [
+        "Same-day house clearance means a crew reaches the property and clears it within the same day you book, usually within a few hours of the call, rather than on a date scheduled days ahead. It applies to the same range of jobs as a scheduled clearance, a full apartment, an entire villa, or one specific room, just compressed into a single call-to-completion window.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This is the whole-property version of an urgent booking. For a single bulky item rather than an entire home, our ",
+        { text: "same-day junk removal", href: "/services/same-day-junk-removal-dubai" },
+        " service covers that faster, lighter job instead.",
+      ],
+    },
+
+    { kind: "h2", text: "How Late You Can Still Book One" },
+    {
+      kind: "p",
+      spans: [
+        "Same-day availability depends on when you call and how much crew capacity is free that day, not a fixed cutoff time.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["When you call", "Realistic outcome"],
+      rows: [
+        ["Morning", "A same-day slot later that afternoon is usually available"],
+        ["Early afternoon", "A same-day slot before evening is often possible for smaller jobs"],
+        [
+          "Late afternoon or evening",
+          "Same-day is sometimes possible for a single room; a full property more often moves to the next morning",
+        ],
+      ],
+      caption: "Availability moves with demand across the day. WhatsApp early for the best chance of a same-day slot.",
+    },
+
+    { kind: "h2", text: "What Determines Whether It Finishes in One Visit" },
+    {
+      kind: "p",
+      spans: [
+        "A same-day booking can still take more than one visit if the property is large enough. A few factors decide it.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Property size",
+          text: "A studio or one-bedroom apartment clears faster than a five-bedroom villa with a garage and garden.",
+        },
+        {
+          label: "Access",
+          text: "Ground-floor and driveway access moves faster than a high floor needing service-lift booking, or a villa with a narrow gate.",
+        },
+        {
+          label: "Volume",
+          text: "A lightly furnished unit clears quicker than a fully furnished property with years of accumulated belongings.",
+        },
+        {
+          label: "Sorting decisions",
+          text: "A property where you can tell the crew what's staying and what's going upfront moves faster than one needing decisions room by room.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Common Reasons People Need It Today" },
+    {
+      kind: "ul",
+      items: [
+        "A handover or inspection scheduled for tomorrow, with no earlier notice given.",
+        "A sudden change of plan: a flight brought forward, or a job offer requiring a fast move.",
+        "A property going on the market unexpectedly, needing to be shown empty within days.",
+        "A tenant leaving early after a dispute, with no time left on the notice period.",
+        "An estate or family situation where a property needs clearing sooner than originally planned.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/same-day-house-clearance-dubai-urgent-booking.webp",
+      alt: "Woman in a pink sweater sitting on the floor among stacked cardboard boxes while using her phone",
+      caption: "Most same-day bookings come from a deadline that moved up, not from planning ahead.",
+    },
+
+    { kind: "h2", text: "How Sorting Works Without Advance Planning" },
+    {
+      kind: "p",
+      spans: [
+        "On a scheduled clearance, you've usually had days or weeks to decide what's staying and what's going. On a same-day booking, those decisions often happen as the crew works through the property.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tell the crew as early as possible, ideally when you book rather than when they arrive, about anything that must stay. Photos sent ahead of time help the crew plan the visit and cut down on the number of judgment calls needed once they're on site.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/same-day-house-clearance-dubai-crew-loading.webp",
+      alt: "Two movers carrying a green upholstered sofa through a loft-style room with exposed wooden beams",
+      caption: "Flagging what stays before the crew arrives is the single biggest time-saver on a same-day job.",
+    },
+
+    { kind: "h2", text: "Booking a Same-Day Clearance" },
+    {
+      kind: "ol",
+      items: [
+        "Call or WhatsApp with the property type, location and how soon you need it done.",
+        "Send photos or a short video of each room so the crew can plan for volume and access.",
+        "Confirm anything staying, so the crew doesn't need to check with you room by room.",
+        "Get a flat price and a same-day time window before the crew sets off.",
+        "The crew clears the property, sorting for donation, recycling and disposal exactly as it would on a scheduled visit.",
+      ],
+    },
+
+    { kind: "h2", text: "Apartments and Villas on the Same Call" },
+    {
+      kind: "p",
+      spans: [
+        "An apartment clearance on the same day usually means booking the service lift and confirming loading-bay access before the crew leaves for the property, since towers often restrict which lift can carry furniture and during which hours. A villa clearance moves faster once the crew arrives, since driveway access avoids the lift entirely, but a larger property with a garage and garden can still need the full day even when everything is going the same afternoon. If it's just one room needing to be cleared today rather than the whole property, a ",
+        { text: "partial house clearance", href: "/blog/partial-house-clearance-dubai" },
+        " follows the same same-day approach at a smaller scope.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Same-day clearance compresses the whole process into hours rather than scheduling days ahead.",
+    "How late you can book depends on crew availability that day, not a fixed cutoff.",
+    "Property size, access and volume all affect whether a job finishes in one visit.",
+    "Sorting decisions happen in real time, so flagging what stays early on saves time.",
+    "Apartments need service-lift and access confirmation; villas move faster once the crew is on site.",
+  ],
+  faqs: [
+    {
+      q: "How late in the day can I still book a same-day house clearance?",
+      a: "It depends on crew availability rather than a fixed cutoff, but morning calls have the best chance of an afternoon slot. Calling later in the day still works fairly often for a single room, though a full property may move to the next morning if the afternoon is booked out.",
+    },
+    {
+      q: "Can a whole villa be cleared in one same-day visit?",
+      a: "Often yes, especially with driveway access and enough crew sent for the volume, but a heavily furnished five- or six-bedroom villa can genuinely need the crew to return the next day. Send photos when you call so we can size the visit correctly.",
+    },
+    {
+      q: "Is same-day clearance priced differently from a scheduled one?",
+      a: "The price reflects the same factors, volume and access, not the fact that it's happening today. Share photos or a video when you call and we'll confirm a flat price before the crew sets off.",
+    },
+    {
+      q: "What if I haven't decided what to keep before the crew arrives?",
+      a: "Tell the crew as they work through each room and they'll set anything aside rather than clearing it. Deciding in advance where possible still speeds the job up, since it removes back-and-forth on site.",
+    },
+    {
+      q: "Does an apartment need extra notice for a same-day booking?",
+      a: "Usually just enough notice to confirm service-lift access with building management, which we can often arrange the same day. Ground-floor units and villas skip this step entirely.",
+    },
+    {
+      q: "What happens to items cleared on a same-day booking?",
+      a: "The same sorting applies as on any clearance: usable furniture and belongings go to donation or resale, recyclables are separated, and only genuine waste is taken for disposal.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A same-day clearance works the same way as a scheduled one once the crew is on site. The difference is entirely in how fast the planning happens beforehand.",
+    ],
+    [
+      "For a job that can wait a day or two instead, our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " guide covers the standard scheduled process.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Same-Day House Clearance",
+    paragraphs: [
+      [
+        "Call or WhatsApp now with your property type and location and we'll confirm the soonest same-day slot we have.",
+      ],
+      [
+        "WhatsApp Us photos for the fastest response, or Call Now to talk through timing directly.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Motor City", slug: "motor-city" },
+  ],
+  relatedArticles: [
+    "full-house-clearance-dubai",
+    "same-day-junk-removal-dubai",
+    "weekend-junk-removal-dubai",
+  ],
+};
+
+// ─── Downsizing House Clearance Dubai ────────────────────────────────────────
+export const downsizingHouseClearanceDubai: BlogPost = {
+  slug: "downsizing-house-clearance-dubai",
+  title: "Downsizing House Clearance in Dubai: Deciding What Comes With You",
+  excerpt:
+    "A practical framework for a downsizing house clearance in Dubai: deciding what fits a smaller home, common downsizing scenarios, and how to time the clearance around your move.",
+  seoTitle: "Downsizing House Clearance Dubai | What to Keep",
+  seoDescription:
+    "Downsizing house clearance in Dubai: a practical framework for deciding what to keep, measuring furniture against your new home, and timing the move.",
+  featuredImage: "/blog/downsizing-house-clearance-dubai-featured.webp",
+  featuredImageAlt: "Two senior women packing cardboard boxes together in a living room with a fireplace",
+  category: "Guides",
+  tags: [
+    "downsizing house clearance Dubai",
+    "moving to a smaller home Dubai",
+    "downsizing clearance Dubai",
+    "villa to apartment move Dubai",
+    "right sizing move Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-29",
+  updatedAt: "2026-07-29",
+  intro:
+    "Downsizing house clearance in Dubai clears the furniture and belongings that won't fit, or aren't needed, when a household moves from a larger property to a smaller one. This guide covers a practical way to decide what comes with you, how to measure furniture against a new floor plan before moving day, and how to time the clearance around the move itself. It also covers what typically happens to everything that doesn't make the cut.",
+  quickAnswer:
+    "Downsizing house clearance in Dubai clears furniture and belongings that don't fit or aren't needed when a household moves from a larger property to a smaller one, such as a villa to an apartment. It covers deciding what to keep against the new home's floor plan, and clearing the rest through donation, resale or recycling before or during the move.",
+  body: [
+    { kind: "h2", text: "What Downsizing House Clearance Covers" },
+    {
+      kind: "p",
+      spans: [
+        "Downsizing house clearance clears whatever doesn't make the move to a smaller home, whether that's a full villa's worth of furniture moving into an apartment, or a family home being reduced to fit a smaller unit after the children have moved out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It differs from a standard move in one key way: not everything you own is coming with you, and deciding what stays behind usually takes more thought than the physical clearance itself.",
+      ],
+    },
+
+    { kind: "h2", text: "A Practical Way to Decide What Comes With You" },
+    {
+      kind: "p",
+      spans: [
+        "A simple test cuts through most of the indecision: does it fit the new space, and will you use it there?",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Category", "Decision test"],
+      rows: [
+        [
+          "Large furniture",
+          "Measure it against the new room; if it won't fit through the door or the space, it doesn't come",
+        ],
+        [
+          "Duplicates",
+          "Keep the better one of any pair; a second sofa or spare dining set rarely earns space in a smaller home",
+        ],
+        ["Seasonal or rarely used items", "Ask when it was last used; over a year usually means it's not coming"],
+        ["Sentimental items", "Keep a small, defined number, a shelf's worth rather than a garage full"],
+      ],
+      caption: "A rough framework, not a rule. Adjust it to what matters most to your household.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If sorting and organizing itself feels like the bigger task, our ",
+        { text: "decluttering services", href: "/blog/decluttering-services-dubai" },
+        " guide covers that side of the job separately from the removal.",
+      ],
+    },
+
+    { kind: "h2", text: "Measuring Furniture Against Your New Home" },
+    {
+      kind: "ul",
+      items: [
+        "Get the new property's room dimensions before deciding what to keep, not after the movers arrive.",
+        "Check doorway and lift dimensions too. A piece that fits the room can still fail to reach it.",
+        "Measure your largest pieces, a sofa, a wardrobe, a dining table, against the new room before committing to keep them.",
+        "Leave a margin for walking space. A room that technically fits the furniture can still feel too full to use.",
+      ],
+    },
+
+    { kind: "h2", text: "Common Downsizing Scenarios in Dubai" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Empty-nesters",
+          text: "A family moving from a villa to a smaller apartment once children have moved out or moved abroad.",
+        },
+        {
+          label: "Right-sizing for relocation",
+          text: "A household reducing to one manageable property ahead of leaving the UAE or retiring elsewhere.",
+        },
+        {
+          label: "An elderly relative moving in",
+          text: "A larger home clearing space for a parent or relative moving into a smaller, easier-to-manage unit.",
+        },
+        {
+          label: "A lifestyle change",
+          text: "A household choosing a smaller, lower-cost property and clearing furniture that no longer matches the new budget or space.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/downsizing-house-clearance-dubai-deciding-what-to-keep.webp",
+      alt: "Couple sitting on the floor sorting through the contents of an open cardboard box together",
+      caption: "Deciding what comes with you is usually the slower part of downsizing, not the clearance itself.",
+    },
+
+    { kind: "h2", text: "Timing the Clearance Around Your Move" },
+    {
+      kind: "ol",
+      items: [
+        "Decide what's coming with you before movers quote the job, since their price is based on volume.",
+        "Book the clearance for whatever's staying behind a few days before the movers arrive, so the property isn't holding two jobs at once.",
+        "Clear the property in one visit if everything not moving can go the same day, or in stages if you're sorting as you pack.",
+        "Confirm the new property's access, service lift, parking, before moving day; the same access checks apply to what you're keeping.",
+      ],
+    },
+
+    { kind: "h2", text: "What Happens to What You Don't Keep" },
+    {
+      kind: "p",
+      spans: [
+        "Furniture and belongings that don't make the move don't have to go to waste. Items in usable condition are set aside for donation or resale, and only genuinely unusable pieces go for disposal.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/downsizing-house-clearance-dubai-new-apartment.webp",
+      alt: "Young couple unpacking a wrapped item together in a new apartment surrounded by moving boxes",
+      caption: "What's left behind is sorted for donation and resale first, well before anything goes to disposal.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you're clearing an entire property rather than downsizing into a smaller one, our guide to ",
+        { text: "full house clearance in Dubai", href: "/blog/full-house-clearance-dubai" },
+        " covers that whole-property process. Where only a single room or zone needs clearing before the move, our ",
+        { text: "partial house clearance", href: "/blog/partial-house-clearance-dubai" },
+        " guide covers that scope instead.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Downsizing clearance covers whatever doesn't fit or isn't needed in the smaller home, not everything you own.",
+    "A simple fit-and-use test resolves most indecision faster than reviewing every item individually.",
+    "Measure large furniture and doorway or lift access before deciding what to keep, not after movers arrive.",
+    "Booking the clearance a few days before the move keeps the property from juggling two jobs at once.",
+    "Items that don't make the move are sorted for donation and resale first, not sent straight to disposal.",
+  ],
+  faqs: [
+    {
+      q: "What is a downsizing house clearance?",
+      a: "It's the clearance of furniture and belongings that won't fit, or aren't needed, when a household moves from a larger property to a smaller one. The rest of the move, packing and transporting what you're keeping, is handled separately by your moving company.",
+    },
+    {
+      q: "How do I decide what to keep when downsizing?",
+      a: "Start with a simple test: does it fit the new space, and will you use it there. Measuring large furniture against the new room's dimensions before deciding, rather than after the movers arrive, resolves most of the indecision.",
+    },
+    {
+      q: "Should the clearance happen before or after the movers come?",
+      a: "Before, ideally a few days ahead. Deciding what's staying behind before movers quote the job keeps their price accurate, and clearing it separately means the property isn't handling two jobs on the same day.",
+    },
+    {
+      q: "What happens to furniture I decide not to keep?",
+      a: "It's sorted the same way as any clearance: usable furniture and belongings go to donation or resale first, and only genuinely unusable items are taken for disposal.",
+    },
+    {
+      q: "Can you clear just one room if I'm only downsizing part of the property?",
+      a: "Yes. If only one room or zone needs clearing rather than the whole property, that's a partial clearance, and it's priced for that scope alone rather than the entire home.",
+    },
+    {
+      q: "Do you help with sorting decisions, or just the removal?",
+      a: "We handle the removal, lifting and disposal side. If you'd like help with the sorting and organizing itself, that's a separate decluttering service, and we can point you toward that distinction before you book.",
+    },
+    {
+      q: "How far in advance should I book a downsizing clearance?",
+      a: "A few days before your move date works well for most households, though we can often accommodate shorter notice. Share your move date when you book so the clearance lands at the right point in your timeline.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Downsizing goes more smoothly when the keep-or-clear decision happens before moving day, not during it, since a smaller home has far less room to absorb a mistake.",
+    ],
+    [
+      "Whenever you're ready, our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team can clear what's staying behind on a schedule that fits around your move.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Downsizing Clearance",
+    paragraphs: [
+      [
+        "Tell us what's staying behind and share a few photos, and we'll confirm a flat price and a date that fits around your move.",
+      ],
+      [
+        "WhatsApp Us to get started, Call Now to talk through timing, or Schedule a Pickup for the date you need.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "full-house-clearance-dubai",
+    "partial-house-clearance-dubai",
+    "decluttering-services-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  partialHouseClearanceDubai,
+  sameDayHouseClearanceDubai,
+  downsizingHouseClearanceDubai,
   relocationClearanceDubai,
   deceasedEstateClearanceDubai,
   hoarderHouseClearanceDubai,
