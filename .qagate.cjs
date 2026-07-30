@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "partial-house-clearance-dubai",
-  "same-day-house-clearance-dubai",
-  "downsizing-house-clearance-dubai",
+  "property-clearance-before-sale-dubai",
+  "hotel-furniture-removal-dubai",
+  "office-furniture-liquidation-dubai",
 ];
 
 function loadContent() {

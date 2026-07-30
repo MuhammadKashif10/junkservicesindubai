@@ -24374,7 +24374,716 @@ export const downsizingHouseClearanceDubai: BlogPost = {
   ],
 };
 
+// ─── Property Clearance Before Sale Dubai ────────────────────────────────────
+export const propertyClearanceBeforeSaleDubai: BlogPost = {
+  slug: "property-clearance-before-sale-dubai",
+  title: "Property Clearance Before Sale in Dubai: Preparing a Home to List and Hand Over",
+  excerpt:
+    "What property clearance before a sale covers, how it differs from a routine house clearance, and how the work runs in two stages: light decluttering ahead of viewings, then a full clearance timed to handover.",
+  seoTitle: "Property Clearance Before Sale Dubai | List & Handover",
+  seoDescription:
+    "Property clearance before selling in Dubai: what to remove for viewings, how timing works around a sale, and what a full handover clearance involves.",
+  featuredImage: "/blog/property-clearance-before-sale-dubai-featured.webp",
+  featuredImageAlt:
+    "Real estate agent handing house keys to a smiling couple inside a bright, open-plan living room",
+  category: "Guides",
+  tags: [
+    "property clearance before sale Dubai",
+    "house clearance for selling Dubai",
+    "pre-sale decluttering Dubai",
+    "handover clearance Dubai",
+    "villa clearance before sale Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-30",
+  updatedAt: "2026-07-30",
+  intro:
+    "Property clearance before a sale removes excess furniture, storage overflow and personal belongings so a home shows well for viewings and hands over empty on the agreed date. It runs differently from a routine house clearance because the timeline is set by a sale, not by a move-out date you control. This guide covers what the work involves, how it splits into a light decluttering stage and a full handover stage, and how the process differs for an owner still living in the property versus a landlord clearing a vacated unit.",
+  quickAnswer:
+    "Property clearance before a sale in Dubai removes furniture, clutter and personal items so a home presents well for viewings and empties fully by the agreed handover date. It often runs in two stages: light decluttering before photography and viewings, then a full clearance once the sale is agreed and a handover date is set.",
+  body: [
+    { kind: "h2", text: "What Property Clearance Before Sale Covers" },
+    {
+      kind: "p",
+      spans: [
+        "Property clearance before a sale is the removal of excess furniture, storage overflow and personal belongings so a home is ready to list, show to buyers and eventually hand over empty. It sits between two jobs owners already know: lighter than the tidy-up most people do before listing photos, and more complete than clearing for a single viewing.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The difference from a routine clearance is timing rather than scope. A ",
+        { text: "full house clearance", href: "/blog/full-house-clearance-dubai" },
+        " usually follows one fixed move-out date. Clearance ahead of a sale has to work around a listing timeline instead, since photography, viewings and negotiations can run for weeks before a handover date is even confirmed.",
+      ],
+    },
+
+    { kind: "h2", text: "Why the Timing Runs Differently From a Normal Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "A sale rarely moves in a straight line. An owner might list a property while still living in it, agree a sale weeks later, and only then receive a firm handover date from the buyer's side. Clearance has to flex around that sequence instead of being booked once against a single deadline.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Listing and viewing stage",
+          text: "Light decluttering only. Excess furniture and personal items come out while enough stays in place for the property to still feel lived-in and photograph well.",
+        },
+        {
+          label: "Agreed sale, pre-handover stage",
+          text: "A fuller clearance once a handover date is set. Everything the buyer isn't taking on comes out, leaving the property empty and clean for keys to change hands.",
+        },
+        {
+          label: "Vacant possession from day one",
+          text: "Some sellers clear everything upfront rather than staging it in two steps, usually when the property is already empty or a fast sale matters more than how it shows.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "What Typically Gets Cleared" },
+    {
+      kind: "ul",
+      items: [
+        "Excess furniture beyond what the buyer is taking on or the seller's next home needs",
+        "Garage, storeroom and maid's room overflow built up over several years",
+        "Old appliances that aren't included in the sale",
+        "Personal items: clothing, books, décor and family belongings",
+        "Furniture left behind by a previous tenant, where the seller is a landlord preparing to list",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/property-clearance-before-sale-dubai-empty-room.webp",
+      alt: "Empty panelled room with a polished parquet floor, two arched windows and no furniture remaining",
+      caption: "A fully cleared room, ready for a buyer's final walkthrough before keys change hands.",
+    },
+
+    { kind: "h2", text: "Owner-Occupied Sales vs a Vacated Rental Unit" },
+    {
+      kind: "p",
+      spans: [
+        "When an owner still lives in the property, clearance visits are scheduled around the household, not the other way round. A crew works room by room on request, keeping the rest of the home undisturbed for viewings that might be booked the same week.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A landlord selling a unit a tenant has already vacated is a different job. There's no household to work around, so the whole unit is usually cleared in one visit: anything the tenant left behind, along with any of the landlord's own furniture that isn't staying for the sale. That's a narrower, faster version of the clearance our guide to ",
+        { text: "house clearance for expats leaving the UAE", href: "/blog/house-clearance-expats-leaving-uae" },
+        " covers for a departing resident's own move.",
+      ],
+    },
+
+    { kind: "h2", text: "Pricing and Scheduling Around a Sale" },
+    {
+      kind: "p",
+      spans: [
+        "Each stage is priced on the volume and access of what's being cleared that visit, not the whole property upfront. A light pre-listing declutter costs less than a full handover clearance, because the crew is working through a smaller scope.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Stage", "What's typically cleared", "Flexibility"],
+      rows: [
+        ["Pre-listing declutter", "Excess furniture and boxes only", "Booked around your own schedule, often weeks before viewings start"],
+        ["Pre-viewing top-up", "Extra items flagged after early viewings", "Short-notice slots, often within a day or two"],
+        ["Handover clearance", "Everything remaining in the property", "Timed tightly to the agreed handover date"],
+      ],
+      caption: "Rough guidance only. The actual price follows the volume and access of each stage, not the property size alone.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Share the stage you're at, listing soon, viewings underway or a handover date booked, along with photos of what needs to go.",
+        "Get a flat price for that stage alone, rather than an estimate for the whole property if only one stage is needed yet.",
+        "Choose a slot that works around any viewings or agent visits already on the calendar.",
+        "The crew clears the agreed scope, sorting as it goes, and leaves the space ready for photography or handover.",
+      ],
+    },
+
+    { kind: "h2", text: "What Happens to Items You Remove" },
+    {
+      kind: "p",
+      spans: [
+        "Sorting works the same way it does on any clearance. Nothing is treated as automatic waste just because a sale is behind it.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        { label: "Kept back", text: "Furniture and items going with you to your next home, set aside rather than swept up with the rest." },
+        { label: "Donated or resold", text: "Furniture and belongings in usable condition, set aside for donation or resale by default." },
+        { label: "Recycled", text: "Materials that can be separated and recovered, sorted out from the general load." },
+        { label: "Disposed of", text: "Genuinely unusable items, taken for responsible disposal." },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/property-clearance-before-sale-dubai-staged-living-room.webp",
+      alt: "Minimalist living room with a grey sofa, coffee table and wall art kept in place for viewings",
+      caption: "Keeping select furniture in place during the listing stage helps a property show well to buyers.",
+    },
+
+    { kind: "h2", text: "Property Clearance Across Villas and Apartments" },
+    {
+      kind: "p",
+      spans: [
+        "Access changes the logistics more than the process. A villa clearance usually runs through direct driveway access, which suits a bigger handover clearance covering a garage and garden alongside the main house. An apartment clearance depends on booking the service lift, so a pre-listing declutter is often split across a couple of shorter visits rather than one long one.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If only one room needs clearing rather than the whole property, a home office that's been used as overflow storage, for example, our guide to ",
+        { text: "partial house clearance", href: "/blog/partial-house-clearance-dubai" },
+        " covers that scope in more depth.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Property clearance before a sale is timed to a listing and handover schedule, not a fixed move-out date.",
+    "It commonly runs in two stages: a light pre-listing declutter, then a fuller clearance before handover.",
+    "An owner-occupied sale is cleared around the household; a vacated rental unit is usually cleared in one visit.",
+    "Pricing follows the volume and access of each stage, not a single whole-property estimate.",
+    "Sorting for donation, resale and recycling works the same as it does on any house clearance.",
+  ],
+  faqs: [
+    {
+      q: "What does a property clearance before a sale include?",
+      a: "It covers excess furniture, storage overflow and personal belongings removed so a home shows well for viewings and hands over empty on the agreed date. Some items can stay in place if you're still living there during the listing stage.",
+    },
+    {
+      q: "Do I need to clear the whole property before listing it?",
+      a: "No. Most sellers start with a light declutter that keeps the property feeling lived-in for photography and viewings, then book a fuller clearance once a handover date is set.",
+    },
+    {
+      q: "Can you work around viewings while I still live in the property?",
+      a: "Yes. Clearance visits are scheduled around your household and any viewings already booked, and the crew works through an agreed area rather than disturbing the whole home at once.",
+    },
+    {
+      q: "What if I'm a landlord clearing a unit my tenant has already vacated?",
+      a: "That's usually a single, full clearance of the unit, since there's no household to work around. The crew removes anything left behind by the tenant along with any furniture you don't want staying for the sale.",
+    },
+    {
+      q: "How much notice do you need before a handover date?",
+      a: "A few days' notice is usually enough for a full clearance, and shorter notice can often be accommodated depending on volume. Share your handover date as soon as it's confirmed so the visit gets booked with margin.",
+    },
+    {
+      q: "What happens to the furniture and items you remove?",
+      a: "Anything in usable condition is set aside for donation or resale by default, recyclable materials are separated, and only genuine waste goes for disposal.",
+    },
+    {
+      q: "Can a light declutter turn into a full clearance later?",
+      a: "Yes. Many sellers book a pre-listing declutter first and add a full handover clearance once the sale is agreed and a date is set, with no need to commit to both upfront.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A sale rarely gives you one clean deadline to work with, and pricing the clearance stage by stage keeps costs proportionate to what's being cleared at each point.",
+    ],
+    [
+      "Whichever stage you're at, our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team can requote as the scope changes, right up to the day keys are handed over.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Property Clearance Before Your Sale",
+    paragraphs: [
+      [
+        "Share photos of what needs to go and the stage you're at, listing, viewings or handover, and we'll confirm a flat price for that scope.",
+      ],
+      [
+        "WhatsApp Us to book, Call Now to talk through timing, or Schedule a Pickup for a slot that works around your viewings.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+  ],
+  relatedArticles: [
+    "full-house-clearance-dubai",
+    "partial-house-clearance-dubai",
+    "house-clearance-expats-leaving-uae",
+  ],
+};
+
+// ─── Hotel Furniture Removal Dubai ───────────────────────────────────────────
+export const hotelFurnitureRemovalDubai: BlogPost = {
+  slug: "hotel-furniture-removal-dubai",
+  title: "Hotel Furniture Removal in Dubai: Clearing Guest Rooms and Public Areas",
+  excerpt:
+    "What hotel furniture removal covers, why hotels need a different approach to scheduling and discretion, what typically gets removed, and where old FF&E goes after a refresh.",
+  seoTitle: "Hotel Furniture Removal Dubai | Guest Room & FF&E",
+  seoDescription:
+    "Hotel furniture removal in Dubai: guest room and public area furniture cleared around occupancy, with an insured crew handling scheduling, sorting and disposal.",
+  featuredImage: "/blog/hotel-furniture-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Hotel bedroom with an orange bedspread, folded white towels and a chair beside a balcony overlooking the sea",
+  category: "Guides",
+  tags: [
+    "hotel furniture removal Dubai",
+    "hotel FF&E disposal Dubai",
+    "guest room furniture removal Dubai",
+    "hospitality furniture clearance Dubai",
+    "hotel refurbishment clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-30",
+  updatedAt: "2026-07-30",
+  intro:
+    "Hotel furniture removal clears guest room and public area furniture during a refresh, refurbishment or relocation, without disrupting guests or daily operations. It covers the FF&E itself, beds, wardrobes, desks, soft furnishings and lobby or back-of-house pieces, not the structural or fit-out work that goes alongside a bigger renovation. This guide covers what typically gets removed, how scheduling works around occupancy, and where old hotel furniture goes once it's replaced.",
+  quickAnswer:
+    "Hotel furniture removal in Dubai is the collection of guest room and public area furniture, beds, wardrobes, desks and lobby or restaurant pieces, replaced during a refresh, refurbishment or relocation. An insured crew works around occupancy and service corridors, often overnight or floor by floor, and routes old furniture for resale, donation or responsible disposal.",
+  body: [
+    { kind: "h2", text: "What Hotel Furniture Removal Covers" },
+    {
+      kind: "p",
+      spans: [
+        "Hotel furniture removal is the collection of furniture, fixtures and equipment, FF&E, that a hotel replaces during a room refresh, a wider refurbishment or a relocation. It covers guest room pieces such as beds, headboards, wardrobes and desks, along with public area furniture in lobbies, restaurants and meeting rooms.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It's a specialised branch of ",
+        { text: "commercial junk removal", href: "/blog/commercial-junk-removal-dubai" },
+        ", scoped to the volume and discretion a hotel property needs. Mattresses are covered in more depth in our guides to ",
+        { text: "mattress removal", href: "/blog/mattress-removal-dubai" },
+        " and ",
+        { text: "mattress pickup", href: "/blog/mattress-pickup-dubai" },
+        ", both of which include a hotel section of their own, so this guide focuses on the furniture around them. Where a hotel's restaurant or retail outlet needs clearing as its own project, our guides to ",
+        { text: "restaurant equipment removal", href: "/blog/restaurant-equipment-removal-dubai" },
+        " and ",
+        { text: "retail shop clearance", href: "/blog/retail-shop-clearance-dubai" },
+        " cover those in more depth.",
+      ],
+    },
+
+    { kind: "h2", text: "Why Hotels Need a Different Approach" },
+    {
+      kind: "p",
+      spans: [
+        "A hotel can't close its doors for a furniture changeover the way an empty home or office can. Guests are checking in and out throughout a refresh, neighbouring rooms stay occupied, and anything a guest sees reflects on the brand. That changes how the work is scheduled and carried out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Discretion matters as much as speed. Furniture typically moves through service corridors and staff lifts rather than the guest lobby, and a crew familiar with hotel operations plans around housekeeping rounds, check-in and check-out times, rather than working to one fixed slot for the whole property.",
+      ],
+    },
+
+    { kind: "h2", text: "What Gets Removed" },
+    {
+      kind: "groups",
+      items: [
+        { label: "Guest room furniture", text: "Beds, headboards, wardrobes, desks, chairs and in-room storage, replaced room by room or across a whole floor during a refresh." },
+        { label: "Public area furniture", text: "Lobby seating, reception desks, restaurant and bar furniture, and meeting or ballroom seating and tables." },
+        { label: "Back-of-house furniture", text: "Staff room furniture, storage units and office pieces in administrative areas, cleared alongside the guest-facing refresh." },
+        { label: "Soft furnishings and fixed joinery", text: "Curtains, headboard panels and fitted furniture units being replaced as part of the furniture package rather than structural work." },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/hotel-furniture-removal-dubai-suite-refresh.webp",
+      alt: "Refurbished hotel suite with a padded fabric headboard, marble-effect wall panel and neatly made bed",
+      caption: "A refreshed suite after old furniture and headboard panelling are cleared and replaced.",
+    },
+
+    { kind: "h2", text: "Scheduling Around Occupancy" },
+    {
+      kind: "p",
+      spans: [
+        "How a removal is scheduled depends on how much of the hotel is affected at once, and whether the property is still receiving guests during the work.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Scope", "Typical timing", "Guest impact"],
+      rows: [
+        ["Single room refresh", "A few hours between checkout and the next check-in", "None, if the room turns around within the same day"],
+        ["Phased floor by floor", "Planned over several nights or off-peak days", "Minimal, limited to the floor being worked on"],
+        ["Full closure or relocation", "A single scheduled period, often before reopening", "None, since the property isn't receiving guests"],
+      ],
+      caption: "A phased rollout is the most common approach for hotels that stay open throughout a refresh.",
+    },
+
+    { kind: "h2", text: "Where Old Hotel Furniture Goes" },
+    {
+      kind: "ul",
+      items: [
+        "Furniture still in good condition is set aside for resale, since hotels commonly sell serviceable FF&E to other properties or furniture dealers during a refresh",
+        "Usable pieces that aren't resold are offered for donation where suitable",
+        "Materials that can be recovered, wood, metal and upholstery components, are separated for recycling",
+        "Genuinely worn-out furniture is taken for responsible disposal",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/hotel-furniture-removal-dubai-guest-room.webp",
+      alt: "Loft-style hotel guest room with a made-up bed, wall-mounted television, work desk and in-room safe",
+      caption: "A typical guest room set, bed, desk, TV and in-room amenities, all accounted for during a floor rollout.",
+    },
+
+    { kind: "h2", text: "What's Not Included" },
+    {
+      kind: "p",
+      spans: [
+        "Furniture and FF&E removal is the scope of this service. Structural work, ceilings, flooring, electrical and plumbing changes that come with a larger renovation are construction work for a licensed contractor, not a removal crew. If a refurbishment involves both, furniture removal can run as its own coordinated stage alongside the contractor's work, rather than being folded into it.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking a Hotel Furniture Removal" },
+    {
+      kind: "ol",
+      items: [
+        "Share the scope, room count or floor plan, along with your refresh or relocation dates.",
+        "Get a flat price based on volume and access, confirmed before work begins.",
+        "Agree a schedule around occupancy, whether that's a single room, a phased floor rollout or a full closure.",
+        "The crew removes furniture through service corridors and staff lifts, sorting for resale, donation or disposal as it goes.",
+        "Receive a collection record where the property needs one for its own compliance or handover records.",
+      ],
+    },
+
+    { kind: "h2", text: "Hotel Furniture Removal Across Dubai's Hotel Districts" },
+    {
+      kind: "p",
+      spans: [
+        "Dubai's hotel and serviced-residence clusters each bring their own access pattern. Beachfront properties in ",
+        { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" },
+        " and ",
+        { text: "Jumeirah Beach Residence", href: "/areas/jbr" },
+        " usually route removals through a service road and loading bay, while towers in ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " depend on booked service-lift slots shared with other tenants. A crew that already works these buildings books the access slot before the removal date rather than as an afterthought.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Hotel furniture removal covers guest room and public area FF&E, not structural renovation work.",
+    "Scheduling is built around occupancy: single room, phased floor, or full closure.",
+    "Furniture in good condition is set aside for resale or donation before anything is disposed of.",
+    "Work runs through service corridors and staff lifts to stay discreet from guests.",
+    "A collection record can be provided for the property's own compliance needs.",
+  ],
+  faqs: [
+    {
+      q: "What counts as hotel furniture removal?",
+      a: "It covers guest room furniture such as beds, wardrobes and desks, along with public area and back-of-house pieces replaced during a refresh, refurbishment or relocation. It does not cover structural or fit-out work.",
+    },
+    {
+      q: "Can you work without disrupting guests?",
+      a: "Yes. Furniture moves through service corridors and staff lifts, and work is scheduled around housekeeping rounds, check-in and check-out times, often overnight or floor by floor rather than across the whole property at once.",
+    },
+    {
+      q: "Do you handle a single room or a whole floor?",
+      a: "Both. A single room can be cleared between one checkout and the next check-in, while a floor-by-floor rollout is scheduled over several nights or off-peak days to keep the rest of the hotel unaffected.",
+    },
+    {
+      q: "What happens to hotel furniture that's still in good condition?",
+      a: "It's set aside for resale first, since other properties and furniture dealers commonly buy serviceable FF&E, then for donation where resale isn't suitable. Only genuinely worn-out pieces go for disposal.",
+    },
+    {
+      q: "Do you handle the renovation work itself, or just the furniture?",
+      a: "Just the furniture and FF&E. Structural, electrical, plumbing and flooring work that comes with a larger renovation is construction work for a licensed contractor, and can run as its own coordinated stage alongside the furniture removal.",
+    },
+    {
+      q: "Can you work at night or outside guest hours?",
+      a: "Yes. Overnight and off-peak scheduling is common for hotels that stay open during a refresh, and the crew plans the visit around your occupancy pattern rather than a single fixed time.",
+    },
+    {
+      q: "Do you provide a collection record for hotel records?",
+      a: "Yes. We can provide a record of what was collected for the property's own compliance, audit or handover records where that's needed.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A hotel refresh succeeds or fails on whether guests notice it happening, and scheduling the furniture removal around occupancy is what keeps it invisible to them.",
+    ],
+    [
+      "Whether it's one room or a full floor, our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " team plans the access booking before the removal date, not on the day.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Hotel Furniture Removal",
+    paragraphs: [
+      [
+        "Share your room count or floor plan and refresh dates, and we'll confirm a flat price and a schedule built around your occupancy.",
+      ],
+      [
+        "WhatsApp Us to book, Call Now to discuss access and timing, or Arrange Collection for a phased rollout across multiple floors.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Jumeirah Beach Residence", slug: "jbr" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Bluewaters Island", slug: "bluewaters-island" },
+  ],
+  relatedArticles: [
+    "commercial-junk-removal-dubai",
+    "restaurant-equipment-removal-dubai",
+    "mattress-removal-dubai",
+  ],
+};
+
+// ─── Office Furniture Liquidation Dubai ──────────────────────────────────────
+export const officeFurnitureLiquidationDubai: BlogPost = {
+  slug: "office-furniture-liquidation-dubai",
+  title: "Office Furniture Liquidation in Dubai: Clearing Out an Entire Workspace",
+  excerpt:
+    "What office furniture liquidation covers when a business closes, relocates or downsizes, how sorting for resale and donation works alongside removal, and how timing runs against a lease deadline.",
+  seoTitle: "Office Furniture Liquidation Dubai | Full Clear-Out",
+  seoDescription:
+    "Office furniture liquidation in Dubai: clearing every desk, chair and cabinet when a business closes, downsizes or relocates, timed to a handback deadline.",
+  featuredImage: "/blog/office-furniture-liquidation-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty glass-walled boardroom with a long wooden table and a row of vacant office chairs beside floor-to-ceiling windows",
+  category: "Guides",
+  tags: [
+    "office furniture liquidation Dubai",
+    "office closure clearance Dubai",
+    "business downsizing furniture removal Dubai",
+    "full office clear-out Dubai",
+    "office asset clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-07-30",
+  updatedAt: "2026-07-30",
+  intro:
+    "Office furniture liquidation is the full clear-out of a workspace when a business closes, relocates without taking its furniture, or downsizes into a smaller footprint. It covers everything at once, desks, chairs, storage and meeting room furniture, rather than the partial refresh a working office usually books. This guide covers what triggers a full liquidation, what's typically included, how sorting for resale and donation works, and how timing runs against a lease handback deadline.",
+  quickAnswer:
+    "Office furniture liquidation in Dubai is the full clear-out of a workspace, desks, chairs, storage and meeting room furniture, when a business closes, relocates or downsizes into a smaller office. Furniture in good condition is set aside for resale or donation first, and a removal crew clears everything remaining, timed against the lease handback deadline.",
+  body: [
+    { kind: "h2", text: "What 'Office Furniture Liquidation' Means" },
+    {
+      kind: "p",
+      spans: [
+        "Office furniture liquidation is the clearance of every piece of furniture in a workspace at once, rather than the desk-by-desk or department-by-department refresh a working office usually books. It's triggered by a change to the business itself: closing down, relocating without taking the furniture, or downsizing into a smaller office.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It's worth being clear about scope. This is a furniture removal service, not an auction house or asset broker. Where a company arranges its own buyer for the furniture, a reseller or liquidator, our crew coordinates around that sale and clears whatever isn't taken. Where no buyer is arranged, we handle the sorting and removal directly.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For an office that's only refreshing some of its furniture while operations continue, our guide to ",
+        { text: "office furniture removal", href: "/blog/office-furniture-removal-dubai" },
+        " covers that smaller-scale job. And where the trigger is a move to a new address rather than a closure, ",
+        { text: "office relocation junk removal", href: "/blog/office-relocation-junk-removal-dubai" },
+        " covers what happens on the new-office side.",
+      ],
+    },
+
+    { kind: "h2", text: "Common Situations That Trigger a Full Liquidation" },
+    {
+      kind: "groups",
+      items: [
+        { label: "Business closure", text: "A company winding down operations entirely, needing every desk, chair and cabinet gone before the lease ends." },
+        { label: "Relocation without the furniture", text: "A move to a new office with different furniture already ordered, leaving the old set to clear from the vacated space." },
+        { label: "Downsizing into a smaller footprint", text: "A team moving into a smaller office that can't fit the existing furniture, even where the business itself continues." },
+        { label: "Merger or consolidation", text: "Two teams combining into one office, where duplicate desks, chairs and storage from one location need to go." },
+      ],
+    },
+
+    { kind: "h2", text: "What's Typically Included" },
+    {
+      kind: "ul",
+      items: [
+        "Desks and workstations, including modular and sit-stand setups",
+        "Task chairs, meeting room chairs and reception seating",
+        "Meeting and boardroom tables",
+        "Filing cabinets, storage units and pedestal drawers",
+        "Reception and breakout area furniture, including pantry and lounge pieces",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-furniture-liquidation-dubai-storage-archive.webp",
+      alt: "Rows of metal shelving stacked with labelled archive boxes and lever-arch files in a storage corridor",
+      caption: "Archived files and storage boxes get sorted and accounted for as part of a full liquidation.",
+    },
+
+    { kind: "h2", text: "Sorting for Resale, Donation and Removal" },
+    {
+      kind: "p",
+      spans: [
+        "A full liquidation still sorts before anything is cleared, the same as a smaller job, just across a whole office at once. Desks and chairs in good condition are usually the most straightforward to place, since demand for used office furniture in Dubai is steady among smaller businesses and start-ups.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Furniture that isn't sold or donated is removed and routed for recycling where materials can be recovered, with genuinely worn-out pieces taken for responsible disposal. Flag anything with documents still inside filing cabinets or drawers at booking, so it's handled and returned to you rather than cleared along with the furniture.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-furniture-liquidation-dubai-dated-office.webp",
+      alt: "Dated office meeting room with mismatched chairs, an old boxy monitor and a whiteboard on a stand",
+      caption: "Older furniture and equipment nearing the end of their working life are common in a full office liquidation.",
+    },
+
+    { kind: "h2", text: "Timing Against a Lease Handback Deadline" },
+    {
+      kind: "p",
+      spans: [
+        "A full liquidation is almost always timed against a fixed date: the day the office has to be handed back empty. Missing that date can carry its own cost, so the clearance is usually the last item scheduled before keys go back to the landlord.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Office size", "Typical crew time", "Best booked"],
+      rows: [
+        ["Small office (up to 10 desks)", "Half a day", "2 to 3 days before handback"],
+        ["Mid-size office (10 to 40 desks)", "A full day", "A week before handback"],
+        ["Large floor or multiple floors", "One to several days, phased", "Two or more weeks before handback"],
+      ],
+      caption: "Larger offices need more lead time to coordinate resale collections, service-lift bookings and building access.",
+    },
+
+    { kind: "h2", text: "How Pricing and Booking Work" },
+    {
+      kind: "ol",
+      items: [
+        "Share the office size, desk count and any items already earmarked for a buyer or donation.",
+        "Get a flat price based on the remaining volume and building access, confirmed before the crew arrives.",
+        "Set a date against your handback deadline, with enough margin for a large or multi-floor office.",
+        "The crew clears everything remaining in one visit or a short phased schedule, coordinating loading-bay and service-lift access with building management.",
+      ],
+    },
+
+    { kind: "h2", text: "Office Furniture Liquidation Across Dubai's Business Districts" },
+    {
+      kind: "p",
+      spans: [
+        "Where a liquidation happens changes the access booking more than the process itself. Towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "DIFC", href: "/areas/difc" },
+        " run on shared service-lift slots and loading-bay bookings, while a free zone office in ",
+        { text: "Dubai Internet City", href: "/areas/dubai-internet-city" },
+        " or ",
+        { text: "Dubai Design District", href: "/areas/dubai-design-district" },
+        " often has more flexible access but its own security clearance steps. A crew that already works these buildings books the access slot as part of confirming the date, not as an afterthought.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Office furniture liquidation clears an entire workspace at once, triggered by closure, relocation or downsizing.",
+    "It's a removal service, not an asset broker; where a buyer is already arranged, the crew works around that sale.",
+    "Furniture in good condition is set aside for resale or donation before anything is disposed of.",
+    "Timing is set against the lease handback deadline, with larger offices needing more booking lead time.",
+    "Filing cabinets and drawers should be checked for documents before the crew arrives.",
+  ],
+  faqs: [
+    {
+      q: "What is office furniture liquidation?",
+      a: "It's the full clear-out of every desk, chair and storage unit in a workspace at once, triggered by a business closing, relocating without its furniture, or downsizing into a smaller office.",
+    },
+    {
+      q: "Do you buy the furniture from us?",
+      a: "No, we're a removal service rather than an asset broker. Where you've already arranged your own buyer or reseller, we coordinate around that sale and clear whatever remains.",
+    },
+    {
+      q: "What happens to furniture that's still in good condition?",
+      a: "It's set aside for resale or donation first, since demand for used office furniture in Dubai is steady among smaller businesses. Only genuinely worn-out pieces go for disposal.",
+    },
+    {
+      q: "How far in advance should I book a full office liquidation?",
+      a: "A small office can often be booked a few days ahead, while a large floor or multiple floors need two or more weeks to coordinate resale collections and building access before the handback date.",
+    },
+    {
+      q: "Can you handle a multi-floor office?",
+      a: "Yes. Larger liquidations are usually phased over a short schedule, coordinating loading-bay and service-lift access with building management across each floor.",
+    },
+    {
+      q: "What if filing cabinets still have documents inside?",
+      a: "Flag it at booking. Documents are set aside and returned to you rather than cleared along with the furniture.",
+    },
+    {
+      q: "Is this different from a normal office furniture removal?",
+      a: "Yes. A normal removal refreshes some furniture while the business keeps operating. A liquidation clears everything at once because the business itself is closing, relocating or downsizing.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A full liquidation is a sorting job first and a removal job second, and getting the resale and donation split right before the crew clears the rest is what keeps the cost proportionate to what's genuinely waste.",
+    ],
+    [
+      "Whatever triggered the clear-out, our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " team can requote if the scope changes closer to your handback date.",
+    ],
+  ],
+  cta: {
+    heading: "Book an Office Furniture Liquidation",
+    paragraphs: [
+      [
+        "Share your office size, desk count and handback date, and we'll confirm a flat price for clearing what remains.",
+      ],
+      [
+        "WhatsApp Us to book, Call Now to talk through timing, or Arrange Collection for a phased, multi-floor clear-out.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "office-furniture-removal-dubai",
+    "commercial-junk-removal-dubai",
+    "office-relocation-junk-removal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  propertyClearanceBeforeSaleDubai,
+  hotelFurnitureRemovalDubai,
+  officeFurnitureLiquidationDubai,
   partialHouseClearanceDubai,
   sameDayHouseClearanceDubai,
   downsizingHouseClearanceDubai,
