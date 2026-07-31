@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "junk-removal-vs-skip-hire-dubai",
-  "hazardous-household-waste-disposal-dubai",
-  "waste-disposal-cost-dubai",
+  "paint-disposal-dubai",
+  "battery-disposal-dubai",
+  "moving-day-waste-disposal-dubai",
 ];
 
 function loadContent() {

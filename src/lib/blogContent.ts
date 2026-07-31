@@ -25789,7 +25789,800 @@ export const wasteDisposalCostDubai: BlogPost = {
   ],
 };
 
+export const paintDisposalDubai: BlogPost = {
+  slug: "paint-disposal-dubai",
+  title: "Paint Disposal in Dubai: What to Do With Leftover Tins",
+  excerpt:
+    "Half-used tins of emulsion, a can of gloss and a bottle of thinner sit in most Dubai store rooms. Which ones can be dried out at home, which need a specialist, and how the rest of the room gets cleared.",
+  seoTitle: "Paint Disposal Dubai | Leftover Tins, Handled Safely",
+  seoDescription:
+    "What to do with leftover paint in Dubai: which tins can be dried out at home, which need a specialist, how to store them through summer, and what a crew clears.",
+  featuredImage: "/blog/paint-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Open tins of blue, teal, green and purple paint packed together, each part used with paint dried around the rims",
+  category: "Guides",
+  tags: [
+    "paint disposal Dubai",
+    "leftover paint Dubai",
+    "old paint tins Dubai",
+    "household paint waste Dubai",
+    "store room clear-out Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-01",
+  updatedAt: "2026-08-01",
+  intro:
+    "Leftover paint is the item that stalls an otherwise straightforward store room clear-out. A crew will take the shelving, the boxes and the broken garden chairs, and then stop at the row of half-used tins on the bottom shelf. This guide explains why, which tins you can deal with yourself in a few days, and which ones need a route of their own in Dubai.",
+  quickAnswer:
+    "Liquid paint is not collected with general junk in Dubai because it leaks under load and cannot be recycled inside its tin. Small amounts of water-based emulsion can be left open in shade until solid, after which the tin travels as ordinary packaging. Oil-based gloss, primer, solvents and thinners need a specialist handler.",
+  body: [
+    { kind: "h2", text: "Why Leftover Paint Is Handled Apart From General Junk" },
+    {
+      kind: "p",
+      spans: [
+        "A junk load is mixed and it settles. Furniture presses down on boxes, boxes press down on whatever is beneath them, and a tin that was sealed in a store room can be open by the time the vehicle reaches the disposal point. Wet paint spreading through a load takes the recyclable material in it down with it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The working rule is short. Anything still wet stays behind, and anything fully solid travels as ordinary metal or plastic packaging. Getting a tin from the first state to the second is most of what paint disposal involves.",
+      ],
+    },
+
+    { kind: "h2", text: "The Paint a Dubai Home Ends Up With" },
+    {
+      kind: "p",
+      spans: [
+        "Households rarely buy paint in bulk. It arrives in ones and twos, gets used once, and stays.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Water-based emulsion",
+          text: "Wall and ceiling paint, usually the largest volume in the house. It thins with water, hardens fastest, and is the easiest type to deal with at home.",
+        },
+        {
+          label: "Oil-based gloss and primer",
+          text: "Used on doors, frames and metalwork. Slower to harden, stronger smelling, and the type most often still liquid years after the job it was bought for.",
+        },
+        {
+          label: "Solvents and thinners",
+          text: "White spirit, brush cleaner and paint stripper. These stay liquid indefinitely and never harden on their own, whatever you do to them.",
+        },
+        {
+          label: "Handover and touch-up tins",
+          text: "The part-used tins a landlord, contractor or previous tenant leaves behind, often unlabelled, and a standard find in a store room at the start of a tenancy.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "What to Do With Each Type" },
+    {
+      kind: "table",
+      headers: ["Type", "Can it be dried out?", "What to do"],
+      rows: [
+        [
+          "Emulsion, a thin layer left",
+          "Yes, within days",
+          "Lid off in shade until solid, then the tin goes with general waste",
+        ],
+        [
+          "Emulsion, half a tin or more",
+          "Slowly, and it turns first",
+          "Pass it on while it is still usable, or hand it to a specialist handler",
+        ],
+        [
+          "Oil-based gloss, enamel or primer",
+          "Only when a trace is left",
+          "Keep it sealed and route it to a specialist handler",
+        ],
+        [
+          "Solvents, thinners, brush cleaner",
+          "No",
+          "Keep sealed in the original container and never combine two products",
+        ],
+        [
+          "Spray tins and pressurised cans",
+          "Not applicable",
+          "Keep them out of any load, because pressure and heat are a poor pairing",
+        ],
+      ],
+      caption:
+        "The dividing line is whether the contents can become a solid. If they cannot, the tin needs a specialist route.",
+    },
+    {
+      kind: "image",
+      src: "/blog/paint-disposal-dubai-dried-paint-tin.webp",
+      alt: "Dark green paint tin with white emulsion dried in thick drips down the outside and across the rim",
+      caption:
+        "A tin left open in shade until the contents are solid behaves like ordinary metal packaging.",
+    },
+
+    { kind: "h2", text: "Drying Out Small Amounts Safely" },
+    {
+      kind: "p",
+      spans: [
+        "Drying out is the standard route for the last inch of emulsion, and it needs no products and no equipment. What it does need is somewhere the fumes and the sun are not a problem.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Move the tin out of the living space, to a shaded balcony corner, a covered terrace or a ventilated store room.",
+        "Take the lid off and stand the tin upright on a surface you do not mind marking.",
+        "Stir in sand, sawdust or cat litter if there is more than a thin layer, which cuts the drying time sharply.",
+        "Leave it until the contents are solid the whole way through, testing with a stick rather than a finger.",
+        "Rest the lid back on loosely once nothing moves when the tin is tilted, and set it with the rest of the load.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Water-based paint reaches that point in a few days. Oil-based gloss can take weeks and often never gets there, which is why it belongs on the specialist route instead of the drying shelf.",
+      ],
+    },
+
+    { kind: "h2", text: "Storing Paint Through a Dubai Summer" },
+    {
+      kind: "p",
+      spans: [
+        "A store room that works in January is a different environment in August, and paint notices. Emulsion left in an unairconditioned space separates and skins over, and a swollen or bulging tin is a sign the contents have already turned.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Keep tins in shade, never on a balcony that takes the afternoon sun and never in a parked car.",
+        "Store them upright with the lids pressed down, since a loose lid lets a tin dry unevenly and split.",
+        "Keep the label readable, so whoever handles the tin next knows what is inside it.",
+        "Stand tins on a tray or an old shelf rather than straight onto floor tiles, which saves cleaning a ring off later.",
+        "Keep solvents away from anything pressurised or electrical, and never decant them into a drinks bottle.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/paint-disposal-dubai-tin-and-roller.webp",
+      alt: "Unopened blue paint tin with a roller resting across the lid and an empty paint tray behind it on a dark floor",
+      caption:
+        "An unopened tin is worth passing on while the contents are still usable rather than storing it for years.",
+    },
+
+    { kind: "h2", text: "Clearing the Store Room Around It, and Booking" },
+    {
+      kind: "p",
+      spans: [
+        "Setting the paint aside does not hold up the rest of the job. In a villa store room in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or a store cupboard in a ",
+        { text: "JVC", href: "/areas/jvc" },
+        " apartment, the shelving, the boxes, the old garden tools and the broken furniture all go in one visit while the paint shelf stays put.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Photograph the shelf when you book so the scope is settled before the crew arrives. Our ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " team will confirm what is in and what is out, and our guide to ",
+        { text: "hazardous household waste", href: "/blog/hazardous-household-waste-disposal-dubai" },
+        " covers the other items that tend to share that shelf.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Liquid paint stays out of a general junk load because it leaks under weight and cannot be recycled inside its tin.",
+    "A thin layer of water-based emulsion can be dried out at home in days, after which the tin travels as ordinary packaging.",
+    "Oil-based gloss, primer, solvents and thinners do not harden usefully and need a specialist handler.",
+    "Summer heat turns stored emulsion, so tins belong in shade and never on a sunny balcony or in a parked car.",
+    "The rest of a store room is cleared in the same visit while the paint shelf is left separate.",
+  ],
+  faqs: [
+    {
+      q: "Can leftover paint go in a general waste bin in Dubai?",
+      a: "Not while it is still liquid, because it leaks and spreads through whatever it is bagged with. Once a small amount of water-based emulsion has hardened right through, the solid tin behaves like ordinary metal packaging and can go out with general waste.",
+    },
+    {
+      q: "How long does leftover paint take to dry out in a tin?",
+      a: "A thin layer of water-based emulsion usually solidifies in two to five days with the lid off in a shaded, ventilated spot. Stirring in sand, sawdust or cat litter shortens that considerably, and oil-based gloss often never reaches a solid state at all.",
+    },
+    {
+      q: "What should I do with a full tin of paint I never opened?",
+      a: "Pass it on while the contents are still usable, to a neighbour, a building handyman or a community group. An unopened tin has years of life in it, and drying out a full tin wastes both the paint and the time.",
+    },
+    {
+      q: "Is water-based paint treated differently from oil-based paint?",
+      a: "Yes. Water-based emulsion hardens on its own and becomes an inert solid, so small amounts are dealt with at home. Oil-based gloss, enamel and primer stay workable far longer and are routed to a specialist handler rather than dried out.",
+    },
+    {
+      q: "Can I pour paint down a sink or a drain?",
+      a: "No. Paint solids coat and block drainage, and the pigments and binders are not meant to enter a water system at all. This applies to rinse water from brushes and rollers as well as to the paint itself.",
+    },
+    {
+      q: "Does paint spoil if it is stored in a hot store room?",
+      a: "It does. Emulsion stored through a Dubai summer separates, skins over and eventually turns, and a tin that looks swollen has already gone. Shade and a sealed lid are what extend its life.",
+    },
+    {
+      q: "What do I do with used brushes, rollers and paint trays?",
+      a: "Let them dry out fully first, then they go with general waste as ordinary solid items. Rinsing them into a sink is the thing to avoid, so wipe as much paint as possible onto newspaper before any cleaning.",
+    },
+    {
+      q: "What happens to the tin itself once the paint inside is solid?",
+      a: "A metal tin with hardened paint in it is handled as scrap metal packaging, and a plastic tub goes out as rigid plastic. Neither can be sorted that way while there is still liquid inside, which is the whole reason for drying it out first.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Most homes hold less leftover paint than the shelf suggests. Once the thin tins of emulsion have been dried out and the full ones passed on, what remains is usually two or three containers of gloss and thinner that genuinely need a specialist route.",
+    ],
+    [
+      "Everything else on those shelves is straightforward, and our ",
+      { text: "waste removal", href: "/services/waste-removal-dubai" },
+      " team can clear it in a single booked visit.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for the Rest of the Store Room",
+    paragraphs: [
+      [
+        "Once the paint is set aside, what is left is a single straightforward load. Send a photo of the shelves and we will confirm the scope and a flat price before the crew is dispatched.",
+      ],
+      [
+        "Arrange Collection for the shelving and boxes, Call Now if you are unsure what is in scope, or WhatsApp Us with a photo of the shelf.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Motor City", slug: "motor-city" },
+    { anchor: "Mudon", slug: "mudon" },
+  ],
+  relatedArticles: [
+    "hazardous-household-waste-disposal-dubai",
+    "garage-clean-out-dubai",
+    "dubai-waste-disposal-rules",
+  ],
+};
+
+export const batteryDisposalDubai: BlogPost = {
+  slug: "battery-disposal-dubai",
+  title: "Battery Disposal in Dubai: Handling Used Cells Safely",
+  excerpt:
+    "A drawer of dead batteries is harmless until it is tipped into a mixed load. Which household cells carry a real risk, why terminals get taped, and how a Dubai home collects and hands them on.",
+  seoTitle: "Battery Disposal Dubai | Safe Handling and Storage",
+  seoDescription:
+    "How to handle used batteries in Dubai: which types carry a fire risk, why terminals are taped, how to store a battery box in the heat, and what a crew can take.",
+  featuredImage: "/blog/battery-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Used AA and AAA batteries in yellow, red, white and black casings laid out in a wedge with their terminals facing up",
+  category: "Guides",
+  tags: [
+    "battery disposal Dubai",
+    "used batteries Dubai",
+    "lithium battery safety Dubai",
+    "household battery recycling Dubai",
+    "battery take-back Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-01",
+  updatedAt: "2026-08-01",
+  intro:
+    "Almost every home has a drawer with a handful of dead batteries in it, and almost nobody knows what the last step is meant to be. Batteries are not collected with general junk, and the reason has nothing to do with paperwork. This guide covers which types matter, how to store them until they go, and what happens to the devices they are sealed inside.",
+  quickAnswer:
+    "Household batteries in Dubai are separated from general waste and taken to a retail take-back point rather than collected with a junk load. Tape both terminals, keep the cells in a rigid container out of direct sun, and leave sealed lithium packs inside their device, where they are handled as electronics instead.",
+  body: [
+    { kind: "h2", text: "Why Batteries Are Kept Out of a General Waste Load" },
+    {
+      kind: "p",
+      spans: [
+        "A drawer of dead cells looks harmless, and most of the time it is. The problem starts when those cells are tipped into a mixed load and something heavy settles on top of them during a drive across town.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Crushed or punctured cells can short, heat up and ignite, and a lithium cell does it fast enough that nothing can be done about it inside a moving vehicle. That single behaviour is why batteries are pulled out before a clear-out rather than sorted afterwards.",
+      ],
+    },
+
+    { kind: "h2", text: "The Battery Types a Dubai Home Collects" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Alkaline single-use cells",
+          text: "AA, AAA, C, D and the rectangular nine volt. Remotes, wall clocks, torches and smoke alarms produce most of them, and they gather in a kitchen drawer for years.",
+        },
+        {
+          label: "Rechargeable cells",
+          text: "Nickel and lithium rechargeables in the same AA and AAA sizes, plus the removable packs that come with cordless drills, vacuums and children's ride-on toys.",
+        },
+        {
+          label: "Button and coin cells",
+          text: "The small flat cells in watches, bathroom scales, key fobs and hearing aids. Easy to lose, easy for a child to swallow, and best kept in a sealed container.",
+        },
+        {
+          label: "Sealed lithium packs",
+          text: "The batteries built into phones, laptops, tablets and power banks. They are not designed to be taken out by hand and should not be.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Which Ones Need the Most Care" },
+    {
+      kind: "table",
+      headers: ["Type", "What can go wrong", "How it is handled"],
+      rows: [
+        [
+          "Alkaline AA and AAA",
+          "Leaks a corrosive crust when left in a device for years",
+          "Tape both ends, box them together, keep the box dry",
+        ],
+        [
+          "Lithium rechargeables and tool packs",
+          "Ignites if crushed, punctured or shorted",
+          "Keep them whole, out of any mixed load and out of a hot car",
+        ],
+        [
+          "Button and coin cells",
+          "Small enough to be swallowed, and shorts easily against loose metal",
+          "Tape each one and keep them in a sealed rigid container",
+        ],
+        [
+          "Power banks and laptop packs",
+          "Swells with age and heat, and a swollen pack is already failing",
+          "Stop using it, keep it clear of anything flammable, use a take-back point",
+        ],
+        [
+          "Vehicle batteries",
+          "Heavy, corrosive contents and a serious short risk across the terminals",
+          "Keep upright, tape the terminals, and use a battery take-back point",
+        ],
+      ],
+      caption:
+        "The common thread is the terminals. Almost every battery incident starts with two contacts touching something they should not.",
+    },
+    {
+      kind: "image",
+      src: "/blog/battery-disposal-dubai-battery-terminals.webp",
+      alt: "Six AA batteries stacked in a pyramid with their positive terminals facing the camera against a grey backdrop",
+      caption:
+        "Taping over the terminals is the most useful thing to do before batteries go into a box together.",
+    },
+
+    { kind: "h2", text: "Collecting and Storing Them Until Handover" },
+    {
+      kind: "ol",
+      items: [
+        "Put a rigid container somewhere central, a plastic box or an old biscuit tin rather than a carrier bag.",
+        "Tape over both ends of each cell as it goes in, using any ordinary sticky tape.",
+        "Keep the container indoors and out of direct sun, since heat shortens the life of anything still holding charge.",
+        "Keep the lid on, and stand the container away from anything that would burn if the worst happened.",
+        "Take the box to a battery take-back point once it fills rather than letting it sit for years.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Retail take-back is the usual route in Dubai. Electronics retailers and larger supermarkets often keep a battery collection point near the entrance, and some community buildings have one by the management office.",
+      ],
+    },
+
+    { kind: "h2", text: "Batteries That Are Still Inside Something" },
+    {
+      kind: "p",
+      spans: [
+        "Most of the lithium in a home is not loose in a drawer. It is sealed inside a laptop, a phone, a cordless vacuum or a power bank, and prising it out by hand is the one thing not to do.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Leave sealed packs where they are, because a device with its battery intact is handled as electronics rather than as loose battery waste.",
+        "Flag anything swollen at booking, since a bulging pack changes how the item is carried and where it sits in the vehicle.",
+        "Wipe personal data off phones, tablets and laptops before they leave the house.",
+        "Take loose AA and AAA cells out of toys and remotes, because those come out easily and belong in the battery box.",
+        "Keep a cordless tool pack with its tool so the pair travels as one item.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Devices go out through ",
+        { text: "electronics disposal", href: "/blog/electronics-disposal-dubai" },
+        " rather than through a battery box, and larger items with sealed packs are handled as ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/battery-disposal-dubai-rechargeable-cells.webp",
+      alt: "Four white rechargeable AA batteries in shrink wrap lying beside a white plug-in charger on a pale surface",
+      caption:
+        "Rechargeable cells run for years, which is why a household usually meets them only at the end of their life.",
+    },
+
+    { kind: "h2", text: "Clearing a Room Around a Battery Box, and Booking" },
+    {
+      kind: "p",
+      spans: [
+        "Setting the batteries aside does not slow the rest of a clear-out. In a villa store room in ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " or a home office in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", the shelving, the old cables, the packaging and the broken electronics all go in the same visit while the battery box stays behind for a take-back point.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos when you book and our ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " team will confirm what is in scope and a flat price for everything else in the room.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Batteries are separated before a clear-out because crushed or shorted cells can ignite inside a mixed load.",
+    "Taping both terminals is the single step that prevents almost every household battery incident.",
+    "Loose cells belong in a rigid container kept indoors and out of direct sun, then handed to a retail take-back point.",
+    "Sealed lithium packs stay inside their device, which is then handled as electronics rather than battery waste.",
+    "A swollen power bank or laptop pack has already failed and should be kept clear of anything flammable.",
+  ],
+  faqs: [
+    {
+      q: "Can household batteries go in a normal bin in Dubai?",
+      a: "No. Batteries are separated out and taken to a retail take-back point instead, because a cell that is crushed inside a bin lorry can short and ignite. Collecting them in a box at home and dropping the box off is the practical route.",
+    },
+    {
+      q: "Why do lithium batteries catch fire when they are crushed?",
+      a: "Damaging the internal separator lets the two sides of the cell touch, which releases the stored energy as heat in seconds. The reaction feeds itself once it starts, which is why an intact lithium cell is safe and a punctured one is not.",
+    },
+    {
+      q: "Do different battery types need to be kept apart?",
+      a: "Not into separate containers, but they do need taping so terminals cannot touch each other. One box with every cell taped is safer than four untaped boxes sorted neatly by chemistry.",
+    },
+    {
+      q: "What should I do with a swollen or leaking battery?",
+      a: "Stop using the device, keep the battery away from anything flammable, and do not press or puncture it. Put it in a rigid container on its own, mention it when you arrange a drop-off, and move it as little as possible.",
+    },
+    {
+      q: "Are rechargeable batteries disposed of the same way as single-use ones?",
+      a: "They go to the same take-back points, but they need more care in the meantime because they hold more energy at end of life. Tape the terminals and keep rechargeables out of a drawer where loose metal could bridge them.",
+    },
+    {
+      q: "Should I take the batteries out of a device before it is collected?",
+      a: "Take out loose AA, AAA and coin cells that lift out by hand. Leave sealed packs inside laptops, phones and cordless vacuums, since those devices are processed as electronics with the battery still in place.",
+    },
+    {
+      q: "What happens to a power bank or a laptop battery?",
+      a: "Both hold sealed lithium packs and go to a take-back point rather than into a general load. A power bank is small enough to add to a battery box, while a laptop is easier to hand over whole.",
+    },
+    {
+      q: "Does the heat in Dubai affect batteries in storage?",
+      a: "It does. Heat accelerates self-discharge and swelling, and a battery box left on a balcony or in a parked car ages far faster than one kept indoors. A cupboard in an airconditioned room is the right place for it.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Batteries are one of the few household items where the handling matters more than the disposal route. A taped cell in a rigid box indoors is safe for as long as it takes to reach a collection point, and an untaped one loose in a drawer is the version that causes problems.",
+    ],
+    [
+      "The rest of the room is a different question, and our ",
+      { text: "waste removal", href: "/services/waste-removal-dubai" },
+      " team can clear it in one booked visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Everything Else in the Room",
+    paragraphs: [
+      [
+        "Keep the battery box for a take-back point and let us handle the rest. Tell us what is in the room, flag any device with a swollen pack, and we will confirm the scope and a flat price up front.",
+      ],
+      [
+        "Book a Pickup for a store room or home office, Call Now to check a specific device, or WhatsApp Us with photos.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Motor City", slug: "motor-city" },
+  ],
+  relatedArticles: [
+    "electronics-disposal-dubai",
+    "hazardous-household-waste-disposal-dubai",
+    "computer-disposal-dubai",
+  ],
+};
+
+export const movingDayWasteDisposalDubai: BlogPost = {
+  slug: "moving-day-waste-disposal-dubai",
+  title: "Moving Day Waste Disposal in Dubai: What the Move Leaves Behind",
+  excerpt:
+    "A house move creates its own waste: cartons, wrap, foam and the odds and ends nobody claims. When to clear it, how to flatten it, and why a tower and a villa handle it differently.",
+  seoTitle: "Moving Day Waste Disposal Dubai | Clearing the Cartons",
+  seoDescription:
+    "What to do with the cartons, wrap and odds and ends a house move leaves behind in Dubai, when to book the collection, and how apartments and villas differ.",
+  featuredImage: "/blog/moving-day-waste-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Stack of plain brown cardboard moving boxes and lidded archive cartons piled against a white panelled door",
+  category: "Guides",
+  tags: [
+    "moving day waste disposal Dubai",
+    "packing waste removal Dubai",
+    "cardboard box disposal Dubai",
+    "house move clear-up Dubai",
+    "post-move collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-01",
+  updatedAt: "2026-08-01",
+  intro:
+    "A house move produces two piles, and only one of them gets planned for. The first is the furniture and belongings that are not making the trip. The second is the packaging the move itself creates, which arrives at the new address and sits there. This guide covers the second pile: what it consists of, when to clear it, and how the job differs between a Dubai tower and a villa.",
+  quickAnswer:
+    "Moving day waste is the packaging a house move generates: cartons, packing paper, bubble wrap, foam inserts, tape and the odds and ends nobody claims on the day. In Dubai it is usually cleared as one booked collection a week or two after the move, once unpacking has finished and the cartons can be flattened.",
+  body: [
+    { kind: "h2", text: "The Waste a House Move Leaves Behind" },
+    {
+      kind: "p",
+      spans: [
+        "Two piles come out of every move. One is the furniture and belongings you decided not to take with you, and the other is the packaging that carried everything else. They are separate jobs with separate timing.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "relocation clearance", href: "/blog/relocation-clearance-dubai" },
+        " covers the first pile, the furniture and appliances that never travel to the new address. This page is about the second: what is left in an otherwise finished home once the boxes are empty.",
+      ],
+    },
+
+    { kind: "h2", text: "Four Streams a Move Leaves Behind" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Cartons and paper",
+          text: "Boxes, packing paper, corner protectors and the flat sheets slid under furniture. The largest volume by a wide margin, and the easiest part to recycle.",
+        },
+        {
+          label: "Wrap and foam",
+          text: "Bubble wrap, stretch film, foam sheeting and the moulded inserts from television and appliance cartons. Light, bulky and awkward to bag tidily.",
+        },
+        {
+          label: "Tape, labels and strapping",
+          text: "Packing tape, plastic strapping and the printed labels on every box. Tiny in volume, and the reason a carton has to be stripped before it recycles cleanly.",
+        },
+        {
+          label: "Odds and ends from the day",
+          text: "A curtain rail, a worn door mat, half a bottle of cleaning fluid, the contents of a drawer nobody claimed. This appears in the last two hours of a move.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Flatten Everything Before It Leaves the Room" },
+    {
+      kind: "p",
+      spans: [
+        "Flattening cartons is the difference between one collection and two. A stack of intact boxes fills a vehicle at a fraction of its real weight, while the same boxes flattened take roughly a fifth of the space.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Cut the tape along the base seam instead of pulling it, which keeps the board intact.",
+        "Peel the tape and the labels off, since both stop the cardboard leaving as a clean recyclable stream.",
+        "Press each carton flat and stack them all facing the same way.",
+        "Bag the wrap and foam separately, compressing as you go, because that stream is bulk rather than weight.",
+        "Keep anything wet or greasy from the kitchen out of the cardboard stack entirely.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/moving-day-waste-disposal-dubai-flattened-cardboard.webp",
+      alt: "Edge-on view of a tall stack of flattened corrugated cardboard sheets showing the fluted inner layers",
+      caption:
+        "A flattened stack takes a fraction of the space intact cartons need in a vehicle.",
+    },
+
+    { kind: "h2", text: "When Each Part of It Piles Up" },
+    {
+      kind: "table",
+      headers: ["Stage of the move", "What piles up", "When to clear it"],
+      rows: [
+        [
+          "The week before, while packing",
+          "Old packaging, wardrobe clutter, anything that fails the keep test",
+          "Before moving day, alongside the surplus clearance",
+        ],
+        [
+          "Moving day itself",
+          "Wrapping stripped off furniture, a few unclaimed odds and ends",
+          "Bag it and hold it, and keep the lift and corridor free",
+        ],
+        [
+          "The first evening in the new home",
+          "Cartons from whatever was unpacked straight away",
+          "Flatten and stack them in one room",
+        ],
+        [
+          "The following week or two",
+          "The bulk of the cartons, wrap and foam",
+          "One booked collection, once unpacking has finished",
+        ],
+        [
+          "A month later",
+          "The last few boxes nobody opened",
+          "Add them to a later collection rather than booking on their own",
+        ],
+      ],
+      caption:
+        "One collection after unpacking finishes works out better than several small ones during it.",
+    },
+
+    { kind: "h2", text: "Apartments and Villas Handle It Differently" },
+    {
+      kind: "p",
+      spans: [
+        "Where you live changes the logistics more than the volume does. The same three-bedroom move produces much the same debris in a tower and in a villa, but it leaves the property in a completely different way.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "In a tower in Dubai Marina or JVC, the debris goes down a shared service lift in a booked slot, so it has to be flattened and stacked before the slot opens.",
+        "Corridor and lobby storage is rarely permitted, which means the stack waits inside the apartment until collection day.",
+        "In a villa in Arabian Ranches or Mudon, the debris can sit in a garage or side yard, which buys time but draws pests in summer if food packaging is mixed in.",
+        "Gated communities usually need the collection vehicle registered before it arrives.",
+        "A ground-floor townhouse is the easiest case of all, with a vehicle able to stand close to the door.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Access is the reason two identical moves are quoted differently. A ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " apartment on a high floor and a ",
+        { text: "Mudon", href: "/areas/mudon" },
+        " villa with a driveway are not the same job, even with the same number of boxes.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/moving-day-waste-disposal-dubai-bubble-wrap.webp",
+      alt: "Crumpled sheet of clear plastic bubble wrap filling the frame with light catching the individual bubbles",
+      caption:
+        "Wrap and foam are priced on the space they take up rather than their weight, so compressing them first pays off.",
+    },
+
+    { kind: "h2", text: "Timing the Collection, and Booking" },
+    {
+      kind: "p",
+      spans: [
+        "The most common mistake is booking too early. A collection two days after moving day catches half the cartons and leaves the rest for a second visit, which costs more than waiting a week and clearing it once.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tell us the date you moved and roughly how many rooms were packed, and we will size the vehicle for it. Our ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " team clears packing debris in a single visit, and our guide to ",
+        { text: "waste disposal cost", href: "/blog/waste-disposal-cost-dubai" },
+        " explains how a load like this is priced.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Moving day waste is the packaging a move generates, which is a separate job from clearing the furniture you are not taking.",
+    "Flattened cartons take roughly a fifth of the space intact ones do, which often turns two collections into one.",
+    "Tape and labels have to come off before cardboard leaves as a clean recyclable stream.",
+    "One booked collection a week or two after the move beats several small ones during unpacking.",
+    "Tower moves are governed by the service lift slot, while villa moves can stage the debris in a garage first.",
+  ],
+  faqs: [
+    {
+      q: "What counts as moving day waste?",
+      a: "The packaging a move creates rather than the belongings it moves: cartons, packing paper, bubble wrap, stretch film, foam inserts, tape and strapping, plus the small unclaimed items that surface on the day. Furniture you are not taking is a separate clearance.",
+    },
+    {
+      q: "Can I put flattened moving boxes out with the general bins?",
+      a: "A few will fit, but the volume from a full move will not. A three-bedroom move typically produces more cardboard than a household bin store can absorb in a week, which is why it is usually booked as one collection.",
+    },
+    {
+      q: "When is the best time to book a collection after a move?",
+      a: "One to two weeks after moving day, once the majority of boxes have been unpacked. Booking earlier means paying for a second visit to catch the cartons that were still full the first time.",
+    },
+    {
+      q: "Do you clear packing waste from the new home as well as the old one?",
+      a: "Yes, and the new address is where most of it is. The old property usually needs a clearance before the handover, while the packing debris accumulates at the new one as unpacking progresses.",
+    },
+    {
+      q: "Is moving-day packing waste recyclable?",
+      a: "Most of it is. Dry, flattened cardboard and clean packing paper have a recycling route, and so does bubble wrap and stretch film kept apart from the paper. Anything soaked through with food waste has to be handled as general waste instead.",
+    },
+    {
+      q: "How much space does the packing waste from a move take up?",
+      a: "More than people expect. A two-bedroom apartment move commonly fills a small van once the cartons are flattened, and a four-bedroom villa move can fill a larger vehicle with the wrap and foam alone.",
+    },
+    {
+      q: "Can a collection be arranged on moving day itself?",
+      a: "It can, though it rarely helps. Two crews competing for the same service lift slows both, and most of the packaging is still around the furniture at that point, so the collection catches only a fraction of it.",
+    },
+    {
+      q: "What do I do with foam inserts and polystyrene?",
+      a: "Keep them out of the cardboard stack and bag them separately, compressed as much as they will go. They weigh almost nothing and take up more room than anything else in a packing load, so they are the stream worth crushing first.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Packing debris feels like an afterthought until it is stacked in the corner of a room you want to use. Treating it as its own job, with its own date a week or two after the move, keeps it from becoming the last unfinished part of the relocation.",
+    ],
+    [
+      "Flatten the cartons, bag the wrap, and book once. Our ",
+      { text: "waste removal", href: "/services/waste-removal-dubai" },
+      " team can take the whole lot in a single visit.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup Once You Have Unpacked",
+    paragraphs: [
+      [
+        "Tell us your move date, how many rooms were packed and which floor you are on, and we will size the vehicle and confirm a flat price before the crew is dispatched.",
+      ],
+      [
+        "Schedule a Pickup for after unpacking, WhatsApp Us a photo of the stack, or Call Now if you need it cleared before a lift slot closes.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "relocation-clearance-dubai",
+    "waste-disposal-cost-dubai",
+    "bulky-waste-collection-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  paintDisposalDubai,
+  batteryDisposalDubai,
+  movingDayWasteDisposalDubai,
   junkRemovalVsSkipHireDubai,
   hazardousHouseholdWasteDisposalDubai,
   wasteDisposalCostDubai,
