@@ -26579,7 +26579,849 @@ export const movingDayWasteDisposalDubai: BlogPost = {
   ],
 };
 
+const recyclingServicesDubai: BlogPost = {
+  slug: "recycling-services-dubai",
+  title: "Recycling Services in Dubai: How a Sorted Collection Works",
+  excerpt:
+    "What a recycling collection covers in Dubai, which materials leave as separate streams, how to prepare them, and when a booked pickup beats carrying it all downstairs.",
+  seoTitle: "Recycling Services Dubai | What a Sorted Collection Covers",
+  seoDescription:
+    "How recycling collections work in Dubai: which materials leave as separate streams, what to prepare before pickup, and how homes and business premises differ.",
+  featuredImage: "/blog/recycling-services-dubai-featured.webp",
+  featuredImageAlt:
+    "Two people crouching over large clear plastic crates, sorting paper, bottles and packaging into separate containers",
+  category: "Guides",
+  tags: [
+    "recycling services Dubai",
+    "recycling collection Dubai",
+    "sorted waste collection Dubai",
+    "recyclable pickup Dubai",
+    "office recycling Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-02",
+  updatedAt: "2026-08-02",
+  intro:
+    "Plenty of what leaves a Dubai home as rubbish had a recovery route, and it loses that route the moment it goes into a mixed bag. A recycling collection is the alternative: the same crew and the same vehicle, but the load kept in separate streams from the point it is picked up. This guide covers which materials have a route, what to prepare, and when booking a collection beats carrying it all downstairs.",
+  quickAnswer:
+    "A recycling collection in Dubai is a booked pickup where material is kept in separate streams instead of one mixed load. Paper and card, metals, plastics, glass and electricals each leave with a different onward route. Homes book it after a build-up, and offices book it as a repeating slot.",
+  body: [
+    { kind: "h2", text: "What a Recycling Collection Covers" },
+    {
+      kind: "p",
+      spans: [
+        "A recycling collection is a booked pickup for material that still has a recovery route, kept apart on the vehicle rather than tipped in with everything else. The crew loads each stream on its own, and the load stays separated after it leaves the building.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Nothing else about the job changes. The booking, the vehicle and the building access work the way they do on any other pickup. What changes is that paper does not arrive soaked in food waste and metal does not arrive buried under it, which is the whole difference between material that can be recovered and material that cannot.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "where your junk goes after collection", href: "/blog/junk-recycling-donation-dubai" },
+        " covers what happens to each stream once it leaves you. This page is about the collection itself: what goes in it, how to prepare it, and how to book it.",
+      ],
+    },
+
+    { kind: "h2", text: "Materials With a Recovery Route" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Paper and card",
+          text: "Flattened cartons, office paper, packaging inserts and paper bags. The largest stream by volume in most homes, and by a wide margin the largest in any office.",
+        },
+        {
+          label: "Metals",
+          text: "Drinks cans, food tins, pans, curtain rails, bed frames and the steel inside old appliances. The most valuable stream, and the one worth keeping dry.",
+        },
+        {
+          label: "Plastics and glass",
+          text: "Bottles, jars, tubs and rigid containers, rinsed and empty. Film and soft plastics are handled apart from rigid items because they behave differently.",
+        },
+        {
+          label: "Electricals",
+          text: "Phones, laptops, kettles, routers, cables and small kitchen appliances. Kept as their own stream because of the components inside rather than the size.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Larger electricals and white goods sit outside this list because they are handled as a separate job. Our ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        " covers those, and bulkier metal items are dealt with in the ",
+        { text: "scrap metal removal", href: "/blog/scrap-metal-removal-dubai" },
+        " guide.",
+      ],
+    },
+
+    { kind: "h2", text: "A Sorted Load and a Mixed Load Are Different Jobs" },
+    {
+      kind: "p",
+      spans: [
+        "People often assume a recycling collection is a general pickup with a label on it. The vehicle and the crew are the same, but almost everything either side of the loading is different.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["What differs", "Sorted recycling collection", "General waste collection"],
+      rows: [
+        [
+          "On the vehicle",
+          "Streams kept apart from the moment they are loaded",
+          "Everything together in one load",
+        ],
+        [
+          "Preparation expected",
+          "Rinsed, dry and already separated by material",
+          "Bagged, with no sorting expected of you",
+        ],
+        [
+          "Best suited to",
+          "A build-up of clean, recoverable material",
+          "Mixed clear-outs and anything soiled or broken",
+        ],
+        [
+          "What follows collection",
+          "Each stream goes to its own onward route",
+          "Sorted where possible, disposal for the remainder",
+        ],
+        [
+          "Typical booking shape",
+          "Repeating for a business, occasional for a home",
+          "One-off, or scheduled for a high-output property",
+        ],
+      ],
+      caption:
+        "The crew and the vehicle are the same on both jobs; the sorting is what changes.",
+    },
+
+    { kind: "h2", text: "Getting the Material Ready" },
+    {
+      kind: "p",
+      spans: [
+        "Preparation is the part that decides whether a stream stays recoverable. It takes a few minutes per bag and it is the one job a crew cannot do for you once everything has been mixed.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Empty and rinse anything that held food or drink, then leave it to dry before it goes anywhere near the paper stack.",
+        "Flatten cartons and pull the tape and labels off, since both drag a clean card stream back down into general waste.",
+        "Box glass rather than bagging it, so nothing breaks in a stairwell, a lift or the back of a vehicle.",
+        "Bag film, wrap and soft plastics on their own and compress them, because that stream is bulk rather than weight.",
+        "Set electricals aside in one place and keep each cable with the item it belongs to.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai adds one rule the guides written for cooler places leave out. Anything holding food residue turns fast in a store room, a garage or a service corridor during the summer months, and it draws pests within a day or two. Rinse first or hold that item back for the general waste bag; a contaminated stream helps nobody.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/recycling-services-dubai-paper-stream.webp",
+      alt: "Grey kitchen bin labelled PAPER in black capitals, filled with brown packing paper and white tissue",
+      caption:
+        "One labelled container per stream is enough to keep a household collection sorted without extra effort.",
+    },
+
+    { kind: "h2", text: "Apartments, Villas and Business Premises" },
+    {
+      kind: "p",
+      spans: [
+        "Where the material is standing changes the shape of the booking more than the volume does. The same four streams behave differently in a tower, a villa and an office.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "In a tower, the service lift slot governs everything, so streams have to be boxed and stacked before the slot opens rather than during it.",
+        "Building rules across Dubai rarely allow material to be staged in a corridor or lobby, which means the stacks wait inside the unit until collection day.",
+        "A villa can hold streams in a garage or a side yard, which is why villa collections tend to be larger and less frequent than apartment ones.",
+        "Offices generate card and paper faster than anything else, so a repeating slot keeps a store room from filling up between visits.",
+        "Retail and food premises produce card in daily volumes, so their collection is sized on frequency rather than on any single load.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Access is the reason two collections of the same size are handled differently. A high floor in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " with a booked lift window and a villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " with a driveway are not the same job, and an office in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " runs to a third pattern again.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/recycling-services-dubai-baled-cardboard.webp",
+      alt: "Wall of compressed cardboard and paper bales stacked several rows high and bound with wire",
+      caption:
+        "Card and paper are baled by volume, which is why flattening before collection matters more for this stream than any other.",
+    },
+
+    { kind: "h2", text: "Booking a Recycling Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Tell us roughly what you have by stream rather than by bag count, along with your building and floor. Four boxes of card and a bag of cans is a different vehicle from a store room cleared after an office refit of stock and packaging.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For a household build-up, one collection once the streams are full works out better than several small ones. Our ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " team handles sorted collections alongside general loads, and our guide to ",
+        { text: "waste disposal cost", href: "/blog/waste-disposal-cost-dubai" },
+        " explains how volume, access and frequency shape the price.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A recycling collection keeps material in separate streams from the moment it is loaded, rather than sorting a mixed load afterwards.",
+    "Paper and card, metals, plastics and glass, and small electricals are the four streams most homes and offices produce.",
+    "Rinsing and drying anything that held food is what keeps a stream recoverable; one contaminated item can drag a whole bag into general waste.",
+    "Tower collections are governed by the service lift slot, while villas can stage streams in a garage and book less often.",
+    "Offices and retail premises are sized on frequency, since card and paper build up faster than anything else on a business site.",
+  ],
+  faqs: [
+    {
+      q: "What is the difference between a recycling collection and a general waste pickup?",
+      a: "A recycling collection keeps materials in separate streams on the vehicle, while a general pickup takes everything in one mixed load. The booking and the crew are the same; the sorting and the preparation you do beforehand are what differ.",
+    },
+    {
+      q: "Do I have to sort everything myself before the crew arrives?",
+      a: "Yes, for a sorted collection. Separating by material is the part that cannot be recovered once everything has been mixed together in one bag. If sorting is not practical, book a general collection instead and the load is handled as mixed waste.",
+    },
+    {
+      q: "Which household items have no recycling route at all?",
+      a: "Anything soaked in food or oil, mixed-material packaging that cannot be pulled apart, ceramics, mirror glass and heavily soiled textiles. These belong in the general waste stream rather than being added in hope, since one of them can spoil a whole bag.",
+    },
+    {
+      q: "Can a business book a repeating recycling collection?",
+      a: "Yes. Offices, shops and food premises usually run a weekly or fortnightly slot, because card and paper accumulate at a steady rate. The frequency is set by how fast the store room fills rather than by the size of any single load.",
+    },
+    {
+      q: "Does a sorted collection cost more than a mixed load?",
+      a: "It is priced the same way as any other collection: on volume, access and how long the crew is on site. Well-sorted, flattened material usually works out cheaper than the same items loose, because it takes up less space in the vehicle.",
+    },
+    {
+      q: "What happens if one bag turns out to be contaminated?",
+      a: "That bag is moved to the general waste stream rather than the recyclable one. Contamination spreads, so a single bag of food-stained card sitting in a clean paper load can pull the rest of it down with it.",
+    },
+    {
+      q: "How should glass be presented for collection?",
+      a: "Boxed or crated rather than bagged, rinsed, and kept away from the paper stack. Bagged glass breaks on stairs and in lifts, which turns a straightforward pickup into a clean-up and a safety problem for the crew.",
+    },
+    {
+      q: "Is old furniture part of a recycling collection?",
+      a: "No, furniture is booked as its own job because of the lifting, dismantling and vehicle space involved. Usable pieces are set aside for donation and the timber, board and metal in the rest are separated after collection.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Recycling at home stops being a chore the moment there is somewhere for each stream to go. One container per material, a rinse for anything that held food, and a collection booked when the stacks are full is the whole system.",
+    ],
+    [
+      "Sort it once, book it once, and let the streams leave separately. Our ",
+      { text: "waste removal", href: "/services/waste-removal-dubai" },
+      " team can collect the lot in a single visit.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for Your Recyclables",
+    paragraphs: [
+      [
+        "Tell us what you have by stream, which building you are in and which floor, and we will size the vehicle and confirm a flat price before the crew is dispatched.",
+      ],
+      [
+        "Arrange Collection for a one-off household build-up, WhatsApp Us a photo of the stacks, or Speak With Our Team about a repeating slot for business premises.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "DIFC", slug: "difc" },
+  ],
+  relatedArticles: [
+    "junk-recycling-donation-dubai",
+    "waste-collection-dubai",
+    "electronics-disposal-dubai",
+  ],
+};
+
+const declutteringCostDubai: BlogPost = {
+  slug: "decluttering-cost-dubai",
+  title: "Decluttering Cost in Dubai: What Drives the Bill",
+  excerpt:
+    "A declutter has two separate prices: the deciding and the removal. What each one covers, what moves the removal figure up or down, and how to run the project so it clears in one visit.",
+  seoTitle: "Decluttering Cost Dubai | What Drives the Final Price",
+  seoDescription:
+    "Why a Dubai declutter carries two prices, what raises or lowers the removal half, and how consolidating the discard pile turns three collections into one.",
+  featuredImage: "/blog/decluttering-cost-dubai-featured.webp",
+  featuredImageAlt:
+    "Heap of folded and crumpled clothing piled on a herringbone parquet floor beside a pair of trainers",
+  category: "Guides",
+  tags: [
+    "decluttering cost Dubai",
+    "declutter removal price Dubai",
+    "home decluttering Dubai",
+    "clutter collection Dubai",
+    "declutter pickup Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-02",
+  updatedAt: "2026-08-02",
+  intro:
+    "Ask what a declutter costs in Dubai and you get two answers, because it is two jobs with two different price models sitting behind one word. One is the deciding, charged by time. The other is the removal, charged by what leaves and how hard it is to get out. This guide covers what moves the second figure, and how the way you run the project changes it more than the volume does.",
+  quickAnswer:
+    "A Dubai declutter carries two costs. The deciding half is your own time, or an organiser charging by the hour. The removal half is priced on volume, building access, dismantling and the number of visits. Consolidating everything into one room before booking is the single biggest saving available.",
+  body: [
+    { kind: "h2", text: "The Two Halves of a Declutter Bill" },
+    {
+      kind: "p",
+      spans: [
+        "The deciding half is time spent going through wardrobes, store rooms and cupboards, choosing what stays. Done alone it costs nothing but your weekend. Done with a professional organiser it is charged by the hour, and the hours depend on how attached you are to what you own.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The removal half is a different model. It is priced on what physically leaves the property, how far it has to be carried and how long the crew is on site. Our guide to ",
+        { text: "decluttering services", href: "/blog/decluttering-services-dubai" },
+        " sets out who does which job; this page is about what makes the removal figure move.",
+      ],
+    },
+
+    { kind: "h2", text: "What Moves the Removal Figure" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "How much is going",
+          text: "Volume rather than weight. A room of clothes, books and small household goods takes less vehicle space than most people expect, and a single wardrobe takes more.",
+        },
+        {
+          label: "Where it is standing",
+          text: "A pile consolidated by the front door is a fast job. The same items still inside wardrobes, on shelves and under beds turn a collection into a room-by-room extraction.",
+        },
+        {
+          label: "How many visits",
+          text: "Each visit carries its own crew time and vehicle run. Three small collections during a phased declutter cost more than one at the end, for the same total volume.",
+        },
+        {
+          label: "What has to come apart",
+          text: "Shelving units, bed bases and built-in storage need dismantling before they will leave a Dubai apartment door, and that time is part of the job rather than an extra.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "What Each Room Usually Produces" },
+    {
+      kind: "p",
+      spans: [
+        "Volume is easier to judge by room than by bag, since most people underestimate soft goods and overestimate everything else.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Room", "What the discard pile is usually made of", "How it is normally cleared"],
+      rows: [
+        [
+          "Bedroom and wardrobe",
+          "Clothing, shoes, bedding, suitcases, a bedside unit",
+          "Bagged and boxed, light for its size, easy to carry",
+        ],
+        [
+          "Kitchen",
+          "Pans, small appliances, storage containers, a broken microwave",
+          "Boxed, with electricals kept out of the general bags",
+        ],
+        [
+          "Living room",
+          "Books, decorative items, a side table, a rug, old cushions",
+          "The rug and furniture set the vehicle size, not the rest",
+        ],
+        [
+          "Store room or maid's room",
+          "Suitcases, seasonal items, boxes never unpacked since the last move",
+          "Usually the largest single pile in a Dubai apartment",
+        ],
+        [
+          "Balcony or garage",
+          "Outdoor furniture, sports gear, tools, paint tins, garden pots",
+          "Bulky and awkward, and the part most often left until last",
+        ],
+      ],
+      caption:
+        "Store rooms and maid's rooms produce more volume than any other space in a typical Dubai apartment.",
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-cost-dubai-wardrobe-overflow.webp",
+      alt: "White fitted wardrobe with neutral shirts and knitwear spilling out of it onto a mustard rug",
+      caption:
+        "Items still inside a wardrobe cost more to clear than the same items already stacked in one place.",
+    },
+
+    { kind: "h2", text: "The Phasing Decision" },
+    {
+      kind: "p",
+      spans: [
+        "Most declutters stall in the same place: the decisions get made, the discard pile grows in a corner, and nothing leaves. Running the project towards one collection date keeps the pile moving and keeps the bill down.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Pick one room as the staging area before you start, ideally near the front door.",
+        "Work room by room and move every discard into the staging room the same day you decide on it.",
+        "Keep donation-worthy items in their own stack, boxed and clean, so they can be set aside on collection day.",
+        "Put electricals in a separate corner with their cables, since they leave on a different route.",
+        "Book the collection once the last room is done, not when the staging room starts to look full.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A phased declutter across several weekends is still fine. The saving comes from phasing the deciding, not the collections.",
+      ],
+    },
+
+    { kind: "h2", text: "Where Dubai Homes Change the Number" },
+    {
+      kind: "p",
+      spans: [
+        "The same discard pile is a different job depending on the building it has to leave.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A tower apartment needs a service lift slot, and the crew works to that window rather than to the size of the pile.",
+        "Many buildings will not allow anything to be staged in a corridor, so the staging room has to be inside the unit.",
+        "A villa with a garage can hold a growing pile for weeks, which is why villa declutters usually clear in one larger collection.",
+        "Ground-floor townhouses are the cheapest case, since a vehicle can stand close to the door and nothing goes through a lift.",
+        "Gated communities normally need the collection vehicle registered at the gate before it arrives.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A high floor in ",
+        { text: "JVC", href: "/areas/jvc" },
+        " with one small service lift and a villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " with a driveway sit at opposite ends of that range, even with identical piles.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-cost-dubai-sorted-boxes.webp",
+      alt: "Cardboard boxes hand-labelled STUFF, CLOTHES and BOOKS in marker pen, stacked on a wooden floor",
+      caption:
+        "Labelled, consolidated boxes let the crew load in one pass instead of working through the flat room by room.",
+    },
+
+    { kind: "h2", text: "Booking the Removal Half" },
+    {
+      kind: "p",
+      spans: [
+        "Photographs beat descriptions here. A picture of the staging room tells us the vehicle size, the crew size and the likely time on site, which is everything the price is built from.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tell us your floor, whether a service lift has to be booked, and whether anything needs taking apart. Our ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " team clears declutter piles from apartments and villas, and our guide to ",
+        { text: "junk removal cost", href: "/blog/junk-removal-cost-dubai" },
+        " explains how a load is priced by truck fraction once it goes beyond a few boxes.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A declutter has two prices: the deciding, charged by time, and the removal, charged by volume and access.",
+    "Consolidating everything into one staging room before booking saves more than any other single decision.",
+    "Three small collections during a phased declutter cost more than one collection at the end for the same volume.",
+    "Store rooms and maid's rooms produce the largest discard piles in most Dubai apartments.",
+    "The service lift slot, not the size of the pile, sets the pace of a tower collection.",
+  ],
+  faqs: [
+    {
+      q: "Is decluttering priced by the hour or by the load?",
+      a: "The deciding half is priced by the hour when an organiser is involved. The removal half is priced by the load, based on volume, building access and how long the crew is on site. They are separate services with separate bills.",
+    },
+    {
+      q: "Does it cost less if I bag everything up myself first?",
+      a: "Yes, usually. Bagged and boxed items sitting in one room load in a fraction of the time that the same items take when they are still in wardrobes and cupboards, and crew time on site is part of what you are paying for.",
+    },
+    {
+      q: "Can I have several collections as the declutter progresses?",
+      a: "Yes, though each visit carries its own crew and vehicle time, so the total comes out higher than one collection at the end. Phase the sorting across several weekends and keep the collection as a single booking.",
+    },
+    {
+      q: "Do you charge extra to take items to donation?",
+      a: "Setting usable items aside is part of how a load is handled rather than an add-on. Tell us on the day which stack is for donation and keep it boxed and clean, and it is separated before anything else is loaded.",
+    },
+    {
+      q: "How do I estimate the volume of a declutter before booking?",
+      a: "Photograph the staging room from the doorway and count it in wardrobes and boxes rather than bags. Soft goods take up more space than their weight suggests, and one wardrobe or mattress usually sets the vehicle size on its own.",
+    },
+    {
+      q: "Does furniture change the price more than boxes do?",
+      a: "Yes. A few pieces of furniture set the vehicle size and add dismantling time, while dozens of boxes often fit around them. One wardrobe or sofa bed can matter more to the figure than an entire room of small items.",
+    },
+    {
+      q: "What if the pile has grown since I sent the photos?",
+      a: "Send an updated photo before the collection day. Sizing the vehicle correctly is what keeps the job to one visit, and a pile that has doubled since the original photo is the most common reason a crew has to return.",
+    },
+    {
+      q: "Do you clear a store room that has not been opened in years?",
+      a: "Yes, and it is one of the most common bookings. The crew works through it in place, sets aside anything usable for donation, and separates electricals and metals from the general load as it comes out.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The number on a declutter is decided long before anyone quotes it. A pile consolidated in one room, sorted into donation and disposal, with the furniture flagged in advance, is a straightforward single-visit job. The same items scattered across five rooms is a different piece of work at a different price.",
+    ],
+    [
+      "Do the deciding at your own pace, then book once. Our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " crews clear the result in a single visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup Once the Sorting Is Done",
+    paragraphs: [
+      [
+        "Send a photo of the staging room with your floor and building, and we will size the vehicle, allow for any dismantling and confirm a flat price before the crew is dispatched.",
+      ],
+      [
+        "Book a Pickup for the weekend after your last room, WhatsApp Us the photos, or Speak With Our Team if you are not sure how much of it counts as one load.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Motor City", slug: "motor-city" },
+  ],
+  relatedArticles: [
+    "decluttering-services-dubai",
+    "junk-removal-cost-dubai",
+    "partial-house-clearance-dubai",
+  ],
+};
+
+const abandonedTenantBelongingsDubai: BlogPost = {
+  slug: "abandoned-tenant-belongings-dubai",
+  title: "Belongings Left Behind by a Tenant: Clearing a Dubai Rental",
+  excerpt:
+    "A tenant has gone and the unit is still full. What to record before anything moves, how the contents are usually sorted, and how the clearance fits around a re-let date.",
+  seoTitle: "Abandoned Tenant Belongings Removal Dubai | Landlords",
+  seoDescription:
+    "What to do when a Dubai tenant leaves possessions behind: what to record before anything moves, how the contents are sorted, and how the unit is cleared.",
+  featuredImage: "/blog/abandoned-tenant-belongings-dubai-featured.webp",
+  featuredImageAlt:
+    "Emptied grey-walled room with wooden flooring and a single low white cabinet left standing against the wall",
+  category: "Guides",
+  tags: [
+    "abandoned tenant belongings Dubai",
+    "belongings left behind Dubai",
+    "vacated rental clearance Dubai",
+    "unclaimed furniture removal Dubai",
+    "re-let turnaround Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-02",
+  updatedAt: "2026-08-02",
+  intro:
+    "A tenancy ends, the keys come back or they do not, and the unit is still holding somebody's furniture. It happens most often at the end of a lease that finished in a hurry, and it leaves a landlord or property manager with a full apartment and a re-let date approaching. This guide covers what to record before anything moves, how the contents are normally sorted, and how the clearance itself runs.",
+  quickAnswer:
+    "When a Dubai tenant leaves possessions behind, record the contents before anything is moved: photograph every room and list what is there. Confirm your position under the tenancy contract with your own adviser, set aside documents and valuables, then book a clearance to sort, remove and empty the unit for re-letting.",
+  body: [
+    { kind: "h2", text: "What Counts as Left Behind" },
+    {
+      kind: "p",
+      spans: [
+        "There is a difference between a unit that was cleared badly and a unit that was not cleared at all. The first leaves a mattress, a broken wardrobe and a bag of rubbish. The second leaves a furnished home with clothes in the wardrobes and food in the fridge.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The two need different handling. A few discarded items are a straightforward collection. A full unit of somebody's possessions is a clearance with a sorting stage in front of it, and the sorting stage is where the care is needed.",
+      ],
+    },
+
+    { kind: "h2", text: "Record Everything Before Anything Moves" },
+    {
+      kind: "p",
+      spans: [
+        "This is the step most often skipped and the one most often regretted. A record made before the first item is lifted protects everybody, and it takes twenty minutes.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Photograph every room from the doorway, then photograph anything of obvious value on its own.",
+        "Write a room-by-room list of what is there, including the condition of larger items.",
+        "Check what the tenancy contract says about possessions left after the end date, and confirm your position with your own legal adviser or property manager before disposing of anything.",
+        "Separate documents, keys, cards and anything that looks personal or valuable, and store them apart from the clearance.",
+        "Decide in advance which items are being held for collection by the former tenant and which are going, and keep that decision in writing.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "None of this slows the clearance down. It runs while the collection is being booked, and it means the crew arrives to a unit where the decisions have already been made.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/abandoned-tenant-belongings-dubai-emptied-drawers.webp",
+      alt: "Wall of built-in wooden storage with drawers pulled out and stacked, a wooden chair and an old corded telephone",
+      caption:
+        "Emptied drawers and open storage are worth photographing before anything is lifted, not after.",
+    },
+
+    { kind: "h2", text: "What Tenants Most Often Leave" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Bulk furniture",
+          text: "Beds, wardrobes, sofas and dining sets, usually the pieces that were too heavy, too large or too low in value to be worth shipping.",
+        },
+        {
+          label: "White goods and electricals",
+          text: "Washing machines, fridges, televisions and air conditioning units bought for the tenancy. Fridges are the ones to open early rather than late.",
+        },
+        {
+          label: "Soft goods and personal items",
+          text: "Clothing, bedding, curtains, shoes and kitchenware. High in volume, light in weight, and the category most likely to include something donation-worthy.",
+        },
+        {
+          label: "Paperwork and small valuables",
+          text: "Documents, spare keys, jewellery, chargers and cards in drawers. Set aside and held rather than cleared with the rest.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Sorting the Contents" },
+    {
+      kind: "p",
+      spans: [
+        "Every item in the unit falls into one of four outcomes, and deciding which before the crew arrives is what keeps a clearance to a single visit.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Outcome", "What typically falls into it", "What happens on the day"],
+      rows: [
+        [
+          "Held for the former tenant",
+          "Documents, personal papers, small valuables, keys",
+          "Boxed and set aside before loading starts",
+        ],
+        [
+          "Donated",
+          "Working appliances, usable furniture, clean clothing and kitchenware",
+          "Loaded separately so it leaves on the donation route",
+        ],
+        [
+          "Recycled",
+          "Metal bed frames, electricals, cardboard, glass",
+          "Kept apart from the general load as it comes out",
+        ],
+        [
+          "Disposed of",
+          "Stained mattresses, broken furniture, spoiled food, damaged soft goods",
+          "Bagged and loaded last as general waste",
+        ],
+      ],
+      caption:
+        "Deciding the outcome per item before collection day is what keeps a full-unit clearance to one visit.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The fridge deserves its own mention. A unit that has stood empty through a Dubai summer with a switched-off fridge full of food is a different job from one cleared the week the tenant left, and it is worth opening early so the crew arrives prepared.",
+      ],
+    },
+
+    { kind: "h2", text: "Clearing Without Losing the Re-Let" },
+    {
+      kind: "p",
+      spans: [
+        "The clearance is rarely the slow part. The scheduling around it is, because a unit cannot be shown, cleaned or handed over until it is empty.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Book the clearance before the cleaning, since a cleaner cannot reach the floor under a bed or the wall behind a wardrobe.",
+        "In a tower, the service lift slot has to be booked in advance, and a full-unit clearance usually needs a longer window than a single collection.",
+        "Building management normally needs advance notice of the crew and the vehicle, especially where a loading bay is shared.",
+        "Villas and townhouses can be cleared in one longer visit, since the vehicle can stand close to the door and nothing waits on a lift.",
+        "Allow a day between the clearance and any inspection, so anything found late can be dealt with without moving the handover date.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Turnaround pressure is the reason these jobs are usually booked at short notice. An office tower unit in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and a family apartment in ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " both come down to the same question: how many days between the unit being emptied and the next viewing.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/abandoned-tenant-belongings-dubai-ready-to-relet.webp",
+      alt: "Bright emptied apartment with a fitted white kitchen, wall-mounted air conditioning unit and dark wooden flooring",
+      caption:
+        "An empty unit is the point at which cleaning, inspection and viewings can all be scheduled.",
+    },
+
+    { kind: "h2", text: "Booking the Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "Send photographs of each room, the floor number and whether a service lift needs booking. A full-unit clearance is sized on the number of rooms and the furniture in them rather than on bag counts.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " team handles full units, sorts donation-worthy items aside as it works, and can usually attend within a day where a handover date is close. Our guide to ",
+        { text: "end-of-tenancy clearance", href: "/blog/end-of-tenancy-junk-removal-dubai" },
+        " covers the tenant's side of the same handover.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Photograph and list every room before the first item is lifted; the record takes twenty minutes and cannot be recreated afterwards.",
+    "Confirm your position under the tenancy contract with your own adviser before anything is disposed of.",
+    "Documents, keys and small valuables are set aside and held rather than cleared with the rest of the contents.",
+    "Clearance has to finish before cleaning, because a cleaner cannot work around furniture that is still standing.",
+    "A fridge left switched off through a Dubai summer changes the shape of the job and is worth opening early.",
+  ],
+  faqs: [
+    {
+      q: "What should a landlord do first when a tenant leaves possessions behind?",
+      a: "Photograph every room and write a room-by-room list before anything is moved. That record is the only thing that cannot be recreated later, and it protects both sides if the former tenant returns to ask about an item.",
+    },
+    {
+      q: "Can I have a tenant's belongings removed straight away?",
+      a: "Check the tenancy contract and confirm your position with your own legal adviser or property manager first. The clearance itself can be arranged and scheduled while that is being confirmed, so nothing is lost by checking.",
+    },
+    {
+      q: "What happens to items that are still usable?",
+      a: "Working appliances, sound furniture and clean clothing and kitchenware are set aside for donation rather than loaded with the general waste. Tell the crew on the day which stack is which and it is separated before anything else is moved.",
+    },
+    {
+      q: "How long does a full unit clearance take?",
+      a: "A one-bedroom apartment is usually a few hours, and a large villa can take most of a day. In a tower the service lift window matters more than the volume, since everything has to move within the slot the building allows.",
+    },
+    {
+      q: "Do you clear a unit where food has been left in a switched-off fridge?",
+      a: "Yes, and it is worth flagging when booking so the crew arrives prepared. A fridge that has stood closed and unpowered through the Dubai summer is handled differently from one emptied the week the tenant left.",
+    },
+    {
+      q: "What do you do with documents and personal papers found in drawers?",
+      a: "They are set aside rather than cleared. Anything that looks personal, financial or official is boxed separately and handed to the landlord or property manager to hold, not loaded onto the vehicle.",
+    },
+    {
+      q: "Should the unit be cleaned before or after the clearance?",
+      a: "After. Cleaning an occupied unit means paying to clean the same rooms twice, because a cleaner cannot reach the floor under a bed or the wall behind a wardrobe until the furniture has gone.",
+    },
+    {
+      q: "Can a clearance be arranged at short notice for a handover date?",
+      a: "Often yes, depending on the size of the unit and whether a service lift slot can be secured. Same-day and next-day attendance is common for apartments; a full villa usually needs a day's notice to crew and size it properly.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A unit left full is an administrative problem before it is a lifting problem. Record what is there, take advice on your position, set the personal items aside, and the clearance itself becomes a straightforward day's work with a known end point.",
+    ],
+    [
+      "Once the decisions are made, the unit can be emptied in a single visit. Our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team works through full properties room by room.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About a Vacated Unit",
+    paragraphs: [
+      [
+        "Send photographs of each room with the floor number and your handover date, and we will size the crew and the vehicle and confirm a flat price before anyone is dispatched.",
+      ],
+      [
+        "Speak With Our Team about timing around a re-let, WhatsApp Us the room photos, or Call Now if the unit has to be empty this week.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "end-of-tenancy-junk-removal-dubai",
+    "house-clearance-expats-leaving-uae",
+    "full-house-clearance-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  recyclingServicesDubai,
+  declutteringCostDubai,
+  abandonedTenantBelongingsDubai,
   paintDisposalDubai,
   batteryDisposalDubai,
   movingDayWasteDisposalDubai,
