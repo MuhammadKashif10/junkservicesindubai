@@ -27418,7 +27418,885 @@ const abandonedTenantBelongingsDubai: BlogPost = {
   ],
 };
 
+// ─── Move-Out Furniture Disposal in Dubai: What Goes, What Stays ─────────────
+const moveOutFurnitureDisposalDubai: BlogPost = {
+  slug: "move-out-furniture-disposal-dubai",
+  title: "Move-Out Furniture Disposal in Dubai: What Goes and What Stays",
+  excerpt:
+    "Ending a Dubai tenancy means splitting the furniture three ways before anything is lifted. How to tell the landlord's pieces from your own, what to do with the rest, and when to book the collection.",
+  seoTitle: "Move Out Furniture Disposal Dubai | What Goes, What Stays",
+  seoDescription:
+    "Clearing furniture at the end of a Dubai tenancy: which pieces belong to the landlord, which you can sell or donate, and when to book the collection.",
+  featuredImage: "/blog/move-out-furniture-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Furnished bedroom with a made double bed, folded towels and a tall free-standing wooden wardrobe with a mirrored door",
+  category: "Guides",
+  tags: [
+    "move out furniture disposal Dubai",
+    "tenancy furniture removal Dubai",
+    "landlord inventory furniture Dubai",
+    "handover furniture clearance Dubai",
+    "furnished rental move out Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-03",
+  updatedAt: "2026-08-03",
+  intro:
+    "Furniture is the part of a Dubai move-out that catches people late. Boxes and clothes travel, but a wardrobe, a three-seater and a dining set have to be decided on, and in a furnished or part-furnished let some of those pieces were never yours to move. This guide covers how the furniture in a rental splits between you and the landlord, what to do with the half that is yours, and how to time the collection against your handover date.",
+  quickAnswer:
+    "Move-out furniture disposal in Dubai starts with ownership: anything listed on the landlord's inventory stays, and everything you bought yourself either travels with you, is sold or donated, or is collected. Book the collection two or three days before your handover date so the property is empty for inspection.",
+  body: [
+    { kind: "h2", text: "Furniture Splits Three Ways at a Dubai Handover" },
+    {
+      kind: "p",
+      spans: [
+        "Before any piece is measured, wrapped or listed for sale, it belongs in one of three groups. Getting that split right first is what stops a handover going wrong, because the two most expensive mistakes both come from confusing the groups: taking something that was the landlord's, or leaving something that was yours.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "The landlord's furniture",
+          text: "Anything named on the inventory or tenancy contract, plus fitted joinery such as built-in wardrobes, kitchen units and fixed shelving. It stays, and it stays in the condition the inventory describes.",
+        },
+        {
+          label: "Furniture that travels with you",
+          text: "Pieces you bought and want in the next home. These go to the moving company, not to a clearance crew, and they need measuring against the new doorways before you commit.",
+        },
+        {
+          label: "Furniture worth passing on",
+          text: "Your own pieces in sound condition that will not fit or are not worth shipping. These have resale or donation value, but only if you start early enough for a buyer or a charity to collect.",
+        },
+        {
+          label: "Furniture for collection",
+          text: "Broken, stained, sun-damaged or flat-pack items that will not survive another move. This is the pile a removal crew takes, and it is usually larger than people expect.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That last group grows in Dubai for a specific reason. A lot of rental furniture is bought cheaply at the start of a two-year lease with no intention of keeping it, and flat-pack carcasses rarely survive being dismantled a second time.",
+      ],
+    },
+
+    { kind: "h2", text: "Check the Inventory Before You Decide Anything" },
+    {
+      kind: "p",
+      spans: [
+        "The inventory list attached to your tenancy contract is the document that decides which pieces are yours. In a furnished or part-furnished let it is the only reliable record, and it is worth reading properly rather than from memory.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Find the inventory or handover list from the start of the tenancy and read it against each room.",
+        "Photograph every landlord-owned piece where it stands, so its condition at handover is recorded.",
+        "Mark anything you replaced during the tenancy, since a replacement usually has to be there at handover in place of the original.",
+        "List your own furniture room by room with rough dimensions, which is what a removal crew prices from.",
+        "Flag anything you are unsure about with the landlord or agent in writing before the week of the move.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where no inventory exists, the safe default is that fitted joinery and anything bolted to a wall or floor stays, and free-standing pieces you paid for are yours. Confirm the grey areas in writing rather than deciding on the day.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/move-out-furniture-disposal-dubai-fitted-wardrobe.webp",
+      alt: "Open built-in oak wardrobe with empty hanging rails, glass-fronted drawers and bare shelves against a wood-panelled wall",
+      caption:
+        "Fitted wardrobes and joinery stay with the property; only their contents leave with you.",
+    },
+
+    { kind: "h2", text: "What to Do With the Pieces That Are Yours" },
+    {
+      kind: "p",
+      spans: [
+        "Once your own furniture is separated out, the route for each piece comes down to two things: what condition it is in, and how many days you have left. Time is the constraint people underestimate, because resale and donation both depend on somebody else's schedule.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Route", "Suits", "Lead time to allow"],
+      rows: [
+        [
+          "Sell",
+          "Sound, recent, recognisable pieces with the assembly instructions still available",
+          "Two to four weeks, since the buyer has to arrange collection",
+        ],
+        [
+          "Donate",
+          "Clean, working furniture with no tears, stains or missing parts",
+          "One to two weeks, depending on the charity's collection round",
+        ],
+        [
+          "Hand to the incoming tenant",
+          "Pieces the next occupant has agreed to take, arranged through the agent",
+          "Settled before your handover date, in writing",
+        ],
+        [
+          "Book a collection",
+          "Everything left: broken, stained, sun-faded or flat-pack items past a second move",
+          "One to three days, and same-day where a slot is free",
+        ],
+      ],
+      caption:
+        "Resale and donation need lead time; a collection is the route that still works in the final week.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Balcony and terrace furniture deserves its own look. Dubai summers are hard on rattan, cushions and powder-coated frames, and a set that looked fine in the shade often turns out to be brittle or faded once it is moved into the light. Our guide to ",
+        {
+          text: "outdoor furniture removal",
+          href: "/blog/outdoor-furniture-removal-dubai",
+        },
+        " covers what survives and what does not.",
+      ],
+    },
+
+    { kind: "h2", text: "Getting Furniture Out of a Dubai Building" },
+    {
+      kind: "p",
+      spans: [
+        "Removal in a tower is a scheduling problem before it is a lifting problem. The furniture usually comes apart; the building calendar does not.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Book the service lift in advance, and ask how long a single slot runs before you size the job.",
+        "Check the lift's internal height, because a tall wardrobe or a rigid three-seater is what fails that measurement, not weight.",
+        "Expect wardrobes, bed frames and dining tables to be dismantled in the room rather than carried out whole.",
+        "Ask whether building management wants notice of the crew and the vehicle, which is common where a loading bay is shared.",
+        "In a villa or townhouse the vehicle stands at the door, so a larger load can go in one visit without a lift window.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The difference shows up in how a job is scheduled. A three-bedroom apartment in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " may need the load broken across two lift slots, while the same volume from a villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " goes out in one continuous run.",
+      ],
+    },
+
+    { kind: "h2", text: "Timing the Collection Around Your Handover Date" },
+    {
+      kind: "p",
+      spans: [
+        "The order matters more than the individual dates. Furniture leaves before cleaning, because a cleaner cannot reach the floor under a bed or the wall behind a wardrobe, and cleaning has to finish before the inspection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Working backwards from the handover, that puts the collection two to three days out. It leaves room to deal with anything found behind the furniture, and it means the property can be shown empty if the landlord is already re-letting. If your move also involves items travelling to a new address, our guide to ",
+        { text: "relocation clearance", href: "/blog/relocation-clearance-dubai" },
+        " covers how the two visits are sequenced.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/move-out-furniture-disposal-dubai-stripped-bed.webp",
+      alt: "Stripped bare mattress on a blue upholstered bed base beside two white bedside cabinets in a cleared bedroom",
+      caption:
+        "A stripped bed is the last piece to go, since it is usually the largest single item to dismantle.",
+    },
+
+    { kind: "h2", text: "Booking a Move-Out Furniture Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Send a photograph of each room with your floor number and handover date. A furniture collection is sized on the number and bulk of the pieces going, not on bag counts, so the room photos are what set the price and the crew.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " team dismantles in the room, carries out, and sorts donation-worthy pieces aside as it works. Where the whole property has to be emptied rather than a few pieces, ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " is the better fit.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "The inventory list attached to your tenancy decides which furniture is yours to remove and which stays.",
+    "Fitted wardrobes, kitchen units and fixed shelving stay with the property; only their contents leave.",
+    "Resale needs two to four weeks and donation one to two, so a collection is the route left in the final week.",
+    "Book the furniture collection two to three days before handover, ahead of the cleaning and the inspection.",
+    "In a tower the service-lift slot sizes the job; in a villa the vehicle stands at the door and one visit is normal.",
+  ],
+  faqs: [
+    {
+      q: "How do I know which furniture belongs to the landlord?",
+      a: "The inventory list attached to your tenancy contract is the record. Where no inventory exists, fitted joinery and anything fixed to a wall or floor stays with the property, and free-standing pieces you bought are yours.",
+    },
+    {
+      q: "Can I leave unwanted furniture in the apartment for the landlord?",
+      a: "Not without written agreement. Anything left behind that is not on the inventory is treated as your responsibility, and clearing it after handover is usually charged back rather than absorbed.",
+    },
+    {
+      q: "When should furniture be collected before a handover?",
+      a: "Two to three days before. That leaves the property empty for the cleaners, who cannot reach the floor under a bed or the wall behind a wardrobe, and it allows a day for anything found behind the furniture.",
+    },
+    {
+      q: "Do you dismantle wardrobes and beds during a move-out?",
+      a: "Yes. Wardrobes, bed frames and dining tables are taken apart in the room and carried out in sections, which is often the only way a tall piece fits through a doorway or a service lift.",
+    },
+    {
+      q: "Is flat-pack furniture worth moving to a new home in Dubai?",
+      a: "Often not. Chipboard carcasses lose their fixings on a second dismantle, and the cost of moving and rebuilding a two-year-old flat-pack wardrobe frequently exceeds what it is worth.",
+    },
+    {
+      q: "What happens to furniture that is still in good condition?",
+      a: "It is set aside for donation or resale rather than loaded with the general waste. Tell the crew on the day which pieces those are and they are separated before anything else is moved.",
+    },
+    {
+      q: "Can a single piece of furniture be collected rather than a full load?",
+      a: "Yes. A single wardrobe, sofa or mattress is a normal booking, priced on the piece and the access rather than on a truck fraction.",
+    },
+    {
+      q: "What if my handover date moves at short notice?",
+      a: "Tell us as soon as the date shifts. Apartment collections can often be re-slotted within a day or two, though a tower booking depends on the service-lift window the building can offer.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Almost every furniture problem at a Dubai move-out traces back to the same missed step: nobody read the inventory until the last week. Read it first, photograph the landlord's pieces where they stand, and the rest of the decisions become a straightforward sort into travels, sells, donates and goes.",
+    ],
+    [
+      "Once that sort is done, the collection itself is a single visit with a known end point. Our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " crews handle the dismantling and the carrying so the property is empty in time for the cleaners.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup Before Your Handover Date",
+    paragraphs: [
+      [
+        "Send photographs of the pieces going, your floor number and your handover date, and we will confirm a flat price and a slot that leaves room for the cleaning.",
+      ],
+      [
+        "WhatsApp Us the room photos, Book a Pickup for the day before your cleaners, or Call Now if your handover is this week.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "end-of-tenancy-junk-removal-dubai",
+    "relocation-clearance-dubai",
+    "furniture-removal-cost-dubai",
+  ],
+};
+
+// ─── Move-Out Appliance Disposal in Dubai: Disconnect, Drain, Collect ────────
+const moveOutApplianceDisposalDubai: BlogPost = {
+  slug: "move-out-appliance-disposal-dubai",
+  title: "Move-Out Appliance Disposal in Dubai: Disconnect, Drain, Collect",
+  excerpt:
+    "The white goods you bought during a tenancy cannot be lifted straight onto a truck. What has to be disconnected and drained first, how long a fridge needs, and where the landlord's built-ins fit in.",
+  seoTitle: "Move Out Appliance Disposal Dubai | Disconnect & Collect",
+  seoDescription:
+    "Removing appliances at the end of a Dubai tenancy: which white goods are yours, how to disconnect and drain them, and how long a fridge needs before collection.",
+  featuredImage: "/blog/move-out-appliance-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Narrow white gloss galley kitchen with a wall-mounted split air conditioning unit, freestanding gas cooker and tall stainless fridge",
+  category: "Guides",
+  tags: [
+    "move out appliance disposal Dubai",
+    "tenancy white goods removal Dubai",
+    "washing machine disconnection Dubai",
+    "handover appliance clearance Dubai",
+    "fridge defrost before collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-03",
+  updatedAt: "2026-08-03",
+  intro:
+    "Appliances are the one part of a Dubai move-out that cannot be left to the final morning. A wardrobe can be emptied in an hour, but a fridge needs most of a day to defrost and a washing machine has to be disconnected from both a water feed and a drain before anyone can lift it. This guide covers which appliances are yours to remove, what has to happen before each one can be carried out, and how the timing fits around your handover.",
+  quickAnswer:
+    "Move-out appliance disposal in Dubai covers the white goods you bought during the tenancy: the fridge, washing machine, dryer or freestanding cooker that are not on the landlord's inventory. Each needs disconnecting and draining before it can be lifted, so allow a full day for a fridge to defrost.",
+  body: [
+    { kind: "h2", text: "Which Appliances Are Yours to Remove" },
+    {
+      kind: "p",
+      spans: [
+        "Dubai rentals vary more on appliances than on anything else. The same building can have one unit handed over with a full kitchen and the one above it handed over with bare connection points, so the answer sits in your inventory rather than in a general rule.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Built-in and fixed",
+          text: "Integrated ovens, hobs, extractor hoods, wall-mounted air conditioning and water heaters. These belong to the property and stay, whoever paid for a repair during the tenancy.",
+        },
+        {
+          label: "Landlord-supplied free-standing",
+          text: "A fridge, washer or cooker named on the inventory. It stays, and it should be left clean, defrosted and working, since its condition is checked at handover.",
+        },
+        {
+          label: "Bought during the tenancy",
+          text: "The washer-dryer, second fridge, freezer or dishwasher you added yourself. These are yours to take, sell, donate or have collected.",
+        },
+        {
+          label: "Countertop and portable",
+          text: "Microwaves, kettles, air fryers and portable air conditioners. Low value individually, but they add up to a full load once a kitchen is emptied.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where you replaced a landlord-supplied appliance that failed mid-tenancy, the replacement usually has to be there at handover in place of the original. Settle that in writing with the agent before the collection is booked, not after.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/move-out-appliance-disposal-dubai-built-in-hob.webp",
+      alt: "Built-in ceramic hob set into a grey worktop with a stainless integrated oven below and an extractor hood above",
+      caption:
+        "Integrated hobs, ovens and hoods are part of the property and are never part of a move-out collection.",
+    },
+
+    { kind: "h2", text: "What Has to Happen Before an Appliance Can Be Lifted" },
+    {
+      kind: "p",
+      spans: [
+        "Every plumbed or wired appliance has a preparation step, and skipping it is what turns a fifteen-minute collection into a wet floor and a second visit. The sequence is the same in an apartment and a villa.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Switch the appliance off at the wall and unplug it, or have the circuit isolated where it is hard-wired.",
+        "Close the inlet valve on a washing machine or dishwasher, then disconnect the fill hose and let it drain into a bowl.",
+        "Empty the drain filter and run the waste hose into a bucket, because several litres sit in the pump and drum after the last cycle.",
+        "Empty, defrost and dry a fridge or freezer, leaving the door propped open once it is off.",
+        "Have a gas cooker disconnected by a qualified technician before collection day, and never by the crew or by yourself.",
+        "Tape doors, hoses and cables to the body so nothing swings open on the stairs or in a lift.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Gas is the one step that is not a do-it-yourself job. A freestanding gas cooker has to be disconnected by someone qualified to do it, and the appliance should already be standing free when the crew arrives.",
+      ],
+    },
+
+    { kind: "h2", text: "The Fridge and Freezer Need a Head Start" },
+    {
+      kind: "p",
+      spans: [
+        "Cold appliances are the reason appliance disposal has to start before the rest of the move-out. A fridge that is switched off in the morning is still melting at lunchtime, and a fridge moved while wet leaks through a lift lobby.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Appliance", "Preparation needed", "Time to allow"],
+      rows: [
+        [
+          "Fridge or fridge-freezer",
+          "Empty, switch off, defrost, wipe dry, prop the door open",
+          "12 to 24 hours",
+        ],
+        [
+          "Chest or upright freezer",
+          "Empty, switch off, defrost fully, drain the meltwater tray",
+          "24 hours, longer in a closed room",
+        ],
+        [
+          "Washing machine",
+          "Close the inlet valve, disconnect hoses, empty the drain filter",
+          "30 to 60 minutes",
+        ],
+        [
+          "Dishwasher",
+          "Run an empty cycle, disconnect the feed, drain the sump and filter",
+          "1 to 2 hours including the cycle",
+        ],
+        [
+          "Tumble dryer",
+          "Empty the condenser tank and lint filter, detach any vent hose",
+          "15 minutes",
+        ],
+      ],
+      caption:
+        "Cold appliances set the schedule; everything else can be prepared on the morning of the collection.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Summer makes the fridge case worse rather than better. A unit that has stood switched off in a closed apartment through July is a different job from one emptied the same week, and it is worth flagging when you book. Our guide to ",
+        {
+          text: "disposing of a fridge in Dubai",
+          href: "/blog/how-to-dispose-of-a-fridge-in-dubai",
+        },
+        " covers why the sealed refrigerant circuit means it is handled as its own waste category.",
+      ],
+    },
+
+    { kind: "h2", text: "Getting White Goods Out of an Apartment or Villa" },
+    {
+      kind: "p",
+      spans: [
+        "White goods are heavy, awkward and unforgiving of tight turns. The access questions are worth answering before the crew is booked rather than on the doorstep.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Measure the appliance against the narrowest doorway on the route, which in an apartment is usually the kitchen door rather than the front door.",
+        "Book the service lift, and say that the load is white goods so the building allows protective padding and a longer slot.",
+        "Clear the corridor and lobby route, since a fridge on a trolley cannot be steered around shoe racks or plant pots.",
+        "For a villa, confirm the vehicle can reach the door, and flag a stepped or gravelled approach in advance.",
+        "Point out any appliance that was built into a run of units, because it has to come out of the housing before it can be moved.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A tower apartment in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and a townhouse in ",
+        { text: "Mudon", href: "/areas/mudon" },
+        " end up with different plans for the same three appliances: one is built around a lift window, the other around where the vehicle stands.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/move-out-appliance-disposal-dubai-connection-points.webp",
+      alt: "Empty laundry alcove with a recessed water valve box, a power socket, a vent duct opening and a white wire shelf above",
+      caption:
+        "What a washing machine leaves behind: the valve box, socket and vent the next appliance connects to.",
+    },
+
+    { kind: "h2", text: "Fitting It Around the Handover and Your Utility Account" },
+    {
+      kind: "p",
+      spans: [
+        "Appliances come out early in a move-out, not late. They are the items that need power and water to be prepared, and both stay connected until close to your handover date.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That gives a workable order: prepare and collect your own appliances while the utilities are still live, then clear the furniture, then clean, then hand over. Closing the utility account before the fridge has defrosted is the sequencing mistake worth avoiding, since the last of the preparation needs the power on.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking an Appliance Collection Before You Hand Over" },
+    {
+      kind: "p",
+      spans: [
+        "Tell us what each appliance is, whether it is plumbed or wired in, your floor number and the handover date. Appliance jobs are sized on the number of units and the access rather than on volume, so a photograph of each one where it stands is enough to price it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        " team collects fridges, washers, dryers and cookers from apartments and villas, and separates working units for donation where their condition allows. Where the appliances are one part of emptying the whole property, ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " covers it in a single visit.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Integrated ovens, hobs, hoods, water heaters and wall-mounted air conditioning belong to the property and stay.",
+    "A fridge needs 12 to 24 hours switched off to defrost and dry before it can be moved without leaking.",
+    "Close the inlet valve and empty the drain filter on a washing machine or dishwasher before collection day.",
+    "A freestanding gas cooker must be disconnected by a qualified technician, never by the collection crew.",
+    "Collect appliances while the utilities are still connected, then clear furniture, then clean, then hand over.",
+  ],
+  faqs: [
+    {
+      q: "Which appliances can I take when I leave a Dubai rental?",
+      a: "The ones you bought during the tenancy and that are not named on the inventory. Integrated ovens, hobs, extractor hoods, water heaters and wall-mounted air conditioning stay with the property regardless of who paid for repairs.",
+    },
+    {
+      q: "How long before collection should I switch off the fridge?",
+      a: "Between 12 and 24 hours. It needs that long to defrost fully and dry out, and a fridge moved while still wet leaks down the outside of the cabinet and across the floor on the way out.",
+    },
+    {
+      q: "Do I need to disconnect the washing machine myself?",
+      a: "The water side, yes. Close the inlet valve, disconnect the fill hose and empty the drain filter into a bowl, because several litres remain in the pump and drum after the final cycle.",
+    },
+    {
+      q: "Can the crew disconnect a gas cooker on the day?",
+      a: "No. A gas appliance has to be disconnected by a qualified technician before collection day, and it should already be standing free of the gas supply when the crew arrives.",
+    },
+    {
+      q: "What happens to a working appliance I no longer want?",
+      a: "Working units in sound condition are set aside for donation rather than loaded with the general waste. Flag them when you book so they are kept separate as they come out.",
+    },
+    {
+      q: "I replaced the landlord's washing machine mid-tenancy. Can I take it?",
+      a: "Usually not without agreement. A replacement for a landlord-supplied appliance is normally expected to be in place at handover, so settle it in writing with the agent before the collection is booked.",
+    },
+    {
+      q: "Can appliances be collected on the same day as the furniture?",
+      a: "Yes, provided the preparation is done. The practical limit is the fridge, which has to have been switched off the day before, so it is often simpler to collect the appliances first.",
+    },
+    {
+      q: "Do you collect small kitchen appliances as well as white goods?",
+      a: "Yes. Microwaves, kettles, air fryers and portable air conditioners are collected alongside the larger units, and they are separated for electrical recycling rather than going out as general waste.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Appliances reward planning more than any other part of a move-out, because most of the work is waiting rather than lifting. Read the inventory to see which units are yours, switch the fridge off a day ahead, drain the plumbed units, and the collection itself takes a fraction of the time the preparation did.",
+    ],
+    [
+      "Book it early enough that the utilities are still on and the cleaners still have a clear run at the kitchen. Our ",
+      { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+      " crews handle the carrying and the responsible disposal once the units are standing free.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for Your Move-Out Appliances",
+    paragraphs: [
+      [
+        "Send a photograph of each appliance where it stands, with your floor number and your handover date, and we will confirm a flat price and a slot that leaves time for the fridge to defrost.",
+      ],
+      [
+        "WhatsApp Us the photos, Arrange Collection for the day before your cleaners, or Speak With Our Team if you are unsure which units are yours.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "The Greens", slug: "the-greens" },
+  ],
+  relatedArticles: [
+    "move-out-furniture-disposal-dubai",
+    "end-of-tenancy-junk-removal-dubai",
+    "appliance-removal-cost-dubai",
+  ],
+};
+
+// ─── House Clearance Checklist Dubai: Before the Crew Arrives ────────────────
+const houseClearanceChecklistDubai: BlogPost = {
+  slug: "house-clearance-checklist-dubai",
+  title: "House Clearance Checklist for Dubai: What to Do Before the Crew Arrives",
+  excerpt:
+    "A stage-by-stage preparation checklist for a Dubai house clearance, from the decisions two weeks out to the access and paperwork the crew needs on the morning itself.",
+  seoTitle: "House Clearance Checklist Dubai | Before the Crew Arrives",
+  seoDescription:
+    "A stage-by-stage house clearance checklist for Dubai: what to decide two weeks out, what to sort and label, and what access the crew needs on the day.",
+  featuredImage: "/blog/house-clearance-checklist-dubai-featured.webp",
+  featuredImageAlt:
+    "Row of black wire coat hangers on a wardrobe rail with a single patterned dress left hanging in an otherwise emptied wardrobe",
+  category: "Guides",
+  tags: [
+    "house clearance checklist Dubai",
+    "preparing for a house clearance Dubai",
+    "villa clearance preparation Dubai",
+    "clearance day checklist Dubai",
+    "property clearout planning Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-03",
+  updatedAt: "2026-08-03",
+  intro:
+    "A house clearance either finishes in one visit or it does not, and the difference is almost always decided before the crew arrives. This checklist covers the preparation in the order it needs doing: the decisions two weeks out, the sorting the week before, the access arrangements the day before, and what to keep back on the morning itself. It applies to an apartment being emptied at the end of a tenancy and to a villa being cleared for a sale.",
+  quickAnswer:
+    "A house clearance checklist in Dubai is the preparation that gets a property emptied in one visit. Work through it in stages: decide what stays two weeks out, sort and label the week before, confirm lift and parking access the day before, and hold back documents and valuables on the day.",
+  body: [
+    { kind: "h2", text: "What the Checklist Is For" },
+    {
+      kind: "p",
+      spans: [
+        "A clearance crew can empty a property faster than most people expect. What slows a job down is decisions being made while the crew waits: whether a cabinet is going, where the paperwork in the drawer should end up, whether the neighbour is collecting the bookcase.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Every item on this checklist exists to move one of those decisions earlier. Get them all made before the morning and a two-bedroom apartment is a half-day job rather than a return visit.",
+      ],
+    },
+
+    { kind: "h2", text: "Two Weeks Out: Decisions, Not Lifting" },
+    {
+      kind: "p",
+      spans: [
+        "Nothing needs to be carried at this stage. The work is deciding scope and starting anything that depends on somebody else's schedule.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Walk every room, including the store, the balcony and the maid's room, and decide whether the clearance is the whole property or part of it.",
+        "List anything that is not yours to remove: fitted joinery, landlord-owned furniture, and anything named on a tenancy inventory.",
+        "Start any resale listings now, since a buyer collecting a wardrobe needs weeks rather than days.",
+        "Contact a charity if you want a donation collection separate from the clearance, and get their round date in writing.",
+        "Book the clearance itself, giving the property size, the floor and the date you need it empty by.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you are clearing only some rooms rather than the whole property, say so at the booking stage. Our guide to ",
+        {
+          text: "partial house clearance",
+          href: "/blog/partial-house-clearance-dubai",
+        },
+        " covers how a room-by-room job is scoped and priced differently from a full one.",
+      ],
+    },
+
+    { kind: "h2", text: "The Week Before: Sort, Label and Set Aside" },
+    {
+      kind: "p",
+      spans: [
+        "This is the stage that does the most work. Sorting is what a crew cannot do for you, because only you know which drawer holds the passports and which sideboard the family wants kept.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep",
+          text: "Anything travelling with you or going into storage. Move it into one room and label the door, so the crew has a boundary rather than a list to remember.",
+        },
+        {
+          label: "Donate or sell",
+          text: "Working appliances, sound furniture, clean clothing and kitchenware. Stack these together so they can be loaded separately and leave on the donation route.",
+        },
+        {
+          label: "Clear",
+          text: "Everything else. It does not need to be bagged or moved; the crew handles it. Emptying wardrobes and drawers is what speeds up the day.",
+        },
+        {
+          label: "Hold back",
+          text: "Documents, passports, keys, cards, jewellery, medication and chargers. These come out of the property before clearance day, not on it.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Two sweeps are worth doing deliberately, because both hide things that are hard to replace. Check the back of every high shelf and the top of every wardrobe, and check inside anything that was used for storage rather than for its original purpose: suitcases, ottomans, oven drawers.",
+      ],
+    },
+
+    { kind: "h2", text: "The Day Before: Access, Lifts and Parking" },
+    {
+      kind: "p",
+      spans: [
+        "Access is where Dubai clearances differ most from clearances anywhere else, because a tower has a calendar and a villa has a driveway. Sort this out a day ahead and the crew starts on time.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Book the service lift and confirm how long the slot runs, since a full-unit clearance normally needs longer than a single collection.",
+        "Give building management the crew and vehicle details where notice is required, particularly for a shared loading bay.",
+        "Confirm the parking position, and for a gated community check whether the vehicle needs registering at the gate in advance.",
+        "Clear the route from the front door to the lift or the vehicle, including shoe racks, plant pots and bicycles.",
+        "Make sure someone with keys and access cards will be there for the whole visit, or arrange for the agent to attend.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The gap between property types is real. A villa in ",
+        { text: "Al Furjan", href: "/areas/al-furjan" },
+        " can be cleared in one long run with the vehicle at the door, while an apartment in ",
+        { text: "JVC", href: "/areas/jvc" },
+        " is shaped entirely by the lift window the building offers.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/house-clearance-checklist-dubai-empty-room.webp",
+      alt: "Empty room with white walls, dark wood flooring, a wall-mounted split air conditioning unit and a glazed balcony door",
+      caption:
+        "A clear route from the room to the door is worth arranging the day before, not on the morning.",
+    },
+
+    { kind: "h2", text: "On the Day: What the Crew Needs From You" },
+    {
+      kind: "p",
+      spans: [
+        "The morning itself is short if the earlier stages are done. What is left is a walkthrough, a confirmation of boundaries, and staying reachable while the work runs.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Stage", "What you do", "What the crew does"],
+      rows: [
+        [
+          "On arrival",
+          "Walk the property together and point out the keep room and the donation stack",
+          "Confirms the scope, sizes the load and lays protection on floors and lift walls",
+        ],
+        [
+          "During the clear",
+          "Stay reachable for questions about anything unlabelled",
+          "Works room by room, dismantling large pieces and keeping the donation pile separate",
+        ],
+        [
+          "Before loading finishes",
+          "Check the store, balcony, maid's room and every high shelf one final time",
+          "Sweeps each cleared room and flags anything found behind or under furniture",
+        ],
+        [
+          "At the end",
+          "Walk through the empty property and confirm nothing was missed",
+          "Removes protection, leaves the property swept and takes the load away",
+        ],
+      ],
+      caption:
+        "A ten-minute walkthrough at each end of the day is what prevents a second visit.",
+    },
+    {
+      kind: "image",
+      src: "/blog/house-clearance-checklist-dubai-cleared-room.webp",
+      alt: "Emptied apartment living room with polished wooden flooring, a central pillar and two large windows looking out over nearby apartment blocks",
+      caption:
+        "An empty property is the point at which cleaning, inspection and viewings can all be booked.",
+    },
+
+    { kind: "h2", text: "Booking the Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "Send a photograph of each room, the floor number, and the date the property has to be empty by. A clearance is sized on the number of rooms and what is standing in them rather than on bag counts, so room photos are what set the crew and the vehicle.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " team works through full properties room by room and sorts donation-worthy items aside as it goes. If you want a sense of what shapes the price before you book, our guide to ",
+        { text: "house clearance cost", href: "/blog/house-clearance-cost-dubai" },
+        " sets out the five things that move it.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Decide scope two weeks out; resale and charity collections both need weeks rather than days of notice.",
+    "Move everything you are keeping into one room and label the door, so the crew works to a boundary.",
+    "Take documents, passports, keys, cards, jewellery and medication out of the property before clearance day.",
+    "Book the service lift and confirm parking a day ahead; in a gated community the vehicle may need registering.",
+    "Walk the property with the crew at the start and again at the end, checking stores, balconies and high shelves.",
+  ],
+  faqs: [
+    {
+      q: "How far in advance should a house clearance be booked in Dubai?",
+      a: "Two weeks gives room for resale and charity collections, which both work to their own schedules. The clearance itself can often be arranged within a day or two, so a shorter notice period still works if you are only booking the removal.",
+    },
+    {
+      q: "Do I need to pack or bag anything before the crew arrives?",
+      a: "No. Anything being cleared can stay exactly where it is, including full wardrobes and drawers. The only sorting that matters is separating what you are keeping and what you want donated.",
+    },
+    {
+      q: "What should I take out of the property before clearance day?",
+      a: "Documents, passports, keys, access cards, jewellery, medication and chargers. Anything small, personal or hard to replace should leave the property beforehand rather than being pointed out on the day.",
+    },
+    {
+      q: "How do I stop the crew removing something I want to keep?",
+      a: "Move it into one room and label the door before the crew arrives. A single physical boundary works better than a verbal list, and it holds even if you step out during the visit.",
+    },
+    {
+      q: "Does someone need to be present for the whole clearance?",
+      a: "Someone with keys and access should be there, though it does not have to be you the entire time. Many people attend the opening walkthrough and the closing one, and stay reachable by phone in between.",
+    },
+    {
+      q: "Which rooms get forgotten most often in a Dubai property?",
+      a: "The store cupboard, the balcony and the maid's room. High shelves and the tops of wardrobes come next, along with suitcases and ottomans that were being used as storage rather than for their original purpose.",
+    },
+    {
+      q: "Should the property be cleaned before or after the clearance?",
+      a: "After. A cleaner cannot reach the floor under a bed or the wall behind a wardrobe, so cleaning first means paying to clean the same rooms twice.",
+    },
+    {
+      q: "What happens if something is found after the crew has left?",
+      a: "Tell us and it can usually be collected on a follow-up visit. Leaving a day between the clearance and any inspection or handover is the simplest way to keep that from affecting your date.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Preparation is the only part of a clearance that cannot be outsourced. The lifting, dismantling and disposal are ours; the decisions about what stays, what is donated and what must never leave the property with the load are yours, and making them a week early is what turns a long day into a short one.",
+    ],
+    [
+      "Work the stages in order and the crew arrives to a property where everything has already been settled. Our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team handles the rest in a single visit.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About Your Clearance Date",
+    paragraphs: [
+      [
+        "Send photographs of each room with the floor number and the date the property has to be empty by, and we will size the crew and the vehicle and confirm a flat price before anyone is dispatched.",
+      ],
+      [
+        "Speak With Our Team about timing, WhatsApp Us the room photos, or Schedule a Pickup if your date is already fixed.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+  ],
+  relatedArticles: [
+    "full-house-clearance-dubai",
+    "house-clearance-cost-dubai",
+    "partial-house-clearance-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  moveOutFurnitureDisposalDubai,
+  moveOutApplianceDisposalDubai,
+  houseClearanceChecklistDubai,
   recyclingServicesDubai,
   declutteringCostDubai,
   abandonedTenantBelongingsDubai,

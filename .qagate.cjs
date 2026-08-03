@@ -7,10 +7,38 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "recycling-services-dubai",
-  "decluttering-cost-dubai",
-  "abandoned-tenant-belongings-dubai",
+  "move-out-furniture-disposal-dubai",
+  "move-out-appliance-disposal-dubai",
+  "house-clearance-checklist-dubai",
 ];
+
+
+// Source photo IDs used by THIS batch, keyed by output filename. Declaring them
+// lets the gate catch the one reuse class md5 and path checks cannot see: the
+// same stock photo (or another frame from the same shoot) already live on
+// another article under a different crop and filename.
+const SOURCE_IDS = {
+  "move-out-furniture-disposal-dubai-featured.webp": 37460692,
+  "move-out-furniture-disposal-dubai-stripped-bed.webp": 7546279,
+  "move-out-furniture-disposal-dubai-fitted-wardrobe.webp": 7061419,
+  "move-out-appliance-disposal-dubai-featured.webp": 7195874,
+  "move-out-appliance-disposal-dubai-built-in-hob.webp": 7534297,
+  "move-out-appliance-disposal-dubai-connection-points.webp": 11018243,
+  "house-clearance-checklist-dubai-featured.webp": 18984514,
+  "house-clearance-checklist-dubai-empty-room.webp": 7031621,
+  "house-clearance-checklist-dubai-cleared-room.webp": 9826456,
+};
+
+// Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
+// often belong to unrelated uploads. A near-match must be opened at full size
+// and compared against the live image before it is cleared here, with the
+// reason recorded. Exact-ID matches are never allowed an exception.
+const SHOOT_EXCEPTIONS = {
+  7534297:
+    "checked 2026-08-03 against ART-057's 7534169 (office-clearance-dubai-fitted-joinery-and-chairs): " +
+    "that frame is an office desk, wall shelf and two chairs; this one is a kitchen hob, oven and extractor. " +
+    "Different rooms, different subjects, no visual overlap.",
+};
 
 function loadContent() {
   const src = fs.readFileSync("./src/lib/blogContent.ts", "utf8");
@@ -147,6 +175,47 @@ BLOG_POSTS.forEach((p) => {
     otherFaqs.set(k, (otherFaqs.get(k) ?? []).concat(p.slug));
   });
 });
+
+// 6b. Source-photo reuse against every photo ID ever recorded in
+// ARTICLE_REGISTRY.md. An exact match means the same photograph is already live
+// on another article under a different crop and filename; a match within 200
+// means another frame from the same shoot is, which reads as reuse to a reader
+// even though the bytes differ. Neither is detectable by md5 or by path.
+{
+  let reg = fs.readFileSync("./.agents/memory/ARTICLE_REGISTRY.md", "utf8");
+  const idRe = /(?:Pexels|Pixabay|photo)[^0-9]{0,20}`?([0-9]{5,9})`?/g;
+  // Cut THIS batch's own write-up before scanning, or the check fires on itself
+  // the moment the batch is recorded. The batch's detail blocks, gate result,
+  // image report and rejection list are always contiguous and sit at the end of
+  // Article Details, immediately before Notable Findings.
+  // Anchor on the batch's own DETAIL-BLOCK headings, not on the first mention
+  // of the slug — that one is the Index row near the top of the file, and
+  // slicing from there would cut out every recorded ID and make this check
+  // pass on everything.
+  const ownHeads = SLUGS.map((sl) => {
+    const m = new RegExp(`^### ART-\\d+ — ${sl}$`, "m").exec(reg);
+    return m ? m.index : -1;
+  }).filter((i) => i >= 0);
+  const ownEnd = reg.indexOf("## Notable Findings");
+  if (ownHeads.length !== SLUGS.length) {
+    fail("could not locate a detail block for every slug — reuse check not scoped correctly");
+  } else {
+    const ownStart = Math.min(...ownHeads);
+    if (ownEnd > ownStart) reg = reg.slice(0, ownStart) + reg.slice(ownEnd);
+  }
+  const recorded = [...new Set([...reg.matchAll(idRe)].map((m) => Number(m[1])))];
+  for (const [file, id] of Object.entries(SOURCE_IDS)) {
+    if (recorded.includes(id)) {
+      fail(`source photo ${id} (${file}) is already recorded in ARTICLE_REGISTRY.md`);
+    }
+    const shoot = recorded.filter((r) => r !== id && Math.abs(r - id) <= 200);
+    if (shoot.length && !SHOOT_EXCEPTIONS[id]) {
+      fail(`source photo ${id} (${file}) is within 200 of recorded ${shoot.join(", ")} — same-shoot risk`);
+    } else if (shoot.length) {
+      console.log(`  note: ${id} near recorded ${shoot.join(", ")} — cleared: ${SHOOT_EXCEPTIONS[id]}`);
+    }
+  }
+}
 
 console.log(`Total posts: ${BLOG_POSTS.length}\n`);
 
