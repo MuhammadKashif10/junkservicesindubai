@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "move-out-furniture-disposal-dubai",
-  "move-out-appliance-disposal-dubai",
-  "house-clearance-checklist-dubai",
+  "how-to-plan-an-office-clearance-dubai",
+  "waste-segregation-at-home-dubai",
+  "selling-everything-before-leaving-dubai",
 ];
 
 
@@ -18,27 +18,22 @@ const SLUGS = [
 // same stock photo (or another frame from the same shoot) already live on
 // another article under a different crop and filename.
 const SOURCE_IDS = {
-  "move-out-furniture-disposal-dubai-featured.webp": 37460692,
-  "move-out-furniture-disposal-dubai-stripped-bed.webp": 7546279,
-  "move-out-furniture-disposal-dubai-fitted-wardrobe.webp": 7061419,
-  "move-out-appliance-disposal-dubai-featured.webp": 7195874,
-  "move-out-appliance-disposal-dubai-built-in-hob.webp": 7534297,
-  "move-out-appliance-disposal-dubai-connection-points.webp": 11018243,
-  "house-clearance-checklist-dubai-featured.webp": 18984514,
-  "house-clearance-checklist-dubai-empty-room.webp": 7031621,
-  "house-clearance-checklist-dubai-cleared-room.webp": 9826456,
+  "how-to-plan-an-office-clearance-dubai-featured.webp": 8453801,
+  "how-to-plan-an-office-clearance-dubai-workstations.webp": 7071,
+  "how-to-plan-an-office-clearance-dubai-emptied-floor.webp": 2505120,
+  "waste-segregation-at-home-dubai-featured.webp": 9475354,
+  "waste-segregation-at-home-dubai-sorted-streams.webp": 4868573,
+  "waste-segregation-at-home-dubai-rinsed-containers.webp": 8286623,
+  "selling-everything-before-leaving-dubai-featured.webp": 19239905,
+  "selling-everything-before-leaving-dubai-items-for-sale.webp": 8903655,
+  "selling-everything-before-leaving-dubai-cleared-apartment.webp": 4716782,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
 // often belong to unrelated uploads. A near-match must be opened at full size
 // and compared against the live image before it is cleared here, with the
 // reason recorded. Exact-ID matches are never allowed an exception.
-const SHOOT_EXCEPTIONS = {
-  7534297:
-    "checked 2026-08-03 against ART-057's 7534169 (office-clearance-dubai-fitted-joinery-and-chairs): " +
-    "that frame is an office desk, wall shelf and two chairs; this one is a kitchen hob, oven and extractor. " +
-    "Different rooms, different subjects, no visual overlap.",
-};
+const SHOOT_EXCEPTIONS = {};
 
 function loadContent() {
   const src = fs.readFileSync("./src/lib/blogContent.ts", "utf8");

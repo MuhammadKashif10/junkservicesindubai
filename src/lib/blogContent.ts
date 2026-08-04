@@ -28293,7 +28293,911 @@ const houseClearanceChecklistDubai: BlogPost = {
   ],
 };
 
+// ─── How to Plan an Office Clearance: A Dubai Timeline ───────────────────────
+const howToPlanAnOfficeClearanceDubai: BlogPost = {
+  slug: "how-to-plan-an-office-clearance-dubai",
+  title: "How to Plan an Office Clearance: A Dubai Timeline",
+  excerpt:
+    "A planning guide for a Dubai office clearance: the eight-week timeline counted back from the handback date, the four internal owners, and the building rules that decide when work can start.",
+  seoTitle: "How to Plan an Office Clearance | Dubai Timeline",
+  seoDescription:
+    "How to plan an office clearance in Dubai: the timeline counted back from your handback date, who inside the business owns each part, and where plans slip.",
+  featuredImage: "/blog/how-to-plan-an-office-clearance-dubai-featured.webp",
+  featuredImageAlt: "Open-plan office with white desks, dual monitors, grey and green task chairs and mobile pedestal units behind partition screens",
+  category: "Guides",
+  tags: [
+    "how to plan an office clearance",
+    "office clearance planning Dubai",
+    "office clearance timeline Dubai",
+    "office vacate planning Dubai",
+    "commercial clearance planning Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-04",
+  updatedAt: "2026-08-04",
+  intro:
+    "An office clearance fails on the calendar long before it fails on the day. Most of what has to happen is somebody else's lead time: a charity's collection round, a buyer's schedule, an IT team's decommissioning window, a lift booking in a Dubai tower. This guide sets out the plan as a timeline counted back from the handback date, and names who inside the business owns each part of it.",
+  quickAnswer:
+    "Planning an office clearance in Dubai means working backwards from the handback date rather than the move date. Allow eight weeks for charity, resale and records decisions, four weeks to count the floor and book the crew, and the final fortnight for lift slots, IT decommissioning and staff notice.",
+  body: [
+    { kind: "h2", text: "Work Backwards From the Handback Date" },
+    {
+      kind: "p",
+      spans: [
+        "The date that governs an office clearance is the one in the lease, not the one in the move plan. A business opening a new floor tends to plan around that opening and treat the old unit as an afterthought, then reaches the handback date with a store room still full.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Write down two dates before anything else: the day the lease says the unit returns, and the day the last person stops working in it. The whole plan sits between them. Where those two dates are close together, the job needs a phased clearance rather than a single visit, and our guide to ",
+        { text: "office clearance in Dubai", href: "/blog/office-clearance-dubai" },
+        " covers how the handback itself runs.",
+      ],
+    },
+
+    { kind: "h2", text: "Who Owns Each Part of the Plan" },
+    {
+      kind: "p",
+      spans: [
+        "A clearance stalls when everyone assumes the office manager is handling it. Four roles hold separate pieces of the job, and naming them at the start is what keeps the last fortnight calm.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Facilities or office manager",
+          text: "Owns the timeline, the building relationship and the clearance booking, and holds the single list of what leaves and what stays.",
+        },
+        {
+          label: "IT",
+          text: "Owns every data-bearing device, the order things are decommissioned in, and the network and telephony hardware that belongs to a provider rather than to the business.",
+        },
+        {
+          label: "HR and internal comms",
+          text: "Owns the staff notice: the date desks must be cleared personally, and what happens to anything left in a pedestal or a locker after it.",
+        },
+        {
+          label: "Finance and procurement",
+          text: "Owns leased assets and supplier contracts. Copiers, coffee machines, water dispensers and plants are frequently rented and go back rather than out.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The finance piece is the one most often missed. A leased copier loaded onto a clearance vehicle turns into a charge against the lease rather than a saving on the clearance.",
+      ],
+    },
+
+    { kind: "h2", text: "Eight Weeks Out: What Needs Somebody Else's Lead Time" },
+    {
+      kind: "p",
+      spans: [
+        "Nothing physical happens at this stage. The work is starting anything that depends on a third party's schedule, because those are the items that cannot be compressed later.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Read the lease clause covering the condition the unit returns in, and ask building management what a clearance is permitted to do and when.",
+        "Ask finance for the leased-asset list, then give each supplier a collection date.",
+        "Decide what moves to the new premises, so the clearance is scoped against a real list rather than a guess.",
+        "Approach a charity if furniture is going to donation, since collection rounds are planned weeks ahead and rarely absorb a late request.",
+        "Settle the records decision: what is archived off site, what is destroyed, and what is recycled as plain paper.",
+        "Ask IT for a decommissioning date that sits before the clearance rather than on the same morning.",
+      ],
+    },
+
+    { kind: "h2", text: "Four Weeks Out: Count the Floor Before You Book" },
+    {
+      kind: "p",
+      spans: [
+        "A clearance is sized on what is standing on the floor, so this is the point to count rather than estimate. A walk with a notepad takes an hour and changes the crew and the vehicle that get sent.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Workstations counted as desks rather than as bench runs, since a ten-metre bench is one thing to look at and ten to dismantle.",
+        "Task chairs, meeting chairs and soft seating, which take up space in a vehicle out of all proportion to their weight.",
+        "Storage: pedestals, tambour units, filing cabinets, and whatever is still inside them.",
+        "Pantry contents, including the fridge, microwave and water dispenser, and whether any of them are rented.",
+        "Anything the business installed that the lease requires to come out again.",
+        "The floor level, the service lift dimensions, and whether the loading bay is shared with other tenants.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send that count with the booking. Our guide to ",
+        {
+          text: "what drives office clearance cost",
+          href: "/blog/office-clearance-cost-dubai",
+        },
+        " explains why the desk count and the access window move the figure more than the total volume does.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/how-to-plan-an-office-clearance-dubai-workstations.webp",
+      alt: "Rows of white bench desks with grey mesh task chairs, stacking chairs and mobile pedestal units in an open-plan office",
+      caption:
+        "A bench run is one item to look at and several to dismantle, which is why desks are counted rather than estimated.",
+    },
+
+    { kind: "h2", text: "The Final Two Weeks" },
+    {
+      kind: "p",
+      spans: [
+        "The last fortnight is sequencing rather than deciding. Each week carries one thing that stalls everything downstream if it slips.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["When", "What has to be settled", "What stalls if it slips"],
+      rows: [
+        [
+          "Two weeks out",
+          "Service lift slot and loading bay window booked with building management",
+          "The crew reaches a tower that will not release a bulky load before the evening",
+        ],
+        [
+          "One week out",
+          "Staff notice issued, with a named date for clearing desks and pedestals",
+          "Desks cannot be dismantled because half of them still hold somebody's belongings",
+        ],
+        [
+          "Three days out",
+          "IT decommissioning finished and data-bearing hardware separated",
+          "The clearance either waits or loads equipment that should never have left the floor",
+        ],
+        [
+          "The day before",
+          "Access cards, gate passes and a named on-site contact confirmed",
+          "A crew waits in a lobby while somebody is found who can sign them in",
+        ],
+        [
+          "Clearance day",
+          "A walkthrough at the start and another at the end",
+          "Items are missed and a second visit lands inside the handback week",
+        ],
+      ],
+      caption:
+        "Each row is a dependency rather than a task, and the week it is settled in is what matters.",
+    },
+
+    { kind: "h2", text: "Where a Plan Slips in a Dubai Tower" },
+    {
+      kind: "p",
+      spans: [
+        "The plan a business writes and the plan a building allows are rarely the same document. Four things catch out offices in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "DIFC", href: "/areas/difc" },
+        " more than anywhere else.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Bulky movements restricted to evenings, nights or weekends, which turns a one-day clearance into two evenings.",
+        "A service lift shared across a whole tower, where the slot is granted rather than requested.",
+        "Protection required on lift walls, corridors and lobby flooring before any work is allowed to start.",
+        "Free zone premises where a contractor pass has to be arranged in advance, and the pass takes longer to obtain than the clearance takes to run.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Summer compresses all of it further. Lease ends cluster around the school year, and the same towers are handling several tenant moves at once, so lift slots become the scarce resource rather than crews.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/how-to-plan-an-office-clearance-dubai-emptied-floor.webp",
+      alt: "Emptied office floor with grey carpet, suspended ceiling tiles, strip lighting and glass partition doors along both sides",
+      caption:
+        "An empty floor is the point at which the handback walkthrough can be booked.",
+    },
+
+    { kind: "h2", text: "Booking the Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "Send the desk count, the floor level, the access window the building allows and the date the unit has to be empty by. That is enough to size the crew and the vehicle, and to say whether the job runs in one visit or two.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where the clearance is part of a move rather than an exit, our guide to ",
+        {
+          text: "office relocation junk removal",
+          href: "/blog/office-relocation-junk-removal-dubai",
+        },
+        " covers sequencing the old and new premises. Data-bearing hardware is best treated as its own step, and our guide to ",
+        { text: "computer disposal", href: "/blog/computer-disposal-dubai" },
+        " sets out what to do with it before collection day. Everything else leaves with our ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " crews on the booked window.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Plan against the handback date in the lease, not the date the new office opens.",
+    "Name four owners at the start: facilities, IT, HR and finance. Leased assets are the piece most often missed.",
+    "Start charity, resale, records and leased-asset decisions eight weeks out, because none of them compress.",
+    "Count desks, chairs, storage and pantry contents four weeks out; that count sizes the crew and the vehicle.",
+    "In a Dubai tower the service lift slot, not the crew, is what sets the start time.",
+  ],
+  faqs: [
+    {
+      q: "How long does it take to plan an office clearance in Dubai?",
+      a: "Eight weeks is comfortable and four is workable. The clearance itself can be booked in days; what needs the longer runway is charity collection rounds, leased-asset returns, IT decommissioning and the building's lift booking.",
+    },
+    {
+      q: "Should we clear the old office before or after moving into the new premises?",
+      a: "Move first, then clear, with a firm gap between the two. Once the move is done the old floor holds only what is being disposed of, which makes the clearance a single, cleanly scoped visit rather than a sort-as-you-go job.",
+    },
+    {
+      q: "Who inside the business should own an office clearance?",
+      a: "One named person, usually the facilities or office manager, with IT, HR and finance each holding a defined piece. Clearances slip when the office manager is assumed to be covering parts that belong to another team.",
+    },
+    {
+      q: "What does building management need to know, and how early?",
+      a: "The clearance date, the access window you want, the vehicle details and the contractor's name, given as early as the building will accept them. In most Dubai towers the service lift slot fixes the start time, and it is granted rather than requested.",
+    },
+    {
+      q: "How much notice do staff need before their desks are cleared?",
+      a: "A week is the usual minimum, with a named date and a plain statement that anything left in a pedestal, locker or drawer after it goes with the clearance. Half-cleared desks are the most common reason a clearance overruns.",
+    },
+    {
+      q: "What happens to rented equipment during an office clearance?",
+      a: "It goes back to the supplier rather than out with the load. Copiers, coffee machines, water dispensers and plants are frequently on rental agreements, so finance should confirm the list and give each supplier a collection date.",
+    },
+    {
+      q: "Can an office clearance be planned for evenings or weekends?",
+      a: "Yes, and in many Dubai towers it is the only option, because bulky movements are restricted outside working hours. Build that into the plan early, since an evening-only job spreads across more days than a daytime one.",
+    },
+    {
+      q: "What should the plan cover for IT equipment?",
+      a: "A decommissioning date a few days ahead of the clearance, an inventory of every data-bearing device, and a separate handling route for those devices. Network and telephony hardware often belongs to a provider and goes back rather than out.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The plan is not the clearance. Almost everything that lets a clearance finish in one visit is decided weeks earlier by people who never lift a desk: finance confirming what is rented, IT setting a decommissioning date, HR naming the day desks must be empty, and the building granting a lift slot.",
+    ],
+    [
+      "Write the timeline backwards from the handback date, put a name against each row, and the day itself becomes a delivery rather than a scramble. Our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " crews work to whatever access window the building allows, including a clearance spread across more than one evening.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About Your Handback Date",
+    paragraphs: [
+      [
+        "Send the desk count, the floor level and the date the unit has to be empty by, and we will confirm the crew, the vehicle and a flat price before anyone is dispatched.",
+      ],
+      [
+        "Speak With Our Team about phasing, WhatsApp Us the floor photographs, or Book a Pickup if your access window is already confirmed.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+  ],
+  relatedArticles: [
+    "office-clearance-dubai",
+    "office-clearance-cost-dubai",
+    "office-relocation-junk-removal-dubai",
+  ],
+};
+
+// ─── Waste Segregation at Home: A Dubai Household Guide ──────────────────────
+const wasteSegregationAtHomeDubai: BlogPost = {
+  slug: "waste-segregation-at-home-dubai",
+  title: "Waste Segregation at Home: A Practical Guide for Dubai Households",
+  excerpt:
+    "A household guide to sorting waste in Dubai: the four streams worth separating, where the containers physically go in an apartment and a villa, and the rinse habit the summer heat makes essential.",
+  seoTitle: "Waste Segregation at Home | A Dubai Household Guide",
+  seoDescription:
+    "How to segregate waste at home in Dubai: the four streams a household produces, where the containers go in an apartment or a villa, and the routine that holds.",
+  featuredImage: "/blog/waste-segregation-at-home-dubai-featured.webp",
+  featuredImageAlt: "Person sitting at home holding an empty crushed plastic bottle over an open blue bag, beside a woven basket already filled with clear bottles",
+  category: "Guides",
+  tags: [
+    "waste segregation at home",
+    "home waste sorting Dubai",
+    "household recycling Dubai",
+    "separating waste at home Dubai",
+    "kitchen recycling setup Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-04",
+  updatedAt: "2026-08-04",
+  intro:
+    "Segregating waste at home is less about knowing which bin takes what and more about building a routine that survives a busy week. This guide covers the four streams a Dubai household produces, where the containers physically go in an apartment and in a villa, and the one habit the climate here makes essential. It assumes nothing about what your building provides, because that varies from tower to tower.",
+  quickAnswer:
+    "Waste segregation at home means separating what a household throws away into streams that still have a use: general waste, dry recyclables, glass, and items needing their own route. In Dubai the deciding factor is keeping the dry stream dry, because food residue turns within a day in summer heat.",
+  body: [
+    { kind: "h2", text: "What Segregating at Home Involves" },
+    {
+      kind: "p",
+      spans: [
+        "Segregation at home is the household half of recycling. A collection service can sort a mixed load up to a point, but once a bag of food waste has travelled with the paper, that paper stops being paper as far as a recycler is concerned.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "So the job at home is narrow. Keep the dry things dry and separate, and let everything wet go where wet things go. That is the entire system. The rest of this guide is about making it survive a real household.",
+      ],
+    },
+
+    { kind: "h2", text: "The Four Streams a Dubai Home Produces" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "General waste",
+          text: "Food scraps, soiled packaging, bathroom waste and anything wet or mixed. This is the bag that goes out most often, and in Dubai it is the one that should never be left to wait.",
+        },
+        {
+          label: "Dry recyclables",
+          text: "Paper, card, empty plastic bottles and containers, and metal cans. These can share one container at home where the building takes them mixed, and they stay recyclable only while they stay dry.",
+        },
+        {
+          label: "Glass",
+          text: "Jars and bottles, kept apart from everything else. Glass earns its own container because a broken jar in a bag of card ruins both and cuts whoever lifts the bag.",
+        },
+        {
+          label: "Its own route",
+          text: "Batteries, light bulbs, electronics, paint, cleaning chemicals and anything bulky. None of these belong in a household stream, and each has a different destination.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Where the Bins Physically Go" },
+    {
+      kind: "p",
+      spans: [
+        "Where the containers stand is what decides whether a household keeps this up. A system that asks somebody to walk out to the balcony mid-cooking lasts about a week.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A Dubai kitchen has room for two containers and rarely three. Put general waste under the sink and dry recyclables in the tallest container that fits, since dry material is bulky rather than heavy.",
+        "Glass does better in a crate or a sturdy box than in a bin, tucked into a utility cupboard and taken down when it is full rather than on a schedule.",
+        "In a villa the utility room or garage carries the whole system easily, which is why villa households tend to sort into more streams than apartment ones.",
+        "Keep the special-route items together in one labelled box out of the way. A dead battery, a broken lamp and a half tin of paint can share that box for months without causing a problem.",
+        "Avoid the balcony for anything organic or unrinsed. Between May and September it is the hottest storage in the home.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "What the building does with the streams after that is set locally rather than uniformly. Some towers run a signed bin room with separate containers; others provide a single chute and sort downstream. Building management is the accurate source for your address, and our guide to ",
+        {
+          text: "Dubai's waste disposal rules",
+          href: "/blog/dubai-waste-disposal-rules",
+        },
+        " covers the layers that sit above your own kitchen.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/waste-segregation-at-home-dubai-sorted-streams.webp",
+      alt: "Two clear plastic storage boxes side by side on a wooden kitchen floor, one holding empty drinks bottles and the other left empty",
+      caption:
+        "Two containers in the kitchen and a crate elsewhere is the setup most Dubai apartments can sustain.",
+    },
+
+    { kind: "h2", text: "Keeping the Dry Stream Dry" },
+    {
+      kind: "p",
+      spans: [
+        "One habit does more than perfect sorting ever will: rinse anything that held food or drink at the sink as you finish with it, rather than later in a batch. A rinsed yoghurt pot dries in minutes and joins the dry stream. An unrinsed one sits in a warm kitchen and takes the paper around it down with it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The heat is what makes this a Dubai rule rather than general advice. Residue that would sit harmlessly for a week in a cooler climate draws insects here within a day or two, and a container that smells is a container the household quietly stops using properly.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The same logic sets the timing of the general bag. Take it out daily through the summer even when it is half full. No version of this system works if the wet stream is allowed to stand.",
+      ],
+    },
+
+    { kind: "h2", text: "A Routine That Survives a Busy Week" },
+    {
+      kind: "ol",
+      items: [
+        "Rinse and dry as you go, at the sink, in the seconds after a container is emptied.",
+        "Flatten card the moment it arrives in the home, before it becomes a stack nobody wants to deal with.",
+        "Take the general bag out daily, and the dry stream when its container is full rather than on a fixed day.",
+        "Empty the glass crate on a trip you were making anyway, since it is heavy and rarely urgent.",
+        "Check the special-route box once a season and clear it in one booking rather than item by item.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/waste-segregation-at-home-dubai-rinsed-containers.webp",
+      alt: "Rinsed metal food tins, aluminium drink cans and a foil tray with their labels removed, sitting in a white container",
+      caption:
+        "Rinsing at the sink as you go takes seconds; rinsing a batch later rarely happens at all.",
+    },
+
+    { kind: "h2", text: "Getting Everyone in the Home Doing the Same Thing" },
+    {
+      kind: "p",
+      spans: [
+        "A segregation system is only as good as the least interested person in the household, and that is usually a matter of guesswork rather than willingness. People sort correctly when they can see which container takes what without having to think.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Label containers with the items rather than the category. “Bottles, cans, paper, card” beats “recyclable”.",
+        "Keep the number of streams to what the building genuinely takes. Sorting into five when the bin room has two teaches everyone that the sorting is pointless.",
+        "Brief housekeeping or a helper the same way you would brief anyone else, and put the labels in the languages spoken in the home.",
+        "Give children the glass crate or the card flattening rather than anything involving food residue.",
+        "Expect the routine to lapse during a house move, a party or a long holiday, then restart it instead of abandoning it.",
+      ],
+    },
+
+    { kind: "h2", text: "Where the Sorted Material Goes Next" },
+    {
+      kind: "table",
+      headers: ["Stream", "Where it waits in the home", "How it leaves"],
+      rows: [
+        [
+          "General waste",
+          "Under the sink, emptied daily",
+          "Building chute, bin room or community bin",
+        ],
+        [
+          "Dry recyclables",
+          "A tall container in the kitchen or utility room",
+          "A separated bin where the building provides one, or a booked sorted collection",
+        ],
+        [
+          "Glass",
+          "A crate or box in a cupboard, taken down when full",
+          "Boxed rather than bagged, so nothing breaks in a lift or a stairwell",
+        ],
+        [
+          "Batteries, bulbs and electronics",
+          "One labelled box, cleared seasonally",
+          "Collected with a booked load but kept separate inside it",
+        ],
+        [
+          "Bulky items and furniture",
+          "Wherever they stand, never the corridor",
+          "A booked collection, since no household stream takes them",
+        ],
+      ],
+      caption:
+        "The home system only has to hold material safely until the route that takes it becomes available.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Once the streams are separated, a sorted load is a different job from a mixed one. Our guide to ",
+        {
+          text: "recycling collections in Dubai",
+          href: "/blog/recycling-services-dubai",
+        },
+        " covers how a sorted pickup is booked and prepared, and ",
+        {
+          text: "where the material goes afterwards",
+          href: "/blog/junk-recycling-donation-dubai",
+        },
+        " explains what happens to each stream once it leaves the building.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Keep to the streams your building genuinely takes; sorting into five when the bin room has two teaches everyone it is pointless.",
+    "Rinse at the sink as you go. Dry material stays recyclable, and one unrinsed pot downgrades the paper around it.",
+    "Take the general bag out daily in summer, half full or not, because residue turns within a day in Dubai's heat.",
+    "Keep batteries, bulbs, electronics and paint in one labelled box, and clear it seasonally rather than item by item.",
+    "Never use the balcony for anything organic; between May and September it is the hottest storage in the home.",
+  ],
+  faqs: [
+    {
+      q: "How many bins does a Dubai household need?",
+      a: "Two in most apartments and three or four in a villa. General waste and dry recyclables are the minimum, glass earns its own crate if you produce it, and a single labelled box handles batteries, bulbs and small electronics.",
+    },
+    {
+      q: "Is sorting at home worth it if my building has only one chute?",
+      a: "Yes, though the benefit shifts. Keeping dry material clean and separate raises how much of it can be recovered where the building sorts downstream, and it means a sorted recycling collection can be booked without a full sort first.",
+    },
+    {
+      q: "Do plastic bottles need to be crushed before recycling?",
+      a: "Crush them if space is short and leave the cap off. What matters more is that they are empty and dry, because a bottle with liquid still in it wets the paper and card around it.",
+    },
+    {
+      q: "How should food waste be handled in a Dubai apartment?",
+      a: "Bag it, tie it and take it out daily rather than letting it stand. In summer a half-full bag left overnight in a warm kitchen is enough to attract insects, which is the most common reason a household abandons a sorting routine.",
+    },
+    {
+      q: "Where should glass be kept at home before it goes out?",
+      a: "In a crate or a sturdy box rather than a bag, in a cupboard or a utility area. Boxing it means nothing breaks in a lift, a stairwell or a bin room, and a full crate is one trip instead of several.",
+    },
+    {
+      q: "How do I find out which materials my building accepts?",
+      a: "Ask building management or the community office rather than assuming. Provision varies between towers and between communities across Dubai, and it is the one part of this that no general guide can answer for your address.",
+    },
+    {
+      q: "Does segregating at home reduce what a junk removal collection costs?",
+      a: "Not directly, because a collection is sized on volume and access rather than on sorting. It does make a sorted recycling collection possible, and it keeps recoverable material out of the general load.",
+    },
+    {
+      q: "How do I keep a helper or housekeeper sorting the same way?",
+      a: "Label containers with the items rather than the category, keep the labels in the languages spoken in the home, and keep the number of streams small. Guesswork, not willingness, is what breaks most household systems.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The households that keep this up are not the ones with the most bins. They are the ones whose system needs no thought: a rinse at the sink, a flattened box, a bag out every evening. Add a fifth stream and the whole thing tends to collapse back to one.",
+    ],
+    [
+      "Sorting at home is only worth the effort if the material has somewhere to go afterwards. Our ",
+      { text: "waste removal", href: "/services/waste-removal-dubai" },
+      " crews take separated streams as separated streams, and anything the home system cannot hold, from a broken lamp to an old wardrobe, can leave on the same visit.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for What the Bins Cannot Take",
+    paragraphs: [
+      [
+        "Separated streams, a full glass crate, a box of dead batteries and an old appliance can all leave on one booking. Send a photograph of what is standing and we will size the vehicle.",
+      ],
+      [
+        "WhatsApp Us the photographs, Book a Pickup for a date that suits, or Speak With Our Team about a repeating collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Greens", slug: "the-greens" },
+    { anchor: "Mudon", slug: "mudon" },
+  ],
+  relatedArticles: [
+    "recycling-services-dubai",
+    "dubai-waste-disposal-rules",
+    "junk-recycling-donation-dubai",
+  ],
+};
+
+// ─── Selling Everything Before Leaving Dubai: A Realistic Timeline ───────────
+const sellingEverythingBeforeLeavingDubai: BlogPost = {
+  slug: "selling-everything-before-leaving-dubai",
+  title: "Selling Everything Before Leaving Dubai: A Realistic Timeline",
+  excerpt:
+    "A realistic timeline for selling up before leaving Dubai: what moves fast, what only sells as a bundle, how to price when the flight date is the constraint, and how to handle whatever is left.",
+  seoTitle: "Selling Everything Before Leaving Dubai | A Timeline",
+  seoDescription:
+    "Selling up before leaving Dubai: what sells and what sits, how to price when your flight sets the deadline, and when to book a clearance for everything else.",
+  featuredImage: "/blog/selling-everything-before-leaving-dubai-featured.webp",
+  featuredImageAlt: "Furnished apartment living room with a wall-mounted split air conditioning unit, a large television on a low media unit and a cream corner sofa",
+  category: "Guides",
+  tags: [
+    "selling everything before leaving Dubai",
+    "expat departure sale Dubai",
+    "selling furniture before leaving UAE",
+    "leaving Dubai sale timeline",
+    "clearing a home before departure Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-04",
+  updatedAt: "2026-08-04",
+  intro:
+    "Everything you own has to be gone by a date the tenancy already fixed, and a buyer has no reason to care about that date. This guide covers how to run a sale-down against a departure from Dubai: what sells and what sits, how to price when time rather than value is the binding constraint, and what to do with the pieces that never find a buyer.",
+  quickAnswer:
+    "Selling up before leaving Dubai works best as a timed process rather than a single push. Start listing eight weeks before your flight, price to clear rather than to recover, sell furniture in room bundles in the final fortnight, and book a clearance for whatever has not sold.",
+  body: [
+    { kind: "h2", text: "The Deadline Is Yours Alone" },
+    {
+      kind: "p",
+      spans: [
+        "A departure sale runs on a hard deadline that nobody on the other side of the transaction shares. The buyer who wants your dining table can wait a week. You cannot. Every decision below follows from that asymmetry.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The practical effect is that an item's value falls as the flight approaches, and reaches zero at the point where selling it would cost more in time and stress than clearing it. Knowing roughly where that point sits for each category is what keeps the last fortnight calm.",
+      ],
+    },
+
+    { kind: "h2", text: "What Sells in Dubai and What Sits" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Moves quickly",
+          text: "Recent appliances in working order, televisions, gaming consoles, bicycles, balcony and garden furniture, and anything a new arrival needs in their first week.",
+        },
+        {
+          label: "Moves slowly",
+          text: "Beds and mattresses, wardrobes, large sofas, and anything needing two people and a lift booking to collect. Buyers hesitate over collection rather than over price.",
+        },
+        {
+          label: "Moves only as a bundle",
+          text: "Kitchenware, crockery, linen, books, toys and decor. Individually these are not worth anybody's journey; as a room lot at one price they clear in a single visit.",
+        },
+        {
+          label: "Rarely moves at all",
+          text: "Flat-pack furniture that has been dismantled once, worn mattresses, opened toiletries and cleaning products, and anything whose marks show up in a photograph.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The pattern behind that list is collection difficulty rather than value. A working washing machine on the ground floor of a villa in ",
+        { text: "Mudon", href: "/areas/mudon" },
+        " sells faster than a better one on the fortieth floor of a tower in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", because the buyer is pricing in the lift booking and the second pair of hands they have to bring.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/selling-everything-before-leaving-dubai-items-for-sale.webp",
+      alt: "Mixed set of household crockery grouped together: stacked plates, bowls and mugs in blue, pink, cream and grey against a plain background",
+      caption:
+        "Small household items rarely repay a separate journey for a buyer, which is why they sell as room lots.",
+    },
+
+    { kind: "h2", text: "Pricing When Time Is the Constraint" },
+    {
+      kind: "p",
+      spans: [
+        "There are two ways to price a departure sale and only one of them works. Pricing to recover what you paid produces a list of unsold items and a rushed clearance in the final week. Pricing to clear produces a run of quick, uneventful handovers.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Set one price and say it is firm, because negotiation eats the evenings you do not have.",
+        "Reprice on a schedule rather than on mood: anything unsold after ten days comes down, and anything unsold at four weeks out gets bundled with something else.",
+        "Bundle by room rather than by category, since a buyer furnishing a flat wants the whole bedroom, not your bedside table.",
+        "Price collection-only items lower than feels right, because the buyer is paying in effort as well as money.",
+        "Stop pricing altogether in the final week. Whatever remains is either given away or cleared, and both are faster than one more listing.",
+      ],
+    },
+
+    { kind: "h2", text: "A Timeline Counted Back From Your Flight" },
+    {
+      kind: "table",
+      headers: ["When", "What to do", "Why then"],
+      rows: [
+        [
+          "Eight weeks out",
+          "Photograph and list the high-value items: appliances, electronics, bicycles",
+          "These draw the most buyers and leave room to reprice twice",
+        ],
+        [
+          "Six weeks out",
+          "List furniture room by room, with collection details written into the listing",
+          "Large pieces need the longest lead time because collection is the obstacle",
+        ],
+        [
+          "Four weeks out",
+          "Bundle kitchenware, linen, books and decor into single-price lots",
+          "Small items stop selling individually once your evenings get scarce",
+        ],
+        [
+          "Two weeks out",
+          "Cut prices on everything unsold and offer bundles to buyers already visiting",
+          "A buyer collecting a sofa will often take the coffee table for little more",
+        ],
+        [
+          "Final week",
+          "Give away what remains, then book the clearance for the rest",
+          "The property has to be empty before handover, and that date does not move",
+        ],
+      ],
+      caption:
+        "The sale and the clearance are one process; the clearance is what makes the sale's deadline survivable.",
+    },
+
+    { kind: "h2", text: "Listing and Handover Without Losing Your Last Weeks" },
+    {
+      kind: "ol",
+      items: [
+        "Photograph in daylight with the item clear of clutter and the whole piece in frame. A poor photograph costs you more than a high price does.",
+        "Put the floor, the building and the lift situation in the listing itself, so nobody arranges a viewing they will abandon.",
+        "State collection-only, give a window rather than an open invitation, and group visits into two or three evenings a week.",
+        "Confirm the day before. No-shows rise as prices fall, and one confirmation message removes most of them.",
+        "Take payment at collection rather than in advance, and let the buyer carry the item out themselves.",
+        "Book the service lift for anything large before the buyer arrives, since in most Dubai towers they cannot arrange it and you can.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That last step derails more collections than anything else. A buyer who turns up for a wardrobe and finds the service lift booked out for the evening does not come back.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/selling-everything-before-leaving-dubai-cleared-apartment.webp",
+      alt: "Empty apartment room with polished cream tiled flooring, white walls, ceiling air conditioning vents, a small chandelier and a wooden door",
+      caption:
+        "An empty property before handover is the end point every departure-sale timeline has to reach.",
+    },
+
+    { kind: "h2", text: "The Last Tenth Is the Hard Part" },
+    {
+      kind: "p",
+      spans: [
+        "Every departure sale ends with a residue: the mattress nobody wants, the dismantled shelving unit, the half-used cleaning products, the wardrobe that will not fit in the lift. This is normal, and it is worth planning for rather than treating as a failed sale.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Three routes handle almost all of it. Anything still usable goes to donation, which needs a few days of notice rather than a few hours. Anything broken or worn goes for disposal. Anything in between goes on a community giveaway post, which clears faster than a sale ever does because collection effort is the only price a taker pays.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "All three routes need the property still accessible, which is why leaving them to the day of the handover means either paying for a rushed collection or losing part of the deposit. Our guide to ",
+        {
+          text: "getting your security deposit back",
+          href: "/blog/how-to-get-your-security-deposit-back-dubai",
+        },
+        " sets out what landlords deduct for at handover.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking the Clearance Around the Sale" },
+    {
+      kind: "p",
+      spans: [
+        "Book the clearance for two or three days before handover rather than the morning of it. That gap absorbs the buyer who cancels, the donation round that shifts by a day, and whatever turns up at the back of a cupboard during the final sweep.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photographs of each room as it will stand on the clearance date rather than as it stands now, because a departure sale changes the load week by week. Our ",
+        {
+          text: "house and villa clearance",
+          href: "/services/house-clearance-dubai",
+        },
+        " team clears what is left in one visit and sorts donation-worthy items aside as it goes. For the stages either side of the sale, our guide to ",
+        {
+          text: "house clearance for expats leaving the UAE",
+          href: "/blog/house-clearance-expats-leaving-uae",
+        },
+        " covers the wider departure sequence.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Start listing eight weeks before the flight; furniture needs the longest runway because collection is the obstacle, not price.",
+    "Price to clear rather than to recover, and reprice on a schedule instead of waiting for a better offer.",
+    "Bundle by room. Kitchenware, linen and decor rarely sell individually once your evenings run out.",
+    "Book the service lift yourself before a buyer arrives for anything large; in most towers a visitor cannot.",
+    "Plan for the residue and book the clearance two or three days before handover, not on the morning of it.",
+  ],
+  faqs: [
+    {
+      q: "How early should I start selling before leaving Dubai?",
+      a: "Eight weeks for appliances and electronics, six for furniture. Large pieces need the longest runway because buyers hesitate over collection rather than over price, and anything unsold after three weeks needs repricing rather than more time.",
+    },
+    {
+      q: "What sells fastest when people leave Dubai?",
+      a: "Working appliances, televisions, bicycles and outdoor furniture, especially anything a new arrival needs in their first week. Villa and ground-floor items sell faster than identical items on a high floor, because the buyer is pricing in the lift booking.",
+    },
+    {
+      q: "Should I sell furniture individually or as a bundle?",
+      a: "Individually for large single pieces and as a room bundle for everything small. Kitchenware, linen, books and decor are rarely worth a separate journey for a buyer, while a whole kitchen at one price clears in a single visit.",
+    },
+    {
+      q: "Do I need to arrange lift access for buyers collecting furniture?",
+      a: "Yes, in most Dubai towers. Building management deals with residents rather than visitors, so a buyer cannot book the service lift for your address. Arrange the slot yourself and put the time in the message.",
+    },
+    {
+      q: "Is it worth giving items away instead of selling them?",
+      a: "In the final two weeks, usually yes. A giveaway clears faster than a sale because collection effort is the only price a taker pays, and the evenings saved are worth more than the small sums involved at that stage.",
+    },
+    {
+      q: "When should the clearance be booked relative to my flight?",
+      a: "Two or three days before the handover rather than the morning of it. That gap absorbs a buyer who cancels, a donation round that shifts, and anything found during the final sweep of cupboards and the store room.",
+    },
+    {
+      q: "How do I avoid losing my last weeks to viewings?",
+      a: "Group visits into two or three evenings a week, state collection-only with a fixed window, and confirm the day before. No-shows rise as prices fall, and a short confirmation message removes most of them.",
+    },
+    {
+      q: "Is it better to sell furniture or ship it home?",
+      a: "For most furniture bought in Dubai, selling usually wins. Shipping is priced on volume, and a wardrobe or a sofa takes a large share of a container for something replaceable at the other end. Ship what is irreplaceable and sell the rest.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A departure sale is not about getting the best price. It is about turning a home full of things into an empty property by a fixed date, with the least of your last weeks spent on it. Judged that way, the fast and slightly cheap sale is the good one.",
+    ],
+    [
+      "Run the listings early, reprice on a schedule, and treat the leftovers as a planned final step rather than a failure. Our ",
+      {
+        text: "house and villa clearance",
+        href: "/services/house-clearance-dubai",
+      },
+      " team handles that step in a single visit, with anything still usable set aside for donation.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Whatever Does Not Sell",
+    paragraphs: [
+      [
+        "Send photographs of the rooms as they will look on your clearance date, with the floor number and your handover date, and we will size the crew and confirm a flat price before anyone is dispatched.",
+      ],
+      [
+        "WhatsApp Us the photographs, Book a Pickup for the days before your handover, or Speak With Our Team if your date is still moving.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Mudon", slug: "mudon" },
+  ],
+  relatedArticles: [
+    "house-clearance-expats-leaving-uae",
+    "relocation-clearance-dubai",
+    "move-out-furniture-disposal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  howToPlanAnOfficeClearanceDubai,
+  wasteSegregationAtHomeDubai,
+  sellingEverythingBeforeLeavingDubai,
   moveOutFurnitureDisposalDubai,
   moveOutApplianceDisposalDubai,
   houseClearanceChecklistDubai,
