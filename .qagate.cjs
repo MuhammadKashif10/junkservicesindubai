@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "how-to-plan-an-office-clearance-dubai",
-  "waste-segregation-at-home-dubai",
-  "selling-everything-before-leaving-dubai",
+  "how-to-dispose-of-electronics-legally-in-dubai",
+  "do-you-need-a-permit-to-remove-junk-in-dubai",
+  "bookshelf-removal-dubai",
 ];
 
 
@@ -17,16 +17,21 @@ const SLUGS = [
 // lets the gate catch the one reuse class md5 and path checks cannot see: the
 // same stock photo (or another frame from the same shoot) already live on
 // another article under a different crop and filename.
+// This batch was sourced from Openverse (Flickr CC0 / Public Domain Mark), not
+// Pexels, so the IDs below are Flickr photo IDs. They live in a numeric space
+// far from the Pexels IDs used by earlier batches, which makes the proximity
+// heuristic below meaningless across batches; exact-match reuse detection is
+// what matters here and still applies.
 const SOURCE_IDS = {
-  "how-to-plan-an-office-clearance-dubai-featured.webp": 8453801,
-  "how-to-plan-an-office-clearance-dubai-workstations.webp": 7071,
-  "how-to-plan-an-office-clearance-dubai-emptied-floor.webp": 2505120,
-  "waste-segregation-at-home-dubai-featured.webp": 9475354,
-  "waste-segregation-at-home-dubai-sorted-streams.webp": 4868573,
-  "waste-segregation-at-home-dubai-rinsed-containers.webp": 8286623,
-  "selling-everything-before-leaving-dubai-featured.webp": 19239905,
-  "selling-everything-before-leaving-dubai-items-for-sale.webp": 8903655,
-  "selling-everything-before-leaving-dubai-cleared-apartment.webp": 4716782,
+  "how-to-dispose-of-electronics-legally-in-dubai-featured.webp": 52324701051,
+  "how-to-dispose-of-electronics-legally-in-dubai-device-labels.webp": 3421799514,
+  "how-to-dispose-of-electronics-legally-in-dubai-circuit-boards.webp": 51751250176,
+  "do-you-need-a-permit-to-remove-junk-in-dubai-featured.webp": 52472442476,
+  "do-you-need-a-permit-to-remove-junk-in-dubai-kerbside-collection.webp": 53734554635,
+  "do-you-need-a-permit-to-remove-junk-in-dubai-paperwork.webp": 4148906073,
+  "bookshelf-removal-dubai-featured.webp": 18501292075,
+  "bookshelf-removal-dubai-packed-shelves.webp": 22468805072,
+  "bookshelf-removal-dubai-shelving-aisle.webp": 17103545835,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
