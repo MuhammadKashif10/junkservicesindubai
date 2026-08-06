@@ -2,8 +2,8 @@ const sharp = require("sharp");
 const fs = require("fs");
 const path = require("path");
 
-const S = "C:/Users/devar/AppData/Local/Temp/claude/D--Projects-Adnan-junkservicesindubai/6e7524c6-3d25-4ef7-8dda-5099a8940950/scratchpad/final";
-const OUT = "D:/Projects/Adnan/junkservicesindubai/public/blog";
+const S = "C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-junkservicesindubai/8b6bb000-98cc-42c7-86be-fe57308948f5/scratchpad/final";
+const OUT = "D:/Projects/Dubai/junkservicesindubai/public/blog";
 const LIMIT = 260 * 1024;
 
 // Both FeaturedImage and inline ArticleContent images render inside an
@@ -12,27 +12,27 @@ const LIMIT = 260 * 1024;
 // explicit: sharp.strategy.attention has twice picked the wrong band on a
 // portrait whose subject sits low in the frame.
 const jobs = [
-  // ART-096 how to plan an office clearance dubai
-  { src: "px-8453801.jpg", crop: { left: 0, top: 60, width: 1200, height: 675 },
-    name: "how-to-plan-an-office-clearance-dubai-featured.webp" },
-  { src: "px-7071.jpg", crop: { left: 0, top: 60, width: 1200, height: 675 },
-    name: "how-to-plan-an-office-clearance-dubai-workstations.webp" },
-  { src: "px-2505120.jpg", crop: { left: 0, top: 60, width: 1200, height: 675 },
-    name: "how-to-plan-an-office-clearance-dubai-emptied-floor.webp" },
-  // ART-097 waste segregation at home dubai
-  { src: "px-9475354.jpg", crop: { left: 0, top: 850, width: 1200, height: 675 },
-    name: "waste-segregation-at-home-dubai-featured.webp" },
-  { src: "px-4868573.jpg", crop: { left: 0, top: 950, width: 1200, height: 675 },
-    name: "waste-segregation-at-home-dubai-sorted-streams.webp" },
-  { src: "px-8286623.jpg", crop: { left: 0, top: 620, width: 1200, height: 675 },
-    name: "waste-segregation-at-home-dubai-rinsed-containers.webp" },
-  // ART-098 selling everything before leaving dubai
-  { src: "px-19239905.jpg", crop: { left: 46, top: 0, width: 1107, height: 623 },
-    name: "selling-everything-before-leaving-dubai-featured.webp" },
-  { src: "px-8903655.jpg", crop: { left: 0, top: 62, width: 1200, height: 675 },
-    name: "selling-everything-before-leaving-dubai-items-for-sale.webp" },
-  { src: "px-4716782.jpg", crop: { left: 0, top: 70, width: 1200, height: 675 },
-    name: "selling-everything-before-leaving-dubai-cleared-apartment.webp" },
+  // ART-102 storage unit clean out dubai
+  { src: "px-37691781.jpg", crop: { left: 0, top: 70, width: 1200, height: 675 },
+    name: "storage-unit-clean-out-dubai-featured.webp" },
+  { src: "px-29653988.jpg", crop: { left: 0, top: 750, width: 1200, height: 675 },
+    name: "storage-unit-clean-out-dubai-stored-boxes.webp" },
+  { src: "px-5759145.jpg", crop: { left: 0, top: 120, width: 1200, height: 675 },
+    name: "storage-unit-clean-out-dubai-facility-aisle.webp" },
+  // ART-103 balcony junk removal dubai
+  { src: "px-16150782.jpg", crop: { left: 0, top: 600, width: 1200, height: 675 },
+    name: "balcony-junk-removal-dubai-featured.webp" },
+  { src: "px-30963921.jpg", crop: { left: 0, top: 60, width: 1200, height: 675 },
+    name: "balcony-junk-removal-dubai-weathered-furniture.webp" },
+  { src: "px-32587066.jpg", crop: { left: 0, top: 400, width: 1200, height: 675 },
+    name: "balcony-junk-removal-dubai-tower-balconies.webp" },
+  // ART-104 maid room clearance dubai
+  { src: "px-35618218.jpg", crop: { left: 0, top: 110, width: 1200, height: 675 },
+    name: "maid-room-clearance-dubai-featured.webp" },
+  { src: "px-35110643.jpg", crop: { left: 0, top: 650, width: 1200, height: 675 },
+    name: "maid-room-clearance-dubai-narrow-doorway.webp" },
+  { src: "px-4820731.jpg", crop: { left: 0, top: 500, width: 1200, height: 675 },
+    name: "maid-room-clearance-dubai-overflow-store.webp" },
 ];
 
 (async () => {

@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 101 |
-| Published Articles | 101 |
+| Total Articles | 104 |
+| Published Articles | 104 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 14.8% (74 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 15.4% (77 / 500) |
 
-**Why "Completion Percentage" isn't just 101/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 101 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **74** target
+**Why "Completion Percentage" isn't just 104/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 104 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **77** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 74/500 as the honest "roadmap
-progress" figure; use 101 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 77/500 as the honest "roadmap
+progress" figure; use 104 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -154,6 +154,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-099 | how to dispose of electronics legally in dubai | how-to-dispose-of-electronics-legally-in-dubai | C10 | Published | 2026-08-05 | 2026-08-05 | 1,420 |
 | ART-100 | do you need a permit to remove junk in dubai | do-you-need-a-permit-to-remove-junk-in-dubai | C10 | Published | 2026-08-05 | 2026-08-05 | 1,417 |
 | ART-101 | bookshelf removal dubai | bookshelf-removal-dubai | C02 | Published | 2026-08-05 | 2026-08-05 | 1,429 |
+| ART-102 | storage unit clean out dubai | storage-unit-clean-out-dubai | C01 | Published | 2026-08-06 | 2026-08-06 | 1,578 |
+| ART-103 | balcony junk removal dubai | balcony-junk-removal-dubai | C01 | Published | 2026-08-06 | 2026-08-06 | 1,428 |
+| ART-104 | maid room clearance dubai | maid-room-clearance-dubai | C01 | Published | 2026-08-06 | 2026-08-06 | 1,415 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -3976,6 +3979,155 @@ preserving each source's native aspect ratio rather than forcing a 16:9 crop.
   two-word queries (`bookshelf books`, `recycling bin sorting`, `signing contract`) outperform descriptive
   multi-word ones by a wide margin. Always filter with `license=cc0,pdm`; the API's own `license_type=commercial`
   filter also returns `by` and `by-nd`, which carry attribution obligations this site does not satisfy.
+
+### ART-102 — storage-unit-clean-out-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | storage unit clean out dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #18, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/storage-unit-clean-out-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-06 |
+| Last Updated Date | 2026-08-06 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 5 in-body links (`/blog/garage-clean-out-dubai`, `/blog/junk-recycling-donation-dubai`, `/blog/junk-removal-cost-dubai`, `/blog/house-clearance-expats-leaving-uae`, `/services/junk-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, dubai-marina, jvc, al-furjan, dubai-investment-park |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/storage-unit-clean-out-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Storage Unit Clean Out Dubai \| Emptying a Rented Unit (53 chars) |
+| Meta Description | How a storage unit clean out works in Dubai: what the facility controls, what heat does to stored belongings, and how to empty and close a unit in one visit. (157 chars) |
+| Word Count | 1,578 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #18, the first unchecked Priority-3 Transactional row in cluster order and the row the 2026-08-05 entry pencilled in as "still a reasonable next pick". **Verified unclaimed, and the near-match was checked rather than assumed:** ART-070 `garage-clean-out-dubai` carries "storage clear out Dubai" as a tag, which is one word off this keyword. It was cleared on the stricter tag-plus-dedicated-H2 criterion, because none of ART-070's six H2s does this row's job — the article is scoped entirely to a *villa garage* and explicitly routes apartment residents elsewhere ("a basement parking bay, a building storage cage or the spare room"). Zero "self storage" hits anywhere in the three content files. **Scoped hard to the rented off-site facility unit**, which is the axis that keeps it clear of ART-070: the organising claim is that this is the one clearance with a *meter running on it*, so the sort question is not what to keep but what is worth the cost of moving, and the *facility* rather than the customer sets the timetable. Contributions: a five-row climate-controlled-versus-standard `table` scoring what survives storage, a six-item `ul` of facility-controlled constraints (access hours, authorisation, goods lift, shared trolleys, loading bay, swept-and-empty handback), and a seven-step `ol` ending on the point that an emptied unit keeps billing until the contract is confirmed closed in writing. **Deliberately does not consume:** C02 #43 "shoe rack and storage unit disposal dubai", which is the *furniture* sense of "storage unit" and a different row entirely; the article never uses the phrase in that sense. |
+
+### ART-103 — balcony-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | balcony junk removal dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #20, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/balcony-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-06 |
+| Last Updated Date | 2026-08-06 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 5 in-body links (`/blog/outdoor-furniture-removal-dubai`, `/blog/hazardous-household-waste-disposal-dubai`, `/blog/apartment-junk-removal-dubai`, `/blog/how-to-get-your-security-deposit-back-dubai`, `/services/junk-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, garden-waste-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jbr, business-bay, downtown-dubai, the-greens |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/balcony-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Balcony Junk Removal Dubai \| Clearing a Tower Balcony (53 chars) |
+| Meta Description | Balcony junk removal in Dubai: why everything leaves through your living room, what the sun and humidity ruin outside, and what building rules allow. (149 chars) |
+| Word Count | 1,428 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #20. **Verified unclaimed:** 69 "balcony" hits across the three content files and every one is incidental — a place items are stored, or a route out — with no tag, title, `seoTitle`, slug or H2 anywhere carrying the word. Three single FAQs mention balconies (garden waste, a clearance article, ART-062) and none owns the topic. **Differentiated by mechanic, not by noun:** the organising claim is that a balcony has no external access, so every item leaves *back through the living space*, which drives both floor protection and a strict removal order through one doorway. The hard operational rule that nothing is lowered over a railing at any height appears nowhere else on the site and is the article's most quotable line. **Deliberately not an outdoor-furniture article**, which is what would have collided with ART-050 `outdoor-furniture-removal-dubai` (itself already holding C02 #21 and #22 as verbatim tags): furniture assessment, dismantling and routing are handed to ART-050 by in-body link, and this article's furniture material is confined to one `table` row set about *what the climate does* rather than how pieces are handled. Contributions: a six-row weathering `table` mapping each material to its end route, a five-item `ul` of building expectations, and the local point that a balcony is visible from outside, which is why a building notice about visible storage is a common trigger for the booking. §21 discipline: building rules are described as varying and the reader is sent to their own management office, with no rule, fine or authority asserted. |
+
+### ART-104 — maid-room-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | maid room clearance dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #21, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/maid-room-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-06 |
+| Last Updated Date | 2026-08-06 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 4 in-body links (`/blog/villa-junk-removal-dubai`, `/blog/junk-recycling-donation-dubai`, `/blog/move-out-furniture-disposal-dubai`, `/services/house-clearance-dubai`) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | arabian-ranches, mudon, jumeirah, the-springs, dubai-hills-estate |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/maid-room-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Maid's Room Clearance Dubai \| Staff Room Clearing (49 chars) |
+| Meta Description | Maid's room clearance in Dubai: why the doorway decides the job, what to do with belongings left behind, and what handover inspections expect of the room. (154 chars) |
+| Word Count | 1,415 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #21, and **the most Dubai-specific keyword in the batch** — the maid's/staff room is a standard feature of villas and larger apartments here and has no equivalent in most markets, which makes a generic version of this article impossible to write. **Verified unclaimed:** 29 "maid's room" hits across the three content files, all of them the room appearing as one item in a list of rooms during a villa or house clearance. No tag, title, slug or H2 carries it. The single closest claim is one FAQ on ART-040 `villa-junk-removal-dubai` ("Can villa junk removal collect items from a maid's room or storage room?"), which is a scope confirmation rather than ownership; this article's seven FAQs were written against it and none restates it. **Organised around the room having two lives** — occupied staff accommodation versus the household's overflow store, plus the common third case of a room that became the second after being the first — which is set out in the opening `groups` block and drives everything after it. Contributions: a dedicated H2 on **belongings that are not the household's to discard**, handled as separate-rather-than-decide with no legal claim of any kind; the physical mechanic that the *narrow service door and corridor*, not floor area, set the time on site; and a five-row `table` pairing each content type with the check to run before it moves. **Tone note:** domestic staff accommodation is a sensitive subject for an international readership, so the article asserts no legal or contractual position, names no authority, and frames the belongings question as practical and agreed in advance. §21 and `CLAUDE.md` cultural-tone requirements both apply and were treated as binding. |
+
+**QA Gate Result (§42) — ART-102/103/104:** Full 18-point gate run via `.qagate.cjs` and passed after one fix pass.
+Build green with all three routes in the SSG output (**163 static pages, up from 160; 104 blog paths, up from 101**).
+Structure for all three is deliberate and identical: 7 H2s, 7 FAQs, 5 key takeaways, 2 inline images, and 1 `ul` +
+1 `ol` + 1 `table` + 1 `groups` block each. Word counts 1,578 / 1,428 / 1,415. `quickAnswer` 52 / 51 / 49 words, all
+inside the 40–60 band. Meta title lengths 53 / 53 / 49 and meta description lengths 157 / 149 / 154, all inside the
+gate's 45–62 and 138–160 bands. Zero em dashes across all three, zero banned CTA phrases, zero `AED` figures and zero
+`municipal*` hits.
+
+The automated pass produced exactly **one** failure across the batch: `clearly` ×1 in ART-102's preparation `ol`
+("into one clearly marked area"), removed without loss. That is the cleanest first pass any batch has recorded here,
+and the reason is worth carrying forward: **the §17 word list was read before drafting rather than after**, which is
+the opposite of the ART-048/049/050 and ART-099/100/101 sequence where filler words were written in and then greped
+out. The `actually` trap that produced 11 hits in the previous batch did not recur, because these three articles are
+built on operational sequence rather than on an expectation-versus-reality contrast, which is the construction that
+pulls that word in.
+
+**Check 10 (FAQ near-duplicates) is the one item the script cannot fully mechanize, and the manual pass earned its
+keep.** The gate only catches exact cross-article matches; a manual scan of every `How long does…`, floor-protection
+and access-related FAQ on the site surfaced one collision it could not see. ART-102's "How long does clearing a
+storage unit take?" sat one word away from ART-092's "How long does a full unit clearance take?", where **"unit"
+means a rented apartment, not a self storage unit** — different subject, different answer, but an identical-looking
+question in a SERP or an FAQ carousel. Rephrased to "How long does emptying a self storage unit take?", which also
+makes the question standalone per §24. Generalisable point: **run check 10 as a scan of question *shapes* across the
+site (`How long…`, `Do I need…`, `Can you…`), not as a search for matching topics** — the collisions live in the
+phrasing, not the subject. The whole gate and the build were both re-run after this change rather than just the
+affected check, per §42.
+
+**Image Sourcing Report (§40, requirement 15) — ART-102/103/104:** all 9 images from **Pexels** under the Pexels
+License (free commercial use, no attribution required). **Pexels was reachable again this session** — `curl` with a
+browser User-Agent got HTTP 200 from `pexels.com/search/`, unlike the 2026-08-05 session where it returned 403 and
+forced the Openverse fallback. Pixabay returned 403 and was not used. Every finalist was opened and inspected at full
+size before use. Conversion was done locally with `sharp`, cropped to an explicit 16:9 band per image (both
+`FeaturedImage` and inline `ArticleContent` render inside an `aspect-[16/9]` container with `object-cover`, so the
+crop is chosen here rather than left to the browser), then resized to 1400×788 at quality 82.
+
+**Pipeline improvement kept from 2026-08-04 and extended this session:** the registry ID filter now runs *inside the
+search script* rather than as a post-download check. A new `.pxfetch.sh` extracts candidate IDs from the Pexels
+search page, drops every ID that is an exact or ±200 match against the 222 IDs recorded in this registry, and only
+then downloads what survives. It filtered out 10 candidates across the first search round before a single byte was
+fetched, and no `SHOOT_EXCEPTIONS` entry was needed.
+
+Two new untracked helper dotfiles sit in the project root alongside the existing `.pxlsearch.sh` / `.pxsearch.sh` /
+`.sheet.cjs` / `.sheet2.cjs` set and should be kept: **`.pxfetch.sh`** (`<query> <outdir> <count>`, the filtered
+Pexels fetch described above) and **`.big.cjs`** (`<dir> <out.jpg>`, a two-across contact sheet at 760×580 cells for
+the finalist round, where `.sheet2.cjs`'s four-across 380×300 cells are too small to judge signage, faces or
+condition). The two-stage review — wide sheet to shortlist, big sheet to decide — is what caught the styled
+show-apartment and the Japanese-signage candidates below. Note that any script using `sharp` must carry a `.cjs`
+extension and sit **inside** the project directory, since `package.json` sets `"type": "module"` and `sharp`
+resolves from the script's own location; a copy in the scratchpad fails with `MODULE_NOT_FOUND`.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-102 Featured | Self storage corridor lined with bright blue roller shutter doors | Pexels photo `37691781` — Pexels License | `public/blog/storage-unit-clean-out-dubai-featured.webp` (63KB, 1400×788) | "Long corridor inside a self storage facility lined on one side with bright blue roller shutter doors on individual units" | `storage-unit-clean-out-dubai-featured.webp` |
+| ART-102 Inline 1 | Two cartons hand-labelled KITCHEN and OFFICE beside packing paper and tape | Pexels photo `7217849` — Pexels License | `public/blog/storage-unit-clean-out-dubai-stored-boxes.webp` (58KB, 1400×788) | "Two cardboard cartons labelled KITCHEN and OFFICE on handwritten signs, stacked beside a roll of packing paper, tape and scissors" | `storage-unit-clean-out-dubai-stored-boxes.webp` |
+| ART-102 Inline 2 | Aisle between two rows of metal storage units with a single hand trolley | Pexels photo `5759145` — Pexels License | `public/blog/storage-unit-clean-out-dubai-facility-aisle.webp` (74KB, 1400×788) | "Wide aisle between two rows of grey metal self storage units with a single blue hand trolley parked in the middle of the concrete floor" | `storage-unit-clean-out-dubai-facility-aisle.webp` |
+| ART-103 Featured | Narrow apartment balcony with a folding chair and round glass table | Pexels photo `16150782` — Pexels License | `public/blog/balcony-junk-removal-dubai-featured.webp` (149KB, 1400×788) | "Folding metal chair and a round glass-topped table on a narrow apartment balcony with a cable railing and a potted plant in the corner" | `balcony-junk-removal-dubai-featured.webp` |
+| ART-103 Inline 1 | Sun-bleached balcony with a woven rattan armchair and mosaic table | Pexels photo `30963921` — Pexels License | `public/blog/balcony-junk-removal-dubai-weathered-furniture.webp` (76KB, 1400×788) | "Sun-bleached balcony with a woven rattan armchair and a mosaic-topped metal table behind an ornate iron railing" | `balcony-junk-removal-dubai-weathered-furniture.webp` |
+| ART-103 Inline 2 | Apartment block facade, several floors of balconies holding AC units and stored items | Pexels photo `32587066` — Pexels License | `public/blog/balcony-junk-removal-dubai-tower-balconies.webp` (81KB, 1400×788) | "Facade of a residential apartment block showing several floors of balconies holding split air conditioning units, drying racks, satellite dishes and potted plants" | `balcony-junk-removal-dubai-tower-balconies.webp` |
+| ART-104 Featured | Small plain room with a single bed, rocking chair and low shelf unit | Pexels photo `35618218` — Pexels License | `public/blog/maid-room-clearance-dubai-featured.webp` (61KB, 1400×788) | "Small plain room with a single bed against a white panelled wall, a wooden rocking chair, a low shelf unit and a dark patterned rug" | `maid-room-clearance-dubai-featured.webp` |
+| ART-104 Inline 1 | Small sunlit room seen through a narrow open doorway | Pexels photo `35110643` — Pexels License | `public/blog/maid-room-clearance-dubai-narrow-doorway.webp` (25KB, 1400×788) | "View through a narrow open doorway into a small sunlit room containing a plain wooden bed frame and a pale green freestanding wardrobe" | `maid-room-clearance-dubai-narrow-doorway.webp` |
+| ART-104 Inline 2 | Utility room shelving packed with boxes, cases and stacked sacks | Pexels photo `4820731` — Pexels License | `public/blog/maid-room-clearance-dubai-overflow-store.webp` (115KB, 1400×788) | "Metal shelving racks in a small utility room packed with cardboard boxes, plastic cases and stacked sacks with more items on the floor beneath" | `maid-room-clearance-dubai-overflow-store.webp` |
+
+**Rejected image candidates this session (recorded so the next session does not re-try them):**
+- Pexels `29653988` (room stacked with taped cartons) — **converted, inspected at output size, then rejected and
+  replaced.** At full size the cartons are branded produce boxes and the scene reads as a food warehouse rather than
+  household belongings in storage. `7217849` replaced it. Worth noting as a process point: this one passed the
+  contact-sheet review and was only caught after conversion, so **checking the converted 16:9 output, not just the
+  source thumbnail, earns its place in the pipeline.**
+- Pexels `11295825` ("small bedroom") — **rejected at full size** for reading as a styled show-apartment: mirrored
+  sliding wardrobe, wall-mounted TV displaying text, and a small Portuguese-language framed print. Wrong register
+  entirely for a maid's room article. `35618218` used instead, which is a plainer real-property shot.
+- Pexels `20491127` and `32151280` (self storage exteriors) — **rejected** for prominent Japanese-language signage,
+  the same class of defect that killed the Wikimedia building-entrance candidate on 2026-08-05.
+- Pexels `4504418` (folding chair alone in a field) and `22937963` (rusted chair frame against a wall) — **rejected
+  on relevance** for the ART-103 weathering slot: both show degraded furniture but neither reads as a balcony.
+- Pexels `9736531` (dark cluttered pantry) — **rejected** as too dim and reading as a workshop store rather than a
+  room in a home. `4820731` used instead.
+- **Dead Pexels queries this session** (zero results): `cardboard boxes storage`, `moving boxes`, `cluttered
+  balcony`, `old furniture outdoor`, `terrace clutter`, `abandoned furniture`, `boxes room`, `patio old`,
+  `suitcase boxes`, `single bed room`, `narrow hallway`. This is consistent with the standing note that literal
+  one- and two-word queries outperform descriptive multi-word ones on Pexels: `attic`, `storeroom`, `balcony` and
+  `packing boxes` all returned full result sets while their descriptive equivalents returned nothing.
 
 ---
 

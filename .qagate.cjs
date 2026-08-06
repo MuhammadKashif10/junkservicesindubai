@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "how-to-dispose-of-electronics-legally-in-dubai",
-  "do-you-need-a-permit-to-remove-junk-in-dubai",
-  "bookshelf-removal-dubai",
+  "storage-unit-clean-out-dubai",
+  "balcony-junk-removal-dubai",
+  "maid-room-clearance-dubai",
 ];
 
 
@@ -17,21 +17,20 @@ const SLUGS = [
 // lets the gate catch the one reuse class md5 and path checks cannot see: the
 // same stock photo (or another frame from the same shoot) already live on
 // another article under a different crop and filename.
-// This batch was sourced from Openverse (Flickr CC0 / Public Domain Mark), not
-// Pexels, so the IDs below are Flickr photo IDs. They live in a numeric space
-// far from the Pexels IDs used by earlier batches, which makes the proximity
-// heuristic below meaningless across batches; exact-match reuse detection is
-// what matters here and still applies.
+// This batch returned to the Pexels pipeline: pexels.com answered HTTP 200 to
+// curl throughout the session, unlike the 2026-08-05 batch which fell back to
+// Openverse. The IDs below are therefore Pexels photo IDs, and the ±200
+// same-shoot proximity heuristic is meaningful again for them.
 const SOURCE_IDS = {
-  "how-to-dispose-of-electronics-legally-in-dubai-featured.webp": 52324701051,
-  "how-to-dispose-of-electronics-legally-in-dubai-device-labels.webp": 3421799514,
-  "how-to-dispose-of-electronics-legally-in-dubai-circuit-boards.webp": 51751250176,
-  "do-you-need-a-permit-to-remove-junk-in-dubai-featured.webp": 52472442476,
-  "do-you-need-a-permit-to-remove-junk-in-dubai-kerbside-collection.webp": 53734554635,
-  "do-you-need-a-permit-to-remove-junk-in-dubai-paperwork.webp": 4148906073,
-  "bookshelf-removal-dubai-featured.webp": 18501292075,
-  "bookshelf-removal-dubai-packed-shelves.webp": 22468805072,
-  "bookshelf-removal-dubai-shelving-aisle.webp": 17103545835,
+  "storage-unit-clean-out-dubai-featured.webp": 37691781,
+  "storage-unit-clean-out-dubai-stored-boxes.webp": 7217849,
+  "storage-unit-clean-out-dubai-facility-aisle.webp": 5759145,
+  "balcony-junk-removal-dubai-featured.webp": 16150782,
+  "balcony-junk-removal-dubai-weathered-furniture.webp": 30963921,
+  "balcony-junk-removal-dubai-tower-balconies.webp": 32587066,
+  "maid-room-clearance-dubai-featured.webp": 35618218,
+  "maid-room-clearance-dubai-narrow-doorway.webp": 35110643,
+  "maid-room-clearance-dubai-overflow-store.webp": 4820731,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

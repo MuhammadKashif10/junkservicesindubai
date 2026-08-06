@@ -30109,7 +30109,958 @@ const bookshelfRemovalDubai: BlogPost = {
   ],
 };
 
+const storageUnitCleanOutDubai: BlogPost = {
+  slug: "storage-unit-clean-out-dubai",
+  title: "Storage Unit Clean Out Dubai: Emptying a Unit You Stopped Using",
+  excerpt:
+    "A rented storage unit costs money every month it stays full. Here is how a clean out runs in Dubai, what the facility controls, and how to close the unit in a single visit.",
+  seoTitle: "Storage Unit Clean Out Dubai | Emptying a Rented Unit",
+  seoDescription:
+    "How a storage unit clean out works in Dubai: what the facility controls, what heat does to stored belongings, and how to empty and close a unit in one visit.",
+  featuredImage: "/blog/storage-unit-clean-out-dubai-featured.webp",
+  featuredImageAlt:
+    "Long corridor inside a self storage facility lined on one side with bright blue roller shutter doors on individual units",
+  category: "Guides",
+  tags: [
+    "storage unit clean out Dubai",
+    "self storage clearance Dubai",
+    "storage unit clearance Dubai",
+    "storage unit junk removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-06",
+  updatedAt: "2026-08-06",
+  intro:
+    "A rented storage unit is the one clearance job with a meter running on it. Every month the unit stays full is another month of rent for things you have already decided you can live without, and most units in Dubai were taken during a gap between homes that closed years ago. This guide covers how a storage unit clean out runs here, what the facility itself controls, and what to expect from belongings that have sat through a summer or two.",
+  quickAnswer:
+    "A storage unit clean out in Dubai is a single-visit clearance of a rented unit at a self storage facility. A crew sorts, carries and loads the contents so the unit can be handed back empty. Access hours, goods lifts and trolley availability are set by the facility, not by the crew.",
+  body: [
+    { kind: "h2", text: "What a Storage Unit Clean Out Covers" },
+    {
+      kind: "p",
+      spans: [
+        "A storage unit clean out is a clearance that happens away from your home. A crew meets you at the facility, empties the unit into a vehicle, and leaves it swept and ready to hand back so the rental can be closed the same day.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The difference from clearing a room at home is that a third party sets the rules. The facility decides when you can be on site, which lift you use, whether trolleys are free and how much room a vehicle gets at the loading bay. A crew works around those constraints rather than setting its own pace.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the space you are emptying is at home rather than at a facility, our guide to ",
+        { text: "garage clean outs", href: "/blog/garage-clean-out-dubai" },
+        " is the closer fit, since access there is entirely in your control.",
+      ],
+    },
+
+    { kind: "h2", text: "Why a Unit Stays Rented Long After It Stops Being Useful" },
+    {
+      kind: "p",
+      spans: [
+        "The unit was almost always taken for a reason with an end date: a gap between two tenancies, a villa being redecorated, a partner arriving later with the rest of the shipment. The reason closes. The unit does not.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That pattern has a particular shape in Dubai, because a lot of units are opened during a move and then kept by someone who has since changed emirates or left the country. The monthly rent is small enough to ignore on a statement and large enough that, by the second or third year, it has cost more than the contents are worth.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The practical consequence is that the decision is rarely about the belongings. It is about stopping the rent. That changes how the sort runs: the question is not what you want to keep, but what is worth the cost of moving anywhere else.",
+      ],
+    },
+
+    { kind: "h2", text: "What Comes Out of a Storage Unit" },
+    {
+      kind: "p",
+      spans: [
+        "Contents are more predictable than a house clearance, because everything in the unit already failed a keep-or-go decision at least once.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Furniture that did not fit",
+          text: "Sofas, bed frames, dining sets and desks kept back from a larger property in case the next one had room. Most were dismantled once and stored flat, and the fixings are either in a bag taped to a frame or long gone.",
+        },
+        {
+          label: "Boxes nobody has opened",
+          text: "Kitchenware, books, paperwork and clothing packed in a hurry during a move. A box that has stayed shut for two years holds donation or recycling material far more often than anything you will unpack.",
+        },
+        {
+          label: "Seasonal and hobby items",
+          text: "Bicycles, camping and sports gear, luggage, decorations and children's equipment that outgrew its owner. This is the group most likely to still be usable and the one worth separating for donation.",
+        },
+        {
+          label: "Appliances and electronics",
+          text: "Fridges, washing machines, televisions and computers held as spares. These need separate handling and are the items most likely to have failed quietly while in storage.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/storage-unit-clean-out-dubai-stored-boxes.webp",
+      alt: "Two cardboard cartons labelled KITCHEN and OFFICE on handwritten signs, stacked beside a roll of packing paper, tape and scissors",
+      caption:
+        "Labelled boxes cut the sort time sharply, because the decision happens before the door opens rather than at it.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where nothing is labelled, the sort happens at the unit door, and that is the part of the day that takes the time. Anything still in good condition is set aside for ",
+        { text: "donation and recycling", href: "/blog/junk-recycling-donation-dubai" },
+        " rather than going out as one mixed load.",
+      ],
+    },
+
+    { kind: "h2", text: "What Months in Storage Do to Your Belongings" },
+    {
+      kind: "p",
+      spans: [
+        "Whether a unit is climate controlled is the biggest single factor in what survives, and it is worth knowing which type you rented before you plan what to keep.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item type", "In a climate controlled unit", "In a standard unit"],
+      rows: [
+        [
+          "Upholstered furniture and mattresses",
+          "Usually sound, though fabric holds a stored smell",
+          "Often musty, and at risk of mould wherever humidity gets in",
+        ],
+        [
+          "Timber and flat-pack furniture",
+          "Stable",
+          "Joints loosen and veneer lifts as boards swell and dry back",
+        ],
+        [
+          "Books, photographs and documents",
+          "Generally fine",
+          "Pages cockle and stick together, and ink can transfer",
+        ],
+        [
+          "Electronics and appliances",
+          "Usually restartable",
+          "Corrosion on contacts, and perished door seals on white goods",
+        ],
+        [
+          "Clothing, linen and soft furnishings",
+          "Fine where sealed",
+          "The category most often written off in full",
+        ],
+      ],
+      caption:
+        "A standard unit tracks outdoor humidity, which is what does the damage between June and September.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The honest expectation is that less will be salvageable than you remember putting in. People planning a clean out often intend to keep half the unit and end up keeping two or three items, and it is better to find that out before you have arranged transport for the rest.",
+      ],
+    },
+
+    { kind: "h2", text: "The Facility Sets the Timetable" },
+    {
+      kind: "p",
+      spans: [
+        "A home clearance runs on your schedule. A storage clean out runs on the facility's, and the details below are what most often delay a booking.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Access hours, which are rarely all day and are often shorter at weekends than midweek.",
+        "Authorisation, since the facility will open the unit only for the named renter or someone recorded in advance as acting for them.",
+        "The goods lift, which every upper-floor unit depends on and which other renters are booking too.",
+        "Trolleys and flat carts, which are shared across the whole site and run out at busy times.",
+        "Loading bay space, which decides how close a vehicle parks and therefore how far each item is carried.",
+        "The state the unit must be left in, which is usually swept and empty before the contract can close.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/storage-unit-clean-out-dubai-facility-aisle.webp",
+      alt: "Wide aisle between two rows of grey metal self storage units with a single blue hand trolley parked in the middle of the concrete floor",
+      caption:
+        "Shared trolleys and loading bay access are set by the site, and both shape how long a clearance takes.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Confirming the access window and the lift before you book a crew is the most useful thing you can do. A collection that arrives outside the facility's hours cannot be talked in, and rebooking usually means paying another month of rent.",
+      ],
+    },
+
+    { kind: "h2", text: "What Moves the Price" },
+    {
+      kind: "p",
+      spans: [
+        "How full the unit is matters more than the size on your contract. A small unit packed to the ceiling holds more than a large one with a walkway down the middle, so a photograph of the open door tells us more than the floor area does.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Carry distance is the second lever and the one people forget. A ground floor unit beside the loading bay is a different job from a third floor unit at the far end of a corridor, even when the contents are identical.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dismantling adds time rather than volume, and sorting adds time wherever items are being separated for donation instead of cleared as one load. Our guide to ",
+        { text: "junk removal costs in Dubai", href: "/blog/junk-removal-cost-dubai" },
+        " explains how loads are priced by truck fraction more generally.",
+      ],
+    },
+
+    { kind: "h2", text: "Emptying the Unit and Closing It Properly" },
+    {
+      kind: "ol",
+      items: [
+        "Check your contract for the notice period, since most facilities want notice before a rental ends and will bill another month without it.",
+        "Confirm the access hours, and book the goods lift if the unit sits above ground level.",
+        "Tell the facility in advance that a removal crew is attending in your name, and ask what identification they need.",
+        "Photograph the unit with the door open before anything moves, which gives you a record and gives us an accurate basis for the job.",
+        "Put anything you are keeping into one marked area away from the door, because everything else is treated as going.",
+        "Have the unit swept once the last item leaves, as most contracts require it back empty and clean.",
+        "Get written confirmation that the unit is closed, rather than assuming the rental stops when the door is empty.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That last step is the one that costs people money. An empty unit on an open contract keeps billing, so clearing it is only half the job until someone at the facility has recorded that you have gone. The same paperwork discipline applies when ",
+        {
+          text: "clearing a home before leaving the UAE",
+          href: "/blog/house-clearance-expats-leaving-uae",
+        },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A storage unit clean out runs on the facility's timetable, not yours: access hours, lifts and trolleys all sit outside the crew's control.",
+    "The job is usually driven by stopping the rent rather than by the belongings, which turns the sort from what to keep into what is worth moving.",
+    "Whether the unit is climate controlled decides what survives, because a standard unit tracks Dubai's outdoor humidity.",
+    "Expect less to be salvageable than you remember storing, and plan a smaller keep pile than you think you need.",
+    "Give notice and get written confirmation the contract is closed, because an emptied unit still bills until the paperwork catches up.",
+  ],
+  faqs: [
+    {
+      q: "Do I need to be at the facility while my unit is cleared?",
+      a: "Usually yes, at least to open the unit and authorise the work, because most facilities grant access only to the named renter. Where you cannot attend, ask the facility in advance what written authorisation they accept for someone acting on your behalf.",
+    },
+    {
+      q: "Can you clear a storage unit if I have already left the UAE?",
+      a: "Often, but it has to be arranged with the facility rather than with us alone. They will want written authorisation naming who may access the unit, and any outstanding rent usually has to be settled before the door is opened.",
+    },
+    {
+      q: "Does a storage unit have to be swept before I hand it back?",
+      a: "Most contracts require it back empty and clean, so sweeping is included as the last step of the clearance. Check your own agreement, since some facilities also inspect the walls and floor for damage before closing the rental.",
+    },
+    {
+      q: "How long does emptying a self storage unit take?",
+      a: "A small unit cleared into a waiting vehicle often takes an hour or two. Upper floor units, long carries to the loading bay and shared trolleys all extend that, which is why the access details matter more than the volume itself.",
+    },
+    {
+      q: "Is a storage clean out priced by the size of the unit?",
+      a: "No, by how much comes out and how far it has to be carried. A small unit packed to the ceiling can hold more than a larger one you can walk through, so photographs of the open door give a better basis than the size on the contract.",
+    },
+    {
+      q: "What happens to contents that have gone mouldy or damp?",
+      a: "They are handled as disposal rather than donation and kept apart from the rest of the load. Mention it when booking, because damp contents change how the vehicle is packed and what can travel alongside them.",
+    },
+    {
+      q: "Can I keep some items and have the rest taken away?",
+      a: "Yes. Put everything you are keeping into one marked area before the crew starts, because anything outside it is treated as going. Deciding this in advance rather than at the door is what keeps the visit inside your access window.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The thing worth holding onto is that a storage unit is a bill, not a room. Every month it stays full is money spent on a decision nobody has made yet, and the clean out is what finally closes it.",
+    ],
+    [
+      "Check the access hours, give notice on the contract, and keep the keep pile honest. Our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " crews empty the unit and leave it ready to hand back in a single visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup at Your Storage Facility",
+    paragraphs: [
+      [
+        "Send photographs of the unit with the door open, the facility name and floor, and the access hours you have been given. We will confirm the crew size, the vehicle and a flat price before anyone is dispatched.",
+      ],
+      [
+        "WhatsApp Us the photographs, Book a Pickup for a slot inside your facility's access window, or Speak With Our Team if you are arranging the clearance from outside the UAE.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+  ],
+  relatedArticles: [
+    "garage-clean-out-dubai",
+    "house-clearance-expats-leaving-uae",
+    "relocation-clearance-dubai",
+  ],
+};
+
+const balconyJunkRemovalDubai: BlogPost = {
+  slug: "balcony-junk-removal-dubai",
+  title: "Balcony Junk Removal Dubai: Everything Leaves Through the Living Room",
+  excerpt:
+    "A balcony fills up because it is the only place in a Dubai apartment where things can go outside. Clearing one means bringing all of it back through the flat, which is what shapes the whole job.",
+  seoTitle: "Balcony Junk Removal Dubai | Clearing a Tower Balcony",
+  seoDescription:
+    "Balcony junk removal in Dubai: why everything leaves through your living room, what the sun and humidity ruin outside, and what building rules allow.",
+  featuredImage: "/blog/balcony-junk-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Folding metal chair and a round glass-topped table on a narrow apartment balcony with a cable railing and a potted plant in the corner",
+  category: "Guides",
+  tags: [
+    "balcony junk removal Dubai",
+    "balcony clearance Dubai",
+    "apartment balcony clearing Dubai",
+    "terrace junk removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-06",
+  updatedAt: "2026-08-06",
+  intro:
+    "A balcony is the only part of a Dubai apartment where something can be put outside, which is why it ends up holding whatever will not fit anywhere else. Clearing one is less about the volume than the route, because every item has to come back in through the living space to leave. This guide covers what usually comes off a balcony here, what the climate has already done to it, and what your building will expect before a crew arrives.",
+  quickAnswer:
+    "Balcony junk removal in Dubai clears stored items, weathered furniture and general clutter from an apartment balcony or terrace. Everything leaves through the apartment, so floors and doorways are protected on the way out. Nothing is lowered over the railing, and most balconies are cleared inside a single booked lift slot.",
+  body: [
+    { kind: "h2", text: "What Balcony Junk Removal Covers" },
+    {
+      kind: "p",
+      spans: [
+        "Balcony junk removal clears everything standing on an apartment balcony or terrace: furniture, storage boxes, dead plants and their pots, drying racks, bicycles and whatever else has migrated outside over the years. A crew takes it in one visit and sorts it afterwards.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It is treated as its own job rather than as part of a room clearance because the constraints are different. The space is narrow, shaded on one side and baking on the other, and it has exactly one door.",
+      ],
+    },
+
+    { kind: "h2", text: "Everything Comes Back Through the Apartment" },
+    {
+      kind: "p",
+      spans: [
+        "This is the mechanic that shapes the whole job. A balcony has no external access, so every item leaving it travels back through the living space, along the corridor, into the lift and down.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Two things follow. The first is protection: sun-perished plastic sheds fragments, corroded metal marks tiles and pots carry damp soil, so the route indoors is covered before anything moves. The second is sequencing, because a full balcony can only be emptied in the order that things can be lifted past each other through one doorway.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Nothing is lowered over the railing. Not a plant pot, not a bag, not a piece of furniture. It is unsafe at any height, and in a Dubai tower it is the quickest way to have a crew stopped by building security for the rest of the day.",
+      ],
+    },
+
+    { kind: "h2", text: "What a Dubai Balcony Does to the Things Left on It" },
+    {
+      kind: "p",
+      spans: [
+        "A balcony here is not sheltered outdoor space. It takes direct sun for part of the day, humidity year round and salt in the air anywhere near the coast, and that combination breaks things down faster than most people expect.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["What is on the balcony", "What the climate does to it", "Where it usually ends up"],
+      rows: [
+        [
+          "Plastic chairs and tables",
+          "Sun turns them brittle, so they crack rather than bend",
+          "Disposal, since brittle plastic has no reuse route",
+        ],
+        [
+          "Rattan and woven furniture",
+          "Fibres dry out, split and shed",
+          "Disposal in most cases, reuse where it stayed covered",
+        ],
+        [
+          "Metal frames and folding sets",
+          "Corrosion at the joints and fixings, faster near the coast",
+          "Metal recovery",
+        ],
+        [
+          "Cushions, mats and fabric",
+          "Damp sits in the filling and mould follows",
+          "Disposal, kept apart from the rest of the load",
+        ],
+        [
+          "Terracotta pots and soil",
+          "Pots crack and soil compacts and holds water",
+          "Separated out, as soil and broken pots travel differently",
+        ],
+        [
+          "Boxes stored outside",
+          "Cardboard absorbs humidity and collapses",
+          "Recycling where dry, disposal where not",
+        ],
+      ],
+      caption:
+        "Anything left uncovered through a Dubai summer usually comes off the balcony as disposal rather than reuse.",
+    },
+    {
+      kind: "image",
+      src: "/blog/balcony-junk-removal-dubai-weathered-furniture.webp",
+      alt: "Sun-bleached balcony with a woven rattan armchair and a mosaic-topped metal table behind an ornate iron railing",
+      caption:
+        "Woven and rattan pieces split and shed once the fibres dry out, which happens within a season or two uncovered.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Furniture is the one category worth a proper look before you write it off. Covered or shaded pieces sometimes survive well enough to pass on, and our guide to ",
+        {
+          text: "outdoor furniture removal",
+          href: "/blog/outdoor-furniture-removal-dubai",
+        },
+        " covers how garden and patio pieces are assessed, dismantled and routed.",
+      ],
+    },
+
+    { kind: "h2", text: "What Usually Comes Off a Balcony" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Furniture and seating",
+          text: "Chairs, small tables, loungers and folding sets, most of which have spent a few summers uncovered. These are the bulkiest items and the ones most likely to need dismantling to clear the doorway.",
+        },
+        {
+          label: "Plants, pots and soil",
+          text: "Dead or overgrown plants, cracked terracotta, and bags of compost and gravel. Soil is heavy out of all proportion to its size and is loaded separately from the dry material.",
+        },
+        {
+          label: "Overflow storage",
+          text: "Suitcases, boxes, tools, sports gear and drying racks moved outside when the flat ran out of room. This is the group most likely to still hold something worth keeping.",
+        },
+        {
+          label: "Appliances and awkward items",
+          text: "Small appliances, bicycles, aquariums and the occasional mattress propped against a wall. Anything holding fuel, paint or chemicals is handled apart from the rest.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That last point is worth stating plainly. Paint tins, solvents, garden chemicals and batteries stored outside do not go in with a general load, and our guide to ",
+        {
+          text: "hazardous household waste",
+          href: "/blog/hazardous-household-waste-disposal-dubai",
+        },
+        " sets out what falls into that group.",
+      ],
+    },
+
+    { kind: "h2", text: "What Your Building Will Expect" },
+    {
+      kind: "p",
+      spans: [
+        "A balcony clearance touches the building more than a job inside the flat does, because the balcony is visible from outside and the route out runs through shared space.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A service lift booking, since the load leaves through the same lift every other resident uses.",
+        "Protection of shared corridors and the lift car, which most towers require for any furniture move.",
+        "Agreement on timing, as many buildings restrict removals to weekday working hours.",
+        "Attention to wind, which on a high floor will move anything light the moment it is lifted.",
+        "Nothing staged in the corridor, because a pile outside your door gets flagged quickly.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/balcony-junk-removal-dubai-tower-balconies.webp",
+      alt: "Facade of a residential apartment block showing several floors of balconies holding split air conditioning units, drying racks, satellite dishes and potted plants",
+      caption:
+        "Balconies are visible from outside, which is why stored items on them tend to attract a building notice.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Buildings differ on what may be kept on a balcony at all, and a notice about visible storage is a common reason residents book a clearance in the first place. Your management office is the only reliable source for your own building's rules, so it is worth a call before you plan the work.",
+      ],
+    },
+
+    { kind: "h2", text: "What Moves the Price" },
+    {
+      kind: "p",
+      spans: [
+        "Volume comes first, and it is routinely understated because a balcony reads as a small space. A wall of stacked pots and a folded lounger set take up more of a vehicle than the floor area suggests.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The carry comes second: the distance from the balcony door to the lift, then from the lift to wherever the vehicle can park. In a tower with a long corridor and a distant loading bay, that is most of the labour on the job.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dismantling comes third, wherever a lounger or table will not clear the balcony door in one piece. Our guide to ",
+        { text: "apartment junk removal", href: "/blog/apartment-junk-removal-dubai" },
+        " covers how building access shapes pricing across the whole flat.",
+      ],
+    },
+
+    { kind: "h2", text: "Getting the Balcony Ready for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the balcony from inside the doorway, so the volume and the door width are both visible.",
+        "Empty pots of soil where you can, since wet soil is heavy and slows the whole carry.",
+        "Bring anything loose and light indoors the day before, because wind on a high floor will move it.",
+        "Clear a path from the balcony door to the front door, as that is the route everything travels.",
+        "Book the service lift, allowing a window rather than a single slot.",
+        "Set aside anything holding paint, fuel or chemicals and tell the crew where it is.",
+        "Decide in advance what is being kept, because a half-cleared balcony takes longer than a full one.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That last step catches people out at the end of a tenancy, when a balcony left half sorted still reads as uncleared at inspection. Our guide to ",
+        {
+          text: "getting your security deposit back",
+          href: "/blog/how-to-get-your-security-deposit-back-dubai",
+        },
+        " covers what a handover inspection looks for.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Every item on a balcony leaves through the apartment, so the indoor route is protected and the order of removal is planned around one doorway.",
+    "Nothing is lowered over the railing at any height, and trying it is the fastest way to have a job stopped by building security.",
+    "Sun, humidity and salt air mean most uncovered balcony furniture comes off as disposal rather than reuse.",
+    "Balcony volume is routinely understated, because a small floor area can still fill a large part of a vehicle.",
+    "Book the service lift and check your building's rules on visible balcony storage before the crew arrives.",
+  ],
+  faqs: [
+    {
+      q: "Are cracked plant pots and old soil taken as part of a balcony clearance?",
+      a: "Yes, and they are loaded separately from the dry material. Soil is heavy for its size and holds water after rain or watering, so emptying pots beforehand where you can makes the carry noticeably faster.",
+    },
+    {
+      q: "Can anything be lowered from the balcony instead of carried through the flat?",
+      a: "No. Nothing is lowered over a balcony railing at any height, however awkward the carry looks. Every item travels back through the apartment and down in the lift.",
+    },
+    {
+      q: "Will my floors be protected while the balcony is emptied?",
+      a: "Yes, the route from the balcony door to the lift is covered before anything moves. Perished plastic, corroded metal and damp soil are the three things most likely to mark a floor, and all three are common on a balcony.",
+    },
+    {
+      q: "Is weathered balcony furniture worth donating, or is it always disposal?",
+      a: "Most uncovered pieces are disposal, because sun makes plastic brittle and splits woven fibres. Items that stayed shaded or covered sometimes pass on, and they are assessed on the day rather than written off in advance.",
+    },
+    {
+      q: "How much of a truck does a balcony fill?",
+      a: "More than people expect. A balcony reads as a small space, but stacked pots, a folded lounger set and a few storage boxes can take up a large part of a small vehicle, so photographs give a better basis than floor area.",
+    },
+    {
+      q: "Can you clear a balcony if I am not at home?",
+      a: "Where building access can be arranged in advance, yes. You would need to leave access with your management office or a keyholder and confirm beforehand which items are going, since nothing is decided on your behalf.",
+    },
+    {
+      q: "Do you remove a balcony air conditioning unit as part of the clearance?",
+      a: "No. Condenser units mounted on a balcony are part of the building's fitted services rather than loose items, and they need a qualified engineer to disconnect. A crew clears everything standing on the balcony around them.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The balcony is the one space in an apartment where the climate does the deciding. What goes out there in good condition rarely comes back in that condition, and the longer a clearance waits the smaller the keep pile gets.",
+    ],
+    [
+      "Photograph it from the doorway, book the lift, and clear the route through the flat first. Our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " crews handle the carry, the floor protection and the sorting in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Balcony Clearance",
+    paragraphs: [
+      [
+        "Send photographs taken from inside the balcony doorway, along with your area and floor number. We will confirm the crew size, whether anything needs dismantling and a flat price before anyone is dispatched.",
+      ],
+      [
+        "WhatsApp Us the photographs, Book a Pickup for a slot inside your building's approved hours, or Arrange Collection alongside a wider apartment clearance if more than the balcony is going.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JBR", slug: "jbr" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "The Greens", slug: "the-greens" },
+  ],
+  relatedArticles: [
+    "apartment-junk-removal-dubai",
+    "outdoor-furniture-removal-dubai",
+    "bulky-waste-collection-dubai",
+  ],
+};
+
+const maidRoomClearanceDubai: BlogPost = {
+  slug: "maid-room-clearance-dubai",
+  title: "Maid's Room Clearance Dubai: Clearing the Smallest Room in the House",
+  excerpt:
+    "A maid's room in Dubai is either occupied accommodation or the household's overflow store, and the two clear out differently. Here is what each involves and why the doorway sets the pace.",
+  seoTitle: "Maid's Room Clearance Dubai | Staff Room Clearing",
+  seoDescription:
+    "Maid's room clearance in Dubai: why the doorway decides the job, what to do with belongings left behind, and what handover inspections expect of the room.",
+  featuredImage: "/blog/maid-room-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Small plain room with a single bed against a white panelled wall, a wooden rocking chair, a low shelf unit and a dark patterned rug",
+  category: "Guides",
+  tags: [
+    "maid's room clearance Dubai",
+    "staff room clearance Dubai",
+    "maid room junk removal Dubai",
+    "villa store room clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-06",
+  updatedAt: "2026-08-06",
+  intro:
+    "Almost every Dubai villa and many larger apartments have a maid's room, and by the time someone books a clearance it is doing one of two jobs: housing a member of staff, or absorbing everything the rest of the home has run out of space for. Which of the two it is decides how the clearance runs. This guide covers both cases, why the doorway matters more than the floor area, and what a handover inspection expects of the room.",
+  quickAnswer:
+    "A maid's room clearance in Dubai empties the staff or store room in a villa or apartment, including its fitted bed and wardrobe where those are yours to remove. The room's narrow door and short corridor set the pace, so bulky items are often dismantled inside before anything leaves.",
+  body: [
+    { kind: "h2", text: "What a Maid's Room Clearance Covers" },
+    {
+      kind: "p",
+      spans: [
+        "A maid's room clearance empties the staff room and, where there is one, its attached bathroom. That takes in the bed and mattress, the wardrobe and shelving, any freestanding appliance kept in there, and the stored boxes usually stacked on top of all of it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "What it does not take in by default is anything fitted. Built-in wardrobes and bed platforms are often part of the property rather than the tenant's, and in a rented villa they stay unless the landlord has agreed otherwise.",
+      ],
+    },
+
+    { kind: "h2", text: "Two Rooms Under One Name" },
+    {
+      kind: "p",
+      spans: [
+        "The same room does two different jobs across Dubai households, and the clearance looks different depending on which one you are booking.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Occupied staff accommodation",
+          text: "A room that has been lived in, being cleared because employment has ended or the household is moving. The furniture is straightforward; the personal belongings are the part that needs care and advance agreement.",
+        },
+        {
+          label: "The household's overflow store",
+          text: "A room that has absorbed suitcases, seasonal decorations, spare furniture and boxes for years. Higher volume, no ownership question, and usually the harder physical job of the two.",
+        },
+        {
+          label: "A room that has been both",
+          text: "The most common case in practice: accommodation that quietly became storage after it stopped being used. Expect a layer of someone's belongings underneath the household's, and settle in advance what happens to it.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/maid-room-clearance-dubai-overflow-store.webp",
+      alt: "Metal shelving racks in a small utility room packed with cardboard boxes, plastic cases and stacked sacks with more items on the floor beneath",
+      caption:
+        "Once a staff room becomes a store, the volume rises well beyond what the floor area suggests.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Telling us which of the three you have when you book changes the crew size and the time allowed more than the room's dimensions do.",
+      ],
+    },
+
+    { kind: "h2", text: "Belongings That Are Not Yours to Clear" },
+    {
+      kind: "p",
+      spans: [
+        "Where a room has been lived in, some of what is inside belongs to the person who lived there. That is a straightforward point, and it is also the one most likely to be handled badly under time pressure before a handover.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The workable approach is to separate rather than decide. Personal items are boxed and set aside rather than loaded, and the household holds them until they can be collected or forwarded. A crew will not discard belongings that have been identified as someone else's, so it is worth walking the room and pointing them out before any work starts.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where the room has stood empty for a long time and nobody can be reached, the decision belongs to the household rather than to us. Settling it in advance, rather than at the door with a vehicle waiting, is what keeps the day straightforward.",
+      ],
+    },
+
+    { kind: "h2", text: "Why the Doorway Decides the Job" },
+    {
+      kind: "p",
+      spans: [
+        "A maid's room is the smallest room in the property and it usually sits off the kitchen or a service corridor, behind the narrowest door in the house. Things go in easily over the years and come out with difficulty.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "The door is often narrower than a standard bedroom door, and the corridor leading to it is rarely straight.",
+        "Furniture assembled inside the room cannot always leave in one piece, so wardrobes and bed frames are taken apart where they stand.",
+        "There is no space to stage items, which means the room empties in a strict order rather than all at once.",
+        "Fitted units are unscrewed section by section, and only where they are not part of the property.",
+        "The attached bathroom, where there is one, is usually too small for two people to work in at all.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/maid-room-clearance-dubai-narrow-doorway.webp",
+      alt: "View through a narrow open doorway into a small sunlit room containing a plain wooden bed frame and a pale green freestanding wardrobe",
+      caption:
+        "The door and the corridor behind it, not the floor area, decide how long the room takes to empty.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "This is the biggest single difference from clearing an ordinary bedroom. Floor area suggests a fast job, while the door and the corridor decide the real time on site. Our guide to ",
+        { text: "villa junk removal", href: "/blog/villa-junk-removal-dubai" },
+        " covers how the rest of the property runs alongside it.",
+      ],
+    },
+
+    { kind: "h2", text: "What the Room Usually Holds" },
+    {
+      kind: "p",
+      spans: [
+        "Contents are consistent enough to plan around, and they fall into five groups that are handled differently.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["What is in the room", "How it is handled", "What to check first"],
+      rows: [
+        [
+          "Single bed and mattress",
+          "Frame dismantled inside, mattress bagged before it leaves",
+          "Whether the bed is fitted or freestanding",
+        ],
+        [
+          "Wardrobe and shelving",
+          "Flat-pack units taken apart, fitted units unscrewed",
+          "Whether it appears on the tenancy inventory",
+        ],
+        [
+          "Stored boxes and suitcases",
+          "Sorted at the door into donation, recycling and disposal",
+          "Whether anything inside belongs to someone else",
+        ],
+        [
+          "Spare appliances",
+          "Disconnected and carried out separately",
+          "Whether a washing machine needs draining first",
+        ],
+        [
+          "Personal effects",
+          "Boxed and set aside, never loaded",
+          "Who they belong to and who is collecting them",
+        ],
+      ],
+      caption:
+        "The check in the third column is what turns a fast clearance into a slow one when it gets skipped.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Anything still usable is separated for donation rather than cleared as one load, and our guide to ",
+        { text: "donation and recycling routes", href: "/blog/junk-recycling-donation-dubai" },
+        " covers what happens to it afterwards.",
+      ],
+    },
+
+    { kind: "h2", text: "What Moves the Price" },
+    {
+      kind: "p",
+      spans: [
+        "A maid's room is priced as a small clearance, and the variables are labour rather than volume.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dismantling is the main one. A room where the wardrobe and the bed both have to come apart takes longer than a room holding twice the volume in boxes, even though the vehicle ends up less full.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Access is the second. A ground floor room in a villa opening onto a service corridor and a driveway is a different job from the same room in an apartment, where everything goes out through the flat and down a booked lift.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Sorting is the third, and it applies wherever belongings are being separated rather than cleared. Our guide to ",
+        {
+          text: "move-out furniture disposal",
+          href: "/blog/move-out-furniture-disposal-dubai",
+        },
+        " covers how to work out what is yours to remove in a rented property.",
+      ],
+    },
+
+    { kind: "h2", text: "Clearing the Room Before a Handover" },
+    {
+      kind: "p",
+      spans: [
+        "At the end of a tenancy the maid's room is inspected like any other room, and it is the one most often left until last.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Check the tenancy inventory for the bed, wardrobe and any fitted shelving, since those may be the landlord's rather than yours.",
+        "Identify anything belonging to someone who lived in the room, and agree in advance where it goes.",
+        "Empty the attached bathroom, including whatever is stored in the shower or behind the door.",
+        "Look above the wardrobe and under the bed, which is where suitcases and boxes hide in a small room.",
+        "Decide whether fitted units are being removed, and confirm it with the landlord in writing before anything is unscrewed.",
+        "Book the clearance before the cleaners rather than after, since an empty room is what they need.",
+        "Photograph the room once it is clear, as a record for the handover.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fixing holes and a half-emptied wardrobe are a common deduction at inspection, and the room's small size makes both easy to overlook until the day itself.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A maid's room is either staff accommodation, the household's overflow store, or both, and which one it is changes how the clearance runs.",
+    "Personal belongings left in the room are boxed and set aside rather than loaded, and where they go is agreed before the crew arrives.",
+    "The narrow door and service corridor decide the time on site far more than the room's floor area does.",
+    "Fitted beds, wardrobes and shelving may belong to the property, so check the tenancy inventory before anything is unscrewed.",
+    "At handover the room is inspected like any other, and it is the one most often left until last.",
+  ],
+  faqs: [
+    {
+      q: "Is the bed and wardrobe in a maid's room mine to remove?",
+      a: "Only where they are freestanding or listed as yours. Fitted beds and built-in wardrobes are often part of the property in a rented villa, so check the tenancy inventory and confirm with your landlord in writing before anything is unscrewed.",
+    },
+    {
+      q: "What happens to belongings left behind by someone who lived in the room?",
+      a: "They are boxed and set aside rather than loaded. A crew will not discard items identified as someone else's, so walk the room and point them out before work starts, and agree in advance where they are going.",
+    },
+    {
+      q: "Does the attached bathroom get cleared too?",
+      a: "Yes, it is treated as part of the room. It is usually the tightest space in the property to work in, so anything stored in the shower or behind the door is worth taking out yourself beforehand.",
+    },
+    {
+      q: "Will the wardrobe have to be dismantled to get it out of the room?",
+      a: "Often, yes. Maid's room doors are narrower than standard bedroom doors, and units assembled inside the room rarely leave in one piece, so they are taken apart where they stand.",
+    },
+    {
+      q: "How long does clearing a maid's room take?",
+      a: "A room holding boxes and freestanding furniture often takes about an hour. Where the bed and wardrobe both need dismantling, or where the route runs through an apartment and a booked lift, allow half a day.",
+    },
+    {
+      q: "Can you clear the maid's room without clearing the rest of the property?",
+      a: "Yes, it is booked as a standalone job. Many households clear the maid's room on its own once it has become a store, and it is often the first room done ahead of a wider clearance.",
+    },
+    {
+      q: "Do fixing holes need making good after fitted units come out?",
+      a: "Usually, where the property is rented. Taking out brackets and fitted shelving leaves holes an inspection will pick up, so agree with your landlord beforehand whether the unit comes out at all.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The maid's room gets left until last because it looks like the smallest job in the property. It is the one where a narrow door, a fitted wardrobe and somebody else's belongings can each turn an hour into an afternoon.",
+    ],
+    [
+      "Check the inventory, agree what happens to anything personal, and book it before the cleaners rather than after. Our ",
+      { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+      " team clears the room and its bathroom in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Maid's Room",
+    paragraphs: [
+      [
+        "Send photographs of the room with the door open and the wardrobe visible, along with your area and whether the property is a villa or an apartment. We will confirm the crew size, what needs dismantling and a flat price before anyone is dispatched.",
+      ],
+      [
+        "WhatsApp Us the photographs, Schedule a Pickup around your handover date, or Arrange Collection alongside a wider villa clearance if the whole property is going.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "villa-junk-removal-dubai",
+    "move-out-furniture-disposal-dubai",
+    "garage-clean-out-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  maidRoomClearanceDubai,
+  balconyJunkRemovalDubai,
+  storageUnitCleanOutDubai,
   howToDisposeOfElectronicsLegallyInDubai,
   doYouNeedAPermitToRemoveJunkInDubai,
   bookshelfRemovalDubai,

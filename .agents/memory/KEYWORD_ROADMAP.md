@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 101 |
-| Remaining (Not Published) | 426 |
-| Completion percentage | 19.2% |
+| Published | 104 |
+| Remaining (Not Published) | 423 |
+| Completion percentage | 19.7% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 426 remain after the 2026-08-05 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~138 (63 flipped to Published — see [Sync log](#sync-log)) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 423 remain after the 2026-08-06 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~135 (66 flipped to Published — see [Sync log](#sync-log)) |
 | Informational + Comparison remaining | 288 |
 
-Completion % = Published ÷ (Published + Remaining) = 101 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-05.
+Completion % = Published ÷ (Published + Remaining) = 104 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-06.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -1094,6 +1094,55 @@ newest entry at the end (entries run oldest first, matching the order they were 
     since those rows are already grep-verified. **C06 #13, C09 #24 and C10 #6 must not be written** under the
     standing §21 no-fines/no-authority rule, and **C10 #5 is now a suppression candidate** on the same rule.
 
+- **2026-08-06** — Three articles published, all from **Cluster 01 Priority 3** and all exact keyword matches:
+  **C01 #18** `storage unit clean out dubai` (ART-102), **C01 #20** `balcony junk removal dubai` (ART-103) and
+  **C01 #21** `maid room clearance dubai` (ART-104). Published 101 → 104, Remaining 426 → 423, completion
+  19.2% → 19.7%. Registry roadmap progress 74 → 77 of 500.
+  - **Selection followed the documented order exactly, for the first time in several sessions.** Priority 3 was the
+    active tier, Transactional beats Informational within a tier, and cluster order starts at C01 — which put
+    C01 #18 first, the row the previous session had already pencilled in. Rows #18 through #21 were then checked in
+    sequence and three of the four were open. No topic was chosen before this file was read.
+  - **C01 #19 `basement clearance dubai` is the one skip, and it is a new *kind* of block worth recording.** Every
+    prior block in this log has been an overlap block: another page already owns the intent. This one is a
+    **contradiction block**. ART-070 `garage-clean-out-dubai` states plainly in its body that "There is no basement
+    or loft. A villa here has no cellar and no usable roof space", and `ARTICLE_STANDARDS.md` §14 forbids a section
+    that contradicts another page on the site. All 32 "basement" hits in the codebase refer to basement car parks
+    and loading bays rather than to basement rooms. Annotated in the C01 table as a **suppression candidate**.
+    Generalisable lesson: **a keyword can be blocked by what a live page asserts about the world, not only by what
+    it targets** — worth checking for on any keyword that presumes a property feature.
+  - **The batch is differentiated by container, and each article is fenced off from its nearest neighbour by a
+    named mechanic rather than by topic distance.** ART-102 owns the *rented off-site unit* (the rent clock; the
+    facility, not the customer, setting the timetable) and hands the at-home case to ART-070. ART-103 owns the
+    *balcony* (no external access, so everything returns through the living space) and hands furniture assessment
+    to ART-050, which keeps C02 #21/#22 undisturbed. ART-104 owns the *maid's room* (two lives: accommodation
+    versus overflow store; the service door, not the floor area, setting the pace). No same-batch overlap.
+  - **ART-104 is the most Dubai-specific keyword published in months.** The staff room is a standard feature of
+    villas and larger apartments here and has no equivalent in most markets, so a generic version of the article
+    cannot be written, which is the §20 test at its strongest. It was also written with **no legal or contractual
+    assertion of any kind** on the belongings question, per §21 and the `CLAUDE.md` cultural-tone rule; the
+    approach is "separate rather than decide".
+  - **Cleanest QA first pass on record: one banned word across three articles** (`clearly` ×1). The cause is
+    worth keeping: the §17 list was read *before* drafting rather than greped out afterwards. The `actually` trap
+    that produced 11 hits on 2026-08-05 did not recur, because these three are built on operational sequence
+    rather than the expectation-versus-reality contrast that pulls that word in. Build green with all three routes
+    in the SSG output (**163 static pages, up from 160; 104 blog paths, up from 101**).
+  - **Pexels was reachable again** (HTTP 200 to `curl`), so the established pipeline replaced the 2026-08-05
+    Openverse fallback; Pixabay still returns 403. The registry ID filter now runs **inside** the search script
+    (`.pxfetch.sh`), dropping exact and ±200 matches against all 222 recorded IDs before anything is downloaded.
+    One image was still caught only *after* conversion (a "stored boxes" shot that turned out to be branded
+    produce cartons), so **inspecting the converted 16:9 output, not just the source thumbnail, is now part of the
+    pipeline**. See `ARTICLE_REGISTRY.md` ART-102/103/104.
+  - **Still outstanding, and again not cleared this session:** the table/prose sync gap on **C03 #3/#4**, **C04
+    #1–#4, #8 and #9**, **C05 #7–#13** and **C06 #10**. Unchanged from the previous two entries.
+  - **Next up:** Cluster 01 Priority 3 continues at **#22 "junk removal for property managers dubai"**, which needs
+    checking against ART-092 `abandoned-tenant-belongings-dubai` (landlord/property-manager actor) and the C04 #20
+    landlord row before it is taken — the overlap looks real. After that, **#23 "minimum charge for junk removal
+    dubai"** (Commercial; check against ART-002 and ART-071 `single-item-junk-removal-dubai`, which prices the
+    smallest job and may already own it), then #24 and #25, both Comparison rows. The 2026-08-05
+    cleared-and-unwritten list (C02 #25/#23, C03 #20, C04 #25/#27/#31) is still grep-verified and remains the
+    cheapest fallback. **C06 #13, C09 #24 and C10 #6 must not be written** under the standing §21 rule, and
+    **C01 #19 and C10 #5 are both suppression candidates.**
+
 ---
 
 ## Cannibalization guardrails
@@ -1142,6 +1191,11 @@ newest entry at the end (entries run oldest first, matching the order they were 
 | do you need a permit to remove junk in dubai (ART-100) | waste hauling permit dubai (C10 #17) | A is written entirely from the **resident's** side and its answer is a negative: no personal permit exists, and the approval that matters is the building's. B is the **operator's** side, which A deliberately touches only as "ask whether the company is licensed". B stays open as a P3 row; do not treat it as consumed (added 2026-08-05). |
 | do you need a permit to remove junk in dubai (ART-100) | building management rules for junk removal (C10 #18) / how to book a service lift for removals (C10 #19) | A now carries a five-row "who arranges what" table and the service-lift mechanic, which is **partial** coverage of both rows rather than full ownership. Neither is suppressed, but both must be re-checked against A before being written, and neither should restate the lift-booking point (added 2026-08-05). |
 | wardrobe removal dubai (ART-026) | bookshelf removal dubai (ART-101) | Both live and split by *what the job actually is*. A owns flat-pack and cabinet dismantling generally, and carries "cabinet removal Dubai" and flat-pack coverage as a verbatim tag and dedicated H3. B is organised around the contents outweighing the frame: books boxed first as a load in their own right, then the unit. B's flat-pack material is scoped to bookcase-specific failure modes (shelf pins, backing board, sagging shelves) and hands the general case to A by link (added 2026-08-05). |
+| garage clean out dubai (ART-070) | storage unit clean out dubai (ART-102) | Both live and split by *where the space is*. A is a villa garage at the property, with access entirely in the owner's control, and it explicitly routes apartment residents elsewhere. B is a rented unit at an off-site self storage facility, where a third party sets access hours, the goods lift and trolley availability. A's "storage clear out Dubai" tag was checked against B before publishing and cleared, because none of A's six H2s does B's job. B links back to A for the at-home case (added 2026-08-06). |
+| storage unit clean out dubai (ART-102) | shoe rack and storage unit disposal dubai (C02 #43) | Not a pair at all, recorded here because the string collision is misleading. A uses "storage unit" only in the *rented room* sense; B is the *furniture* sense. B stays open as a P4 item-level row and is not consumed (added 2026-08-06). |
+| outdoor furniture removal dubai (ART-050) | balcony junk removal dubai (ART-103) | Both live and split by *object versus space*. A owns garden and patio furniture as items: assessment, dismantling and routing, and it already holds C02 #21 and #22 as verbatim tags. B owns the balcony as a space to be emptied, and its furniture material is confined to one weathering table showing what the climate does to each material. B hands all furniture handling to A by in-body link and takes neither "garden" nor "patio" furniture in a tag, heading or metadata field (added 2026-08-06). |
+| apartment junk removal dubai (ART-041) | balcony junk removal dubai (ART-103) | Both live. A covers the whole flat and owns service-lift and building-access pricing generally. B is the balcony only, and its distinguishing mechanic is that a balcony has no external access, so every item returns through the living space in a strict order. B links to A for whole-flat access pricing rather than restating it (added 2026-08-06). |
+| villa junk removal dubai (ART-040) | maid room clearance dubai (ART-104) | Both live and split by *scope*. A is the whole villa across garage, garden, maid's room and storeroom, and mentions the maid's room in a single scope-confirmation FAQ. B is that one room, organised around its two lives (staff accommodation versus overflow store), the belongings question, and the narrow service door. B's seven FAQs were written against A's FAQ and none restates it (added 2026-08-06). |
 | junk recycling dubai (ART-038) | book recycling and donation dubai (C07 #27) | ART-101 routes books to donation, paper recycling and disposal in a single three-way `groups` block and deliberately goes no deeper, leaving C07 #27 open. Anyone writing #27 should check it against that block and against ART-038 rather than treating either as having consumed it (added 2026-08-05). |
 
 ## Brand-policy keywords that remain skipped
@@ -1281,10 +1335,10 @@ Pillar: `/junk-removal-dubai/` (**live** — expand, don't rebuild). Phase 1, Da
 | 15 | junk removal vs skip hire dubai | Comparison | High | 2 | Published |
 | 16 | how to book junk removal in dubai | Informational | Medium | 2 | Not Published (**skipped 2026-07-26** — ART-039's `title` is literally "Home Junk Removal Dubai: How Pricing, **Booking** and Collection Day Work", and ART-017 carries an H2 "How to Book a Nearby Junk Removal Pickup". The booking-process intent is held by a title, which is the C03 #3/#4 criterion. Expansion candidate for ART-039; do not write standalone without re-scoping ART-039 first) |
 | 17 | how to choose a junk removal company in dubai | Informational | High | 2 | Not Published (**skipped 2026-07-26** — the pillar ART-001 carries an H2 reading *verbatim* "How to Choose a Reliable Junk Removal Company in Dubai", and its `seoDescription` ends "how to choose a reliable, insured same-day crew". Nine articles repeat that H2 pattern with different nouns, so the intent is covered in-body sitewide with no dedicated URL. High value, so worth raising with the owner: the defensible options are expanding ART-001's section or consolidating the nine H2s into one canonical page, **not** a tenth competing URL) |
-| 18 | storage unit clean out dubai | Transactional | Medium | 3 | Not Published |
-| 19 | basement clearance dubai | Transactional | Medium | 3 | Not Published |
-| 20 | balcony junk removal dubai | Transactional | Medium | 3 | Not Published |
-| 21 | maid room clearance dubai | Transactional | Medium | 3 | Not Published |
+| 18 | storage unit clean out dubai | Transactional | Medium | 3 | Published (shipped 2026-08-06 as ART-102 `storage-unit-clean-out-dubai`, the first unchecked P3 Transactional row in cluster order. ART-070's "storage clear out Dubai" tag was checked and cleared: none of its six H2s does this row's job and it is scoped entirely to a villa garage. Scoped hard to the **rented off-site facility unit** — the rent clock, and the facility rather than the customer setting the timetable. Zero "self storage" hits existed anywhere before it. Does **not** consume C02 #43, which is the furniture sense of "storage unit") |
+| 19 | basement clearance dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-06**, and this one is a *contradiction* block rather than an overlap block, which is a new category for this file. ART-070 `garage-clean-out-dubai` states in its own body: "There is no basement or loft. A villa here has no cellar and no usable roof space, so the garage absorbs every storage job a house in a colder climate would spread across three places." Publishing an article premised on Dubai basements would contradict a live page, which `ARTICLE_STANDARDS.md` §14 forbids outright. All 32 "basement" hits across the three content files refer to basement **car parks and loading bays**, never to a basement room, and the only tag carrying the word is "basement height barrier Dubai" on ART-067 `junk-removal-truck-dubai`. **Suppression candidate.** If it is ever revisited, the only honest angle is vehicle access to basement parking, which ART-067 already owns) |
+| 20 | balcony junk removal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-06 as ART-103 `balcony-junk-removal-dubai`. All 69 prior "balcony" hits were incidental with no tag, title, slug or H2 anywhere carrying the word. Organised around the mechanic that a balcony has no external access, so **everything leaves back through the living space**, plus the hard rule that nothing is lowered over a railing at any height. Deliberately **not** an outdoor-furniture article: furniture assessment and dismantling are handed to ART-050 by link, keeping C02 #21/#22 undisturbed) |
+| 21 | maid room clearance dubai | Transactional | Medium | 3 | Published (shipped 2026-08-06 as ART-104 `maid-room-clearance-dubai`, the most Dubai-specific keyword in the batch since the staff room has no equivalent in most markets. All 29 prior "maid's room" hits were the room listed as one of many during a villa clearance; the closest claim was a single scope-confirmation FAQ on ART-040, which its seven FAQs were written against. Organised around the room having **two lives** (occupied accommodation versus overflow store) and the narrow service door setting the pace. Written with no legal or contractual assertion on the belongings question, per §21 and the `CLAUDE.md` cultural-tone rule) |
 | 22 | junk removal for property managers dubai | Transactional | Medium | 3 | Not Published |
 | 23 | minimum charge for junk removal dubai | Commercial | Medium | 3 | Not Published |
 | 24 | junk removal vs moving company dubai | Comparison | Medium | 3 | Not Published |
