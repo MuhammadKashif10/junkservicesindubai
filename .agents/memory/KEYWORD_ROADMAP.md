@@ -1,0 +1,1884 @@
+# Keyword Roadmap — Single Source of Truth
+
+Source: `Dubai_Junk_Removal_SEO_Roadmap_v2.pdf` (Revision 2, prepared July 2026). This file is the permanent, living
+keyword-tracking system for Junk Services Dubai's content programme. It supersedes ad-hoc keyword lists — if a
+keyword isn't in this file, it isn't part of the tracked plan.
+
+## ⚠️ Instructions — read before writing any new article
+
+Before starting **any** new blog article or service/area page tied to SEO keyword targeting, Claude MUST:
+
+1. **Read this file in full** (or at minimum the relevant cluster table) before proposing a topic.
+2. **Skip every keyword marked `Published`.** Never write a second article/page targeting a keyword — or a close
+   synonym/variant of it (see [Cannibalization guardrails](#cannibalization-guardrails)) — that already has this status.
+   Check the `Suppressed — Do Not Publish` list too; those were deliberately rejected as duplicates/conflicts.
+3. **Select the next best unpublished keyword.** Default selection order: lowest `Priority` number first (1 = publish
+   first, 5 = supporting long-tail), then within a priority tier prefer Transactional/Commercial intent over
+   Informational, then follow cluster publishing order (Cluster 01 → Cluster 10) unless the user specifies otherwise.
+4. **Avoid keyword cannibalization.** Before publishing, grep the codebase (`src/lib/blogContent.ts`,
+   `src/lib/serviceContent.ts`, `src/lib/areaContent.ts`) for the exact phrase and its obvious synonyms
+   (rubbish/garbage/trash, removal/pickup/collection/disposal, dubai/uae). If something close already exists, expand
+   that page instead of publishing a new one — do not create a second URL for the same intent.
+5. **Update the keyword's status after successfully publishing an article.** Change `Not Published` → `Published` in
+   the relevant cluster table, and update the [Summary](#summary) counts. Do this in the same commit/session as the
+   publish — this file must never drift out of sync with the live site.
+
+This file does not replace the frozen content templates (`master-service-page-template`, `area-page-benchmark` in
+Claude's memory) — those govern *how* a page is structured. This file governs *what* gets written next.
+
+---
+
+## Summary
+
+| Metric | Value |
+|---|---|
+| Total tracked keywords | 527 |
+| Published | 101 |
+| Remaining (Not Published) | 426 |
+| Completion percentage | 19.2% |
+| Suppressed (excluded from totals — see below) | 39 |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 426 remain after the 2026-08-05 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~138 (63 flipped to Published — see [Sync log](#sync-log)) |
+| Informational + Comparison remaining | 288 |
+
+Completion % = Published ÷ (Published + Remaining) = 101 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-05.
+
+**Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
+*net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
+tracks a stricter "roadmap progress" metric (74/500 = 14.8%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 19.2% is "how much of everything we've
+ever identified is live," the registry's 14.8% is "how much of the net-new 500 specifically is live." Don't average them.
+
+---
+
+## Sync log
+
+This file must stay synchronized with `ARTICLE_REGISTRY.md` (the actual publication log) — see that file's
+[Maintenance](ARTICLE_REGISTRY.md#maintenance) section for the sync procedure. Log every sync here, appending the
+newest entry at the end (entries run oldest first, matching the order they were published in).
+
+- **2026-07-14** — Full sync against a fresh audit of `src/lib/blogContent.ts` (32 published articles found, vs. 22
+  assumed from the source PDF alone). Findings and actions:
+  - Flipped 7 keywords from `Not Published` to `Published` because articles already exist for them: "how to dispose
+    of old furniture in dubai" (C02 #2), "wardrobe removal dubai" (C02 #4), "dining table removal dubai" (C02 #6),
+    "washing machine removal dubai" (C03 #1), "dryer removal dubai" (C03 #9), "computer disposal dubai" (C03 #16),
+    "office desk removal dubai" (C05 #6).
+  - Added 3 new rows to Published Keywords (#23–25: "bed removal dubai," "electronics disposal dubai," "tv disposal
+    dubai") — these had no matching row anywhere in this file before the sync.
+  - Updated Summary: Total 522→525, Published 22→32, Remaining 500→493, Completion 4.2%→6.1%.
+  - Root cause of the drift: articles were published without this file being updated in the same session. See
+    `ARTICLE_REGISTRY.md`'s Maintenance section, point 1, for the fix going forward — every publish must update both
+    files together.
+- **2026-07-14 (later same day)** — Published ART-033 "cheap junk removal dubai" (Cluster 01, #1, Priority 1) as the
+  first of three approval-gated articles requested this session. Flipped to `Published`. Updated Summary: Published
+  32→33, Remaining 493→492, Completion 6.1%→6.3%.
+- **2026-07-14 (later same day)** — Published ART-034 "junk removal quote dubai" (Cluster 01, #2, Priority 1) as the
+  second of three approval-gated articles. Flipped to `Published`. Updated Summary: Published 33→34, Remaining
+  492→491, Completion 6.3%→6.5%. First article built end-to-end under `ARTICLE_STANDARDS.md` §40 (Image Standards)
+  and its stricter writing rules (zero em dashes, no AI-tell filler words) — see `ARTICLE_REGISTRY.md` ART-034 notes.
+- **2026-07-14 (later same day)** — Published ART-035 "residential junk removal dubai" (Cluster 01, #3, Priority 1),
+  the third and final article of today's three-article batch. Flipped to `Published`. Updated Summary: Published
+  34→35, Remaining 491→490, Completion 6.5%→6.7%. Today's three articles (ART-033/034/035) clear all seven Cluster 01
+  Priority-1 keywords down to four remaining: "home junk removal dubai," "villa junk removal dubai," "apartment junk
+  removal dubai," "bulky waste collection dubai" — next session should pick up from there per the selection order in
+  the Instructions above.
+- **2026-07-15** — Published ART-036 "end of tenancy junk removal dubai" (Cluster 09, #2, Priority 1) and ART-037
+  "gym equipment removal dubai" (Cluster 03, #17, Priority 2). Both flipped to `Published`. Also published ART-038
+  targeting "junk recycling dubai" (untracked at write time — closest existing rows are Cluster 07 #21 "how junk
+  removal companies recycle" and #39 "what happens to recycled items in dubai," both still `Not Published`), added
+  as a new supplementary row near Cluster 07 in the Published Keywords section below. **Process note:** all three
+  topics were selected before this file was read, not from it — two turned out to genuinely match untouched roadmap
+  keywords by coincidence, confirmed only during a retroactive sync. Going forward, read this file for topic
+  selection *before* drafting, per the Instructions at the top. Updated Summary: Total 525→526, Published 35→38,
+  Remaining 490→488, Completion 6.7%→7.2%.
+- **2026-07-16** — Published ART-039 "home junk removal dubai", ART-040 "villa junk removal dubai", and ART-041
+  "apartment junk removal dubai" (Cluster 01, #4/#5/#6, all Priority 1) — exactly the three keywords this file's
+  previous sync log entry flagged as next in line. All three flipped `Not Published` → `Published` in the Cluster 01
+  table. Differentiated from the already-live ART-035 "residential junk removal dubai" (scope/inclusion overview) by
+  angle: ART-039 is a process/booking guide, ART-040 and ART-041 are property-type logistics deep dives (villa
+  garage/garden/gate-access vs. apartment service-lift/building-access). See `ARTICLE_REGISTRY.md` ART-039/040/041
+  notes for the full differentiation rationale. Full `ARTICLE_STANDARDS.md` §42 QA gate run and passed (build green,
+  0 em dashes, 0 banned words, 0 banned CTA phrases, all links/images verified) — see registry for details. Next
+  session should pick up Cluster 01 Priority 1 with "bulky waste collection dubai" (#7), the last Priority-1 keyword
+  remaining in Cluster 01, before moving to Priority 2. Updated Summary: Published 38→41, Remaining 488→485,
+  Completion 7.2%→7.8%.
+- **2026-07-16 (later same day)** — Published ART-042 "bulky waste collection dubai" (Cluster 01, #7, Priority 1),
+  ART-043 "furniture removal cost dubai" (Cluster 02, #1, Priority 1) and ART-044 "air conditioner removal dubai"
+  (Cluster 03, #2, Priority 1). All three flipped `Not Published` → `Published`. Topics were selected from this file
+  first, per the Instructions at the top, using the documented order: Priority 1 → Transactional/Commercial over
+  Informational → cluster order C01→C10. ART-042 clears the last Priority-1 keyword in Cluster 01, exactly as the
+  previous sync log entry flagged; **Cluster 01 Priority 1 is now complete** and the cluster moves to Priority 2.
+  ART-043 is the last Priority-1 keyword in Cluster 02. Differentiation notes: ART-043 vs the live ART-002 "junk
+  removal cost dubai" — ART-002 prices a whole load by truck fraction, ART-043 prices a single piece by its own
+  labour (dismantling, route out, disposal route), and links up to ART-002 rather than restating it. ART-042 is the
+  canonical page for the whole "bulky" concept, since `bulky item pickup dubai` and `bulky waste disposal dubai` are
+  both in the Suppressed list as collisions with it; it deliberately does **not** consume Cluster 06 #38 "what is
+  bulky waste" or Cluster 10 #1/#3 (municipality booking process), which stay open. ART-044 keeps to transactional
+  service intent and leaves Cluster 03 #12 "split ac unit disposal dubai", #14/#15 (tv), #18 "how to dispose of an old
+  ac unit in dubai" and #22 "window ac removal dubai" open; it also explicitly scopes **out** ducted/central systems as
+  building fabric, per the `CLAUDE.md` construction/renovation boundary. Full `ARTICLE_STANDARDS.md` §42 QA gate run
+  and passed (build green, 0 em dashes, 0 banned words, 0 banned CTA phrases, all links/images/metadata verified
+  unique) — see `ARTICLE_REGISTRY.md` ART-042/043/044 notes. Next session should pick up Cluster 03 Priority 1 with
+  "e waste pickup dubai" (#3), then #4 "electronics recycling dubai", #5 "appliance removal cost dubai" and #6 "how to
+  dispose of a fridge in dubai" — the remaining Priority-1 keywords in cluster order. Updated Summary: Published
+  41→44, Remaining 485→482, Completion 7.8%→8.4%.
+- **2026-07-19 (retroactive — covers the 2026-07-18 batch)** — Three articles published on 2026-07-18 were found live
+  in `src/lib/blogContent.ts` with **no registry entry and no roadmap flip**: ART-045 `carpet-removal-dubai`
+  (C02 #20 "rug and carpet disposal dubai"), ART-046 `garden-waste-removal-dubai` (C06 #3 "garden waste disposal
+  dubai") and ART-047 `restaurant-equipment-removal-dubai` (C05 #15, exact match). All three flipped `Not Published`
+  → `Published` and registered today. **This is the third recurrence of the same drift** (see the 2026-07-14 and
+  2026-07-15 entries): articles ship without these two files being updated in the same session. The instructions at
+  the top of both files already mandate same-session updates; the failure is compliance, not documentation.
+- **2026-07-19** — Published ART-048 `scrap-metal-removal-dubai`, ART-049 `retail-shop-clearance-dubai` and ART-050
+  `outdoor-furniture-removal-dubai`. Roadmap effects: C02 #8 "outdoor furniture removal dubai" and C05 #14 "retail
+  store clearance dubai" flipped `Not Published` → `Published`; "scrap metal removal dubai" added as supplementary
+  Published row #27 (untracked at write time). Updated Summary: Total 526→527, Published 44→50, Remaining 482→477,
+  Completion 8.4%→9.5%.
+  - **Process failure, recorded honestly:** all three topics were again selected *before* this file was read —
+    identical to the 2026-07-15 entry's process note, which explicitly warned against exactly this. Two of the three
+    happened to land on genuine unpublished roadmap keywords; the third (scrap metal) was untracked. Selection was
+    made by eyeballing gaps in `blogContent.ts` rather than by the documented order (Priority 1 → Transactional over
+    Informational → cluster order). The articles are sound and non-cannibalizing, but the selection was luck, not
+    process. **`ARTICLE_STANDARDS.md` was likewise not read before drafting**, which is why all three initially
+    failed the §42 gate on §17 em dashes (19/13/13 against a limit of one) and §29 metadata length; all remediated
+    before registration — see the QA Gate Result blocks on ART-048/049/050.
+  - **Cannibalization note for the next session:** ART-050 now makes C02 #21 "garden furniture disposal dubai" and
+    C02 #22 "patio furniture removal dubai" close synonyms of a Published keyword. Per the guardrails below they
+    should be moved to the Suppressed list pointing at `/blog/outdoor-furniture-removal-dubai`, not written as
+    separate articles. Left in place rather than suppressed unilaterally — flagging for a decision.
+  - **Next up** (unchanged from the previous entry, still the documented order): Cluster 03 Priority 1 —
+    #3 "e waste pickup dubai", #4 "electronics recycling dubai", #5 "appliance removal cost dubai", #6 "how to
+    dispose of a fridge in dubai". Read this file and `ARTICLE_STANDARDS.md` **before** drafting.
+- **2026-07-20** — Published ART-051 "appliance removal cost dubai" (C03 #5, Commercial), ART-052 "house clearance
+  for expats leaving uae" (C04 #6, Transactional) and ART-053 "how to dispose of a fridge in dubai" (C03 #6,
+  Informational). All three flipped `Not Published` → `Published`. Updated Summary: Published 50→53, Remaining
+  477→474, Completion 9.5%→10.1%. **Process followed correctly this session:** this file and `ARTICLE_STANDARDS.md`
+  were both read in full *before* topic selection and drafting, closing the recurring drift recorded in the
+  2026-07-15 and 2026-07-19 entries.
+  - **C03 #3 and #4 were deliberately skipped, not missed.** The previous entry flagged #3 "e waste pickup dubai"
+    and #4 "electronics recycling dubai" as next in line. Both were checked against the live site and found to be
+    **already targeted by ART-027 `electronics-disposal-dubai`**, whose `seoTitle` is literally "Electronics
+    Disposal Dubai | E-Waste Removal & Recycling", whose tags include both "e-waste disposal Dubai" and "electronics
+    recycling Dubai", and which already carries an H2 "Where Your Old Electronics Go: Recycling and Recovery" plus
+    FAQs on booking and same-day electronics pickup. Publishing either as a new article would have created a second
+    and third URL for one intent, which the [Cannibalization guardrails](#cannibalization-guardrails) forbid
+    ("expand that page — never publish a competing second page"). The Published Keywords note on row #24 predicted
+    exactly this overlap. **Decision taken with the site owner: skip, do not suppress.** Both rows stay
+    `Not Published` and remain open as *expansion* candidates for ART-027 rather than as new articles. Do not write
+    either as a standalone article without an explicit decision to re-scope ART-027 first.
+  - Selection then followed the documented order (Priority 1 → Transactional/Commercial over Informational →
+    cluster order C01→C10), giving C03 #5, then C04 #6, then C03 #6. C04 #1/#2/#3 were passed over because the
+    Cluster 04 pillar `/services/house-clearance-dubai` is a **live service page** titled "House & Villa Clearance
+    Dubai" that already owns "house clearance dubai", "house clearance services dubai" and "villa clearance dubai";
+    the roadmap's own cluster header says "expand, don't rebuild".
+  - **Cannibalization note for the next session:** ART-052 now makes C09 #6 "leaving uae clearance service dubai" a
+    close synonym of a Published keyword. Per the guardrails it should be treated as a suppression candidate
+    pointing at `/blog/house-clearance-expats-leaving-uae`. Left in place rather than suppressed unilaterally, and
+    flagged here for a decision — same handling as the ART-050 note above.
+  - ART-051 deliberately does **not** consume C03 #37 "appliance disposal fees explained" (Informational,
+    Priority 3), which stays open with a different angle. ART-053 deliberately does **not** consume C03 #31
+    "refrigerant removal rules before fridge disposal", #32 "how to prepare an appliance for pickup" or #50 "how to
+    move a fridge safely", all of which stay open.
+  - **Next up** (documented order): Cluster 03 Priority 1 is now exhausted apart from the two skipped rows above, so
+    the cluster moves to Priority 2 — #7 "freezer removal dubai", #8 "washing machine disposal dubai" (check
+    carefully against the Published "washing machine removal dubai"), #10 "dishwasher removal dubai", #11 "oven
+    removal dubai", #12 "split ac unit disposal dubai". Cluster 04 Priority 1 also has #5 "full house clearance
+    dubai", #7 "house clearance cost dubai" and #8 "house clearance quote dubai" open, all of which need
+    differentiating from the live `/services/house-clearance-dubai` page before drafting.
+- **2026-07-21** — Published ART-054 "full house clearance dubai" (C04 #5, Transactional), ART-055 "house clearance
+  cost dubai" (C04 #7, Commercial) and ART-056 "commercial junk removal dubai" (C05 #1, Transactional). All three
+  flipped `Not Published` → `Published`. Updated Summary: Published 53→56, Remaining 474→471, Completion
+  10.1%→10.6%. **Process followed correctly:** this file, `ARTICLE_REGISTRY.md` and `ARTICLE_STANDARDS.md` were all
+  read before topic selection and drafting, and selection followed the documented order (Priority 1 →
+  Transactional/Commercial over Informational → cluster order C01→C10).
+  - **C04 #4 "apartment clearance dubai" was deliberately skipped, not missed.** It is the only remaining C04
+    Priority-1 row above #5 that is not already owned by the live `/services/house-clearance-dubai` page (#1/#2/#3,
+    passed over in the 2026-07-20 entry for that reason). It was skipped because its two natural angles are both
+    already occupied: the apartment **property-type logistics** angle (service-lift booking, building-management
+    approval, loading-bay access) is the entire subject of the Published ART-041 `apartment-junk-removal-dubai`, and
+    the whole-flat **handover** angle is covered by ART-036 `end-of-tenancy-junk-removal-dubai` and ART-052
+    `house-clearance-expats-leaving-uae`. Writing it would have made a fourth URL for ground those three already
+    hold. **Left `Not Published` and open as an expansion candidate for ART-041**, not suppressed unilaterally.
+    Flagged here for a decision, same handling as the ART-050 and ART-052 notes above.
+  - **C04 #8 "house clearance quote dubai" and #9 "how much does house clearance cost in dubai" were not taken in
+    the same batch as #7 on purpose.** All three resolve to one commercial pricing intent, and publishing two of
+    them together would have self-cannibalized inside a single session. ART-055 is now the canonical clearance
+    pricing page; #8 and #9 should be treated as suppression candidates pointing at
+    `/blog/house-clearance-cost-dubai` rather than as future articles.
+  - **C05 #1 was taken despite ART-005 `office-junk-removal-dubai` carrying "commercial junk removal Dubai" as a
+    tag.** Judged different from the C03 #3/#4 skip decision (2026-07-20), where ART-027's *`seoTitle` itself*
+    contained the competing keyword. Here ART-005's title, slug and `seoTitle` are all office-specific, and C05's
+    pillar `/services/commercial-junk-removal-dubai` does not exist. ART-056 is written as the sector-spanning
+    umbrella (retail, food and beverage, clinics, salons, schools, hotels, offices) and hands each vertical off by
+    in-body link to ART-005, ART-047 and ART-049 rather than restating them.
+  - ART-056 deliberately does **not** consume C05 #33 "commercial vs residential junk removal" (Comparison,
+    Priority 3), which stays open; the residential contrast in ART-056 is one framing paragraph, not a comparison
+    section. ART-055 deliberately does **not** consume C05 #5 "office clearance cost dubai" or #18 "how much does
+    office clearance cost in dubai", both of which stay open. ART-054 deliberately does **not** consume C04 #11
+    "partial house clearance dubai", #24 "house clearance checklist dubai", #33 "what happens during a house
+    clearance" or #34 "how long does a house clearance take" — it defines "full" against "partial" in one paragraph
+    and gives timing as a table, leaving all four angles open.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed for all three (build green with all three routes in SSG
+    output, 0 em dashes, 0 banned filler words, 0 banned CTA phrases, all links/images/metadata verified unique) —
+    see `ARTICLE_REGISTRY.md` ART-054/055/056.
+  - **Next up** (documented order): Cluster 04 Priority 1 is now exhausted apart from the rows noted above, so the
+    cluster moves to Priority 2. Cluster 05 Priority 1 still has #2 "office clearance dubai" (check carefully
+    against ART-005 and the live service pages), #3 "office relocation junk removal dubai", #4 "commercial waste
+    collection dubai" (check against the live `/services/waste-removal-dubai` page) and #5 "office clearance cost
+    dubai" open.
+- **2026-07-22** — Published ART-057 "office clearance dubai" (C05 #2, Transactional), ART-058 "office relocation
+  junk removal dubai" (C05 #3, Transactional) and ART-059 "office clearance cost dubai" (C05 #5, Commercial). All
+  three flipped `Not Published` → `Published`. Updated Summary: Published 56→59, Remaining 471→468, Completion
+  10.6%→11.2%. **Process followed correctly:** this file, `ARTICLE_REGISTRY.md` and `ARTICLE_STANDARDS.md` were all
+  read in full before topic selection and drafting, and selection followed the documented order (Priority 1 →
+  Transactional/Commercial over Informational → cluster order C01→C10), taking the next three open Priority-1 rows
+  in Cluster 05.
+  - **C05 #4 "commercial waste collection dubai" was deliberately skipped, not missed**, even though it ranks above
+    #5 in the documented order. It is the clearest instance yet of the C03 #3/#4 skip criterion set on 2026-07-20
+    (a competing page whose *`seoTitle` itself* contains the keyword): the live service page
+    `/services/waste-removal-dubai` has the `seoTitle` "Waste Removal Dubai | General & Commercial Waste
+    Collection", and ART-012 `waste-collection-dubai` carries "commercial waste collection Dubai" as a tag **and** a
+    dedicated H2 of that exact name. ART-056 also holds it as a tag. Publishing it would have made a fourth URL for
+    one intent. **Left `Not Published` and open as an expansion candidate** for the waste-removal service page or
+    ART-012, not suppressed unilaterally. Flagged here for a decision, same handling as the ART-050/052/054 notes
+    above.
+  - **C05 #2 was taken despite ART-005 and ART-021 both carrying "office clearance Dubai" as a tag.** Judged with
+    the ART-056 precedent (2026-07-21): neither article's title, slug or `seoTitle` contains the keyword, and both
+    are scoped to a *working* office (ongoing junk removal; furniture-only collection). ART-057 is scoped tightly to
+    the **lease-end vacate and handback project** instead, which is the same relationship
+    `full-house-clearance-dubai` has to `residential-junk-removal-dubai` on the residential side. It hands the
+    non-vacate cases off by in-body link to ART-005 and ART-021 in its first section rather than restating them.
+  - **#2 and #5 were taken in the same batch on purpose**, following the 2026-07-21 precedent that paired ART-054
+    "full house clearance dubai" with ART-055 "house clearance cost dubai": an overview article and its pricing
+    child serve different intents and cross-link rather than compete. ART-059 is now the canonical office-clearance
+    pricing page.
+  - ART-059 deliberately does **not** consume C05 #18 "how much does office clearance cost in dubai"
+    (Informational, Priority 2), which stays open but should now be treated as a suppression candidate pointing at
+    `/blog/office-clearance-cost-dubai`. ART-057 deliberately does **not** consume C05 #19 "how to plan an office
+    clearance", #34 "office clearance checklist dubai" or #35 "office move out clearance requirements dubai", all of
+    which stay open. ART-058 deliberately does **not** consume C05 #46 "minimising downtime during office
+    clearance", which stays open.
+  - **Business-scope boundary enforced explicitly** in ART-057 and ART-058, per `CLAUDE.md`: both carry a section
+    stating that fit-out strip-out, ceilings, flooring, MEP works and making good are **not** handled and need a
+    licensed construction waste carrier.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed for all three (build green with all three routes in SSG
+    output, 0 em dashes, 0 banned filler words, 0 banned CTA phrases, all links/images/metadata verified unique) —
+    see `ARTICLE_REGISTRY.md` ART-057/058/059.
+  - **Next up** (documented order): Cluster 05 Priority 1 is now exhausted apart from #4 above, so the cluster moves
+    to Priority 2, where the open High-value rows are #7 "office chair disposal dubai", #10 "office equipment
+    disposal dubai" and #11 "office electronics disposal dubai" (the last two need checking against ART-027
+    `electronics-disposal-dubai` and ART-032 `computer-disposal-dubai` before drafting). Cluster 02 and Cluster 03
+    Priority 2 rows are also open if a break from the office cluster is wanted after three consecutive office
+    articles.
+- **2026-07-23** — Published ART-060 "decluttering services dubai" (C08 #1, Transactional), ART-061 "end of tenancy
+  clearance cost dubai" (C09 #7, Commercial) and ART-062 "how to get your security deposit back dubai" (C09 #9,
+  Informational). All three flipped `Not Published` → `Published`. Updated Summary: Published 59→62, Remaining
+  468→465, Completion 11.2%→11.8%. **Process followed correctly:** this file, `ARTICLE_REGISTRY.md` and
+  `ARTICLE_STANDARDS.md` were all read in full *before* topic selection and drafting, and selection followed the
+  documented order (Priority 1 → Transactional/Commercial over Informational → cluster order C01→C10).
+  - **Cluster 08 is now open**, and ART-060 is its first article. C08 #1 was the highest-priority genuinely
+    unclaimed Transactional row left anywhere in the file: C01–C05 Priority 1 are exhausted apart from previously
+    recorded skips, C06 #1 was skipped this session (below), and C07 has no Priority-1 rows at all.
+  - **C06 #1 "waste disposal dubai" was deliberately skipped, not missed**, even though it outranks C08 #1 in
+    cluster order. It is Cluster 06's own **pillar** keyword, and the [Future Service Pages](#future-service-pages)
+    section already establishes that pillar URLs are service pages rather than blog posts. The live
+    `/services/waste-removal-dubai` page (`seoTitle`: "Waste Removal Dubai | General & Commercial Waste Collection")
+    and ART-011 `waste-collection-dubai` hold the intent, and the guardrails table below lists "waste disposal dubai"
+    as the *commercial service page* half of its differentiated pair. Same handling as C05 #4: left `Not Published`
+    as an expansion candidate, not suppressed unilaterally.
+  - **C09 #1 "end of tenancy clearance dubai", #4 "move out clearance dubai" and #5 "move out junk removal dubai"
+    were all deliberately skipped**, which is why the batch reached #7 and #9. All three resolve to the same intent
+    as the Published #2, and ART-036 `end-of-tenancy-junk-removal-dubai` holds it in the strongest possible way: its
+    CTA heading is "Book Your End-of-Tenancy Clear-Out", its opening H2 is "Why End-of-Tenancy Clear-Outs Are
+    Different", and #5 appears verbatim in its tag list. #8 "end of tenancy checklist dubai" was skipped on the same
+    basis (ART-036's `seoTitle` ends "| Move-Out Checklist"). This is the C03 #3/#4 criterion applied consistently.
+    Rows marked in the table with the reason; #5 and #8 are now suppression candidates, #1 and #4 expansion
+    candidates for ART-036.
+  - **#7 and #9 were taken in the same batch on purpose**, following the ART-054/055 (2026-07-21) and ART-057/059
+    (2026-07-22) precedent. ART-061 is now the canonical **tenancy** clearance pricing page, differentiated from
+    ART-055 `house-clearance-cost-dubai` by the cost driver rather than the noun: notice against a handover date the
+    tenant does not control, plus furnished-vs-unfurnished scope, is presented as the factor with no equivalent in an
+    ordinary clear-out. ART-062 is a tenant condition-and-evidence guide that ends in the clearance timeline, and it
+    holds no pricing of its own. The two cross-link, and both link up to ART-036 rather than restating it.
+  - ART-060 is written as an **honest scope article**, per §37: it states plainly that Junk Services Dubai handles
+    the removal half and not the sorting/organising half, which keeps it from claiming a professional-organiser
+    service the business does not offer. That framing is also what differentiates it from every C01 residential
+    article. It deliberately does **not** consume C08 #4 "decluttering cost dubai", #6 "decluttering and junk removal
+    together", #8 "how to declutter your home" or #16 "what to do with items after decluttering", all of which stay
+    open. The guardrails table's `decluttering services dubai` / `how to declutter your home` pair is respected:
+    ART-060 is the done-for-you side, and the DIY guide remains unwritten.
+  - ART-062 was written under a strict §21 constraint: **no specific legal, municipal or regulatory detail is
+    asserted**. No refund deadlines, deposit percentages, fine amounts or procedural claims appear. Deductions are
+    described as what tenancy contracts commonly provide for and what agents commonly itemise, the reader is sent to
+    their own contract and check-in report, and the only named body is the Dubai Land Department's rental dispute
+    route, stated without procedural detail.
+  - ART-061 deliberately does **not** consume C09 #35 "who pays for end of tenancy clearance". ART-062 deliberately
+    does **not** consume C09 #20 "landlord deposit deductions for junk", #21 "property handover condition
+    requirements dubai", #24 "dewa clearance certificate explained", #39 "landlord inspection preparation guide" or
+    #44 "handing over keys checklist dubai", all of which stay open with distinct angles.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed for all three (build green with all three routes in SSG
+    output, 0 em dashes, 0 banned filler words, 0 banned CTA phrases, all links/images/metadata verified unique) —
+    see `ARTICLE_REGISTRY.md` ART-060/061/062.
+  - **Next up** (documented order): Priority-1 rows are now exhausted across every cluster except the recorded
+    skips, plus **C09 #3 "end of tenancy cleaning and clearance dubai"** (still genuinely open, though it needs an
+    angle that does not just restate ART-036's cleaning FAQ) and **C10 #1/#2/#3** (all Informational, all High
+    value, the municipality/regulation layer that the roadmap designates as the internal-link equity donor). After
+    those, the file moves to Priority 2: Cluster 02 (#3 "bed frame removal dubai", #5, #7, #9), Cluster 03 (#7, #8,
+    #10, #11, #12) and Cluster 05 (#7, #10, #11) are the open High-value transactional rows.
+- **2026-07-24** — Published ART-063 "end of tenancy cleaning and clearance dubai" (C09 #3, Transactional),
+  ART-064 "dubai waste disposal rules" (C10 #2, Informational) and ART-065 "dubai can i leave furniture by the
+  bin" (C10 #10, Informational). All three flipped to `Published`. Updated Summary: Published 62→65, Remaining
+  465→462, Completion 11.8%→12.3%. **Process followed correctly:** this file, `ARTICLE_REGISTRY.md` and
+  `ARTICLE_STANDARDS.md` were all read in full *before* topic selection and drafting.
+  - **Owner instruction this session: the word "municipality" must not appear in new content.** Given mid-session,
+    after the initial three keywords had been selected. Its effects run through everything below, and it is now a
+    standing convention for new Cluster 10 work (recorded as `ARTICLE_REGISTRY.md` Notable Finding #8). ART-064
+    ships as **"dubai waste disposal rules"** rather than the tracked C10 #2 string; the intent, cluster and
+    search target are identical and only the authority name is gone. The QA gate greps for `municipal*` as a hard
+    check. **Older articles were not retrofitted** and still name the authority (ART-011's compliance FAQ,
+    ART-018's intro); that inconsistency is known, was left alone deliberately, and is worth raising with the
+    owner if a cleanup pass is wanted.
+  - **C10 #1 "dubai municipality bulky waste collection" was dropped from the batch and flagged for the owner,
+    not written.** With the authority name removed the keyword becomes "dubai bulky waste collection", which is
+    the Published C01 #7 with the city word moved. ART-042 `bulky-waste-collection-dubai` holds it in the
+    strongest form the guardrails recognise: the head term is in its slug, its `title` and its `seoTitle`
+    ("Bulky Waste Collection Dubai | What Counts & How to Book"). This is the C03 #3/#4 criterion set on
+    2026-07-20, applied consistently. The collision was surfaced to the site owner mid-session and **the owner
+    chose the replacement**, C10 #10. #1 stays `Not Published` as an expansion candidate for ART-042; #3 "how to
+    book dubai municipality bulk waste pickup" is now a suppression candidate for the same reason.
+  - **Cluster 10 is now open**, with ART-064 and ART-065 as its first two articles. Both behave the way the source
+    roadmap intends for this cluster: they link *down* into service pages and into ART-042 rather than competing
+    with them. ART-065 is scoped to one resident question and hands the service intent straight back to ART-042,
+    which carries a two-sentence FAQ on the same question; neither of ART-042's FAQs is reused.
+  - **ART-064 was written under a strict §21 constraint**, tighter than ART-062's. No fee, fine, permit, bylaw,
+    app procedure or authority contact detail is asserted anywhere, and no government body is named at all. Where
+    specifics would be needed, the reader is sent to their tenancy contract, community handbook and building
+    management office as the only sources current for their address. The `CLAUDE.md` construction/renovation
+    boundary is restated explicitly as an out-of-scope waste stream.
+  - ART-063 took the angle the 2026-07-23 entry asked for: not cleaning, but **the two-trade coordination
+    problem** (separate vendors, non-overlapping scopes, clearance necessarily first, and the task set that falls
+    between the two bookings). Written as an honest scope article on the ART-060 precedent, stating plainly that
+    the business does the clearance half and not the cleaning half. It deliberately does **not** consume C09 #31
+    "move out cleaning vs clearance difference", which should now be treated as a suppression candidate pointing
+    at `/blog/end-of-tenancy-cleaning-and-clearance-dubai`. ART-065 leaves C10 #25 and #26 open, though #25 is now
+    a suppression candidate too.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed for all three (build green with all three routes in SSG
+    output, 0 em dashes, 0 banned filler words, 0 banned CTA phrases, all links/images/metadata verified unique,
+    schema confirmed in the built HTML). The gate found and fixed real defects: five instances of "actually"
+    across the three articles, a 162-char `seoDescription` on ART-064, two ART-065 FAQs duplicating ART-042, a
+    missing `table` in ART-065, and one image candidate (Pexels `7464662`) already in use as ART-043's and
+    ART-054's featured image. See `ARTICLE_REGISTRY.md` ART-063/064/065.
+  - **Next up** (documented order): Cluster 10 Priority 1 is exhausted apart from #1/#3 above, so the open
+    High-value informational rows are C10 #6 "illegal dumping fines dubai" (**needs care — §21 forbids asserting
+    fine amounts; write it as a consequences-and-responsibility guide or skip it**), #9 "how to dispose of
+    electronics legally in dubai" (the guardrails table explicitly keeps this separate from the service intent,
+    but check against ART-027 first) and #11 "dubai disposal guide for new residents". After that the file moves
+    to Priority 2 proper: Cluster 02 (#3 "bed frame removal dubai", #5, #7, #9), Cluster 03 (#7, #8, #10, #11,
+    #12) and Cluster 05 (#7, #10, #11) remain the open High-value transactional rows.
+- **2026-07-25** — Published ART-066 "weekend junk removal dubai" (C01 #8), ART-067 "junk removal truck dubai"
+  (C01 #10) and ART-068 "single item junk removal dubai" (C01 #11), all Transactional, all Priority 2. All three
+  flipped to `Published`. Updated Summary: Published 65→68, Remaining 462→459, Completion 12.3%→12.9%. **Process
+  followed correctly:** this file, `ARTICLE_REGISTRY.md` and `ARTICLE_STANDARDS.md` were all read in full *before*
+  topic selection and drafting.
+  - **Priority 1 is now genuinely exhausted everywhere.** Every remaining P1 row across all ten clusters is a
+    previously recorded skip or suppression candidate (C03 #3/#4, C04 #1/#2/#3/#4/#8/#9, C05 #4, C06 #1,
+    C09 #1/#4/#5/#6/#8, C10 #1/#3). Selection therefore moved to Priority 2 and followed the documented order
+    (Transactional/Commercial over Informational, then cluster order C01→C10), which lands in **Cluster 01**, whose
+    Priority 2 tier was untouched. The previous entry's "next up" pointed at C10 #6/#9/#11, but those are
+    Informational Priority-2 rows in the last cluster, and the documented order puts Cluster 01's Transactional
+    Priority-2 rows ahead of them. C10 #6/#9/#11 stay open.
+  - **Three rows were skipped inside the batch, not missed**, each annotated in the Cluster 01 table:
+    **#9 "emergency junk removal dubai"** (converges with the Published same-day intent, the same judgement the
+    Suppressed list already made for `24 hour junk removal dubai`); **#12 "full house junk removal dubai"** (High
+    value, but ART-054, ART-039 and ART-035 hold all three of its natural angles, and its slug would sit beside
+    `/blog/full-house-clearance-dubai`); and **#14 "junk removal price per truck load dubai"** (High value, but
+    truck-fraction pricing is ART-002's core mechanic and Cluster 01 already carries three pricing URLs). #12 and
+    #14 are **expansion candidates, left `Not Published` rather than suppressed unilaterally** — both are worth
+    raising with the site owner, since each is a High-value row being deliberately passed over.
+  - **The three published keywords are differentiated by axis, not by noun**, which is also what stops them
+    cannibalising each other inside one batch: ART-066 owns *when* (day-of-week scheduling), ART-067 owns *what
+    vehicle* (fleet and physical access), ART-068 owns *how little* (one piece). No existing article's `title`,
+    `slug` or `seoTitle` contained any of the three keywords.
+  - ART-067 deliberately **holds no pricing**, linking up to ART-002 rather than restating it, on the ART-043
+    precedent. ART-068 names the *pricing basis* (callout and labour rather than truck fraction) but sends per-piece
+    drivers to ART-043 and whole-load pricing to ART-002. ART-068 also had to reconcile two live pages in slight
+    tension: ART-004 states "there is no minimum" while ART-002 notes some companies apply one. ART-068 resolves it
+    as no minimum *load* with a callout-based *price*, contradicting neither.
+  - ART-067 consumes C01 #34 "how much junk fits in a removal truck" and part of #43 "junk removal access and
+    parking requirements"; both are now suppression candidates pointing at `/blog/junk-removal-truck-dubai`.
+    ART-066 leaves C10 #19 "how to book a service lift for removals" and #47 "dubai lift booking rules for movers"
+    open, though both are weaker now. ART-068 deliberately does **not** consume C01 #23 "minimum charge for junk
+    removal dubai", which stays open.
+  - **§21 discipline held**: no fee, fine, permit or authority detail is asserted anywhere, no government body is
+    named, and the standing "municipality" ban was enforced by a hard grep. The UAE Saturday–Sunday weekend and
+    Friday-as-a-working-day are stated as stable general knowledge without regulatory framing. Basement ramp
+    clearance is given as "commonly around two metres" and explicitly as a posted, check-it-yourself figure.
+  - **Image sourcing changed source this session, which is worth knowing next time.** Pexels search pages return
+    403 to `curl` (as `pexels-image-sourcing-workflow` records) and WebSearch mostly returns Pexels *category*
+    pages rather than individual photo IDs, so ID discovery was slow; probing neighbouring IDs proved unreliable
+    because IDs do not cluster by shoot. **Pixabay search pages are reachable with a browser user-agent**, so 8 of
+    the 9 images came from Pixabay (Pixabay Content License, free commercial use, no attribution) and 1 from
+    Pexels. Contact sheets built with `sharp` allowed 16 candidates to be reviewed per look instead of one.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed for all three (build green with all three routes in SSG
+    output, 0 em dashes, 0 banned filler words, 0 banned CTA phrases, 0 `municipal*` hits, all links/images/metadata
+    verified unique, schema confirmed in the built HTML). The gate caught and fixed two real defects: the filler
+    word "simply" in ART-067, and an ART-068 FAQ duplicating ART-042's "Do I need to move the item downstairs
+    before the crew arrives?". See `ARTICLE_REGISTRY.md` ART-066/067/068.
+  - **Next up** (documented order): Cluster 01 Priority 2 continues with **#13 "garage clean out dubai"**
+    (Transactional, genuinely unclaimed — zero "garage clean" matches in `blogContent.ts`), then #15 "junk removal
+    vs skip hire dubai" (Comparison, High, and explicitly protected as a differentiated pair in the guardrails
+    table), then #16/#17. After Cluster 01, Priority 2 continues into Cluster 02 (#3, #5, #7, #9), Cluster 03
+    (#7, #8, #10, #11, #12) and Cluster 05 (#7, #10, #11).
+- **2026-07-26** — Published ART-069 "garage clean out dubai" (C01 #13), ART-070 "broken furniture removal dubai"
+  (C02 #9) and ART-071 "freezer removal dubai" (C03 #7), all Transactional, all Priority 2. All three flipped to
+  `Published`. Updated Summary: Published 68→71, Remaining 459→456, Completion 12.9%→13.5%. **Process followed
+  correctly:** this file, `ARTICLE_REGISTRY.md` and `ARTICLE_STANDARDS.md` were all read in full *before* topic
+  selection and drafting.
+  - **Selection order applied literally, which is why the batch spans three clusters.** Priority 1 is exhausted
+    everywhere (see the 2026-07-25 entry), so selection is Priority 2, and within that tier the documented order puts
+    **Transactional/Commercial ahead of Informational** *before* cluster order. Cluster 01's two remaining P2 rows are
+    both Informational (#16/#17) and both turned out to be blocked anyway, so the batch took the next open
+    Transactional P2 row in each of C01, C02 and C03 in cluster order. Comparison intent (C01 #15) is treated as
+    ranking with Informational, matching how the Summary groups "Informational + Comparison".
+  - **Five rows were skipped inside the batch, not missed**, each annotated in its cluster table: **C01 #16** (ART-039's
+    `title` contains "Booking"), **C01 #17** (the pillar ART-001 carries the keyword *verbatim* as an H2, repeated
+    across nine articles), **C02 #3 "bed frame removal dubai"** (ART-025's `seoTitle` contains "Bed Frame"),
+    **C02 #5 "wardrobe disposal dubai"** (removal/disposal synonym of the Published #4) and **C02 #7 "desk removal
+    dubai"** (ART-031's title opens "Office Desk Removal Dubai" and its excerpt already covers home offices). C02 #3 is
+    the highest-value row passed over and **C01 #17 is worth an owner decision**, since the fix there is consolidating
+    nine duplicated H2 sections rather than adding a tenth URL.
+  - **The three published keywords are differentiated by axis, not by noun**, which is what stops them cannibalising
+    each other or their neighbours: ART-069 owns a *space* (the garage as a single project), ART-070 owns a *condition*
+    (past saving, as distinct from merely old), ART-071 owns an *appliance* (the standalone freezer, as distinct from a
+    fridge-freezer). No existing article's `title`, `slug` or `seoTitle` contained any of the three keywords.
+  - **ART-071 was the judgement call of the session and is cannibalization-sensitive.** ART-023
+    `refrigerator-removal-dubai` mentions freezers in its excerpt and `seoDescription`, and one of its FAQs
+    ("What kinds of fridges and freezers do you remove?") explicitly names "chest and upright garage freezers", while
+    another owns the fridge defrost instruction. Taken anyway because ART-023's `title`, `slug` and `seoTitle` are all
+    refrigerator-specific, which is the C05 #1/#2 precedent. ART-071 is scoped to the **standalone** freezer and states
+    that in its first section, hands the fridge-freezer case to ART-023 and ART-053 by in-body link, holds no refrigerant
+    mechanics of its own, and takes the **defrost-and-meltwater sequence plus the spoiled-contents problem** as its
+    differentiating spine rather than restating either FAQ.
+  - ART-069 is kept apart from ART-040 `villa-junk-removal-dubai`, whose FAQ already states that villa clearance
+    includes garage clutter: ART-069 links up to it and is scoped to the garage as a standalone project, with the
+    heat-degradation table as its teaching contribution. ART-070 is kept apart from ART-018 (old ≠ broken; old is often
+    donatable) and holds no pricing of its own, linking to ART-043 and ART-002 on the ART-043/ART-067 precedent.
+  - **Deliberately not consumed, all still open:** C01 #18 "storage unit clean out dubai", #19 "basement clearance
+    dubai", #21 "maid room clearance dubai"; C02 #28 "bed bug infested furniture disposal dubai" (ART-070 gives pests
+    one clause inside a list, no section), #31, #32, #42 "water damaged furniture disposal dubai" (ART-070 treats water
+    damage as a *cause*, not as its own removal job), #44 "how to disassemble furniture before disposal"; C03 #12, #20,
+    #31, #32, #37, #50.
+  - **§21 discipline held**: no fee, fine, permit, bylaw or authority detail is asserted anywhere, no government body is
+    named, and the standing "municipality" ban was enforced by a hard grep in the QA script. Household hazardous items
+    (paint, solvents, aerosols, car batteries) are described *operationally* as set aside rather than loaded, with the
+    reader told to flag them at booking, rather than by citing any rule.
+  - **Image sourcing: Pexels search pages now return 200 to `curl` with a browser user-agent.** This contradicts the
+    `pexels-image-sourcing-workflow` memory and the 2026-07-25 entry, both of which record 403. A `.pxlsearch.sh`
+    helper now scrapes Pexels the same way `.pxsearch.sh` scrapes Pixabay, which is why 6 of 9 images came from Pexels
+    this session. Pixabay's freezer inventory is almost entirely clipart, so Pexels was necessary rather than merely
+    convenient.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed (build green with all three routes in the SSG output, 130 static
+    pages, 71 blog paths; 0 em dashes, 0 banned filler words, 0 banned CTA phrases, 0 `municipal*` hits, all
+    links/images/metadata verified unique, schema confirmed in the built HTML). **The gate caught and fixed seven real
+    defects** — see `ARTICLE_REGISTRY.md` ART-069/070/071.
+  - **Next up** (documented order): Cluster 02's Priority-2 Transactional rows are now exhausted apart from the three
+    skips above, so the open P2 Transactional rows run through Cluster 03: **#8 "washing machine disposal dubai"** (check carefully
+    against the Published ART-024 `washing-machine-removal-dubai` — this is very likely another removal/disposal
+    synonym skip), **#10 "dishwasher removal dubai"**, **#11 "oven removal dubai"**, **#12 "split ac unit disposal
+    dubai"** (explicitly left open by ART-044 on 2026-07-16), **#13 "water heater removal dubai"**, **#14 "tv removal
+    dubai"** and **#15 "old television disposal dubai"** (both need checking against ART-028 `tv-disposal-dubai`), then
+    Cluster 05 (#7 "office chair disposal dubai", #10, #11). After the Transactional tier, C01 #15 "junk removal vs skip
+    hire dubai" (Comparison, High, protected as a differentiated pair in the guardrails table) is the strongest
+    remaining P2 row.
+- **2026-07-27** — Published ART-072 "dishwasher removal dubai" (C03 #10), ART-073 "oven removal dubai" (C03 #11)
+  and ART-074 "water heater removal dubai" (C03 #13), all Transactional, all Priority 2. All three flipped to
+  `Published`. Updated Summary: Published 71→74, Remaining 456→453, Completion 13.5%→14.0%. **Process followed
+  correctly:** this file, `ARTICLE_REGISTRY.md` and `ARTICLE_STANDARDS.md` were all read in full *before* topic
+  selection and drafting, continuing directly from the previous entry's "Next up" list in table order.
+  - **C03 #8 "washing machine disposal dubai" was checked and skipped, exactly as the previous entry flagged it
+    might be.** ART-024 `washing-machine-removal-dubai` carries "old washing machine disposal Dubai" verbatim as a
+    tag, the same removal/disposal-synonym pattern already suppressed for `wardrobe disposal dubai` and
+    `sofa disposal dubai`. Left `Not Published` as a suppression candidate pointing at
+    `/blog/washing-machine-removal-dubai`.
+  - **C03 #12 "split ac unit disposal dubai" was skipped again, on a stricter reading than the 2026-07-16 session
+    used.** That session left it open after checking only that ART-044 `air-conditioner-removal-dubai` carried
+    "split AC removal Dubai" as a tag. Reading ART-044's actual body this session found a dedicated H2
+    ("Disconnection Comes First"), a full disconnect-then-collect `ol`, a villa/apartment access table and two FAQs
+    specifically about split-system disconnection and villa-roof condensers — materially deeper coverage of the
+    same disposal-adjacent intent than a tag-level overlap. Left `Not Published` as an expansion candidate for
+    ART-044 rather than a new URL. Selection moved to #13 instead, in table order.
+  - **C03 #14 "tv removal dubai" and #15 "old television disposal dubai" were checked and skipped**, since ART-028
+    `tv-disposal-dubai`'s `seoTitle` is "TV Disposal Dubai \| **Old Television** Removal & Recycling" — both
+    keywords appear verbatim in one existing title. Both left `Not Published` as suppression candidates for the
+    same article.
+  - **The three published keywords are differentiated by axis**, matching the pattern set for ART-069/070/071:
+    ART-072 owns the *plumbing-disconnect* mechanic (water inlet, drain hose, built-in cabinetry extraction),
+    ART-073 owns the *fuel-type* distinction (electric unplug vs gas technician-isolation, built on the ART-044
+    precedent so the two articles state the same technician rule consistently rather than contradicting each
+    other), and ART-074 owns the *full-tank-weight* mechanic (drain before lift, on the ART-071 freezer
+    preparation-first precedent). None of the three restates another's mechanic.
+  - ART-073 carries an explicit business-scope boundary (its own H2) stating that cabinetry, worktop and
+    gas-pipework changes from a kitchen renovation are construction work for a licensed contractor, not a removal
+    crew, per `CLAUDE.md`. ART-074 carries the equivalent central/building-system exclusion AC already uses,
+    stating a building's central hot water system is the property's own infrastructure, not a household appliance.
+  - **§21 discipline held**: no fee, fine, permit or authority detail is asserted anywhere, no government body is
+    named, and the standing "municipality" ban was enforced by a hard grep in the QA script.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed for all three after two fix passes (build green with all
+    three routes in the SSG output, 133 static pages, 74 blog paths; 0 em dashes, 0 banned filler words, 0 banned
+    CTA phrases, 0 `municipal*` hits, all links/images/metadata verified unique, schema confirmed in the built
+    HTML). The gate caught and fixed 11 real defects across two runs — see `ARTICLE_REGISTRY.md` ART-072/073/074.
+  - **Next up** (documented order): Cluster 03 Priority 2 is now exhausted apart from the #8/#12/#14/#15 skips
+    above, so the remaining open Transactional P2 rows are in Cluster 05: **#7 "office chair disposal dubai"**,
+    **#10 "office equipment disposal dubai"** and **#11 "office electronics disposal dubai"** (the last two need
+    checking against ART-027 `electronics-disposal-dubai` and ART-032 `computer-disposal-dubai` before drafting).
+    After the Transactional tier, C01 #15 "junk removal vs skip hire dubai" (Comparison, High, protected as a
+    differentiated pair in the guardrails table) is the strongest remaining P2 row.
+- **2026-07-28** — Published ART-075 "relocation clearance dubai" (C04 #18, Transactional, High), ART-076
+  "deceased estate clearance dubai" (C04 #15, Transactional, Medium) and ART-077 "hoarder house clearance dubai"
+  (C04 #16, Transactional, Medium). All three flipped to `Published`. Updated Summary: Published 74→77, Remaining
+  453→450, Completion 14.0%→14.6%. **Process followed correctly:** this file, `ARTICLE_REGISTRY.md` and
+  `ARTICLE_STANDARDS.md` were all read in full before topic selection and drafting.
+  - **A genuine process gap was found and closed this session, not a fresh skip.** The previous entry's "Next up"
+    pointed at Cluster 05 Priority 2, continuing a pattern that ran unbroken from 2026-07-25 through 2026-07-27:
+    every session jumped from Cluster 03 Priority 2 straight to Cluster 05 Priority 2, skipping **Cluster 04
+    Priority 2** entirely, even though C04 precedes C05 in the documented cluster order and its own Priority 1 tier
+    had already been fully resolved (skips/suppressions recorded) back on 2026-07-21. Before drafting anything,
+    this session re-scanned every cluster's Priority-2 tier in cluster order from C01 rather than continuing from
+    the previous entry's pointer, which is what surfaced the gap. See `ARTICLE_REGISTRY.md` Notable Finding #14 for
+    the full account and a standing check to prevent recurrence.
+  - **C05 #7/#10/#11 were re-confirmed blocked before this session moved on, not just carried forward as an
+    assumption.** ART-021 `office-furniture-removal-dubai` has a dedicated H3 "Office Chairs and Seating" plus
+    "office chair removal Dubai" as a verbatim tag (blocks #7); ART-027 `electronics-disposal-dubai` has a
+    dedicated H2 "Office and Business Electronics We Remove" with H3s "IT Equipment and Workstations" and
+    "Printers, Copiers and Office Machines" (blocks #10 and #11 on the same materially-deeper-coverage standard
+    applied to C03 #12 on 2026-07-27). All three remain `Not Published` as expansion candidates for ART-021/ART-027
+    respectively, unchanged from before this session, and C05 #8 "cubicle removal dubai" and #9 "workstation
+    removal dubai" were checked for the first time and found similarly blocked: ART-005 `office-junk-removal-dubai`
+    carries a dedicated H3 "Cubicles, Partitions and Workstations", and ART-021 itself covers workstations under its
+    own "Desks and Workstations" H3. None of C05's Priority-2 tier was taken this session as a result.
+  - **Two near-duplicate pairs were found inside Cluster 04's own table and resolved by publishing one side of
+    each**, the same pattern already applied to `wardrobe removal`/`wardrobe disposal` and the C09 tenancy cluster:
+    C04 #14 "probate house clearance dubai" and #15 "deceased estate clearance dubai" target the same real-world
+    scenario (a family clearing a relative's home) under different nouns, and #16 "hoarder house clearance dubai"
+    and #17 "hoarding cleanup dubai" are the same pattern for a different scenario. #15 and #16 were published;
+    #14 and #17 are now suppression candidates pointing at ART-076 and ART-077 respectively. See
+    `ARTICLE_REGISTRY.md` Notable Finding #15.
+  - ART-075 is genuinely unclaimed at write time (no existing title/slug/seoTitle/tag contains "relocation
+    clearance") and is deliberately differentiated from the two nearest articles by scope rather than noun: ART-052
+    `house-clearance-expats-leaving-uae` is scoped exclusively to a permanent flight-date departure from the UAE,
+    while ART-075 covers the keep-and-ship-vs-clear split for any relocation, local or cross-border, and hands off
+    to ART-052 by in-body link for the permanent-departure case specifically.
+  - ART-076 was written under a stricter §21 reading than any prior article: no claim is made anywhere about UAE
+    probate process, inheritance entitlement, succession law or timing, because those depend on the deceased's
+    nationality, religion and the property's ownership structure in ways a general guide cannot responsibly state.
+    A dedicated closing section states this boundary directly and sends the reader to their own legal advisor
+    rather than naming any court, authority or process.
+  - ART-077 was written with a deliberate person-first framing: "hoarder" appears only where the keyword itself
+    requires it (title, seoTitle, one tag) and never as a label for a person in the body, intro, FAQs or CTA, which
+    refer to "the property" or "the volume" instead. No medical or diagnostic claim about hoarding disorder is made
+    anywhere. Image sourcing for this article rejected several candidates showing genuine squalor or derelict,
+    non-UAE settings in favour of relatable accumulated-clutter imagery — see the Image Sourcing Report in
+    `ARTICLE_REGISTRY.md` ART-077.
+  - **§21 discipline held across all three**: no fee, fine, permit or authority detail is asserted anywhere, no
+    government body is named, and the standing "municipality" ban was enforced by a hard grep in the QA script.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed for all three after two fix passes (build green with all
+    three routes in the SSG output, 136 static pages, 77 blog paths; 0 em dashes, 0 banned filler words, 0 banned
+    CTA phrases, 0 `municipal*` hits, all links/images/metadata verified unique, schema confirmed in the built
+    HTML). The gate caught and fixed 14 real defects across two runs — see `ARTICLE_REGISTRY.md` ART-075/076/077.
+  - **Next up** (documented order): Cluster 04 Priority 2 has several genuinely open Transactional rows remaining
+    beyond today's three and the #14/#17 suppressions: **#10 "flat clearance dubai"**, **#12 "house clearance and
+    cleaning dubai"** (High value, but check carefully against ART-054's one-line cleaning mention and ART-063's
+    tenancy-specific framing before drafting, since the coordination mechanic risks reading as a restatement),
+    **#13 "same day house clearance dubai"**, **#19 "downsizing house clearance dubai"** and **#20 "landlord house
+    clearance dubai"**. After Cluster 04, Cluster 05 Priority 2's open rows are #8 "cubicle removal dubai" and #9
+    "workstation removal dubai" (both re-confirmed blocked this session, see above) plus #12 "server and it
+    equipment disposal dubai" (needs checking against ART-032 before drafting) and #13 "office fit out clearance
+    dubai" (needs checking against the `CLAUDE.md` construction/fit-out boundary before drafting, since the angle is
+    ambiguous). C01 #15 "junk removal vs skip hire dubai" (Comparison, High, protected as a differentiated pair in
+    the guardrails table) remains the strongest non-Transactional P2 row across the whole file.
+- **2026-07-29** — Published ART-078 "partial house clearance dubai" (C04 #11, Priority 2, Transactional), ART-079
+  "same day house clearance dubai" (C04 #13, Priority 2, Transactional) and ART-080 "downsizing house clearance
+  dubai" (C04 #19, Priority 2, Transactional). All three flipped to `Published`. Updated Summary: Published 77→80,
+  Remaining 450→447, Completion 14.6%→15.2%. **Process followed correctly:** this file, `ARTICLE_REGISTRY.md` and
+  `ARTICLE_STANDARDS.md` were all read in full before topic selection and drafting, continuing directly from the
+  previous entry's "Next up" list.
+  - **#10 "flat clearance dubai" was checked and skipped, not carried forward from the previous entry unexamined.**
+    "Flat" is the British-English synonym for "apartment," which makes this row an unflagged internal near-duplicate
+    of C04 #4 "apartment clearance dubai" (itself left `Not Published` since 2026-07-20 as an expansion candidate for
+    ART-041 `apartment-junk-removal-dubai` and the ART-036/ART-052 handover angle). The previous entry's "Next up"
+    list carried #10 forward without noting this collision. It is now flagged explicitly: #10 should be treated as
+    the same suppression/expansion decision as #4, not as an independent row, and the
+    [Cannibalization guardrails](#cannibalization-guardrails) near-identical-pairs table should add this pair next
+    time it's edited. Left `Not Published`.
+  - **#12 "house clearance and cleaning dubai" was skipped, per the previous entry's own flagged caution.** A
+    general (non-tenancy) version of this angle is plausible, clearing before a sale or after a bereavement, since
+    ART-063 `end-of-tenancy-cleaning-and-clearance-dubai` is scoped strictly to a lease move-out. But the risk of
+    restating ART-063's clearance-then-cleaning sequencing mechanic under a different noun was judged too high to
+    take in the same batch as the tenancy article's own cluster. Left `Not Published` as a genuine open row, not a
+    suppression candidate, pending a clearly non-tenancy angle.
+  - **#20 "landlord house clearance dubai" was checked and skipped, not carried forward unexamined.** The live
+    `/services/house-clearance-dubai` page's own `seoDescription` contains "landlord clearouts" verbatim, and one of
+    its five FAQs is dedicated to landlords booking recurring turnaround clearances between tenants. This is real
+    ownership signal at the pillar level, short of a title/seoTitle match but more than a passing mention. A
+    single-scenario blog angle (a landlord dealing with belongings a departed tenant left behind) might still be
+    defensible, but it was not judged clean enough to take today alongside the other three. Left `Not Published`,
+    flagged for a decision rather than suppressed unilaterally.
+  - **The three published keywords are differentiated by axis, not by noun**, consistent with the pattern set for
+    every C04 Priority-2 batch so far: ART-078 owns *scope* (a defined room, zone or item list short of the whole
+    property), ART-079 owns *speed* (booking-to-completion compressed into hours), and ART-080 owns *life transition*
+    (moving to a smaller home, keep-versus-clear decisions). No existing article's `title`, `slug` or `seoTitle`
+    contained any of the three keywords at write time.
+  - **ART-078 was checked against ART-054's existing partial/full FAQ before drafting, not just assumed open.**
+    ART-054 `full-house-clearance-dubai` carries one body paragraph and one FAQ ("What is the difference between a
+    full house clearance and a partial clearance?") touching the same distinction, but neither is a dedicated
+    section, table or multi-FAQ treatment, well short of the "materially deeper coverage" bar the 2026-07-27 session
+    set for skipping C03 #12. ART-078 goes deep with a three-way scope taxonomy (room/zone/list), a pricing-comparison
+    table and a dedicated booking flow that ART-054 does not attempt, and hands off to ART-054 by in-body link rather
+    than restating its FAQ. This confirms the 2026-07-21 ART-054 note that explicitly left C04 #11 open.
+  - **ART-079 holds no pricing of its own for the same-day premium** (there isn't one; the site's convention is flat
+    pricing by volume and access regardless of urgency), and instead differentiates purely on timing mechanics: a
+    call-time-to-outcome table, the factors that push a job to a second visit, and the apartment-versus-villa access
+    difference on a compressed timeline. It links out to `same-day-junk-removal-dubai` (the single-item version) and
+    `partial-house-clearance-dubai` (the one-room version) rather than restating either.
+  - **ART-080 was written as a decision framework first and a service description second**, on the ART-060
+    decluttering precedent: the keep/clear test, the measuring-before-movers-quote sequencing, and the common-scenario
+    groups (empty-nesters, relocation right-sizing, an elderly relative moving in) are the article's spine, with the
+    removal mechanics handled in one closing section. It explicitly hands the sorting-versus-removal distinction to
+    `decluttering-services-dubai` rather than restating ART-060's own scope boundary.
+  - **§21 discipline held across all three**: no fee, fine, permit or authority detail is asserted anywhere, no
+    government body is named, and the standing "municipality" ban was enforced by a hard grep in the QA gate script.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed for all three after one fix pass (build green with all three
+    routes in the SSG output, 139 static pages, 80 blog paths; 0 em dashes, 0 banned filler words, 0 banned CTA
+    phrases, 0 `municipal*` hits, 0 `AED` figures, all links/images/metadata verified unique, schema confirmed in the
+    built HTML). The gate's first pass caught three `seoDescription` values over the 160-character ceiling and 11
+    instances of the filler word "actually" across the three articles (including two in headings/titles); both fixed
+    in place, second run passed clean. See `ARTICLE_REGISTRY.md` ART-078/079/080.
+  - **Next up** (documented order): Cluster 04 Priority 2's remaining open rows are **#12 "house clearance and
+    cleaning dubai"** (still needs a clearly non-tenancy angle, per above), **#20 "landlord house clearance dubai"**
+    (still needs a decision, per above), **#21 "property clearance before sale dubai"** and **#22 "garden clearance
+    dubai"**, both genuinely unclaimed and unchecked this session. After those, Cluster 05 Priority 2's open rows are
+    #8 "cubicle removal dubai", #9 "workstation removal dubai" (both re-confirmed blocked 2026-07-28), #12 "server
+    and it equipment disposal dubai" and #13 "office fit out clearance dubai" (both still need the checks noted in
+    the previous entry). C01 #15 "junk removal vs skip hire dubai" remains the strongest non-Transactional P2 row
+    across the whole file.
+- **2026-07-30** — Published ART-081 "property clearance before sale dubai" (C04 #21, Priority 2, Transactional),
+  ART-082 "hotel furniture removal dubai" (C05 #16, Priority 2, Transactional) and ART-083 "office furniture
+  liquidation dubai" (C05 #17, Priority 2, Transactional). All three flipped to `Published`. Updated Summary:
+  Published 80→83, Remaining 447→444, Completion 15.2%→15.7%. **Process followed correctly:** this file,
+  `ARTICLE_REGISTRY.md` and `ARTICLE_STANDARDS.md` were all read in full before topic selection and drafting,
+  continuing directly from the previous entry's "Next up" list.
+  - **C04 #12 "house clearance and cleaning dubai" and #20 "landlord house clearance dubai" were left exactly as
+    flagged, not re-litigated.** Both still carry the same restatement/pillar-overlap risk the 2026-07-29 entry
+    recorded, and neither had new information this session that would change the call. Left `Not Published`.
+  - **C04 #22 "garden clearance dubai" was checked for the first time against `serviceContent.ts` and
+    `areaContent.ts`, not just against `blogContent.ts`, and found blocked, reversing the 2026-07-29 entry's
+    "genuinely unclaimed" note.** The live `/services/garden-waste-removal-dubai` page's own `seoTitle` is "Garden
+    Waste Removal Dubai | Green Waste & Garden Clearance", a verbatim match, and "Villa & Garden Clearance" appears
+    in the `seoTitle` of at least eight area pages (Arabian Ranches, Jumeirah, The Springs, Arabian Ranches 2, Al
+    Barari, Jumeirah Golf Estates, The Villa, Nad Al Sheba). This is real pillar-level ownership on the same
+    criterion applied since 2026-07-20 (C03 #3/#4), not a clean row. **This is a process gap worth noting going
+    forward: the 2026-07-29 "genuinely unclaimed" call was made from a `blogContent.ts`-only grep and missed the
+    service/area layer entirely.** See the updated Cluster 04 table row and `ARTICLE_REGISTRY.md` Notable Findings
+    for the full account. C04 #21 was selected instead, taking the batch to Cluster 05 for its second and third
+    picks rather than staying in Cluster 04.
+  - **C05 #7 through #13 were re-confirmed blocked before moving to #16, not assumed from the 2026-07-28 note.**
+    #7 "office chair disposal dubai", #8 "cubicle removal dubai" and #9 "workstation removal dubai" remain blocked
+    by ART-021/ART-005's dedicated sections (2026-07-28 finding, unchanged). #10 "office equipment disposal dubai"
+    and #11 "office electronics disposal dubai" remain blocked by ART-027's dedicated H2/H3s (unchanged). #12
+    "server and it equipment disposal dubai" was re-checked this session and found blocked by ART-032
+    `computer-disposal-dubai`, which carries a dedicated H3 "IT Equipment: Servers, Networking Gear and
+    Peripherals" plus a second H3 "Office and Bulk IT Equipment Disposal" naming server racks and server rooms
+    explicitly, well past the "materially deeper coverage" bar. #13 "office fit out clearance dubai" was skipped
+    again on the `CLAUDE.md` construction/fit-out boundary, per the guardrails table's own caution on this exact
+    keyword. Selection moved to #16 and #17, the next open Transactional P2 rows in table order.
+  - **The three published keywords are differentiated by axis, not by noun**: ART-081 owns the *real-estate
+    transaction* context (a sale's listing-to-handover timeline, not a fixed move-out date), ART-082 owns a
+    *vertical* (hospitality FF&E, the fourth of Cluster 05's named business-premises types to get its own guide,
+    after office, retail and restaurant), and ART-083 owns a *business-lifecycle trigger* (closure, relocation
+    without furniture, or downsizing, as distinct from a working office's partial refresh). No existing article's
+    `title`, `slug` or `seoTitle` contained any of the three keywords at write time.
+  - **ART-082 explicitly hands off rather than restates**: mattresses are scoped out to the existing hotel/short-let
+    sections in `mattress-removal-dubai` and `mattress-pickup-dubai`, and hotel F&B/retail outlets are scoped out to
+    `restaurant-equipment-removal-dubai` and `retail-shop-clearance-dubai`. It also carries an explicit business-scope
+    boundary section stating that structural, electrical, plumbing and flooring work from a larger refurbishment is
+    construction work for a licensed contractor, not this service, per `CLAUDE.md`.
+  - **ART-083 was written with an honest-scope framing, on the ART-060 precedent**: it states plainly in its first
+    section that this is a furniture removal service, not an asset broker or auction house, and that where a client
+    has already arranged their own buyer or liquidator, the crew coordinates around that sale rather than claiming to
+    run it. It hands off to `office-furniture-removal-dubai` (partial refresh, business continuing) and
+    `office-relocation-junk-removal-dubai` (moving to a new address) rather than restating either.
+  - **§21 discipline held across all three**: no fee, fine, permit or authority detail is asserted anywhere, no
+    government body is named, and the standing "municipality" ban was enforced by a hard grep in the QA gate script.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed for all three after one fix pass (build green with all three
+    routes in the SSG output, 142 static pages, up from 139; 83 blog paths). First pass found 5 defects: three
+    `seoDescription` values over the 160-character ceiling (174/173/166 chars), the filler word "actually" 2× in
+    ART-081, one filler word "simply" in ART-083, and ART-082 was one inline image short of the 2–3 minimum (only the
+    featured plus one inline image had been added to the body, despite three images being sourced and converted).
+    All fixed in place; second run passed clean (0 em dashes across all three, 0 banned §17 words, 0 banned CTA
+    phrases, 0 `municipal*` hits, 0 `AED` figures, all links/images/metadata verified unique, schema confirmed in the
+    built HTML). See `ARTICLE_REGISTRY.md` ART-081/082/083.
+  - **Next up** (documented order): Cluster 05 Priority 2's remaining open rows are #18 "how much does office
+    clearance cost in dubai" (Informational, now a suppression candidate for `office-clearance-cost-dubai` per the
+    2026-07-22 entry), #19 "how to plan an office clearance" and #20 "secure it asset disposal dubai" (both
+    Informational, unchecked). With Cluster 05's Transactional P2 tier now exhausted apart from the recorded
+    blocks, the next Transactional/Commercial P2 row in cluster order is **C06 #1 "waste disposal dubai"**, though
+    that is Cluster 06's own pillar keyword and was already skipped 2026-07-23 as a service-page match. After that,
+    **C01 #15 "junk removal vs skip hire dubai"** (Comparison, High, protected as a differentiated pair in the
+    guardrails table) remains the strongest non-Transactional P2 row across the whole file. C04 #12/#20/#22 remain
+    open only as expansion candidates, per above, not as fresh article opportunities.
+- **2026-07-31** — Published ART-084 "junk removal vs skip hire dubai" (C01 #15, Priority 2, Comparison), ART-085
+  "hazardous household waste disposal dubai" (C06 #4, Priority 2, Transactional) and ART-086 "waste disposal cost
+  dubai" (C06 #11, Priority 2, Commercial). All three flipped to `Published`. Updated Summary: Published 83→86,
+  Remaining 444→441, Completion 15.7%→16.3%. **Process followed correctly:** this file, `ARTICLE_REGISTRY.md` and
+  `ARTICLE_STANDARDS.md` were all read in full before topic selection and drafting, continuing directly from the
+  previous entry's "Next up" list.
+  - **C01 #15 was taken as the entry the previous two sync entries had been flagging.** It is the highest-value
+    non-Transactional Priority-2 row in the file, it is protected by name in the
+    [Cannibalization guardrails](#cannibalization-guardrails) table as the differentiated half of the `skip bin hire
+    dubai` pair, and it was re-verified clean at every layer this session: **zero** "skip hire" or "skip bin" hits
+    in `serviceContent.ts` or `areaContent.ts`, and the 8 hits in `blogContent.ts` are all one-line "it is not skip
+    hire" asides inside other articles' definitions, with no title, slug or `seoTitle` ownership. ART-084 is
+    written strictly as the decision guide the guardrails describe and **does not claim C06 #10 "skip bin hire
+    dubai"**: that phrase appears in no tag, heading or metadata field, and the body never presents skip hire as a
+    service this business supplies.
+  - **C05 #18/#19/#20 were considered and passed over, not skipped silently.** #18 "how much does office clearance
+    cost in dubai" is already a recorded suppression candidate pointing at ART-059 (2026-07-22 entry). #19 "how to
+    plan an office clearance" and #20 "secure it asset disposal dubai" remain genuinely open Informational rows,
+    but the documented selection order puts Transactional/Commercial ahead of Informational within a priority tier,
+    and Cluster 06 had open Transactional and Commercial rows, so selection moved there. Both stay `Not Published`
+    and unchecked, exactly as the previous entry left them.
+  - **Cluster 06's Transactional rows were worked in table order, with the blocks re-confirmed rather than
+    assumed.** #1 "waste disposal dubai" stays skipped as the cluster's own pillar keyword (2026-07-23). #2 "green
+    waste removal dubai" is **blocked on the same criterion that blocked C04 #22 on 2026-07-30**: the live
+    `/services/garden-waste-removal-dubai` page's `seoTitle` is "Garden Waste Removal Dubai | Green Waste & Garden
+    Clearance", carrying "Green Waste" verbatim. #3 is Published as ART-046. That made **#4 the first genuinely
+    open Transactional row**, and it was verified unclaimed: "hazardous" appears in `blogContent.ts` only inside
+    single FAQ answers and passing "non-hazardous" scope qualifiers, and in `areaContent.ts` only as the "general,
+    non-hazardous loads" phrasing on commercial-district area pages.
+  - **#5, #6, #7, #8 and #9 were each checked before the third pick was made.** #5 "paint disposal dubai" and #6
+    "battery disposal dubai" were **left open deliberately**: taking either alongside ART-085's umbrella in the same
+    batch would have self-cannibalized inside one session, the exact mistake the 2026-07-21 entry recorded for C04
+    #7/#8/#9. ART-085 covers each of them in one table row only and takes neither as a tag, heading or metadata
+    field, so both remain clean item-level deep dives. #7 "food waste disposal dubai" is **blocked** by ART-013
+    `garbage-collection-dubai`, which carries a dedicated H3 "General & Food Waste" plus a `quickAnswer`-adjacent
+    key takeaway on food waste in the heat, past the "materially deeper coverage" bar. #8 "bulk trash pickup dubai"
+    is a **suppression candidate** pointing at ART-042 `bulky-waste-collection-dubai`: the Suppressed list already
+    killed `bulky item pickup dubai` and `bulky waste disposal dubai` as collisions with that article, and "bulk
+    trash pickup" is the same intent under a third pair of synonyms. #9 "moving day waste disposal dubai" was
+    judged too close to ART-075 `relocation-clearance-dubai` and ART-058 `office-relocation-junk-removal-dubai`
+    (whose body already sequences packing-debris collection around moving day) to take without a clearly separate
+    angle; left `Not Published` and flagged for a decision. #10 "skip bin hire dubai" stays out on the guardrails
+    table's own reading that it is a service this business may not offer. Selection therefore landed on **#11**.
+  - **ART-086 completes the per-cluster pricing-child pattern**, which has now run C02 → ART-043, C03 → ART-051,
+    C04 → ART-055, C05 → ART-059, C09 → ART-061 and C06 → ART-086. It is differentiated from ART-002
+    `junk-removal-cost-dubai` by pricing *model* rather than by noun: ART-002 prices a one-off household load by
+    truck fraction and is handed that case by in-body link in ART-086's first section, while ART-086 owns recurring
+    versus one-off pricing, material density, sorting as a cost lever, and business-premises pricing driven by
+    frequency and access windows. ART-011 `waste-collection-dubai` was also re-checked and carries **no pricing
+    section at all**, so there is no price-intent overlap there either.
+  - **The three published keywords are differentiated by axis, not by noun**: ART-084 owns a *decision between two
+    methods*, ART-085 owns a *material scope boundary* (what cannot go in a load), and ART-086 owns *pricing
+    mechanics*. No existing article's `title`, `slug` or `seoTitle` contained any of the three keywords at write
+    time.
+  - **§21 discipline held across all three**: no fee, fine, permit or authority detail is asserted anywhere, no
+    government body is named, and the standing "municipality" ban was enforced by a hard grep in the QA gate
+    script. This mattered most in ART-085, where the obvious way to write a hazardous-waste guide is to cite
+    regulations; instead every disposal route is described as "a specialist handler", "a licensed operator" or "a
+    take-back point where one is offered". ART-084 carries the same discipline on skip placement, framing it as a
+    building-management and community-approval matter rather than a permit question.
+  - **Business-scope boundary enforced explicitly in ART-084**, since skip hire is strongly associated with
+    building work: one paragraph states that waste from building work, strip-outs or demolition is outside what
+    this business handles whichever way it is contained. ART-085 avoids asbestos and building materials entirely
+    for the same reason.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed for all three after one fix pass (build green with all
+    three routes in the SSG output, **145 static pages, up from 142; 86 blog paths**; schema confirmed in the built
+    HTML). The gate's first pass caught 2 defects, both banned §17 filler words: "quite" in the ART-085 intro and
+    "actually" inside the ART-086 **`title` field**. Both fixed, whole gate re-run, second pass clean (0 em dashes,
+    0 banned §17 words, 0 banned CTA phrases, 0 `municipal*` hits, 0 `AED` figures, all links/images/metadata
+    verified unique). **New finding worth carrying forward:** two Pixabay images from the `bulky waste` tag were
+    converted and then caught by the `md5sum` duplicate check as byte-identical to already-live article images.
+    That tag is now heavily mined by previous sessions; treat its top results as presumed-used and run the md5
+    check before writing the registry record. Five further candidates were rejected at full size for competitor or
+    fuel-brand signage that was invisible in the contact sheet. See `ARTICLE_REGISTRY.md` ART-084/085/086.
+  - **Next up** (documented order): Cluster 06's remaining open Transactional/Commercial P2 rows are **#9 "moving
+    day waste disposal dubai"** (needs the differentiation decision noted above) and nothing else clean, with #5
+    and #6 held back only to avoid same-batch self-cannibalization and now genuinely available as the next
+    Cluster 06 picks. After those, the next Informational P2 rows in cluster order are **C06 #12 "how to dispose of
+    household waste in dubai"** (guardrails pair it against the `waste disposal dubai` service page, so it must
+    stay a how-to guide with no pricing above the fold) and **C06 #14 "waste segregation at home guide"**; note
+    **C06 #13 "fines for illegal dumping in dubai" must not be written** under the standing §21 no-fines/no-authority
+    rule, and the same applies to C10 #6. Cluster 05's open Informational rows (#19, #20) and Cluster 02's
+    Informational block (#10–#14) remain the other live options.
+- **2026-08-01** — Published ART-087 `paint-disposal-dubai` (C06 #5), ART-088 `battery-disposal-dubai` (C06 #6)
+  and ART-089 `moving-day-waste-disposal-dubai` (C06 #9), all three Transactional/Priority 2. Flipped to
+  `Published`. Updated Summary: Published 86→89, Remaining 441→438, Completion 16.3%→16.9%, commercial-intent
+  remaining ~147→~144. Registry roadmap-progress figure 59/500→62/500 (11.8%→12.4%).
+  - **Selection followed the previous entry's documented "Next up" list exactly.** #5 and #6 were the two rows that
+    entry named as "held back deliberately, not blocked" and "genuinely open"; #9 was the row it left open
+    "pending a clearly residential, debris-only angle." Taking all three closes Cluster 06's Transactional
+    Priority-2 tier: every remaining row in it is now `Published` or a recorded skip/suppression candidate (#1
+    pillar, #2 blocked by the garden-waste service page, #7 blocked by ART-013, #8 a suppression candidate
+    pointing at ART-042, #10 a service this business may not offer).
+  - **All three verified unclaimed at every layer before drafting**, per the 2026-07-30 process-gap note: grep for
+    each keyword and its obvious synonyms across `blogContent.ts`, `serviceContent.ts` **and** `areaContent.ts`
+    returned zero title/slug/`seoTitle`/heading/tag ownership in all three cases.
+  - **The batch is differentiated by axis, not by noun.** ART-087 and ART-088 are both item-level children of the
+    ART-085 hazardous-waste umbrella, split by *item* (paint versus cells), and each links up to ART-085 rather
+    than restating it. ART-089 is a different shape entirely: a *waste stream created by an event*, split from
+    ART-075 by object (packaging versus surplus belongings) and from ART-058 by property type (residential versus
+    commercial). Neither ART-087 nor ART-088 takes the other's phrase in any tag, heading or metadata field.
+  - **Two adjacent rows were deliberately left open rather than absorbed**: C06 #18 "car battery disposal dubai"
+    (ART-088 mentions vehicle batteries in one neutral table row only, never as "car battery disposal") and C06
+    #16 / #34 (chemical and oil disposal, untouched by ART-087). C06 #33 "light bulb disposal dubai" is not
+    mentioned anywhere in the batch.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed after one fix pass (build green with all three routes in
+    the SSG output, **148 static pages, up from 145; 89 blog paths**; schema confirmed in the built HTML). The
+    gate's first pass caught 1 defect: the banned §17 word "very" inside an ART-087 **table cell**, the second
+    time in two sessions the gate has found a banned word in a non-prose field. **New finding worth carrying
+    forward:** both `FeaturedImage.tsx` and the inline image branch of `ArticleContent.tsx` render into an
+    `aspect-[16/9]` `object-cover` box, so the long-standing `fit: "inside"` conversion recipe was shipping
+    portrait files that the browser then centre-cropped unseen. The pipeline now converts to 1400×788 explicitly;
+    see `ARTICLE_REGISTRY.md` Notable Finding #18. Pixabay returned nothing usable for any of the three topics.
+  - **Next up** (documented order): Cluster 06's Transactional Priority-2 tier is exhausted, so the next rows in
+    cluster order are the Informational Priority-2 pair **C06 #12 "how to dispose of household waste in dubai"**
+    (guardrails require it stay a how-to guide with no pricing above the fold, to keep it clear of the
+    `waste disposal dubai` service page) and **C06 #14 "waste segregation at home guide"**. **C06 #13 "fines for
+    illegal dumping in dubai" must not be written** under the standing §21 no-fines/no-authority rule, and the
+    same applies to C10 #6. After those, Cluster 05's open Informational rows (#19, #20) and Cluster 02's
+    Informational block (#10–#14) remain live, and Cluster 06's Priority-3 tier opens with #15–#28 (of which #16,
+    #18, #19 and #34 are the item-level rows this batch deliberately preserved).
+- **2026-08-02** — Published ART-090 `recycling-services-dubai` (C07 #1, Transactional/P2), ART-091
+  `decluttering-cost-dubai` (C08 #4, Commercial/P2) and ART-092 `abandoned-tenant-belongings-dubai` (C09 #12,
+  Transactional/P2). All three flipped `Not Published` → `Published`. Updated Summary: Published 89→92, Remaining
+  438→435, Completion 16.9%→17.5%, commercial-intent remaining ~144→~141. Registry roadmap-progress figure
+  62/500→65/500 (12.4%→13.0%).
+  - **Selection deviates from the previous entry's "Next up" list, deliberately and on the documented rule.** That
+    entry named C06 #12 and #14 as next, both **Informational**. The selection order in the Instructions at the top
+    of this file is Priority → **Transactional/Commercial over Informational** → cluster order, and the intent tier
+    outranks cluster order. A full pass over every Priority-2 row in C01–C10 confirmed that C01, C02, C03 and C06
+    have no open Transactional/Commercial rows left (all are Published or carry a recorded skip), and that C05
+    #7–#13 were re-confirmed blocked by the 2026-07-28 and 2026-07-30 findings. C04 #12 "house clearance and
+    cleaning dubai" was checked this session and **found blocked**, not merely risky as the 2026-07-29 entry left
+    it: ART-063's `seoTitle` is "End of Tenancy Cleaning and Clearance Dubai Explained" and its opening H2 reads
+    "Clearance and Cleaning Are Two Separate Jobs", which is title-level ownership of the phrase pair under the
+    C03 #3/#4 criterion. That made **C07 #1 the first genuinely open Transactional P2 row in cluster order**, and
+    selection then continued in order to C08 #4 and C09 #12. Priority 1 is exhausted apart from recorded skips.
+  - **All three verified unclaimed at every layer before drafting**, per the standing process note: grep for each
+    keyword and its obvious synonyms across `blogContent.ts`, `serviceContent.ts` **and** `areaContent.ts`.
+    "recycling services", "recycling pickup" and "recycling collection" returned **zero hits of any kind**; so did
+    "decluttering cost" and "cost of decluttering"; so did "abandoned tenant", "tenant clearance", "landlord
+    clearance" and "rental property clearance".
+  - **The batch is differentiated by axis, and drawn from three different clusters on purpose.** ART-090 owns a
+    *service* (a sorted collection) against ART-038's *destination* framing, which is the Cluster 06/07 guardrail
+    applied inside Cluster 07. ART-091 owns a *pricing model* (project shape) against ART-002's truck fractions and
+    ART-086's material density. ART-092 owns an *actor* (the landlord at a unit the tenant did not clear) against
+    the six live tenant-side C09 articles. Taking one row per cluster also removed any same-batch
+    self-cannibalization risk, which was the deciding factor against pairing C07 #1 with C07 #3.
+  - **Six adjacent rows were checked and closed off with reasons rather than left silently open:** C07 #2 and #3/#4
+    (suppression candidate and ART-038 block respectively), C08 #2 and #3 (blocked as **services this business does
+    not offer**, which is a stronger reason than duplication and is now recorded in the guardrails table), and C09
+    #10/#13 (ART-036 convergence) plus #14 (ART-052 synonym). C09 #11 stays flagged for a decision alongside
+    C04 #20, not suppressed unilaterally.
+  - **§21 discipline mattered most in ART-092**, where the obvious way to write a landlord guide is to cite notice
+    periods and disposal rules. The article asserts no legal position at all: it directs the reader to the tenancy
+    contract and their own legal adviser, and names no authority, statute, notice period, fine or fee. No
+    `municipal*` hit anywhere in the batch, enforced by a hard grep in the gate script.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed after one fix pass (build green with all three routes in the
+    SSG output, **151 static pages, up from 148; 92 blog paths**; schema confirmed in the built HTML). The gate's
+    first pass caught 1 defect: ART-092's `seoDescription` at 164 characters against the 160 ceiling. Whole gate
+    re-run, second pass clean (0 em dashes, 0 banned §17 words, 0 banned CTA phrases, 0 `municipal*` hits, 0 `AED`
+    figures, all links/images/metadata verified unique). **New finding worth carrying forward:** for the second
+    session running, `sharp.strategy.attention` picked the wrong band on a portrait source whose subject sits in
+    the bottom third, cropping the labelled boxes out of an ART-091 image entirely. Check every portrait conversion
+    visually before writing the registry record. Four strong candidates were rejected at full size for
+    foreign-language signage (Portuguese, Korean, Turkish) that was invisible in the contact sheet, plus one for
+    self-storage-operator branding and one for a tobacco carton. See `ARTICLE_REGISTRY.md` ART-090/091/092.
+  - **Next up** (documented order): the Transactional/Commercial Priority-2 tier is now down to C09's remaining open
+    rows in cluster order, **#15 "same day move out clearance dubai"** and **#16 "last minute move out junk removal
+    dubai"** (both need checking against ART-004 `same-day-junk-removal-dubai` and ART-069
+    `same-day-house-clearance-dubai`, which between them may already hold the urgency intent), then **#17 "move out
+    furniture disposal dubai"** and **#18 "move out appliance disposal dubai"**. C10 has no Transactional rows at
+    all. Once that tier closes, the Informational P2 block opens in cluster order with **C02 #10–#14** (never yet
+    checked), then C03 #18/#19, C04 #24, C05 #18/#19/#20, and only then the **C06 #12 / #14** pair the 2026-08-01
+    entry named. **C06 #13 and C10 #6 must not be written** under the standing §21 no-fines/no-authority rule.
+
+- **2026-08-03** — Published ART-093 "move out furniture disposal dubai" (C09 #17, Transactional/High/P2), ART-094
+  "move out appliance disposal dubai" (C09 #18, Transactional/Medium/P2) and ART-095 "house clearance checklist
+  dubai" (C04 #24, Informational/Medium/P2). All three flipped to `Published`. Updated Summary: Published 92→95,
+  Remaining 435→432, Completion 17.5%→18.0%, commercial-intent remaining ~141→~139, informational/comparison
+  294→293.
+  - **Selection followed the documented order and closed the Transactional/Commercial Priority-2 tier.** The
+    2026-08-02 entry named C09 #15, #16, #17, #18 as the remaining open rows in that tier. #15 and #16 were checked
+    first and both **found blocked** rather than merely risky: #15 is a two-parent block between ART-079 (its
+    `seoTitle` is "Same Day House Clearance Dubai | What's Possible Today", carrying "last minute clearance Dubai",
+    "urgent house clearance Dubai" and "emergency clearance Dubai" as tags) and ART-036 (which owns "Move-Out" at
+    `seoTitle` level); #16 has every content word claimed at tag level across the same two articles. That left
+    **#17 and #18 as the last two open rows in the tier**, and taking both closes it. C10 has no Transactional rows
+    at all, so the Informational P2 block is now the live queue.
+  - **C09 #6 was also checked and skipped**, having sat as a clean unannotated Priority-1 row. It is blocked by
+    ART-052 `house-clearance-expats-leaving-uae`, whose slug carries the phrase verbatim, on exactly the reasoning
+    that skipped #14 on 2026-08-02. Priority 1 is now genuinely exhausted across every cluster.
+  - **The Informational P2 block was then opened in cluster order and eight rows were checked in one pass**, all
+    found blocked and all annotated in their tables rather than left silently open: **C02 #10, #11, #12, #13 and
+    #14** (never previously checked, the 2026-08-02 entry flagged them as the next block) and **C03 #18 and #19**.
+    Every one failed the standing tag-plus-dedicated-H2 criterion against a live article: ART-003/ART-006 for #10,
+    ART-006/ART-022 for #11, ART-008 for #12 and #14, ART-038 for #13, ART-044 for C03 #18 and ART-027 for C03 #19.
+    **C04 #24 was the first genuinely open Informational P2 row** and became ART-095.
+  - **A stale guardrails row was found and is flagged rather than silently overwritten.** The
+    [guardrails](#cannibalization-guardrails) table pairs C02 #12 against #14 as "A = where it ends up / who
+    processes it. B = resident's decision guide", which reads as an instruction that #12 is publishable. That
+    pairing predates ART-008's current structure: ART-008 now carries "Old Mattress **Disposal** & Recycling" in its
+    `seoTitle`, both phrases as verbatim tags, and two dedicated H2s doing #12's job. Both rows are skipped, and
+    the contradiction is recorded on #12 so a future session does not read the guardrail as a green light.
+  - **A pre-existing table/prose sync gap was found and is recorded here rather than left to be re-derived.** Several
+    rows still read as a clean `Not Published` in their cluster tables while the sync log's prose has already
+    recorded them as blocked: **C03 #3 and #4**, **C04 #1–#4, #8 and #9**, **C05 #7–#13**, and **C06 #10**. Verifying
+    that cost a full pass this session, because the tables are what a reader checks first. The decisions themselves
+    stand and are not being reopened; the annotations are simply missing. **Next session should annotate those rows
+    in place** so the tables stop disagreeing with the log.
+  - **The batch is differentiated by axis.** ART-093 owns *ownership* (the tenancy inventory deciding what is yours
+    to remove) against ART-075's *destination* split and ART-036's cross-category checklist. ART-094 is paired with
+    it and split by *object*, the ART-087/ART-088 shape, with disconnection and defrost mechanics that appear
+    nowhere in ART-093. ART-095 owns *time* (staged preparation before the crew arrives) against ART-054's account
+    of the day itself and ART-055's pricing. Drawing the third row from a different cluster kept same-batch
+    self-cannibalization to the deliberate ART-093/094 pairing only.
+  - **§21 discipline:** no fee, fine, permit, authority or legal claim anywhere in the batch. ART-094 in particular
+    never names the utility provider and describes no account-closure process or certificate, saying only that the
+    preparation needs power and water still connected. Zero `municipal*` hits, enforced by the gate script.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed after two fix passes (build green with all three routes in
+    the SSG output, **154 static pages, up from 151; 95 blog paths**; schema confirmed in the built HTML). Pass one
+    caught the banned §17 word "actually", once inside an H2. **Pass two is the finding that matters: three of the
+    nine images were stock photos already live on the site**, invisible to both `md5sum` and the image-path check
+    because each was a fresh crop under a new filename. Pexels `3829549` is already ART-072's featured image;
+    Pexels `8581372` is already ART-033's inline and was about to ship as ART-095's *featured*; Pexels `4554242` is
+    another frame of the same shoot as ART-091's `decluttering-cost-dubai-sorted-boxes.webp`. All three were
+    replaced and the whole gate re-run. **`.qagate.cjs` now carries a `SOURCE_IDS` manifest and hard-fails on any
+    source photo ID already recorded in `ARTICLE_REGISTRY.md`** — every future batch must populate it before running
+    the gate. See `ARTICLE_REGISTRY.md` ART-093/094/095 for the full gate result and image report.
+  - **Next up** (documented order): the Transactional/Commercial P2 tier is **closed**. The live queue is the
+    **Informational Priority-2 block in cluster order**, and its next unchecked rows are **C05 #18 "how much does
+    office clearance cost in dubai"**, **#19 "how to plan an office clearance"** and **#20 "secure it asset disposal
+    dubai"** — all three need checking against ART-059, ART-057 and ART-032 respectively, and #18 looks blocked on
+    sight by ART-059 `office-clearance-cost-dubai`. After C05 comes the **C06 #12 / #14** pair the 2026-08-01 entry
+    named, then C07 #5–#9. **C06 #13 and C10 #6 must not be written** under the standing §21 no-fines/no-authority
+    rule.
+
+- **2026-08-04** — Published ART-096 "how to plan an office clearance" (C05 #19, Informational/Medium/P2), ART-097
+  "waste segregation at home guide" (C06 #14, Informational/Medium/P2) and ART-098 "selling everything before
+  leaving dubai" (C09 #23, Informational/Medium/P2). All three flipped to `Published`. Updated Summary: Published
+  95→98, Remaining 432→429, Completion 18.0%→18.6%, informational/comparison 293→290.
+  - **Selection followed the documented order through the Informational Priority-2 block, and twelve rows were
+    checked to find three.** The 2026-08-03 entry named C05 #18/#19/#20 as next. **#18 is blocked** exactly as it
+    predicted, and ART-059's own registry note already called it a suppression candidate pointing at
+    `office-clearance-cost-dubai`. **#19 was open** and became ART-096. **#20 "secure it asset disposal dubai" is
+    blocked** by ART-032 `computer-disposal-dubai`, which carries "IT equipment disposal Dubai" as a verbatim tag,
+    a dedicated H2 "Why Computer Disposal Needs Extra Care" built on the data risk, an eight-step preparation `ol`
+    covering wiping and asset tags, and two FAQs on data and disposal records. Same criterion that blocked C03 #18
+    and #19. ART-032 is an old-standard article at ~2,850 words, so this is an **expansion candidate for ART-032**,
+    and it should be read alongside ART-057's explicit statement that certified data destruction sits outside what
+    the business provides.
+  - **C06 #12 is blocked, C06 #14 was taken, and the distinction between them is the finding worth carrying
+    forward.** #12 "how to dispose of household waste in dubai" fails on the strict criterion: ART-064
+    `dubai-waste-disposal-rules` carries "household waste Dubai" as a verbatim tag *and* three H2s doing precisely
+    that row's job ("What Belongs in a Household Bin", "What Never Belongs in a Household Bin", "What to Do With
+    Everything the Bin Will Not Take"). Expansion candidate for ART-064. #14 has two adjacent parents but **neither
+    meets the bar**: ART-064's tag is "waste separation Dubai" and its matching H2 is ~130 words of prose deferring
+    to building management, and ART-011's H2 "Waste Segregation and Recycling" describes what the *crew* does to a
+    mixed load and carries no segregation tag. Neither owns the phrase at title, `seoTitle` or slug level. Taken on
+    the **ART-057 precedent** (tag-level claims plus a genuinely different scope) rather than blocked on the
+    ART-008 one, and scoped hard to the household system so it restates neither parent. See `ARTICLE_REGISTRY.md`
+    ART-097 for the full reasoning.
+  - **C07 #5–#9 were all checked and all found blocked or unwritable**, and are annotated in the table rather than
+    left open: #5 is Cluster 07's own **pillar** keyword and gets the C06 #1 handling; #6 cannot be written without
+    asserting third-party facility names, addresses and hours that this session cannot verify, which is §38 rather
+    than §21 but has the same effect; #7 is now consumed by ART-097; #8 is blocked by ART-090's H2 "Materials With
+    a Recovery Route"; #9 is blocked by ART-027 on the same grounds that closed C03 #4 and #19.
+  - **C08 #5 "declutter before moving dubai" was checked and skipped as a two-parent block**, the shape that closed
+    C09 #15 on 2026-08-03. ART-080 `downsizing-house-clearance-dubai` carries "moving to a smaller home Dubai" as a
+    tag and two H2s doing this row's job ("A Practical Way to Decide What Comes With You", "Timing the Clearance
+    Around Your Move"); ART-075 `relocation-clearance-dubai` carries "moving house Dubai" as a tag and owns the
+    sequencing against the movers. Between them the decision framework and the timing are both claimed.
+  - **C09 #19–#22 were then checked in order and all four found blocked**, which is what pushed selection to #23.
+    #19 "what tenants must remove before moving out" is blocked by ART-093, whose whole spine is the ownership
+    question; #20 "landlord deposit deductions for junk" by ART-062, which carries "deposit deductions Dubai" as a
+    verbatim tag, an H2 "The Deductions Tenants Are Surprised By" and a dedicated FAQ on items left in a storeroom
+    or on a balcony; #21 "property handover condition requirements dubai" by ART-036's H2 "What Landlords Expect at
+    Handover" together with ART-062; #22 "what to do with furniture when leaving uae" as a two-parent block between
+    ART-052 and ART-093. **#23 was the first genuinely open row** and became ART-098. **C09 #24 "dewa clearance
+    certificate explained" must not be written** under the standing §21 rule, alongside C06 #13 and C10 #6: it
+    requires naming a utility authority and describing a certificate process, and ART-094 deliberately avoided
+    exactly that.
+  - **The batch is differentiated by axis and drawn from three separate clusters**, so there is no same-batch
+    self-cannibalization at all. ART-096 owns *time and internal ownership* for a commercial vacate; ART-097 owns
+    the *household routine* rather than the rules above it or the collection below it; ART-098 owns the *sale* as a
+    timed process, an intent no page on the site held at any level.
+  - **§21 discipline:** no fee, fine, permit, authority or legal claim anywhere in the batch, and ART-098 names no
+    marketplace, app or platform either. Zero `municipal*` hits, enforced by the gate script.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run and passed after one fix pass (build green with all three routes in
+    the SSG output, **157 static pages, up from 154; 98 blog paths**; schema confirmed in the built HTML). The only
+    defect was ART-097's `seoDescription` at 164 characters against the 160 ceiling, the same class as ART-092's the
+    previous session. **Process improvement worth keeping:** every downloaded image candidate was filtered against
+    the registry's recorded photo IDs (exact plus the ±200 same-shoot rule) *before* any contact sheet was built,
+    which removed 60 of 320 candidates up front. That is the same check `SOURCE_IDS` runs at the end, moved to the
+    cheapest point in the pipeline; no `SHOOT_EXCEPTIONS` entry was needed. See `ARTICLE_REGISTRY.md`
+    ART-096/097/098.
+  - **Still outstanding from 2026-08-03, and not cleared this session:** the table/prose sync gap on **C03 #3/#4**,
+    **C04 #1–#4, #8 and #9**, **C05 #7–#13** and **C06 #10**. Those rows are recorded as blocked in this log's prose
+    but still read as a clean `Not Published` in their cluster tables. Every row this session checked has been
+    annotated in place, so the gap is now confined to that pre-existing set.
+  - **Next up** (documented order): the Informational Priority-2 block continues in cluster order. The next
+    unchecked rows are **C10 #4 "dubai municipality waste app guide"**, **#5 "tadweer services dubai explained"**,
+    **#7 "do you need a permit to remove junk in dubai"**, **#8 "dubai bulk waste collection schedule guide"**,
+    **#9 "how to dispose of electronics legally in dubai"** and **#11 "dubai disposal guide for new residents"** —
+    and the first five of those all look blocked on sight by the standing §21 no-authority rule, which names a
+    provider or a permit in the keyword itself. **C10 #11 is the only one of the six that looks writable**, and it
+    needs checking against ART-064. If C10 closes out, Priority 2 is exhausted and the queue moves to **Priority 3
+    in cluster order, starting at C01 #18 "storage unit clean out dubai"** (Transactional), which is the first
+    unchecked P3 row in the file. **C06 #13, C09 #24 and C10 #6 must not be written** under the standing §21
+    no-fines/no-authority rule.
+
+- **2026-08-05** — Three articles published: **C10 #9** `how to dispose of electronics legally in dubai` (ART-099),
+  **C10 #7** `do you need a permit to remove junk in dubai` (ART-100) and **C02 #16** `bookshelf removal dubai`
+  (ART-101). Published 98 → 101, Remaining 429 → 426, completion 18.6% → 19.2%. Registry roadmap progress 71 → 74
+  of 500. All three rows were `Not Published` with no prior annotation and all three are exact keyword matches.
+  - **The C10 Priority-2 block predicted by the previous session's "Next up" note is now resolved.** Of the six
+    rows flagged there, four are confirmed blocked and two were written:
+    - **#4 `dubai municipality waste app guide`** — blocked. Describing a specific government app's features cannot
+      be verified or kept stable; §21.
+    - **#5 `tadweer services dubai explained`** — blocked. Zero "Tadweer" hits anywhere in the codebase, and the
+      keyword requires naming and explaining a specific authority's services; §21. **Suppression candidate.**
+    - **#8 `dubai bulk waste collection schedule guide`** — blocked on two grounds: a genuine municipal schedule
+      cannot be sourced or kept current (§21), and what remains after removing the schedule is ART-042's territory.
+    - **#11 `dubai disposal guide for new residents`** — **not blocked, but not taken.** ART-064
+      `dubai-waste-disposal-rules` opens by explicitly addressing new-resident confusion over layered rules, which
+      is real two-parent overlap. Genuinely open, and the strongest remaining C10 P2 row, but it needs a scoping
+      decision against ART-064 before it is written rather than being taken on sight.
+    - **#7 and #9 were both writable and both were written** (see above). The previous session's assumption that
+      "the first five of those all look blocked on sight" was correct for #4, #5 and #8 but **wrong for #7**: the
+      keyword contains the word "permit", which reads like a §21 trigger, but the honest answer to the query is
+      that no permit exists for the reader to obtain. A keyword naming a permit is not automatically blocked when
+      the accurate answer is a negative one. Worth remembering: **check what the true answer is before assuming the
+      §21 rule applies.**
+  - **Priority 2 is now effectively exhausted** across all ten clusters, with C10 #11 the only genuinely open P2 row
+    left and it carrying the ART-064 scoping question above. The queue therefore moves to **Priority 3**, and this
+    session took C02 #16 as the first P3 article on the *Transactional-before-Informational* tiebreak rather than
+    starting at C01 #18, which the previous session's note had pencilled in. Both are P3 Transactional; C02 #16 was
+    preferred because Cluster 02 is a Phase 1 cluster with a live pillar page, while C01 #18's `storage unit clean
+    out` has no pillar support and a thinner Dubai-specific angle. **C01 #18 remains unchecked and is still a
+    reasonable next pick.**
+  - **P3 rows cleared as unclaimed this session but deliberately not written** (grep-verified, so the next session
+    can take them without re-checking): C02 #25 `coffee table removal dubai`, #23 `baby furniture disposal dubai`,
+    C03 #20 `stove and cooktop disposal dubai`, C04 #25 `studio apartment clearance dubai`, #27 `furnished
+    apartment clearance dubai`, #31 `loft and store room clearance dubai`.
+  - **P3 rows found blocked this session** (do not re-check): C02 #15 `dining set disposal` (ART-030 covers dining
+    sets, chairs and glass tops), #18 `cabinet removal` (verbatim tag + dedicated H3 on ART-026), #21/#22 garden and
+    patio furniture (verbatim tags on the outdoor-furniture article), #26 `bunk bed removal` (dedicated H3 on
+    ART-025), #27 `flat pack furniture disposal` (dedicated H3 + table row on ART-026); C03 #22 `window ac removal`
+    (dedicated FAQ on ART-044), #23/#24/#25 laptop, printer and small appliance disposal (all dedicated H3s on
+    ART-027), #26 `treadmill removal` (verbatim tag on the gym-equipment article); C05 #7–#12 (office chair,
+    cubicle, workstation, equipment, electronics and server disposal, all held by ART-021, ART-005 and ART-032).
+  - **§21 note carried forward:** two of this session's three articles are Cluster 10 regulation-angle pieces, and
+    both were written with zero fines, fees, authority names or law references, and zero `municipal*` hits. The
+    workable pattern for this cluster is to answer the *structural* question (who holds the obligation) and hand
+    every actionable specific to something the reader can verify themselves, such as their own building's
+    management office. See `ARTICLE_REGISTRY.md` ART-099/100/101.
+  - **Pipeline change worth noting:** Pexels and rawpixel both returned HTTP 403 to `curl` for this entire session,
+    so the established `.pxlsearch.sh` / `.sheet2.cjs` image pipeline was unusable. All nine images came from the
+    **Openverse API** filtered to `license=cc0,pdm`. That fallback worked well and is documented in the registry;
+    note that Openverse's own `license_type=commercial` filter is *not* safe on its own, since it also returns `by`
+    and `by-nd`.
+  - **Still outstanding, and again not cleared this session:** the table/prose sync gap on **C03 #3/#4**, **C04
+    #1–#4, #8 and #9**, **C05 #7–#13** and **C06 #10**. C05 #7–#12 are now annotated in this log's prose above but
+    still read as a clean `Not Published` in the cluster table itself.
+  - **Next up:** Priority 3 in cluster order. The cleared-and-unwritten list above is the cheapest place to start,
+    since those rows are already grep-verified. **C06 #13, C09 #24 and C10 #6 must not be written** under the
+    standing §21 no-fines/no-authority rule, and **C10 #5 is now a suppression candidate** on the same rule.
+
+---
+
+## Cannibalization guardrails
+
+- **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
+  or targets it, expand that page — never publish a competing second page.
+- **Cluster 01** (`junk-removal-dubai`) owns the bare head term "junk removal dubai" — no other article may target it.
+- **Cluster 05**: office furniture removal is a child topic of Commercial & Office Junk Removal, not its own cluster —
+  both resolve to the same commercial SERP intent.
+- **Cluster 06 vs Cluster 07**: Cluster 06 answers "how do I get rid of it," Cluster 07 answers "where does it end up."
+  Same materials, different angle — do not merge or duplicate.
+- **Cluster 10** "legally" / regulation-angle keywords (e.g. "how to dispose of X legally in dubai") stay in Cluster 10
+  and link across to the relevant service page — they do not duplicate the service-page keyword in Clusters 02–06.
+- Near-identical pairs that must stay differentiated (from the source roadmap's own guidance):
+
+  | Keyword A | Keyword B | How they're kept apart |
+  |---|---|---|
+  | mattress recycling dubai | how to dispose of a mattress in dubai | A = where it ends up / who processes it. B = resident's decision guide. |
+  | house clearance dubai | full house junk removal dubai | A = whole-property incl. valuables/sorting. B = volume-based haulage only. |
+  | waste disposal dubai | how to dispose of household waste in dubai | A = commercial service page. B = municipal how-to guide (no pricing above fold). |
+  | decluttering services dubai | how to declutter your home | A = done-for-you service. B = DIY guide ending in a disposal CTA. |
+  | e waste pickup dubai | how to dispose of electronics legally in dubai | A = service intent. B = regulation intent (Cluster 10). |
+  | skip bin hire dubai | junk removal vs skip hire dubai | A = a service the business may not offer. B = a decision guide converting skip researchers into removal customers. |
+  | garden waste removal dubai (service page) | garden clearance dubai | A = the live service page, whose own `seoTitle` contains "Garden Clearance" verbatim, plus the same phrase across several area pages. B = blocked; treat as an expansion candidate for A, not a new article (found 2026-07-30). |
+  | garden waste removal dubai (service page) | green waste removal dubai (C06 #2) | Same block as the row above, on the same page: its `seoTitle` is "Garden Waste Removal Dubai \| Green Waste & Garden Clearance", carrying "Green Waste" verbatim. B = blocked; expansion candidate for A (confirmed 2026-07-31). |
+  | apartment clearance dubai (C04 #4) | flat clearance dubai (C04 #10) | "Flat" is the British-English synonym for "apartment"; these are one row, not two. Both are expansion candidates for ART-041 / ART-036 / ART-052, not fresh articles (recorded 2026-07-29, added here 2026-07-31). |
+  | bulky waste collection dubai (ART-042) | bulk trash pickup dubai (C06 #8) | Same intent under a third pair of synonyms, alongside the already-suppressed `bulky item pickup dubai` and `bulky waste disposal dubai`. B = suppression candidate pointing at ART-042 (found 2026-07-31). |
+  | junk removal cost dubai (ART-002) | waste disposal cost dubai (ART-086) | Both live and deliberately paired. A prices a one-off household junk load by truck fraction. B prices waste disposal as a model: recurring versus one-off, material density, sorting, and business frequency/access. B links up to A rather than restating it. |
+  | hazardous household waste disposal dubai (ART-085) | paint disposal dubai (ART-087) / battery disposal dubai (ART-088) | All three live and deliberately paired as umbrella-and-children. A is the five-category scope boundary, giving paint and batteries one table row each. B and C are item-level deep dives (paint types and drying method; cell taxonomy and terminal safety) and each links up to A rather than restating it. A takes neither phrase in a tag, heading or metadata field (added 2026-08-01). |
+  | battery disposal dubai (ART-088) | car battery disposal dubai (C06 #18) | A is scoped to household cells and mentions vehicle batteries in one neutral table row labelled "Vehicle batteries", never as "car battery disposal". B stays open as a P3 item-level deep dive; do not treat it as consumed (recorded 2026-08-01). |
+  | relocation clearance dubai (ART-075) | moving day waste disposal dubai (ART-089) | Both live and split by *object*, not by event. A owns the surplus furniture, appliances and clutter that never travel to the new address. B owns only the packaging the move itself created (cartons, wrap, foam, tape) and hands the surplus pile back to A by in-body link in its opening section (recorded 2026-08-01). |
+  | office relocation junk removal dubai (ART-058) | moving day waste disposal dubai (ART-089) | Both live and split by *property type*. A covers packing debris and surplus for commercial premises (floor plans, corporate two-address moves, business service lifts); B is residential only, with no office scenario anywhere (recorded 2026-08-01). |
+  | junk recycling dubai (ART-038) | recycling services dubai (ART-090) | Both live and split on Cluster 06/07's own axis, inverted. A answers "where does it end up" (its title, slug and `seoTitle` all read "Where Does Your Junk Go?") and traces three post-collection streams. B answers "how do I book it": what a sorted collection is, the four material streams, preparation per stream, and booking by property type. B hands the downstream question back to A by in-body link in its opening section (added 2026-08-02). |
+  | recycling services dubai (ART-090) | recycling pickup dubai (C07 #2) | Same intent under a services/pickup synonym pair, the same shape as the already-suppressed `bulky item pickup dubai`. B = suppression candidate pointing at ART-090; deliberately not published in the same batch (added 2026-08-02). |
+  | decluttering services dubai (ART-060) | decluttering cost dubai (ART-091) | Both live and split by *question*. A covers who does which job and how a declutter is run; it carries no pricing section. B owns the two-halves bill and the project-shape levers (consolidation, visit count, dismantling) and links up to A rather than restating it. Both state that this business provides the removal half only (added 2026-08-02). |
+  | junk removal cost dubai (ART-002) | decluttering cost dubai (ART-091) | Both live. A prices a household load by truck fraction and is handed that case by in-body link from B's closing section. B prices the *project shape* of a declutter, which is a different lever set from truck fractions or material density (compare the ART-002/ART-086 row above) (added 2026-08-02). |
+  | end of tenancy junk removal dubai (ART-036) | abandoned tenant belongings removal dubai (ART-092) | Both live and split by *actor*. A is the tenant's own move-out checklist. B is the landlord or property manager arriving at a unit the tenant did not clear, with a record-first stage that appears nowhere in A. C09 #10, #11 and #13 all resolve to A's intent and stay closed to new URLs (added 2026-08-02). |
+  | move out furniture disposal dubai (ART-093) | move out appliance disposal dubai (ART-094) | Both live, published in one batch and split by *object*, the same umbrella-and-children shape as ART-087/ART-088. A is furniture only and carries no appliance section; B is appliances only and carries no furniture section. They share the ownership question and nothing else: A's second half is dismantling, lift heights and doorway widths, B's is disconnection, draining and defrost lead times. Each links to the other (added 2026-08-03). |
+| relocation clearance dubai (ART-075) | move out furniture disposal dubai (ART-093) | Both live and split by *axis*. A splits a whole household by destination, what ships with the movers versus what a crew clears, and never mentions the landlord's furniture or a tenancy inventory. B is furniture only and is organised around ownership first: what the inventory says is even yours to remove. B links to A for the items that travel (added 2026-08-03). |
+| end of tenancy junk removal dubai (ART-036) | move out furniture disposal dubai (ART-093) / move out appliance disposal dubai (ART-094) | A is the cross-category move-out checklist at ~925 words with no furniture or appliance section of its own. B and C are the item-class deep dives and each links up to A rather than restating it. A takes neither phrase in a tag, heading or metadata field (added 2026-08-03). |
+| full house clearance dubai (ART-054) | house clearance checklist dubai (ART-095) | Both live and split by *time*. A narrates how clearance day itself runs, room by room, from the crew's side. B is staged preparation before the crew arrives (two weeks out, the week before, the day before, on the day) from the reader's side, and carries no account of the crew's own process beyond what the reader interacts with (added 2026-08-03). |
+| house clearance cost dubai (ART-055) | house clearance checklist dubai (ART-095) | Both live. A owns pricing and the five things that move it. B carries **no** pricing section at all and hands the cost question to A by in-body link in its closing section (added 2026-08-03). |
+| end of tenancy junk removal dubai (ART-036) | house clearance checklist dubai (ART-095) | A owns "Checklist" at `seoTitle` level but is scoped to a *tenant's* move-out junk removal. B is the preparation checklist for clearing *any* property, tenanted or owned, and is organised by stage rather than by handover date. The two were checked deliberately before B was written (added 2026-08-03). |
+| professional organizer dubai (C08 #2) / home organization services dubai (C08 #3) | — | Blocked as **services this business does not offer**, not merely as duplicates. ART-060 states plainly that the removal half is what is provided, and carries "professional organiser Dubai" as a verbatim tag. Same handling as `skip bin hire dubai` (recorded 2026-08-02). |
+| electronics disposal dubai (ART-027) | how to dispose of electronics legally in dubai (ART-099) | Both live, and the pair this table anticipated from the start via its `e waste pickup dubai` row. A owns the **service**: what a crew collects, how it is booked, what it costs. B owns the **obligation**: that legal disposal needs both conditions (out of general waste *and* a permitted carrier), that the licence sits with the operator rather than the resident, and how to verify one. A mentions compliance only in passing and takes neither "legally" nor "legal" in a tag, heading or metadata field. B carries no service-scope list and links up to A rather than restating it (added 2026-08-05). |
+| do you need a permit to remove junk in dubai (ART-100) | waste hauling permit dubai (C10 #17) | A is written entirely from the **resident's** side and its answer is a negative: no personal permit exists, and the approval that matters is the building's. B is the **operator's** side, which A deliberately touches only as "ask whether the company is licensed". B stays open as a P3 row; do not treat it as consumed (added 2026-08-05). |
+| do you need a permit to remove junk in dubai (ART-100) | building management rules for junk removal (C10 #18) / how to book a service lift for removals (C10 #19) | A now carries a five-row "who arranges what" table and the service-lift mechanic, which is **partial** coverage of both rows rather than full ownership. Neither is suppressed, but both must be re-checked against A before being written, and neither should restate the lift-booking point (added 2026-08-05). |
+| wardrobe removal dubai (ART-026) | bookshelf removal dubai (ART-101) | Both live and split by *what the job actually is*. A owns flat-pack and cabinet dismantling generally, and carries "cabinet removal Dubai" and flat-pack coverage as a verbatim tag and dedicated H3. B is organised around the contents outweighing the frame: books boxed first as a load in their own right, then the unit. B's flat-pack material is scoped to bookcase-specific failure modes (shelf pins, backing board, sagging shelves) and hands the general case to A by link (added 2026-08-05). |
+| junk recycling dubai (ART-038) | book recycling and donation dubai (C07 #27) | ART-101 routes books to donation, paper recycling and disposal in a single three-way `groups` block and deliberately goes no deeper, leaving C07 #27 open. Anyone writing #27 should check it against that block and against ART-038 rather than treating either as having consumed it (added 2026-08-05). |
+
+## Brand-policy keywords that remain skipped
+
+Per `CLAUDE.md` business-copy constraints, cross-checked against this roadmap:
+
+- **Never publish** construction waste, demolition, industrial waste, or warehouse-topic content. The roadmap already
+  excludes these verticals at the source. `warehouse junk removal dubai` (#22 in Published list below) is marked
+  COMPLETED **out of scope** in the source PDF — it should not be treated as a template or precedent for new warehouse
+  content.
+- **CTA phrasing caution**: several tracked keywords contain the word "quote" (e.g. `junk removal quote dubai`,
+  `house clearance quote dubai`, `office clearance quote dubai`-style terms). The keyword itself is a legitimate search
+  target, but the article's actual CTA buttons must **never** say "Get Quote," "Free Quote," "Free Estimate," or
+  "Request a Quote/Estimate" — use only the approved CTA set (Contact Us, Call Now, WhatsApp Us, Book a Pickup,
+  Schedule a Pickup, Arrange Collection, Speak With Our Team). Answer the "quote" search intent with a price range /
+  price-factor table instead of a quote-request form labeled "Free Quote."
+- **Area/location pages are out of scope for this file.** The source roadmap explicitly excludes them ("a location
+  page and a blog article targeting the same service phrase will cannibalise each other"). See
+  [Future Area Pages](#future-area-pages) below.
+- Two borderline clusters worth a judgement call before publishing (adjacent to, but not inside, the excluded
+  construction/renovation vertical — they cover clearing *existing* junk/fixtures ahead of work, not construction
+  debris itself): `pre renovation house clearance dubai` (Cluster 04) and `office fit out clearance dubai` /
+  `shop fitting removal dubai` (Cluster 05). Confirm scope with the business owner before publishing if in doubt.
+
+---
+
+## Published Keywords
+
+Status source: roadmap PDF Section 2.1 (July 2026 audit), rows #1–22. These keywords are treated as canonical/live —
+no new article or page may target them or a synonym resolving to the same intent. Rows #19–20 (office junk/furniture
+removal) have no obviously matching slug in the current `SERVICES[]` array — they're covered as blog articles instead
+(see `ARTICLE_REGISTRY.md` ART-005, ART-021). Rows #23–25 were added 2026-07-14 during a full sync against
+`ARTICLE_REGISTRY.md` — see [Sync log](#sync-log).
+
+| # | Keyword | Owning Cluster | Status |
+|---|---|---|---|
+| 1 | junk removal in dubai | Cluster 01 | Published |
+| 2 | junk removal cost dubai | Cluster 01 | Published |
+| 3 | same day junk removal dubai | Cluster 01 | Published |
+| 4 | garbage removal dubai | Cluster 01 | Published |
+| 5 | garbage collection dubai | Cluster 01 | Published |
+| 6 | rubbish removal dubai | Cluster 01 | Published |
+| 7 | rubbish collection dubai | Cluster 01 | Published |
+| 8 | junk collection dubai | Cluster 01 | Published |
+| 9 | junk pickup dubai | Cluster 01 | Published |
+| 10 | junk removal near me | Cluster 01 | Published |
+| 11 | furniture disposal dubai | Cluster 02 | Published |
+| 12 | old furniture removal dubai | Cluster 02 | Published |
+| 13 | sofa removal dubai | Cluster 02 | Published |
+| 14 | mattress removal dubai | Cluster 02 | Published |
+| 15 | mattress pickup dubai | Cluster 02 | Published |
+| 16 | appliance removal dubai | Cluster 03 | Published |
+| 17 | household appliance pickup dubai | Cluster 03 | Published |
+| 18 | refrigerator removal dubai | Cluster 03 | Published |
+| 19 | office junk removal dubai | Cluster 05 | Published |
+| 20 | office furniture removal dubai | Cluster 05 | Published |
+| 21 | waste collection dubai | Cluster 06 | Published |
+| 22 | warehouse junk removal dubai | Out of scope | Published (out of scope — do not use as precedent) |
+| 23 | bed removal dubai | Cluster 02 | Published (discovered during `ARTICLE_REGISTRY.md` sync, 2026-07-14 — not in original PDF audit; closest tracked entry is "bed frame removal dubai," still Not Published) |
+| 24 | electronics disposal dubai | Cluster 03 | Published (discovered during `ARTICLE_REGISTRY.md` sync, 2026-07-14 — not in original PDF audit; overlaps in scope with "electronics recycling dubai" / "e waste pickup dubai") |
+| 25 | tv disposal dubai | Cluster 03 | Published (discovered during `ARTICLE_REGISTRY.md` sync, 2026-07-14 — near-duplicate risk against "tv removal dubai" and "old television disposal dubai," both still Not Published; do not write either without a clearly different angle) |
+| 26 | junk recycling dubai | Cluster 07 | Published (added 2026-07-15 — untracked at write time; nearest existing rows are Cluster 07 #21 "how junk removal companies recycle" and #39 "what happens to recycled items in dubai," both still Not Published; do not write either without a clearly different angle from ART-038's donation-first sorting-stream framing) |
+| 27 | scrap metal removal dubai | Cluster 03 | Published (added 2026-07-19 — untracked at write time, see ART-048; the only nearby row is Cluster 03 #45 "scrap metal value of old appliances," which is Informational/Priority 4 and is **not** consumed by ART-048's transactional service angle — it stays open) |
+
+---
+
+## Suppressed — Do Not Publish
+
+39 keywords deliberately excluded from the roadmap as duplicates/conflicts of the Published set or of each other.
+Excluded from all totals above. If a "new" keyword idea resembles one of these, it is not new — do not publish it.
+
+<details>
+<summary>Exact duplicates (13) — already live under a different listed spelling</summary>
+
+junk removal dubai · junk removal near me dubai · same day junk removal dubai · junk removal cost dubai ·
+rubbish removal dubai · furniture disposal dubai · old furniture removal dubai · sofa removal dubai ·
+mattress removal dubai · appliance removal dubai · office junk removal dubai · office furniture removal dubai ·
+waste collection dubai
+
+</details>
+
+<details>
+<summary>Close variants (23) — different string, same search intent as a live page</summary>
+
+junk removal services dubai · junk removal company dubai · 24 hour junk removal dubai · junk removal prices dubai ·
+junk removal pricing guide dubai · how much does junk removal cost in dubai · junk pickup service dubai ·
+trash removal service dubai · furniture removal dubai · furniture removal service dubai · furniture pickup dubai ·
+sofa disposal dubai · couch removal dubai · mattress disposal dubai · appliance disposal dubai ·
+old appliance pickup dubai · fridge removal dubai · refrigerator disposal dubai · office furniture disposal dubai ·
+general waste collection dubai · waste removal dubai · waste removal services dubai · household waste removal dubai
+
+</details>
+
+<details>
+<summary>Internal near-duplicates (3) — would have cannibalised each other independent of the published set</summary>
+
+bulky item pickup dubai (→ collides with bulky waste collection dubai) ·
+bulky waste disposal dubai (→ collides with bulky waste collection dubai) ·
+how to dispose of a mattress legally in dubai (→ collides with how to dispose of a mattress in dubai)
+
+</details>
+
+**Judgement calls worth revisiting** (defensible either way — confirm with business owner before acting):
+- `how much does junk removal cost in dubai` — could be an FAQ block on the live cost page instead of staying suppressed.
+- `24 hour junk removal dubai` — currently folded into the live same-day page; UAE SERPs treat these as converged.
+- `sofa disposal dubai` — cut for safety (disposal vs. removal SERP overlap); reinstate as a separate guide only if the
+  live sofa-removal page is ranking well.
+
+---
+
+## Remaining Keywords (Not Published)
+
+500 net-new keywords across 10 clusters, 50 each. This table **is** the master planning list — it also serves as the
+[Blog Topics](#blog-topics) queue (see note below). Columns: Search Intent (Informational / Commercial /
+Transactional / Comparison), Commercial Value (roadmap's modelled priority signal, not verified search volume),
+Priority (1 = publish first, 5 = supporting long-tail).
+
+### Cluster 01 — Junk Removal Dubai: Core & Residential Services
+Pillar: `/junk-removal-dubai/` (**live** — expand, don't rebuild). Phase 1, Days 1–25.
+
+| # | Keyword | Intent | Comm. Value | Priority | Status |
+|---|---|---|---|---|---|
+| 1 | cheap junk removal dubai | Transactional | High | 1 | Published |
+| 2 | junk removal quote dubai | Transactional | High | 1 | Published |
+| 3 | residential junk removal dubai | Transactional | High | 1 | Published |
+| 4 | home junk removal dubai | Transactional | High | 1 | Published |
+| 5 | villa junk removal dubai | Transactional | High | 1 | Published |
+| 6 | apartment junk removal dubai | Transactional | High | 1 | Published |
+| 7 | bulky waste collection dubai | Transactional | High | 1 | Published |
+| 8 | weekend junk removal dubai | Transactional | Medium | 2 | Published |
+| 9 | emergency junk removal dubai | Transactional | Medium | 2 | Not Published (**skipped 2026-07-25** — converges with the Published C01 #3 "same day junk removal dubai" on UAE SERPs, exactly as the Suppressed list already judged for `24 hour junk removal dubai`. ART-004 `same-day-junk-removal-dubai` owns the urgency intent in its slug, title and `seoTitle`. Suppression candidate pointing at ART-004; do not write without an explicit decision) |
+| 10 | junk removal truck dubai | Transactional | Medium | 2 | Published |
+| 11 | single item junk removal dubai | Transactional | Medium | 2 | Published |
+| 12 | full house junk removal dubai | Transactional | High | 2 | Not Published (**skipped 2026-07-25** — outranks #10/#11 on Commercial Value but all three of its natural angles are occupied: the inside-the-job guide is ART-054 `full-house-clearance-dubai` (whose `seoTitle` opens "Full House Clearance Dubai"), the process/booking guide is ART-039, and the scope overview is ART-035. A `/blog/full-house-junk-removal-dubai` URL would sit beside `/blog/full-house-clearance-dubai` in the SERP. The guardrails table still pairs it against `house clearance dubai` as the volume-haulage half, so it is left open as an **expansion candidate for ART-054**, not suppressed unilaterally. Same handling as C04 #4) |
+| 13 | garage clean out dubai | Transactional | Medium | 2 | Published |
+| 14 | junk removal price per truck load dubai | Commercial | High | 2 | Not Published (**skipped 2026-07-25** — truck-fraction pricing is the core mechanic of the Published ART-002 `junk-removal-cost-dubai`, whose FAQ already states loads are priced "as a quarter, half or full load". C01 also already carries three pricing-adjacent URLs (ART-002, ART-033, ART-034); a fourth would fragment the intent. Expansion candidate for ART-002. The teaching angle belongs to #26 "weight based vs volume based junk pricing" and #34/#35, which stay open) |
+| 15 | junk removal vs skip hire dubai | Comparison | High | 2 | Published |
+| 16 | how to book junk removal in dubai | Informational | Medium | 2 | Not Published (**skipped 2026-07-26** — ART-039's `title` is literally "Home Junk Removal Dubai: How Pricing, **Booking** and Collection Day Work", and ART-017 carries an H2 "How to Book a Nearby Junk Removal Pickup". The booking-process intent is held by a title, which is the C03 #3/#4 criterion. Expansion candidate for ART-039; do not write standalone without re-scoping ART-039 first) |
+| 17 | how to choose a junk removal company in dubai | Informational | High | 2 | Not Published (**skipped 2026-07-26** — the pillar ART-001 carries an H2 reading *verbatim* "How to Choose a Reliable Junk Removal Company in Dubai", and its `seoDescription` ends "how to choose a reliable, insured same-day crew". Nine articles repeat that H2 pattern with different nouns, so the intent is covered in-body sitewide with no dedicated URL. High value, so worth raising with the owner: the defensible options are expanding ART-001's section or consolidating the nine H2s into one canonical page, **not** a tenth competing URL) |
+| 18 | storage unit clean out dubai | Transactional | Medium | 3 | Not Published |
+| 19 | basement clearance dubai | Transactional | Medium | 3 | Not Published |
+| 20 | balcony junk removal dubai | Transactional | Medium | 3 | Not Published |
+| 21 | maid room clearance dubai | Transactional | Medium | 3 | Not Published |
+| 22 | junk removal for property managers dubai | Transactional | Medium | 3 | Not Published |
+| 23 | minimum charge for junk removal dubai | Commercial | Medium | 3 | Not Published |
+| 24 | junk removal vs moving company dubai | Comparison | Medium | 3 | Not Published |
+| 25 | diy junk removal vs professional service | Comparison | Medium | 3 | Not Published |
+| 26 | weight based vs volume based junk pricing | Comparison | Medium | 3 | Not Published |
+| 27 | how does junk removal work | Informational | Medium | 3 | Not Published |
+| 28 | what items do junk removal companies take | Informational | Medium | 3 | Not Published |
+| 29 | what junk removal companies wont take | Informational | Medium | 3 | Not Published |
+| 30 | how to prepare for junk removal pickup | Informational | Medium | 3 | Not Published |
+| 31 | questions to ask a junk removal company | Informational | Medium | 3 | Not Published |
+| 32 | junk removal checklist for homeowners | Informational | Medium | 3 | Not Published |
+| 33 | licensed junk removal operators dubai | Informational | Medium | 3 | Not Published |
+| 34 | how much junk fits in a removal truck | Informational | Medium | 3 | Not Published |
+| 35 | junk removal volume estimate guide | Informational | Medium | 3 | Not Published |
+| 36 | rooftop junk removal dubai | Transactional | Low | 4 | Not Published |
+| 37 | junk removal for garden sheds and outdoor stores | Transactional | Medium | 4 | Not Published |
+| 38 | what is junk removal | Informational | Low | 4 | Not Published |
+| 39 | do i need to be home for junk removal | Informational | Low | 4 | Not Published |
+| 40 | junk removal insurance and liability dubai | Informational | Medium | 4 | Not Published |
+| 41 | is junk removal worth the money | Informational | Medium | 4 | Not Published |
+| 42 | how long does junk removal take | Informational | Low | 4 | Not Published |
+| 43 | junk removal access and parking requirements | Informational | Medium | 4 | Not Published |
+| 44 | what to do before the junk truck arrives | Informational | Medium | 4 | Not Published |
+| 45 | how to verify a junk removal permit | Informational | Medium | 4 | Not Published |
+| 46 | junk removal tipping etiquette dubai | Informational | Low | 5 | Not Published |
+| 47 | junk removal payment methods dubai | Informational | Low | 5 | Not Published |
+| 48 | junk removal safety and manual handling | Informational | Low | 5 | Not Published |
+| 49 | seasonal demand for junk removal in dubai | Informational | Low | 5 | Not Published |
+| 50 | junk removal cancellation and rescheduling policy | Informational | Low | 5 | Not Published |
+
+### Cluster 02 — Furniture Removal & Disposal
+Pillar: `/furniture-removal-dubai/` (**live** — expand, don't rebuild). Phase 1, Days 26–50.
+
+| # | Keyword | Intent | Comm. Value | Priority | Status |
+|---|---|---|---|---|---|
+| 1 | furniture removal cost dubai | Commercial | High | 1 | Published |
+| 2 | how to dispose of old furniture in dubai | Informational | High | 1 | Published |
+| 3 | bed frame removal dubai | Transactional | High | 2 | Not Published (**skipped 2026-07-26** — ART-025's `seoTitle` is "Bed Removal Dubai \| **Bed Frame** & Headboard Collection", its `title` ends "Beds, Frames & Headboards", and "bed frame removal Dubai" is in its tag list. This is the clearest instance of the C03 #3/#4 criterion since C05 #4. Highest-value row skipped this session; **suppression candidate** pointing at `/blog/bed-removal-dubai`) |
+| 4 | wardrobe removal dubai | Transactional | High | 2 | Published |
+| 5 | wardrobe disposal dubai | Transactional | Medium | 2 | Not Published (**skipped 2026-07-26** — a pure removal/disposal synonym of the Published #4, and "wardrobe disposal Dubai" is already a tag on ART-026. The Suppressed list has made exactly this judgement for `sofa disposal dubai`, `mattress disposal dubai` and `appliance disposal dubai`. **Suppression candidate** pointing at `/blog/wardrobe-removal-dubai`) |
+| 6 | dining table removal dubai | Transactional | Medium | 2 | Published |
+| 7 | desk removal dubai | Transactional | Medium | 2 | Not Published (**skipped 2026-07-26** — ART-031's `title` and `seoTitle` both open "Office Desk Removal Dubai", its slug is `office-desk-removal-dubai`, and its excerpt explicitly covers "offices **and home offices**", which closes the only differentiating angle (the domestic study desk). A `/blog/desk-removal-dubai` URL would sit beside it in the SERP. **Suppression candidate**) |
+| 8 | outdoor furniture removal dubai | Transactional | Medium | 2 | Published |
+| 9 | broken furniture removal dubai | Transactional | Medium | 2 | Published |
+| 10 | where to dispose of furniture in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-03**, first look at this row — where/how is a synonym pair for one query, and both halves are owned at title level. ART-003's `seoTitle` is "How to Dispose of Old Furniture in Dubai \| 2026 Guide" and its meta description already promises "donate, resell, recycle or book professional removal", which *is* the where-to answer; ART-006's `title` and `seoTitle` both read "The Right Way to Get Rid of Old Furniture". **Suppression candidate** pointing at `/blog/how-to-dispose-of-old-furniture-in-dubai`) |
+| 11 | how to get rid of a sofa in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-03** — two-parent block on the same criterion as C09 #15. ART-006's `title` carries "Get Rid of Old Furniture" verbatim at the category level and ART-022 `sofa-removal-dubai` owns the item, its excerpt already covering "preparing your sofa, and responsible donation, resale and recycling". `sofa disposal dubai` is additionally in the Suppressed list on disposal-versus-removal overlap. Expansion candidate for ART-022) |
+| 12 | how to dispose of a mattress in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-03** on the stricter 2026-07-27 reading used for C03 #12 — ART-008's `seoTitle` is "Mattress Removal Dubai \| Easy Old Mattress **Disposal** & Recycling", it carries "old mattress disposal Dubai" as a verbatim tag, and it already has two dedicated H2s doing exactly this row's job: "Responsible Mattress Disposal: Your Options" and "Common Mattress Disposal Mistakes to Avoid". Note this **contradicts** the [guardrails](#cannibalization-guardrails) row that pairs it against #14 as "the resident's decision guide" — that pairing predates ART-008's H2 structure. Expansion candidate for ART-008, not a new URL) |
+| 13 | where to donate furniture in dubai | Informational | Medium | 2 | Not Published (**checked and skipped 2026-08-03** — ART-038 `junk-recycling-donation-dubai` carries "furniture donation Dubai" as a verbatim tag and a dedicated H2 "Stream One: Donation and Resale". The same tag-plus-dedicated-H2 criterion that closed #12 applies. ART-038 is short at ~650 words, so this is the strongest **expansion candidate** in Cluster 02 rather than a suppression: the depth a standalone article would add belongs inside ART-038) |
+| 14 | mattress recycling dubai | Informational | Medium | 2 | Not Published (**checked and skipped 2026-08-03** — ART-008's `seoTitle` ends "& **Recycling**" and "mattress recycling Dubai" is one of its verbatim tags. **Suppression candidate** pointing at `/blog/mattress-removal-dubai`. See the note on #12 about the stale guardrails row that pairs these two) |
+| 15 | dining set disposal dubai | Transactional | Medium | 3 | Not Published |
+| 16 | bookshelf removal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-05 as ART-101 `bookshelf-removal-dubai`, the highest-priority open **Transactional** row left anywhere once every P1/P2 row in C01–C05 and C09 was checked and found blocked. "bookshelf"/"bookcase" returned only incidental non-tag mentions. Organised around the *contents outweighing the frame*: two loads, not one. Flat-pack coverage is scoped to bookcase-specific failure modes and hands the general case to ART-026. Leaves #17, #23 and #25 open) |
+| 17 | dresser removal dubai | Transactional | Medium | 3 | Not Published |
+| 18 | cabinet removal dubai | Transactional | Medium | 3 | Not Published |
+| 19 | chair disposal dubai | Transactional | Medium | 3 | Not Published |
+| 20 | rug and carpet disposal dubai | Transactional | Medium | 3 | Published |
+| 21 | garden furniture disposal dubai | Transactional | Medium | 3 | Not Published |
+| 22 | patio furniture removal dubai | Transactional | Medium | 3 | Not Published |
+| 23 | baby furniture disposal dubai | Transactional | Medium | 3 | Not Published |
+| 24 | armchair disposal dubai | Transactional | Medium | 3 | Not Published |
+| 25 | coffee table removal dubai | Transactional | Medium | 3 | Not Published |
+| 26 | bunk bed removal dubai | Transactional | Medium | 3 | Not Published |
+| 27 | flat pack furniture disposal dubai | Transactional | Medium | 3 | Not Published |
+| 28 | bed bug infested furniture disposal dubai | Transactional | Medium | 3 | Not Published |
+| 29 | sell vs donate vs dispose old furniture | Comparison | Medium | 3 | Not Published |
+| 30 | heavy furniture removal without lift | Informational | Medium | 3 | Not Published |
+| 31 | can you throw furniture in the dumpster in dubai | Informational | Medium | 3 | Not Published |
+| 32 | furniture disposal rules dubai | Informational | Medium | 3 | Not Published |
+| 33 | furniture removal cost breakdown | Informational | Medium | 3 | Not Published |
+| 34 | furniture donation centers dubai guide | Informational | Medium | 3 | Not Published |
+| 35 | how to sell used furniture in dubai | Informational | Medium | 3 | Not Published |
+| 36 | how to recycle furniture in dubai | Informational | Medium | 3 | Not Published |
+| 37 | recliner removal dubai | Transactional | Low | 4 | Not Published |
+| 38 | curtain and blind disposal dubai | Transactional | Low | 4 | Not Published |
+| 39 | nursery furniture removal dubai | Transactional | Low | 4 | Not Published |
+| 40 | tv unit and media console disposal dubai | Transactional | Medium | 4 | Not Published |
+| 41 | mirror and glass furniture disposal dubai | Transactional | Medium | 4 | Not Published |
+| 42 | water damaged furniture disposal dubai | Transactional | Medium | 4 | Not Published |
+| 43 | shoe rack and storage unit disposal dubai | Transactional | Low | 4 | Not Published |
+| 44 | how to disassemble furniture before disposal | Informational | Medium | 4 | Not Published |
+| 45 | furniture removal for elderly residents | Informational | Low | 4 | Not Published |
+| 46 | how to move furniture out of a high rise | Informational | Low | 4 | Not Published |
+| 47 | furniture removal building permission dubai | Informational | Medium | 4 | Not Published |
+| 48 | furniture disposal checklist dubai | Informational | Medium | 4 | Not Published |
+| 49 | antique furniture disposal and valuation dubai | Informational | Medium | 4 | Not Published |
+| 50 | protecting floors during furniture removal | Informational | Low | 5 | Not Published |
+
+### Cluster 03 — Appliance & Electronics Removal
+Pillar: `/appliance-removal-dubai/` (roadmap's target slug — current live slug is `appliance-disposal-dubai`; reconcile
+before publishing, see [Future Service Pages](#future-service-pages)). Phase 2, Days 51–75.
+
+| # | Keyword | Intent | Comm. Value | Priority | Status |
+|---|---|---|---|---|---|
+| 1 | washing machine removal dubai | Transactional | High | 1 | Published |
+| 2 | air conditioner removal dubai | Transactional | High | 1 | Published |
+| 3 | e waste pickup dubai | Transactional | High | 1 | Not Published |
+| 4 | electronics recycling dubai | Transactional | High | 1 | Not Published |
+| 5 | appliance removal cost dubai | Commercial | High | 1 | Published |
+| 6 | how to dispose of a fridge in dubai | Informational | High | 1 | Published |
+| 7 | freezer removal dubai | Transactional | Medium | 2 | Published |
+| 8 | washing machine disposal dubai | Transactional | High | 2 | Not Published (**skipped 2026-07-27** — ART-024 `washing-machine-removal-dubai` carries "old washing machine disposal Dubai" verbatim as a tag, the same removal/disposal-synonym pattern already suppressed for `wardrobe disposal dubai` and `sofa disposal dubai`. Suppression candidate pointing at `/blog/washing-machine-removal-dubai`) |
+| 9 | dryer removal dubai | Transactional | Medium | 2 | Published |
+| 10 | dishwasher removal dubai | Transactional | Medium | 2 | Published |
+| 11 | oven removal dubai | Transactional | Medium | 2 | Published |
+| 12 | split ac unit disposal dubai | Transactional | High | 2 | Not Published (**skipped again 2026-07-27**, on a stricter reading than 2026-07-16 used — ART-044 `air-conditioner-removal-dubai`'s body carries a dedicated H2, a full disconnect-then-collect `ol` and two FAQs specifically on split-system disconnection, not just a tag-level mention. Expansion candidate for ART-044, not a new URL) |
+| 13 | water heater removal dubai | Transactional | Medium | 2 | Published |
+| 14 | tv removal dubai | Transactional | High | 2 | Not Published (**skipped 2026-07-27** — ART-028 `tv-disposal-dubai`'s `seoTitle` is "TV Disposal Dubai \| **Old Television** Removal & Recycling", containing this keyword verbatim. Suppression candidate) |
+| 15 | old television disposal dubai | Transactional | High | 2 | Not Published (**skipped 2026-07-27** — same ART-028 `seoTitle` overlap as #14 above. Suppression candidate) |
+| 16 | computer disposal dubai | Transactional | Medium | 2 | Published |
+| 17 | gym equipment removal dubai | Transactional | Medium | 2 | Published |
+| 18 | how to dispose of an old ac unit in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-03** — ART-044's `seoTitle` is "Air Conditioner Removal Dubai \| **Old AC Unit** Collection", it carries "AC unit disposal Dubai" as a tag, and three of its six H2s are this row's article: "Why an Old AC Unit Can't Go Out With Normal Waste", "Disconnection Comes First" and "What Happens to Old AC Units After Collection". Same block as C03 #12. Expansion candidate for ART-044) |
+| 19 | where to recycle electronics in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-03** — the same block that closed C03 #4 "electronics recycling dubai". ART-027's `seoTitle` is "Electronics Disposal Dubai \| E-Waste Removal & **Recycling**", it carries both "electronic waste recycling Dubai" and "electronics recycling Dubai" as verbatim tags, and it has a dedicated H2 "Where Your Old Electronics Go: Recycling and Recovery". Expansion candidate for ART-027) |
+| 20 | stove and cooktop disposal dubai | Transactional | Medium | 3 | Not Published |
+| 21 | microwave disposal dubai | Transactional | Medium | 3 | Not Published |
+| 22 | window ac removal dubai | Transactional | Medium | 3 | Not Published |
+| 23 | laptop disposal dubai | Transactional | Medium | 3 | Not Published |
+| 24 | printer disposal dubai | Transactional | Medium | 3 | Not Published |
+| 25 | small appliance disposal dubai | Transactional | Medium | 3 | Not Published |
+| 26 | treadmill removal dubai | Transactional | Medium | 3 | Not Published |
+| 27 | appliance removal for kitchen renovation | Transactional | Medium | 3 | Not Published |
+| 28 | bulk appliance disposal for landlords | Transactional | Medium | 3 | Not Published |
+| 29 | repair vs replace vs dispose appliances | Comparison | Medium | 3 | Not Published |
+| 30 | is it illegal to dump appliances in dubai | Informational | Medium | 3 | Not Published |
+| 31 | refrigerant removal rules before fridge disposal | Informational | Medium | 3 | Not Published |
+| 32 | how to prepare an appliance for pickup | Informational | Medium | 3 | Not Published |
+| 33 | appliance trade in programs dubai | Informational | Medium | 3 | Not Published |
+| 34 | appliance take back schemes uae | Informational | Medium | 3 | Not Published |
+| 35 | donating working appliances in dubai | Informational | Medium | 3 | Not Published |
+| 36 | data wiping before disposing electronics | Informational | Medium | 3 | Not Published |
+| 37 | appliance disposal fees explained | Informational | Medium | 3 | Not Published |
+| 38 | where to sell broken appliances in dubai | Informational | Medium | 3 | Not Published |
+| 39 | water dispenser disposal dubai | Transactional | Low | 4 | Not Published |
+| 40 | vacuum cleaner disposal dubai | Transactional | Low | 4 | Not Published |
+| 41 | game console and gaming pc disposal dubai | Transactional | Medium | 4 | Not Published |
+| 42 | air fryer and kitchen gadget disposal dubai | Transactional | Low | 4 | Not Published |
+| 43 | appliance recycling process explained | Informational | Medium | 4 | Not Published |
+| 44 | what happens to old appliances after collection | Informational | Medium | 4 | Not Published |
+| 45 | scrap metal value of old appliances | Informational | Low | 4 | Not Published |
+| 46 | hazardous components in old appliances | Informational | Low | 4 | Not Published |
+| 47 | appliance disposal checklist dubai | Informational | Medium | 4 | Not Published |
+| 48 | sewing machine and hobby equipment disposal dubai | Transactional | Low | 5 | Not Published |
+| 49 | solar panel and inverter disposal dubai | Transactional | Low | 5 | Not Published |
+| 50 | how to move a fridge safely | Informational | Low | 5 | Not Published |
+
+### Cluster 04 — House Clearance & Villa Clearance
+Pillar: `/house-clearance-dubai/` (**live** — expand, don't rebuild). Phase 2, Days 76–100.
+
+| # | Keyword | Intent | Comm. Value | Priority | Status |
+|---|---|---|---|---|---|
+| 1 | house clearance dubai | Transactional | High | 1 | Not Published |
+| 2 | house clearance services dubai | Transactional | High | 1 | Not Published |
+| 3 | villa clearance dubai | Transactional | High | 1 | Not Published |
+| 4 | apartment clearance dubai | Transactional | High | 1 | Not Published |
+| 5 | full house clearance dubai | Transactional | High | 1 | Published |
+| 6 | house clearance for expats leaving uae | Transactional | High | 1 | Published |
+| 7 | house clearance cost dubai | Commercial | High | 1 | Published |
+| 8 | house clearance quote dubai | Commercial | High | 1 | Not Published |
+| 9 | how much does house clearance cost in dubai | Informational | High | 1 | Not Published |
+| 10 | flat clearance dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-07-29** — "flat" is the British-English synonym for "apartment"; an unflagged internal near-duplicate of #4 "apartment clearance dubai", itself an expansion candidate for ART-041/ART-036/ART-052 since 2026-07-20. Same handling as #4, not an independent row) |
+| 11 | partial house clearance dubai | Transactional | Medium | 2 | Published |
+| 12 | house clearance and cleaning dubai | Transactional | High | 2 | Not Published (checked 2026-07-29 — a non-tenancy angle is plausible, but restatement risk against ART-063's clearance-then-cleaning sequencing mechanic was judged too high to take this session. Genuinely open, not a suppression candidate) |
+| 13 | same day house clearance dubai | Transactional | Medium | 2 | Published |
+| 14 | probate house clearance dubai | Transactional | Medium | 2 | Not Published (**skipped 2026-07-28** — same real-world intent as #15 "deceased estate clearance dubai" under a different noun, taken instead in the same batch. Suppression candidate pointing at `/blog/deceased-estate-clearance-dubai`) |
+| 15 | deceased estate clearance dubai | Transactional | Medium | 2 | Published |
+| 16 | hoarder house clearance dubai | Transactional | Medium | 2 | Published |
+| 17 | hoarding cleanup dubai | Transactional | Medium | 2 | Not Published (**skipped 2026-07-28** — same real-world intent as #16 "hoarder house clearance dubai" under a different noun, taken instead in the same batch. Suppression candidate pointing at `/blog/hoarder-house-clearance-dubai`) |
+| 18 | relocation clearance dubai | Transactional | High | 2 | Published |
+| 19 | downsizing house clearance dubai | Transactional | Medium | 2 | Published |
+| 20 | landlord house clearance dubai | Transactional | Medium | 2 | Not Published (checked 2026-07-29 — the live `/services/house-clearance-dubai` page's `seoDescription` contains "landlord clearouts" verbatim and one of its five FAQs is dedicated to landlord recurring turnaround bookings. Real pillar-level ownership signal, short of a title match. A single-scenario angle may still be defensible; flagged for a decision rather than suppressed) |
+| 21 | property clearance before sale dubai | Transactional | Medium | 2 | Published |
+| 22 | garden clearance dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-07-30** — the live `/services/garden-waste-removal-dubai` service page carries this exact phrase in its own `seoTitle` ("Garden Waste Removal Dubai \| Green Waste & Garden Clearance"), and the phrase "Villa & Garden Clearance" also appears verbatim in the `seoTitle` of at least 8 area pages. This is real pillar-level ownership, the same criterion that has blocked other rows since 2026-07-20, not merely "genuinely unclaimed" as the 2026-07-29 entry assumed without checking `serviceContent.ts`/`areaContent.ts`. Expansion candidate for the garden-waste-removal-dubai service page, not a new article) |
+| 23 | pre renovation house clearance dubai | Transactional | Medium | 2 | Not Published |
+| 24 | house clearance checklist dubai | Informational | Medium | 2 | Published (shipped 2026-08-03 as ART-095 `house-clearance-checklist-dubai`. Organised by *time* — two weeks out, the week before, the day before, on the day — a structure no live C04 article uses. Carries no pricing section, deferring to ART-055) |
+| 25 | studio apartment clearance dubai | Transactional | Medium | 3 | Not Published |
+| 26 | townhouse clearance dubai | Transactional | Medium | 3 | Not Published |
+| 27 | furnished apartment clearance dubai | Transactional | Medium | 3 | Not Published |
+| 28 | divorce house clearance dubai | Transactional | Low | 3 | Not Published |
+| 29 | kitchen clearance dubai | Transactional | Medium | 3 | Not Published |
+| 30 | bedroom clearance dubai | Transactional | Medium | 3 | Not Published |
+| 31 | loft and store room clearance dubai | Transactional | Medium | 3 | Not Published |
+| 32 | house clearance vs junk removal | Comparison | Medium | 3 | Not Published |
+| 33 | what happens during a house clearance | Informational | Medium | 3 | Not Published |
+| 34 | how long does a house clearance take | Informational | Medium | 3 | Not Published |
+| 35 | how to prepare for a house clearance | Informational | Medium | 3 | Not Published |
+| 36 | what to keep and what to clear | Informational | Medium | 3 | Not Published |
+| 37 | clearing a house after a death in dubai | Informational | Medium | 3 | Not Published |
+| 38 | how to find a trustworthy clearance company | Informational | Medium | 3 | Not Published |
+| 39 | clearing a rented villa in dubai | Informational | Medium | 3 | Not Published |
+| 40 | house clearance and charity donation dubai | Informational | Medium | 3 | Not Published |
+| 41 | clearing a property remotely from abroad | Informational | Medium | 3 | Not Published |
+| 42 | penthouse clearance dubai | Transactional | Low | 4 | Not Published |
+| 43 | house clearance vs decluttering service | Comparison | Medium | 4 | Not Published |
+| 44 | dealing with sentimental items during clearance | Informational | Low | 4 | Not Published |
+| 45 | valuing items before house clearance | Informational | Medium | 4 | Not Published |
+| 46 | house clearance for elderly relatives | Informational | Medium | 4 | Not Published |
+| 47 | what happens to items after house clearance | Informational | Medium | 4 | Not Published |
+| 48 | house clearance permits in dubai | Informational | Medium | 4 | Not Published |
+| 49 | house clearance mistakes to avoid | Informational | Medium | 4 | Not Published |
+| 50 | house clearance timeline planner | Informational | Low | 5 | Not Published |
+
+### Cluster 05 — Commercial & Office Junk Removal
+Pillar: `/commercial-junk-removal-dubai/` (**not yet built** — see [Future Service Pages](#future-service-pages)).
+Phase 2, Days 101–125.
+
+| # | Keyword | Intent | Comm. Value | Priority | Status |
+|---|---|---|---|---|---|
+| 1 | commercial junk removal dubai | Transactional | High | 1 | Published |
+| 2 | office clearance dubai | Transactional | High | 1 | Published |
+| 3 | office relocation junk removal dubai | Transactional | High | 1 | Published |
+| 4 | commercial waste collection dubai | Transactional | High | 1 | Not Published (skipped 2026-07-22 — owned by the live `/services/waste-removal-dubai` page, whose `seoTitle` is literally "Waste Removal Dubai \| General & Commercial Waste Collection", and by ART-012 `waste-collection-dubai`, which carries the exact tag and a dedicated H2. Expansion candidate, not a new article — see [Sync log](#sync-log)) |
+| 5 | office clearance cost dubai | Commercial | High | 1 | Published |
+| 6 | office desk removal dubai | Transactional | High | 2 | Published |
+| 7 | office chair disposal dubai | Transactional | High | 2 | Not Published |
+| 8 | cubicle removal dubai | Transactional | Medium | 2 | Not Published |
+| 9 | workstation removal dubai | Transactional | Medium | 2 | Not Published |
+| 10 | office equipment disposal dubai | Transactional | High | 2 | Not Published |
+| 11 | office electronics disposal dubai | Transactional | High | 2 | Not Published |
+| 12 | server and it equipment disposal dubai | Transactional | Medium | 2 | Not Published |
+| 13 | office fit out clearance dubai | Transactional | Medium | 2 | Not Published |
+| 14 | retail store clearance dubai | Transactional | Medium | 2 | Published |
+| 15 | restaurant equipment removal dubai | Transactional | Medium | 2 | Published |
+| 16 | hotel furniture removal dubai | Transactional | Medium | 2 | Published |
+| 17 | office furniture liquidation dubai | Transactional | Medium | 2 | Published |
+| 18 | how much does office clearance cost in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — blocked on sight by the Published #5, exactly as ART-059's own registry note predicted when it flagged this row as a suppression candidate. ART-059 `office-clearance-cost-dubai` owns the phrase in its slug, `title` and `seoTitle` and is the canonical office-clearance pricing page. **Suppression candidate** pointing at `/blog/office-clearance-cost-dubai`) |
+| 19 | how to plan an office clearance | Informational | Medium | 2 | Published (shipped 2026-08-04 as ART-096 `how-to-plan-an-office-clearance-dubai`, the row ART-057 explicitly left open. Organised as a timeline counted backwards from the handback date plus a four-role internal ownership matrix — axes ART-057, ART-058 and ART-059 all lack. Carries no pricing section and no what-stays/what-goes table) |
+| 20 | secure it asset disposal dubai | Informational | Medium | 2 | Not Published (**checked and skipped 2026-08-04** — ART-032 `computer-disposal-dubai` carries "IT equipment disposal Dubai" as a verbatim tag, a dedicated H2 on the data risk, an eight-step preparation `ol` covering wiping and asset tags, and two FAQs on data handling and disposal records. Same criterion that blocked C03 #18/#19. Note also that ART-057 states plainly that **certified data destruction sits outside what this business provides**. ART-032 is an old-standard ~2,850-word article, so this is an **expansion candidate for ART-032**, not a new URL) |
+| 21 | filing cabinet disposal dubai | Transactional | Medium | 3 | Not Published |
+| 22 | conference table removal dubai | Transactional | Medium | 3 | Not Published |
+| 23 | reception furniture removal dubai | Transactional | Medium | 3 | Not Published |
+| 24 | office partition removal dubai | Transactional | Medium | 3 | Not Published |
+| 25 | shop fitting removal dubai | Transactional | Medium | 3 | Not Published |
+| 26 | cafe clearance dubai | Transactional | Medium | 3 | Not Published |
+| 27 | salon and spa clearance dubai | Transactional | Low | 3 | Not Published |
+| 28 | gym equipment disposal dubai commercial | Transactional | Medium | 3 | Not Published |
+| 29 | clinic furniture disposal dubai | Transactional | Low | 3 | Not Published |
+| 30 | school furniture removal dubai | Transactional | Medium | 3 | Not Published |
+| 31 | out of hours office clearance dubai | Transactional | Medium | 3 | Not Published |
+| 32 | showroom clearance dubai | Transactional | Medium | 3 | Not Published |
+| 33 | commercial vs residential junk removal | Comparison | Medium | 3 | Not Published |
+| 34 | office clearance checklist dubai | Informational | Medium | 3 | Not Published (**suppression candidate as of 2026-08-04** — consumed by ART-096 `how-to-plan-an-office-clearance-dubai`, which is the checklist in timeline form. Do not write without an explicit decision) |
+| 35 | office move out clearance requirements dubai | Informational | Medium | 3 | Not Published (**suppression candidate as of 2026-08-04** — split between ART-057 (what the landlord expects back) and ART-096 (what has to be settled and when). Nothing is left for a third URL) |
+| 36 | sustainable office furniture disposal | Informational | Medium | 3 | Not Published |
+| 37 | how to donate old office furniture in dubai | Informational | Medium | 3 | Not Published |
+| 38 | selling used office furniture in dubai | Informational | Medium | 3 | Not Published |
+| 39 | office furniture recycling dubai | Informational | Medium | 3 | Not Published |
+| 40 | data destruction for office electronics | Informational | Medium | 3 | Not Published |
+| 41 | office clearance for small business | Informational | Medium | 3 | Not Published |
+| 42 | landlord requirements for vacating an office | Informational | Medium | 3 | Not Published |
+| 43 | co working space clearance dubai | Transactional | Low | 4 | Not Published |
+| 44 | office kitchen and pantry clearance dubai | Transactional | Low | 4 | Not Published |
+| 45 | office decluttering for productivity | Informational | Low | 4 | Not Published |
+| 46 | minimising downtime during office clearance | Informational | Medium | 4 | Not Published |
+| 47 | office clearance waste transfer documentation | Informational | Medium | 4 | Not Published |
+| 48 | corporate sustainability and junk removal | Informational | Low | 4 | Not Published |
+| 49 | office clearance mistakes to avoid | Informational | Medium | 4 | Not Published |
+| 50 | office clearance project timeline | Informational | Low | 5 | Not Published |
+
+### Cluster 06 — Waste Removal & Waste Disposal
+Pillar: `/waste-disposal-dubai/` (roadmap's target slug — current live slug is `waste-removal-dubai`; reconcile before
+publishing, see [Future Service Pages](#future-service-pages)). Phase 3, Days 126–150.
+
+| # | Keyword | Intent | Comm. Value | Priority | Status |
+|---|---|---|---|---|---|
+| 1 | waste disposal dubai | Transactional | High | 1 | Not Published (skipped 2026-07-23 — this is Cluster 06's own **pillar** keyword, and the roadmap's pillar URLs are service pages, not blog posts. The live `/services/waste-removal-dubai` page plus ART-011 `waste-collection-dubai` already hold the intent, and the [Cannibalization guardrails](#cannibalization-guardrails) table lists "waste disposal dubai" as the *commercial service page* half of its pair. Expansion candidate for that service page, same handling as C05 #4) |
+| 2 | green waste removal dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-07-31** — the live `/services/garden-waste-removal-dubai` page's own `seoTitle` is "Garden Waste Removal Dubai \| Green Waste & Garden Clearance", carrying "Green Waste" verbatim. Same criterion that blocked C04 #22 on 2026-07-30. Expansion candidate for that service page, not a new article) |
+| 3 | garden waste disposal dubai | Transactional | Medium | 2 | Published |
+| 4 | hazardous household waste disposal dubai | Transactional | Medium | 2 | Published |
+| 5 | paint disposal dubai | Transactional | Medium | 2 | Published (shipped 2026-08-01 as ART-087 `paint-disposal-dubai`, the item-level deep dive the 2026-07-31 entry held this row open for. Links up to ART-085 rather than restating it; leaves #16 and #34 untouched) |
+| 6 | battery disposal dubai | Transactional | Medium | 2 | Published (shipped 2026-08-01 as ART-088 `battery-disposal-dubai`. Owns the *cell*; devices stay with ART-027 / ART-032. Deliberately does **not** consume #18 "car battery disposal dubai", which appears in one neutral table row and stays open) |
+| 7 | food waste disposal dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-07-31** — ART-013 `garbage-collection-dubai` carries a dedicated H3 "General & Food Waste", a key takeaway on food waste turning in the Dubai heat, and several body passages on daily collection for high-output properties. Past the "materially deeper coverage" bar. Expansion candidate for ART-013) |
+| 8 | bulk trash pickup dubai | Transactional | High | 2 | Not Published (**skipped 2026-07-31** — same intent as the Published ART-042 `bulky-waste-collection-dubai` under a third pair of synonyms, alongside `bulky item pickup dubai` and `bulky waste disposal dubai`, both already in the Suppressed list as collisions with that same article. **Suppression candidate** pointing at ART-042) |
+| 9 | moving day waste disposal dubai | Transactional | Medium | 2 | Published (shipped 2026-08-01 as ART-089 `moving-day-waste-disposal-dubai`, on exactly the residential, debris-only angle the 2026-07-31 entry made a condition of taking this row. ART-075 keeps the surplus-furniture pile and is linked from the opening section; ART-058 keeps the commercial case) |
+| 10 | skip bin hire dubai | Transactional | Medium | 2 | Not Published |
+| 11 | waste disposal cost dubai | Commercial | High | 2 | Published |
+| 12 | how to dispose of household waste in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — ART-064 `dubai-waste-disposal-rules` carries "household waste Dubai" as a verbatim tag *and* three H2s doing exactly this row's job: "What Belongs in a Household Bin", "What Never Belongs in a Household Bin" and "What to Do With Everything the Bin Will Not Take". Same criterion that closed C02 #12 and C03 #18. **Expansion candidate for ART-064**) |
+| 13 | fines for illegal dumping in dubai | Informational | Medium | 2 | Not Published (**must not be written** under the standing §21 no-fines/no-authority rule — see [Sync log](#sync-log)) |
+| 14 | waste segregation at home guide | Informational | Medium | 2 | Published (shipped 2026-08-04 as ART-097 `waste-segregation-at-home-dubai`. Taken on the ART-057 precedent despite two adjacent parents: ART-064's tag is "waste separation Dubai" with a ~130-word H2 deferring to building management, and ART-011's H2 describes what the *crew* does to a mixed load with no segregation tag. Neither owns the phrase at title level. Scoped hard to the *household system* — where containers stand in an apartment versus a villa, the rinse-as-you-go habit, and briefing everyone else in the home — so it restates neither ART-064's bin-rule lists nor ART-090's collection-preparation `ol`) |
+| 15 | yard waste removal dubai | Transactional | Medium | 3 | Not Published |
+| 16 | chemical waste disposal dubai household | Transactional | Medium | 3 | Not Published |
+| 17 | tyre disposal dubai | Transactional | Medium | 3 | Not Published |
+| 18 | car battery disposal dubai | Transactional | Medium | 3 | Not Published |
+| 19 | expired medicine disposal dubai | Transactional | Medium | 3 | Not Published |
+| 20 | cardboard disposal dubai | Transactional | Medium | 3 | Not Published |
+| 21 | glass disposal dubai | Transactional | Medium | 3 | Not Published |
+| 22 | plastic waste disposal dubai | Transactional | Medium | 3 | Not Published |
+| 23 | metal scrap disposal dubai | Transactional | Medium | 3 | Not Published |
+| 24 | wood waste disposal dubai | Transactional | Medium | 3 | Not Published |
+| 25 | mattress and textile waste disposal dubai | Transactional | Medium | 3 | Not Published |
+| 26 | clothing waste disposal dubai | Transactional | Medium | 3 | Not Published |
+| 27 | waste removal for holiday homes dubai | Transactional | Medium | 3 | Not Published |
+| 28 | event waste cleanup dubai | Transactional | Medium | 3 | Not Published |
+| 29 | what can and cannot go in general waste | Informational | Medium | 3 | Not Published |
+| 30 | how waste collection works in dubai | Informational | Medium | 3 | Not Published |
+| 31 | colour coded bins in dubai explained | Informational | Medium | 3 | Not Published |
+| 32 | how often is waste collected in dubai | Informational | Medium | 3 | Not Published |
+| 33 | light bulb disposal dubai | Transactional | Low | 4 | Not Published |
+| 34 | oil disposal dubai household | Transactional | Low | 4 | Not Published |
+| 35 | medical sharps disposal dubai home | Transactional | Low | 4 | Not Published |
+| 36 | bin cleaning services dubai | Transactional | Medium | 4 | Not Published |
+| 37 | landfill vs incineration vs recycling | Comparison | Low | 4 | Not Published |
+| 38 | what is bulky waste | Informational | Low | 4 | Not Published |
+| 39 | where does dubai waste go | Informational | Low | 4 | Not Published |
+| 40 | how to reduce household waste | Informational | Low | 4 | Not Published |
+| 41 | hazardous waste identification at home | Informational | Medium | 4 | Not Published |
+| 42 | ramadan and eid waste disposal tips | Informational | Low | 4 | Not Published |
+| 43 | waste disposal mistakes households make | Informational | Medium | 4 | Not Published |
+| 44 | what to do if waste is not collected | Informational | Medium | 4 | Not Published |
+| 45 | safe storage of waste before collection | Informational | Low | 5 | Not Published |
+| 46 | waste disposal for large families | Informational | Low | 5 | Not Published |
+| 47 | waste disposal during summer in dubai | Informational | Low | 5 | Not Published |
+| 48 | waste disposal terminology explained | Informational | Low | 5 | Not Published |
+| 49 | wheelie bin replacement dubai | Informational | Low | 5 | Not Published |
+| 50 | pest risk from stored waste in dubai | Informational | Low | 5 | Not Published |
+
+### Cluster 07 — Recycling & Sustainable Disposal
+Pillar: `/recycling-dubai/` (**not yet built**). Phase 3, Days 151–175. Trust/E-E-A-T asset — low direct conversion,
+feeds link equity upward into Clusters 01, 02 and 06.
+
+| # | Keyword | Intent | Comm. Value | Priority | Status |
+|---|---|---|---|---|---|
+| 1 | recycling services dubai | Transactional | High | 2 | Published (shipped 2026-08-02 as ART-090 `recycling-services-dubai`. Owns the *service*: what a sorted collection is, the four material streams, preparation, and booking by property type. Hands the downstream question to ART-038 by in-body link rather than restating it) |
+| 2 | recycling pickup dubai | Transactional | High | 2 | Not Published (**skipped 2026-08-02** — the same intent as #1 under a removal/pickup synonym pair, deliberately not taken in the same batch to avoid the self-cannibalization recorded for C04 #7/#8/#9 on 2026-07-21. **Suppression candidate** pointing at ART-090 `recycling-services-dubai`) |
+| 3 | eco friendly junk removal dubai | Transactional | High | 2 | Not Published (**checked and skipped 2026-08-02** — ART-038 `junk-recycling-donation-dubai` carries dedicated H2s "Why Sorting Matters" and "What You Can Do Before Booking" plus an FAQ reading "How can I check that a junk removal company sorts and recycles?", and the article's whole premise is the sustainability of a removal job. Past the "materially deeper coverage" bar that blocked C06 #7 on 2026-07-31. Expansion candidate for ART-038) |
+| 4 | green junk removal company dubai | Transactional | Medium | 2 | Not Published (**skipped 2026-08-02** — a pure synonym of #3, blocked by the same ART-038 coverage) |
+| 5 | recycling dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — this is Cluster 07's own **pillar** keyword, and the roadmap's pillar URLs are service pages rather than blog posts. Identical handling to C06 #1 `waste disposal dubai`. Expansion candidate for the future `/recycling-dubai/` service page, alongside the live ART-090) |
+| 6 | recycling centers in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — the query cannot be answered without naming specific third-party facilities with their locations and what each accepts, none of which this session could verify. Publishing a page titled for the query while withholding the answer would fail §29 (metadata promising what the body does not deliver) and §2. This is a §38 block rather than a §21 one, but the effect is the same: **do not write without verified, sourced facility data and owner sign-off**) |
+| 7 | how to recycle in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — three-parent block, and now consumed by ART-097 `waste-segregation-at-home-dubai` as well. ART-090 owns the sorted collection, ART-038 owns where the material ends up, and ART-097 owns the household routine. **Suppression candidate**) |
+| 8 | what can be recycled in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — ART-090 `recycling-services-dubai` has a dedicated H2 "Materials With a Recovery Route" that is exactly this row's article, plus an FAQ "Which household items have no recycling route at all?". Expansion candidate for ART-090) |
+| 9 | e waste recycling dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — the same block that closed C03 #4 and #19. ART-027 `electronics-disposal-dubai` carries both "e-waste disposal Dubai" and "electronic waste recycling Dubai" as verbatim tags, has "Recycling" in its `seoTitle`, and has a dedicated H2 "Where Your Old Electronics Go: Recycling and Recovery". Expansion candidate for ART-027) |
+| 10 | paper recycling dubai | Informational | Medium | 3 | Not Published |
+| 11 | plastic recycling dubai | Informational | Medium | 3 | Not Published |
+| 12 | glass recycling dubai | Informational | Medium | 3 | Not Published |
+| 13 | metal recycling dubai | Informational | Medium | 3 | Not Published |
+| 14 | cardboard recycling dubai | Informational | Medium | 3 | Not Published |
+| 15 | textile recycling dubai | Informational | Medium | 3 | Not Published |
+| 16 | mobile phone recycling dubai | Informational | Medium | 3 | Not Published |
+| 17 | battery recycling dubai | Informational | Medium | 3 | Not Published |
+| 18 | composting at home in dubai | Informational | Medium | 3 | Not Published |
+| 19 | recycling bins for apartments dubai | Informational | Medium | 3 | Not Published |
+| 20 | recycling rewards programs uae | Informational | Medium | 3 | Not Published |
+| 21 | how junk removal companies recycle | Informational | Medium | 3 | Not Published |
+| 22 | charity shops accepting donations dubai | Informational | Medium | 3 | Not Published |
+| 23 | recycling regulations in dubai | Informational | Medium | 3 | Not Published |
+| 24 | donation vs recycling which is better | Comparison | Medium | 4 | Not Published |
+| 25 | aluminium can recycling dubai | Informational | Low | 4 | Not Published |
+| 26 | shoe recycling dubai | Informational | Low | 4 | Not Published |
+| 27 | book recycling and donation dubai | Informational | Low | 4 | Not Published |
+| 28 | toy recycling and donation dubai | Informational | Medium | 4 | Not Published |
+| 29 | furniture upcycling ideas dubai | Informational | Low | 4 | Not Published |
+| 30 | mattress recycling process explained | Informational | Medium | 4 | Not Published |
+| 31 | printer cartridge recycling dubai | Informational | Low | 4 | Not Published |
+| 32 | cooking oil recycling dubai | Informational | Low | 4 | Not Published |
+| 33 | food waste composting dubai | Informational | Medium | 4 | Not Published |
+| 34 | community recycling programs dubai | Informational | Medium | 4 | Not Published |
+| 35 | dubai zero waste goals explained | Informational | Low | 4 | Not Published |
+| 36 | zero waste home tips dubai | Informational | Low | 4 | Not Published |
+| 37 | sustainable disposal for expats | Informational | Medium | 4 | Not Published |
+| 38 | recycling myths debunked | Informational | Low | 4 | Not Published |
+| 39 | what happens to recycled items in dubai | Informational | Medium | 4 | Not Published |
+| 40 | recycling contamination and how to avoid it | Informational | Medium | 4 | Not Published |
+| 41 | how to set up a home recycling station | Informational | Low | 4 | Not Published (**suppression candidate as of 2026-08-04** — consumed by ART-097 `waste-segregation-at-home-dubai`, whose H2 "Where the Bins Physically Go" is this row's article) |
+| 42 | office recycling program setup | Informational | Medium | 4 | Not Published |
+| 43 | corporate recycling partners dubai | Informational | Medium | 4 | Not Published |
+| 44 | dubai recycling rate statistics | Informational | Low | 5 | Not Published |
+| 45 | circular economy in the uae | Informational | Low | 5 | Not Published |
+| 46 | landfill diversion explained | Informational | Low | 5 | Not Published |
+| 47 | recycling for kids education dubai | Informational | Low | 5 | Not Published |
+| 48 | refill and reuse stores dubai | Informational | Low | 5 | Not Published |
+| 49 | sustainability certifications for waste companies | Informational | Low | 5 | Not Published |
+| 50 | measuring your household waste footprint | Informational | Low | 5 | Not Published |
+
+### Cluster 08 — Decluttering & Home Organisation
+Pillar: `/decluttering-services-dubai/` (**not yet built**). Phase 3, Days 176–200. Top-of-funnel demand capture —
+every article should end with a disposal CTA routing into Clusters 01 and 04.
+
+| # | Keyword | Intent | Comm. Value | Priority | Status |
+|---|---|---|---|---|---|
+| 1 | decluttering services dubai | Transactional | High | 1 | Published |
+| 2 | professional organizer dubai | Transactional | High | 2 | Not Published (**checked and skipped 2026-08-02** — blocked twice over. ART-060 `decluttering-services-dubai` carries "professional organiser Dubai" as a **verbatim tag**, the same criterion that suppressed `wardrobe disposal dubai`; and more importantly this is **a service the business does not offer**, stated plainly in ART-060's own body ("We handle the removal only") and in one of its FAQs. Same handling as C06 #10 `skip bin hire dubai`) |
+| 3 | home organization services dubai | Transactional | High | 2 | Not Published (**checked and skipped 2026-08-02** — a synonym of #2 and blocked on the same two grounds: covered by ART-060 and outside what this business provides) |
+| 4 | decluttering cost dubai | Commercial | Medium | 2 | Published (shipped 2026-08-02 as ART-091 `decluttering-cost-dubai`, completing the per-cluster pricing-child pattern. ART-060 was re-checked and carries **no pricing section at all**, so there is no price-intent overlap. Keeps #2/#3 clean by stating explicitly that the deciding half is the reader's own time or an organiser's hourly rate) |
+| 5 | declutter before moving dubai | Informational | Medium | 2 | Not Published (**checked and skipped 2026-08-04** — a two-parent block of the kind that closed C09 #15. ART-080 `downsizing-house-clearance-dubai` carries "moving to a smaller home Dubai" as a tag and two H2s doing this row's job ("A Practical Way to Decide What Comes With You", "Timing the Clearance Around Your Move"); ART-075 `relocation-clearance-dubai` carries "moving house Dubai" as a tag and owns the sequencing against the movers. Expansion candidate for ART-080) |
+| 6 | decluttering and junk removal together | Comparison | Medium | 3 | Not Published |
+| 7 | renting storage vs disposing items dubai | Comparison | Medium | 3 | Not Published |
+| 8 | how to declutter your home | Informational | Medium | 3 | Not Published |
+| 9 | decluttering checklist | Informational | Medium | 3 | Not Published |
+| 10 | room by room decluttering guide | Informational | Medium | 3 | Not Published |
+| 11 | decluttering a small apartment | Informational | Medium | 3 | Not Published |
+| 12 | spring cleaning checklist dubai | Informational | Medium | 3 | Not Published |
+| 13 | helping a hoarder declutter | Informational | Medium | 3 | Not Published |
+| 14 | decluttering for elderly parents | Informational | Medium | 3 | Not Published |
+| 15 | downsizing tips for retirees dubai | Informational | Medium | 3 | Not Published |
+| 16 | what to do with items after decluttering | Informational | Medium | 3 | Not Published |
+| 17 | selling decluttered items in dubai | Informational | Medium | 3 | Not Published |
+| 18 | donating decluttered items in dubai | Informational | Medium | 3 | Not Published |
+| 19 | storage solutions vs decluttering | Comparison | Medium | 4 | Not Published |
+| 20 | decluttering a bedroom | Informational | Low | 4 | Not Published |
+| 21 | decluttering a kitchen | Informational | Low | 4 | Not Published |
+| 22 | decluttering a wardrobe | Informational | Medium | 4 | Not Published |
+| 23 | decluttering a home office | Informational | Low | 4 | Not Published |
+| 24 | decluttering a garage | Informational | Medium | 4 | Not Published |
+| 25 | decluttering a kids room | Informational | Medium | 4 | Not Published |
+| 26 | decluttering with limited storage | Informational | Low | 4 | Not Published |
+| 27 | minimalism for dubai apartments | Informational | Low | 4 | Not Published |
+| 28 | konmari method explained | Informational | Low | 4 | Not Published |
+| 29 | the four box decluttering method | Informational | Low | 4 | Not Published |
+| 30 | decluttering sentimental items | Informational | Medium | 4 | Not Published |
+| 31 | decluttering paperwork and documents | Informational | Medium | 4 | Not Published |
+| 32 | how to declutter with kids at home | Informational | Low | 4 | Not Published |
+| 33 | decluttering before ramadan | Informational | Low | 4 | Not Published |
+| 34 | decluttering for mental health | Informational | Medium | 4 | Not Published |
+| 35 | hoarding vs clutter difference | Informational | Medium | 4 | Not Published |
+| 36 | decluttering mistakes to avoid | Informational | Medium | 4 | Not Published |
+| 37 | decluttering for better resale value | Informational | Medium | 4 | Not Published |
+| 38 | decluttering a bathroom | Informational | Low | 5 | Not Published |
+| 39 | decluttering digital clutter | Informational | Low | 5 | Not Published |
+| 40 | the 20 20 rule for decluttering | Informational | Low | 5 | Not Published |
+| 41 | one in one out rule explained | Informational | Low | 5 | Not Published |
+| 42 | seasonal decluttering schedule | Informational | Low | 5 | Not Published |
+| 43 | why decluttering feels hard | Informational | Low | 5 | Not Published |
+| 44 | overcoming attachment to possessions | Informational | Low | 5 | Not Published |
+| 45 | how to declutter fast before guests | Informational | Low | 5 | Not Published |
+| 46 | 15 minute daily decluttering habit | Informational | Low | 5 | Not Published |
+| 47 | decluttering apps and trackers | Informational | Low | 5 | Not Published |
+| 48 | how much clutter costs you | Informational | Low | 5 | Not Published |
+| 49 | clutter free home maintenance habits | Informational | Low | 5 | Not Published |
+| 50 | decluttering for a new baby | Informational | Low | 5 | Not Published |
+
+### Cluster 09 — End of Tenancy & Move-Out Clearance
+Pillar: `/end-of-tenancy-clearance-dubai/` (**not yet built**). Phase 4, Days 201–225. Highest-urgency buyer cluster
+in the UAE market; seasonal spikes around lease-renewal and school-year cycles.
+
+| # | Keyword | Intent | Comm. Value | Priority | Status |
+|---|---|---|---|---|---|
+| 1 | end of tenancy clearance dubai | Transactional | High | 1 | Not Published (skipped 2026-07-23 — same intent as the Published #2. ART-036's CTA heading is "Book Your End-of-Tenancy Clear-Out" and its opening H2 is "Why End-of-Tenancy Clear-Outs Are Different". Expansion candidate for ART-036, not a new article — see [Sync log](#sync-log)) |
+| 2 | end of tenancy junk removal dubai | Transactional | High | 1 | Published |
+| 3 | end of tenancy cleaning and clearance dubai | Transactional | High | 1 | Published |
+| 4 | move out clearance dubai | Transactional | High | 1 | Not Published (skipped 2026-07-23 — converges with #1/#2 on UAE SERPs; same expansion-candidate decision) |
+| 5 | move out junk removal dubai | Transactional | High | 1 | Not Published (skipped 2026-07-23 — ART-036 carries "move out junk removal Dubai" as an exact tag and "Move-Out" in its `seoTitle`. Suppression candidate) |
+| 6 | leaving uae clearance service dubai | Transactional | High | 1 | Not Published (**checked and skipped 2026-08-03** — blocked by ART-052 `house-clearance-expats-leaving-uae`, whose slug carries the phrase verbatim and whose body returns 13 hits for "leaving the UAE". Identical handling to #14 "expat repatriation clearance dubai", skipped 2026-08-02 for the same collision. **Suppression candidate** pointing at `/blog/house-clearance-expats-leaving-uae`) |
+| 7 | end of tenancy clearance cost dubai | Commercial | High | 1 | Published |
+| 8 | end of tenancy checklist dubai | Informational | High | 1 | Not Published (skipped 2026-07-23 — ART-036's `seoTitle` is literally "End of Tenancy Junk Removal Dubai \| Move-Out Checklist" and it carries an H2 "The Move-Out Junk Removal Checklist". Suppression candidate pointing at `/blog/end-of-tenancy-junk-removal-dubai`, not a new article) |
+| 9 | how to get your security deposit back dubai | Informational | High | 1 | Published |
+| 10 | tenant clearance service dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-08-02** — converges with the Published #2 on the tenant move-out intent, exactly as #1 and #4 were skipped on 2026-07-23. ART-036's `seoTitle` is "End of Tenancy Junk Removal Dubai \| Move-Out Checklist" and it owns the tenant's side outright. Expansion candidate for ART-036) |
+| 11 | landlord clearance service dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-08-02** — a synonym of C04 #20 "landlord house clearance dubai", which is still flagged for a decision because the live `/services/house-clearance-dubai` page's `seoDescription` carries "landlord clearouts" verbatim. Same handling as that row: flagged, not suppressed. ART-092 deliberately does **not** take it, being scoped to the single left-behind-belongings scenario rather than to landlord clearance generally) |
+| 12 | abandoned tenant belongings removal dubai | Transactional | Medium | 2 | Published (shipped 2026-08-02 as ART-092 `abandoned-tenant-belongings-dubai`. The only C09 article written from the landlord's side; asserts **no** legal position, directing the reader to the tenancy contract and their own adviser per §21) |
+| 13 | rental property clearance dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-08-02** — a third synonym of #10/#11 and of the Published #2, resolving to the same move-out clearance intent. Expansion candidate for ART-036, not a new URL) |
+| 14 | expat repatriation clearance dubai | Transactional | High | 2 | Not Published (**skipped 2026-08-02** — the same real-world intent as the Published C04 #6 "house clearance for expats leaving uae" (ART-052) under a formal synonym. **Suppression candidate** pointing at `/blog/house-clearance-expats-leaving-uae`, alongside the already-flagged #6) |
+| 15 | same day move out clearance dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-08-03** — a two-parent block of the kind that closed C04 #12 on 2026-08-02. ART-079's `seoTitle` is "Same Day House Clearance Dubai \| What's Possible Today" and it carries "last minute clearance Dubai", "urgent house clearance Dubai" and "emergency clearance Dubai" as tags; ART-036 owns "Move-Out" at `seoTitle` level. Between them the whole phrase is claimed. Expansion candidate for ART-079) |
+| 16 | last minute move out junk removal dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-08-03** — every content word is already claimed at tag level across two live articles: ART-036 carries "move out junk removal Dubai" verbatim and ART-079 carries "last minute clearance Dubai" verbatim. Also a near-duplicate of #15. **Suppression candidate**) |
+| 17 | move out furniture disposal dubai | Transactional | High | 2 | Published (shipped 2026-08-03 as ART-093 `move-out-furniture-disposal-dubai`. Organised around *ownership* first, the axis none of ART-075, ART-036, ART-006 or ART-003 carries: the tenancy inventory decides what is even yours to remove, then the remainder is routed) |
+| 18 | move out appliance disposal dubai | Transactional | Medium | 2 | Published (shipped 2026-08-03 as ART-094 `move-out-appliance-disposal-dubai`. Paired with ART-093 and split by *object*, the ART-087/ART-088 shape: furniture there, appliances only here, with disconnection, draining and defrost lead times that appear nowhere in ART-093) |
+| 19 | what tenants must remove before moving out | Informational | Medium | 2 | Not Published (**checked and skipped 2026-08-04** — blocked by the Published #17. ART-093 `move-out-furniture-disposal-dubai` is organised entirely around the ownership question ("what is even yours to remove"), and ART-036 carries the cross-category move-out checklist at `seoTitle` level. Expansion candidate for ART-093) |
+| 20 | landlord deposit deductions for junk | Informational | Medium | 2 | Not Published (**checked and skipped 2026-08-04** — ART-062 `how-to-get-your-security-deposit-back-dubai` carries "deposit deductions Dubai" as a verbatim tag, a dedicated H2 "The Deductions Tenants Are Surprised By", and an FAQ reading "Can a landlord deduct for items I left in the storeroom or on the balcony?" — which is this row verbatim. **Suppression candidate**) |
+| 21 | property handover condition requirements dubai | Informational | Medium | 2 | Not Published (**checked and skipped 2026-08-04** — two-parent block: ART-036 has a dedicated H2 "What Landlords Expect at Handover" and ART-062 has "Your Inventory List Is the Contract for Condition" plus "The Order That Protects the Deposit". Also carries real §21 risk, since the honest version of this article would have to assert contractual and legal positions. Expansion candidate for ART-062) |
+| 22 | what to do with furniture when leaving uae | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — two-parent block. ART-052 `house-clearance-expats-leaving-uae` splits everything owned into four piles and has an FAQ "What happens to furniture and appliances I cannot sell before I go?"; ART-093 owns move-out furniture disposal outright. Highest-value row skipped this session. Expansion candidate for ART-052) |
+| 23 | selling everything before leaving dubai | Informational | Medium | 2 | Published (shipped 2026-08-04 as ART-098 `selling-everything-before-leaving-dubai`, the first genuinely open row after #19–#22 were all checked and closed. **No live page owned the selling intent at any level** — C02 #35, C05 #38 and C08 #17 are all unpublished P3 rows, and ART-052 carries "sell" only in its excerpt, in no tag and in no H2. Owns the sale as a *timed commercial process*: what sells by collection difficulty rather than value, pricing to clear, a timeline counted back from the flight, and the residue as a planned final step) |
+| 24 | dewa clearance certificate explained | Informational | Medium | 2 | Not Published (**must not be written** under the standing §21 no-fines/no-authority rule, alongside C06 #13 and C10 #6 — it requires naming a utility authority and describing a certificate process. ART-094 deliberately avoided exactly this on 2026-08-03, saying only that appliance preparation needs power and water still connected) |
+| 25 | eviction clearance dubai | Transactional | Low | 3 | Not Published |
+| 26 | short term rental turnover clearance dubai | Transactional | Medium | 3 | Not Published |
+| 27 | holiday home turnover clearance dubai | Transactional | Medium | 3 | Not Published |
+| 28 | furnished rental clearance dubai | Transactional | Medium | 3 | Not Published |
+| 29 | corporate relocation clearance support dubai | Transactional | Medium | 3 | Not Published |
+| 30 | shipping vs selling vs disposing when relocating | Comparison | Medium | 3 | Not Published |
+| 31 | move out cleaning vs clearance difference | Comparison | Medium | 3 | Not Published |
+| 32 | move out timeline planner dubai | Informational | Medium | 3 | Not Published |
+| 33 | how to cancel utilities before moving out dubai | Informational | Medium | 3 | Not Published |
+| 34 | ejari cancellation process explained | Informational | Medium | 3 | Not Published |
+| 35 | who pays for end of tenancy clearance | Informational | Medium | 3 | Not Published |
+| 36 | what movers wont take dubai | Informational | Medium | 3 | Not Published |
+| 37 | disposing of items you cannot ship | Informational | Medium | 3 | Not Published |
+| 38 | storage options when leaving dubai | Informational | Medium | 3 | Not Published |
+| 39 | landlord inspection preparation guide | Informational | Medium | 3 | Not Published |
+| 40 | common end of tenancy disputes dubai | Informational | Medium | 3 | Not Published |
+| 41 | end of tenancy clearance for landlords guide | Informational | Medium | 3 | Not Published |
+| 42 | end of tenancy mistakes that cost money | Informational | Medium | 3 | Not Published |
+| 43 | packing vs purging before a move | Comparison | Medium | 4 | Not Published |
+| 44 | handing over keys checklist dubai | Informational | Medium | 4 | Not Published |
+| 45 | clearing a property with a broken lease | Informational | Low | 4 | Not Published |
+| 46 | emergency relocation clearance guide | Informational | Medium | 4 | Not Published |
+| 47 | moving out of a shared apartment dubai | Informational | Low | 4 | Not Published |
+| 48 | student move out clearance dubai | Informational | Low | 4 | Not Published |
+| 49 | how much junk does an average move out create | Informational | Low | 5 | Not Published |
+| 50 | move out day junk removal schedule | Informational | Low | 5 | Not Published |
+
+### Cluster 10 — Dubai Disposal Guides & Regulations
+Pillar: `/dubai-disposal-guides/` (**not yet built** — likely a blog hub/index rather than a `SERVICES[]` entry).
+Phase 4, Days 226–250. Regulatory/municipal authority layer — lowest competition, strongest source of internal link
+equity for money pages; designated equity donor, should link deliberately into Phase 1 commercial pages.
+
+| # | Keyword | Intent | Comm. Value | Priority | Status |
+|---|---|---|---|---|---|
+| 1 | dubai municipality bulky waste collection | Informational | High | 1 | Not Published (**skipped 2026-07-24, with the site owner** — selected for that day's batch, then rejected once the authority name was dropped from the keyword per instruction, because "dubai bulky waste collection" is the Published C01 #7 with the city word moved. ART-042's `seoTitle`, title and slug all carry the head term. Expansion candidate for ART-042, not a new article. C10 #10 was written in its place) |
+| 2 | dubai municipality waste disposal rules | Informational | High | 1 | Published (shipped 2026-07-24 as **"dubai waste disposal rules"**, without the authority name, on the site owner's explicit instruction — see [Sync log](#sync-log). Same intent and cluster; the word "municipality" appears nowhere in ART-064) |
+| 3 | how to book dubai municipality bulk waste pickup | Informational | High | 1 | Not Published (**suppression candidate** — resolves to the same intent as #1, and both collide with the Published ART-042 `bulky-waste-collection-dubai`, whose `seoTitle` already reads "Bulky Waste Collection Dubai \| What Counts & How to Book". Do not write without an explicit decision) |
+| 4 | dubai municipality waste app guide | Informational | Medium | 2 | Not Published |
+| 5 | tadweer services dubai explained | Informational | Medium | 2 | Not Published |
+| 6 | illegal dumping fines dubai | Informational | High | 2 | Not Published |
+| 7 | do you need a permit to remove junk in dubai | Informational | Medium | 2 | Published (shipped 2026-08-05 as ART-100 `do-you-need-a-permit-to-remove-junk-in-dubai`. Every "permit" hit in the codebase was a *building* move-out permit or NOC, never a government one, so nothing was claimed. Written to assert **no** legal position: no fine, fee, authority or law, and zero `municipal*` hits. Its value is the three-way disambiguation of the word "permit" — the operator's licence, the building's approval, and routine kerbside collection. Deliberately leaves #17, #18 and #19 open) |
+| 8 | dubai bulk waste collection schedule guide | Informational | Medium | 2 | Not Published |
+| 9 | how to dispose of electronics legally in dubai | Informational | High | 2 | Published (shipped 2026-08-05 as ART-099 `how-to-dispose-of-electronics-legally-in-dubai`, the row the [guardrails](#cannibalization-guardrails) table has held open by design as the *regulation* half of its pair with the blocked C03 #3 `e waste pickup dubai`. ART-027 owns the service and mentions compliance only in passing; this owns the obligation and the question of who must hold the licence. §21-safe throughout: no fines, fees, authorities or law references) |
+| 10 | dubai can i leave furniture by the bin | Informational | Medium | 2 | Published |
+| 11 | dubai disposal guide for new residents | Informational | Medium | 2 | Not Published |
+| 12 | dulsco waste services explained | Informational | Medium | 3 | Not Published |
+| 13 | dubai landfill locations guide | Informational | Medium | 3 | Not Published |
+| 14 | dubai recycling centre opening hours guide | Informational | Medium | 3 | Not Published |
+| 15 | penalties for littering in dubai | Informational | Medium | 3 | Not Published |
+| 16 | dubai waste management law overview | Informational | Medium | 3 | Not Published |
+| 17 | waste hauling permit dubai | Informational | Medium | 3 | Not Published |
+| 18 | building management rules for junk removal | Informational | Medium | 3 | Not Published |
+| 19 | how to book a service lift for removals | Informational | Medium | 3 | Not Published |
+| 20 | how to dispose of tyres legally in dubai | Informational | Medium | 3 | Not Published |
+| 21 | how to dispose of paint legally in dubai | Informational | Medium | 3 | Not Published |
+| 22 | how to dispose of batteries legally in dubai | Informational | Medium | 3 | Not Published |
+| 23 | how to dispose of hazardous waste in dubai | Informational | Medium | 3 | Not Published |
+| 24 | how to dispose of garden waste in dubai | Informational | Medium | 3 | Not Published |
+| 25 | what happens if you dump furniture in dubai | Informational | Medium | 3 | Not Published |
+| 26 | reporting illegal dumping in dubai | Informational | Medium | 3 | Not Published |
+| 27 | dubai municipality contact for waste queries | Informational | Medium | 3 | Not Published |
+| 28 | dubai charity donation drop off guide | Informational | Medium | 3 | Not Published |
+| 29 | dubai second hand marketplace guide | Informational | Medium | 3 | Not Published |
+| 30 | dubai villa waste collection guide | Informational | Medium | 3 | Not Published |
+| 31 | dubai moving day parking permit guide | Informational | Medium | 3 | Not Published |
+| 32 | dubai disposal faq for landlords | Informational | Medium | 3 | Not Published |
+| 33 | dubai municipality bulky waste fees explained | Informational | Medium | 3 | Not Published |
+| 34 | dubai waste transfer stations explained | Informational | Medium | 4 | Not Published |
+| 35 | uae federal waste regulations summary | Informational | Low | 4 | Not Published |
+| 36 | waste transfer note requirements dubai | Informational | Medium | 4 | Not Published |
+| 37 | nakheel community disposal rules | Informational | Low | 4 | Not Published |
+| 38 | emaar community waste guidelines | Informational | Low | 4 | Not Published |
+| 39 | freehold community bin rules dubai | Informational | Low | 4 | Not Published |
+| 40 | free zone office waste rules dubai | Informational | Low | 4 | Not Published |
+| 41 | dubai waste collection public holidays | Informational | Low | 4 | Not Published |
+| 42 | dubai give back and reuse initiatives | Informational | Low | 4 | Not Published |
+| 43 | dubai swap and sell communities guide | Informational | Low | 4 | Not Published |
+| 44 | dubai scrap dealers explained | Informational | Medium | 4 | Not Published |
+| 45 | dubai waste to energy plant explained | Informational | Low | 4 | Not Published |
+| 46 | dubai 2030 waste strategy summary | Informational | Low | 4 | Not Published |
+| 47 | dubai lift booking rules for movers | Informational | Low | 4 | Not Published |
+| 48 | dubai green building waste requirements | Informational | Low | 5 | Not Published |
+| 49 | dubai summer waste collection changes | Informational | Low | 5 | Not Published |
+| 50 | dubai apartment bin room etiquette | Informational | Low | 5 | Not Published |
+
+---
+
+## Future Service Pages
+
+The roadmap's 10 cluster "pillar URLs" are effectively future/existing **service pages** (`src/lib/serviceContent.ts` +
+`SERVICES[]` in `site.ts`), not blog posts. Cross-referenced against the live `SERVICES[]` array as of this session:
+
+| Cluster | Roadmap pillar slug | Live status | Note |
+|---|---|---|---|
+| 01 | `junk-removal-dubai` | **Live** | Exact match. |
+| 02 | `furniture-removal-dubai` | **Live** | Exact match — this is the frozen gold-standard benchmark page. |
+| 03 | `appliance-removal-dubai` | Slug mismatch | Live page is `appliance-disposal-dubai`. Decide: rename/redirect, or treat as the same page and update this file's pillar reference — do not create a second appliance page. |
+| 04 | `house-clearance-dubai` | **Live** | Exact match. |
+| 05 | `commercial-junk-removal-dubai` | **Not built** | No commercial/B2B service page currently exists. Candidate for a new authored service page once Cluster 05 keywords start publishing. |
+| 06 | `waste-disposal-dubai` | Slug mismatch | Live page is `waste-removal-dubai`. Same reconciliation note as Cluster 03. |
+| 07 | `recycling-dubai` | **Not built** | No dedicated recycling service page. |
+| 08 | `decluttering-services-dubai` | **Not built** | No decluttering service page. |
+| 09 | `end-of-tenancy-clearance-dubai` | **Not built** | No end-of-tenancy service page — high-urgency cluster, worth prioritizing. |
+| 10 | `dubai-disposal-guides` | **Not built** | Likely a blog-hub/index page rather than a `SERVICES[]` entry — regulatory content, not a sales page. |
+
+Also live but **outside** this roadmap's 10 clusters entirely (pre-existing service pages not mapped to any cluster
+pillar above): `garbage-removal-dubai`, `sofa-removal-dubai`, `garden-waste-removal-dubai`,
+`same-day-junk-removal-dubai`. These aren't cluster pillars in the roadmap's model — leave them as-is; they're
+sub-topics folded under Cluster 01/02/06 in the roadmap's own cluster logic.
+
+## Future Area Pages
+
+**Out of scope for this roadmap.** The source PDF explicitly excludes area/location pages: *"a location page and a
+blog article targeting the same service phrase will cannibalise each other."* None of the 500 tracked keywords are
+area-page targets. Area-page content is tracked independently via `AREAS[]` in `src/lib/site.ts` and
+`src/lib/areaContent.ts` (per the [Area-Page Benchmark](area-page-benchmark.md) memory — Dubai Marina is the frozen
+gold-standard). Do not pull keywords from this file to build an area page, and do not add area keywords into this
+file — if a location-based keyword-tracking system is wanted later, it should be a separate document to keep the two
+programmes (blog SEO vs. programmatic area SEO) from cannibalising each other, exactly as the source roadmap warns.
+
+## Blog Topics
+
+All 500 keywords in the [Remaining Keywords](#remaining-keywords-not-published) tables above **are** the blog-topic
+queue — the source PDF frames this entire document as a "500-Article Publishing Roadmap," one article per keyword,
+published under `src/lib/blogContent.ts` / `blog.ts`. There is no separate blog-topic list to maintain; use the
+cluster tables directly, in Priority order, per the [selection instructions](#-instructions--read-before-writing-any-new-article)
+at the top of this file.
+
+Recommended publishing order (mirrors the source roadmap's phasing — commercial keywords first so early articles
+compound authority for the eight-plus months of informational content that follows):
+
+| Phase | Clusters | Articles | Focus |
+|---|---|---|---|
+| 1 | 01–02 | 100 | Core junk removal + furniture disposal — highest commercial value, hardest SERPs, longest runway to mature. |
+| 2 | 03–05 | 150 | Appliances, house clearance, commercial/office — distinct buyer segments, lower competition. |
+| 3 | 06–08 | 150 | Waste disposal, recycling, decluttering — breadth-building, E-E-A-T, link equity flows upward. |
+| 4 | 09–10 | 100 | End of tenancy + Dubai disposal regulations — lowest competition, highest ranking probability, strongest internal-link fuel for Phase 1 money pages. |
+
+Within each cluster, publish Priority 1 → Priority 5, commercial/transactional intent ahead of informational at each
+priority tier (already reflected in the row order of every cluster table above).

@@ -1,0 +1,4193 @@
+# Article Registry — Master Publication Log
+
+Permanent registry of every article published on this site. Built from a full audit of `src/lib/blogContent.ts`
+(32 published articles as of 2026-07-14). This file is the single source of truth for **what has actually been
+published** — `KEYWORD_ROADMAP.md` is the source of truth for **what should be published next**. The two must stay
+in sync (see [Maintenance](#maintenance)).
+
+## ⚠️ Instructions — read before writing any new article
+
+1. **Read this file before writing a new article.** Check the [Index](#index) for the slug/keyword you're about to
+   target — if it's already here, do not write a competing article (see cannibalization note in
+   `KEYWORD_ROADMAP.md`).
+2. **Register every newly published article** the moment it ships — add a row to the Index table and a full detail
+   block, in the same session/commit as the publish. An article that exists in `blogContent.ts` but not here is
+   effectively invisible to future planning and will get duplicated.
+3. **Never create duplicate entries.** One article = one `Article ID` = one row = one detail block. If an article is
+   edited, update its existing entry (see [How to update an existing article](#how-to-update-an-existing-article)) —
+   do not append a second entry for the same slug.
+4. **Keep the registry updated after every successful publication**, including the [Summary](#summary) counts. A
+   stale registry is worse than no registry — it actively causes duplicate/cannibalizing articles.
+5. **Run the full Post-Generation QA Gate (`ARTICLE_STANDARDS.md` §42) before marking any article `Published` here.**
+   That gate covers build status, keyword/registry/roadmap sync, link/image/metadata uniqueness, schema validity,
+   banned phrases, and Helpful Content/E-E-A-T/GEO/AEO compliance. An article only gets `Status: Published` in this
+   file once every check in that gate has passed — record the outcome in the article's `Notes` field.
+
+---
+
+## Summary
+
+| Metric | Value |
+|---|---|
+| Total Articles | 101 |
+| Published Articles | 101 |
+| Draft Articles | 0 |
+| Updated Articles (refreshed since first publish) | 0 |
+| Completion Percentage (of the 500-article net-new roadmap) | 14.8% (74 / 500) |
+
+**Why "Completion Percentage" isn't just 101/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 101 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **74** target
+keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
+[sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 74/500 as the honest "roadmap
+progress" figure; use 101 as the "total live articles on the site" figure. Don't conflate the two.
+
+---
+
+## Index
+
+Quick-reference table for article selection and duplicate-checking. Full detail per article is in
+[Article Details](#article-details) below.
+
+| ID | Primary Keyword | Slug | Topic Cluster | Status | Published | Updated | Words |
+|---|---|---|---|---|---|---|---|
+
+| ART-001 | junk removal in dubai | junk-removal-dubai-complete-guide | C01 | Published | 2026-07-01 | 2026-07-01 | ~2,225 |
+| ART-002 | junk removal cost dubai | junk-removal-cost-dubai | C01 | Published | 2026-07-02 | 2026-07-02 | ~2,300 |
+| ART-003 | how to dispose of old furniture in dubai | how-to-dispose-of-old-furniture-in-dubai | C02 | Published | 2026-07-02 | 2026-07-02 | ~2,325 |
+| ART-004 | same day junk removal dubai | same-day-junk-removal-dubai | C01 | Published | 2026-07-03 | 2026-07-03 | ~2,725 |
+| ART-005 | office junk removal dubai | office-junk-removal-dubai | C05 | Published | 2026-07-03 | 2026-07-03 | ~2,550 |
+| ART-006 | furniture disposal dubai | furniture-disposal-dubai | C02 | Published | 2026-07-04 | 2026-07-04 | ~2,525 |
+| ART-007 | warehouse junk removal dubai ⚠️ | warehouse-junk-removal-dubai | Out of scope | Published | 2026-07-04 | 2026-07-04 | ~2,300 |
+| ART-008 | mattress removal dubai | mattress-removal-dubai | C02 | Published | 2026-07-05 | 2026-07-05 | ~2,650 |
+| ART-009 | appliance removal dubai | appliance-removal-dubai | C03 | Published | 2026-07-05 | 2026-07-05 | ~2,725 |
+| ART-010 | garbage removal dubai | garbage-removal-dubai | C01 | Published | 2026-07-06 | 2026-07-06 | ~2,590 |
+| ART-011 | waste collection dubai | waste-collection-dubai | C06 | Published | 2026-07-06 | 2026-07-06 | ~2,875 |
+| ART-012 | rubbish removal dubai | rubbish-removal-dubai | C01 | Published | 2026-07-07 | 2026-07-07 | ~2,850 |
+| ART-013 | garbage collection dubai | garbage-collection-dubai | C01 | Published | 2026-07-07 | 2026-07-07 | ~2,850 |
+| ART-014 | rubbish collection dubai | rubbish-collection-dubai | C01 | Published | 2026-07-08 | 2026-07-08 | ~2,875 |
+| ART-015 | junk collection dubai | junk-collection-dubai | C01 | Published | 2026-07-08 | 2026-07-08 | ~2,825 |
+| ART-016 | junk pickup dubai | junk-pickup-dubai | C01 | Published | 2026-07-09 | 2026-07-09 | ~2,725 |
+| ART-017 | junk removal near me | junk-removal-near-me-dubai | C01 | Published | 2026-07-09 | 2026-07-09 | ~2,700 |
+| ART-018 | old furniture removal dubai | old-furniture-removal-dubai | C02 | Published | 2026-07-10 | 2026-07-10 | ~2,675 |
+| ART-019 | household appliance pickup dubai | household-appliance-pickup-dubai | C03 | Published | 2026-07-10 | 2026-07-10 | ~2,775 |
+| ART-020 | mattress pickup dubai | mattress-pickup-dubai | C02 | Published | 2026-07-11 | 2026-07-11 | ~2,625 |
+| ART-021 | office furniture removal dubai | office-furniture-removal-dubai | C05 | Published | 2026-07-11 | 2026-07-11 | ~2,575 |
+| ART-022 | sofa removal dubai | sofa-removal-dubai | C02 | Published | 2026-07-12 | 2026-07-12 | ~2,600 |
+| ART-023 | refrigerator removal dubai | refrigerator-removal-dubai | C03 | Published | 2026-07-12 | 2026-07-12 | ~2,575 |
+| ART-024 | washing machine removal dubai | washing-machine-removal-dubai | C03 | Published | 2026-07-13 | 2026-07-13 | ~2,725 |
+| ART-025 | bed removal dubai ⚠️ | bed-removal-dubai | C02 | Published | 2026-07-13 | 2026-07-13 | ~2,725 |
+| ART-026 | wardrobe removal dubai | wardrobe-removal-dubai | C02 | Published | 2026-07-14 | 2026-07-14 | ~2,725 |
+| ART-027 | electronics disposal dubai ⚠️ | electronics-disposal-dubai | C03 | Published | 2026-07-13 | 2026-07-13 | ~2,475 |
+| ART-028 | tv disposal dubai ⚠️ | tv-disposal-dubai | C03 | Published | 2026-07-14 | 2026-07-14 | ~2,775 |
+| ART-029 | dryer removal dubai | dryer-removal-dubai | C03 | Published | 2026-07-14 | 2026-07-14 | ~2,750 |
+| ART-030 | dining table removal dubai | dining-table-removal-dubai | C02 | Published | 2026-07-13 | 2026-07-13 | ~2,725 |
+| ART-031 | office desk removal dubai | office-desk-removal-dubai | C05 | Published | 2026-07-13 | 2026-07-13 | ~2,725 |
+| ART-032 | computer disposal dubai | computer-disposal-dubai | C03 | Published | 2026-07-13 | 2026-07-13 | ~2,850 |
+| ART-033 | cheap junk removal dubai | cheap-junk-removal-dubai | C01 | Published | 2026-07-14 | 2026-07-14 | ~2,350 |
+| ART-034 | junk removal quote dubai | junk-removal-quote-dubai | C01 | Published | 2026-07-14 | 2026-07-14 | ~1,750 |
+| ART-035 | residential junk removal dubai | residential-junk-removal-dubai | C01 | Published | 2026-07-14 | 2026-07-14 | ~1,550 |
+| ART-036 | end of tenancy junk removal dubai | end-of-tenancy-junk-removal-dubai | C09 | Published | 2026-07-15 | 2026-07-15 | ~925 |
+| ART-037 | gym equipment removal dubai | gym-equipment-removal-dubai | C03 | Published | 2026-07-15 | 2026-07-15 | ~750 |
+| ART-038 | junk recycling dubai ⚠️ | junk-recycling-donation-dubai | C07 | Published | 2026-07-15 | 2026-07-15 | ~650 |
+| ART-039 | home junk removal dubai | home-junk-removal-dubai | C01 | Published | 2026-07-16 | 2026-07-16 | ~1,550 |
+| ART-040 | villa junk removal dubai | villa-junk-removal-dubai | C01 | Published | 2026-07-16 | 2026-07-16 | ~1,450 |
+| ART-041 | apartment junk removal dubai | apartment-junk-removal-dubai | C01 | Published | 2026-07-16 | 2026-07-16 | ~1,500 |
+| ART-042 | bulky waste collection dubai | bulky-waste-collection-dubai | C01 | Published | 2026-07-17 | 2026-07-17 | 1,188 |
+| ART-043 | furniture removal cost dubai | furniture-removal-cost-dubai | C02 | Published | 2026-07-17 | 2026-07-17 | 1,209 |
+| ART-044 | air conditioner removal dubai | air-conditioner-removal-dubai | C03 | Published | 2026-07-17 | 2026-07-17 | 1,115 |
+| ART-045 | rug and carpet disposal dubai | carpet-removal-dubai | C02 | Published | 2026-07-18 | 2026-07-18 | 1,123 |
+| ART-046 | garden waste disposal dubai | garden-waste-removal-dubai | C06 | Published | 2026-07-18 | 2026-07-18 | 1,063 |
+| ART-047 | restaurant equipment removal dubai | restaurant-equipment-removal-dubai | C05 | Published | 2026-07-18 | 2026-07-18 | 1,011 |
+| ART-048 | scrap metal removal dubai ⚠️ | scrap-metal-removal-dubai | C03 (supplementary) | Published | 2026-07-19 | 2026-07-19 | 1,066 |
+| ART-049 | retail store clearance dubai | retail-shop-clearance-dubai | C05 | Published | 2026-07-19 | 2026-07-19 | 983 |
+| ART-050 | outdoor furniture removal dubai | outdoor-furniture-removal-dubai | C02 | Published | 2026-07-19 | 2026-07-19 | 977 |
+| ART-051 | appliance removal cost dubai | appliance-removal-cost-dubai | C03 | Published | 2026-07-20 | 2026-07-20 | 1,519 |
+| ART-052 | house clearance for expats leaving uae | house-clearance-expats-leaving-uae | C04 | Published | 2026-07-20 | 2026-07-20 | 1,462 |
+| ART-053 | how to dispose of a fridge in dubai | how-to-dispose-of-a-fridge-in-dubai | C03 | Published | 2026-07-20 | 2026-07-20 | 1,390 |
+| ART-054 | full house clearance dubai | full-house-clearance-dubai | C04 | Published | 2026-07-21 | 2026-07-21 | 1,473 |
+| ART-055 | house clearance cost dubai | house-clearance-cost-dubai | C04 | Published | 2026-07-21 | 2026-07-21 | 1,261 |
+| ART-056 | commercial junk removal dubai | commercial-junk-removal-dubai | C05 | Published | 2026-07-21 | 2026-07-21 | 1,234 |
+| ART-057 | office clearance dubai | office-clearance-dubai | C05 | Published | 2026-07-22 | 2026-07-22 | 1,312 |
+| ART-058 | office relocation junk removal dubai | office-relocation-junk-removal-dubai | C05 | Published | 2026-07-22 | 2026-07-22 | 1,212 |
+| ART-059 | office clearance cost dubai | office-clearance-cost-dubai | C05 | Published | 2026-07-22 | 2026-07-22 | 1,197 |
+| ART-060 | decluttering services dubai | decluttering-services-dubai | C08 | Published | 2026-07-23 | 2026-07-23 | 1,353 |
+| ART-061 | end of tenancy clearance cost dubai | end-of-tenancy-clearance-cost-dubai | C09 | Published | 2026-07-23 | 2026-07-23 | 1,244 |
+| ART-062 | how to get your security deposit back dubai | how-to-get-your-security-deposit-back-dubai | C09 | Published | 2026-07-23 | 2026-07-23 | 1,323 |
+| ART-063 | end of tenancy cleaning and clearance dubai | end-of-tenancy-cleaning-and-clearance-dubai | C09 | Published | 2026-07-24 | 2026-07-24 | 1,516 |
+| ART-064 | dubai waste disposal rules ⚠️ | dubai-waste-disposal-rules | C10 | Published | 2026-07-24 | 2026-07-24 | 1,318 |
+| ART-065 | dubai can i leave furniture by the bin | can-i-leave-furniture-by-the-bin-dubai | C10 | Published | 2026-07-24 | 2026-07-24 | 1,254 |
+| ART-066 | weekend junk removal dubai | weekend-junk-removal-dubai | C01 | Published | 2026-07-25 | 2026-07-25 | 1,349 |
+| ART-067 | junk removal truck dubai | junk-removal-truck-dubai | C01 | Published | 2026-07-25 | 2026-07-25 | 1,334 |
+| ART-068 | single item junk removal dubai | single-item-junk-removal-dubai | C01 | Published | 2026-07-25 | 2026-07-25 | 1,312 |
+| ART-069 | garage clean out dubai | garage-clean-out-dubai | C01 | Published | 2026-07-26 | 2026-07-26 | 1,524 |
+| ART-070 | broken furniture removal dubai | broken-furniture-removal-dubai | C02 | Published | 2026-07-26 | 2026-07-26 | 1,478 |
+| ART-071 | freezer removal dubai ⚠️ | freezer-removal-dubai | C03 | Published | 2026-07-26 | 2026-07-26 | 1,553 |
+| ART-072 | dishwasher removal dubai | dishwasher-removal-dubai | C03 | Published | 2026-07-27 | 2026-07-27 | 1,267 |
+| ART-073 | oven removal dubai | oven-removal-dubai | C03 | Published | 2026-07-27 | 2026-07-27 | 1,148 |
+| ART-074 | water heater removal dubai | water-heater-removal-dubai | C03 | Published | 2026-07-27 | 2026-07-27 | 1,114 |
+| ART-075 | relocation clearance dubai | relocation-clearance-dubai | C04 | Published | 2026-07-28 | 2026-07-28 | 1,276 |
+| ART-076 | deceased estate clearance dubai | deceased-estate-clearance-dubai | C04 | Published | 2026-07-28 | 2026-07-28 | 1,125 |
+| ART-077 | hoarder house clearance dubai | hoarder-house-clearance-dubai | C04 | Published | 2026-07-28 | 2026-07-28 | 1,159 |
+| ART-078 | partial house clearance dubai | partial-house-clearance-dubai | C04 | Published | 2026-07-29 | 2026-07-29 | 1,184 |
+| ART-079 | same day house clearance dubai | same-day-house-clearance-dubai | C04 | Published | 2026-07-29 | 2026-07-29 | 945 |
+| ART-080 | downsizing house clearance dubai | downsizing-house-clearance-dubai | C04 | Published | 2026-07-29 | 2026-07-29 | 868 |
+| ART-081 | property clearance before sale dubai | property-clearance-before-sale-dubai | C04 | Published | 2026-07-30 | 2026-07-30 | 1,153 |
+| ART-082 | hotel furniture removal dubai | hotel-furniture-removal-dubai | C05 | Published | 2026-07-30 | 2026-07-30 | 992 |
+| ART-083 | office furniture liquidation dubai | office-furniture-liquidation-dubai | C05 | Published | 2026-07-30 | 2026-07-30 | 973 |
+| ART-084 | junk removal vs skip hire dubai | junk-removal-vs-skip-hire-dubai | C01 | Published | 2026-07-31 | 2026-07-31 | 1,144 |
+| ART-085 | hazardous household waste disposal dubai | hazardous-household-waste-disposal-dubai | C06 | Published | 2026-07-31 | 2026-07-31 | 1,141 |
+| ART-086 | waste disposal cost dubai | waste-disposal-cost-dubai | C06 | Published | 2026-07-31 | 2026-07-31 | 1,058 |
+| ART-087 | paint disposal dubai | paint-disposal-dubai | C06 | Published | 2026-08-01 | 2026-08-01 | 1,116 |
+| ART-088 | battery disposal dubai | battery-disposal-dubai | C06 | Published | 2026-08-01 | 2026-08-01 | 1,084 |
+| ART-089 | moving day waste disposal dubai | moving-day-waste-disposal-dubai | C06 | Published | 2026-08-01 | 2026-08-01 | 1,078 |
+| ART-090 | recycling services dubai | recycling-services-dubai | C07 | Published | 2026-08-02 | 2026-08-02 | 1,275 |
+| ART-091 | decluttering cost dubai | decluttering-cost-dubai | C08 | Published | 2026-08-02 | 2026-08-02 | 1,108 |
+| ART-092 | abandoned tenant belongings removal dubai | abandoned-tenant-belongings-dubai | C09 | Published | 2026-08-02 | 2026-08-02 | 1,127 |
+| ART-093 | move out furniture disposal dubai | move-out-furniture-disposal-dubai | C09 | Published | 2026-08-03 | 2026-08-03 | 1,355 |
+| ART-094 | move out appliance disposal dubai | move-out-appliance-disposal-dubai | C09 | Published | 2026-08-03 | 2026-08-03 | 1,355 |
+| ART-095 | house clearance checklist dubai | house-clearance-checklist-dubai | C04 | Published | 2026-08-03 | 2026-08-03 | 1,232 |
+| ART-096 | how to plan an office clearance | how-to-plan-an-office-clearance-dubai | C05 | Published | 2026-08-04 | 2026-08-04 | 1,410 |
+| ART-097 | waste segregation at home guide | waste-segregation-at-home-dubai | C06 | Published | 2026-08-04 | 2026-08-04 | 1,401 |
+| ART-098 | selling everything before leaving dubai | selling-everything-before-leaving-dubai | C09 | Published | 2026-08-04 | 2026-08-04 | 1,361 |
+| ART-099 | how to dispose of electronics legally in dubai | how-to-dispose-of-electronics-legally-in-dubai | C10 | Published | 2026-08-05 | 2026-08-05 | 1,420 |
+| ART-100 | do you need a permit to remove junk in dubai | do-you-need-a-permit-to-remove-junk-in-dubai | C10 | Published | 2026-08-05 | 2026-08-05 | 1,417 |
+| ART-101 | bookshelf removal dubai | bookshelf-removal-dubai | C02 | Published | 2026-08-05 | 2026-08-05 | 1,429 |
+
+⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
+
+---
+
+## Article Details
+
+Full record per article. `Word Count` is a one-time approximation (nearest 25) taken at registry-build time by
+summing the same fields the site's own `wordCount()` helper in `src/lib/blog.ts` uses (`intro` + `body` +
+`keyTakeaways` + `finalThoughts`, excluding `faqs`/`whyChooseUs`/`cta`) — it is **not** hand-maintained; re-derive it
+from the live component if you need an exact figure. `Internal Links Added` counts the curated `relatedServices` +
+`relatedAreas` link blocks only (in-body contextual links within paragraph spans were not individually audited for
+this build).
+
+### ART-001 — junk-removal-dubai-complete-guide
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal in dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services |
+| Search Intent | Transactional (head term) |
+| URL / Slug | `/blog/junk-removal-dubai-complete-guide` |
+| Status | Published |
+| Publication Date | 2026-07-01 |
+| Last Updated Date | 2026-07-01 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ⚠️ `/blog/junk-removal-dubai-complete-guide-featured.webp` (path fixed 2026-07-14 — **file itself still needs to be added to `public/blog/`**, see Notes) |
+| Meta Title | Junk Removal in Dubai: The Complete 2026 Guide |
+| Meta Description | Your complete 2026 guide to junk removal in Dubai: how it works, what it costs, where your junk goes, and how to choose a reliable, insured same-day crew. |
+| Word Count | ~2,225 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | 2026-07-14: code fixed to reference `/blog/junk-removal-dubai-complete-guide-featured.webp` (removed the shared `hero.jpg` import from `blogContent.ts`, verified `npm run build` still passes) — but the actual WebP file does not yet exist in `public/blog/`, so the image will 404 in production until one is created and added. Same for 2–3 inline images if this article doesn't have any yet. Treat as an open to-do, not fully resolved. |
+
+### ART-002 — junk-removal-cost-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal cost dubai |
+| Topic Cluster | Cluster 01 |
+| Search Intent | Commercial (price-investigation) |
+| URL / Slug | `/blog/junk-removal-cost-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-02 |
+| Last Updated Date | 2026-07-02 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/junk-removal-cost-dubai-featured.webp` |
+| Meta Title | How Much Does Junk Removal Cost in Dubai? (2026 Price Guide) |
+| Meta Description | Junk removal cost in Dubai depends on volume, property type, access, urgency and disposal — not a fixed rate card. See what shapes junk removal prices in Dubai and how to get an accurate flat quote. |
+| Word Count | ~2,300 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Per brand-policy, ensure CTA copy on this page uses approved phrasing (Contact Us / Call Now / etc.) — never "Free Quote". |
+
+### ART-003 — how-to-dispose-of-old-furniture-in-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how to dispose of old furniture in dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal |
+| Search Intent | Informational |
+| URL / Slug | `/blog/how-to-dispose-of-old-furniture-in-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-02 |
+| Last Updated Date | 2026-07-02 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | furniture-removal-dubai, sofa-removal-dubai, junk-removal-dubai, waste-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, jvc, palm-jumeirah, arabian-ranches, jumeirah |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/how-to-dispose-of-old-furniture-in-dubai-featured.webp` |
+| Meta Title | How to Dispose of Old Furniture in Dubai \| 2026 Guide |
+| Meta Description | Learn how to dispose of old furniture in Dubai the right way — donate, resell, recycle or book professional removal. A practical, eco-friendly guide for apartments, villas and offices. |
+| Word Count | ~2,325 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | This keyword was still marked `Not Published` in `KEYWORD_ROADMAP.md` (Cluster 02, #2, Priority 1) before this sync — corrected 2026-07-14. |
+
+### ART-004 — same-day-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | same day junk removal dubai |
+| Topic Cluster | Cluster 01 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/same-day-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-03 |
+| Last Updated Date | 2026-07-03 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | same-day-junk-removal-dubai, junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, downtown-dubai, jvc, arabian-ranches |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/same-day-junk-removal-dubai-featured.webp` |
+| Meta Title | Same Day Junk Removal Dubai \| How Fast Can It Be Collected? |
+| Meta Description | Same day junk removal in Dubai means an insured crew clears your furniture, appliances and clutter within hours of booking. See how fast collection works, what can be taken today, and how to book urgent junk removal in Dubai. |
+| Word Count | ~2,725 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-005 — office-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office junk removal dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/office-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-03 |
+| Last Updated Date | 2026-07-03 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, downtown-dubai, dubai-marina, jbr |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/office-junk-removal-dubai-featured.webp` |
+| Meta Title | Office Junk Removal Dubai \| Complete Guide for Businesses |
+| Meta Description | Office junk removal in Dubai for businesses: clear old furniture, cubicles, filing cabinets, IT equipment and e-waste with an insured crew. After-hours collection, responsible recycling and Dubai Municipality compliance across Business Bay, DIFC and beyond. |
+| Word Count | ~2,550 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | No dedicated `/commercial-junk-removal-dubai/` service page exists yet — this article currently links up to the general `junk-removal-dubai` service page instead. Re-point once Cluster 05's pillar service page is built. |
+
+### ART-006 — furniture-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | furniture disposal dubai |
+| Topic Cluster | Cluster 02 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/furniture-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-04 |
+| Last Updated Date | 2026-07-04 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, business-bay, downtown-dubai |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/furniture-disposal-dubai-featured.webp` |
+| Meta Title | Furniture Disposal Dubai \| The Right Way to Get Rid of Old Furniture |
+| Meta Description | A practical guide to furniture disposal in Dubai: when to recycle, donate or dispose, how to get rid of sofas, beds, mattresses and wardrobes responsibly, Dubai Municipality rules, and the common mistakes to avoid. |
+| Word Count | ~2,525 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-007 — warehouse-junk-removal-dubai ⚠️
+| Field | Value |
+|---|---|
+| Primary Keyword | warehouse junk removal dubai |
+| Topic Cluster | **Out of scope** (construction/industrial/warehouse vertical) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/warehouse-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-04 |
+| Last Updated Date | 2026-07-04 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-investment-park, business-bay, dubai-south, dubai-production-city, difc |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/warehouse-junk-removal-dubai-featured.webp` |
+| Meta Title | Warehouse Junk Removal Dubai \| Safe Commercial Cleanouts |
+| Meta Description | Warehouse junk removal in Dubai for businesses: clear pallets, packaging, shelving, machinery and scrap safely and efficiently. Industrial cleanouts, relocation and end-of-lease clearances with responsible recycling and Dubai Municipality compliance. |
+| Word Count | ~2,300 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **CLAUDE.md hard rule**: "Never add pages/services for construction, renovation, or demolition waste/debris removal — out of business scope." `KEYWORD_ROADMAP.md` marks this exact keyword `COMPLETED (out of scope — do not use as precedent)`. Do not write further warehouse/industrial content off this article's pattern. Flag to the business owner — this article may need to be reviewed for scope alignment. |
+
+### ART-008 — mattress-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | mattress removal dubai |
+| Topic Cluster | Cluster 02 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/mattress-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-05 |
+| Last Updated Date | 2026-07-05 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai, waste-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/mattress-removal-dubai-featured.webp` |
+| Meta Title | Mattress Removal Dubai \| Easy Old Mattress Disposal & Recycling |
+| Meta Description | Mattress removal in Dubai made easy: an insured crew lifts, hauls and responsibly disposes of old mattresses from apartments, villas and hotels — often same day. See how disposal, recycling, hygiene and Dubai Municipality compliance work. |
+| Word Count | ~2,650 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-009 — appliance-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | appliance removal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/appliance-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-05 |
+| Last Updated Date | 2026-07-05 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, waste-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/appliance-removal-dubai-featured.webp` |
+| Meta Title | Appliance Removal Dubai \| Safe Old Appliance Disposal & Recycling |
+| Meta Description | Appliance removal in Dubai done safely: an insured crew disconnects and hauls away old fridges, washing machines, dryers, dishwashers, ovens and AC units for recycling — often same day. See how disposal, e-waste recycling and Dubai Municipality compliance work. |
+| Word Count | ~2,725 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Does not link to the `appliance-disposal-dubai` service page (its own conceptual pillar) — links to the general junk-removal/furniture pages instead. Worth reviewing internal-link targeting. |
+
+### ART-010 — garbage-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | garbage removal dubai |
+| Topic Cluster | Cluster 01 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/garbage-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-06 |
+| Last Updated Date | 2026-07-06 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/garbage-removal-dubai-featured.webp` |
+| Meta Title | Garbage Removal Dubai \| Home & Business Waste Collection |
+| Meta Description | Professional garbage removal in Dubai for homes, villas, apartments and offices. Insured crews collect, lift and responsibly dispose of your waste — often same day. WhatsApp us to book a pickup. |
+| Word Count | ~2,590 (computed exactly during extraction sample-check) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Sample-verified article — word count here was computed exactly (not estimated) to calibrate the estimates used elsewhere in this registry. |
+
+### ART-011 — waste-collection-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | waste collection dubai |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/waste-collection-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-06 |
+| Last Updated Date | 2026-07-06 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/waste-collection-dubai-featured.webp` |
+| Meta Title | Waste Collection Dubai \| Residential & Commercial Pickup |
+| Meta Description | Reliable waste collection in Dubai for homes and businesses. Insured crews clear general, recyclable, bulky and garden waste — one-off or scheduled, often same day. WhatsApp us to arrange a collection. |
+| Word Count | ~2,875 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-012 — rubbish-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | rubbish removal dubai |
+| Topic Cluster | Cluster 01 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/rubbish-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-07 |
+| Last Updated Date | 2026-07-07 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/rubbish-removal-dubai-featured.webp` |
+| Meta Title | (uses default `title`, no distinct `seoTitle` override captured — verify in file) |
+| Meta Description | Fast, professional rubbish removal in Dubai for homes and businesses. Insured crews clear household, villa, apartment and office rubbish, do the heavy lifting and dispose of it responsibly — often same day. WhatsApp us to book a pickup. |
+| Word Count | ~2,850 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-013 — garbage-collection-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | garbage collection dubai |
+| Topic Cluster | Cluster 01 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/garbage-collection-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-07 |
+| Last Updated Date | 2026-07-07 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/garbage-collection-dubai-featured.webp` |
+| Meta Title | Garbage Collection Dubai \| Home & Commercial Pickup |
+| Meta Description | Reliable garbage collection in Dubai for homes and commercial properties. Insured crews handle household and business garbage on a daily, scheduled or on-demand basis — segregated, recycled and compliantly disposed. WhatsApp us to schedule a pickup. |
+| Word Count | ~2,850 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-014 — rubbish-collection-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | rubbish collection dubai |
+| Topic Cluster | Cluster 01 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/rubbish-collection-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-08 |
+| Last Updated Date | 2026-07-08 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/rubbish-collection-dubai-featured.webp` |
+| Meta Title | Rubbish Collection Dubai \| Homes & Businesses |
+| Meta Description | Reliable rubbish collection in Dubai for homes and businesses. Insured crews clear household, apartment, villa, office and commercial rubbish, bulky waste and property cleanups — same-day or scheduled, recycled and compliantly disposed. WhatsApp us to arrange a collection. |
+| Word Count | ~2,875 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-015 — junk-collection-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk collection dubai |
+| Topic Cluster | Cluster 01 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/junk-collection-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-08 |
+| Last Updated Date | 2026-07-08 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, downtown-dubai, arabian-ranches |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/junk-collection-dubai-featured.webp` |
+| Meta Title | Junk Collection Dubai \| Homes & Commercial Pickup |
+| Meta Description | Professional junk collection in Dubai for homes and commercial properties. Insured crews collect household, bulk and commercial junk — same-day or scheduled, sorted, recycled and compliantly disposed. WhatsApp us to book a pickup. |
+| Word Count | ~2,825 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-016 — junk-pickup-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk pickup dubai |
+| Topic Cluster | Cluster 01 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/junk-pickup-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-09 |
+| Last Updated Date | 2026-07-09 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, downtown-dubai, palm-jumeirah |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/junk-pickup-dubai-featured.webp` |
+| Meta Title | Junk Pickup Dubai \| Fast Home & Business Pickup |
+| Meta Description | Fast, professional junk pickup in Dubai for homes and businesses. Insured crews pick up furniture, appliances and bulky waste — same-day or scheduled, recycled and compliantly disposed. WhatsApp us to book a pickup. |
+| Word Count | ~2,725 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-017 — junk-removal-near-me-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal near me |
+| Topic Cluster | Cluster 01 |
+| Search Intent | Transactional (local intent) |
+| URL / Slug | `/blog/junk-removal-near-me-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-09 |
+| Last Updated Date | 2026-07-09 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, downtown-dubai, arabian-ranches |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/junk-removal-near-me-dubai-featured.webp` |
+| Meta Title | Junk Removal Near Me Dubai \| Reliable Local Service |
+| Meta Description | Searching junk removal near me in Dubai? Learn how to choose a reliable local collection service — licensing, flat pricing, recycling, same-day response and area coverage. WhatsApp us to arrange a nearby pickup. |
+| Word Count | ~2,700 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-018 — old-furniture-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | old furniture removal dubai |
+| Topic Cluster | Cluster 02 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/old-furniture-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-10 |
+| Last Updated Date | 2026-07-10 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/old-furniture-removal-dubai-featured.webp` |
+| Meta Title | (verify `seoTitle` in file — not distinctly captured in this pass) |
+| Meta Description | Professional old furniture removal in Dubai for homes and offices — sofa, bed, wardrobe and desk pickup from apartments and villas, with recycling, donation and compliant disposal. WhatsApp us to book a pickup. |
+| Word Count | ~2,675 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Near-duplicate risk: very close to ART-006 (furniture-disposal-dubai) and ART-018 itself vs ART-003. Confirm all three stay differentiated per the intent guardrails in `KEYWORD_ROADMAP.md`. |
+
+### ART-019 — household-appliance-pickup-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | household appliance pickup dubai |
+| Topic Cluster | Cluster 03 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/household-appliance-pickup-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-10 |
+| Last Updated Date | 2026-07-10 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, same-day-junk-removal-dubai, waste-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/household-appliance-pickup-dubai-featured.webp` |
+| Meta Title | Household Appliance Pickup Dubai \| Safe Collection |
+| Meta Description | Household appliance pickup in Dubai made simple — an insured crew collects and hauls away old fridges, washing machines, ovens and AC units from apartments and villas, often same day, with responsible recycling. WhatsApp us to book a pickup. |
+| Word Count | ~2,775 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-020 — mattress-pickup-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | mattress pickup dubai |
+| Topic Cluster | Cluster 02 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/mattress-pickup-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-11 |
+| Last Updated Date | 2026-07-11 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, palm-jumeirah |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/mattress-pickup-dubai-featured.webp` |
+| Meta Title | Mattress Pickup Dubai \| Professional Bed & Mattress Collection |
+| Meta Description | Mattress pickup in Dubai made simple — an insured crew collects old mattresses, bed bases and frames from apartments, villas and hotels, often same day, with responsible recycling and donation. WhatsApp us to book a mattress collection. |
+| Word Count | ~2,625 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-021 — office-furniture-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office furniture removal dubai |
+| Topic Cluster | Cluster 05 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/office-furniture-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-11 |
+| Last Updated Date | 2026-07-11 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | business-bay, difc, downtown-dubai, dubai-internet-city, dubai-marina |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/office-furniture-removal-dubai-featured.webp` |
+| Meta Title | Office Furniture Removal Dubai \| Commercial Collection |
+| Meta Description | Efficient office furniture removal in Dubai — an insured crew collects desks, chairs, workstations, meeting tables and storage for relocations, fit-outs and downsizing, with after-hours scheduling and responsible disposal. WhatsApp us to book a collection. |
+| Word Count | ~2,575 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-022 — sofa-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | sofa removal dubai |
+| Topic Cluster | Cluster 02 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/sofa-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-12 |
+| Last Updated Date | 2026-07-12 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, jbr, business-bay, arabian-ranches, jumeirah |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/sofa-removal-dubai-featured.webp` |
+| Meta Title | (verify `seoTitle` in file — not distinctly captured in this pass) |
+| Meta Description | Professional sofa removal in Dubai — an insured crew lifts and hauls away old sofas, sectionals, couches, recliners and sofa beds from any apartment, villa or office. Flat, upfront price, same-day slots, responsible donation and recycling. WhatsApp us to book a pickup. |
+| Word Count | ~2,600 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Corresponds to the live `sofa-removal-dubai` **service** page too — this blog article is informational/supporting content, not a competing page; keep it linking up to the service page as primary CTA. |
+
+### ART-023 — refrigerator-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | refrigerator removal dubai |
+| Topic Cluster | Cluster 03 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/refrigerator-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-12 |
+| Last Updated Date | 2026-07-12 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, jbr, business-bay, arabian-ranches, jumeirah |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/refrigerator-removal-dubai-featured.webp` |
+| Meta Title | Refrigerator Removal Dubai \| Safe Fridge Collection |
+| Meta Description | Professional refrigerator removal in Dubai — an insured crew safely collects old fridges, freezers, side-by-sides and mini-bars from any apartment, villa or office, with certified refrigerant handling, recycling and Dubai Municipality-compliant disposal. WhatsApp us to book a pickup. |
+| Word Count | ~2,575 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | — |
+
+### ART-024 — washing-machine-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | washing machine removal dubai |
+| Topic Cluster | Cluster 03 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/washing-machine-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-13 |
+| Last Updated Date | 2026-07-13 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, jbr, business-bay, arabian-ranches, jumeirah |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/washing-machine-removal-dubai-featured.webp` |
+| Meta Title | Washing Machine Removal Dubai \| Safe Washer Collection |
+| Meta Description | Professional washing machine removal in Dubai — an insured crew safely disconnects, drains and hauls old washers, washer-dryers and laundry equipment from any apartment, villa or office, with responsible recycling and Dubai Municipality-compliant disposal. WhatsApp us to book a pickup. |
+| Word Count | ~2,725 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | This keyword was still marked `Not Published` in `KEYWORD_ROADMAP.md` (Cluster 03, #1, Priority 1) before this sync — corrected 2026-07-14. |
+
+### ART-025 — bed-removal-dubai ⚠️
+| Field | Value |
+|---|---|
+| Primary Keyword | bed removal dubai |
+| Topic Cluster | Cluster 02 (nearest match — not an exact roadmap keyword) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/bed-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-13 |
+| Last Updated Date | 2026-07-13 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, jumeirah |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/bed-removal-dubai-featured.webp` |
+| Meta Title | Bed Removal Dubai \| Bed Frame & Headboard Collection |
+| Meta Description | Professional bed removal in Dubai — an insured crew disassembles and hauls away old bed frames, headboards, divans and bunk beds from any apartment, villa or office. Flat, upfront price, same-day slots, responsible donation and recycling. WhatsApp us to book a pickup. |
+| Word Count | ~2,725 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **UNTRACKED at publish time.** "bed removal dubai" was not in `KEYWORD_ROADMAP.md` under any exact string — closest tracked entry is Cluster 02 "bed frame removal dubai". Added to `KEYWORD_ROADMAP.md`'s Published Keywords list on 2026-07-14 as a supplementary entry. Also near-duplicate risk against "bed frame removal dubai" and "bunk bed removal dubai" (both still Not Published, C02) — differentiate clearly before writing those. |
+
+### ART-026 — wardrobe-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | wardrobe removal dubai |
+| Topic Cluster | Cluster 02 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/wardrobe-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-14 |
+| Last Updated Date | 2026-07-14 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, jumeirah |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/wardrobe-removal-dubai-featured.webp` |
+| Meta Title | Wardrobe Removal Dubai \| Old Wardrobe & Cabinet Collection |
+| Meta Description | Professional wardrobe removal in Dubai — an insured crew dismantles and hauls away old wardrobes, cabinets, chests and closets from any apartment, villa or office. Flat, upfront price, same-day slots, responsible donation and recycling. WhatsApp us to book a pickup. |
+| Word Count | ~2,725 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | This keyword was still marked `Not Published` in `KEYWORD_ROADMAP.md` (Cluster 02, #4, Priority 2) before this sync — corrected 2026-07-14. |
+
+### ART-027 — electronics-disposal-dubai ⚠️
+| Field | Value |
+|---|---|
+| Primary Keyword | electronics disposal dubai |
+| Topic Cluster | Cluster 03 (nearest match — not an exact roadmap keyword) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/electronics-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-13 |
+| Last Updated Date | 2026-07-13 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, difc, downtown-dubai, jvc |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/electronics-disposal-dubai-featured.webp` |
+| Meta Title | Electronics Disposal Dubai \| E-Waste Removal & Recycling |
+| Meta Description | Responsible electronics disposal in Dubai — an insured crew collects household and office e-waste, from TVs, computers and phones to printers and IT equipment, with data-safe handling, certified recycling and Dubai Municipality-compliant disposal. WhatsApp us to book a pickup. |
+| Word Count | ~2,475 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **UNTRACKED at publish time.** Not in `KEYWORD_ROADMAP.md` under any exact string — closest are "electronics recycling dubai" and "e waste pickup dubai" (C03). Added to `KEYWORD_ROADMAP.md`'s Published Keywords list on 2026-07-14 as a supplementary entry. Broad scope (TVs, computers, phones, printers) overlaps with ART-028 (tv-disposal-dubai) and ART-032 (computer-disposal-dubai) — confirm this article doesn't cannibalize those two on the same sub-intents. |
+
+### ART-028 — tv-disposal-dubai ⚠️
+| Field | Value |
+|---|---|
+| Primary Keyword | tv disposal dubai |
+| Topic Cluster | Cluster 03 (nearest match — not an exact roadmap keyword) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/tv-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-14 |
+| Last Updated Date | 2026-07-14 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, difc, downtown-dubai, jvc |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/tv-disposal-dubai-featured.webp` |
+| Meta Title | TV Disposal Dubai \| Old Television Removal & Recycling |
+| Meta Description | Responsible TV disposal in Dubai — an insured crew collects and recycles old LED, LCD, OLED, smart and CRT televisions from any home or office, with careful screen handling, certified recycling and Dubai Municipality-compliant disposal. WhatsApp us to book a pickup. |
+| Word Count | ~2,775 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **UNTRACKED + near-duplicate risk.** "tv disposal dubai" is very close to two still-unpublished roadmap keywords: "tv removal dubai" and "old television disposal dubai" (both Cluster 03). Added to `KEYWORD_ROADMAP.md`'s Published Keywords list on 2026-07-14 **and** the two close-variant Cluster 03 rows were annotated as cannibalization risks — do not write either of those two without deliberately differentiating the angle from this article (this one already covers LED/LCD/OLED/CRT screen handling broadly). |
+
+### ART-029 — dryer-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | dryer removal dubai |
+| Topic Cluster | Cluster 03 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/dryer-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-14 |
+| Last Updated Date | 2026-07-14 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, jbr, business-bay, arabian-ranches, jumeirah |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/dryer-removal-dubai-featured.webp` |
+| Meta Title | Dryer Removal Dubai \| Safe Tumble Dryer Collection |
+| Meta Description | Professional dryer removal in Dubai — an insured crew safely unstacks, disconnects and hauls old tumble dryers, condenser, heat-pump and washer-dryer units from any apartment, villa or office, with responsible recycling and Dubai Municipality-compliant disposal. WhatsApp us to book a pickup. |
+| Word Count | ~2,750 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | This keyword was still marked `Not Published` in `KEYWORD_ROADMAP.md` (Cluster 03, #9, Priority 2) before this sync — corrected 2026-07-14. |
+
+### ART-030 — dining-table-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | dining table removal dubai |
+| Topic Cluster | Cluster 02 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/dining-table-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-13 |
+| Last Updated Date | 2026-07-13 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, jbr, business-bay, arabian-ranches, jumeirah |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/dining-table-removal-dubai-featured.webp` |
+| Meta Title | Dining Table Removal Dubai \| Safe Pickup & Disposal |
+| Meta Description | Professional dining table removal in Dubai — an insured crew safely dismantles and hauls wooden, glass and marble dining tables and chairs from any apartment or villa, with responsible recycling and donation where suitable. WhatsApp us to book a pickup. |
+| Word Count | ~2,725 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | This keyword was still marked `Not Published` in `KEYWORD_ROADMAP.md` (Cluster 02, #6, Priority 2) before this sync — corrected 2026-07-14. |
+
+### ART-031 — office-desk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office desk removal dubai |
+| Topic Cluster | Cluster 05 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/office-desk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-13 |
+| Last Updated Date | 2026-07-13 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | business-bay, difc, downtown-dubai, dubai-internet-city, dubai-design-district |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/office-desk-removal-dubai-featured.webp` |
+| Meta Title | Office Desk Removal Dubai \| Professional Collection |
+| Meta Description | Professional office desk removal in Dubai — an insured crew dismantles and hauls workstation clusters, executive, glass-top and reception desks from any office or home office, with responsible resale, donation and recycling. WhatsApp us to book a pickup. |
+| Word Count | ~2,725 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | This keyword was still marked `Not Published` in `KEYWORD_ROADMAP.md` (Cluster 05, #6, Priority 2) before this sync — corrected 2026-07-14. |
+
+### ART-032 — computer-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | computer disposal dubai |
+| Topic Cluster | Cluster 03 |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/computer-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-13 |
+| Last Updated Date | 2026-07-13 |
+| Internal Links Added | 10 (5 services + 5 areas) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, dubai-internet-city, dubai-marina, jvc |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/computer-disposal-dubai-featured.webp` |
+| Meta Title | Computer Disposal Dubai \| E-Waste Collection & Recycling |
+| Meta Description | Responsible computer disposal in Dubai — an insured crew collects home PCs, office desktops and IT equipment, handles data securely, and routes everything for certified e-waste recycling to Dubai Municipality standards. WhatsApp us to book a pickup. |
+| Word Count | ~2,850 (approx.) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | This keyword was still marked `Not Published` in `KEYWORD_ROADMAP.md` (Cluster 03, #16, Priority 2) before this sync — corrected 2026-07-14. Overlaps in scope with ART-027 (electronics-disposal-dubai) — confirm differentiated angle (this one is PC/IT-specific; ART-027 is broad e-waste). |
+
+### ART-033 — cheap-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | cheap junk removal dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/cheap-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-14 |
+| Last Updated Date | 2026-07-14 |
+| Internal Links Added | 10 (5 services + 5 areas) + 2 in-body links to `junk-removal-cost-dubai` (differentiation) and `junk-removal-dubai` service page |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/cheap-junk-removal-dubai-featured.webp` — resolved 2026-07-14, see the Image Sourcing Report below. |
+| Meta Title | Cheap Junk Removal Dubai \| Affordable & Reliable Pickup |
+| Meta Description | Looking for cheap junk removal in Dubai? Learn how genuine low prices are built, which shortcuts to avoid, and how to book an affordable, insured crew without the risk of hidden fees or fly-tipping. |
+| Word Count | ~2,350 (approx., estimated from the full object literal at write-time — not independently re-verified against the live `wordCount()` helper) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Deliberately differentiated from ART-002 (`junk-removal-cost-dubai`, "what determines the price") — this article covers "how to get the price down safely" instead, and links to ART-002 for the full cost-factor breakdown rather than repeating it, per the cannibalization guardrail in `KEYWORD_ROADMAP.md`. All three images sourced, downloaded and verified real (see Image Sourcing Report below) — first article built under the new `ARTICLE_STANDARDS.md` §40 Image Standards. **Retroactive QA Gate (§42) run 2026-07-14, see below — failed on first pass, fixed, now passes clean.** |
+
+**QA Gate Result (§42) — retroactive pass, 2026-07-14:** This article was written *before* `ARTICLE_STANDARDS.md` existed this session, so it wasn't held to its rules originally. Running the gate after the fact found real defects: 33 em dashes (limit: 1) and 6 banned filler words (`really`, `simply`, `ultimately`, `truly`, `extremely`, `very`) throughout the body/FAQs — fully rewritten to zero of each, verified by grep. Also found 2 FAQ questions that duplicated pre-existing FAQs on sibling articles ART-002 ("does same-day cost more," "how to get the cheapest price") almost word-for-word in substance — both replaced with genuinely distinct questions (negotiating price, minimum charge). All other checks (1–11, 14–18) passed without changes. Final state: 0 em dashes, 0 banned filler words, 0 banned CTA phrases, 8 unique FAQs with no cross-article duplication, build green.
+
+**Image Sourcing Report (§40, requirement 15):**
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| Featured | Two uniformed movers loading furniture into a van on a sunny urban street | Pexels, photographer RDNE Stock project — [pexels.com/photo/7464689](https://www.pexels.com/photo/man-in-blue-long-sleeve-shirt-sitting-on-green-car-seat-7464689/) — Pexels License (free for commercial use, no attribution required) | `public/blog/cheap-junk-removal-dubai-featured.webp` | "Two uniformed movers loading furniture into a van on a sunny street, representing an affordable junk removal collection in Dubai" | `cheap-junk-removal-dubai-featured.webp` |
+| Inline 1 | Close-up of hands typing a text message on a smartphone | Pexels, photographer RDNE Stock project — [pexels.com/photo/4921398](https://www.pexels.com/photo/close-up-shot-of-a-person-sending-text-message-4921398/) — Pexels License | `public/blog/cheap-junk-removal-dubai-flat-price-quote.webp` | "Close-up of a person's hands typing a message on a smartphone to arrange a junk removal price in Dubai" | `cheap-junk-removal-dubai-flat-price-quote.webp` |
+| Inline 2 | Three cardboard boxes labelled "Keep," "Donate," "Trash" for home decluttering | Pexels, photographer RDNE Stock project — [pexels.com/photo/8581372](https://www.pexels.com/photo/assortment-of-items-on-carton-boxes-8581372/) — Pexels License | `public/blog/cheap-junk-removal-dubai-sorted-recycling.webp` | "Cardboard boxes labelled Keep, Donate and Trash for sorting household items before an affordable junk removal collection" | `cheap-junk-removal-dubai-sorted-recycling.webp` |
+
+Technical processing: all three downloaded directly from Pexels' CDN using `?auto=compress&cs=tinysrgb&w=1400&fm=webp` query
+parameters — the CDN serves genuine `image/webp` (verified via `Content-Type` header and `file` command) at ~1400px
+on the long edge, already compressed (56KB–194KB per file). This was necessary because no local image conversion
+tooling (ImageMagick, cwebp, ffmpeg, Python/Pillow) is available in this environment — see `ARTICLE_STANDARDS.md` §40,
+requirement 7. No duplicate image reuse: verified none of these three Pexels photo IDs appear elsewhere in
+`blogContent.ts`.
+
+### ART-034 — junk-removal-quote-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal quote dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/junk-removal-quote-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-14 |
+| Last Updated Date | 2026-07-14 |
+| Internal Links Added | 10 (5 services + 5 areas) + 4 in-body links (`junk-removal-cost-dubai`, `cheap-junk-removal-dubai`, `dubai-marina`, `business-bay`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, palm-jumeirah, downtown-dubai |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/junk-removal-quote-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Junk Removal Quote Dubai \| How to Get an Accurate Price |
+| Meta Description | See how a junk removal quote in Dubai works: what to send, what it should include, and the questions worth asking before you book. |
+| Word Count | ~1,750 (approx., estimated from the object literal at write-time) — deliberately leaner than ART-033/ART-002; the topic (the quote *process*, not pricing factors) is fully answered without padding, per `ARTICLE_STANDARDS.md` §11 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Third article in the "quote/cost/cheap" cluster within Cluster 01 — deliberately distinct from ART-002 (`junk-removal-cost-dubai`, what determines the price) and ART-033 (`cheap-junk-removal-dubai`, how to get it affordably). This one covers the *request-and-evaluation process*: what to send, what a legitimate quote includes, how to compare quotes, and red flags. Cross-links to both sibling articles rather than repeating their content. **Retroactive QA Gate (§42) run 2026-07-14, see below — failed on first pass on a rule I hadn't checked for, fixed, now passes clean.** |
+
+**QA Gate Result (§42) — retroactive pass, 2026-07-14:** My original per-article grep check omitted "actually" from the §17 banned-filler-word list I searched for, so 8 real instances shipped undetected (in the excerpt, seoDescription, an H2 heading, a caption, and body/FAQ/finalThoughts text) — all rewritten out, verified by grep with the corrected word list. Also found the exact phrase "request a quote" in FAQ body copy (CLAUDE.md bans this "anywhere in copy," not just in CTAs) — reworded. Also found the FAQ "Does a same-day booking get a different quote?" duplicated ART-002's/ART-033's same-day-pricing FAQ in substance — replaced with a genuinely distinct question (recurring/scheduled collections) before this note was even written, during initial cross-article FAQ review. Zero em dashes confirmed clean on both the original pass and re-check. Final state: 0 em dashes, 0 banned filler words, 0 banned CTA phrases (including body copy), 8 unique FAQs with no cross-article duplication, build green.
+
+**Image Sourcing Report (§40, requirement 15):**
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| Featured | Woman sitting among moving boxes, smiling while messaging on a smartphone | Pexels, photographer SHVETS production — [pexels.com/photo/7203850](https://www.pexels.com/photo/excited-young-woman-messaging-on-smartphone-sitting-on-floor-near-boxes-after-relocation-7203850/) — Pexels License (free commercial use) | `public/blog/junk-removal-quote-dubai-featured.webp` | "A woman sitting among moving boxes, smiling while messaging on a smartphone to arrange a junk removal collection in Dubai" | `junk-removal-quote-dubai-featured.webp` |
+| Inline 1 | Close-up of hands holding a checklist clipboard | Pexels, photographer RDNE Stock project — [pexels.com/photo/8293635](https://www.pexels.com/photo/8293635/) — Pexels License | `public/blog/junk-removal-quote-dubai-checklist.webp` | "Close-up of hands holding a checklist clipboard, used for reviewing questions before accepting a junk removal quote in Dubai" | `junk-removal-quote-dubai-checklist.webp` |
+| Inline 2 | Two people lifting a sofa together in an apartment | Pexels, photographer Blue Bird — [pexels.com/photo/a-couple-lifting-a-couch-7218600](https://www.pexels.com/photo/a-couple-lifting-a-couch-7218600/) — Pexels License | `public/blog/junk-removal-quote-dubai-collection-day.webp` | "Two people lifting a sofa together in an apartment, illustrating the labour included in a junk removal collection in Dubai" | `junk-removal-quote-dubai-collection-day.webp` |
+
+Technical processing: same method as ART-033 — downloaded via Pexels' CDN with `?auto=compress&cs=tinysrgb&w=1400&fm=webp`,
+verified genuine `image/webp` output (41KB–76KB, ~1400px long edge). Verified none of these three photo IDs, and none
+of the three used in ART-033, are reused here (checked via grep across `blogContent.ts` before downloading).
+
+### ART-035 — residential-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | residential junk removal dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/residential-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-14 |
+| Last Updated Date | 2026-07-14 |
+| Internal Links Added | 10 (5 services + 5 areas) + 5 in-body links (`junk-removal-quote-dubai`, `same-day-junk-removal-dubai`, `dubai-marina`, `jvc`, `arabian-ranches`, `dubai-hills-estate`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, dubai-hills-estate, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/residential-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Residential Junk Removal Dubai \| What's Included |
+| Meta Description | What does residential junk removal in Dubai include? See typical items covered, what's excluded, and how it works across apartments, villas and townhouses. |
+| Word Count | ~1,550 (approx., estimated from the object literal at write-time) — a scope-definition article; genuinely answered without padding into territory reserved for the not-yet-published property-type-specific keywords (villa/apartment/home junk removal dubai) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Fourth article in Cluster 01's opening run, distinct from the quote/cost/cheap trio: this one defines *scope* (what's included vs. excluded) rather than price or process. Explicitly states the construction/renovation/demolition exclusion from `CLAUDE.md` as reader-facing content, not just an internal rule, which doubles as brand-scope reinforcement. Deliberately kept property-type coverage (apartments vs. villas) at summary depth so it doesn't preempt the content that "villa junk removal dubai," "apartment junk removal dubai," and "home junk removal dubai" (still Not Published, same cluster) will need when they're written. **Retroactive QA Gate (§42) run 2026-07-14, see below — failed on first pass on a rule I hadn't checked for, fixed, now passes clean.** |
+
+**QA Gate Result (§42) — retroactive pass, 2026-07-14:** Same gap as ART-034: "actually" was missing from my original filler-word grep, and 1 real instance shipped in the excerpt — fixed. Also found the FAQ "What happens to items after a residential collection?" duplicated ART-001's "What happens to the items after they're collected?" almost word-for-word (same sorting/donation/recycling facts) — replaced with a genuinely distinct question (booking on behalf of a relative). Zero em dashes and zero banned CTA phrases confirmed clean on both passes. Final state: 0 em dashes, 0 banned filler words, 0 banned CTA phrases, 7 unique FAQs with no cross-article duplication, build green.
+
+**Image Sourcing Report (§40, requirement 15):**
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| Featured | Bright, empty residential living room, wood floor and ceiling fan | Pexels, photographer Curtis Adams — [pexels.com/photo/empty-living-room-6835103](https://www.pexels.com/photo/empty-living-room-6835103/) — Pexels License (free commercial use) | `public/blog/residential-junk-removal-dubai-featured.webp` | "Bright, empty residential living room with wooden flooring and a ceiling fan after a household clear-out in Dubai" | `residential-junk-removal-dubai-featured.webp` |
+| Inline 1 | Modern high-rise apartment building exterior, ground-level view | Pexels, photographer summe 刘 — [pexels.com/photo/modern-high-rise-apartment-building-exterior-33619255](https://www.pexels.com/photo/modern-high-rise-apartment-building-exterior-33619255/) — Pexels License | `public/blog/residential-junk-removal-dubai-apartment.webp` | "Modern high-rise residential apartment building in Dubai photographed from ground level against a clear sky" | `residential-junk-removal-dubai-apartment.webp` |
+| Inline 2 | Modern villa exterior with fenced garden and lawn | Pexels, photographer Max Vakhtbovych — [pexels.com/photo/exterior-of-fenced-modern-villa-in-suburb-area-7031594](https://www.pexels.com/photo/exterior-of-fenced-modern-villa-in-suburb-area-7031594/) — Pexels License | `public/blog/residential-junk-removal-dubai-villa.webp` | "Modern villa exterior with a fenced garden and manicured lawn in a Dubai residential community" | `residential-junk-removal-dubai-villa.webp` |
+
+Technical processing: same Pexels CDN WebP pipeline as ART-033/034. The first villa candidate sourced (an aerial
+pool/garden shot, photo 33976202) compressed poorly even at reduced quality settings (326KB+ due to fine texture
+detail) and was swapped for a simpler ground-level villa exterior (7031594, 206KB) that better satisfies §40
+requirement 7's "reasonable file size" bar — worth remembering that aerial/high-texture photos are a bad fit for this
+CDN-compression approach even when the scene is otherwise right. Verified none of the three final photo IDs are
+reused anywhere else in `blogContent.ts`, including the six images used in ART-033/034.
+
+### ART-036 — end-of-tenancy-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | end of tenancy junk removal dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (#2, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/end-of-tenancy-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-15 |
+| Last Updated Date | 2026-07-15 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 in-body links (`same-day-junk-removal-dubai`, `residential-junk-removal-dubai`, `house-clearance-dubai`) |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, downtown-dubai, jbr |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/end-of-tenancy-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | End of Tenancy Junk Removal Dubai \| Move-Out Checklist |
+| Meta Description | Moving out of a Dubai rental? This end-of-tenancy checklist covers what to clear, when to book junk removal, and how it fits around your handover date. |
+| Word Count | ~925 (approx., intro+body+keyTakeaways scope matching the live `wordCount()` helper; excludes faqs/cta/related-link text) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | First article to open Cluster 09 (End of Tenancy & Move-Out Clearance) — pillar service page not yet built (see `KEYWORD_ROADMAP.md` Future Service Pages). This is the first of the three 2026-07-15 articles selected deliberately to avoid the "garbage/waste/rubbish" synonym cluster already flagged as a cannibalization risk. **QA Gate (§42) run 2026-07-15 before shipping** — found 1 banned filler word (`simply`, but no — see result below) — see full result below. |
+
+**QA Gate Result (§42) — 2026-07-15, run before publish this time (not retroactive):** First-pass grep against the full §17 word list (copied verbatim, not retyped) found the em-dash count at 2 (limit 1) — one instance in the move-out checklist bullet, one in an FAQ answer — fixed by rewording the checklist bullet to a comma clause and keeping the FAQ's em dash as the article's one allowed instance. Zero banned filler words, zero banned CTA phrases found on this article specifically (the filler-word hits that session found were in ART-037/038, not this one). Internal links (5 services, 5 areas, 3 in-body blog links) verified against live `SERVICES`/`AREAS`/`BLOG_POSTS` slugs by grep — all resolve. FAQs cross-checked against the closest sibling (`residential-junk-removal-dubai`, ART-035) — no near-duplicate questions found. Meta title/description verified unique across all 38 articles via script. Build green. Final state: 1 em dash, 0 banned filler words, 0 banned CTA phrases, 7 unique FAQs with no cross-article duplication.
+
+**Image Sourcing Report (§40, requirement 15):**
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| Featured | Bearded real estate agent in a suit handing over a house key outdoors | Pexels, photographer Kampus Production — [pexels.com/photo/real-estate-agent-handing-house-keys-8815915](https://www.pexels.com/photo/real-estate-agent-handing-house-keys-8815915/) — Pexels License (free commercial use) | `public/blog/end-of-tenancy-junk-removal-dubai-featured.webp` | "Landlord handing over house keys to a tenant outdoors, representing an end-of-tenancy handover in Dubai" | `end-of-tenancy-junk-removal-dubai-featured.webp` |
+| Inline 1 | Woman packing clothes into moving boxes during a relocation | Pexels, photographer SHVETS production — [pexels.com/photo/thoughtful-young-lady-packing-clothes-into-boxes-during-relocating-7203816](https://www.pexels.com/photo/thoughtful-young-lady-packing-clothes-into-boxes-during-relocating-7203816/) — Pexels License | `public/blog/end-of-tenancy-junk-removal-dubai-packing.webp` | "Woman packing clothes into moving boxes in an apartment ahead of an end-of-tenancy move in Dubai" | `end-of-tenancy-junk-removal-dubai-packing.webp` |
+| Inline 2 | Empty modern living room with wooden flooring, ready for inspection | Pexels — [pexels.com/photo/empty-modern-house-room-8146330](https://www.pexels.com/photo/empty-modern-house-room-8146330/) — Pexels License | `public/blog/end-of-tenancy-junk-removal-dubai-empty-room.webp` | "Empty, freshly cleared living room with wooden flooring ready for a tenancy handover inspection in Dubai" | `end-of-tenancy-junk-removal-dubai-empty-room.webp` |
+
+Technical processing: downloaded full-resolution JPEGs directly from Pexels' CDN (`?auto=compress&cs=tinysrgb&w=2400`),
+then converted locally with `sharp` (0.34.5, present in `node_modules`) — featured images resized to 1600×900,
+inline to 1200×675, both with `fit: "cover"` and `position: sharp.strategy.attention`, output as WebP quality 82.
+This differs from the ART-033/034/035 precedent (CDN-only WebP, no local tooling available at the time) — `sharp` is
+confirmed present in this environment now, so local conversion was used instead. Verified none of these three Pexels
+photo IDs or output filenames are reused elsewhere in `blogContent.ts`.
+
+### ART-037 — gym-equipment-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | gym equipment removal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (#17, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/gym-equipment-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-15 |
+| Last Updated Date | 2026-07-15 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 in-body links (`furniture-removal-dubai`, `junk-removal-cost-dubai`, `same-day-junk-removal-dubai`, `junk-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-hills-estate, arabian-ranches, emirates-hills, damac-hills, dubai-marina |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/gym-equipment-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Gym Equipment Removal Dubai \| Treadmills & Weights |
+| Meta Description | Gym equipment removal in Dubai for treadmills, weight racks, benches and cardio machines. Insured crews handle the heavy lifting for homes, villas and gyms. |
+| Word Count | ~750 (approx., intro+body+keyTakeaways scope matching the live `wordCount()` helper; excludes faqs/cta/related-link text) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | First article to target this exact, previously-untouched Cluster 03 keyword — genuinely new item category (no prior article covers treadmills/weight equipment). Leaner word count than the Cluster 01/02 benchmark articles; topic is fully answered (§11) without padding. |
+
+**QA Gate Result (§42) — 2026-07-15, run before publish:** First-pass grep found 2 banned filler words (`simply` ×2, in a body paragraph and an FAQ answer) — both rewritten out, re-verified by grep. Zero em dashes found anywhere in this article (confirmed, well under the 1-per-article limit). Zero banned CTA phrases. Internal links verified against live `SERVICES`/`AREAS` slugs by grep — all resolve. No sibling article exists for this exact topic, so FAQ cross-duplication check had no closely related sibling to compare against; spot-checked against `furniture-disposal-dubai` (closest adjacent heavy-item article) and found no overlapping questions. Meta title/description verified unique across all 38 articles via script. Build green. Final state: 0 em dashes, 0 banned filler words, 0 banned CTA phrases, 6 unique FAQs.
+
+**Image Sourcing Report (§40, requirement 15):**
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| Featured | Home gym setup with a treadmill and weight equipment in a villa basement | Pexels — [pexels.com/photo/home-gym-with-equipment-in-basement-7174396](https://www.pexels.com/photo/home-gym-with-equipment-in-basement-7174396/) — Pexels License (free commercial use) | `public/blog/gym-equipment-removal-dubai-featured.webp` | "Home gym in a Dubai villa basement with a treadmill and weight equipment set up against a mirrored wall" | `gym-equipment-removal-dubai-featured.webp` |
+| Inline 1 | Home workout room with a bench and resistance machines | Pexels — [pexels.com/photo/workout-equipment-in-room-11593505](https://www.pexels.com/photo/workout-equipment-in-room-11593505/) — Pexels License | `public/blog/gym-equipment-removal-dubai-equipment.webp` | "Home workout room filled with fitness equipment including a bench and resistance machines in Dubai" | `gym-equipment-removal-dubai-equipment.webp` |
+| Inline 2 | Close-up of a rack of stacked dumbbells | Pexels — [pexels.com/photo/close-up-of-dumbbells-15442382](https://www.pexels.com/photo/close-up-of-dumbbells-15442382/) — Pexels License | `public/blog/gym-equipment-removal-dubai-dumbbells.webp` | "Close-up of a set of dumbbells stacked in a rack, part of a home gym clearout in Dubai" | `gym-equipment-removal-dubai-dumbbells.webp` |
+
+Technical processing: same local `sharp` pipeline as ART-036 (1600×900 featured, 1200×675 inline, attention-crop,
+WebP quality 82). Verified none of these three Pexels photo IDs or output filenames are reused elsewhere in
+`blogContent.ts`.
+
+### ART-038 — junk-recycling-donation-dubai ⚠️
+| Field | Value |
+|---|---|
+| Primary Keyword | junk recycling dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (nearest match — not an exact roadmap keyword) |
+| Search Intent | Informational (trust/E-E-A-T asset per Cluster 07's own framing in `KEYWORD_ROADMAP.md`) |
+| URL / Slug | `/blog/junk-recycling-donation-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-15 |
+| Last Updated Date | 2026-07-15 |
+| Internal Links Added | 10 (5 services + 5 areas) + 2 in-body links (`appliance-disposal-dubai`, `junk-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, appliance-disposal-dubai, furniture-removal-dubai, waste-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, downtown-dubai, dubai-investment-park |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/junk-recycling-donation-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Where Does Your Junk Go? Recycling & Donation Dubai |
+| Meta Description | What happens to items after junk removal in Dubai. How sorting, donation and recycling work, and how much avoids landfill. |
+| Word Count | ~650 (approx., intro+body+keyTakeaways scope matching the live `wordCount()` helper; excludes faqs/cta/related-link text) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **UNTRACKED at publish time**, same category as ART-025/027/028 precedent. No exact-string match in `KEYWORD_ROADMAP.md`; nearest are Cluster 07 row 21 "how junk removal companies recycle" and row 39 "what happens to recycled items in dubai" (both still Not Published, Informational). Added to `KEYWORD_ROADMAP.md` Published Keywords as a new supplementary row (see roadmap sync log). **Overlap watch:** FAQ "What happens to old appliances like fridges and washing machines?" covers similar ground to `appliance-removal-dubai`'s (ART-009) "Are old appliances recycled or sent to landfill?" — different framing (donation-first sorting process vs. material-composition mechanics) and judged distinct enough to keep, but flag before adding a third article on appliance-recycling mechanics specifically. |
+
+**QA Gate Result (§42) — 2026-07-15, run before publish:** First-pass grep found 3 banned filler words (`actually` ×3 — in the excerpt, the seoDescription, and the intro paragraph) and em-dash count at 2 (limit 1). All 3 `actually` instances rewritten out; kept 1 em dash (in the "before you book" checklist bullet) and reworded the second (an FAQ question/answer pair) to remove its em dash. Zero banned CTA phrases. Internal links verified against live `SERVICES`/`AREAS` slugs by grep — all resolve. FAQ cross-duplication checked against `junk-removal-dubai-complete-guide` (ART-001) and `appliance-removal-dubai` (ART-009), the two sibling articles most likely to cover "where does it go" ground — one borderline overlap noted above and kept as distinct framing, no other duplicates found. Meta title/description verified unique across all 38 articles via script. Build green. Final state: 1 em dash, 0 banned filler words, 0 banned CTA phrases, 6 unique FAQs (1 flagged as a soft overlap, not a duplicate).
+
+**Image Sourcing Report (§40, requirement 15):**
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| Featured | Man standing beside labelled plastic sorting containers at a waste point | Pexels — [pexels.com/photo/a-man-standing-beside-the-plastic-containers-6591432](https://www.pexels.com/photo/a-man-standing-beside-the-plastic-containers-6591432/) — Pexels License (free commercial use) | `public/blog/junk-recycling-donation-dubai-featured.webp` | "Worker sorting recyclable plastic containers at a waste sorting point in Dubai" | `junk-recycling-donation-dubai-featured.webp` |
+| Inline 1 | Woman sorting plastic bottles for recycling in an apartment kitchen | Pexels — [pexels.com/photo/positive-female-sorting-plastic-bottles-in-kitchen-in-apartment-7512924](https://www.pexels.com/photo/positive-female-sorting-plastic-bottles-in-kitchen-in-apartment-7512924/) — Pexels License | `public/blog/junk-recycling-donation-dubai-sorting.webp` | "Person sorting plastic bottles for recycling in an apartment kitchen in Dubai" | `junk-recycling-donation-dubai-sorting.webp` |
+| Inline 2 | Man packing household items into boxes for donation | Pexels — [pexels.com/photo/man-packing-items-in-boxes-for-donations-7156173](https://www.pexels.com/photo/man-packing-items-in-boxes-for-donations-7156173/) — Pexels License | `public/blog/junk-recycling-donation-dubai-donation-boxes.webp` | "Man packing household items into boxes ready for donation in Dubai" | `junk-recycling-donation-dubai-donation-boxes.webp` |
+
+Technical processing: same local `sharp` pipeline as ART-036/037 (1600×900 featured, 1200×675 inline, attention-crop,
+WebP quality 82). Verified none of these three Pexels photo IDs or output filenames are reused elsewhere in
+`blogContent.ts`.
+
+---
+
+### ART-039 — home-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | home junk removal dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #4, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/home-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-16 |
+| Last Updated Date | 2026-07-16 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 in-body links (`same-day-junk-removal-dubai`, `junk-removal-dubai` ×2) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, al-furjan, jumeirah, business-bay, arabian-ranches |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/home-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Home Junk Removal Dubai \| Booking & Collection Day Guide |
+| Meta Description | Home junk removal in Dubai explained: pricing factors, how to prepare, what happens on collection day, and what to check before letting a crew into your home. |
+| Word Count | ~1,550 (approx., intro+body+keyTakeaways scope matching the live `wordCount()` helper; excludes faqs/cta/related-link text) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **Differentiation from ART-035 (`residential-junk-removal-dubai`):** ART-035 is a scope/inclusion reference (what's covered, by property type). This article is a process guide (pricing mechanics, prep, booking, collection-day steps, vetting a company) — genuinely distinct angle per `KEYWORD_ROADMAP.md`'s cannibalization guardrails. Cross-linked via `relatedArticles` both directions. |
+
+**QA Gate Result (§42) — 2026-07-16, run before publish:** Grep across the three new articles (ART-039/040/041) combined found 0 em dashes, 0 banned filler/AI-tell words from §17, 0 banned CTA phrases. Slugs verified unique against full `blogContent.ts`. All `href` targets (services/areas/blog) verified to resolve against live `SERVICES`/`AREAS`/`BLOG_POSTS` slugs by grep. `seoTitle`/`seoDescription`/`featuredImage` verified unique (count 1) across the whole file. FAQs checked against sibling Cluster 01 articles (ART-035 residential, ART-004 same-day, ART-034 quote) for near-duplicate questions — none found; this article's FAQs focus on process/trust/insurance angles not covered elsewhere. `npm run build` passed with all 3 new routes generated. Final state: 0 em dashes, 0 banned words, 0 banned CTA phrases, 7 unique FAQs.
+
+**Image Sourcing Report (§40, requirement 15):**
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| Featured | Man loading boxes and furniture into the back of a truck outside a home | Unsplash — photo-1715645948484-da40dd56bc93 by Luke Miller (@bylukemiller), fetched via imgix CDN at `?fm=webp&w=1400&q=70` — Unsplash License (free commercial use, no attribution required) | `public/blog/home-junk-removal-dubai-featured.webp` | "Man loading furniture and boxes into the back of a truck outside a home during a junk removal collection" | `home-junk-removal-dubai-featured.webp` |
+| Inline 1 | Empty living room with a large window after a clear-out | Unsplash — photo-1722859179261-dd72877cb7c3 by Alex Tyson (@alextyson195), imgix `?fm=webp&w=1400&q=70` — Unsplash License | `public/blog/home-junk-removal-dubai-living-room.webp` | "Empty living room with a large window and bare wooden flooring after a home clear-out" | `home-junk-removal-dubai-living-room.webp` |
+| Inline 2 | Quiet residential street lined with houses in a gated community | Unsplash — photo-1498682172928-03b6de6f4660 by Mark Riechers (@mriechers), imgix `?fm=webp&w=1400&q=70` — Unsplash License | `public/blog/home-junk-removal-dubai-street.webp` | Used as a `groups`/body illustrative image only (no location claimed in alt/caption since the source photo is not Dubai-specific) | `home-junk-removal-dubai-street.webp` |
+
+Technical processing: no local image-conversion tooling available this session (no `cwebp`/ImageMagick WebP delegate);
+used Unsplash's imgix-backed CDN to request native WebP output directly (`fm=webp`, `w=1400`, `q=70`), verified
+`Content-Type: image/webp` on every download via `curl -I` before saving. Documented per §40 requirement 7's stated
+fallback. All three photo IDs and output filenames confirmed unique against the rest of `blogContent.ts`.
+
+---
+
+### ART-040 — villa-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | villa junk removal dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #5, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/villa-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-16 |
+| Last Updated Date | 2026-07-16 |
+| Internal Links Added | 10 (5 services + 5 areas) + 4 in-body links (`arabian-ranches`, `dubai-hills-estate`, `junk-removal-quote-dubai`, `house-clearance-dubai`) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, garden-waste-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | arabian-ranches, dubai-hills-estate, damac-hills, the-springs, mudon |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/villa-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Villa Junk Removal Dubai \| Garages, Gardens & Access Guide |
+| Meta Description | Villa junk removal in Dubai covers furniture, garden and garage items across multiple rooms. See how gate access, driveway loading and pricing work. |
+| Word Count | ~1,450 (approx., intro+body+keyTakeaways scope matching the live `wordCount()` helper; excludes faqs/cta/related-link text) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Property-type deep dive (garage/garden items, gate-pass logistics, driveway loading) — distinct from both ART-035 (general scope) and ART-039 (home process guide). Links to ART-039 via `relatedArticles`. |
+
+**QA Gate Result (§42):** Covered by the combined ART-039/040/041 gate run logged under ART-039 above (same session,
+same pass). No article-specific failures found for this article.
+
+**Image Sourcing Report (§40, requirement 15):**
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| Featured | Modern house with an attached garage and paved driveway | Unsplash — photo-1652469280598-48842f46be29 by Mathias Reding (@matreding), imgix `?fm=webp&w=1400&q=70` — Unsplash License | `public/blog/villa-junk-removal-dubai-featured.webp` | "Modern villa exterior with an attached garage and paved driveway in a Dubai residential community" | `villa-junk-removal-dubai-featured.webp` |
+| Inline 1 | House with a garage positioned in the middle of a paved driveway | Unsplash — photo-1692133188474-8c5591e6a6a8 by Brian Wangenheim (@brianwangenheim), imgix `?fm=webp&w=1400&q=70` — Unsplash License | `public/blog/villa-junk-removal-dubai-driveway.webp` | "Villa with an attached garage positioned in the middle of a paved driveway" | `villa-junk-removal-dubai-driveway.webp` |
+| Inline 2 | Aerial view of a backyard with a swimming pool and landscaping | Unsplash — photo-1635108199621-a9083ea30ff8 by Point3D Commercial Imaging Ltd. (@3dottawa), imgix `?fm=webp&w=1400&q=70` — Unsplash License | `public/blog/villa-junk-removal-dubai-pool.webp` | "Aerial view of a villa backyard with a swimming pool and landscaped garden" | `villa-junk-removal-dubai-pool.webp` |
+
+Technical processing: same imgix WebP fallback method as ART-039 (documented there in full). All three photo IDs and
+output filenames confirmed unique against the rest of `blogContent.ts`, including the other two articles published
+this session.
+
+---
+
+### ART-041 — apartment-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | apartment junk removal dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #6, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/apartment-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-16 |
+| Last Updated Date | 2026-07-16 |
+| Internal Links Added | 10 (5 services + 5 areas) + 2 in-body links (`dubai-marina`, `business-bay`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, downtown-dubai, jbr |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/apartment-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Apartment Junk Removal Dubai \| Service Lift & Access Guide |
+| Meta Description | Apartment junk removal in Dubai explained: how service lift booking, building access rules and floor level affect scheduling, plus how pricing works. |
+| Word Count | ~1,500 (approx., intro+body+keyTakeaways scope matching the live `wordCount()` helper; excludes faqs/cta/related-link text) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Property-type deep dive (service lift booking, building management approval, loading bay access) — the high-rise counterpart to ART-040's villa deep dive. Links to both ART-039 and ART-040 via `relatedArticles`. |
+
+**QA Gate Result (§42):** Covered by the combined ART-039/040/041 gate run logged under ART-039 above (same session,
+same pass). No article-specific failures found for this article.
+
+**Image Sourcing Report (§40, requirement 15):**
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| Featured | Aerial/top-down view of a blue and white high-rise tower | Unsplash — photo-1557217643-709226e59da1 by Mark de Jong (@mrmarkdejong), imgix `?fm=webp&w=1400&q=70` — Unsplash License | `public/blog/apartment-junk-removal-dubai-featured.webp` | "Aerial view of a blue and white high-rise residential tower in Dubai" | `apartment-junk-removal-dubai-featured.webp` |
+| Inline 1 | Long hallway with doors leading to individual units | Unsplash — photo-1635151926699-f3d5174b0049 by Scarbor Siu (@kameeru322813), imgix `?fm=webp&w=1400&q=70` — Unsplash License | `public/blog/apartment-junk-removal-dubai-hallway.webp` | "Long apartment building hallway with multiple doors leading to individual units" | `apartment-junk-removal-dubai-hallway.webp` |
+| Inline 2 | Palm tree-lined street in front of Dubai high-rise towers (Downtown Dubai) | Unsplash — photo-1703866367063-71eae5acbf5d by Pawanpreet Singh, imgix `?fm=webp&w=1400&q=70` — Unsplash License | `public/blog/apartment-junk-removal-dubai-street.webp` | "Palm tree-lined street in front of high-rise towers in Dubai" | `apartment-junk-removal-dubai-street.webp` |
+
+Technical processing: same imgix WebP fallback method as ART-039 (documented there in full). All three photo IDs and
+output filenames confirmed unique against the rest of `blogContent.ts`, including the other two articles published
+this session.
+
+### ART-042 — bulky-waste-collection-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | bulky waste collection dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #7, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/bulky-waste-collection-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-17 |
+| Last Updated Date | 2026-07-17 |
+| Internal Links Added | 10 (5 services + 5 areas) + 6 in-body links (`waste-removal-dubai` ×2, `junk-removal-dubai`, `same-day-junk-removal-dubai`, `dubai-marina`, `business-bay`, `arabian-ranches`) |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, arabian-ranches, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/bulky-waste-collection-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Bulky Waste Collection Dubai \| What Counts & How to Book (56 chars) |
+| Meta Description | Bulky waste collection in Dubai explained: which household items are too large for normal bins, how a pickup is arranged, and where the items end up afterwards. (160 chars) |
+| Word Count | 1,188 (computed exactly via the live `wordCount()` scope: intro + quickAnswer + body + keyTakeaways + finalThoughts) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **This is the canonical page for the whole "bulky" concept.** `KEYWORD_ROADMAP.md` suppresses `bulky item pickup dubai` and `bulky waste disposal dubai` as internal near-duplicates that collide with this keyword, so no second bulky-item article may be written. Deliberately scoped to leave three adjacent keywords open: Cluster 06 #38 "what is bulky waste" (definitional/informational), and Cluster 10 #1/#3 (Dubai Municipality bulky waste booking process) — this article defines bulky waste only briefly and keeps its centre of gravity on the *service*, per its Transactional intent. Owning angle vs. the many live Cluster 01 collection articles (ART-011/013/014/015/016): bulky waste is framed as *the category defined by what your building's normal waste stream can't handle*, i.e. why the chute/bin route fails, which none of the sibling articles claim. |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. `npm run build` green with `/blog/bulky-waste-collection-dubai`
+in the SSG output. 0 em dashes; 0 §17 banned words/connectors/openings/closings; 0 banned CTA phrases (grepped "free
+quote", "get quote", "free estimate", "request a quote/estimate"). `seoTitle`/`seoDescription`/`excerpt`/`slug` confirmed
+unique by grep across all 44 articles. All 12 in-body + 10 curated hrefs resolve to real slugs in `site.ts`/`blogContent.ts`
+(verified by scripted grep, not assumption). All 3 image files exist in `public/blog/`, each referenced exactly once
+site-wide. `quickAnswer` 58 words (40–60 ✅); 6 H2s (4–8 ✅); 7 FAQs, no intra-article overlap >70% and no exact-duplicate
+FAQ question anywhere on the site (scripted check). Structural variety: h2, p, ul, image, ol, table, groups.
+
+**Image Sourcing Report (§40, requirement 15):**
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| Featured | Man carrying a large green sofa across a street crossing, box truck behind him | Pexels — [pexels.com/photo/7464712](https://www.pexels.com/photo/7464712/) — Pexels License (free commercial use) | `public/blog/bulky-waste-collection-dubai-featured.webp` | "Man carrying a large green sofa across a street crossing, with a box truck parked in the background" | `bulky-waste-collection-dubai-featured.webp` |
+| Inline 1 | Burgundy leather sofa tipped on its side, left outdoors against a stone wall | Pexels — [pexels.com/photo/3231751](https://www.pexels.com/photo/3231751/) — Pexels License | `public/blog/bulky-waste-collection-dubai-sofa-awaiting-collection.webp` | "Old burgundy leather sofa tipped on its side and left outdoors against a stone wall" | `bulky-waste-collection-dubai-sofa-awaiting-collection.webp` |
+| Inline 2 | Two people in dark uniforms carrying a green sofa down an indoor staircase | Pexels — [pexels.com/photo/7464373](https://www.pexels.com/photo/7464373/) — Pexels License | `public/blog/bulky-waste-collection-dubai-staircase.webp` | "Two people in dark uniforms carrying a green sofa down a narrow indoor staircase" | `bulky-waste-collection-dubai-staircase.webp` |
+
+Technical processing: originals pulled from the Pexels CDN at `?auto=compress&cs=tinysrgb&w=2400`, then converted
+locally with `sharp` (resize to 1400px long edge, `withoutEnlargement`, WebP quality 82) — the same local-`sharp`
+pipeline established at ART-036, not the CDN-only WebP method used for ART-033/034/035. Output sizes 41–341 KB. Every
+image was visually inspected before use and its alt text written from what is literally visible (§28), not from the
+stock library's caption. **Two candidates were rejected during sourcing and are worth noting as precedent:** Pexels
+20706506 (movers loading a truck) was rejected because the crew's shirts carry a rival moving company's branding, and
+Pexels 9714795 (overhead pile of discarded furniture) was rejected because it reads as a landfill dump, contradicting
+the donation-and-recycling framing this site uses everywhere else. Neither the burgundy sofa nor the green sofa scenes
+are shot in Dubai; alt text therefore makes no Dubai claim, per §28's rule that location is asserted only when visible.
+
+### ART-043 — furniture-removal-cost-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | furniture removal cost dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #1, Priority 1) |
+| Search Intent | Commercial (price-investigation) |
+| URL / Slug | `/blog/furniture-removal-cost-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-17 |
+| Last Updated Date | 2026-07-17 |
+| Internal Links Added | 10 (5 services + 5 areas) + 6 in-body links (`junk-removal-cost-dubai` blog, `furniture-removal-dubai` ×2, `sofa-removal-dubai`, `house-clearance-dubai`, `dubai-marina`, `arabian-ranches`) |
+| Related Service Pages | furniture-removal-dubai, sofa-removal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, arabian-ranches, jumeirah |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/furniture-removal-cost-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Furniture Removal Cost Dubai \| What Changes the Price (53 chars) |
+| Meta Description | What drives furniture removal cost in Dubai: piece size, dismantling, access and disposal route. See why two identical sofas can be priced differently. (151 chars) |
+| Word Count | 1,209 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **Cannibalization-sensitive — read before touching either article.** ART-002 (`junk-removal-cost-dubai`) already ranks for whole-load pricing and even carries the tag "furniture removal cost Dubai". Kept apart by unit of analysis: **ART-002 prices a load** (five general drivers, truck fraction does the work), **ART-043 prices a piece** (footprint vs. weight, dismantling labour, route out, disposal route, piece count). ART-043 states this distinction explicitly in its second paragraph and links *up* to ART-002 rather than restating it; ART-002's five-driver framing is deliberately not reused. **No AED figures anywhere**, matching the site-wide convention (a grep for `AED` across `blogContent.ts`/`serviceContent.ts` returns zero hits) — the "cost" intent is answered with cost *drivers* and a per-piece comparison table instead, per `KEYWORD_ROADMAP.md`'s CTA-phrasing caution. Inventing dirham figures would have been fabrication (§38) and would have contradicted every other page. |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with `/blog/furniture-removal-cost-dubai` in
+the SSG output. 0 em dashes; 0 §17 banned words; 0 banned CTA phrases. Metadata/slug unique by grep across all 44
+articles. All hrefs resolve (incl. the cross-link to `/blog/junk-removal-cost-dubai`). All 3 images exist and are
+referenced once each. `quickAnswer` 55 words (40–60 ✅, trimmed from 61 during the gate); `seoDescription` 151 chars
+(140–160 ✅, trimmed from 177 during the gate); 6 H2s + 5 H3s; 7 FAQs, no overlap. Structural variety: h2, p, h3, image,
+table, ul. **Filler-word note (§17/§42.13):** the title retains "Actually" and one body line retains "actually" — both
+are contrastive (they carry the myth-busting sense against a fixed rate card) rather than filler, which §17 permits
+("strip *wherever they add nothing*"). A third "what actually" was removed as a repeated tic, and one "simply" was
+rewritten to "just". The table cell "Very large" is a scale label in a Small/Medium/Large/Very large series, not an
+intensifier.
+
+**Image Sourcing Report (§40, requirement 15):**
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| Featured | Two movers in navy uniforms lifting a green velvet sofa in an empty room with arched windows | Pexels — [pexels.com/photo/7464662](https://www.pexels.com/photo/7464662/) — Pexels License (free commercial use) | `public/blog/furniture-removal-cost-dubai-featured.webp` | "Two movers in navy uniforms lifting a green velvet sofa together in an empty room with arched windows" | `furniture-removal-cost-dubai-featured.webp` |
+| Inline 1 | Person on the floor using a red screwdriver on a table's metal frame, moving box beside them | Pexels — [pexels.com/photo/4554427](https://www.pexels.com/photo/4554427/) — Pexels License | `public/blog/furniture-removal-cost-dubai-dismantling.webp` | "Person sitting on the floor using a red screwdriver on the metal frame of a wooden table, with a moving box beside them" | `furniture-removal-cost-dubai-dismantling.webp` |
+| Inline 2 | White wardrobe with shelving and drawers beside a bed in a bright modern bedroom | Pexels — [pexels.com/photo/6527064](https://www.pexels.com/photo/6527064/) — Pexels License | `public/blog/furniture-removal-cost-dubai-wardrobe.webp` | "White wardrobe with shelving and drawers standing alongside a bed in a bright modern bedroom" | `furniture-removal-cost-dubai-wardrobe.webp` |
+
+Technical processing: same local-`sharp` pipeline as ART-042 (Pexels CDN `w=2400` original → 1400px WebP q82). Output
+sizes 27–125 KB. All three photo IDs and filenames confirmed unique site-wide. **Disclosure for future sessions:** this
+article's featured photo (7464662) and ART-042's featured (7464712) and inline (7464373) come from the *same Pexels
+shoot* and show the same green sofa in different scenes. These are three distinct images with distinct IDs, so §40.5/40.10
+(no reuse of an image) are satisfied, but the shared prop makes the two articles look visually related. If a fourth
+article needs a sofa-moving image, source it from a different shoot to avoid the site trending toward one green sofa.
+The wardrobe photo shows a unit that reads as partly fitted; its caption and alt text are written about the *furniture*
+(a tall wardrobe needing dismantling), never about removing built-in joinery, which would cross the `CLAUDE.md`
+renovation/fit-out scope boundary.
+
+### ART-044 — air-conditioner-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | air conditioner removal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #2, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/air-conditioner-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-17 |
+| Last Updated Date | 2026-07-17 |
+| Internal Links Added | 10 (5 services + 5 areas) + 5 in-body links (`appliance-removal-dubai` blog, `appliance-disposal-dubai` ×2, `dubai-marina`, `business-bay`, `arabian-ranches`) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, arabian-ranches, jvc, dubai-hills-estate |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/air-conditioner-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Air Conditioner Removal Dubai \| Old AC Unit Collection (54 chars) |
+| Meta Description | Air conditioner removal in Dubai explained: why AC units need separate handling, what a technician must do before collection, and how units are recycled. (153 chars) |
+| Word Count | 1,115 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **Scope boundary is the load-bearing decision here.** The article explicitly excludes **ducted and central AC systems** as building fabric belonging to the property's own contractors, keeping it clear of the `CLAUDE.md` construction/renovation prohibition, and it states plainly that the crew does **not** disconnect split systems — refrigerant recovery is qualified-technician work that happens *before* collection. That scoping is stated as an FAQ and a body section rather than buried, because getting it wrong is the most likely cause of a wasted visit. **Regulatory care (§21/§38):** no specific UAE law, fine or authority is cited. Refrigerant recovery is framed as "standard practice worldwide before any unit is scrapped" — a stable, general-knowledge statement — never as a named UAE regulation. Leaves open, and must not be consumed by future edits: Cluster 03 #12 "split ac unit disposal dubai", #18 "how to dispose of an old ac unit in dubai" (informational), #22 "window ac removal dubai", #31 "refrigerant removal rules before fridge disposal". Differentiated from ART-009/ART-019 (appliance removal/pickup) by being AC-specific: the refrigerant/technician prerequisite and condenser positioning have no equivalent in a fridge or washing machine job. |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with `/blog/air-conditioner-removal-dubai` in
+the SSG output. 0 em dashes; 0 §17 banned words; 0 banned CTA phrases. Metadata/slug unique by grep across all 44
+articles. All hrefs resolve (incl. the cross-link to `/blog/appliance-removal-dubai` and the `dubai-hills-estate` area).
+All 3 images exist and are referenced once each. `quickAnswer` 54 words (40–60 ✅); `seoDescription` 153 chars (140–160 ✅,
+trimmed from 164 during the gate); 6 H2s; 7 FAQs, no overlap. Structural variety: h2, p, groups, image, ol, table, ul.
+
+**Image Sourcing Report (§40, requirement 15):**
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| Featured | White outdoor AC condenser on a rooftop parapet against a clear blue sky (photographed in Dubai) | Pexels — [pexels.com/photo/16600100](https://www.pexels.com/photo/16600100/) — Pexels License (free commercial use) | `public/blog/air-conditioner-removal-dubai-featured.webp` | "White outdoor air conditioning condenser unit mounted on a rooftop parapet against a clear blue sky" | `air-conditioner-removal-dubai-featured.webp` |
+| Inline 1 | Stack of old window and split AC units piled outdoors, several rusted with missing grilles | Pexels — [pexels.com/photo/11256510](https://www.pexels.com/photo/11256510/) — Pexels License | `public/blog/air-conditioner-removal-dubai-old-units.webp` | "Large stack of old window and split air conditioning units piled outdoors, several showing rust and missing grilles" | `air-conditioner-removal-dubai-old-units.webp` |
+| Inline 2 | Technician kneeling at an outdoor AC unit holding a red/blue manifold gauge set on hoses | Pexels — [pexels.com/photo/6471913](https://www.pexels.com/photo/6471913/) — Pexels License | `public/blog/air-conditioner-removal-dubai-technician.webp` | "Technician kneeling beside an outdoor air conditioning unit, holding a red and blue manifold gauge set connected by hoses" | `air-conditioner-removal-dubai-technician.webp` |
+
+Technical processing: same local-`sharp` pipeline as ART-042/043. Output sizes 76–206 KB. All three photo IDs and
+filenames confirmed unique site-wide. The featured photo is one of the rare stock options genuinely shot in Dubai, so
+it carries the topic and the locale at once. The manifold-gauge photo was chosen specifically because it depicts the
+refrigerant-recovery step the article says must precede collection, making the image argue the same point as the prose
+rather than decorate it. The featured unit carries a visible manufacturer badge; alt text describes the unit generically
+and never names or implies a brand relationship.
+
+---
+
+### ART-045 — carpet-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | rug and carpet disposal dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #20, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/carpet-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-18 |
+| Last Updated Date | 2026-07-18 |
+| Internal Links Added | 10 (5 services + 5 areas) + 8 in-body links (`bulky-waste-collection-dubai`, `junk-recycling-donation-dubai`, `junk-removal-dubai` ×2, `dubai-marina`, `jbr`, `arabian-ranches`, `dubai-hills-estate`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jbr, arabian-ranches, dubai-hills-estate, jvc |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/carpet-removal-dubai-featured.webp` |
+| Meta Title | Carpet Removal Dubai \| Old Carpet & Rug Collection (50 chars) |
+| Meta Description | Carpet removal in Dubai explained: what a crew collects, how to roll and prepare a carpet, apartment vs villa access, and how old carpets are disposed of. (154 chars) |
+| Word Count | 1,123 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **Registered retroactively on 2026-07-19.** Published 2026-07-18 by an earlier session that did not update this registry or `KEYWORD_ROADMAP.md` in the same session — the exact drift failure mode this file's Instructions §2 and §4 warn about. Claims the roadmap's "rug and carpet disposal dubai" (C02 #20); no competing carpet/rug article exists. |
+
+**QA Gate Result (§42):** Not run at authoring time — this entry is a retroactive registration, so the gate could not
+be recorded as passed when it shipped. Mechanical re-checks run 2026-07-19 during the sync: build green with the route
+in SSG output; `seoTitle`/`seoDescription` unique by grep across all 50 articles; all 3 images exist, are referenced
+exactly once, and are unique site-wide; every `href` resolves to a real `SERVICES`/`AREAS`/`BLOG_POSTS` slug.
+**Known deviation:** 2 em dashes against the §17 limit of one. Left unedited — rewriting a prior session's published
+copy is outside the scope of a registry sync; flagged here for a future content refresh instead.
+
+---
+
+### ART-046 — garden-waste-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | garden waste disposal dubai |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #3, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/garden-waste-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-18 |
+| Last Updated Date | 2026-07-18 |
+| Internal Links Added | 10 (5 services + 5 areas) + 7 in-body links (`junk-recycling-donation-dubai`, `garden-waste-removal-dubai` service ×2, `arabian-ranches`, `the-springs`, `al-barari`, `dubai-marina`) |
+| Related Service Pages | garden-waste-removal-dubai, waste-removal-dubai, junk-removal-dubai, garbage-removal-dubai, house-clearance-dubai |
+| Related Area Pages | arabian-ranches, the-springs, al-barari, dubai-hills-estate, jumeirah |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/garden-waste-removal-dubai-featured.webp` |
+| Meta Title | Garden Waste Removal Dubai \| Green Waste Collection (51 chars) |
+| Meta Description | Garden waste removal in Dubai explained: what counts as green waste, why it needs its own collection, villa and terrace access, and how green waste is processed. (161 chars) |
+| Word Count | 1,063 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **Registered retroactively on 2026-07-19** (same drift as ART-045). Claims roadmap C06 #3 "garden waste disposal dubai". Note the blog slug intentionally mirrors the existing **service** page `/services/garden-waste-removal-dubai` — different route namespaces, so no collision, but do not create further `/blog/` and `/services/` pairs without checking the canonical treatment in §31. Leaves C10 #24 "how to dispose of garden waste in dubai" (informational) open. |
+
+**QA Gate Result (§42):** Not run at authoring time — retroactive registration. Mechanical re-checks run 2026-07-19:
+build green; metadata unique by grep; 3 images present, referenced once each, unique site-wide; all hrefs resolve.
+**Known deviations:** 4 em dashes against the §17 limit of one; `seoDescription` 161 chars against the §29 guide of
+140–160 (1 over). Both left unedited for the same reason as ART-045, and flagged for a future refresh.
+
+---
+
+### ART-047 — restaurant-equipment-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | restaurant equipment removal dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #15, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/restaurant-equipment-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-18 |
+| Last Updated Date | 2026-07-18 |
+| Internal Links Added | 10 (5 services + 5 areas) + 7 in-body links (`air-conditioner-removal-dubai`, `office-junk-removal-dubai`, `junk-removal-dubai` ×2, `business-bay`, `difc`, `downtown-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, downtown-dubai, dubai-marina, jbr |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/restaurant-equipment-removal-dubai-featured.webp` |
+| Meta Title | Restaurant Equipment Removal Dubai \| Café & Kitchen Clearance (61 chars) |
+| Meta Description | Restaurant equipment removal in Dubai explained: what commercial kitchen and dining items are collected, disconnection requirements, and out-of-hours scheduling. (161 chars) |
+| Word Count | 1,011 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **Registered retroactively on 2026-07-19** (same drift as ART-045). Exact match for roadmap C05 #15. **Scope boundary:** extraction canopies, ducting and fixed services are explicitly excluded as premises rather than contents, keeping it clear of the `CLAUDE.md` construction/renovation prohibition; gas/water/hard-wired disconnection is stated as qualified-contractor work that precedes collection. This is the structural precedent ART-049 (retail) follows. |
+
+**QA Gate Result (§42):** Not run at authoring time — retroactive registration. Mechanical re-checks run 2026-07-19:
+build green; metadata unique by grep; 3 images present, referenced once each, unique site-wide; all hrefs resolve.
+**Known deviations:** 3 em dashes against the §17 limit of one; `seoTitle` 61 chars and `seoDescription` 161 chars,
+each 1 over the §29 guide. Left unedited, flagged for a future refresh.
+
+---
+
+### ART-048 — scrap-metal-removal-dubai ⚠️
+| Field | Value |
+|---|---|
+| Primary Keyword | scrap metal removal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (**supplementary** — keyword was untracked; added to `KEYWORD_ROADMAP.md` Published Keywords on 2026-07-19) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/scrap-metal-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-19 |
+| Last Updated Date | 2026-07-19 |
+| Internal Links Added | 10 (5 services + 5 areas) + 5 in-body links (`electronics-disposal-dubai`, `air-conditioner-removal-dubai`, `junk-recycling-donation-dubai`, `junk-removal-dubai` ×2) |
+| Related Service Pages | junk-removal-dubai, appliance-disposal-dubai, waste-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-investment-park, business-bay, dubai-south, arabian-ranches, dubai-marina |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/scrap-metal-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Scrap Metal Removal Dubai \| Metal Collection & Recycling (56 chars) |
+| Meta Description | Scrap metal removal in Dubai explained: which household and office metal is collected, ferrous vs non-ferrous, and how old metal is recycled. (141 chars) |
+| Word Count | 1,066 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | ⚠️ **Keyword was untracked at write time.** The only nearby roadmap row is C03 #45 "scrap metal value of old appliances" (Informational, Priority 4), which this article does **not** consume — it is transactional service intent, so #45 stays open for a separate informational piece. Added as a supplementary Published row. **Scope boundary is load-bearing:** construction and demolition debris, structural steel and rebar are explicitly excluded in both a body list and an FAQ, per the `CLAUDE.md` prohibition; gas cylinders, fuel tanks and un-degassed refrigeration are also excluded. Refrigerant recovery is framed as qualified-technician work preceding collection, consistent with ART-044. No UAE law, fine or authority is cited anywhere (§21/§38). Differentiated from ART-009/ART-019 (appliance) by being material-stream rather than item-type: the ferrous/non-ferrous grading logic has no equivalent in an appliance-specific article. |
+
+**QA Gate Result (§42):** Full 18-point gate run. **Initially failed and was remediated before this entry was
+written** — recorded here rather than hidden, because the failure is instructive: the article was drafted without
+`ARTICLE_STANDARDS.md` having been read, and carried **19 em dashes** against the §17 limit of one, plus a
+`seoDescription` of 163 chars against the §29 guide of 140–160. Both fixed (19 → 0 em dashes; 163 → 141 chars) and
+the gate re-run in full per the "re-run the *entire* gate" instruction. Final state: build green with
+`/blog/scrap-metal-removal-dubai` in SSG output; 0 em dashes; 0 §17 banned words; 0 banned CTA phrases; metadata
+unique by grep across all 50 articles; all 3 images present, referenced once, unique site-wide; all hrefs resolve;
+`quickAnswer` 51 words (40–60 ✅); 6 H2s; 8 FAQs, no near-duplicates. Structural variety: h2, p, groups, image, table,
+ul, ol.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 sourced from Pexels (free licence, no attribution required),
+downloaded via `images.pexels.com`, visually inspected with the Read tool before selection, and converted with
+`sharp` (featured 1600×900, inline 1200×675, WebP q82). Photo IDs — featured `6156586` (sorted rusted/bare steel
+sheets), inline `128421` (mixed scrap pile at a yard), inline `15508177` (new steel tube stock, illustrating the
+recycled-material loop). Candidate `6196281` was downloaded and **rejected** on inspection: a ship-breaking yard,
+wrong scale and scope for household/commercial metal.
+
+---
+
+### ART-049 — retail-shop-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | retail store clearance dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #14, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/retail-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-19 |
+| Last Updated Date | 2026-07-19 |
+| Internal Links Added | 10 (5 services + 5 areas) + 8 in-body links (`office-junk-removal-dubai`, `restaurant-equipment-removal-dubai`, `office-furniture-removal-dubai`, `junk-removal-dubai` ×2, `downtown-dubai`, `business-bay`, `dubai-marina`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | downtown-dubai, business-bay, dubai-marina, difc, dubai-design-district |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/retail-shop-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Retail Shop Clearance Dubai \| Store & Stockroom Clearance (57 chars) |
+| Meta Description | Retail shop clearance in Dubai explained: shop fittings, display units and stockroom racking, plus mall access rules and out-of-hours scheduling. (145 chars) |
+| Word Count | 983 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **Slug intentionally differs from the roadmap keyword:** roadmap C05 #14 is "retail store clearance dubai", the slug is `retail-shop-clearance-dubai`. "Shop" is the dominant UAE usage and the `seoTitle` carries **both** ("Retail Shop Clearance Dubai \| Store & Stockroom Clearance") so the store variant is still covered. One keyword, one URL — do not publish a second article for "retail store clearance dubai". **Scope boundary:** fixed joinery, hard-wired lighting/signage, flooring, ceilings, shopfront glazing and making-good are excluded as fit-out contractor work, per the `CLAUDE.md` construction/renovation prohibition. Differentiated from ART-047 (restaurant) and ART-005 (office) by the mall-lease handback constraint and the stockroom-first clearing sequence, neither of which applies to those. |
+
+**QA Gate Result (§42):** Full 18-point gate run. **Initially failed and was remediated** — 13 em dashes against the
+§17 limit of one, and a `seoDescription` of 164 chars against the §29 guide. Both fixed (13 → 0; 164 → 145) and the
+full gate re-run. Final state: build green with the route in SSG output; 0 em dashes; 0 §17 banned words; 0 banned
+CTA phrases; metadata unique by grep; all 3 images present, referenced once, unique site-wide; all hrefs resolve;
+`quickAnswer` 52 words (40–60 ✅); 6 H2s; 8 FAQs, no near-duplicates.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels, inspected before use, `sharp`-converted as above.
+Photo IDs — featured `1449773` (small unbranded retail/café unit with fittings and glazed shopfront), inline
+`30625283` (stockroom shelving and stock trolley), inline `4483608` (steel pallet racking). Candidates `19599223`
+(Aéropostale) and `15306470` (Louis Vuitton) were downloaded and **rejected**: both show real brand signage, and a
+named brand's store pictured under "shop clearance" reads as a claim that *that* business is closing. Candidate
+`4019401` rejected as a grocery aisle (supply-shortage read, not a clearance). Treat branded storefronts as
+disqualified for this article class.
+
+---
+
+### ART-050 — outdoor-furniture-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | outdoor furniture removal dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #8, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/outdoor-furniture-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-19 |
+| Last Updated Date | 2026-07-19 |
+| Internal Links Added | 10 (5 services + 5 areas) + 7 in-body links (`scrap-metal-removal-dubai`, `furniture-removal-dubai` service ×2, `dubai-marina`, `jbr`, `arabian-ranches`, `dubai-hills-estate`) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, garden-waste-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jbr, arabian-ranches, dubai-hills-estate, palm-jumeirah |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/outdoor-furniture-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Outdoor Furniture Removal Dubai \| Patio Furniture Pickup (56 chars) |
+| Meta Description | Outdoor furniture removal in Dubai: patio sets, sun loungers, rattan and teak, balcony and terrace access, and how each material is recycled. (141 chars) |
+| Word Count | 977 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C02 #8. **Leaves open, and must not be consumed by future edits:** C02 #21 "garden furniture disposal dubai" and C02 #22 "patio furniture removal dubai" — both are close synonyms of this keyword, so per the cannibalization guardrails they should be treated as **suppression candidates** pointing here rather than as future articles; see the sync log note. Differentiated from ART-046 (garden waste) by material: that article is green/organic waste, this is furniture and structures. The climate-degradation angle (UV, salt air, dust, foam breakdown) is the genuine local differentiator and does not appear in any indoor furniture article. |
+
+**QA Gate Result (§42):** Full 18-point gate run. **Initially failed and was remediated** — 13 em dashes against the
+§17 limit of one, a `seoDescription` of 166 chars and a `seoTitle` of 65 chars, both over the §29 guide. All fixed
+(13 → 0 em dashes; 166 → 141 chars; 65 → 56 chars) and the full gate re-run. Final state: build green with the route
+in SSG output; 0 em dashes; 0 §17 banned words; 0 banned CTA phrases; metadata unique by grep; all 3 images present,
+referenced once, unique site-wide; all hrefs resolve; `quickAnswer` 47 words (40–60 ✅); 6 H2s; 8 FAQs, no
+near-duplicates.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels, inspected before use, `sharp`-converted as above.
+Photo IDs — featured `21614915` (woven rattan chair and side table on a terrace; portrait source, centre-cropped to
+16:9 and re-inspected to confirm the subject survived the crop), inline `9043966` (poolside sun loungers), inline
+`5967865` (weathered wicker chairs on a shaded porch). Candidate `10875789` was **rejected**: an outdoor restaurant
+terrace with a recognisable Istanbul skyline, wrong city for a Dubai-local article.
+
+---
+
+### ART-051 — appliance-removal-cost-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | appliance removal cost dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #5, Priority 1) |
+| Search Intent | Commercial |
+| URL / Slug | `/blog/appliance-removal-cost-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-20 |
+| Last Updated Date | 2026-07-20 |
+| Internal Links Added | 10 (5 services + 5 areas) + 5 in-body links (`junk-removal-cost-dubai`, `furniture-removal-cost-dubai`, `air-conditioner-removal-dubai`, `junk-removal-dubai` service, `appliance-disposal-dubai` service) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, dubai-hills-estate |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/appliance-removal-cost-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Appliance Removal Cost Dubai: What Sets the Price (49 chars) |
+| Meta Description | What appliance removal costs in Dubai and why. Weight, disconnection, building access and batching all move the price. Send photos for a flat rate. (147 chars) |
+| Word Count | 1,519 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C03 #5. **Differentiation from the two existing cost articles is the point of this piece:** ART-002 `junk-removal-cost-dubai` prices a whole load by the truck space it fills; ART-043 `furniture-removal-cost-dubai` prices a single piece by dismantling labour; ART-051 prices a *dense, non-dismantlable* object by the effort of releasing it from a fitted room (connection type, two-person lift, route out). It links up to both rather than restating them. **No AED figures used**, consistent with the whole site (a grep confirmed zero `AED` occurrences in `blogContent.ts`) — the article answers commercial intent with cost *drivers* and a comparison table instead of invented prices. Scopes **out** ducted/wall-mounted split AC as building fabric per the `CLAUDE.md` construction/renovation boundary, and points window/portable units at ART-044. **Leaves open, must not be consumed by future edits:** C03 #37 "appliance disposal fees explained" (Informational, Priority 3). |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with `/blog/appliance-removal-cost-dubai`
+in SSG output; 0 em dashes (§17 limit is one); 0 §17 banned filler words; 0 banned CTA phrases; `seoTitle` and
+`seoDescription` unique by grep across `blogContent.ts`; all 3 images present in `public/blog/`, referenced once,
+unique site-wide; all 15 hrefs resolve to real `SERVICES`/`AREAS`/`BLOG_POSTS` slugs (verified by grep, not
+assumption); `quickAnswer` 56 words (40–60 ✅); 7 H2s + 4 H3s; 7 FAQs, no near-duplicates within the article or
+against ART-002/ART-043; structural variety confirmed (1 table, 2 `ul`, 1 `ol`, 1 `quote`, 2 inline images).
+`seoDescription` was trimmed from 165 → 147 chars during the gate to meet §29. **Two deliberate retentions of a §17
+word, recorded rather than silently kept:** the comparison table uses "Very heavy" (washing machine) and "Very
+little" (small appliances) as graded values against the same column's "Heavy", "Moderate" and "Light". §17 says to
+strip intensifiers "wherever they add nothing"; in a graded column they carry the distinction, so they were kept.
+These are the only two §17 words remaining across all three articles. A third instance was found in an ART-052 H2
+("Villas and Apartments Clear Very Differently"), judged genuine filler, removed, and the **entire gate re-run** for
+all three articles per §42's re-run rule.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), each downloaded via `images.pexels.com`, **visually inspected before use**, then converted
+locally to WebP with `sharp` (quality 80, long edge 1400px).
+- Featured — `appliance-removal-cost-dubai-featured.webp` (94KB, 1400×933), Pexels `8031933`. Shows a kitchen with a
+  stainless side-by-side fridge, over-range microwave and gas cooker. Alt: "Kitchen fitted with a stainless steel
+  side-by-side fridge, over-range microwave and gas cooker".
+- Inline — `appliance-removal-cost-dubai-kitchen-appliance-lineup.webp` (102KB, 1400×933), Pexels `5353945`. Alt:
+  "Fitted kitchen with a dishwasher built into a run of units beside a freestanding cooker and extractor hood".
+- Inline — `appliance-removal-cost-dubai-built-in-dishwasher.webp` (83KB, 1400×933), Pexels `4221389`. Alt: "Galley
+  kitchen with a gas range, integrated dishwasher and a large fridge at the far end".
+
+---
+
+### ART-052 — house-clearance-expats-leaving-uae
+| Field | Value |
+|---|---|
+| Primary Keyword | house clearance for expats leaving uae |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #6, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/house-clearance-expats-leaving-uae` |
+| Status | Published |
+| Publication Date | 2026-07-20 |
+| Last Updated Date | 2026-07-20 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 in-body links (`end-of-tenancy-junk-removal-dubai`, `junk-recycling-donation-dubai`, `house-clearance-dubai` service) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, arabian-ranches, the-springs, jbr |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/house-clearance-expats-leaving-uae-featured.webp` — see Image Sourcing Report below |
+| Meta Title | House Clearance for Expats Leaving the UAE \| Dubai (50 chars) |
+| Meta Description | Leaving the UAE? Plan your Dubai house clearance around your flight date: what to ship, sell, donate or dispose of, and how to clear a home remotely. (149 chars) |
+| Word Count | 1,462 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #6. **Chosen over C04 #1/#2/#3** ("house clearance dubai", "house clearance services dubai", "villa clearance dubai") because all three are owned by the **live service page** `/services/house-clearance-dubai`, titled "House & Villa Clearance Dubai"; the roadmap's own Cluster 04 header says "expand, don't rebuild". Differentiated from ART-036 `end-of-tenancy-junk-removal-dubai` by axis: ART-036 is deposit/handover-inspection focused and applies to anyone moving out, ART-052 is **departure-timeline** focused and applies specifically to people leaving the country, with the shipping/selling/donating sequence and the hard flight deadline that ART-036 has no reason to cover. The **remote clearance** section (clearing a home after you have already flown) is the genuine differentiator and appears nowhere else on the site. **Creates a new cannibalization risk flagged in the roadmap sync log:** C09 #6 "leaving uae clearance service dubai" is now a close synonym and should be treated as a suppression candidate pointing here. |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with
+`/blog/house-clearance-expats-leaving-uae` in SSG output; 0 em dashes; 0 §17 banned filler words; 0 banned CTA
+phrases (CTA heading uses the approved "Arrange Collection"); metadata unique by grep; all 4 images present,
+referenced once, unique site-wide; all 13 hrefs resolve; `quickAnswer` 56 words (40–60 ✅); 7 H2s; 8 FAQs, no
+near-duplicates within the article or against ART-036; structural variety confirmed (1 `groups`, 1 `ul`, 2 `ol`,
+3 inline images). `seoDescription` was trimmed from 163 → 149 chars during the gate to meet §29. No fabricated
+legal, visa or municipal detail: the article deliberately describes handover *practice* and timing rather than
+asserting specific regulations, per §21.
+
+**Image Sourcing Report (§40, requirement 15):** All 4 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected before use**, converted locally to
+WebP with `sharp` (quality 80, long edge 1400px).
+- Featured — `house-clearance-expats-leaving-uae-featured.webp` (90KB, 1400×933), Pexels `7203883`. Alt: "Couple
+  kneeling among cardboard moving boxes wrapping plates in a nearly empty living room".
+- Inline — `house-clearance-expats-leaving-uae-packing-bedroom.webp` (41KB, 933×1400), Pexels `4247769`. Alt: "Man
+  taping a large cardboard box closed in a bedroom with a suitcase and more packed boxes beside the bed".
+- Inline — `house-clearance-expats-leaving-uae-family-sorting.webp` (79KB, 1400×933), Pexels `4569340`. Alt: "Family
+  sorting through open cardboard boxes on the floor of a kitchen and dining area during a move".
+- Inline — `house-clearance-expats-leaving-uae-loading-van.webp` (75KB, 1400×933), Pexels `6699421`. Alt: "Man in a
+  blue hooded top carrying a cardboard box towards the open rear doors of a white van loaded with boxes".
+
+---
+
+### ART-053 — how-to-dispose-of-a-fridge-in-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how to dispose of a fridge in dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #6, Priority 1) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/how-to-dispose-of-a-fridge-in-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-20 |
+| Last Updated Date | 2026-07-20 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 in-body links (`appliance-removal-cost-dubai`, `refrigerator-removal-dubai`, `appliance-disposal-dubai` service) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, the-springs, dubai-hills-estate, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-to-dispose-of-a-fridge-in-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How to Dispose of a Fridge in Dubai: Your Options (49 chars) |
+| Meta Description | Deciding what to do with an old fridge in Dubai? Compare selling, donating, retailer takeback and collection, plus how to defrost and prepare it. (145 chars) |
+| Word Count | 1,390 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C03 #6. **Differentiated from the Published ART-023 `refrigerator-removal-dubai` using the pattern the roadmap itself sanctions** in its near-identical-pairs table ("mattress recycling dubai" vs "how to dispose of a mattress in dubai" = "where it ends up / who processes it" vs "resident's decision guide"). ART-023 is the *service* page: crew, refrigerant handling, recycling routes, coverage, booking. ART-053 is the *decision* guide: does the fridge still work, which of four routes fits, and what the resident must do first. The four-route comparison table (sell / donate / retailer takeback on delivery / book a collection) and the honest treatment of why private sale and charity donation often fail for large appliances appear nowhere else on the site. Prep is deliberately framed as **timing** ("start the day before") rather than duplicating ART-023's "Preparing Your Refrigerator for Collection" checklist. **Leaves open, must not be consumed by future edits:** C03 #31 "refrigerant removal rules before fridge disposal", #32 "how to prepare an appliance for pickup", #50 "how to move a fridge safely". |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with
+`/blog/how-to-dispose-of-a-fridge-in-dubai` in SSG output; 0 em dashes; 0 §17 banned filler words; 0 banned CTA
+phrases (CTA heading uses the approved "Schedule a Pickup"); metadata unique by grep; all 3 images present,
+referenced once, unique site-wide; all 13 hrefs resolve; `quickAnswer` 53 words (40–60 ✅); 6 H2s; 7 FAQs, checked
+individually against ART-026's 8 FAQs for near-duplicate phrasing; structural variety confirmed (1 table, 1 `ul`,
+1 `ol`, 2 inline images); FAQs checked individually against ART-023's set for near-duplicate phrasing. **One
+adjacent pair recorded honestly rather than glossed over:** ART-023 asks "Do I need to empty and defrost the fridge
+first?" and ART-053 asks "How long before collection should I unplug and defrost the fridge?". These were judged
+distinct rather than near-duplicate (a *whether* question with a yes/no answer vs. a *how long* question answered
+with a specific 12–24 hour window), and the answers share no phrasing. If either article is ever rewritten, re-check
+this pair first. `seoDescription` was trimmed from 160 → 145 chars during the gate. No specific municipal
+or regulatory claim is asserted as fact, per §21 — the "cannot go beside the bins" section explains the sealed
+refrigerant circuit and community practice rather than citing a bylaw or fine.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected before use**, converted locally to
+WebP with `sharp` (quality 80, long edge 1400px).
+- Featured — `how-to-dispose-of-a-fridge-in-dubai-featured.webp` (60KB, 1400×933), Pexels `2343467`. Alt: "Large
+  stainless steel side-by-side refrigerator built into a white fitted kitchen with marble worktops".
+- Inline — `how-to-dispose-of-a-fridge-in-dubai-open-fridge-night.webp` (43KB, 1050×1400), Pexels `16146919`. Alt:
+  "Refrigerator standing open in a dark kitchen, its interior light casting a glow across the floor".
+- Inline — `how-to-dispose-of-a-fridge-in-dubai-kitchen-fridge.webp` (60KB, 1400×933), Pexels `6835116`. Alt: "White
+  fitted kitchen with a stainless steel side-by-side fridge beside a doorway and a narrow galley walkway".
+
+**Rejected image candidates this session (all 3 articles), recorded so they are not re-tried:** Pexels `2962002`
+(commercial outdoor "ICE" merchandiser, not a household fridge); `8774444` (industrial laundromat washer, not a
+domestic appliance); `6196281` (shipbreaking yard) and `2625896` (car junkyard) — both scrap imagery unrelated to
+appliances, rejected under §40.6 relevance; `8061642` (visible "Lagos Food Bank Initiative" branding of a real
+named organisation); `7581041` (office desk-clearing "fired from job" trope, wrong context for a house clearance);
+`11673862` and `6994196` (loungewear/undressed subjects, off-brand, and `6994196` additionally shows a *full* fridge
+which contradicts the article's defrost-and-empty guidance). Pexels `7203816` was excluded at the shortlist stage
+because a grep of this registry showed it is **already in use** by an earlier article.
+
+---
+
+### ART-054 — full-house-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | full house clearance dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #5, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/full-house-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-21 |
+| Last Updated Date | 2026-07-21 |
+| Internal Links Added | 10 (5 services + 5 areas) + 5 in-body links (`junk-recycling-donation-dubai`, `end-of-tenancy-junk-removal-dubai`, `house-clearance-expats-leaving-uae`, `house-clearance-cost-dubai`, `house-clearance-dubai` service) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | arabian-ranches, the-springs, dubai-marina, dubai-hills-estate, mudon |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/full-house-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Full House Clearance Dubai: What the Job Involves (49 chars) |
+| Meta Description | How a full house clearance works in Dubai: crew size and timing by property, the room-by-room sequence, what stays behind, and how to prep the home. (148 chars) |
+| Word Count | 1,473 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #5. **Differentiated from the live service page** `/services/house-clearance-dubai` ("House & Villa Clearance Dubai") on axis: the service page is a *what we offer* overview (reasons, what we clear, coverage), ART-054 is an *inside-the-job* operational guide — crew size and vehicle runs by property size, the deliberate furthest-room-first sequence, the scope boundary, and pre-arrival prep. Differentiated from ART-036 `end-of-tenancy-junk-removal-dubai` (deposit and handover-inspection angle) and ART-052 `house-clearance-expats-leaving-uae` (departure-timeline angle); links out to both rather than restating them. The crew/time/vehicle-runs table and the furnished-let inventory warning appear nowhere else on the site. **Leaves open, must not be consumed by future edits:** C04 #11 "partial house clearance dubai", #24 "house clearance checklist dubai", #33 "what happens during a house clearance", #34 "how long does a house clearance take". |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with `/blog/full-house-clearance-dubai` in
+SSG output (115 static pages, up from 112); 0 em dashes; 0 §17 banned filler words; 0 banned CTA phrases (CTA heading
+uses the approved "Book a Pickup"); `seoTitle`/`seoDescription` unique by grep across `blogContent.ts`; all 3 images
+present in `public/blog/`, referenced exactly once each, and unique site-wide by both Pexels ID and filename; all 18
+hrefs resolve against `SERVICES`/`AREAS`/`BLOG_POSTS`; `quickAnswer` 55 words (40–60 ✅); 7 H2s; 7 FAQs, checked
+individually for near-duplicates against the `/services/house-clearance-dubai` FAQ set, ART-036 and ART-052 (two
+candidate FAQs on crew presence and on post-clearance cleaning were **rewritten during the gate** because they were
+near-duplicates of ART-006's "Do I need to be home when the furniture is collected?" and ART-036's "Does
+end-of-tenancy junk removal include cleaning?"); structural variety confirmed (1 table, 2 `ul`, 2 `ol`, 1 `groups`,
+2 inline images). One H2 was reworded during the gate ("What a Full House Clearance **Actually** Covers" →
+"What a Full House Clearance Covers") to clear the §17 filler-word list. No specific municipal, tenancy-law or
+regulatory claim asserted as fact, per §21 — service-lift booking and landlord inventory are described as building
+and letting *practice*. Construction/renovation/demolition debris is explicitly scoped **out** in the "What a Full
+Clearance Does Not Include" section, per the `CLAUDE.md` boundary.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected before use**, converted locally to
+WebP with `sharp` (quality 80, `fit: "inside"`, long edge 1400px).
+- Featured — `full-house-clearance-dubai-featured.webp` (67KB, 1400×933), Pexels `7464662`. Alt: "Two workers in
+  dark overalls carrying a green velvet sofa across an empty room with arched windows".
+- Inline — `full-house-clearance-dubai-cleared-room.webp` (93KB, 1400×934), Pexels `16641359`. Alt: "Empty room with
+  dark wooden flooring, white walls, a ceiling fan and an open interior door".
+- Inline — `full-house-clearance-dubai-sorting-boxes.webp` (47KB, 1400×933), Pexels `4506270`. Alt: "Two people
+  standing against a white wall carrying stacked cardboard boxes beside a large potted plant".
+
+---
+
+### ART-055 — house-clearance-cost-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | house clearance cost dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #7, Priority 1) |
+| Search Intent | Commercial |
+| URL / Slug | `/blog/house-clearance-cost-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-21 |
+| Last Updated Date | 2026-07-21 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 in-body links (`junk-removal-cost-dubai`, `furniture-removal-cost-dubai`, `house-clearance-dubai` service) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | arabian-ranches, jumeirah, jvc, business-bay, damac-hills |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/house-clearance-cost-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | House Clearance Cost in Dubai: How Pricing Works (48 chars) |
+| Meta Description | What drives house clearance cost in Dubai: volume, access, sorting time, property size and timing. How whole-property pricing differs from per-item removal. (156 chars) |
+| Word Count | 1,261 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #7. **This is now the canonical clearance-pricing URL on the site.** Differentiated from the three other live cost articles by unit of pricing, which the article states explicitly in a dedicated section: ART-002 `junk-removal-cost-dubai` prices by truck fraction, ART-043 `furniture-removal-cost-dubai` prices a single piece by its own labour, ART-051 `appliance-removal-cost-dubai` prices by weight and connection, and ART-055 prices the **whole property as one job**. Links up to ART-002 and ART-043 rather than restating them. **Carries no AED figures**, matching the sitewide convention (a grep confirms zero "AED" occurrences anywhere in `blogContent.ts`/`serviceContent.ts`); cost is explained through relative drivers and a same-bedroom-count comparison table instead. **Creates a cannibalization decision flagged in the roadmap sync log:** C04 #8 "house clearance quote dubai" and #9 "how much does house clearance cost in dubai" are now close synonyms of a Published keyword and should be treated as suppression candidates pointing here. **Leaves open:** C05 #5 "office clearance cost dubai" and #18 "how much does office clearance cost in dubai". |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with `/blog/house-clearance-cost-dubai` in
+SSG output; 0 em dashes; 0 §17 banned filler words; 0 banned CTA phrases anywhere in `cta`, `finalThoughts` or body
+(CTA heading uses the approved "Speak With Our Team") — checked with particular care because this is a pricing
+article on a keyword family the roadmap's own "Brand-policy keywords" section flags for exactly this risk; the word
+"quote" appears only as the verb "quoted", never as a "Free Quote"/"Get Quote"-style CTA. Metadata unique by grep;
+all 3 images present, referenced once, unique site-wide; all 16 hrefs resolve; `quickAnswer` 59 words (40–60 ✅);
+6 H2s with 5 H3s under one of them; 7 FAQs, checked individually against ART-002's 8 FAQs — **three candidate FAQs
+were rewritten during the gate** because they were near-duplicates of ART-002's "Does same-day junk removal cost
+more in Dubai?", "Why is a villa junk removal quote higher than an apartment one?" and "Will the price change once
+the crew arrives?"; the shipped set is whole-property specific instead. Structural variety confirmed (1 table,
+2 `ul`, 1 `ol`, 5 `h3`, 2 inline images). One FAQ question was reworded during the gate to clear the §17 filler
+list ("What information does a clearance price **actually** need from me?" → "What information do you need from me
+to price a clearance?"). No fabricated statistic, benchmark or price figure anywhere, per §38.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected before use**, converted locally to
+WebP with `sharp` (quality 80, `fit: "inside"`, long edge 1400px).
+- Featured — `house-clearance-cost-dubai-featured.webp` (139KB, 1400×933), Pexels `327712`. Alt: "Two worn leather
+  armchairs and two old television sets left on a pavement against a grey wall".
+- Inline — `house-clearance-cost-dubai-working-out-costs.webp` (53KB, 1323×1400), Pexels `6962993`. Alt: "Person
+  writing figures in a spiral notebook beside a black desk calculator and an open laptop".
+- Inline — `house-clearance-cost-dubai-loading-van.webp` (97KB, 1400×788), Pexels `5025669`. Alt: "Man carrying a
+  stack of cardboard boxes towards the open rear doors of a white van parked outside a house".
+
+---
+
+### ART-056 — commercial-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | commercial junk removal dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #1, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/commercial-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-21 |
+| Last Updated Date | 2026-07-21 |
+| Internal Links Added | 10 (5 services + 5 areas) + 6 in-body links (`office-junk-removal-dubai`, `retail-shop-clearance-dubai` ×2, `restaurant-equipment-removal-dubai`, `junk-recycling-donation-dubai`, `junk-removal-dubai` service) |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, dubai-internet-city, dubai-design-district, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/commercial-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Commercial Junk Removal Dubai \| Business Premises (49 chars) |
+| Meta Description | Commercial junk removal in Dubai for shops, cafes, clinics, salons and offices. How trading hours, building approvals and access shape a business clearance. (156 chars) |
+| Word Count | 1,234 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #1, and the **cluster-05 umbrella hub** given that the pillar `/services/commercial-junk-removal-dubai` does not exist. **Taken despite ART-005 `office-junk-removal-dubai` carrying "commercial junk removal Dubai" as a tag** — a deliberate judgement, recorded in full in the roadmap sync log: ART-005's title, slug and `seoTitle` are all office-specific, unlike the C03 #3/#4 skip case (2026-07-20) where ART-027's `seoTitle` itself contained the competing keyword. ART-056 is written at the sector-spanning level (retail, food and beverage, offices, clinics, salons, schools, hotels) and **hands each vertical off by in-body link** to ART-005, ART-047 and ART-049 rather than duplicating them. The genuine differentiators are the building-approval sequence and the trading-hours-set-the-schedule framing, neither of which exists at umbrella level elsewhere on the site. **Business-scope boundary enforced explicitly**, per `CLAUDE.md` and the roadmap's brand-policy section: the article has a dedicated section stating that fit-out strip-out, construction, renovation and demolition debris are **not** handled and need a licensed construction waste carrier, and a matching FAQ. Warehouse premises are deliberately absent from the sector list (see Notable Finding #2 on ART-007). **Leaves open:** C05 #33 "commercial vs residential junk removal" (the residential contrast here is one framing paragraph, not a comparison section). |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with `/blog/commercial-junk-removal-dubai`
+in SSG output; 0 em dashes; 0 §17 banned filler words; 0 banned CTA phrases (CTA heading uses the approved "Arrange
+Collection"); metadata unique by grep, and the title was **deliberately reworded during drafting** from a
+"…: A Guide for Businesses" construction because that collided with ART-005's live title "Office Junk Removal Dubai:
+A Complete Guide for Businesses"; all 3 images present, referenced once, unique site-wide; all 19 hrefs resolve;
+`quickAnswer` 49 words (40–60 ✅); 7 H2s; 7 FAQs, checked individually against **three** sibling articles' sets
+(ART-005, ART-047, ART-049) rather than one — several natural umbrella questions ("can you clear it in one visit",
+"can you work outside trading hours", "how is it priced", "what happens to equipment that still works", "do you
+provide documentation") were **rejected during the gate as near-duplicates** of questions those three already own,
+and replaced with umbrella-level questions they do not cover (clearance vs recurring waste contract, multi-site
+bookings, fixed slot vs arrival window, strip-out debris scope). Structural variety confirmed (3 `ul`, 2 `ol`,
+1 `groups`, 2 inline images). No specific free zone, mall-operator or municipal rule is asserted as fact, per §21 —
+approvals are described as common building-management practice.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected before use**, converted locally to
+WebP with `sharp` (quality 80, `fit: "inside"`, long edge 1400px).
+- Featured — `commercial-junk-removal-dubai-featured.webp` (82KB, 1400×933), Pexels `12703093`. Alt: "Open plan
+  office with light wooden desks, black mesh chairs and storage units on a tiled floor".
+- Inline — `commercial-junk-removal-dubai-cafe-interior.webp` (135KB, 1400×1050), Pexels `1449773`. Alt: "Cafe
+  interior with round black tables, wooden-legged chairs, metal stools and hanging pendant lights".
+- Inline — `commercial-junk-removal-dubai-van-outside-building.webp` (131KB, 1400×933), Pexels `11139386`. Alt:
+  "White van parked on paving outside a modern grey and white commercial building".
+
+**Rejected image candidates this session (all 3 articles), recorded so they are not re-tried:** Pexels `4489417`
+(removal porters loading a truck, but the crew shirt carries the visible branding of a real named removals firm —
+rejected on the same grounds as ART-053's `8061642`); `5691493` (room mid-renovation with exposed wiring and wall
+panels, reads as construction work and conflicts with the `CLAUDE.md` scope boundary); `1648768` (a furnished
+children's bedroom, no clearance relevance); `12269763` (a 3D product render of office chairs on a dark studio
+backdrop, not a real premises); `20297117` (moody black-and-white canteen chairs, off-style and not a clearance
+scene); `11784561` (vintage VW camper on a street, unrelated); `7203789` (comedic overloaded-with-boxes stock
+trope); `1027512` (empty living room — the `images.pexels.com` fetch returned a 27-byte non-image, so the candidate
+could not be inspected and was dropped). Pexels `8477444` (a real working office interior) was shortlisted, passed
+inspection and went **unused** because `12703093` was the stronger featured image; it remains available.
+
+---
+
+### ART-057 — office-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office clearance dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #2, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/office-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-22 |
+| Last Updated Date | 2026-07-22 |
+| Internal Links Added | 10 (5 services + 5 areas) + 6 in-body links (`office-junk-removal-dubai`, `office-furniture-removal-dubai`, `electronics-disposal-dubai`, `commercial-junk-removal-dubai`, `same-day-junk-removal-dubai` service, `junk-removal-dubai` service) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | business-bay, difc, dubai-internet-city, downtown-dubai, dubai-production-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/office-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Office Clearance Dubai \| Lease-End Handback Guide (49 chars) |
+| Meta Description | How an office clearance works in Dubai at lease end: what the landlord expects back, which fittings stay, the handback sequence, and how to phase the work. (155 chars) |
+| Word Count | 1,312 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #2. **Taken despite ART-005 `office-junk-removal-dubai` and ART-021 `office-furniture-removal-dubai` both carrying "office clearance Dubai" as a tag** — judged with the ART-056 precedent: neither article's title, slug or `seoTitle` contains the keyword, and both describe a *working* office. ART-057 is scoped tightly to the **lease-end vacate and handback project**, which is the same relationship ART-054 `full-house-clearance-dubai` has to the residential junk-removal articles. It hands the non-vacate cases off by in-body link to ART-005 and ART-021 in its opening section rather than restating them. The genuine differentiators are the tenant-contents vs building-fabric table, the eight-step handback sequence, and the phased "clearing a floor that is still being worked in" model, none of which exist anywhere else on the site. **Business-scope boundary enforced explicitly**, per `CLAUDE.md`: a dedicated section states that fit-out strip-out, ceilings, flooring, MEP works, making good and certified data destruction fall outside the service. **Leaves open:** C05 #19 "how to plan an office clearance", #34 "office clearance checklist dubai", #35 "office move out clearance requirements dubai". |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with `/blog/office-clearance-dubai` in SSG
+output; 0 em dashes; 0 §17 banned filler words (one instance of "very" was found by the mechanical grep during the
+gate and rewritten); 0 banned CTA phrases (CTA heading uses the approved "Book a Pickup"); metadata unique by grep;
+all 3 images present on disk, referenced once each, unique site-wide; all 16 hrefs/LinkRefs/relatedArticles resolve
+against `SERVICES`, `AREAS` and `BLOG_POSTS`; `quickAnswer` 56 words (40–60 ✅); 7 H2s; 7 FAQs, checked individually
+against **four** sibling sets (ART-005, ART-021, ART-031, ART-054) rather than one. The natural questions on cost,
+after-hours access, IT data handling, collection documentation, same-day urgency, free-zone permits and fixed
+partitions were all **rejected during the gate** as already owned by ART-005/ART-021, and replaced with handback-only
+questions those articles do not cover (who defines the required condition, reinstatement obligation, phasing,
+tenant presence, paper records, plants/artwork/pantry, clearing after utilities are disconnected). Structural
+variety confirmed (1 `table`, 3 `ul`, 1 `ol`, 1 `groups`, 2 inline images). No specific lease clause, municipal rule
+or free zone regulation is asserted as fact, per §21 — lease conditions are described as varying and the reader is
+sent to their own documents.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected before use**, converted locally to
+WebP with `sharp` (quality 80, `fit: "inside"`, long edge 1400px).
+- Featured — `office-clearance-dubai-featured.webp` (36KB, 1400×933), Pexels `5483233`. Alt: "Partly emptied open
+  plan office floor with bench desks, pedestals, desk screens and a single task chair".
+- Inline — `office-clearance-dubai-fitted-joinery-and-chairs.webp` (54KB, 1400×1079), Pexels `7534169`. Alt:
+  "Office corner with a wall-mounted white and oak storage unit above a fitted desk with two blue mesh chairs and a
+  small safe".
+- Inline — `office-clearance-dubai-vacated-desk-pedestals.webp` (93KB, 1400×933), Pexels `5483052`. Alt: "Lockable
+  wooden office pedestals with keys in the locks beside a black task chair on grey carpet tiles".
+
+---
+
+### ART-058 — office-relocation-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office relocation junk removal dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #3, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/office-relocation-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-22 |
+| Last Updated Date | 2026-07-22 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 in-body links (`office-clearance-dubai`, `junk-recycling-donation-dubai`, `furniture-removal-dubai` service) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, garbage-removal-dubai |
+| Related Area Pages | business-bay, dubai-internet-city, dubai-design-district, difc, dubai-south |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/office-relocation-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Office Relocation Junk Removal Dubai \| What Stays (49 chars) |
+| Meta Description | Moving office in Dubai? What removals crews will not take, how to purge surplus before the move, and who clears the cartons and old furniture afterwards. (153 chars) |
+| Word Count | 1,212 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #3. Written for a reader who **already has movers booked**, which is the angle no other office article on the site holds. Its organising idea is that a relocation produces **two** clearances, not one (surplus at the old address, packing debris at the new one), and the article is built around the boundary between what a removals company transports and what it declines to dispose of. Differentiated from ART-057 by direction of travel: ART-057 is a business leaving a unit for good and answering to a landlord's inspection; ART-058 is a business moving on and answering to a new floor plan. The two cross-link. Includes a moving-day timing table that keeps collections **off** moving day itself, which is the practical takeaway competitors' pages omit. **Business-scope boundary enforced explicitly**, per `CLAUDE.md`: fit-out and strip-out works at either address are listed as outside the service, alongside packing/transport (the mover's job), IT disconnection, certified data destruction and storage. **Leaves open:** C05 #46 "minimising downtime during office clearance", C01 #12 "full house junk removal dubai" and the whole storage angle. |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with
+`/blog/office-relocation-junk-removal-dubai` in SSG output; 0 em dashes; 0 §17 banned filler words (one instance of
+"actually" was found by the mechanical grep during the gate and rewritten — the same word that caused the
+2026-07-14 regression recorded in Notable Finding #6, caught this time before shipping); 0 banned CTA phrases (CTA
+heading uses the approved "Schedule a Pickup"); metadata unique by grep; all 3 images present on disk, referenced
+once each, unique site-wide; all 13 hrefs/LinkRefs/relatedArticles resolve; `quickAnswer` 54 words (40–60 ✅);
+7 H2s; 7 FAQs, all cross-checked against ART-005, ART-021, ART-054, ART-056 and the two sibling articles published
+in this same batch. Structural variety confirmed (1 `table`, 3 `ul`, 1 `ol`, 1 `groups`, 2 inline images). No claim
+is made about what any specific removals company will or will not carry — the section is written as the general
+commercial pattern and explicitly notes some firms quote disposal as an add-on.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected before use**, converted locally to
+WebP with `sharp` (quality 80, `fit: "inside"`, long edge 1400px).
+- Featured — `office-relocation-junk-removal-dubai-featured.webp` (41KB, 1400×924), Pexels `12526862`. Alt:
+  "Deserted office with monitors, desktop towers, a large printer and partition screens left behind after a move".
+- Inline — `office-relocation-junk-removal-dubai-packing-archive-box.webp` (46KB, 933×1400), Pexels `7581031`.
+  Alt: "Man in a grey waistcoat packing an archive box on a desk stacked with coloured folders and a desk phone".
+- Inline — `office-relocation-junk-removal-dubai-empty-cartons.webp` (108KB, 933×1400), Pexels `7203699`. Alt:
+  "Pile of empty cardboard archive and moving cartons with open flaps stacked on a concrete floor".
+
+---
+
+### ART-059 — office-clearance-cost-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office clearance cost dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #5, Priority 1) |
+| Search Intent | Commercial |
+| URL / Slug | `/blog/office-clearance-cost-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-22 |
+| Last Updated Date | 2026-07-22 |
+| Internal Links Added | 10 (5 services + 5 areas) + 4 in-body links (`house-clearance-cost-dubai`, `junk-removal-cost-dubai`, `office-clearance-dubai`, `junk-removal-dubai` service) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, downtown-dubai, dubai-design-district, dubai-investment-park |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/office-clearance-cost-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Office Clearance Cost Dubai \| What Sets the Price (49 chars) |
+| Meta Description | What drives office clearance cost in Dubai: workstation count, access window, floor level, dismantling time and disposal mix. How commercial pricing works. (155 chars) |
+| Word Count | 1,197 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #5, and now the **canonical office-clearance pricing page**. Taken in the same batch as ART-057 on the 2026-07-21 ART-054/ART-055 precedent: an overview article and its pricing child serve different intents and cross-link rather than compete. Differentiated from ART-055 `house-clearance-cost-dubai` by the cost drivers themselves, not by the noun: the **access window a building allows** is presented as the commercial-only factor with no household equivalent, alongside lift sharing, bolted bench-run dismantling and the higher reuse value of commercial-grade furniture. It links to ART-055 and ART-002 for the residential and truck-fraction models rather than restating them. Deliberately gives **no dirham figures**, consistent with the rest of the site, and answers the "cost" intent with a factor breakdown and a same-size-different-price comparison table, per the roadmap's brand-policy note on quote-intent keywords. **Leaves open, but now suppression candidates:** C05 #18 "how much does office clearance cost in dubai" should point here rather than become a fourth pricing URL. |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with `/blog/office-clearance-cost-dubai`
+in SSG output; 0 em dashes; 0 §17 banned filler words; 0 banned CTA phrases (CTA heading uses the approved "Speak
+With Our Team"; the article discusses pricing throughout without ever using "quote"/"estimate" as a CTA, per §33 and
+the roadmap's brand-policy caution on quote keywords); metadata unique by grep — the `seoDescription` was **trimmed
+during the gate** from 163 to 155 chars to meet §29; all 3 images present on disk, referenced once each, unique
+site-wide; all 14 hrefs/LinkRefs/relatedArticles resolve; `quickAnswer` 58 words (40–60 ✅); 6 H2s plus 6 H3s under
+the factor section; 7 FAQs, checked against ART-002, ART-005, ART-021, ART-031, ART-043, ART-051 and ART-055 — the
+generic "how much does it cost" question was rejected as owned by ART-005/ART-021 and replaced with seven
+commercial-pricing-mechanics questions (per-desk vs per-job, out-of-hours premium, floor level, access-window
+overrun, multi-floor economies, e-waste stream pricing, who pays for lift protection and permits). Structural
+variety confirmed (1 `table`, 2 `ul`, 1 `ol`, 6 `h3`, 2 inline images).
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected before use**, converted locally to
+WebP with `sharp` (quality 80, `fit: "inside"`, long edge 1400px).
+- Featured — `office-clearance-cost-dubai-featured.webp` (64KB, 933×1400), Pexels `9300768`. Alt: "Office with
+  light wood desks, black leather chairs, a monitor and a glass-partitioned meeting room behind".
+- Inline — `office-clearance-cost-dubai-invoices-calculator.webp` (19KB, 1400×933), Pexels `7111490`. Alt: "Two
+  white envelopes marked PAID and DUE in red beside a black calculator and tortoiseshell reading glasses".
+- Inline — `office-clearance-cost-dubai-small-private-office.webp` (72KB, 933×1400), Pexels `33827312`. Alt:
+  "Small private office with a fitted wooden desk, two black mesh chairs, a printer, noticeboard and wall-mounted
+  air conditioner".
+
+**Rejected image candidates this session (all 3 articles), recorded so they are not re-tried:** Pexels `3359003`
+(derelict/abandoned office with decayed shelving and a visible real brand name on a box — reads as urbex, not a
+Dubai clearance); `7218517` (cartons labelled KITCHEN and BOOKS, so unmistakably a home move despite surfacing
+under an office-move search); `24827749` (overloaded scruffy van with Turkish plates and a real named retailer's
+branding on a box, on both look and brand grounds); `15436197` (posed woman with personal luggage outside a glass
+tower, a stock trope with no clearance relevance); `29058370` (the `images.pexels.com` fetch returned a 27-byte
+non-image, so the candidate could not be inspected and was dropped, same failure mode as `1027512` in the
+2026-07-21 session). Pexels `8477444` — shortlisted and left available by the 2026-07-21 session — was inspected
+again and **still went unused**: it is a genuine working office, but the Spanish-language values text painted
+across its wall reads as visibly non-Dubai. It remains available for a future article where that does not matter.
+
+---
+
+### ART-060 — decluttering-services-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering services dubai |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #1, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/decluttering-services-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-23 |
+| Last Updated Date | 2026-07-23 |
+| Internal Links Added | 10 (5 services + 5 areas) + 5 in-body links (`apartment-junk-removal-dubai`, `villa-junk-removal-dubai`, `junk-recycling-donation-dubai`, `house-clearance-dubai` service, `junk-removal-dubai` service) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, garbage-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, downtown-dubai, dubai-hills-estate, the-greens |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-services-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering Services Dubai \| Sorting vs Removal (48 chars) |
+| Meta Description | What decluttering services in Dubai cover, how organisers differ from clearance crews, the room order that works here, and how to get the discards out. (151 chars) |
+| Word Count | 1,353 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #1, and the **first article in Cluster 08**. Written as an honest scope article per §37: it states plainly that decluttering help splits into decision work (a professional organiser's job) and removal work (ours), and that Junk Services Dubai handles only the second half. That framing is both the differentiator from every C01 residential article and the reason it does not claim an organising service the business does not offer. The genuine Dubai-specific contribution is the "where a declutter stalls" section: tower bin rooms are sized for household bags, building management clears anything staged in a corridor or lift lobby, and gated communities apply the same rule at a villa gate, so there is no informal kerbside route for bulk here. Also carries a stage-ownership table (organiser vs crew), a storeroom-first room order, and a four-stream `groups` block (donation / resale / recycling / disposal). Respects the roadmap guardrail pairing `decluttering services dubai` (done-for-you) against `how to declutter your home` (DIY), which stays unwritten. **Leaves open:** C08 #4 "decluttering cost dubai", #6 "decluttering and junk removal together", #8 "how to declutter your home", #16 "what to do with items after decluttering". |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with `/blog/decluttering-services-dubai`
+in SSG output (62 blog routes total); 0 em dashes; 0 §17 banned filler words or connectors by mechanical grep;
+0 banned CTA phrases (CTA heading uses the approved "Arrange Collection"); slug, `seoTitle` and `seoDescription`
+verified unique across all 62 articles by grep; all 3 images present on disk, referenced once each, unique
+site-wide; all 18 hrefs/LinkRefs/relatedArticles resolved programmatically against `SERVICES`, `AREAS` and
+`BLOG_POSTS`; `quickAnswer` 55 words (40–60 ✅); 7 H2s; 7 FAQs, each checked against ART-035, ART-039, ART-041 and
+ART-054 as the nearest residential siblings. Structural variety confirmed (1 `table`, 2 `ul`, 1 `ol`, 1 `groups`,
+2 inline images against 13 `p` blocks). No fabricated statistic, organiser rate or named charity appears; the
+donation network is described generically.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected before use**, converted locally to
+WebP with `sharp` (quality 80, `fit: "inside"`, long edge 1400px).
+- Featured — `decluttering-services-dubai-featured.webp` (55KB, 933×1400), Pexels `8581019`. Alt: "Woman sitting on
+  a rug sorting clothes into open cardboard boxes hand-labelled keep, donate and trash".
+- Inline — `decluttering-services-dubai-overflowing-wardrobe.webp` (70KB, 933×1400), Pexels `8454347`. Alt: "Open
+  white wardrobe with neutral-toned clothes and bedding spilling out onto a yellow rug".
+- Inline — `decluttering-services-dubai-keep-donate-trash-boxes.webp` (51KB, 933×1400), Pexels `8581413`. Alt:
+  "Three open cardboard boxes labelled keep, donate and trash with clothes spilling over their sides on a wooden
+  floor".
+
+---
+
+### ART-061 — end-of-tenancy-clearance-cost-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | end of tenancy clearance cost dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #7, Priority 1) |
+| Search Intent | Commercial |
+| URL / Slug | `/blog/end-of-tenancy-clearance-cost-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-23 |
+| Last Updated Date | 2026-07-23 |
+| Internal Links Added | 10 (5 services + 5 areas) + 5 in-body links (`house-clearance-cost-dubai`, `junk-removal-cost-dubai`, `how-to-get-your-security-deposit-back-dubai`, `end-of-tenancy-junk-removal-dubai`, `house-clearance-dubai` service) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, the-greens, al-furjan |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/end-of-tenancy-clearance-cost-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | End of Tenancy Clearance Cost Dubai \| What You Pay (50 chars) |
+| Meta Description | What an end of tenancy clearance costs in Dubai and why: volume left behind, furnished or unfurnished, notice before handover, floor level and load contents. (157 chars) |
+| Word Count | 1,244 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #7, and now the **canonical tenancy-clearance pricing page**. Taken alongside ART-062 on the ART-054/055 and ART-057/059 precedent: an overview or guide article and its pricing sibling serve different intents and cross-link rather than compete. Differentiated from ART-055 `house-clearance-cost-dubai` by the cost driver rather than the noun: **notice against a handover date the tenant does not control** is presented as the factor with no equivalent in an ordinary clear-out, alongside furnished-vs-unfurnished scope (which the inventory list, not the tenant, defines) and peak lease-turnover months compressing citywide crew availability. Differentiated from ART-036 by subject entirely: ART-036 is timing, ART-061 is price. Includes a same-bedroom-count comparison table and a "weighing the cost against your deposit" section that frames the spend against a landlord-arranged deduction. Gives **no dirham figures**, consistent with the rest of the site, per the roadmap's brand-policy note on quote-intent keywords. **Leaves open:** C09 #35 "who pays for end of tenancy clearance". |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with
+`/blog/end-of-tenancy-clearance-cost-dubai` in SSG output; 0 em dashes; 0 §17 banned filler words by mechanical
+grep; 0 banned CTA phrases (CTA heading uses the approved "Book a Pickup"; the article discusses pricing throughout
+without ever using "quote" or "estimate" as a CTA, per §33); metadata unique by grep across all 62 articles; all 3
+images present on disk, referenced once each, unique site-wide; all 18 hrefs/LinkRefs/relatedArticles resolved
+programmatically; `quickAnswer` 54 words (40–60 ✅); 6 H2s + 5 H3s; 7 FAQs, cross-checked against ART-036, ART-055,
+ART-059 and ART-002. One FAQ was **rewritten during the gate**: "Is the final clean included in the clearance
+price?" was rejected as a near-duplicate of ART-036's existing cleaning FAQ and replaced with a villa-vs-apartment
+pricing question. Structural variety confirmed (1 `table`, 1 `ul`, 1 `ol`, 2 inline images against 16 `p` blocks).
+No tenancy-law claim, deposit percentage or refund deadline is asserted anywhere.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected before use**, converted locally to
+WebP with `sharp` (quality 80, `fit: "inside"`, long edge 1400px).
+- Featured — `end-of-tenancy-clearance-cost-dubai-featured.webp` (33KB, 1400×934), Pexels `4246098`. Alt: "Sofa
+  covered with a white dust sheet beside a floor lamp and two stacked cardboard moving cartons in a bare room".
+- Inline — `end-of-tenancy-clearance-cost-dubai-carrying-table-out.webp` (72KB, 1400×934), Pexels `7218121`. Alt:
+  "Man in a red top carrying a dark wooden table through a doorway past a sofa wrapped in protective plastic".
+- Inline — `end-of-tenancy-clearance-cost-dubai-calculator-notebook.webp` (79KB, 933×1400), Pexels `8296968`. Alt:
+  "Hands holding a small black calculator over an open grid notebook beside a laptop and a yellow lever arch file".
+
+---
+
+### ART-062 — how-to-get-your-security-deposit-back-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how to get your security deposit back dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #9, Priority 1) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/how-to-get-your-security-deposit-back-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-23 |
+| Last Updated Date | 2026-07-23 |
+| Internal Links Added | 10 (5 services + 5 areas) + 5 in-body links (`end-of-tenancy-junk-removal-dubai`, `end-of-tenancy-clearance-cost-dubai`, `house-clearance-expats-leaving-uae`, `house-clearance-dubai` service, `junk-removal-dubai` service) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, garbage-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, downtown-dubai, business-bay, jbr |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-to-get-your-security-deposit-back-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How to Get Your Security Deposit Back in Dubai Rentals (54 chars) |
+| Meta Description | What causes deposit deductions in Dubai rentals, how to evidence the condition you handed back, and the clear-repair-clean order that protects your refund. (155 chars) |
+| Word Count | 1,323 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #9, and the top-of-funnel entry point for the whole tenancy cluster. Differentiated from ART-036 (booking timing) and ART-061 (price) by owning the **condition and evidence** side, which nothing else on the site covers. The genuine contributions are the "deductions tenants are surprised by" list (storerooms, balconies, built-in cupboards, anchor holes, access cards, a unit too full to inspect), the framing of the check-in report as the contract for condition, and a clear-repair-clean-record-handover order table explaining *why* reversing any two steps means paying for the same work twice. **Written under a strict §21 constraint: no specific legal, municipal or regulatory detail is asserted** — no refund deadlines, deposit percentages, fine amounts or procedural claims. Deductions are described as what contracts commonly provide for and what agents commonly itemise, the reader is sent to their own contract and check-in report, and the only named body is the Dubai Land Department's rental dispute route, mentioned without procedural detail. **Leaves open:** C09 #20 "landlord deposit deductions for junk", #21 "property handover condition requirements dubai", #24 "dewa clearance certificate explained", #39 "landlord inspection preparation guide", #44 "handing over keys checklist dubai". |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with
+`/blog/how-to-get-your-security-deposit-back-dubai` in SSG output; 0 em dashes; 0 §17 banned filler words by
+mechanical grep; 0 banned CTA phrases (CTA heading uses the approved "Speak With Our Team"); metadata unique by
+grep — the `seoTitle` was **lengthened during the gate** from 46 to 54 chars (adding "Rentals") to land inside the
+§29 50–60 range, and the `seoDescription` trimmed from 162 to 155 chars; all 3 images present on disk, referenced
+once each, unique site-wide; all 18 hrefs/LinkRefs/relatedArticles resolved programmatically; `quickAnswer` 56
+words (40–60 ✅); 7 H2s; 7 FAQs, cross-checked against ART-036, ART-052 and ART-061. Structural variety confirmed
+(1 `table`, 1 `ul`, 1 `ol`, 2 inline images against 16 `p` blocks). E-E-A-T check: every operational claim is
+practitioner knowledge (what an inspection compares, what order the work goes in, what movers decline to dispose
+of), with no fabricated statistic, client story or cited study.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected before use**, converted locally to
+WebP with `sharp` (quality 80, `fit: "inside"`, long edge 1400px).
+- Featured — `how-to-get-your-security-deposit-back-dubai-featured.webp` (66KB, 1400×934), Pexels `8962383`. Alt:
+  "Letting agent in a red blazer holding a clipboard beside a tenant in a kitchen with a fridge, washing machine and
+  packed cartons".
+- Inline — `how-to-get-your-security-deposit-back-dubai-property-walkthrough.webp` (72KB, 1400×934), Pexels
+  `7414956`. Alt: "Woman in a dark suit holding a tablet while walking through a bare room with furniture covered in
+  protective sheeting".
+- Inline — `how-to-get-your-security-deposit-back-dubai-emptied-hallway.webp` (61KB, 1400×1350), Pexels `6489084`.
+  Alt: "Emptied apartment hallway with a low fitted sideboard, gold-framed mirror and laminate flooring beside an
+  open doorway".
+
+**Rejected image candidates this session (all 3 articles), recorded so they are not re-tried:** Pexels `14474007`
+(surfaced under a "cluttered storage room" search but is a commercial electronic-parts stockroom, not a household
+store room); `15828484` (garage overflowing with household items, but the corrugated-iron structure and vegetation
+read as East Asian rather than anything plausible in Dubai). Several budget/calculator candidates surfaced during
+sourcing (`5466798`, `5466800`, `4386373`, `4386322`) were passed over because US dollar notes are prominently
+visible, which is wrong for a UAE article.
+
+---
+
+### ART-063 — end-of-tenancy-cleaning-and-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | end of tenancy cleaning and clearance dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #3, Priority 1) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/end-of-tenancy-cleaning-and-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-24 |
+| Last Updated Date | 2026-07-24 |
+| Internal Links Added | 10 (5 services + 5 areas) + 7 in-body links (`how-to-get-your-security-deposit-back-dubai`, `end-of-tenancy-junk-removal-dubai`, `dubai-marina` area, `business-bay` area, `arabian-ranches` area, `same-day-junk-removal-dubai` service, `house-clearance-dubai` service) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, arabian-ranches, the-greens |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/end-of-tenancy-cleaning-and-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | End of Tenancy Cleaning and Clearance Dubai Explained (53 chars) |
+| Meta Description | Clearance and cleaning are two different jobs at a Dubai move-out. What each one covers, which has to go first, and how to schedule both around handover. (153 chars) |
+| Word Count | 1,516 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #3, the last genuinely open Priority-1 Transactional row anywhere in the file. The 2026-07-23 sync log flagged it as needing "an angle that does not just restate ART-036's cleaning FAQ" — the angle taken is **the two-trade coordination problem**, not cleaning itself. The article's spine is that clearance and cleaning are separate vendors whose scopes do not overlap, that clearance must finish first (a cleaner cannot reach a floor under a bed, and damage hides behind furniture), and that a specific set of tasks falls between the two bookings and gets missed. Written as an **honest scope article** on the ART-060 precedent: it states plainly that Junk Services Dubai handles the clearance half and not the cleaning half, which is what keeps it from claiming a cleaning service the business does not offer. Genuine contributions: a task-by-task clearance-vs-cleaning responsibility table whose last three rows are the ones nobody books, a six-step handover-countdown `ol`, and a `groups` block on the between-trades items (curtains, wall fixings, fridge contents, storeroom/balcony, chemicals, landlord-owned furniture). Differentiated from ART-036 (booking timing), ART-061 (price) and ART-062 (deposit condition and evidence) by subject. **Leaves open:** C09 #31 "move out cleaning vs clearance difference" is now a suppression candidate pointing here. |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with
+`/blog/end-of-tenancy-cleaning-and-clearance-dubai` in SSG output (124 static pages, 65 blog routes); 0 em dashes;
+0 §17 banned filler words by mechanical grep with the word list copied verbatim from §17 — one instance of
+"actually" was **caught and removed during the gate** in the CTA paragraph, exactly the failure mode Notable
+Findings #6 warns about; 0 banned CTA phrases (CTA heading uses the approved "Book a Pickup"); metadata unique by
+grep across all 65 articles; all 3 images present on disk, referenced once each, unique site-wide; all 20
+hrefs/LinkRefs/relatedArticles resolved programmatically against `SERVICES`, `AREAS` and `BLOG_POSTS`;
+`quickAnswer` 58 words (40–60 ✅); 7 H2s; 7 FAQs, cross-checked against ART-036, ART-042, ART-061 and ART-062 —
+deliberately avoids ART-036's "Does end-of-tenancy junk removal include cleaning?" and ART-062's "Is a professional
+clean required before handover?". Structural variety confirmed (1 `table`, 1 `ol`, 1 `groups`, 2 inline images
+against 16 `p` blocks). Schema verified in the built HTML: `BlogPosting` + `FAQPage` + `BreadcrumbList` all
+present, `wordCount` 1516, `datePublished` 2026-07-24, author resolving to a real `AUTHORS` entry.
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected with the Read tool before use**,
+converted locally to WebP with `sharp` (quality 80, `fit: "inside"`, long edge 1400px).
+- Featured — `end-of-tenancy-cleaning-and-clearance-dubai-featured.webp` (58KB, 879×1400), Pexels `7641484`. Alt:
+  "Woman in a beige jacket mopping a dark hexagonal tiled floor in a bare room with a tall window behind her".
+- Inline — `end-of-tenancy-cleaning-and-clearance-dubai-cleaning-supplies.webp` (57KB, 1400×970), Pexels
+  `3177257`. Alt: "Close-up of cleaning sprays, a bleach bottle and a scrubbing brush standing in a white plastic
+  bucket".
+- Inline — `end-of-tenancy-cleaning-and-clearance-dubai-empty-living-room.webp` (67KB, 1400×933), Pexels
+  `6835103`. Alt: "Empty living room with pale blue walls, wood-effect flooring and a ceiling fan, looking through
+  to a hallway".
+
+---
+
+### ART-064 — dubai-waste-disposal-rules ⚠️
+| Field | Value |
+|---|---|
+| Primary Keyword | dubai waste disposal rules |
+| Topic Cluster | Cluster 10 — Dubai Disposal Guides & Regulations (roadmap #2, Priority 1) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/dubai-waste-disposal-rules` |
+| Status | Published |
+| Publication Date | 2026-07-24 |
+| Last Updated Date | 2026-07-24 |
+| Internal Links Added | 10 (5 services + 5 areas) + 8 in-body links (`arabian-ranches` area, `the-springs` area, `dubai-marina` area, `jvc` area, `can-i-leave-furniture-by-the-bin-dubai`, `waste-removal-dubai` service, `house-clearance-dubai` service, `junk-removal-dubai` service) |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, garbage-removal-dubai, garden-waste-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | arabian-ranches, the-springs, dubai-marina, jvc, dubai-hills-estate |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/dubai-waste-disposal-rules-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Dubai Waste Disposal Rules Every Resident Should Know (53 chars) |
+| Meta Description | How waste disposal works in Dubai: the three layers of rules covering your home, what belongs in a household bin, and which streams need a route of their own. (158 chars) |
+| Word Count | 1,318 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | ⚠️ **The roadmap row is C10 #2 "dubai municipality waste disposal rules"; the article ships as "dubai waste disposal rules" without the authority name, on an explicit instruction from the site owner in the 2026-07-24 session ("do not add the Municipality word").** The intent, cluster and search target are unchanged; only the keyword string is shorter. The word "municipality" appears nowhere in the article — not in the title, slug, metadata, body, tags or FAQs — and its absence is enforced by a grep in the QA gate. Note that this makes the article inconsistent with older pages that do name the authority (ART-011's FAQ "Is your waste collection Dubai Municipality compliant?", ART-018's intro); those were left untouched, but **any future Cluster 10 article should follow this article's convention, not theirs.** The angle is the **three-layer rule system** (emirate, community/developer, building management), which is what makes Dubai waste questions genuinely hard to answer in one line and is not covered anywhere else on the site. Genuine contributions: the layered-authority `groups` block, a what-belongs/what-never-belongs split, and an excluded-category table pairing each stream with *why* the bin cannot take it and where it goes instead. **Written under a strict §21 constraint: no fee, fine, permit, bylaw, app procedure or authority contact detail is asserted anywhere.** Where specifics would be needed the reader is sent to their tenancy contract, community handbook and building management office, which is stated as the only source that will be current for their address. Explicitly restates the `CLAUDE.md` construction/renovation boundary as an out-of-scope stream. **Leaves open:** C10 #1, #3, #4, #6, #7, #8, #11, #13, #23, #28, #30, #33 and the whole per-material "how to dispose of X legally" run (#20–#22), none of which this article consumes. |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with `/blog/dubai-waste-disposal-rules` in
+SSG output; 0 em dashes; 0 §17 banned filler words (one "actually" caught and removed during the gate); 0 banned
+CTA phrases (CTA heading uses the approved "Speak With Our Team"); `seoDescription` **trimmed during the gate**
+from 162 to 158 chars to land inside the §29 140–160 range; metadata unique by grep across all 65 articles; all 3
+images present on disk, referenced once each, unique site-wide; all 21 hrefs/LinkRefs/relatedArticles resolved
+programmatically; `quickAnswer` 54 words (40–60 ✅); 6 H2s; 7 FAQs, cross-checked against ART-011
+`waste-collection-dubai`, ART-038 `junk-recycling-donation-dubai`, ART-042 and ART-046 with no near-duplicates.
+Structural variety confirmed (1 `table`, 1 `ul`, 1 `ol`, 1 `groups`, 2 inline images against 15 `p` blocks). §21
+compliance re-read line by line: every rule statement is framed as what management sets or what the stream
+requires operationally, never as a cited regulation. Schema verified in the built HTML (`BlogPosting` + `FAQPage` +
+`BreadcrumbList`, `wordCount` 1318, `datePublished` 2026-07-24).
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected with the Read tool before use**,
+converted locally to WebP with `sharp` (quality 80, `fit: "inside"`, long edge 1400px).
+- Featured — `dubai-waste-disposal-rules-featured.webp` (113KB, 1400×933), Pexels `10840656`. Alt: "Four
+  colour-coded waste bins in blue, green, yellow and grey standing in a row beside a path in low evening sun".
+- Inline — `dubai-waste-disposal-rules-separating-streams.webp` (65KB, 1400×933), Pexels `6994743`. Alt: "Person in
+  a green sweatshirt holding mixed plastic packaging in one hand and lemon and orange peel in the other".
+- Inline — `dubai-waste-disposal-rules-baled-plastic.webp` (114KB, 1400×933), Pexels `5505699`. Alt: "Densely
+  stacked white plastic drums, jerrycans and containers baled together at a recycling facility".
+
+---
+
+### ART-065 — can-i-leave-furniture-by-the-bin-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | dubai can i leave furniture by the bin |
+| Topic Cluster | Cluster 10 — Dubai Disposal Guides & Regulations (roadmap #10, Priority 2) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/can-i-leave-furniture-by-the-bin-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-24 |
+| Last Updated Date | 2026-07-24 |
+| Internal Links Added | 10 (5 services + 5 areas) + 7 in-body links (`bulky-waste-collection-dubai`, `arabian-ranches` area, `mudon` area, `dubai-waste-disposal-rules`, `end-of-tenancy-cleaning-and-clearance-dubai`, `same-day-junk-removal-dubai` service, `furniture-removal-dubai` service) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, sofa-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, arabian-ranches, mudon, jvc, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/can-i-leave-furniture-by-the-bin-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Can I Leave Furniture by the Bin in Dubai? What Happens (55 chars) |
+| Meta Description | Furniture left beside Dubai bins is not part of the household collection. What happens to it, who ends up carrying the cost, and the routes that do work. (153 chars) |
+| Word Count | 1,254 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C10 #10. **Selected as a replacement for C10 #1 "dubai municipality bulky waste collection", which was rejected during this session's topic selection as a direct collision** with the live ART-042 `bulky-waste-collection-dubai`, whose `seoTitle` is literally "Bulky Waste Collection Dubai \| What Counts & How to Book" — the same keyword with the city word moved. Choice confirmed with the site owner. **Relationship to ART-042 is the thing to preserve here:** ART-042 is the Cluster 01 transactional page that owns "what bulky waste is and how a collection works"; ART-065 is the Cluster 10 informational page that owns one specific resident question and hands the service intent back to ART-042 by in-body link. ART-042 carries a two-sentence FAQ on this question; ART-065 answers it at article depth without repeating that FAQ's wording, and neither of ART-042's FAQs is reused. Genuine contributions: the vehicle-and-handling explanation of *why* a bin round cannot take the item (rather than a rules assertion), a who-pays table covering the identified-resident, unidentified and booked-collection cases, and the point that moving an item to the bin area ahead of a confirmed collection converts it into the building's problem for no time saved. §21-safe: dumping outside a designated point is described as an offence in Dubai without any fine figure, procedure or authority name. **Leaves open:** C10 #25 "what happens if you dump furniture in dubai" and #26 "reporting illegal dumping in dubai" both stay open, though #25 should now be treated as a suppression candidate pointing here. |
+
+**QA Gate Result (§42):** Full 18-point gate run and passed. Build green with
+`/blog/can-i-leave-furniture-by-the-bin-dubai` in SSG output; 0 em dashes; 0 §17 banned filler words (three
+instances of "actually" caught and removed during the gate); 0 banned CTA phrases (CTA heading uses the approved
+"Arrange Collection"); metadata unique by grep across all 65 articles; all 3 images present on disk, referenced
+once each, unique site-wide — the reuse check **caught Pexels `7464662` mid-session** and rejected it, since it is
+already ART-043's featured and ART-054's featured image; all 20 hrefs/LinkRefs/relatedArticles resolved
+programmatically; `quickAnswer` 53 words (40–60 ✅); 6 H2s. **Two FAQs were rewritten during the gate**: "Where does
+furniture actually go once it is collected properly?" duplicated ART-042's "What happens to a mattress or sofa
+after it's collected?" and ART-038's landfill FAQ, and "How quickly can furniture be collected from a Dubai
+apartment?" duplicated ART-042's same-day FAQ; both were replaced with questions on moving an item down ahead of a
+booked collection and on reporting someone else's dumped furniture. A `table` was also **added during the gate**,
+since the first draft carried only `ul`/`ol` against 17 `p` blocks. Final structure: 1 `table`, 1 `ul`, 1 `ol`, 2
+inline images against 16 `p` blocks. Schema verified in the built HTML (`BlogPosting` + `FAQPage` +
+`BreadcrumbList`, `wordCount` 1254, `datePublished` 2026-07-24).
+
+**Image Sourcing Report (§40, requirement 15):** All 3 from Pexels (Pexels License: free commercial use, no
+attribution required), downloaded via `images.pexels.com`, **visually inspected with the Read tool before use**,
+converted locally to WebP with `sharp` (`fit: "inside"`, long edge 1400px; quality 80, dropped to 66 for the two
+high-detail outdoor shots to keep file size sane).
+- Featured — `can-i-leave-furniture-by-the-bin-dubai-featured.webp` (160KB, 1094×1400), Pexels `29348622`. Alt:
+  "Discarded foam mattress leaning against a low wall beside a pile of black rubbish bags and scattered litter at a
+  kerbside".
+- Inline — `can-i-leave-furniture-by-the-bin-dubai-dumped-sofa.webp` (226KB, 1400×935), Pexels `29086303`. Alt:
+  "Patterned brown and gold sofa abandoned on rough ground beside a boundary wall with a cushion fallen in front of
+  it".
+- Inline — `can-i-leave-furniture-by-the-bin-dubai-carrying-sofa-out.webp` (80KB, 1400×933), Pexels `7218600`. Alt:
+  "Two people lifting a sofa covered in a clear plastic dust sheet inside an apartment near an open front door".
+
+**Rejected image candidates this session (all 3 articles), recorded so they are not re-tried:** Pexels `9462341`
+(two housekeepers making a bed in a furnished room, which is hotel housekeeping rather than a move-out clean);
+`12492301`, `12878157`, `26800633` (all clearly North American — US brand crates, "CAUTION" labels, a Cedar Grove
+bin and a brick-alley setting); `20706511` (moving truck with California plates and a US phone number visible);
+`12641841` (wheelie bin marked "ST. JOHN'S", a Canadian city); `11115604` (garbage truck with "HEAVE AWAY"
+branding in a snowy suburb); `1432478` (Indonesian street scene with an informal hand-cart); `15847992` (street bin
+with Heineken and Peroni bottles prominently visible, a poor fit for a UAE readership per §21); `4247761` (couple
+writing a list among moving boxes, off-topic for all three articles). `7464662` was rejected on reuse grounds
+rather than content.
+
+### ART-066 — weekend-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | weekend junk removal dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential (roadmap #8, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/weekend-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-25 |
+| Last Updated Date | 2026-07-25 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 5 in-body links (`apartment-junk-removal-dubai`, `arabian-ranches`, `mudon`, `same-day-junk-removal-dubai` service, `junk-removal-dubai` service) |
+| Related Service Pages | junk-removal-dubai, same-day-junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, garbage-removal-dubai |
+| Related Area Pages | dubai-marina, jbr, business-bay, arabian-ranches, mudon |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/weekend-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Weekend Junk Removal Dubai \| Booking a Saturday Slot (52 chars) |
+| Meta Description | Saturday and Sunday are Dubai's busiest collection days. What changes at the weekend, why the service lift is arranged by Thursday, and how to hold a slot. (155 chars) |
+| Word Count | 1,349 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #8. **Owns the *when* axis of Cluster 01** and is kept apart from ART-004 `same-day-junk-removal-dubai` by that distinction: ART-004 answers *how fast*, ART-066 answers *which day*. Urgency language is deliberately kept out of ART-066, and same-day is referenced only as the fallback when a weekend slot is gone. Genuine contributions found nowhere else on the site: the observation that weekend access is decided by paperwork filed before **Thursday** closes (because building management offices run reduced weekend hours while security does not), the Friday-is-a-working-day correction with the midday-quiet caveat, a four-row day-by-day table of what the management office can do on each day, and the summer early-slot argument made for both crew and item condition. **Leaves open, must not be consumed by future edits:** C01 #13 "garage clean out dubai", #16 "how to book junk removal in dubai", #30 "how to prepare for junk removal pickup". Weakens but does not consume C10 #19 "how to book a service lift for removals" and #47 "dubai lift booking rules for movers". |
+
+### ART-067 — junk-removal-truck-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal truck dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential (roadmap #10, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/junk-removal-truck-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-25 |
+| Last Updated Date | 2026-07-25 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 9 in-body links (`junk-removal-cost-dubai`, `villa-junk-removal-dubai`, `emirates-hills`, `the-springs`, `damac-hills`, `downtown-dubai`, `business-bay`, `house-clearance-dubai` service, `junk-removal-dubai` service) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, business-bay, emirates-hills, the-springs |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/junk-removal-truck-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Junk Removal Truck Dubai \| Sizes, Access & What Fits (52 chars) |
+| Meta Description | Which vehicle turns up for a junk removal job in Dubai, how much each size holds, and the basement height barriers and gate rules that decide access. (149 chars) |
+| Word Count | 1,334 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #10. **Cannibalization-sensitive against ART-002 — read before editing either.** "Junk removal truck" could be read as a pricing keyword, and ART-002 `junk-removal-cost-dubai` already owns truck-fraction pricing (its FAQ prices loads as "a quarter, half or full load"). ART-067 therefore **carries no pricing at all**: it is scoped to the *vehicle and the physical route to your door*, states that plainly in the section after the capacity table, and links up to ART-002 instead. This is the ART-043 precedent (differentiate by unit of analysis, link up rather than restate). Also kept apart from ART-016 `junk-pickup-dubai`, which owns the service intent. Genuine contributions: a four-vehicle capacity table expressed in rooms rather than cubic metres and cross-referenced against where each vehicle can physically reach; the basement height-barrier section (the most common reason a vehicle cannot reach a Dubai apartment, given as a posted, check-it-yourself figure "commonly around two metres"); gated-community vehicle pre-registration; and the loading-bay-plus-service-lift pairing that decides tower jobs. **Consumes** C01 #34 "how much junk fits in a removal truck" and part of #43 "junk removal access and parking requirements" — treat both as suppression candidates pointing here. **Leaves open:** C01 #14, #26, #35 (all pricing/estimation angles belonging to ART-002's silo). |
+
+### ART-068 — single-item-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | single item junk removal dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential (roadmap #11, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/single-item-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-25 |
+| Last Updated Date | 2026-07-25 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 7 in-body links (`mattress-removal-dubai`, `sofa-removal-dubai` service, `furniture-removal-cost-dubai`, `junk-removal-cost-dubai`, `dubai-marina`, `jvc`, `furniture-removal-dubai` service) |
+| Related Service Pages | furniture-removal-dubai, sofa-removal-dubai, appliance-disposal-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, the-greens, downtown-dubai, jumeirah |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/single-item-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Single Item Junk Removal Dubai \| One-Piece Pickups (50 chars) |
+| Meta Description | Yes, a crew will collect one item in Dubai. How single-piece pickups are booked and priced, which items come up most, and when it pays to add more. (147 chars) |
+| Word Count | 1,312 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #11. **Had to be written consistently with two live pages that sit in slight tension, which is the thing to preserve here:** ART-004 `same-day-junk-removal-dubai` has an FAQ stating "There is no minimum," while ART-002 `junk-removal-cost-dubai` has one noting that *some companies* apply a minimum because a callout costs the same regardless of volume. ART-068 resolves this as **no minimum *load*, with a callout-based *price***, which contradicts neither and is stated in the `quickAnswer`. It names the pricing *basis* only and deliberately does **not** restate ART-043's per-piece drivers (dismantling, route out, disposal route) or ART-002's five load drivers, linking to both instead. Genuine contributions: the ranked list of single items Dubai residents actually book and why (replacement cycles, not house moves); the three-row table showing that the second and third piece added to one visit are the cheapest items anyone will ever have collected, because the callout is paid once; and the point that a single large piece still triggers the *same* service lift reservation as a full clear-out, because building rules respond to item size rather than booking size. **Leaves open:** C01 #23 "minimum charge for junk removal dubai", #28 "what items do junk removal companies take", #39 "do i need to be home for junk removal". |
+
+**QA Gate Result (§42) — ART-066/067/068:** Full 18-point gate run and passed for all three. Build green with all
+three routes present in the SSG output (127 static pages, 68 blog paths); schema verified in the built HTML
+(`BlogPosting` + `FAQPage` + `BreadcrumbList` + `SpeakableSpecification`, `datePublished` 2026-07-25, `wordCount`
+1349/1334/1312, author `The Junk Services Dubai Team`). 0 em dashes in any of the three; 0 banned §17 filler words;
+0 banned CTA phrases (CTA headings use the approved "Book a Pickup" and "Arrange Collection"); 0 `municipal*` hits,
+per the standing convention from 2026-07-24; 0 `AED` figures, per site-wide convention. All 60 hrefs, LinkRefs and
+relatedArticles resolved programmatically against `SERVICES`, `AREAS` and `BLOG_POSTS`. All 9 images confirmed
+present on disk, referenced once each and unique across all 233 images site-wide. `seoTitle` and `seoDescription`
+verified unique by comparison across all 68 articles, and all within the §29 character targets (50–52 title,
+147–155 description). `quickAnswer` word counts 50/48/52, all inside the 40–60 band. Each article: 6 H2s, 7 FAQs,
+1 table, 1 `ul`, 1 `ol`, 1 `groups`, 2 inline images. **The gate caught and fixed two real defects:** the §17 filler
+word "simply" in ART-067's access checklist, and an ART-068 FAQ ("Do I need to move the item downstairs before the
+crew arrives?") that duplicated an existing ART-042 FAQ verbatim — replaced with a question on booking a one-item
+collection as a tenant rather than an owner. The entire gate was re-run after both fixes, per §42.
+
+**Image Sourcing Report (§40, requirement 15) — ART-066/067/068:** 8 of 9 from **Pixabay** (Pixabay Content
+License: free commercial use, no attribution required), 1 from **Pexels** (Pexels License: free commercial use, no
+attribution required). All downloaded from the respective CDNs, **visually inspected at full resolution with the
+Read tool before use**, and converted locally to WebP with `sharp` (`fit: "inside"`, long edge capped at 1400px,
+quality 80, stepped down automatically to hold each file under 260KB — two high-detail shots landed at q72 and
+q64). **Source note for future sessions:** Pexels search pages return 403 to `curl` and WebSearch mostly surfaces
+Pexels *category* pages rather than individual photo IDs, so Pexels discovery was slow this session; probing
+neighbouring IDs did not work because IDs do not cluster by shoot. Pixabay search pages *are* reachable with a
+browser user-agent, which is why the balance shifted. Labelled contact sheets composited with `sharp` allowed 16
+candidates to be reviewed per look.
+- ART-066 featured — `weekend-junk-removal-dubai-featured.webp` (227KB, 1280×853), Pixabay `dubai-7237750`. Genuine
+  Dubai Marina imagery. Alt: "Dense cluster of high-rise residential towers with tiered balconies and glass facades
+  under a clear blue sky in Dubai Marina".
+- ART-066 inline — `weekend-junk-removal-dubai-carrying-table-out.webp` (88KB, 933×1400), Pexels `7218595`. Alt:
+  "Man in a red top carrying a wooden console table tipped on its side through an apartment while a woman carries a
+  basket of cushions behind him".
+- ART-066 inline — `weekend-junk-removal-dubai-townhouse-gate.webp` (77KB, 1280×853), Pixabay `real-estate-3297625`.
+  Alt: "Row of three-storey cream townhouses with private garages behind a slatted wooden community gate and
+  driveway".
+- ART-067 featured — `junk-removal-truck-dubai-featured.webp` (194KB, 1280×853), Pixabay `truck-7048538`. Alt:
+  "White Toyota pickup truck loaded with blue crates and bagged waste behind a raised rear frame, parked on pale
+  sand beside dunes".
+- ART-067 inline — `junk-removal-truck-dubai-basement-level.webp` (38KB, 1280×853), Pixabay `parking-lot-6538926`.
+  Alt: "Empty basement car park level marked B1 on a white column with yellow and black hazard stripes and a low
+  concrete ceiling with ducting".
+- ART-067 inline — `junk-removal-truck-dubai-loaded-bed.webp` (103KB, 1280×853), Pixabay `bulky-waste-5279249`.
+  Alt: "Loaded open truck bed piled with timber window frames, chipboard panels, a plastic tub, a car mudguard and
+  an acoustic guitar stacked above the side rails".
+- ART-068 featured — `single-item-junk-removal-dubai-featured.webp` (247KB, 1280×720), Pixabay `chair-1840011`.
+  Alt: "Single red upholstered armchair with pale wooden legs standing alone in the middle of an empty residential
+  street lined with brick walls".
+- ART-068 inline — `single-item-junk-removal-dubai-armchair-outdoors.webp` (90KB, 1280×853), Pixabay
+  `chair-7022783`. Alt: "Worn cream floral armchair standing alone on rough ground beside weathered concrete steps
+  with an industrial harbour in the background".
+- ART-068 inline — `single-item-junk-removal-dubai-multiple-pieces.webp` (146KB, 1280×851), Pixabay
+  `bulky-waste-2049012`. Alt: "Six worn fabric armchairs and a dark wooden dining table set out together on a paved
+  area in front of a brick building".
+
+**Rejected image candidates this session, recorded so they are not re-tried:** Pexels `14925501` (Amazon-branded
+box and a branded courier vest); `14297411` (Japanese bank car park, Japanese signage throughout); `2652945`
+(North American van, window AC units, US parking sign); `11784561` (VW camper on an Istanbul street, not a work
+vehicle); `1853951` (derelict abandoned mansion bedroom, far too grim for a service article); `7464684` (van
+lettered "MOVING COMPANY", a competitor-style branding); `3095713` (Montreal car park). Pixabay
+`bulky-waste-6517349` was a strong bulky-waste pile but was **rejected for a visible "Veldensteiner" beer-brand
+sign on the wall**, applying the same §21 judgement recorded for Pexels `15847992` on 2026-07-24. Pixabay searches
+for "moving truck loading", "workers lifting furniture" and "transporter van cargo" returned almost entirely
+clip-art and vector illustrations and were abandoned as a source for crew photography.
+
+### ART-069 — garage-clean-out-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | garage clean out dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential (roadmap #13, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/garage-clean-out-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-26 |
+| Last Updated Date | 2026-07-26 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 9 in-body links (`villa-junk-removal-dubai`, `house-clearance-dubai` service, `apartment-junk-removal-dubai`, `garden-waste-removal-dubai` service, `appliance-disposal-dubai` service, `arabian-ranches`, `the-springs`, `mudon`, `junk-removal-dubai` service) |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, appliance-disposal-dubai, garden-waste-removal-dubai, furniture-removal-dubai |
+| Related Area Pages | arabian-ranches, the-springs, mudon, damac-hills, dubai-hills-estate |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/garage-clean-out-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Garage Clean Out Dubai \| Full Clearance & Pickup (48 chars) |
+| Meta Description | How a garage clear-out works in Dubai: what usually comes out, what heat and humidity ruin in storage, how to sort beforehand, and how the day runs. (148 chars) |
+| Word Count | 1,524 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #13. **Owns a *space* rather than a service or an item**, which is what separates it from every other C01 article. **Kept apart from ART-040 `villa-junk-removal-dubai`, which needs care on any future edit:** ART-040 carries an FAQ stating plainly that villa clearance "includes garage and garden items", so ART-069 could easily have become a second URL for that ground. It avoids this by treating the garage as a standalone project with its own preparation and its own failure mode, linking *up* to ART-040 in the first section rather than restating it, and by carrying no villa-wide logistics. Genuine contributions found nowhere else on the site: the observation that Dubai villas have **no cellar and no usable loft**, so a single garage absorbs storage that three spaces would hold elsewhere; a five-row table of what an uncooled Dubai garage does to each material class over a few summers (the article's strongest teaching asset, and the basis of its counter-intuitive advice that clearing in July beats waiting for November); the wall-at-a-time sorting method with a deliberately small "undecided" zone; and the point that gated-community vehicle registration is the usual cause of a late start. Hazardous household items (paint, solvents, aerosols, car batteries) are handled **operationally** rather than by citing any rule, per §21. **Leaves open, must not be consumed by future edits:** C01 #18 "storage unit clean out dubai", #19 "basement clearance dubai", #21 "maid room clearance dubai", #30 "how to prepare for junk removal pickup". |
+
+### ART-070 — broken-furniture-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | broken furniture removal dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #9, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/broken-furniture-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-26 |
+| Last Updated Date | 2026-07-26 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 7 in-body links (`old-furniture-removal-dubai`, `junk-recycling-donation-dubai`, `furniture-removal-cost-dubai`, `junk-removal-cost-dubai`, `dubai-marina`, `jvc`, `furniture-removal-dubai` service) |
+| Related Service Pages | furniture-removal-dubai, sofa-removal-dubai, junk-removal-dubai, house-clearance-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, the-greens, al-furjan |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/broken-furniture-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Broken Furniture Removal Dubai \| Damaged Piece Pickup (53 chars) |
+| Meta Description | Broken furniture takes a different route from old furniture. What counts as past saving, what Dubai heat and water damage do, and how a damaged piece goes. (155 chars) |
+| Word Count | 1,478 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C02 #9. **Owns a *condition*, not an item**, which is the whole basis of its differentiation from a cluster where every other article owns a noun (sofa, mattress, wardrobe, bed, dining table, carpet, outdoor). The load-bearing distinction, stated in the first section and carried through the article: **"old" and "broken" are different bookings**, because a worn piece has a donation route and a structurally failed one does not. That is what keeps it clear of ART-018 `old-furniture-removal-dubai` and ART-006 `furniture-disposal-dubai`. It **holds no pricing of its own**, naming only the two cost drivers that differ (dismantling time, material-separation route) and linking up to ART-043 and ART-002 on the ART-043/ART-067 precedent. Genuine contributions: a four-row condition→route→crew-action table showing the same wardrobe taking any of four paths; the four Dubai-specific failure causes, of which the **air-conditioning condensate leak** and the **cam-lock joint that has been rebuilt three or four times across a short lease cycle** are the two a generic version of this article could not contain; the structural explanation of *why* a broken piece must be dismantled in the room (a failed joint makes a straight carry unsafe, swollen board crumbles under a strap); and the honest note that particleboard has no scrap value while the hinges, runners and rails do. **Leaves open, must not be consumed:** C02 #28 "bed bug infested furniture disposal dubai" (given one clause inside a list, no section), #42 "water damaged furniture disposal dubai" (treated as a *cause* of breakage, not as its own removal job), #44 "how to disassemble furniture before disposal", #31, #32. |
+
+### ART-071 — freezer-removal-dubai ⚠️
+| Field | Value |
+|---|---|
+| Primary Keyword | freezer removal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #7, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/freezer-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-26 |
+| Last Updated Date | 2026-07-26 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 10 in-body links (`refrigerator-removal-dubai`, `how-to-dispose-of-a-fridge-in-dubai`, `house-clearance-expats-leaving-uae`, `arabian-ranches`, `the-villa`, `garage-clean-out-dubai`, `restaurant-equipment-removal-dubai`, `commercial-junk-removal-dubai`, `appliance-removal-cost-dubai`, `appliance-disposal-dubai` service) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai, waste-removal-dubai |
+| Related Area Pages | arabian-ranches, the-villa, dubai-marina, mudon, al-furjan |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/freezer-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Freezer Removal Dubai \| Chest & Upright Collection (50 chars) |
+| Meta Description | How freezer removal works in Dubai: the defrost and meltwater step that decides the job, what to do with spoiled contents, and why garage units are hardest. (156 chars) |
+| Word Count | 1,553 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | ⚠️ **The most cannibalization-sensitive article published to date. Read this before editing either it or ART-023.** ART-023 `refrigerator-removal-dubai` mentions freezers in its `excerpt` and `seoDescription`, has an FAQ ("What kinds of fridges and freezers do you remove?") that explicitly names **"chest and upright garage freezers"**, and another FAQ that owns the fridge defrost instruction. That is heavier existing coverage than the tag-level overlap which justified taking C05 #1 and #2. It was still taken because ART-023's `title`, `slug` and `seoTitle` are all refrigerator-specific and contain no form of "freezer", which is the criterion this project has applied consistently since 2026-07-20. **The differentiation is structural, not cosmetic, and must be preserved:** ART-071 is scoped to the **standalone** freezer and says so in its first section; it hands the combined fridge-freezer case to ART-023 and ART-053 by in-body link; it carries **no refrigerant mechanics of its own** beyond "kept intact until recovery", which keeps it consistent with both ART-023's phrasing and ART-048's stricter "recovered by a qualified technician" FAQ; and its spine is the **defrost-and-meltwater sequence plus the spoiled-contents problem**, which ART-023 covers in a single FAQ sentence. Neither of ART-023's two overlapping FAQs is reused, and the gate verified this programmatically against all 68 prior articles. Genuine contributions: the six-step defrost procedure with the explicit warning **not to chip ice with a blade** (puncturing the lining destroys the disposal route); the reframing of meltwater rather than weight as the real risk; the five-row location table showing that where a freezer *sits* changes the job more than its size does; the two specifically-Dubai reasons freezers are found full of spoiled food (garage units failing in the months when spoilage is fastest, and outgoing residents disconnecting utilities before handover); and the note that Dubai's ambient heat makes the overnight defrost window sufficient, which is the rare case of the climate helping. **Leaves open, must not be consumed:** C03 #12 "split ac unit disposal dubai", #20, #31 "refrigerant removal rules before fridge disposal", #32 "how to prepare an appliance for pickup", #37, #50 "how to move a fridge safely". |
+
+**QA Gate Result (§42) — ART-069/070/071:** Full 18-point gate run and passed for all three. Build green with all
+three routes present in the SSG output (130 static pages, up from 127; 71 blog paths in `sitemap.xml`); schema
+verified in the built HTML for each (`BlogPosting` + `FAQPage` with 7 Question/Answer pairs + `BreadcrumbList` +
+`SpeakableSpecification`, `datePublished` 2026-07-26, `wordCount` 1524/1478/1553, author `The Junk Services Dubai
+Team`). 0 em dashes in any of the three; 0 banned §17 filler words; 0 banned CTA phrases (CTA headings use the
+approved "Book a Pickup", "Arrange Collection" and "Schedule a Pickup"); 0 `municipal*` hits, per the standing
+convention from 2026-07-24; 0 `AED` figures, per site-wide convention. Each article: 6 H2s, 7 FAQs, 1 `table`, 1
+`ul`, 1 `ol`, 1 `groups`, 2 inline images. `quickAnswer` word counts 54/52/55, all inside the 40–60 band.
+**Method note worth keeping:** checks 5–13 were run as a **single scripted gate** (`.qagate.cjs`) rather than by
+hand-greps. It transpiles `blogContent.ts` with the `typescript` package (the file carries only a type import, so it
+loads standalone; `site.ts` cannot be required outside the bundler because it imports image assets, so SERVICES/AREAS
+slugs are regex-extracted from source instead) and then resolves every href, LinkRef and relatedArticles slug against
+the real slug sets, hashes image paths for reuse, compares `seoTitle`/`seoDescription` across all 71 articles, and
+checks every FAQ question against every FAQ on the other 68. This is strictly better than hand-greps and is the
+recommended approach for future batches — it is also what caught the defects below, several of which a manual pass
+would plausibly have missed. **The gate caught and fixed seven real defects:** all three `seoDescription` values were
+161–162 characters against the §29 ceiling of 160; ART-070 contained the §17 filler word "actually" (in an H2, "What
+Actually Breaks Furniture in Dubai") and "simply" twice; ART-070 had **no `ol` block** and ART-071 had **no `groups`
+block**, both §14/§25 structural-variety failures. The entire gate was re-run from check 1 after the fixes, per §42.
+
+**Image Sourcing Report (§40, requirement 15) — ART-069/070/071:** 6 of 9 from **Pexels** (Pexels License: free
+commercial use, no attribution required), 3 from **Pixabay** (Pixabay Content License: free commercial use, no
+attribution required). All downloaded from the respective CDNs, **visually inspected at full resolution with the Read
+tool before use**, and converted locally to WebP with `sharp` (`fit: "inside"`, long edge capped at 1400px, quality 80
+stepping down automatically to hold each file under 260KB; one high-detail shot landed at q64). Verified unique two
+ways: every new image path was checked against all 71 articles programmatically, and `md5sum` across all 242 files in
+`public/blog/` returned **zero duplicate hashes**.
+- **Source-access change, important for future sessions:** **Pexels search pages now return HTTP 200 to `curl` with a
+  browser User-Agent.** This contradicts both the `pexels-image-sourcing-workflow` memory and Notable Finding #0
+  above, which record a hard 403 and prescribe WebSearch-based ID discovery as the workaround. A `.pxlsearch.sh`
+  helper now scrapes Pexels search results directly, the same way `.pxsearch.sh` already scrapes Pixabay, which
+  removed the slow ID-discovery step entirely. **Notable Finding #0 step 1 is stale and should be updated** if this
+  holds on the next session. Pexels was also *necessary* rather than merely convenient this time: Pixabay's freezer
+  inventory is almost entirely clipart and vector illustration, with no usable photography of a domestic freezer.
+- ART-069 featured — `garage-clean-out-dubai-featured.webp` (157KB, 1280×960), Pixabay `clutter-360058`. Alt: "Garage
+  store crammed floor to ceiling with an old fridge, a cluttered workbench, stacked plastic crates, bags and loose
+  timber".
+- ART-069 inline — `garage-clean-out-dubai-stored-items.webp` (73KB, 1200×800), Pexels `5090640`. Alt: "Metal shelving
+  rack in a garage holding old suitcases, a tin trunk, a metal flight case, cardboard boxes and two vintage lamps".
+- ART-069 inline — `garage-clean-out-dubai-cleared.webp` (76KB, 1200×800), Pexels `17181949`. Alt: "Cleared garage with
+  a swept concrete floor, empty timber shelving along the wall, a folded ladder, a wheelbarrow and a single upright
+  freezer".
+- ART-070 featured — `broken-furniture-removal-dubai-featured.webp` (214KB, 1130×718), Pixabay `bulky-waste-6517349`,
+  **cropped**. Alt: "Kerbside pile of broken furniture beside a garage door, including a dismantled slatted bed base, a
+  collapsed folding chair, loose timber panels and a floor lamp". ⚠️ **This is the image the 2026-07-25 session
+  rejected** for a visible "Veldensteiner" beer-brand sign (see the rejected-candidates paragraph directly above).
+  It is used here because the sign sat in the leftmost 150px and was **removed by cropping** (`sharp.extract`), which
+  eliminates the §21 objection while keeping the only genuinely on-topic broken-furniture pile found across nine
+  searches. The crop was re-inspected at full resolution to confirm the sign is gone. Recording this explicitly so a
+  future session does not read the earlier rejection as a standing ban on the source photo, or read this use as an
+  inconsistency: **the rejection stands for the uncropped frame.**
+- ART-070 inline — `broken-furniture-removal-dubai-damaged-cabinet.webp` (150KB, 1200×800), Pexels `11105148`. Alt:
+  "Weathered turquoise painted wooden cabinet with split timber, exposed grain and a broken drawer front hanging loose
+  from its frame".
+- ART-070 inline — `broken-furniture-removal-dubai-dismantled-armchair.webp` (243KB, 1280×807, q64), Pixabay
+  `chair-97968`. Alt: "Blue patterned armchair broken into separate pieces on open ground, with the seat base,
+  backrest, side panel and a loose cushion lying apart".
+- ART-071 featured — `freezer-removal-dubai-featured.webp` (55KB, 1157×1400), Pexels `8289912`. Alt: "Person in a white
+  t-shirt reaching into an open upright freezer built into white kitchen units, lifting out frozen packets from a
+  shelf".
+- ART-071 inline — `freezer-removal-dubai-empty-interior.webp` (50KB, 1200×1200), Pexels `38289057`. Alt: "Interior of
+  an emptied white freezer compartment with stacked ice cube trays on a wire shelf and a visible freezer temperature
+  control dial".
+- ART-071 inline — `freezer-removal-dubai-display-freezers.webp` (125KB, 1120×1400), Pexels `5498226`. Alt: "Row of
+  glass-lid commercial chest display freezers stocked with frozen products, with thick white frost built up along the
+  interior walls".
+
+### ART-072 — dishwasher-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | dishwasher removal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #10, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/dishwasher-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-27 |
+| Last Updated Date | 2026-07-27 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 8 in-body links (`appliance-removal-dubai`, `dubai-marina`, `business-bay`, `arabian-ranches`, `jvc`, `dubai-hills-estate`, `appliance-removal-cost-dubai`, `appliance-disposal-dubai` service) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, dubai-hills-estate |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/dishwasher-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Dishwasher Removal Dubai \| Built-In & Freestanding Collection (61 chars) |
+| Meta Description | Dishwasher removal in Dubai explained: disconnecting the water and drain, freeing a built-in machine from its cabinetry, and what happens after collection. (155 chars) |
+| Word Count | 1,267 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C03 #10. **Owns the plumbing-disconnect angle**, distinct from the brief H3 subsections "Dishwasher Removal" and "Oven, Cooker and Hob Removal" inside ART-009 `appliance-removal-dubai` — those are one-paragraph mentions inside a general appliance overview, contain no dedicated title/slug/tag match, and this project's standing criterion (applied consistently since 2026-07-20, most recently for ART-071's freezer/fridge overlap) only blocks a new article when a competing page's own title, slug or seoTitle contains the keyword, not when it appears only as a body subsection. No existing article's title, slug, seoTitle or tag list contains "dishwasher removal" or "dishwasher disposal". **C03 #8 "washing machine disposal dubai" was deliberately skipped in the same selection pass, not missed:** ART-024 `washing-machine-removal-dubai` carries "old washing machine disposal Dubai" verbatim as a tag, the same removal/disposal-synonym pattern this project has suppressed before (`wardrobe disposal dubai`, `sofa disposal dubai`). **C03 #14 "tv removal dubai" and #15 "old television disposal dubai" were also skipped**: ART-028's `seoTitle` is "TV Disposal Dubai \| **Old Television** Removal & Recycling", which contains both keywords verbatim. All three skips are recorded in the roadmap sync log. Genuine contributions: the distinction between a built-in unit (screwed to the counter, cabinet door clipped to its own front, 10–20 minute extraction) and a freestanding one (under 5 minutes); the isolation-valve-first disconnect sequence; and an explicit scope boundary stating the business collects the disconnected appliance only, not cabinetry or plumbing work from a kitchen refit. **Leaves open, must not be consumed:** C02 #7 "desk removal dubai"-adjacent kitchen-refit angles are untouched; C03 #10/#11/#13 (this session's own next two plus water heater) are addressed by ART-073/ART-074 below. |
+
+### ART-073 — oven-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | oven removal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #11, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/oven-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-27 |
+| Last Updated Date | 2026-07-27 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 8 in-body links (`appliance-removal-dubai`, `air-conditioner-removal-dubai`, `arabian-ranches`, `dubai-hills-estate`, `business-bay`, `al-furjan`, `appliance-removal-cost-dubai`, `appliance-disposal-dubai` service) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai, waste-removal-dubai |
+| Related Area Pages | arabian-ranches, dubai-hills-estate, al-furjan, business-bay, motor-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/oven-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Oven Removal Dubai \| Electric & Gas Oven Collection (51 chars) |
+| Meta Description | Oven removal in Dubai explained: why gas ovens and hobs need isolating before collection, how built-in units differ from range cookers, and what's out of scope. (160 chars) |
+| Word Count | 1,148 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C03 #11. Same H3-vs-title precedent as ART-072 above applies: ART-009's "Oven, Cooker and Hob Removal" H3 is a one-paragraph mention with no dedicated title/slug/tag, so it does not block a deep-dive article under the criterion this project has applied since 2026-07-20. **The electric/gas split is the article's spine and is deliberately built to mirror ART-044's AC-technician structure rather than contradict it**: ART-044 already establishes the pattern that refrigerant work needs a qualified technician before a removal crew touches a split AC unit; this article states the parallel rule that a gas oven, cooker or hob's supply must be isolated and capped by a qualified gas technician first, and links to ART-044 in that exact section so the site states the rule consistently rather than restating conflicting versions of it. **Carries an explicit business-scope boundary** (its own H2, "What's Out of Scope: Kitchen Renovations") stating that cabinetry, worktop and gas-pipework changes are construction work for a licensed contractor, not a removal crew — the same boundary ART-057/ART-058 established for office fit-outs, applied here for kitchen refits per `CLAUDE.md`. Genuine contributions: the built-in-oven-vs-range-cooker weight/lift distinction; the flat-and-padded handling rule for glass and ceramic hobs (a chip spreading into a crack under transport weight); and the gas-isolation-then-collection sequence as a numbered `ol`, mirroring ART-044's own disconnect-then-collect sequence for internal consistency. **Leaves open, must not be consumed:** C05 #10 "office equipment disposal dubai" and #11 "office electronics disposal dubai" (need checking against ART-027/ART-032 before drafting, unrelated to this article). |
+
+### ART-074 — water-heater-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | water heater removal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #13, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/water-heater-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-27 |
+| Last Updated Date | 2026-07-27 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 6 in-body links (`dubai-marina`, `al-furjan`, `arabian-ranches`, `mudon`, `appliance-removal-cost-dubai`, `appliance-disposal-dubai` service) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, al-furjan, arabian-ranches, mudon, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/water-heater-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Water Heater Removal Dubai \| Tank & Wall Unit Collection (56 chars) |
+| Meta Description | Water heater removal in Dubai explained: why a tank must be drained before it moves, how storage and wall units differ, and what happens after collection. (154 chars) |
+| Word Count | 1,114 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Genuinely untracked keyword at write time — closest roadmap row is C03 #13 "water heater removal dubai" itself (Priority 2, Transactional), which had no prior article; added directly rather than as a supplementary row since it is an exact match. No existing article's title, slug, seoTitle or tag list contains "water heater". Water heaters appear only as brief list mentions inside ART-009 and ART-019 ("Microwaves, water heaters, cooker hoods..."), the same non-blocking H3/list-mention pattern established for ART-072 and ART-073 above. **The full-tank-weight angle is the article's spine, on the ART-071 freezer precedent** (preparation matters more than the lift): a 100-litre tank adds roughly 100kg of water on top of its own weight, so it must be drained via the drain valve before it can be safely lifted, and a recently-used tank needs time to cool first to avoid a scald. **Carries the same central-system exclusion AC and ducted systems already use**: a building's central hot water system is stated explicitly as the property's own infrastructure, not a household appliance, mirroring ART-044's ducted/central AC exclusion so the site's scope boundary reads consistently across appliance types. **C03 #12 "split ac unit disposal dubai" was again left `Not Published`, not taken in this batch**, despite being the next Priority-2 row after #10/#11 in table order: ART-044 already carries a dedicated H2 ("Disconnection Comes First"), a full disconnect-then-collect `ol`, a villa/apartment access table and two FAQs specifically about split-system disconnection and villa-roof condensers. That is materially deeper existing coverage of the same disposal-adjacent intent than the tag-only overlaps this project has previously judged safe to write around (C05 #1/#2, ART-071's freezer/fridge overlap), so it remains an expansion candidate for ART-044 rather than a new URL — a stricter call than the 2026-07-16 entry made when ART-044 was still being drafted the same day. Selection moved to C03 #13 instead, in cluster order. **Leaves open, must not be consumed:** C03 #12 (as above), #20 "stove and cooktop disposal dubai", #21 "microwave disposal dubai", #39 "water dispenser disposal dubai". |
+
+**QA Gate Result (§42) — ART-072/073/074:** Full 18-point gate run and passed for all three after two fix passes.
+Build green with all three routes present in the SSG output (133 static pages, up from 130; 74 blog paths in
+`sitemap.xml`); schema verified in the built HTML for each (`BlogPosting` + `FAQPage` + `BreadcrumbList` +
+`SpeakableSpecification`, author `The Junk Services Dubai Team`). 0 em dashes in any of the three; 0 banned §17
+filler words; 0 banned CTA phrases (CTA headings use the approved "Book a Pickup" and "Schedule a Pickup"); 0
+`municipal*` hits, per the standing 2026-07-24 convention; 0 `AED` figures, per site-wide convention. Each article:
+5–6 H2s, 7 FAQs, 1 `table`, 1 `ul`, 1 `ol` (ART-072/073) or `ol`+`groups` (ART-074), 1 `groups`, 2 inline images.
+`quickAnswer` word counts 56/57/58, all inside the 40–60 band. **The gate caught and fixed 11 real defects across two
+runs:** first pass — ART-072's `seoDescription` at 174 chars against the 160 ceiling, "simply" x2 in ART-072, no `ul`
+block in any of the three, no `ol` block in ART-073, "actually" x2 in ART-073, ART-074's `seoDescription` at 164
+chars, "actually" x2 and "very" x1 in ART-074; second pass (after fixes) — ART-072's `seoDescription` still 1 char
+over at 161. The entire gate was re-run from check 1 after each fix pass, per §42, and the third run passed clean.
+**Cannibalization checks ran before drafting, not just at the gate**: C03 #8 "washing machine disposal dubai" and
+C03 #14/#15 (TV keywords) were checked against `blogContent.ts` by direct grep before topic selection and skipped
+for tag/seoTitle overlap (see ART-072/073 notes); C03 #12 "split ac unit disposal dubai" was re-evaluated against
+the full text of ART-044 (not just its tag list, which is as far as the 2026-07-16 session went) and skipped as a
+stricter call than that session made.
+
+**Image Sourcing Report (§40, requirement 15) — ART-072/073/074:** All 9 from **Pexels** (Pexels License: free
+commercial use, no attribution required). Pixabay's search page returned a Cloudflare interstitial to both `curl`
+and `WebFetch` this session (unlike the 2026-07-26 session, where it worked) — see the source-access note below.
+Pexels search pages also returned a Cloudflare interstitial to `curl` directly, so image discovery this session used
+`WebFetch` against Pexels search-result pages to extract photo IDs and direct CDN URLs, then `curl` with a browser
+User-Agent to download the actual `images.pexels.com` asset URLs (which are not behind the interstitial). All
+candidates were assembled into contact sheets with `.sheet.cjs` and visually inspected before selection, then
+converted locally to WebP with `sharp` (`fit: "inside"`, long edge capped at 1400px, quality 80). Verified unique:
+every new image path was checked against all 71 prior articles programmatically via `.qagate.cjs`, which reported
+zero reuse.
+- **Source-access note for future sessions:** neither `.pxsearch.sh` (Pixabay) nor `.pxlsearch.sh` (Pexels) could
+  reach usable HTML this session — both returned a Cloudflare "Just a moment..." challenge page to `curl`, contradicting
+  the 2026-07-26 finding that Pexels worked directly. `WebFetch` reached Pexels search-result pages successfully
+  where direct `curl` could not, and was used as the ID-discovery method instead; the actual image CDN
+  (`images.pexels.com/photos/...`) remained reachable by `curl` throughout. Water heater tank photography was the
+  weakest category on Pexels — "water heater tank", "boiler tank" and "hot water cylinder" returned almost no true
+  storage-tank photography, and "combi boiler" was the query that finally surfaced usable wall-unit shots.
+- ART-072 featured — `dishwasher-removal-dubai-featured.webp` (124KB, 1200×800), Pexels `3829549`. Alt: "Built-in
+  dishwasher with its door ajar revealing wire racks, set into white kitchen cabinetry beside a central island".
+- ART-072 inline — `dishwasher-removal-dubai-under-sink-disconnect.webp` (18KB, 933×1400), Pexels `7220892`. Alt:
+  "Close-up of a person's hands adjusting a copper pipe fitting inside a teal-painted kitchen cabinet, disconnecting a
+  water supply line".
+- ART-072 inline — `dishwasher-removal-dubai-built-in-rack.webp` (74KB, 1200×800), Pexels `3829555`. Alt: "Dishwasher
+  door fully open showing the extended upper wire rack, built into a run of white kitchen cabinetry".
+- ART-073 featured — `oven-removal-dubai-featured.webp` (47KB, 933×1400), Pexels `29080604`. Alt: "Built-in single
+  oven set beneath a gas hob with an extractor fan above, in a grey and white kitchen".
+- ART-073 inline — `oven-removal-dubai-gas-burner-knob.webp` (46KB, 1200×800), Pexels `4910217`. Alt: "Hand turning a
+  control knob beside a lit gas burner with a frying pan on a black stovetop".
+- ART-073 inline — `oven-removal-dubai-built-in-double-oven.webp` (103KB, 1200×800), Pexels `5900806`. Alt: "Kitchen
+  with a stainless steel double oven and gas cooktop built into wood cabinetry beneath an extractor hood".
+- ART-074 featured — `water-heater-removal-dubai-featured.webp` (48KB, 1200×800), Pexels `19980200`. Alt: "White
+  cylindrical storage water heater tank standing beside a washing machine in a small utility storage room".
+- ART-074 inline — `water-heater-removal-dubai-wall-mounted-unit.webp` (48KB, 934×1400), Pexels `8142983`. Alt:
+  "Compact wall-mounted white water heater installed above a washing machine in a tiled bathroom utility corner".
+- ART-074 inline — `water-heater-removal-dubai-plumber-disconnect.webp` (125KB, 788×1400), Pexels `32588548`. Alt:
+  "Plumber in blue overalls using a wrench on a metal pipe fitting during a plumbing disconnection".
+
+**Rejected/unusable image search results this session, recorded so they are not re-tried:** Pexels searches for
+"dishwasher installation" and "plumber installing water heater" returned no photos showing actual disconnection or
+installation work (only usage/loading shots). "boiler tank" returned industrial/vintage steam equipment, not
+residential units. "hot water cylinder" returned rooftop tanks and gas cylinders, not storage water heaters.
+"water heater bathroom" and "water heater tank" returned mostly unrelated bathroom fixtures. Pixabay was not usable
+at all this session (Cloudflare interstitial on every query attempted).
+
+---
+
+**Rejected image candidates, recorded so they are not re-tried (from the 2026-07-26 session):** Pexels `30444797` (garage of storage
+boxes, strong composition but "SHURGARD SELF-STORAGE" branding repeated twelve times, and it reads as a storage unit
+rather than a home garage); `36681931` (South Asian street-side workshop with a gas cylinder and a foreign-script
+calendar, not a Dubai residential garage); `14203545` (heavily HDR-processed antique swivel chair in a barn, reads
+vintage rather than broken); `31670364`, `12771396`, `12771407`, `17158671` (empty garages, redundant against the
+chosen `17181949`). Pixabay `discarded-furniture-2718150` (gutted armchair rotting in temperate green shrubland,
+unmistakably non-UAE); `old-chair-1170613` and `chair-1915840` (rustic chairs in dry scrub, read as countryside decay);
+`clutter-4825256` and the entire `lost-places-*` family (derelict graffitied buildings, far too grim and they read as
+demolition, which brushes the `CLAUDE.md` construction boundary); `bulky-waste-6481725` (**a 3D render rather than a
+photograph**, plus graffiti, a "No Trespassing" sign and rubble); `motorcycle-2619494` (pristine premium motorcycle
+workshop with a Red Bull vending machine, reads showroom not residential); `fridges-432741` (a genuinely on-topic row
+of old fridges and freezers awaiting recycling, but eucalyptus trees dominate the frame — unmistakably Australia — and
+a visible sign reads "CHARGES APPLY", which would imply a fee claim contrary to §21; cropping to the appliance band
+alone gave an unusable 5.4:1 letterbox). **Search-source note:** Pixabay queries for "chest freezer", "freezer",
+"refrigerator kitchen appliance", "junk room clutter", "garage sale" and "wood recycling" returned almost entirely
+clipart, vector illustration or off-topic results, and Pexels returned zero results for "cluttered garage", "broken
+furniture", "damaged sofa", "torn sofa" and "sofa street" — the productive queries were the more literal
+"garage storage", "old furniture", "chest freezer" and "storage room", plus Pixabay's `bulky waste` tag.
+
+---
+
+### ART-075 — relocation-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | relocation clearance dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #18, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/relocation-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-28 |
+| Last Updated Date | 2026-07-28 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 3 in-body links (`full-house-clearance-dubai`, `house-clearance-expats-leaving-uae`, `house-clearance-dubai` service) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, arabian-ranches, jvc, business-bay, al-furjan |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/relocation-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Relocation Clearance Dubai \| What Movers Don't Take (51 chars) |
+| Meta Description | Relocation clearance in Dubai: splitting what ships with your movers from what a crew clears, how to sequence both visits, and local versus cross-border moves. (159 chars) |
+| Word Count | 1,276 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #18. **This session found a genuine gap in the cluster-order progression**: every "Next up" note from 2026-07-25 through 2026-07-27 jumped straight from Cluster 03 Priority 2 to Cluster 05 Priority 2, skipping Cluster 04 Priority 2 entirely, even though C04 precedes C05 in the documented cluster order and every C04 Priority-1 row was already recorded as exhausted (skips/suppressions) back on 2026-07-21. C04 #18 is the first Priority-2 row taken from that gap. **Deliberately differentiated from the two nearest existing articles, both checked in full before drafting, not just by tag**: ART-052 `house-clearance-expats-leaving-uae` is scoped exclusively to a permanent flight-date departure from the UAE (its own intro states "leaving the UAE compresses a decade... into a few weeks"), and does not cover a local move within Dubai at all; ART-054 `full-house-clearance-dubai` covers the general mechanics of emptying a whole property with nothing kept back. This article's angle is the split itself, some items ship with a moving company and the rest is cleared, which neither existing article addresses, and it explicitly hands off to both by in-body link rather than restating either. **Genuinely unclaimed at write time**: no existing article's title, slug, seoTitle or tag list contains "relocation clearance". Contributions: the keep/ship-vs-clear framing as the article's spine, a `table` contrasting local-Dubai moves against cross-border and corporate-transfer relocations on timing pressure and coordination point, and the June–August relocation-season note tied to the school-year change (a genuine Dubai-specific pattern, stated without any regulatory or fee claim). **Leaves open, must not be consumed:** C04 #10 "flat clearance dubai", #11 "partial house clearance dubai" (already flagged open by the 2026-07-21 ART-054 notes), #13 "same day house clearance dubai", #19 "downsizing house clearance dubai", #20 "landlord house clearance dubai". |
+
+### ART-076 — deceased-estate-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | deceased estate clearance dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #15, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/deceased-estate-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-28 |
+| Last Updated Date | 2026-07-28 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 3 in-body links (`full-house-clearance-dubai`, `junk-recycling-donation-dubai`, `house-clearance-dubai` service) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, waste-removal-dubai |
+| Related Area Pages | jumeirah, dubai-marina, arabian-ranches, the-springs, mudon |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/deceased-estate-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Deceased Estate Clearance Dubai \| A Guide for Families (54 chars) |
+| Meta Description | Deceased estate clearance in Dubai: handled with care, coordinated remotely from overseas, and what the clearance covers versus the estate's affairs. (149 chars) |
+| Word Count | 1,125 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #15. **A deliberate, one-of-a-pair selection**: C04 #14 "probate house clearance dubai" targets the same real-world intent (a family clearing a relative's home) and was left `Not Published` as a near-duplicate, on the same reasoning the roadmap has already applied to `hoarding cleanup dubai` (#17, taken as ART-077's pair below) and the C09 #1/#4/#5 tenancy cluster in the 2026-07-23 entry: publishing both in one session would self-cannibalise a single intent under two nouns. #14 is now a suppression candidate pointing at this article. **Written under an explicit, tighter reading of §21 than any prior article**: no claim is made about UAE probate process, inheritance entitlement, succession law, or timing (whether a property can be cleared before an estate is legally settled), because those depend on the deceased's nationality, religion and the property's ownership structure in ways a general guide cannot responsibly state. A dedicated closing H2, "What This Guide Doesn't Cover", states this boundary directly and sends the reader to their own legal advisor rather than naming any court, authority or process, the same treatment the standing "municipality" ban gives Cluster 10 content, applied here to a legal rather than a regulatory domain. **Tone is the genuine differentiator from every other C04 article**: written for a bereaved family rather than a moving or downsizing household, with a dedicated H2 on handling sentimental items (photographs, documents, jewellery set aside automatically, never sorted by the crew) and a remote-coordination H2 reflecting that the person arranging the clearance is very often overseas and may never have visited the property. No fabricated grief statistic, named charity or specific religious practice appears anywhere. **Leaves open, must not be consumed:** C04 #14 "probate house clearance dubai" (as above, suppression candidate), #37 "clearing a house after a death in dubai" (Informational, a different intent, an emotional/practical reader guide rather than this article's service-and-boundary framing), #41 "clearing a property remotely from abroad" (this article's remote-coordination section covers the mechanics but does not exhaust the informational angle a dedicated guide could take), #44 "dealing with sentimental items during clearance". |
+
+### ART-077 — hoarder-house-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | hoarder house clearance dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #16, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/hoarder-house-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-28 |
+| Last Updated Date | 2026-07-28 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 3 in-body links (`full-house-clearance-dubai`, `bulky-waste-collection-dubai`, `house-clearance-dubai` service) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jumeirah, arabian-ranches, al-furjan, mudon |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/hoarder-house-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Hoarder House Clearance Dubai \| A Careful Approach (50 chars) |
+| Meta Description | Hoarder house clearance in Dubai: why the job is phased across several visits, arranged discreetly by family, and how it differs from a standard clean-out. (155 chars) |
+| Word Count | 1,159 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #16, taken as the deliberate partner selection to ART-076 above (#15). **C04 #17 "hoarding cleanup dubai" was checked and left `Not Published`, not missed**: it targets the identical real-world intent as #16 under a different noun, the same removal/disposal-synonym pattern this project has suppressed repeatedly (`wardrobe disposal dubai`, `sofa disposal dubai`, `washing machine disposal dubai`). #17 is now a suppression candidate pointing at this article. **Written with a deliberate person-first, non-clinical framing**: the word "hoarder" is used only where the keyword itself requires it (title, seoTitle, one tag) and never as a label for a person anywhere in the body, intro, FAQs or CTA, which instead refer to "the property," "the home" or "the volume." No medical, psychological or diagnostic claim is made about hoarding disorder anywhere, on the same principle that keeps this site from making unverified legal claims elsewhere; the article treats the job as a logistics and discretion problem, not a mental-health one. **Image sourcing was constrained by this same principle**: candidates showing genuine squalor, derelict structures or exploitative "before" framing were rejected outright (see Image Sourcing Report), in favour of relatable accumulated-clutter imagery (an overstuffed wardrobe, overflowing laundry baskets, packed storage shelving) that illustrates volume without depicting anyone's real disorder. **Discretion is treated as a standing requirement with its own closing H2**, distinct from the confidentiality any clearance implies, because the risk of a neighbour, building guard or passer-by drawing conclusions is materially higher on this job than on an ordinary move. A pest issue found during clearance is explicitly scoped to referral only, consistent with the `CLAUDE.md` construction/licensed-trade boundary applied elsewhere (gas isolation in ART-073, refrigerant work in ART-044). **Leaves open, must not be consumed:** C04 #17 (as above, suppression candidate), C01 #18 "storage unit clean out dubai" and #19 "basement clearance dubai" (left open by the 2026-07-26 ART-069 notes, a different single-space framing from this whole-property job). |
+
+**QA Gate Result (§42) — ART-075/076/077:** Full 18-point gate run and passed for all three after two fix passes,
+using `.qagate.cjs` (updated for this session's slugs). Build green with all three routes present in the SSG output
+(136 static pages, up from 133; 77 blog paths). First pass found 14 real defects across the three articles: all
+three `seoDescription` values over the 160-char ceiling (180/194/181 chars), "very" in ART-075's FAQ and twice in
+ART-077 (quickAnswer and an FAQ answer), "actually" once in ART-076's intro and three times across ART-077, "clearly"
+once in ART-076's intro, ART-076's `quickAnswer` at 62 words and ART-077's at 68 words (both over the 60-word
+ceiling), and both ART-076 and ART-077 missing a required `ul` block, ART-076 missing an `ol` block, and ART-077
+missing a `table` block (§14/§25 structural-variety requirement enforced by the gate). All fixed in place, a second
+gate run still failed both remaining `seoDescription` lengths by 2–6 characters after the first trim, tightened
+again, and the third run passed clean (0 em dashes across all three, 0 banned §17 words, 0 banned CTA phrases, 0
+`municipal*` hits, 0 `AED` figures). Each article carries 6 H2s and 7 FAQs; ART-075 has 1 `ul` + 2 `ol` + 1 `table` +
+2 inline images, ART-076 has 1 `ul` + 1 `ol` + 1 `table` + 1 `groups` + 2 inline images, ART-077 has 1 `ul` + 1 `ol` +
+1 `table` + 1 `groups` + 2 inline images. `quickAnswer` word counts 56/48/49, all inside the 40–60 band. Schema
+verified in the built HTML for all three (`BlogPosting` + `FAQPage` + `BreadcrumbList` + `SpeakableSpecification`,
+author `The Junk Services Dubai Team`). FAQ uniqueness cross-checked against ART-052, ART-054, ART-060, ART-061,
+ART-062 and ART-069 as the nearest siblings across bereavement, relocation and heavy-clutter framing; no duplicates
+found.
+
+**Image Sourcing Report (§40, requirement 15) — ART-075/076/077:** All 9 from **Pexels** (Pexels License: free
+commercial use, no attribution required). Both `.pxsearch.sh` (Pixabay) and `.pxlsearch.sh` (Pexels) returned a
+Cloudflare "Just a moment..." challenge to `curl` this session, the same failure mode the 2026-07-27 session
+recorded, so photo-ID discovery used `WebFetch` against `pexels.com/search/<query>/` result pages instead, which
+returned usable HTML where direct `curl` could not. Actual asset downloads used `curl` against
+`images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=1200`, which remained reachable
+throughout. Windows-side `node.exe` was used for `sharp` conversion and the `.sheet.cjs` contact-sheet tool this
+session (WSL has no `node` on `PATH`), which requires staging downloads under the project directory itself
+(`D:\Projects\...`) rather than the session scratchpad (`/tmp/...`), since the Windows binary cannot resolve a
+`/tmp`-rooted WSL path; the staging folder (`.imgstage/`) was deleted after conversion. All candidates were composited
+into labelled contact sheets with `.sheet.cjs` and visually inspected before selection. Verified unique: every new
+image path and Pexels ID was checked against this registry and `blogContent.ts` by grep before download, and the
+`.qagate.cjs` reuse check reported zero collisions across all 77 articles.
+- ART-075 featured — `relocation-clearance-dubai-featured.webp` (37KB, 1200×800), Pexels `7203820`. Alt: "Woman in
+  an orange sweater packing a cardboard box in a sunlit, mostly empty room during a house move".
+- ART-075 inline — `relocation-clearance-dubai-labeled-boxes.webp` (39KB, 1200×800), Pexels `4246119`. Alt:
+  "Cardboard boxes labelled Kitchen stacked beside a dust-sheet-covered armchair in a Dubai apartment being packed
+  for a move".
+- ART-075 inline — `relocation-clearance-dubai-leftover-pile.webp` (45KB, 933×1400), Pexels `7203702`. Alt: "Pile
+  of assorted cardboard boxes stacked in the corner of an otherwise empty white room after a move".
+- ART-076 featured — `deceased-estate-clearance-dubai-featured.webp` (43KB, 1200×800), Pexels `8580732`. Alt:
+  "Three cardboard boxes labelled Keep, Donate and Trash on a bedroom floor beside a woven basket and folded
+  clothing".
+- ART-076 inline — `deceased-estate-clearance-dubai-keepsakes-box.webp` (57KB, 933×1400), Pexels `6612081`. Alt:
+  "Hands sorting through an open cardboard box containing framed photographs and a pair of glasses".
+- ART-076 inline — `deceased-estate-clearance-dubai-donation-sorting.webp` (59KB, 1200×800), Pexels `7156171`. Alt:
+  "A volunteer in gloves sorting folded clothing into a cardboard box labelled Donations on a table".
+- ART-077 featured — `hoarder-house-clearance-dubai-featured.webp` (39KB, 788×1400), Pexels `27525021`. Alt: "Dimly
+  lit room lined with tightly packed shelves holding stacked boxes and household items floor to ceiling".
+- ART-077 inline — `hoarder-house-clearance-dubai-overflowing-wardrobe.webp` (66KB, 933×1400), Pexels `8454351`.
+  Alt: "Person in white leggings pushing against an overstuffed wardrobe with clothing spilling out of the doors".
+- ART-077 inline — `hoarder-house-clearance-dubai-overflowing-laundry.webp` (69KB, 1200×800), Pexels `18063446`.
+  Alt: "Two overflowing laundry baskets piled with folded clothing and towels at the foot of a bed".
+
+**Rejected image candidates this session, recorded so they are not re-tried:** Pexels `8581372` and `8454347`
+(both already in use as ART-033's and ART-060's images respectively); `14474007` (previously rejected 2026-07-27 as
+a commercial electronics stockroom); `15828484` (previously rejected 2026-07-27, a non-UAE outdoor pile with visible
+vegetation and corrugated-iron structure); `30625278` and `11373354` (read as a commercial warehouse and a workshop
+respectively, not a residential setting, for the hoarder article); `9736531` (a rustic countryside pantry shed, not
+representative of Dubai housing); `20706503` and `20706509` (visible third-party moving-company branding on crew
+uniforms, the same defect the 2026-07-25 session flagged for `20706506`); `7464244` and `7464369` (printed shipping
+labels on the boxes created uncertain third-party branding risk, discarded out of caution for a sensitive-topic
+article rather than inspected further).
+
+---
+
+### ART-078 — partial-house-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | partial house clearance dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #11, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/partial-house-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-29 |
+| Last Updated Date | 2026-07-29 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 4 in-body links (`downsizing-house-clearance-dubai`, `full-house-clearance-dubai`, `garage-clean-out-dubai`, `house-clearance-dubai` service) |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, al-furjan |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/partial-house-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Partial House Clearance Dubai \| One Room or Zone (48 chars) |
+| Meta Description | Partial house clearance in Dubai: what counts as partial, how pricing compares to a full clearance, and when clearing one room or a list of items fits best. (156 chars) |
+| Word Count | 1,184 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #11. **Checked against ART-054's existing partial/full coverage before drafting, not assumed open from the roadmap note alone**: ART-054 `full-house-clearance-dubai` carries one body paragraph and one FAQ on the full-vs-partial distinction, but no dedicated section, table or multi-FAQ treatment, short of the "materially deeper coverage" bar the 2026-07-27 session set for skipping C03 #12 split AC. This article's contribution is a three-way scope taxonomy (room-based, zone-based, list-based), a scope-vs-full pricing comparison table, and a dedicated booking flow, none of which ART-054 attempts, and it hands off to ART-054 by in-body link rather than restating its FAQ. **A genuine internal near-duplicate was found and flagged during this session, not published as a fourth selection**: C04 #10 "flat clearance dubai" is the British-English synonym of C04 #4 "apartment clearance dubai" (an expansion candidate for ART-041/ART-036/ART-052 since 2026-07-20) — see `KEYWORD_ROADMAP.md`'s 2026-07-29 sync log entry for the full reasoning. **Leaves open, must not be consumed:** C04 #10 (as above), #12 "house clearance and cleaning dubai" (restatement risk against ART-063, flagged for a non-tenancy angle), #20 "landlord house clearance dubai" (pillar-level overlap, flagged for a decision), #21 "property clearance before sale dubai", #22 "garden clearance dubai". |
+
+### ART-079 — same-day-house-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | same day house clearance dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #13, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/same-day-house-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-29 |
+| Last Updated Date | 2026-07-29 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 3 in-body links (`same-day-junk-removal-dubai` service, `partial-house-clearance-dubai`, `house-clearance-dubai` service) |
+| Related Service Pages | same-day-junk-removal-dubai, house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai |
+| Related Area Pages | downtown-dubai, palm-jumeirah, jumeirah, dubai-hills-estate, motor-city |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/same-day-house-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Same Day House Clearance Dubai \| What's Possible Today (54 chars) |
+| Meta Description | Same-day house clearance in Dubai: how late you can book, what determines whether a property clears in one visit, and how sorting works without planning ahead. (159 chars) |
+| Word Count | 945 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #13. **Holds no pricing premium for urgency**, consistent with the site's flat-rate-by-volume-and-access convention used everywhere else; the article differentiates purely on timing mechanics instead: a call-time-to-outcome table, the factors that push a job to a second visit (property size, access, volume, sorting decisions, given as a `groups` block), and the apartment-versus-villa access difference under time pressure. **Genuinely unclaimed at write time**: no existing article's `title`, `slug` or `seoTitle` contained "same day house clearance." Hands off by in-body link to `/services/same-day-junk-removal-dubai` (the single-item version of urgency) and to `partial-house-clearance-dubai` (the one-room version of the same-day approach) rather than restating either. **Leaves open, must not be consumed:** C04 #12, #20, #21, #22 (as above). |
+
+### ART-080 — downsizing-house-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | downsizing house clearance dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #19, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/downsizing-house-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-29 |
+| Last Updated Date | 2026-07-29 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 4 in-body links (`decluttering-services-dubai`, `full-house-clearance-dubai`, `partial-house-clearance-dubai`, `house-clearance-dubai` service) |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | dubai-hills-estate, the-springs, damac-hills, mudon, jumeirah |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/downsizing-house-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Downsizing House Clearance Dubai \| What to Keep (47 chars) |
+| Meta Description | Downsizing house clearance in Dubai: a practical framework for deciding what to keep, measuring furniture against your new home, and timing the move. (149 chars) |
+| Word Count | 868 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #19. **Written as a decision framework first and a removal-service description second**, on the ART-060 `decluttering-services-dubai` precedent: a keep-or-clear test table, a measure-before-movers-quote sequencing `ol`, and a `groups` block of common Dubai downsizing scenarios (empty-nesters, relocation right-sizing, an elderly relative moving in, a lifestyle-driven move) form the article's spine, with removal mechanics handled in one closing section. **Explicitly hands the sorting-versus-removal distinction to `decluttering-services-dubai`** rather than restating that article's own scope boundary, and hands the whole-property and single-room cases to `full-house-clearance-dubai` and `partial-house-clearance-dubai` respectively rather than restating either. **Genuinely unclaimed at write time**: no existing article's `title`, `slug` or `seoTitle` contained "downsizing house clearance," and the word "downsizing" itself appears only as a passing mention elsewhere on the site (office refits, villa move context), never as a dedicated topic. **Leaves open, must not be consumed:** C04 #12, #20, #21, #22 (as above). |
+
+**QA Gate Result (§42) — ART-078/079/080:** Full 18-point gate run using `.qagate.cjs` (updated for this session's
+slugs) and passed after one fix pass. Build green with all three routes present in the SSG output (139 static pages,
+up from 136; 80 blog paths). First pass found 6 real defects: `seoDescription` over the 160-character ceiling on all
+three (164/161/172 chars), and the filler word "actually" 3× in ART-078 (excerpt, a body paragraph, `finalThoughts`),
+3× in ART-079 (title, excerpt, an H2 heading) and 5× in ART-080 (excerpt, intro, a body paragraph, a caption, an FAQ
+answer). All fixed in place, second gate run passed clean (0 em dashes across all three, 0 banned §17 words, 0 banned
+CTA phrases, 0 `municipal*` hits, 0 `AED` figures). ART-078 carries 7 H2s, 1 `ul` + 1 `ol` + 1 `table` + 1 `groups` +
+2 inline images; ART-079 carries 7 H2s, 1 `ul` + 1 `ol` + 1 `table` + 1 `groups` + 2 inline images; ART-080 carries 6
+H2s, 1 `ul` + 1 `ol` + 1 `table` + 1 `groups` + 2 inline images. `quickAnswer` word counts 60/56/60, all inside the
+40–60 band. Schema verified in the built HTML for all three (`BlogPosting` + `FAQPage` + `BreadcrumbList` +
+`SpeakableSpecification`, author `The Junk Services Dubai Team`). FAQ uniqueness cross-checked by the gate script
+against every other published article; no duplicates found.
+
+**Image Sourcing Report (§40, requirement 15) — ART-078/079/080:** All 9 from **Pexels** (Pexels License: free
+commercial use, no attribution required). Both `pexels.com/search/...` and `pixabay.com/images/search/...` returned a
+Cloudflare "Just a moment..." challenge to direct `curl` this session (the same failure mode recorded 2026-07-28), so
+photo-ID discovery used `WebFetch` against `pexels.com/search/<query>/` result pages, and actual asset downloads used
+`curl` against `images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=1200`, which
+remained directly reachable throughout. Windows-side `node.exe` was used for `sharp` conversion and the `.sheet.cjs`
+contact-sheet tool (WSL has no `node` on `PATH`), staged under the project directory (`.imgstage/`, deleted after
+conversion) rather than the session scratchpad, since the Windows binary cannot resolve a `/tmp`-rooted WSL path.
+Two candidates were downloaded and rejected after visual inspection before final selection: Pexels `7464689`
+(two movers loading a van) showed a readable US street-name sign and an unrelated advertising poster in the
+background, and Pexels `5933476` showed a visible third-party company logo on a van door; both discarded in favour
+of indoor, generic-setting alternatives with no readable branding or non-UAE signage, consistent with the branding
+and geography caution recorded in the 2026-07-25 and 2026-07-28 entries. Verified unique: every new image path and
+Pexels ID was checked against this registry by grep before download, and the `.qagate.cjs` reuse check reported zero
+collisions across all 80 articles.
+- ART-078 featured — `partial-house-clearance-dubai-featured.webp` (36KB, 933×1400), Pexels `7203775`. Alt: "Empty
+  white room with several stacked cardboard boxes of different sizes and no furniture".
+- ART-078 inline — `partial-house-clearance-dubai-living-room-boxes.webp` (56KB, 933×1400), Pexels `8962877`. Alt:
+  "Living room with a yellow sofa, a backpack and stacked cardboard boxes while wall shelves and art remain in
+  place".
+- ART-078 inline — `partial-house-clearance-dubai-sorted-box.webp` (29KB, 1200×800), Pexels `4569337`. Alt: "Open
+  cardboard box holding folded clothing beside a sunlit window with a small potted plant".
+- ART-079 featured — `same-day-house-clearance-dubai-featured.webp` (44KB, 1200×800), Pexels `7464232`. Alt: "Two
+  movers in overalls carrying labelled cardboard boxes through a bright, mostly empty room with arched windows".
+- ART-079 inline — `same-day-house-clearance-dubai-urgent-booking.webp` (69KB, 933×1400), Pexels `7203846`. Alt:
+  "Woman in a pink sweater sitting on the floor among stacked cardboard boxes while using her phone".
+- ART-079 inline — `same-day-house-clearance-dubai-crew-loading.webp` (64KB, 933×1400), Pexels `7464265`. Alt: "Two
+  movers carrying a green upholstered sofa through a loft-style room with exposed wooden beams".
+- ART-080 featured — `downsizing-house-clearance-dubai-featured.webp` (41KB, 1200×800), Pexels `6942741`. Alt: "Two
+  senior women packing cardboard boxes together in a living room with a fireplace".
+- ART-080 inline — `downsizing-house-clearance-dubai-deciding-what-to-keep.webp` (48KB, 1200×800), Pexels `6612090`.
+  Alt: "Couple sitting on the floor sorting through the contents of an open cardboard box together".
+- ART-080 inline — `downsizing-house-clearance-dubai-new-apartment.webp` (41KB, 1200×800), Pexels `4569312`. Alt:
+  "Young couple unpacking a wrapped item together in a new apartment surrounded by moving boxes".
+
+**Rejected image candidates this session, recorded so they are not re-tried:** Pexels `7464689` (US street sign and
+advertising poster visible in background); `5933476` (visible third-party company logo on van door); `4562330`
+(technically clean but too dark/moody for this article set, not a defect, just not selected).
+
+---
+
+### ART-081 — property-clearance-before-sale-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | property clearance before sale dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #21, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/property-clearance-before-sale-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-30 |
+| Last Updated Date | 2026-07-30 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 3 in-body links (`full-house-clearance-dubai`, `house-clearance-expats-leaving-uae`, `partial-house-clearance-dubai`) + 1 in-body service link (`house-clearance-dubai`) |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | palm-jumeirah, dubai-hills-estate, jumeirah, downtown-dubai, damac-hills |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/property-clearance-before-sale-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Property Clearance Before Sale Dubai \| List & Handover (54 chars) |
+| Meta Description | Property clearance before selling in Dubai: what to remove for viewings, how timing works around a sale, and what a full handover clearance involves. (149 chars) |
+| Word Count | 1,153 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #21. **Genuinely unclaimed at write time**: no existing article's `title`, `slug` or `seoTitle` contained "property clearance before sale," and the article's core mechanic (a sale's listing-to-handover timeline replacing a fixed move-out date) is not covered by any existing C04 article. Differentiated from `full-house-clearance-dubai` (a single move-out deadline) by splitting the work into a light pre-listing decluttering stage and a fuller handover stage, and from `house-clearance-expats-leaving-uae` (the departing resident's own move) by covering the seller/landlord side of a transaction instead, with an explicit hand-off between the two for the landlord-selling-a-vacated-unit scenario. Hands the single-room case to `partial-house-clearance-dubai` rather than restating it. **C04 #22 "garden clearance dubai" was checked this session (not published) and found blocked** — see `KEYWORD_ROADMAP.md`'s 2026-07-30 sync log entry and Notable Findings below for the full account. **Leaves open, must not be consumed:** C04 #10 (flat clearance, synonym of #4), #12 (house clearance and cleaning, restatement risk), #20 (landlord house clearance, pillar overlap), #22 (garden clearance, now confirmed blocked). |
+
+### ART-082 — hotel-furniture-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | hotel furniture removal dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #16, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/hotel-furniture-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-30 |
+| Last Updated Date | 2026-07-30 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 6 in-body links (`commercial-junk-removal-dubai`, `mattress-removal-dubai`, `mattress-pickup-dubai`, `restaurant-equipment-removal-dubai`, `retail-shop-clearance-dubai`) + 1 in-body service link (`furniture-removal-dubai`) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | palm-jumeirah, jbr, downtown-dubai, business-bay, bluewaters-island |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/hotel-furniture-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Hotel Furniture Removal Dubai \| Guest Room & FF&E (49 chars) |
+| Meta Description | Hotel furniture removal in Dubai: guest room and public area furniture cleared around occupancy, with an insured crew handling scheduling, sorting and disposal. (160 chars) |
+| Word Count | 992 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #16. **Fills the exact gap ART-056 `commercial-junk-removal-dubai` flags in its own body**: that article lists "Hotels and serviced buildings" as one of six business-premises types but explicitly states only three (office, retail, restaurant) "have their own detailed guides on this site" — hotels were the named gap. **Explicitly hands off rather than restates**: mattresses are scoped out to the existing "Hotel and Short-Let Mattress Disposal" / "Hotel and Holiday-Home Mattress Disposal" sections already published in `mattress-removal-dubai` and `mattress-pickup-dubai` (checked before drafting, confirmed no FAQ or section reused), and hotel F&B/retail outlets are scoped out to `restaurant-equipment-removal-dubai` and `retail-shop-clearance-dubai`. Carries its own "What's Not Included" section stating structural, electrical, plumbing and flooring work from a larger refurbishment is construction work for a licensed contractor, per the `CLAUDE.md` scope boundary. **Genuinely unclaimed at write time**: no existing article's `title`, `slug`, `seoTitle` or tag list contained "hotel furniture removal." |
+
+### ART-083 — office-furniture-liquidation-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office furniture liquidation dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #17, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/office-furniture-liquidation-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-30 |
+| Last Updated Date | 2026-07-30 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 4 in-body links (`office-furniture-removal-dubai`, `office-relocation-junk-removal-dubai`) + 2 in-body area links (`business-bay`, `difc`, `dubai-internet-city`, `dubai-design-district`) + 1 in-body service link (`furniture-removal-dubai`) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | business-bay, difc, dubai-internet-city, dubai-design-district, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/office-furniture-liquidation-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Office Furniture Liquidation Dubai \| Full Clear-Out (51 chars) |
+| Meta Description | Office furniture liquidation in Dubai: clearing every desk, chair and cabinet when a business closes, downsizes or relocates, timed to a handback deadline. (155 chars) |
+| Word Count | 973 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #17. **Checked for zero prior use of the word "liquidat-" anywhere in `blogContent.ts` before drafting.** Differentiated from the Published `office-furniture-removal-dubai` (ART-021) by trigger rather than noun: ART-021 is a working office refreshing some of its furniture; this article is the full clear-out that happens only when the business itself closes, relocates without its furniture, or downsizes, stated explicitly in its own first section with hand-off links to both ART-021 and `office-relocation-junk-removal-dubai`. **Written with an honest-scope framing, on the ART-060 `decluttering-services-dubai` precedent**: states plainly that this is a furniture removal service, not an asset broker or auction house, and that where a client has already arranged a buyer or liquidator, the crew coordinates around that sale rather than claiming to run it — this matters because the keyword's literal meaning (selling assets for value) is not a service this business offers. **Genuinely unclaimed at write time**: no existing article's `title`, `slug` or `seoTitle` contained "office furniture liquidation." |
+
+**QA Gate Result (§42) — ART-081/082/083:** Full 18-point gate run using `.qagate.cjs` (updated for this session's
+slugs) and passed after one fix pass. Build green with all three routes present in the SSG output (142 static pages,
+up from 139; 83 blog paths). First pass found 5 real defects: three `seoDescription` values over the 160-character
+ceiling (174/173/166 chars), the filler word "actually" 2× in ART-081 (both in body paragraphs), the filler word
+"simply" 1× in ART-083 (a body paragraph), and ART-082 was one inline image short of the 2–3 minimum (only the
+featured image plus one inline image had been added to the body, despite three images being sourced and converted
+for it). All fixed in place, second gate run passed clean (0 em dashes across all three, 0 banned §17 words, 0
+banned CTA phrases, 0 `municipal*` hits, 0 `AED` figures). ART-081 carries 7 H2s, 1 `ul` + 1 `ol` + 1 `table` + 1
+`groups` + 2 inline images; ART-082 carries 8 H2s, 1 `ul` + 1 `ol` + 1 `table` + 1 `groups` + 2 inline images;
+ART-083 carries 7 H2s, 1 `ul` + 1 `ol` + 1 `table` + 1 `groups` + 2 inline images. `quickAnswer` word counts 55/55/55,
+all inside the 40–60 band. Schema verified in the built HTML for all three (`BlogPosting` + `FAQPage` +
+`BreadcrumbList` + `SpeakableSpecification`, author `The Junk Services Dubai Team`). FAQ uniqueness cross-checked by
+the gate script against every other published article; no duplicates found.
+
+**Image Sourcing Report (§40, requirement 15) — ART-081/082/083:** All 9 from **Pixabay** (Pixabay Content License:
+free for commercial use, no attribution required). Both `pexels.com/search/...` and `pixabay.com/images/search/...`
+were reachable directly via `curl` with a browser user-agent this session using the existing `.pxsearch.sh` /
+`.pxlsearch.sh` helpers; despite invoking `.pxsearch.sh` (the Pexels-targeting script) for every query, all
+downloaded assets resolved to `cdn.pixabay.com` URLs (confirmed by inspecting each search's `urls.txt`) — worth
+noting for the next session, since the two scripts' behavior did not match their names this time. Contact sheets
+were built with `.sheet.cjs` (Windows `node.exe`, since WSL has no `node` on `PATH`) and staged under
+`.imgstage_win/` in the project directory (deleted after conversion), continuing the 2026-07-26 convention for
+Windows-side `sharp` usage. Two rounds of search were needed for the property-clearance and office-liquidation
+topics (the first query per topic returned mostly stock 3D-rendered interiors or generic furniture product shots
+unsuited to the subject; a second, more specific query — "real estate agent house key" / "office relocation moving
+boxes" / "empty conference room table chairs" — surfaced usable editorial photography). Verified unique: every new
+image filename and source ID was checked against this registry and `blogContent.ts` by grep before download and
+conversion, and the `.qagate.cjs` reuse check reported zero collisions across all 83 articles.
+- ART-081 featured — `property-clearance-before-sale-dubai-featured.webp` (62KB, 1280×715), Pixabay
+  `20-27-28-290`. Alt: "Real estate agent handing house keys to a smiling couple inside a bright, open-plan living
+  room".
+- ART-081 inline — `property-clearance-before-sale-dubai-empty-room.webp` (84KB, 1280×853), Pixabay
+  `architecture-5339245`. Alt: "Empty panelled room with a polished parquet floor, two arched windows and no
+  furniture remaining".
+- ART-081 inline — `property-clearance-before-sale-dubai-staged-living-room.webp` (81KB, 1280×768), Pixabay
+  `living-room-1835923`. Alt: "Minimalist living room with a grey sofa, coffee table and wall art kept in place for
+  viewings".
+- ART-082 featured — `hotel-furniture-removal-dubai-featured.webp` (227KB, 1280×853), Pixabay `hotel-5637315`. Alt:
+  "Hotel bedroom with an orange bedspread, folded white towels and a chair beside a balcony overlooking the sea".
+- ART-082 inline — `hotel-furniture-removal-dubai-suite-refresh.webp` (129KB, 1280×720), Pixabay
+  `hotel-room-5858067`. Alt: "Refurbished hotel suite with a padded fabric headboard, marble-effect wall panel and
+  neatly made bed".
+- ART-082 inline — `hotel-furniture-removal-dubai-guest-room.webp` (109KB, 1280×854), Pixabay `room-8669028`. Alt:
+  "Loft-style hotel guest room with a made-up bed, wall-mounted television, work desk and in-room safe".
+- ART-083 featured — `office-furniture-liquidation-dubai-featured.webp` (98KB, 1280×853), Pixabay
+  `business-8174708`. Alt: "Empty glass-walled boardroom with a long wooden table and a row of vacant office chairs
+  beside floor-to-ceiling windows".
+- ART-083 inline — `office-furniture-liquidation-dubai-storage-archive.webp` (86KB, 1280×853), Pixabay
+  `archive-1850170`. Alt: "Rows of metal shelving stacked with labelled archive boxes and lever-arch files in a
+  storage corridor".
+- ART-083 inline — `office-furniture-liquidation-dubai-dated-office.webp` (57KB, 1280×766), Pixabay
+  `office-331738`. Alt: "Dated office meeting room with mismatched chairs, an old boxy monitor and a whiteboard on a
+  stand".
+
+**Rejected image candidates this session:** none downloaded and discarded after inspection this time (unlike the
+2026-07-29 session) — the second-round, more specific search queries surfaced clean candidates directly. Several
+first-round results per topic (3D-rendered empty rooms, isolated product-shot office chairs, clipart-style moving
+illustrations) were screened out at the contact-sheet stage before download rather than downloaded and rejected.
+
+---
+
+### ART-084 — junk-removal-vs-skip-hire-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal vs skip hire dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential (roadmap #15, Priority 2) |
+| Search Intent | Comparison |
+| URL / Slug | `/blog/junk-removal-vs-skip-hire-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-31 |
+| Last Updated Date | 2026-07-31 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 6 in-body links (`/blog/junk-removal-cost-dubai`, `/areas/dubai-marina`, `/areas/business-bay`, `/areas/arabian-ranches`, `/services/junk-removal-dubai`, `/services/waste-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai, garden-waste-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, arabian-ranches, jvc, the-springs |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/junk-removal-vs-skip-hire-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Junk Removal vs Skip Hire Dubai \| Which to Choose (49 chars) |
+| Meta Description | Junk removal vs skip hire in Dubai: how each works, what you pay for, why most towers cannot fit a skip, and which option suits your clear-out. (143 chars) |
+| Word Count | 1,144 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #15, the row flagged as "the strongest non-Transactional P2 row across the whole file" in the 2026-07-29 and 2026-07-30 sync-log entries. The [Cannibalization guardrails](KEYWORD_ROADMAP.md#cannibalization-guardrails) table protects this keyword explicitly as the differentiated half of the `skip bin hire dubai` / `junk removal vs skip hire dubai` pair ("A = a service the business may not offer. B = a decision guide converting skip researchers into removal customers"), and the article is written strictly as B. **Verified unclaimed at every layer before drafting:** grep for "skip hire"/"skip bin" across `serviceContent.ts` and `areaContent.ts` returned **zero** hits, and the 8 hits in `blogContent.ts` are all one-line "it is not skip hire" asides inside other articles' opening definitions, with no title, slug or `seoTitle` ownership anywhere. **Deliberately does not claim C06 #10 `skip bin hire dubai`:** no tag, heading or metadata field on this article contains "skip bin hire", and the body never presents skip hire as a service this business supplies. **Honest-comparison framing** per §37: a full H2 ("When Skip Hire Is Still the Better Call") concedes the jobs a skip does better rather than dismissing the alternative, which is what makes the piece usable to someone genuinely deciding. **§21 discipline:** no permit, fee, fine or authority claim anywhere; the placement constraints are stated as building-management and community-approval matters, which is private-property practice rather than regulation. **Business-scope boundary enforced explicitly**, since skips are strongly associated with building work: one paragraph states that waste from building work, strip-outs or demolition is outside what this business handles whichever way it is contained. Leaves C01 #24 "junk removal vs moving company dubai" and #25 "diy junk removal vs professional service" untouched. |
+
+### ART-085 — hazardous-household-waste-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | hazardous household waste disposal dubai |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #4, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/hazardous-household-waste-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-31 |
+| Last Updated Date | 2026-07-31 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 6 in-body links (`/areas/arabian-ranches`, `/areas/jvc`, `/blog/garage-clean-out-dubai`, `/services/appliance-disposal-dubai`, `/services/junk-removal-dubai`, `/services/waste-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, appliance-disposal-dubai, garbage-removal-dubai, garden-waste-removal-dubai |
+| Related Area Pages | arabian-ranches, jvc, the-springs, dubai-hills-estate, motor-city |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/hazardous-household-waste-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Hazardous Household Waste Disposal Dubai \| Safe Steps (53 chars) |
+| Meta Description | What counts as hazardous household waste in Dubai, why a junk crew cannot take paints, aerosols or batteries, and how to separate and store them safely. (152 chars) |
+| Word Count | 1,141 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C06 #4, the first open Transactional row in Cluster 06 in table order (#1 skipped 2026-07-23 as the cluster's own pillar keyword, #2 blocked by the `garden-waste-removal-dubai` service page's "Green Waste" `seoTitle`, #3 published as ART-046). **Verified unclaimed before drafting:** "hazardous" appears in `blogContent.ts` only inside single FAQ answers and passing "non-hazardous" scope qualifiers, and in `areaContent.ts` only as the "general, non-hazardous loads" phrasing used across commercial-district area pages; no article or page holds the topic in a title, slug, `seoTitle` or heading. **Written as an honest-scope guide, on the ART-060 / ART-083 precedent**, because the keyword's literal service (collecting hazardous waste) is not one this business provides: a dedicated H2 states plainly that a general junk crew cannot take these items, why a mixed load makes it unsafe, and that the rest of the home is cleared in the same visit while the hazardous shelf is left for a specialist. That refusal is the article's value proposition, not a caveat buried at the end. **§21 discipline held throughout:** no fine, fee, permit, regulation or authority is named anywhere; disposal routes are described as "a specialist handler", "a licensed operator" and "a take-back point where one is offered" rather than as any named body or legal requirement. **Deliberately does NOT consume C06 #5 "paint disposal dubai", #6 "battery disposal dubai", #16 "chemical waste disposal dubai household", #19 "expired medicine disposal dubai", #33 "light bulb disposal dubai", #34 "oil disposal dubai household" or #35 "medical sharps disposal dubai home"** — all remain open as item-level deep dives, and none of those phrases was taken as a tag, an H2 or a metadata field. The umbrella covers each item in one table row only. Also leaves C01 #29 "what junk removal companies wont take" open, since this article is scoped to hazardous items rather than the full refusal list. **Construction boundary respected:** asbestos and building-work materials are not mentioned at all, keeping the piece clear of the `CLAUDE.md` renovation/demolition scope line. |
+
+### ART-086 — waste-disposal-cost-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | waste disposal cost dubai |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #11, Priority 2) |
+| Search Intent | Commercial |
+| URL / Slug | `/blog/waste-disposal-cost-dubai` |
+| Status | Published |
+| Publication Date | 2026-07-31 |
+| Last Updated Date | 2026-07-31 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 8 in-body links (`/blog/junk-removal-cost-dubai`, `/services/garden-waste-removal-dubai`, `/blog/scrap-metal-removal-dubai`, `/areas/business-bay`, `/areas/difc`, `/areas/dubai-hills-estate`, `/services/waste-removal-dubai` ×2) |
+| Related Service Pages | waste-removal-dubai, garbage-removal-dubai, junk-removal-dubai, garden-waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, dubai-hills-estate, jvc, dubai-marina |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/waste-disposal-cost-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Waste Disposal Cost Dubai \| What Sets the Price (47 chars) |
+| Meta Description | What drives waste disposal cost in Dubai: volume, weight, access, frequency and sorting, plus how one-off collections differ from a recurring schedule. (151 chars) |
+| Word Count | 1,058 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C06 #11, and **Cluster 06's pricing child**, completing the per-cluster cost-article pattern this registry has followed since ART-043: C02 → `furniture-removal-cost-dubai`, C03 → `appliance-removal-cost-dubai`, C04 → `house-clearance-cost-dubai`, C05 → `office-clearance-cost-dubai`, C09 → `end-of-tenancy-clearance-cost-dubai`, and now C06 → `waste-disposal-cost-dubai`. **Verified unclaimed before drafting:** grep for "waste disposal cost" and "cost of waste disposal" across `blogContent.ts`, `serviceContent.ts` and `areaContent.ts` returned **zero** hits at every layer (the service/area check applied per the 2026-07-30 process-gap note). **Differentiated from ART-002 `junk-removal-cost-dubai` by pricing model, not by noun:** ART-002 prices a one-off household junk load by the fraction of a truck it fills, and this article hands that case to it by in-body link in its first section, then covers the ground ART-002 does not — recurring versus one-off pricing models, material stream and density, sorting as a cost lever, and business-premises pricing driven by collection frequency and access windows. Also checked against ART-011 `waste-collection-dubai`, which carries an H2 "Scheduled vs One-Off Waste Pickup" but **no pricing section at all**, so no price-intent overlap exists. **No AED figures anywhere**, per the standing site convention; the whole article works in relative terms (per load versus per visit, dense versus bulky, sorted versus mixed). **§21 discipline:** no fee, fine, permit or authority claim; the only external constraints named are building loading-bay and service-lift hours. Deliberately does not consume C06 #12 "how to dispose of household waste in dubai" or #29–#32 (the how-waste-collection-works informational rows), which stay open. |
+
+**QA Gate Result (§42) — ART-084/085/086:** Full 18-point gate run using `.qagate.cjs` (updated for this session's
+slugs) and passed after one fix pass. Build green with all three routes present in the SSG output (**145 static
+pages, up from 142; 86 blog paths**), and `BlogPosting` + `FAQPage` + `BreadcrumbList` + `SpeakableSpecification`
+schema confirmed inside each built HTML file, along with the canonical URL and an `og:image` matching each
+article's own featured image. First gate pass found 2 real defects, both banned §17 filler words: "quite" in the
+ART-085 intro ("a pressurised can that never quite emptied") and "actually" inside the ART-086 **`title` field**
+("What Actually Sets the Price"). Both fixed in place; the whole gate was re-run rather than just the failing
+checks, per §42, and passed clean: 0 em dashes across all three articles, 0 banned §17 words, 0 banned CTA phrases,
+0 `municipal*` hits, 0 `AED` figures, every internal link resolved against the live `SERVICES`/`AREAS`/`BLOG_POSTS`
+slug sets, and every image path unique site-wide and present on disk. Structure for all three: 6 H2s each, with 1
+`ul` + 1 `ol` + 1 `table` + 1 `groups` + 2 inline images per article, 8 FAQs each, 5 key takeaways each.
+`quickAnswer` word counts 53/50/52, all inside the 40–60 band. Meta title lengths 49/53/47 chars and meta
+description lengths 143/152/151 chars, all inside the gate's 45–62 and 138–160 bands. FAQ uniqueness was
+cross-checked by the gate script against every FAQ on all 83 previously published articles; no duplicates found,
+within or across articles.
+
+**Image Sourcing Report (§40, requirement 15) — ART-084/085/086:** 6 images from **Pexels** (Pexels License: free
+for commercial use, no attribution required) and 3 from **Pixabay** (Pixabay Content License: same terms). Both
+sites scraped successfully with a browser user-agent via the existing `.pxlsearch.sh` (Pexels) and `.pxsearch.sh`
+(Pixabay) helpers, and this session confirms each script did target the site its name implies, unlike the
+2026-07-30 session's note. Contact sheets were built per query and reviewed 12–16 thumbnails at a time; every
+finalist was then re-opened at full resolution before use, which is what caught four of the five rejections below.
+A tolerant sheet builder (`.sheet2.cjs`, `sharp` with `failOn: "none"`) was added because one truncated download
+made the original `.sheet.cjs` throw "premature end of JPEG image" and abort the whole contact sheet; the file
+could not be deleted mid-run on Windows because `sharp` still held the handle, so tolerating the bad frame is the
+workable fix rather than pruning it.
+- ART-084 featured — `junk-removal-vs-skip-hire-dubai-featured.webp` (104KB, 1200×801), Pexels photo `33842119`.
+  Alt: "Blue steel skip container standing on block paving against a dark corrugated warehouse wall".
+- ART-084 inline — `junk-removal-vs-skip-hire-dubai-skip-on-street.webp` (114KB, 1200×900), Pexels photo
+  `31868429`. Alt: "Large green lidded waste container parked at the kerb outside a modern office building".
+- ART-084 inline — `junk-removal-vs-skip-hire-dubai-crew-loading.webp` (79KB, 1200×800), Pexels photo `9222613`.
+  Alt: "Worker in orange overalls carrying two full blue waste bags across a concrete floor".
+- ART-085 featured — `hazardous-household-waste-disposal-dubai-featured.webp` (24KB, 1200×800), Pexels photo
+  `5217889`. Alt: "Row of brightly coloured unbranded household cleaning bottles and a spray dispenser on a
+  reflective surface".
+- ART-085 inline — `hazardous-household-waste-disposal-dubai-aerosol-cans.webp` (74KB, 1200×800), Pexels photo
+  `7120503`. Alt: "Cardboard boxes packed with used spray paint aerosol cans of mixed colours".
+- ART-085 inline — `hazardous-household-waste-disposal-dubai-used-bulbs.webp` (50KB, 1280×853), Pixabay
+  `energy-saving-7437499`. Alt: "Heap of used compact fluorescent and energy-saving light bulbs showing crossed-out
+  bin recycling symbols".
+- ART-086 featured — `waste-disposal-cost-dubai-featured.webp` (53KB, 1280×682), Pixabay `garbage-cans-7290247`.
+  Alt: "Row of wheeled waste bins with yellow, brown and grey lids lined up beside a garden wall".
+- ART-086 inline — `waste-disposal-cost-dubai-bags-for-collection.webp` (175KB, 933×1400), Pexels photo `9469167`.
+  Alt: "Three full blue waste sacks propped against the rear of a white van at the kerbside".
+- ART-086 inline — `waste-disposal-cost-dubai-glass-recycling.webp` (62KB, 933×1400), Pexels photo `8287258`.
+  Alt: "Hand placing empty clear and brown glass bottles into a white kitchen recycling bin".
+
+**Rejected image candidates this session (record so the next session does not re-try them):**
+- Pexels `27607953` (green bin overflowing with cardboard) — **rejected at full size**: carries a competing waste
+  company's name, Brooklyn NY street address and phone number stencilled across the front. Invisible in the contact
+  sheet.
+- Pexels `33929758` and `17849720` (blue and green roll-off containers) — **rejected at full size**: "irado
+  Containerservice" plus phone number, and a "recycLA" sticker, respectively. Same failure mode as above.
+- Pexels `34888195` (row of orange roll-off containers in a yard), originally chosen as the ART-086 featured image —
+  **rejected at full size** for "brockmann recycling" branding on every container.
+- Pexels `36285352` (LPG cylinders), originally chosen as an ART-085 inline — **rejected at full size** for
+  prominent "galp" and "SHELL" brand logos. No unbranded household-cylinder photo was found on either site, so the
+  gas-cylinder topic is covered in the body text and an FAQ instead of by an image.
+- Pexels `4327594` (two metal waste containers) — rejected for German-language signage ("RESTMÜLL", "PAPIER").
+- Pixabay `bulky-waste-2049012` (armchairs and a table set out on a paved yard) and `bulky-waste-5279249` (mixed
+  load of cabinet doors, timber and a guitar) — both converted, then **caught by the `md5sum` duplicate check**:
+  byte-identical to the already-live `single-item-junk-removal-dubai-multiple-pieces.webp` and
+  `junk-removal-truck-dubai-loaded-bed.webp` respectively. **The Pixabay `bulky waste` tag is now heavily mined by
+  previous sessions; treat its top results as presumed-used and always run the md5 check before writing the article
+  record.** Both were deleted and replaced (the second by Pexels `9222613`).
+- Pixabay `skip` (whole query) — returns grasshoppers and media-player skip buttons, zero waste containers. The
+  productive query on Pixabay for this topic is `dumpster`, not `skip`.
+- Pexels `chemicals` (whole query) — returns laboratory glassware and technicians exclusively, nothing
+  household. `cleaning products` and `paint cans` are the productive queries for hazardous household items.
+
+Final `md5sum public/blog/*.webp | sort | awk '{print $1}' | uniq -d` returned empty across all 287 blog images.
+
+### ART-087 — paint-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | paint disposal dubai |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #5, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/paint-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-01 |
+| Last Updated Date | 2026-08-01 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 5 in-body links (`/areas/arabian-ranches`, `/areas/jvc`, `/services/junk-removal-dubai`, `/blog/hazardous-household-waste-disposal-dubai`, `/services/waste-removal-dubai`) |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, house-clearance-dubai, garbage-removal-dubai, garden-waste-removal-dubai |
+| Related Area Pages | arabian-ranches, jvc, the-springs, motor-city, mudon |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/paint-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Paint Disposal Dubai \| Leftover Tins, Handled Safely (52 chars) |
+| Meta Description | What to do with leftover paint in Dubai: which tins can be dried out at home, which need a specialist, how to store them through summer, and what a crew clears. (160 chars) |
+| Word Count | 1,116 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C06 #5, one of the two rows the 2026-07-31 sync-log entry named as "genuinely open" and "one of the strongest next picks in this cluster" after being **held back deliberately** from the ART-085 batch to avoid same-batch self-cannibalization with the hazardous-waste umbrella. **Verified unclaimed before drafting:** grep for "paint disposal" and "dispose of paint" across `blogContent.ts`, `serviceContent.ts` and `areaContent.ts` returned **zero** hits, and no article, service or area page carries "paint" in a `title`, `slug`, `seoTitle`, H2 or tag. **Differentiated from ART-085 `hazardous-household-waste-disposal-dubai` by depth, not by noun:** ART-085 gives paint one table row and one FAQ inside a five-category umbrella, while this article is the item-level deep dive — the four paint types a home accumulates, a per-type dry-out decision table, the five-step drying method, and Dubai summer storage. It links up to ART-085 rather than restating it, and none of its 8 FAQs duplicates ART-085's paint FAQ ("Can a junk removal crew take old paint tins?"), which the gate script confirmed against all 86 previously published articles. **Written as an honest-scope guide on the ART-085 precedent**, since collecting liquid paint is not a service this business provides: the refusal is stated in the first H2 and the value is the route out of it. **§21 discipline:** no fine, fee, permit, regulation or authority is named anywhere; the specialist route is described as "a specialist handler". **Construction boundary respected:** the article is framed entirely around leftover tins in a store room, a handover shelf and touch-up paint, never around decorating or building work, keeping it clear of the `CLAUDE.md` renovation scope line. Deliberately does **not** consume C06 #16 "chemical waste disposal dubai household" or #34 "oil disposal dubai household", neither of which is taken as a tag, heading or metadata field. |
+
+### ART-088 — battery-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | battery disposal dubai |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #6, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/battery-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-01 |
+| Last Updated Date | 2026-08-01 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 6 in-body links (`/blog/electronics-disposal-dubai`, `/services/appliance-disposal-dubai`, `/areas/dubai-hills-estate`, `/areas/business-bay`, `/services/junk-removal-dubai`, `/services/waste-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, appliance-disposal-dubai, waste-removal-dubai, garbage-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-hills-estate, business-bay, jvc, dubai-marina, motor-city |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/battery-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Battery Disposal Dubai \| Safe Handling and Storage (50 chars) |
+| Meta Description | How to handle used batteries in Dubai: which types carry a fire risk, why terminals are taped, how to store a battery box in the heat, and what a crew can take. (160 chars) |
+| Word Count | 1,084 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C06 #6, the sibling of #5 and the other row held back from the ART-085 batch for the same self-cannibalization reason. **Verified unclaimed before drafting:** grep for "battery disposal" and "dispose of batteries" across all three content files returned **zero** hits; the ~30 existing "batter*" mentions sit inside ART-027 `electronics-disposal-dubai`, ART-032 `computer-disposal-dubai` and ART-085, none of which claims the topic in a `title`, `slug`, `seoTitle`, heading or tag. **Differentiated from ART-085 by depth:** ART-085 covers batteries in one table row and one storage FAQ, while this article owns the type taxonomy (alkaline, rechargeable, button/coin, sealed lithium packs), the risk-by-type table, the five-step collect-and-store method, and the boundary between loose cells and battery-in-device. **Differentiated from ART-027 / ART-032 by object:** those two own the *device*; this one owns the *cell*, and it hands devices back to them by in-body link rather than restating their scope. **Deliberately does NOT consume C06 #18 "car battery disposal dubai"** — vehicle batteries appear in one table row only, under the neutral label "Vehicle batteries", with the phrase "car battery disposal" taken in no tag, heading or metadata field; that row stays open as a P3 item-level deep dive. Same handling leaves C06 #33 "light bulb disposal dubai" untouched (not mentioned at all). **§21 discipline:** no fine, permit, authority or regulation named; take-back is described as "a retail take-back point", and the one claim about where those points exist is deliberately hedged ("often", "some") rather than asserted as fact. |
+
+### ART-089 — moving-day-waste-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | moving day waste disposal dubai |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #9, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/moving-day-waste-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-01 |
+| Last Updated Date | 2026-08-01 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 6 in-body links (`/blog/relocation-clearance-dubai`, `/areas/dubai-marina`, `/areas/mudon`, `/services/waste-removal-dubai` ×2, `/blog/waste-disposal-cost-dubai`) |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, mudon, business-bay |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/moving-day-waste-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Moving Day Waste Disposal Dubai \| Clearing the Cartons (54 chars) |
+| Meta Description | What to do with the cartons, wrap and odds and ends a house move leaves behind in Dubai, when to book the collection, and how apartments and villas differ. (155 chars) |
+| Word Count | 1,078 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C06 #9, the row the 2026-07-31 entry left open "pending a clearly residential, debris-only angle" after judging it too close to ART-075 and ART-058 to take without one. **That angle is the article's whole premise and is stated in its first H2:** a move produces two piles, and this page covers only the second — the packaging the move itself created. **Differentiated from ART-075 `relocation-clearance-dubai` by object:** ART-075 owns the surplus furniture, appliances and clutter that never travel, and its six H2s contain no packing-debris section at all; this article hands that pile straight back to it by in-body link in its opening section and never covers it again. **Differentiated from ART-058 `office-relocation-junk-removal-dubai` by property type:** ART-058 does carry an H2 "Packing Debris at the New Office" and a "Sequencing Both Clearances Around Moving Day" table, but it is scoped to commercial premises throughout (floor plans, service lifts shared with a business, two-address corporate moves). ART-089 is residential only, with no office scenario anywhere, and its differentiators are the four residential debris streams, the flattening method, a stage-by-stage timing table, and the tower-versus-villa access split. Neither of its 8 FAQs duplicates any of ART-058's or ART-075's, confirmed by the gate script; the closest pair ("What happens to the cartons and wrapping once we have unpacked?" on ART-058 versus "Is moving-day packing waste recyclable?" here) ask different questions and were checked deliberately. **§21 discipline:** no fee, fine, permit or authority claim; the only external constraints named are building service-lift slots, corridor storage rules and gated-community vehicle registration, all private-property practice. |
+
+**QA Gate Result (§42) — ART-087/088/089:** Full 18-point gate run using `.qagate.cjs` (updated for this session's
+slugs) and passed after one fix pass. Build green with all three routes present in the SSG output (**148 static
+pages, up from 145; 89 blog paths**), and `BlogPosting` + `FAQPage` + `BreadcrumbList` + `SpeakableSpecification`
+schema confirmed inside each built HTML file, along with an `og:image` matching each article's own featured image.
+The first gate pass found 1 real defect: the banned §17 filler word "very" inside an ART-087 **table cell** ("Only
+in very small amounts"), rewritten to "Only when a trace is left". The whole gate was re-run rather than just the
+failing check, per §42, and passed clean: 0 em dashes across all three articles, 0 banned §17 words, 0 banned CTA
+phrases, 0 `municipal*` hits, 0 `AED` figures, every internal link resolved against the live `SERVICES`/`AREAS`/
+`BLOG_POSTS` slug sets, and every image path unique site-wide and present on disk. Structure for all three: 6 H2s
+each, with 1 `ul` + 1 `ol` + 1 `table` + 1 `groups` + 2 inline images per article, 8 FAQs each, 5 key takeaways
+each. Word counts 1,116 / 1,084 / 1,078. `quickAnswer` word counts 53/52/55, all inside the 40–60 band. Meta title
+lengths 52/50/54 chars and meta description lengths 160/160/155 chars, all inside the gate's 45–62 and 138–160
+bands. FAQ uniqueness was cross-checked by the gate script against every FAQ on all 86 previously published
+articles; no duplicates found, within or across articles.
+
+**Image Sourcing Report (§40, requirement 15) — ART-087/088/089:** all 9 images from **Pexels** (Pexels License:
+free for commercial use, no attribution required), scraped with the existing `.pxlsearch.sh` helper across 12
+queries. Pixabay was scraped in parallel for `paint can`, `batteries`, `cardboard boxes` and `moving boxes` and
+produced **nothing usable for any of the three topics** — those queries return clip-art, vector illustrations and
+3D box renders almost exclusively, which is consistent with the standing note that Pixabay is not a source for
+product photography. Contact sheets were built per query and reviewed 16 thumbnails at a time; every finalist was
+re-opened at full resolution before use.
+**New processing change worth carrying forward:** both `FeaturedImage.tsx` and the inline `image` branch of
+`ArticleContent.tsx` render inside an `aspect-[16/9]` container with `object-cover`, so a portrait source is
+hard-cropped by the browser to its centre band. Previous sessions converted with `fit: "inside"` and shipped
+portrait files (e.g. `waste-disposal-cost-dubai-bags-for-collection.webp` at 933×1400), which the template then
+crops blind. This session converted every image to **1400×788 (16:9) explicitly**, so the crop is chosen here
+rather than by CSS. `sharp.strategy.attention` handled 7 of the 9; it failed on the two portrait featured images
+(it selected the blurred background band on the paint tins and the empty white door on the moving boxes), both of
+which were re-done with an explicit `sharp.extract` band and re-inspected at full size.
+- ART-087 featured — `paint-disposal-dubai-featured.webp` (78KB, 1400×788), Pexels photo `1887946`, manual
+  `extract` band `top: 640` from the 1200×1800 original. Alt: "Open tins of blue, teal, green and purple paint
+  packed together, each part used with paint dried around the rims".
+- ART-087 inline — `paint-disposal-dubai-dried-paint-tin.webp` (26KB, 1400×788), Pexels photo `5691680`. Alt:
+  "Dark green paint tin with white emulsion dried in thick drips down the outside and across the rim".
+- ART-087 inline — `paint-disposal-dubai-tin-and-roller.webp` (50KB, 1400×788), Pexels photo `9222200`. Alt:
+  "Unopened blue paint tin with a roller resting across the lid and an empty paint tray behind it on a dark floor".
+- ART-088 featured — `battery-disposal-dubai-featured.webp` (64KB, 1400×788), Pexels photo `1084213`. Alt: "Used AA
+  and AAA batteries in yellow, red, white and black casings laid out in a wedge with their terminals facing up".
+- ART-088 inline — `battery-disposal-dubai-battery-terminals.webp` (34KB, 1400×788), Pexels photo `3639037`. Alt:
+  "Six AA batteries stacked in a pyramid with their positive terminals facing the camera against a grey backdrop".
+- ART-088 inline — `battery-disposal-dubai-rechargeable-cells.webp` (22KB, 1400×788), Pexels photo `19810744`.
+  Alt: "Four white rechargeable AA batteries in shrink wrap lying beside a white plug-in charger on a pale surface".
+- ART-089 featured — `moving-day-waste-disposal-dubai-featured.webp` (52KB, 1400×788), Pexels photo `4553261`,
+  manual `extract` band `top: 1050` from the 1200×1800 original. Alt: "Stack of plain brown cardboard moving boxes
+  and lidded archive cartons piled against a white panelled door".
+- ART-089 inline — `moving-day-waste-disposal-dubai-flattened-cardboard.webp` (223KB, 1400×788), Pexels photo
+  `1555199`. Alt: "Edge-on view of a tall stack of flattened corrugated cardboard sheets showing the fluted inner
+  layers".
+- ART-089 inline — `moving-day-waste-disposal-dubai-bubble-wrap.webp` (39KB, 1400×788), Pexels photo `6144421`.
+  Alt: "Crumpled sheet of clear plastic bubble wrap filling the frame with light catching the individual bubbles".
+
+**Rejected image candidates this session (record so the next session does not re-try them):**
+- Pexels `35520664` (yellow-gloved hand sorting used batteries into a cardboard box), the strongest topical fit of
+  any battery candidate — **rejected at full size** for four legible manufacturer names on the cells themselves
+  ("KODAK", "GP ALKALINE", "FREEGO", "POWER"). Rejected on the same criterion that killed the `galp`/`SHELL` LPG
+  cylinders on 2026-07-31: a legible brand on the product itself, not just on background signage. Cropping was not
+  viable because the branded cells sit in the middle of the box.
+- Pexels `35520673` and `35520674` (hands posting cells into a green battery collection bin) — **rejected** for
+  German-language signage ("Achtung Brandgefahr", "Kleben Sie der Lithium-Batterien..."), plus a "VARTA" label.
+- Pexels `37578596`, `37578598`, `38040016`, `38040017`, `38040020`, `6015268` (assorted battery still lifes) —
+  all **rejected** for prominent "Energizer", "Duracell" or "Varta" branding across the cell wraps.
+- Pexels `15013713` (open paint tins, the obvious ART-087 featured candidate on the contact sheet) — **rejected at
+  full size** for "BEHR PREMIUM" branding across the front tin.
+- Pixabay `paint-4191399` (paint tray, roller and tin lids on a dust sheet) — rejected twice over: a partially
+  legible product label along the bottom edge, and the scene reads as active decorating rather than leftover
+  storage, which sits closer to the `CLAUDE.md` renovation boundary than this article should go.
+- Pexels `10253124`, `11674747`, `15818563`, `6068901`, `6925079`, `7112828`, `7952069` (the bulk of the Pexels
+  `paint cans` query) — all spray/aerosol cans rather than tinned paint, and the aerosol topic is already imaged on
+  ART-085. The productive query for tinned household paint is **`paint bucket`**, not `paint cans`.
+- Pexels `7464643` (a van lettered "MOVING COMPANY LOCAL & LONG DISTANCE") — rejected for competitor-style
+  business signage, the same failure mode recorded on 2026-07-26.
+- **Dead Pexels queries this session** (zero results, consistent with the standing note that literal two-word
+  queries work better than descriptive ones): `paint tins`, `batteries`, `cardboard boxes`, `cardboard box`,
+  `flattened cardboard`. The productive substitutes were `paint bucket`, `used batteries`, `packing boxes` and
+  `cardboard recycling`.
+
+Final `md5sum public/blog/*.webp | sort | awk '{print $1}' | uniq -d` returned empty across all 296 blog images.
+
+### ART-090 — recycling-services-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | recycling services dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #1, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/recycling-services-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-02 |
+| Last Updated Date | 2026-08-02 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 9 in-body links (`/blog/junk-recycling-donation-dubai`, `/blog/electronics-disposal-dubai`, `/blog/scrap-metal-removal-dubai`, `/areas/dubai-marina`, `/areas/arabian-ranches`, `/areas/business-bay`, `/services/waste-removal-dubai` ×2, `/blog/waste-disposal-cost-dubai`) |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, appliance-disposal-dubai, garbage-removal-dubai, furniture-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, arabian-ranches, difc |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/recycling-services-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Recycling Services Dubai \| What a Sorted Collection Covers (58 chars) |
+| Meta Description | How recycling collections work in Dubai: which materials leave as separate streams, what to prepare before pickup, and how homes and business premises differ. (158 chars) |
+| Word Count | 1,275 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #1, the first open Transactional/Commercial Priority-2 row in cluster order once every C01–C06 P2 row is accounted for as Published or a recorded skip. **Verified unclaimed at every layer before drafting:** grep for "recycling services", "recycling pickup" and "recycling collection" across `blogContent.ts`, `serviceContent.ts` and `areaContent.ts` returned **zero hits of any kind**. **Differentiated from ART-038 `junk-recycling-donation-dubai` by the Cluster 06/07 guardrail's own axis, inverted:** ART-038 is the "where does it end up" article (title, slug and `seoTitle` all read "Where Does Your Junk Go?"), tracing three post-collection streams; ART-090 is the *service* article, covering what a sorted collection is, which four material streams a home or office produces, how to prepare each one, and how the booking differs by property type. ART-090 hands the downstream question straight back to ART-038 by in-body link in its opening section and never covers it again. **Honest about scope:** the article states that the streams leave separately on the vehicle and describes onward routes only in general terms; it never claims the business operates a recycling facility. **§21 discipline:** no fee, fine, permit or authority claim anywhere; the only external constraints named are service-lift slots and corridor-storage rules, both private-property practice. **Leaves open, must not be consumed:** C07 #2 "recycling pickup dubai" is now a **suppression candidate** pointing here (same intent under a synonym pair, deliberately not published in the same batch); C07 #3/#4 (eco friendly / green junk removal) were checked and found blocked by ART-038, see the roadmap sync log; C07 #5–#9 (recycling dubai, recycling centers, how to recycle, what can be recycled, e-waste recycling) are all Informational and untouched by this article's transactional framing. |
+
+### ART-091 — decluttering-cost-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering cost dubai |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #4, Priority 2) |
+| Search Intent | Commercial |
+| URL / Slug | `/blog/decluttering-cost-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-02 |
+| Last Updated Date | 2026-08-02 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 6 in-body links (`/blog/decluttering-services-dubai`, `/areas/jvc`, `/areas/arabian-ranches`, `/services/junk-removal-dubai` ×2, `/blog/junk-removal-cost-dubai`) |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | jvc, dubai-marina, arabian-ranches, business-bay, motor-city |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-cost-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering Cost Dubai \| What Drives the Final Price (53 chars) |
+| Meta Description | Why a Dubai declutter carries two prices, what raises or lowers the removal half, and how consolidating the discard pile turns three collections into one. (154 chars) |
+| Word Count | 1,108 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #4. **Completes the per-cluster pricing-child pattern**, which has now run C02 → ART-043, C03 → ART-051, C04 → ART-055, C05 → ART-059, C09 → ART-061, C06 → ART-086 and C08 → ART-091. **Verified unclaimed:** grep for "decluttering cost" and "cost of decluttering" across all three content files returned zero hits, and ART-060 `decluttering-services-dubai` carries **no pricing section at all** (its six H2s cover coverage, the sorting/removal split, where a declutter stalls, room order, item fate and booking; the only price words in it are one passing "price differently" and one FAQ line on phased collections). **Differentiated by pricing model, not by noun:** ART-002 `junk-removal-cost-dubai` prices a household load by truck fraction and is handed that case by in-body link in this article's final section; ART-086 `waste-disposal-cost-dubai` prices recurring versus one-off disposal by material density; ART-091 owns the *project shape* levers that are specific to a declutter — the two-halves bill, consolidation into a staging room, visit count versus total volume, and dismantling. **Scope honesty preserved from ART-060:** the article states plainly that the deciding half is the reader's own time or a professional organiser's hourly rate, and that this business provides the removal half only. That keeps C08 #2 "professional organizer dubai" and #3 "home organization services dubai" untouched as *services this business does not offer* (both are also blocked at tag level by ART-060's verbatim "professional organiser Dubai" tag). **Leaves open, must not be consumed:** C08 #5 "declutter before moving dubai", #6 "decluttering and junk removal together", #7 "renting storage vs disposing items dubai", and the whole #8–#50 Informational block. |
+
+### ART-092 — abandoned-tenant-belongings-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | abandoned tenant belongings removal dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #12, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/abandoned-tenant-belongings-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-02 |
+| Last Updated Date | 2026-08-02 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 5 in-body links (`/areas/business-bay`, `/areas/dubai-hills-estate`, `/services/house-clearance-dubai` ×2, `/blog/end-of-tenancy-junk-removal-dubai`) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, jvc, dubai-marina, dubai-hills-estate, downtown-dubai |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/abandoned-tenant-belongings-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Abandoned Tenant Belongings Removal Dubai \| Landlords (53 chars) |
+| Meta Description | What to do when a Dubai tenant leaves possessions behind: what to record before anything moves, how the contents are sorted, and how the unit is cleared. (153 chars) |
+| Word Count | 1,127 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #12. **Verified unclaimed:** grep for "abandoned tenant", "tenant clearance", "landlord clearance" and "rental property clearance" across all three content files returned zero hits. **The only C09 article written from the landlord's side rather than the tenant's**, which is what separates it from the six already-live move-out articles: ART-036 `end-of-tenancy-junk-removal-dubai` (tenant's own checklist), ART-052 `house-clearance-expats-leaving-uae` (departing resident), ART-062 `how-to-get-your-security-deposit-back-dubai` (tenant's deposit), ART-063 `end-of-tenancy-cleaning-and-clearance-dubai` (tenant sequencing two trades), ART-061 `end-of-tenancy-clearance-cost-dubai` (tenant pricing) and ART-075 `relocation-clearance-dubai` (a planned move). None of them covers a unit the tenant did not clear, and none carries a record-first stage. **§21 discipline is the load-bearing constraint on this topic:** the article asserts **no** legal position at all. It states that the tenancy contract governs what happens to possessions left after the end date and directs the reader to their own legal adviser or property manager before anything is disposed of, which is the honest answer and the only safe one. No authority, statute, notice period, fine or fee is named anywhere. **Also avoided:** any framing of the work as repossession or enforcement; the article's scope is the physical clearance and the sorting that precedes it. **Leaves open, must not be consumed:** C09 #10 "tenant clearance service dubai" and #13 "rental property clearance dubai" (both converge with ART-036, expansion candidates); #11 "landlord clearance service dubai" (synonym of C04 #20, still flagged for a decision); #14 "expat repatriation clearance dubai" (synonym of the Published ART-052); #17/#18 (move-out furniture and appliance disposal), untouched here. |
+
+**QA Gate Result (§42) — ART-090/091/092:** Full 18-point gate run using `.qagate.cjs` (updated for this session's
+slugs) and passed after one fix pass. Build green with all three routes present in the SSG output (**151 static
+pages, up from 148; 92 blog paths**), and `BlogPosting` + `FAQPage` schema confirmed inside the built HTML, along
+with each article's own featured image as its `og:image`. The first gate pass found 1 real defect: ART-092's
+`seoDescription` at 164 characters against the 160 ceiling, rewritten to 153. The whole gate was re-run rather than
+just the failing check, per §42, and passed clean: **0 em dashes across all three articles**, 0 banned §17 words,
+0 banned CTA phrases, 0 `municipal*` hits, 0 `AED` figures, every internal link resolved against the live
+`SERVICES`/`AREAS`/`BLOG_POSTS` slug sets, and every image path unique site-wide and present on disk. Structure for
+all three: 6 H2s each, with 1 `ul` + 1 `ol` + 1 `table` + 1 `groups` + 2 inline images per article, 8 FAQs each,
+5 key takeaways each. Word counts 1,275 / 1,108 / 1,127. `quickAnswer` word counts 50/48/51, all inside the 40–60
+band. Meta title lengths 58/53/53 chars and meta description lengths 158/154/153 chars, all inside the gate's 45–62
+and 138–160 bands. FAQ uniqueness was cross-checked by the gate script against every FAQ on all 89 previously
+published articles; no duplicates found, within or across articles. ART-090 runs 1,275 words, above the 950–1,150
+house range, because the four material streams each need their own preparation rule; the length is content, not
+padding, per §11.
+
+**Image Sourcing Report (§40, requirement 15) — ART-090/091/092:** all 9 images from **Pexels** (Pexels License:
+free for commercial use, no attribution required), scraped with the existing `.pxlsearch.sh` helper across 12
+queries (`recycling`, `recycling bins`, `waste sorting`, `cardboard recycling`, `cluttered room`, `storage boxes`,
+`messy wardrobe`, `home storage`, `empty apartment`, `empty room`, `old furniture`, `abandoned furniture`). 64
+candidates per article were composited into two 32-thumbnail contact sheets each with `.sheet2.cjs` and reviewed
+in bulk; every finalist was then re-opened at full resolution before use, which is what caught the four rejections
+listed below. All nine converted to **1400×788 (16:9) explicitly**, per the standing note that both
+`FeaturedImage.tsx` and the inline branch of `ArticleContent.tsx` render into an `aspect-[16/9]` `object-cover`
+box. `sharp.strategy.attention` handled 8 of the 9.
+- ART-090 featured — `recycling-services-dubai-featured.webp` (79KB, 1400×788), Pexels photo `6591422`. Alt: "Two
+  people crouching over large clear plastic crates, sorting paper, bottles and packaging into separate containers".
+- ART-090 inline — `recycling-services-dubai-paper-stream.webp` (29KB, 1400×788), Pexels photo `7512846`. Alt:
+  "Grey kitchen bin labelled PAPER in black capitals, filled with brown packing paper and white tissue".
+- ART-090 inline — `recycling-services-dubai-baled-cardboard.webp` (239KB, 1400×788), Pexels photo `2967770`. Alt:
+  "Wall of compressed cardboard and paper bales stacked several rows high and bound with wire".
+- ART-091 featured — `decluttering-cost-dubai-featured.webp` (81KB, 1400×788), Pexels photo `10557072`. Alt: "Heap
+  of folded and crumpled clothing piled on a herringbone parquet floor beside a pair of trainers".
+- ART-091 inline — `decluttering-cost-dubai-wardrobe-overflow.webp` (45KB, 1400×788), Pexels photo `8454338`. Alt:
+  "White fitted wardrobe with neutral shirts and knitwear spilling out of it onto a mustard rug".
+- ART-091 inline — `decluttering-cost-dubai-sorted-boxes.webp` (42KB, 1400×788), Pexels photo `4554249`, manual
+  `extract` band `top: 50%` of the 1200×1800 original. Alt: "Cardboard boxes hand-labelled STUFF, CLOTHES and BOOKS
+  in marker pen, stacked on a wooden floor".
+- ART-092 featured — `abandoned-tenant-belongings-dubai-featured.webp` (33KB, 1400×788), Pexels photo `8146330`.
+  Alt: "Emptied grey-walled room with wooden flooring and a single low white cabinet left standing against the wall".
+- ART-092 inline — `abandoned-tenant-belongings-dubai-emptied-drawers.webp` (84KB, 1400×788), Pexels photo
+  `3339213`. Alt: "Wall of built-in wooden storage with drawers pulled out and stacked, a wooden chair and an old
+  corded telephone".
+- ART-092 inline — `abandoned-tenant-belongings-dubai-ready-to-relet.webp` (38KB, 1400×788), Pexels photo
+  `8146144`. Alt: "Bright emptied apartment with a fitted white kitchen, wall-mounted air conditioning unit and
+  dark wooden flooring".
+
+**Rejected image candidates this session (record so the next session does not re-try them):**
+- Pexels `17072315` (four colour-coded recycling bins against a brick wall), the strongest ART-090 featured
+  candidate on the contact sheet — **rejected at full size** for Portuguese/Spanish stream labels legible on every
+  bin ("METAL", "PLÁSTICO", "VIDRO", "PAPEL"). Same foreign-language-signage criterion that killed the German
+  battery-bin shots on 2026-08-01. Not croppable: the labels are the subject.
+- Pexels `27666126` (pile of flattened cartons and paper, the obvious ART-090 inline) — **rejected at full size**
+  for prominent Korean-language product packaging across the front boxes.
+- Pexels `36086364` (three kerbside wheelie bins) — **rejected** for a stencilled operator name and phone number on
+  the black bin, plus temperate green shrubland filling the background. Both standing rejection criteria at once.
+- Pexels `25049345` (overhead of a pile of books and bric-a-brac, the strongest ART-091 featured candidate on the
+  sheet) — **rejected at full size** for legible Turkish book titles across four covers.
+- Pexels `7930270` (a dim store room of stacked paper and boxes) — **rejected** for a "FORTUNE INTERNATIONAL ULTRA
+  FILTER KINGS" cigarette carton and a Disney-character bag in the foreground. Tobacco branding is a poor fit for a
+  UAE readership on the same reasoning §21 applies to alcohol, and the character bag is third-party IP.
+- Pexels `30444797` (garage stacked with storage boxes) — **rejected** for "SHURGARD SELF-STORAGE" branding
+  repeated across every box, a competitor-adjacent storage operator.
+- Pexels `36307669` (a man seated in a heavily cluttered study) — **rejected** for a clearly identifiable
+  individual as the subject.
+- **Crop note:** Pexels `4554249` was initially converted with `sharp.strategy.attention`, which selected the
+  kitchen counter and cut the labelled boxes out of frame entirely. Re-done with an explicit `extract` band from
+  the lower half of the portrait original and re-inspected. This is the second session running in which `attention`
+  has failed on a portrait source whose subject sits in the bottom third; **check every portrait conversion
+  visually before writing the registry record.**
+- **Dead / low-yield queries this session:** Pexels `abandoned furniture` returns almost exclusively derelict and
+  decaying interiors, which fail the standing "reads as abandonment or demolition rather than a service context"
+  rule; `empty apartment` was the productive substitute for vacated-unit photography. Pexels `old furniture`
+  returns antique-shop and period-interior stock, not discarded pieces.
+
+Final `md5sum public/blog/*.webp | sort | awk '{print $1}' | uniq -d` returned empty across all 305 blog images.
+
+---
+
+### ART-093 — move-out-furniture-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | move out furniture disposal dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #17, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/move-out-furniture-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-03 |
+| Last Updated Date | 2026-08-03 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 7 in-body links (`/blog/outdoor-furniture-removal-dubai`, `/areas/dubai-marina`, `/areas/arabian-ranches`, `/blog/relocation-clearance-dubai`, `/services/furniture-removal-dubai` ×2, `/services/house-clearance-dubai`) |
+| Related Service Pages | furniture-removal-dubai, house-clearance-dubai, junk-removal-dubai, sofa-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, dubai-hills-estate, arabian-ranches |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/move-out-furniture-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Move Out Furniture Disposal Dubai \| What Goes, What Stays (57 chars) |
+| Meta Description | Clearing furniture at the end of a Dubai tenancy: which pieces belong to the landlord, which you can sell or donate, and when to book the collection. (149 chars) |
+| Word Count | 1,355 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #17, the highest-value row left in the Transactional/Commercial Priority-2 tier and the first of the two the 2026-08-02 entry named as next. **Verified unclaimed:** "move out furniture" and "move-out furniture" returned zero hits across `blogContent.ts`, `serviceContent.ts` and `areaContent.ts`. **Differentiated by axis, not by topic:** the article is organised around *ownership* first, which is the one dimension none of the four nearest articles carries. ART-075 `relocation-clearance-dubai` splits a household by *destination* (ships with the movers versus cleared) during a planned move and never mentions the landlord's furniture or an inventory; ART-036 `end-of-tenancy-junk-removal-dubai` is a whole-move checklist across every category at ~925 words with no furniture-specific section; ART-006 `furniture-disposal-dubai` and ART-003 `how-to-dispose-of-old-furniture-in-dubai` are general disposal-route guides with no tenancy angle at all. The spine here is the inventory list deciding what is even yours to remove, then routing the remainder. Contributions: the four-way ownership split as a `groups` block, a five-step inventory-reading `ol`, a `table` pricing each route by lead time rather than by cost, and the tower-versus-villa lift-window contrast. **§21 discipline:** no fee, fine, authority or legal claim anywhere; the article points at the tenancy contract and the agent, and says to settle grey areas in writing. **Leaves open, must not be consumed:** C09 #19–#24 (the Informational P2 block) and C02 #15+ item-level furniture rows. |
+
+### ART-094 — move-out-appliance-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | move out appliance disposal dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #18, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/move-out-appliance-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-03 |
+| Last Updated Date | 2026-08-03 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 6 in-body links (`/blog/how-to-dispose-of-a-fridge-in-dubai`, `/areas/business-bay`, `/areas/mudon`, `/services/appliance-disposal-dubai` ×2, `/services/house-clearance-dubai`) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | business-bay, dubai-marina, jvc, mudon, the-greens |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/move-out-appliance-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Move Out Appliance Disposal Dubai \| Disconnect & Collect (56 chars) |
+| Meta Description | Removing appliances at the end of a Dubai tenancy: which white goods are yours, how to disconnect and drain them, and how long a fridge needs before collection. (160 chars) |
+| Word Count | 1,350 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #18. **Verified unclaimed:** "move out appliance" and "move-out appliance" returned zero hits across all three content files. **Deliberately paired with ART-093 and split by object**, the same umbrella-and-children shape already used for ART-087/ART-088 (paint and batteries) in one batch. ART-093 is furniture only and carries no appliance section; this article is appliances only and carries no furniture section. The two share only the ownership question, and even there the mechanics diverge completely: ART-093's second half is dismantling, lift heights and doorway widths, while this article's is disconnection, draining and defrost lead times, which appear nowhere in ART-093. Each links to the other. **Differentiated from the seven live item-level appliance articles** (ART-009, ART-023, ART-024, ART-029, ART-051, ART-053, ART-071, ART-072, ART-073, ART-074) by the tenancy frame: none of them asks who owns the appliance, and none sequences preparation against a handover date or a live utility account. Contributions: the four-way ownership `groups` block for appliances, a six-step disconnection `ol` including the qualified-technician rule for gas, and a `table` of preparation time per appliance type that makes the fridge's 12-to-24-hour lead the scheduling constraint. **§21 discipline:** the utility provider is never named and no account-closure process, fee or certificate is described; the article says only that the preparation needs power and water still connected. |
+
+### ART-095 — house-clearance-checklist-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | house clearance checklist dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #24, Priority 2) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/house-clearance-checklist-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-03 |
+| Last Updated Date | 2026-08-03 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 6 in-body links (`/blog/partial-house-clearance-dubai`, `/areas/al-furjan`, `/areas/jvc`, `/services/house-clearance-dubai` ×2, `/blog/house-clearance-cost-dubai`) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | arabian-ranches, dubai-marina, jvc, dubai-hills-estate, al-furjan |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/house-clearance-checklist-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | House Clearance Checklist Dubai \| Before the Crew Arrives (57 chars) |
+| Meta Description | A stage-by-stage house clearance checklist for Dubai: what to decide two weeks out, what to sort and label, and what access the crew needs on the day. (150 chars) |
+| Word Count | 1,234 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #24, the first Informational Priority-2 row taken after C02 #10–#14 and C03 #18/#19 were all checked and closed this session (see `KEYWORD_ROADMAP.md` sync log). **Verified unclaimed:** "house clearance checklist" and "clearance checklist" returned zero hits across all three content files; the only article owning "checklist" at title level is ART-036, whose `seoTitle` is "End of Tenancy Junk Removal Dubai \| Move-Out Checklist" and which is scoped to a *tenant's* move-out junk removal rather than to a clearance of any property. **Differentiated by time axis:** the article is organised as stages before the crew arrives (two weeks out, the week before, the day before, on the day), which is a structure none of the four live C04 articles uses. ART-054 `full-house-clearance-dubai` narrates how the day itself runs room by room and has a single preparation H2; ART-055 `house-clearance-cost-dubai` prices the job; ART-078 `partial-house-clearance-dubai` scopes a room-by-room job; ART-081 covers a pre-sale clearance. This article carries no pricing section and no account of the crew's own process beyond what the reader has to interact with. Contributions: the keep/donate/clear/hold-back `groups` block, a five-step two-weeks-out `ol`, an access `ul` split by tower versus gated community, and a four-stage `table` pairing what the reader does against what the crew does. Reader-facing but genuinely commercial in effect: the checklist's premise is that preparation is what buys a single-visit clearance. |
+
+**QA Gate Result (§42) — ART-093/094/095:** Full 18-point gate run via `.qagate.cjs` and passed after two fix passes.
+Build green with all three routes in the SSG output (**154 static pages, up from 151; 95 blog paths, up from 92**),
+and `BlogPosting` + `FAQPage` + `BreadcrumbList` + `SpeakableSpecification` schema confirmed inside each built HTML
+file with an `og:image` matching each article's own featured image. Structure for all three: 6 H2s, 8 FAQs, 5 key
+takeaways, 2 inline images, and 1 `ul` + 1 `ol` + 1 `table` + 1 `groups` block each. Word counts 1,355 / 1,350 /
+1,234. `quickAnswer` 49 / 49 / 51 words, all inside the 40–60 band. Meta title lengths 57 / 56 / 57 and meta
+description lengths 149 / 160 / 150, all inside the gate's 45–62 and 138–160 bands. Zero em dashes across all three,
+zero banned §17 words, zero banned CTA phrases, zero `municipal*` hits, zero `AED` figures. FAQ questions were
+cross-checked against every FAQ on all 92 previously published articles with no duplicates found.
+
+First pass found 1 real defect: the banned §17 filler word "actually" in two places, once inside an ART-095 **H2**
+("What the Checklist Is Actually For") and once in ART-094's `finalThoughts`. The whole gate was re-run rather than
+just the failing check, per §42.
+
+**The second fix pass is the finding worth carrying forward, because the gate as it stood could not have caught it.**
+Three of the nine images were caught during the registry write-up as reuse of stock photos already live on the site,
+none of which `md5sum` or the existing image-path check could see, since every file was a fresh crop under a new
+filename with different bytes:
+- Pexels `3829549`, chosen as ART-094's dishwasher inline, **is already ART-072's featured image**
+  (`dishwasher-removal-dubai-featured.webp`). The same photograph would have appeared on two articles.
+- Pexels `8581372`, chosen as ART-095's **featured** image, **is already ART-033's inline**
+  (`cheap-junk-removal-dubai-sorted-recycling.webp`), and another frame from the same shoot (`8581413`) is ART-060's
+  inline. This would have been a §40 requirement-10 failure on the most visible image on the page.
+- Pexels `4554242`, chosen as ART-095's labelled-boxes inline, is a different frame of **the same shoot** as ART-091's
+  `decluttering-cost-dubai-sorted-boxes.webp` (`4554249`) — same handwriting, same boxes, same floor. Caught by
+  opening both at full size side by side, not by any automated check.
+
+All three were replaced (`11018243`, `18984514`, `7031621`), the article bodies and alt text were rewritten to match
+the new images, and the whole gate plus a full rebuild were re-run clean.
+
+**`.qagate.cjs` was extended in the same session so this class cannot recur.** It now carries a `SOURCE_IDS` manifest
+mapping each new output filename to its source photo ID, parses every photo ID ever recorded in this registry, and
+hard-fails on an exact match. It also flags any ID within 200 of a recorded one as same-shoot risk. That proximity
+rule is a proxy rather than proof, so it is backed by a `SHOOT_EXCEPTIONS` map: a near-match must be opened at full
+size and compared against the live image before it is cleared, with the reason recorded in the script. One exception
+is recorded for this batch (Pexels `7534297` against ART-057's `7534169` — an office desk and chairs versus a kitchen
+hob and oven, different rooms and subjects, no visual overlap). Exact-ID matches are never allowed an exception.
+**Every future batch must update `SOURCE_IDS` before running the gate**, or the check silently passes on nothing.
+
+**Image Sourcing Report (§40, requirement 15) — ART-093/094/095:** all 9 images from **Pexels** (Pexels License: free
+for commercial use, no attribution required), scraped with the existing `.pxlsearch.sh` helper across 26 queries.
+Contact sheets were built per query with `.sheet2.cjs` and reviewed 16 thumbnails at a time; every finalist was
+re-opened at full resolution before use. All nine were converted to **1400×788 (16:9) explicitly** with an explicit
+`sharp.extract` band wherever `attention` would have chosen the crop, continuing the practice adopted on 2026-08-01,
+and the whole set was re-inspected as a labelled contact sheet after conversion. Final
+`md5sum public/blog/*.webp | sort | awk '{print $1}' | uniq -d` returned empty across all 314 blog images.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-093 Featured | Furnished bedroom with a made double bed, folded towels and a tall free-standing wooden wardrobe with a mirrored door | Pexels photo `37460692` — Pexels License | `public/blog/move-out-furniture-disposal-dubai-featured.webp` (96KB, 1400×788) | "Furnished bedroom with a made double bed, folded towels and a tall free-standing wooden wardrobe with a mirrored door" | `move-out-furniture-disposal-dubai-featured.webp` |
+| ART-093 Inline 1 | Empty built-in oak wardrobe with bare rails, glass-fronted drawers and open shelves | Pexels photo `7061419` — Pexels License | `public/blog/move-out-furniture-disposal-dubai-fitted-wardrobe.webp` (41KB, 1400×788) | "Open built-in oak wardrobe with empty hanging rails, glass-fronted drawers and bare shelves against a wood-panelled wall" | `move-out-furniture-disposal-dubai-fitted-wardrobe.webp` |
+| ART-093 Inline 2 | Stripped bare mattress on a blue upholstered bed base in a cleared bedroom | Pexels photo `7546279` — Pexels License | `public/blog/move-out-furniture-disposal-dubai-stripped-bed.webp` (54KB, 1400×788) | "Stripped bare mattress on a blue upholstered bed base beside two white bedside cabinets in a cleared bedroom" | `move-out-furniture-disposal-dubai-stripped-bed.webp` |
+| ART-094 Featured | Narrow white gloss galley kitchen with a wall-mounted split AC, freestanding cooker and tall unbranded fridge | Pexels photo `7195874` — Pexels License | `public/blog/move-out-appliance-disposal-dubai-featured.webp` (37KB, 1400×788) | "Narrow white gloss galley kitchen with a wall-mounted split air conditioning unit, freestanding gas cooker and tall stainless fridge" | `move-out-appliance-disposal-dubai-featured.webp` |
+| ART-094 Inline 1 | Built-in ceramic hob in a grey worktop with an integrated oven below and an extractor hood above | Pexels photo `7534297` — Pexels License | `public/blog/move-out-appliance-disposal-dubai-built-in-hob.webp` (36KB, 1400×788) | "Built-in ceramic hob set into a grey worktop with a stainless integrated oven below and an extractor hood above" | `move-out-appliance-disposal-dubai-built-in-hob.webp` |
+| ART-094 Inline 2 | Empty laundry alcove showing a recessed water valve box, a socket and a vent duct where a washer stood | Pexels photo `11018243` — Pexels License | `public/blog/move-out-appliance-disposal-dubai-connection-points.webp` (29KB, 1400×788) | "Empty laundry alcove with a recessed water valve box, a power socket, a vent duct opening and a white wire shelf above" | `move-out-appliance-disposal-dubai-connection-points.webp` |
+| ART-095 Featured | Wardrobe rail of black wire hangers with a single patterned dress left hanging | Pexels photo `18984514` — Pexels License | `public/blog/house-clearance-checklist-dubai-featured.webp` (62KB, 1400×788) | "Row of black wire coat hangers on a wardrobe rail with a single patterned dress left hanging in an otherwise emptied wardrobe" | `house-clearance-checklist-dubai-featured.webp` |
+| ART-095 Inline 1 | Empty room with dark wood flooring, a wall-mounted split AC and a glazed balcony door | Pexels photo `7031621` — Pexels License | `public/blog/house-clearance-checklist-dubai-empty-room.webp` (42KB, 1400×788) | "Empty room with white walls, dark wood flooring, a wall-mounted split air conditioning unit and a glazed balcony door" | `house-clearance-checklist-dubai-empty-room.webp` |
+| ART-095 Inline 2 | Emptied apartment living room with a central pillar and two windows over nearby apartment blocks | Pexels photo `9826456` — Pexels License | `public/blog/house-clearance-checklist-dubai-cleared-room.webp` (63KB, 1400×788) | "Emptied apartment living room with polished wooden flooring, a central pillar and two large windows looking out over nearby apartment blocks" | `house-clearance-checklist-dubai-cleared-room.webp` |
+
+**Rejected image candidates this session (recorded so the next session does not re-try them):**
+- Pexels `17181948` (white washer and dryer standing in an emptied utility room, the strongest ART-094 featured
+  candidate on the contact sheet) — **rejected at full size** for a legible "Whirlpool" wordmark on the washer, plus
+  a heavily patterned Americana wallpaper that fails the "unmistakably non-UAE interior" rule.
+- Pexels `32792514` (white washing machine with its door open, stacked outdoors against a pink wall — a near-ideal
+  "discarded appliance awaiting collection" composition) — **rejected** for "BEKO" and "Aygaz" brand names on both
+  machines and Turkish-language control-panel text.
+- Pexels `19846397` (stacked washer and dryer column in a white marble-tiled alcove) — **rejected** for "SAMSUNG" and
+  "Electrolux" legible on the two machines plus an EU energy label.
+- Pexels `18651508` (fitted kitchen with fridge, hob and microwave) — **rejected** for "AEG" legible twice.
+- Pexels `8146159` (bright galley kitchen with split AC and a tall fridge) — **rejected** for "SAMSUNG" across the
+  fridge door; the branding sits centrally and could not be cropped without losing the subject.
+- Pexels `3958956` (empty bedroom with an open built-in closet) — **rejected** for an unmistakably North American
+  exterior: bare deciduous trees, clapboard houses with wooden decks through both windows, US switch and outlet plates.
+- Pexels `8293635` (hands holding a printed "HOME INSPECTION Checklist For Buyers" clipboard, the obvious ART-095
+  featured candidate) — **rejected at full size** because the legible form is a US home-*buying* inspection covering
+  foundation, roof, attic and chimney. It depicts the wrong subject and the visible text would mislead a reader.
+- Pexels `4440869` (open empty fridge with a paper bag inside) — **rejected**: the subject is food delivery, not
+  appliance disposal, and a "Hansa" label sits on the drawer.
+- Pexels `12689256` (white kitchen with bare counters and countertop appliances) — **rejected** for a legible "DMAX"
+  wordmark on the blender that could not be cropped without losing the point of the shot.
+- Pexels `8146322` (fitted kitchen with hob and extractor) — **rejected after conversion**: the only crop that
+  excluded the wall-mounted gas boiler and the radiator left a mostly-blank wall, and boiler-plus-radiator is a
+  wrong-region signal for a Dubai kitchen. Removed from `public/blog/` rather than shipped.
+- The whole Pexels **`cluttered room`** query (`11952176`, `12786908`, `13600865`, `13909697`, `27348308`, `30630960`,
+  `32116008`, `4888924`, `5317154`, `8782144`, `938045`) — **all rejected** under the standing "reads as abandonment
+  or dereliction rather than a service context" rule. This query is not usable for this site.
+- **Dead Pexels queries this session** (zero results, consistent with the standing note that literal two-word queries
+  outperform descriptive ones): `empty apartment furniture`, `moving out apartment`, `packing boxes room`,
+  `dismantled furniture`, `empty fridge`, `sorting boxes`, `clothes rail`, `hallway apartment`, `storage room`,
+  `boxes floor`, `living room boxes`, `washing machine bathroom`. The productive substitutes were `wardrobe`,
+  `empty room`, `empty apartment`, `utility room`, `old appliance`, `bedroom furniture` and `kitchen appliances`.
+- **Standing note reconfirmed:** appliance photography is a brand-signage minefield in the same way waste containers
+  are. Five of the seven serious white-goods candidates this session were rejected for a legible manufacturer name on
+  the product itself. Budget a 3:1 candidate-to-keeper ratio on any white-goods topic, and prefer frames where the
+  appliance is *absent* (connection points, an empty alcove) or *built in* (hobs, ovens), which carry no wordmark.
+
+### ART-096 — how-to-plan-an-office-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how to plan an office clearance |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #19, Priority 2) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/how-to-plan-an-office-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-04 |
+| Last Updated Date | 2026-08-04 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 8 in-body links (`/blog/office-clearance-dubai`, `/blog/office-clearance-cost-dubai`, `/areas/business-bay`, `/areas/difc`, `/blog/office-relocation-junk-removal-dubai`, `/blog/computer-disposal-dubai`, `/services/junk-removal-dubai` ×2) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, dubai-internet-city, downtown-dubai, dubai-design-district |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-to-plan-an-office-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How to Plan an Office Clearance \| Dubai Timeline (48 chars) |
+| Meta Description | How to plan an office clearance in Dubai: the timeline counted back from your handback date, who inside the business owns each part, and where plans slip. (154 chars) |
+| Word Count | 1,410 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #19, the first genuinely open row in the Informational Priority-2 block after C05 #18 and #20 were both checked and found blocked this session. **Left open deliberately by ART-057's own registry note** ("Leaves open: C05 #19"), and re-verified before drafting: "plan an office clearance" and "office clearance plan" both returned **zero hits** across `blogContent.ts`, `serviceContent.ts` and `areaContent.ts`, and no live article carries "plan"/"planning" in a title, `seoTitle`, slug or tag. **Differentiated by axis, on the ART-095 precedent:** the article is organised as a *timeline counted backwards from the handback date* plus an *internal ownership matrix*, neither of which exists anywhere on the site. ART-057 `office-clearance-dubai` narrates what leaves, what stays and the physical order of the handback day; ART-059 prices the job; ART-058 sequences a relocation. This article carries no pricing section, no what-stays/what-goes table and no account of the crew's own process. Contributions: the four-role `groups` block (facilities, IT, HR, finance) with leased assets named as the most-missed piece, a six-step eight-weeks-out `ol` built entirely from third-party lead times, a `ul` of what to count four weeks out, and a `table` pairing each of the final fortnight's weeks against what stalls downstream if it slips. **§21 discipline:** no fee, fine, permit, authority or legal claim; the article points at the lease and at building management and names neither a statute nor a free-zone body. **Makes a suppression candidate of** C05 #34 "office clearance checklist dubai" and #35 "office move out clearance requirements dubai", both of which now resolve here. **Leaves open, must not be consumed:** C05 #40 "data destruction for office electronics" and #47 "office clearance waste transfer documentation". |
+
+### ART-097 — waste-segregation-at-home-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | waste segregation at home guide |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #14, Priority 2) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/waste-segregation-at-home-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-04 |
+| Last Updated Date | 2026-08-04 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 4 in-body links (`/blog/dubai-waste-disposal-rules`, `/blog/recycling-services-dubai`, `/blog/junk-recycling-donation-dubai`, `/services/waste-removal-dubai`) |
+| Related Service Pages | waste-removal-dubai, garbage-removal-dubai, junk-removal-dubai, appliance-disposal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, the-greens, mudon |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/waste-segregation-at-home-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Waste Segregation at Home \| A Dubai Household Guide (51 chars) |
+| Meta Description | How to segregate waste at home in Dubai: the four streams a household produces, where the containers go in an apartment or a villa, and the routine that holds. (159 chars) |
+| Word Count | 1,401 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C06 #14, taken after C06 #12 was checked and found blocked. **Taken despite two adjacent parents, on the ART-057 precedent** rather than blocked on the ART-008 one, and the distinction is worth recording: ART-064 `dubai-waste-disposal-rules` carries "waste separation Dubai" as a tag and an H2 "Recycling and Separated Streams", but that section is ~130 words of prose telling the reader to ask building management, and the article's whole frame is the three regulatory *layers*, not a household practice; ART-011 `waste-collection-dubai` has an H2 "Waste Segregation and Recycling" but it describes what the *crew* does with a mixed load and carries no segregation tag. Neither carries the phrase at title, `seoTitle` or slug level, which is the criterion that produced a hard block for C02 #10/#11 and C03 #18/#19. **Differentiated by axis:** this is the *household system* — where the containers physically stand in an apartment kitchen versus a villa utility room, the rinse-as-you-go habit, and getting a family or a helper sorting the same way. Deliberately carries **no bin-rules list** (that is ART-064's job) and **no collection-preparation `ol`** (that is ART-090's). Contributions: the four-stream `groups` block written as household objects rather than material categories, a `ul` of where each container goes by property type, a five-step weekly-routine `ol`, a second `ul` on briefing everyone else in the home, and a `table` mapping each stream to where it waits and how it leaves. **The genuinely local claim is the heat rule**: residue turning within a day or two, the general bag going out daily through summer regardless of how full, and the balcony being the hottest storage in the home between May and September. **§21 discipline:** no fine, fee or authority anywhere; building management and the community office are named as the source of truth for what a given address accepts. **Makes a suppression candidate of** C07 #7 "how to recycle in dubai" and C07 #41 "how to set up a home recycling station". |
+
+### ART-098 — selling-everything-before-leaving-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | selling everything before leaving dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #23, Priority 2) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/selling-everything-before-leaving-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-04 |
+| Last Updated Date | 2026-08-04 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 6 in-body links (`/areas/mudon`, `/areas/dubai-marina`, `/blog/how-to-get-your-security-deposit-back-dubai`, `/services/house-clearance-dubai` ×2, `/blog/house-clearance-expats-leaving-uae`) |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai, appliance-disposal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, arabian-ranches, mudon |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/selling-everything-before-leaving-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Selling Everything Before Leaving Dubai \| A Timeline (52 chars) |
+| Meta Description | Selling up before leaving Dubai: what sells and what sits, how to price when your flight sets the deadline, and when to book a clearance for everything else. (157 chars) |
+| Word Count | 1,361 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #23, reached in cluster order after C08 #5 and C09 #19/#20/#21/#22 were each checked and found blocked. **Verified unclaimed:** "selling everything", "sell before leaving" and "resale market" returned **zero hits** across all three content files, and **no live article owns the selling intent at any level** — C02 #35, C05 #38 and C08 #17 are all still-unpublished P3 rows. ART-052 `house-clearance-expats-leaving-uae` is the only parent, and it fails the tag-plus-dedicated-H2 test: "sell" appears in its excerpt as one of four piles, in no tag, and in no H2. **Differentiated by axis:** ART-052 owns the *departure sequence* (four piles, when each stage happens, handover); this article owns the *sale itself* as a timed commercial process, which no page on the site covers. Contributions: a four-way `groups` block sorted by **collection difficulty rather than value** (moves quickly / slowly / only as a bundle / rarely at all), a `ul` on pricing to clear rather than to recover, a five-row `table` counting back from the flight, and a six-step listing-and-handover `ol` whose last step (booking the service lift yourself, because a visiting buyer cannot) is the genuinely local mechanic. The commercial hinge is honest rather than bolted on: the article's premise is that a sale always leaves a residue, and the clearance is the planned final step rather than a failure. **§21 discipline:** no fee, fine or authority; no marketplace, app or platform is named anywhere, and the deposit question is handed to ART-062 by link rather than answered. **Leaves open, must not be consumed:** C09 #30 "shipping vs selling vs disposing when relocating", #37 "disposing of items you cannot ship" and #38 "storage options when leaving dubai". |
+
+**QA Gate Result (§42) — ART-096/097/098:** Full 18-point gate run via `.qagate.cjs` and passed after one fix pass.
+Build green with all three routes in the SSG output (**157 static pages, up from 154; 98 blog paths, up from 95**),
+and `BlogPosting` + `FAQPage` + `BreadcrumbList` + `SpeakableSpecification` schema confirmed inside each built HTML
+file with an `og:image` matching each article's own featured image. Structure for all three: 7 H2s, 8 FAQs, 5 key
+takeaways, 2 inline images, and 1 `ul` + 1 `ol` + 1 `table` + 1 `groups` block each (ART-097 carries a second `ul`).
+Word counts 1,410 / 1,401 / 1,361. `quickAnswer` 49 / 50 / 48 words, all inside the 40–60 band. Meta title lengths
+48 / 51 / 52 and meta description lengths 154 / 159 / 157, all inside the gate's 45–62 and 138–160 bands. Zero em
+dashes across all three, zero banned §17 words, zero banned CTA phrases, zero `municipal*` hits, zero `AED` figures.
+FAQ questions were cross-checked against every FAQ on all 95 previously published articles with no duplicates found.
+
+The single first-pass failure was ART-097's `seoDescription` at 164 characters against the 160 ceiling — the same
+defect class as ART-092's on 2026-08-03, which suggests the description is worth counting before it is written
+rather than after. The whole gate was re-run rather than just the failing check, per §42.
+
+**The `SOURCE_IDS` manifest added on 2026-08-03 did its job and cost nothing this time**, because the collision was
+caught earlier: every downloaded candidate was filtered against the registry's recorded photo IDs (exact match, plus
+the ±200 same-shoot proximity rule) **before any contact sheet was built**, which removed 60 candidates across 20
+queries up front rather than after conversion. That pre-filter is worth keeping as standing practice — it is the
+same check the gate runs, moved to the cheapest possible point in the pipeline. No `SHOOT_EXCEPTIONS` entry was
+needed for this batch.
+
+**Image Sourcing Report (§40, requirement 15) — ART-096/097/098:** all 9 images from **Pexels** (Pexels License: free
+for commercial use, no attribution required), scraped with the existing `.pxlsearch.sh` helper across 26 queries.
+Contact sheets were built per query with `.sheet2.cjs`; every finalist was re-opened at full resolution before use.
+All nine were converted to **1400×788 (16:9) with an explicit `sharp.extract` band** and no use of
+`sharp.strategy.attention` anywhere, continuing the practice adopted on 2026-08-01, and the whole set was
+re-inspected as a labelled contact sheet after conversion. Final
+`md5sum public/blog/*.webp | sort | awk '{print $1}' | uniq -d` returned empty across all 323 blog images.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-096 Featured | Working open-plan office with white desks, monitors, task chairs and pedestal units behind partition screens | Pexels photo `8453801` — Pexels License | `public/blog/how-to-plan-an-office-clearance-dubai-featured.webp` (50KB, 1400×788) | "Open-plan office with white desks, dual monitors, grey and green task chairs and mobile pedestal units behind partition screens" | `how-to-plan-an-office-clearance-dubai-featured.webp` |
+| ART-096 Inline 1 | Rows of white bench desks with mesh task chairs, stacking chairs and mobile pedestals | Pexels photo `7071` — Pexels License | `public/blog/how-to-plan-an-office-clearance-dubai-workstations.webp` (47KB, 1400×788) | "Rows of white bench desks with grey mesh task chairs, stacking chairs and mobile pedestal units in an open-plan office" | `how-to-plan-an-office-clearance-dubai-workstations.webp` |
+| ART-096 Inline 2 | Emptied office floor with grey carpet, suspended ceiling and glass partition doors | Pexels photo `2505120` — Pexels License | `public/blog/how-to-plan-an-office-clearance-dubai-emptied-floor.webp` (52KB, 1400×788) | "Emptied office floor with grey carpet, suspended ceiling tiles, strip lighting and glass partition doors along both sides" | `how-to-plan-an-office-clearance-dubai-emptied-floor.webp` |
+| ART-097 Featured | Person at home dropping an empty plastic bottle into a blue bag beside a basket of clear bottles | Pexels photo `9475354` — Pexels License | `public/blog/waste-segregation-at-home-dubai-featured.webp` (73KB, 1400×788) | "Person sitting at home holding an empty crushed plastic bottle over an open blue bag, beside a woven basket already filled with clear bottles" | `waste-segregation-at-home-dubai-featured.webp` |
+| ART-097 Inline 1 | Two clear storage boxes on a kitchen floor, one holding empty drinks bottles | Pexels photo `4868573` — Pexels License | `public/blog/waste-segregation-at-home-dubai-sorted-streams.webp` (74KB, 1400×788) | "Two clear plastic storage boxes side by side on a wooden kitchen floor, one holding empty drinks bottles and the other left empty" | `waste-segregation-at-home-dubai-sorted-streams.webp` |
+| ART-097 Inline 2 | Rinsed metal tins, drink cans and a foil tray with labels removed, in a white container | Pexels photo `8286623` — Pexels License | `public/blog/waste-segregation-at-home-dubai-rinsed-containers.webp` (55KB, 1400×788) | "Rinsed metal food tins, aluminium drink cans and a foil tray with their labels removed, sitting in a white container" | `waste-segregation-at-home-dubai-rinsed-containers.webp` |
+| ART-098 Featured | Furnished apartment living room with a wall-mounted split AC, a large television and a cream corner sofa | Pexels photo `19239905` — Pexels License | `public/blog/selling-everything-before-leaving-dubai-featured.webp` (66KB, 1400×788) | "Furnished apartment living room with a wall-mounted split air conditioning unit, a large television on a low media unit and a cream corner sofa" | `selling-everything-before-leaving-dubai-featured.webp` |
+| ART-098 Inline 1 | Mixed household crockery grouped as one lot: stacked plates, bowls and mugs in several colours | Pexels photo `8903655` — Pexels License | `public/blog/selling-everything-before-leaving-dubai-items-for-sale.webp` (33KB, 1400×788) | "Mixed set of household crockery grouped together: stacked plates, bowls and mugs in blue, pink, cream and grey against a plain background" | `selling-everything-before-leaving-dubai-items-for-sale.webp` |
+| ART-098 Inline 2 | Empty apartment room with polished tile, ceiling AC vents, a small chandelier and a wooden door | Pexels photo `4716782` — Pexels License | `public/blog/selling-everything-before-leaving-dubai-cleared-apartment.webp` (25KB, 1400×788) | "Empty apartment room with polished cream tiled flooring, white walls, ceiling air conditioning vents, a small chandelier and a wooden door" | `selling-everything-before-leaving-dubai-cleared-apartment.webp` |
+
+**Rejected image candidates this session (recorded so the next session does not re-try them):**
+- Pexels `36631700` (open-plan office of glass-partitioned cubicles with pedestals, monitors and task chairs — the
+  strongest ART-096 featured candidate on the contact sheet, and a better literal match for "count the floor" than
+  the image actually shipped) — **rejected at full size** for two illuminated green exit signs carrying Chinese
+  characters. The image is 1200×782, so a 16:9 crop can only lose 107px of height and cannot exclude the ceiling;
+  there was no crop that kept the subject and dropped the signage.
+- Pexels `30386991` (sparse apartment living room with a navy sofa, ceiling fan and open shelving, the intended
+  ART-098 "what is left" inline) — **rejected at full size** for a framed Vietnamese-language certificate
+  ("GIẤY CHỨNG NHẬN") legible on the shelf.
+- Pexels `9098766` (studio-styled white kitchenware set: bowls, jug and utensils in a wooden crate) — **rejected on
+  relevance**, not on licensing: it reads as a product catalogue shot rather than a household lot being sold.
+  Replaced with `8903655`, whose mixed, mismatched colours read as a real kitchen's contents.
+- Pexels `14840813` (stripped office floor with bare concrete ceiling and exposed services) — **rejected** because it
+  reads as a fit-out strip-out, which is the exact vertical `CLAUDE.md` puts out of scope.
+- Pexels `34406294` and `34406298` (colour-coded recycling bins in a row, the obvious ART-097 candidates) —
+  **rejected** for Portuguese labels ("PAPEL", "PLÁSTICO", "METAL") on the bin fronts.
+- Pexels `3125905`, `35419410`, `35419421`, `35896215`, `7027997` (empty rooms) — **rejected** as unmistakably North
+  American or European interiors: wall radiators under the windows, stained-wood trim and clapboard exteriors.
+- The whole Pexels **`garage sale`** and **`yard sale`** query sets (`12377802`, `16210086`, `17322232`, `17351233`,
+  `17351234`, `17351238`, `19226414`, `31939581`, `34623841`, `34623843`, `37860883`, `4923440`, `7578847`,
+  `7578855`, `9133036` and the rest) — **all rejected**. A Dubai departure sale is an online listing plus a
+  collection from the apartment, not a suburban driveway sale; every frame in both queries depicts the wrong thing.
+  These two queries are not usable for this site.
+- The Pexels **`second hand furniture`**, **`selling furniture`** and **`used furniture`** query sets — **rejected
+  wholesale** for the same reason: they return antique dealers, junk shops and furniture showrooms, none of which
+  is what a resident selling up actually does.
+- **Dead Pexels queries this session** (zero results, reconfirming that literal one- and two-word queries outperform
+  descriptive ones): `office boxes`, `recycling bins`, `sorting recycling`, `glass jars`, `flattened cardboard`. The
+  productive substitutes were `office desks`, `vacant office`, `recycling at home`, `kitchen bin`, `crockery`,
+  `unfurnished apartment` and `apartment living room`.
+- **New standing note:** the pre-filter described in the gate result above removed **60 of 320 downloaded
+  candidates** before a single contact sheet was reviewed, including whole queries that were nearly all collisions
+  (`waste sorting` lost 12 of 16 to ART-090's `7512846` shoot, `moving boxes office` lost 12 of 16 to ART-058's
+  `7203699` and `7218595` shoots). Run it first on every future batch; reviewing a contact sheet full of images
+  already live on the site is pure waste.
+
+---
+
+### ART-099 — how-to-dispose-of-electronics-legally-in-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how to dispose of electronics legally in dubai |
+| Topic Cluster | Cluster 10 — Dubai Disposal Guides & Regulations (roadmap #9, Priority 2) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/how-to-dispose-of-electronics-legally-in-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-05 |
+| Last Updated Date | 2026-08-05 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 5 in-body links (`/blog/computer-disposal-dubai`, `/blog/air-conditioner-removal-dubai`, `/services/appliance-disposal-dubai`, `/blog/junk-recycling-donation-dubai`, `/blog/electronics-disposal-dubai`) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, difc, jvc, dubai-internet-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-to-dispose-of-electronics-legally-in-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How to Dispose of Electronics Legally in Dubai (46 chars) |
+| Meta Description | Legal electronics disposal in Dubai explained: why e-waste cannot go in a general bin, which routes are compliant, and how to verify the operator collecting it. (160 chars) |
+| Word Count | 1,420 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C10 #9, and the row the [cannibalization guardrails](KEYWORD_ROADMAP.md#cannibalization-guardrails) table has **deliberately held open** since the roadmap was written: it pairs this against the blocked C03 #3 `e waste pickup dubai` as "A = service intent. B = regulation intent (Cluster 10)." This article is B. **Differentiated by axis:** ART-027 `electronics-disposal-dubai` owns the *service* (what a crew collects, how it is booked, what it costs) and mentions compliance only in passing; this article owns the *obligation* and answers a question ART-027 never asks — who is actually required to hold a licence. Its organising claim is that legal disposal has two conditions (material stays out of general waste **and** the carrier is permitted), that meeting one without the other still fails, and that the resident holds neither obligation directly. Contributions no live page carries: a five-row `table` of routes scored by *why* each is compliant rather than by what it suits, a household-versus-business split on paperwork, and a five-step `ol` of verification questions to ask an operator before booking. **§21 discipline:** zero fines, zero fee figures, zero authority names, zero law references, and no `municipal*` hits anywhere — the compliance claims are limited to material facts (lithium cells ignite when crushed, older screen glass contains lead) and to the structural point about where the licence sits, both of which are stable general knowledge. **Consistency guard:** states explicitly that documenting a collection is *not* certified data destruction, which keeps it aligned with ART-057's standing statement that certified destruction sits outside what this business provides. **Leaves open, must not be consumed:** C03 #36 "data wiping before disposing electronics", C03 #31 "refrigerant removal rules before fridge disposal" (deliberately handed to ART-044 by link) and C10 #22 "how to dispose of batteries legally in dubai". |
+
+### ART-100 — do-you-need-a-permit-to-remove-junk-in-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | do you need a permit to remove junk in dubai |
+| Topic Cluster | Cluster 10 — Dubai Disposal Guides & Regulations (roadmap #7, Priority 2) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/do-you-need-a-permit-to-remove-junk-in-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-05 |
+| Last Updated Date | 2026-08-05 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 4 in-body links (`/blog/end-of-tenancy-junk-removal-dubai`, `/blog/bulky-waste-collection-dubai`, `/blog/abandoned-tenant-belongings-dubai`, `/blog/can-i-leave-furniture-by-the-bin-dubai`) |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, waste-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, arabian-ranches, mudon, jvc |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/do-you-need-a-permit-to-remove-junk-in-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Do You Need a Permit to Remove Junk in Dubai? (45 chars) |
+| Meta Description | No personal permit is needed to remove junk in Dubai. Here is the approval your building does require, who must be licensed, and what to arrange first. (151 chars) |
+| Word Count | 1,417 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C10 #7. **Verified unclaimed:** every "permit" hit across all three content files refers to a *building* move-out permit or NOC, never to a government junk-removal permit, so no live page answers the question this row asks. **The article's whole value is a disambiguation** no other page performs: it separates three things residents conflate under one word — the government licence (the operator's, never yours), the building's own move-out permit and lift booking (yours, and the only one that actually stops jobs), and routine kerbside bin collection (a different service entirely). Contributions: a four-way `groups` block splitting the approval burden by property type (tower / gated community / independent villa / commercial), and a five-row **"who arranges what"** `table` whose payoff is that the occupier books the service lift because building management deals with residents rather than with visiting contractors. That single mechanic is the most common real-world cause of a failed collection and appears nowhere else on the site. **§21 discipline:** this row sits one step from the standing no-fines/no-authority rule that blocked C06 #13, C09 #24 and C10 #6, so it was written to assert **no** legal position at all: no fine, no fee, no authority name, no law, and zero `municipal*` hits. The compliance claim is purely structural (the licence sits with the operator) and the actionable content is all building-level, which is verifiable by the reader with one phone call to their own management office. **Deliberately does not consume:** C10 #17 "waste hauling permit dubai" (the operator's side, a different article), C10 #18 "building management rules for junk removal" and C10 #19 "how to book a service lift for removals" — all three stay open, though #18 and #19 are now partially covered and should be checked against this article before being written. |
+
+### ART-101 — bookshelf-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | bookshelf removal dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #16, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/bookshelf-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-05 |
+| Last Updated Date | 2026-08-05 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 5 in-body links (`/blog/wardrobe-removal-dubai`, `/blog/junk-recycling-donation-dubai`, `/blog/junk-removal-cost-dubai`, `/blog/move-out-furniture-disposal-dubai`, `/services/furniture-removal-dubai`) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, business-bay, mudon |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/bookshelf-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Bookshelf Removal Dubai \| Shelving & Book Clearance (51 chars) |
+| Meta Description | Bookshelf removal in Dubai: why books are boxed not carried, which units survive dismantling, where readable books go, and what moves the price of a collection. (160 chars) |
+| Word Count | 1,429 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C02 #16, and the **highest-priority open Transactional row left anywhere in the roadmap** after every P1/P2 row in C01–C05 and C09 was checked and found blocked. **Verified unclaimed:** "bookshelf", "bookcase" and "shelving unit" returned only incidental non-tag mentions across all three content files; no article, service page or tag owns the item. **Differentiated by axis:** the organising claim is that a bookshelf is the one piece of furniture whose *contents outweigh the frame*, making it two loads rather than one, and that the books drive crew size more than the unit does. That two-halves framing is what separates it from ART-026 `wardrobe-removal-dubai`, which owns flat-pack and cabinet dismantling generally: this article's flat-pack discussion is scoped to bookcase-specific failure modes (shelf pins, backing board, particleboard holding a screw thread once) and hands the general case to ART-026 by link rather than restating it. Contributions: a five-row `table` of unit types scored by whether they survive dismantling, a three-way `groups` block routing books to donation / paper recycling / disposal, and the genuinely local mechanic that a tall bookcase is more often defeated by **service lift car height** than by a doorway, which cannot be solved by tilting once the unit is inside. **Leaves open, must not be consumed:** C02 #25 "coffee table removal dubai", #23 "baby furniture disposal dubai", #17 "dresser removal dubai" and C07 #27 "book recycling and donation dubai" — the last is adjacent and was deliberately kept to a single `groups` block here rather than expanded. |
+
+**QA Gate Result (§42) — ART-099/100/101:** Full 18-point gate run via `.qagate.cjs` and passed after one fix pass.
+Build green with all three routes in the SSG output (**160 static pages, up from 157; 101 blog paths, up from 98**).
+Structure for all three is identical and deliberate: 7 H2s, 7 FAQs, 5 key takeaways, 2 inline images, and 1 `ul` +
+1 `ol` + 1 `table` + 1 `groups` block each. Word counts 1,420 / 1,417 / 1,429. `quickAnswer` 52 / 53 / 51 words, all
+inside the 40–60 band. Meta title lengths 46 / 45 / 51 and meta description lengths 160 / 151 / 160, all inside the
+gate's 45–62 and 138–160 bands. Zero em dashes across all three, zero banned CTA phrases, zero `AED` figures, and
+zero `municipal*` hits — the last mattering more than usual, since two of the three articles are Cluster 10
+regulation-angle pieces written against the standing §21 no-authority rule.
+
+First-pass failures were all §17 filler words rather than structural: `actually` ×11 across the batch, `clearly` ×1,
+plus `municipal` ×2 in ART-100 and one `seoDescription` at 167 characters. **The `actually` count is the finding
+worth carrying forward.** Both Cluster 10 articles are built on an expectation-versus-reality contrast ("what the
+rule *actually* is"), which makes the banned word the most natural one to reach for and pulls it into headings,
+anchors and FAQ questions rather than just prose. It was removable everywhere without weakening the contrast
+(`What Legal Electronics Disposal Actually Means` became `What Counts as Legal Electronics Disposal`). Future
+Cluster 10 work should expect the same pull and write around it from the start. The whole gate was re-run rather
+than just the failing checks, per §42.
+
+**Image Sourcing Report (§40, requirement 15) — ART-099/100/101:** all 9 images from **Openverse**, filtered to
+`license=cc0,pdm` (CC0 / Public Domain Mark — both permit commercial use with no attribution requirement), sourced
+via the public Openverse API rather than Pexels. **This is a departure from the established pipeline and the reason
+is worth recording:** `pexels.com` and `images.rawpixel.com` both returned HTTP 403 to `curl` throughout this
+session, and `commons.wikimedia.org` failed DNS resolution intermittently, so the Pexels helper scripts
+(`.pxlsearch.sh`, `.sheet2.cjs`) could not be used at all. Openverse's API answered reliably and exposes an explicit
+license filter, which makes it a sound fallback worth keeping. Every finalist was opened and visually inspected at
+full size before use; conversion was done locally with `sharp` at quality 78, longest edge capped at 1500px,
+preserving each source's native aspect ratio rather than forcing a 16:9 crop.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-099 Featured | Pile of discarded electronics outdoors: two monitors, an inkjet printer, a laptop, a keyboard and a CFL bulb | Openverse / Flickr photo `52324701051` — CC0 | `public/blog/how-to-dispose-of-electronics-legally-in-dubai-featured.webp` (106KB, 1024×751) | "Pile of discarded electronics on a wooden deck including two flat computer monitors, an inkjet printer, a laptop, an ergonomic keyboard and a compact fluorescent bulb" | `how-to-dispose-of-electronics-legally-in-dubai-featured.webp` |
+| ART-099 Inline 1 | Rear of a desktop computer tower showing printed barcode and serial-number labels | Openverse / Flickr photo `3421799514` — Public Domain Mark | `public/blog/how-to-dispose-of-electronics-legally-in-dubai-device-labels.webp` (32KB, 1024×683) | "Rear panel of a white desktop computer tower showing a ventilation grille, a power cable socket and printed barcode and serial number labels" | `how-to-dispose-of-electronics-legally-in-dubai-device-labels.webp` |
+| ART-099 Inline 2 | Dense stack of green printed circuit boards stripped from dismantled electronics | Openverse / Flickr photo `51751250176` — CC0 | `public/blog/how-to-dispose-of-electronics-legally-in-dubai-circuit-boards.webp` (196KB, 819×1024) | "Dense stack of green printed circuit boards from dismantled electronics, showing capacitors, chips, connectors and barcode labels" | `how-to-dispose-of-electronics-legally-in-dubai-circuit-boards.webp` |
+| ART-100 Featured | Gloved worker lifting a full black waste sack onto the bed of a flatbed truck | Openverse / Flickr photo `52472442476` — Public Domain Mark | `public/blog/do-you-need-a-permit-to-remove-junk-in-dubai-featured.webp` (100KB, 1023×683) | "Worker in a long-sleeved top and gloves lifting a full black waste sack onto the bed of a black flatbed truck in a car park" | `do-you-need-a-permit-to-remove-junk-in-dubai-featured.webp` |
+| ART-100 Inline 1 | Waste collection truck with a mechanical side arm lifting a green wheeled bin at the kerb | Openverse / Flickr photo `53734554635` — Public Domain Mark | `public/blog/do-you-need-a-permit-to-remove-junk-in-dubai-kerbside-collection.webp` (120KB, 1024×683) | "White waste collection truck with a mechanical side arm lifting a green wheeled bin at the kerbside of a suburban residential street" | `do-you-need-a-permit-to-remove-junk-in-dubai-kerbside-collection.webp` |
+| ART-100 Inline 2 | Open carton filled with loose papers, printed documents and magazines | Openverse / Flickr photo `4148906073` — CC0 | `public/blog/do-you-need-a-permit-to-remove-junk-in-dubai-paperwork.webp` (66KB, 1023×681) | "Open cardboard box filled with loose papers, printed documents, magazines and a cardboard tube ready for sorting" | `do-you-need-a-permit-to-remove-junk-in-dubai-paperwork.webp` |
+| ART-101 Featured | Light wooden bookcase with three levels of tightly packed hardbacks and paperbacks | Openverse / Flickr photo `18501292075` — CC0 | `public/blog/bookshelf-removal-dubai-featured.webp` (131KB, 1024×678) | "Three levels of a light wooden bookcase filled with tightly packed hardback and paperback books in varied colours" | `bookshelf-removal-dubai-featured.webp` |
+| ART-101 Inline 1 | Tall metal shelving unit loaded across six levels with reference books and folders | Openverse / Flickr photo `22468805072` — CC0 | `public/blog/bookshelf-removal-dubai-packed-shelves.webp` (185KB, 1024×678) | "Tall metal shelving unit filled across six levels with densely packed reference books, folders and journals in many colours" | `bookshelf-removal-dubai-packed-shelves.webp` |
+| ART-101 Inline 2 | Narrow aisle between two tall shelving units packed floor to head height with books | Openverse / Flickr photo `17103545835` — CC0 | `public/blog/bookshelf-removal-dubai-shelving-aisle.webp` (119KB, 1024×768) | "Narrow aisle between two tall library shelving units packed floor to head height with books, leading to a seating area at the end" | `bookshelf-removal-dubai-shelving-aisle.webp` |
+
+**Rejected image candidates this session (recorded so the next session does not re-try them):**
+- Wikimedia Commons `Residential_building_entrance_near_Daikanyama.jpg` (apartment block entrance and gate, the
+  intended ART-100 "building access" inline) — **rejected at full size** for a large Japanese-language building sign
+  and a Japanese security notice on the door glass. It was the only usable "residential entrance" result and no crop
+  kept the entrance while dropping the signage.
+- Openverse `31660156168` ("empty bookshelf") — **rejected**: the result is a branded Skeyndor cosmetics display
+  graphic, not a bookshelf at all. That query returns only 12 results and none is usable.
+- Openverse `52690456277` ("computer laptop pile") and `52659806578` ("laptop computer close up") — **rejected on
+  relevance**: the first shows a person working at a climbing gym, the second a plate of food. Both are mistagged.
+- Openverse `3199044086` (circuit boards mounted as an art installation) — **rejected on relevance**: reads as
+  sculpture rather than as recovered material. `51751250176` was used instead.
+- Openverse `3421799514` was **kept** but note it is a *rear panel* shot; the front-of-machine candidates in the same
+  result set were screens-off monitors that would duplicate ART-027's existing imagery.
+- Openverse `50189736692` (computer repair technician) — download failed repeatedly with `curl` exit 6 (DNS), which
+  is an infrastructure failure rather than a content rejection. Retrying is reasonable if the theme is wanted.
+- **Dead Openverse queries this session** (zero CC0/PDM results): `hard drive data destruction`, `flat pack furniture
+  assembly`, `junk removal truck`, `apartment tower dubai`, `old furniture pile curbside`, `removal men carrying
+  furniture`, `wooden shelving unit room`, `dumpster waste container`, `mobile phones pile recycling`,
+  `computer monitors stacked warehouse`, `old mattress sofa discarded`.
+- **Standing note on Openverse:** its CC0/PDM pool is far smaller than Pexels' whole library, so broad single- and
+  two-word queries (`bookshelf books`, `recycling bin sorting`, `signing contract`) outperform descriptive
+  multi-word ones by a wide margin. Always filter with `license=cc0,pdm`; the API's own `license_type=commercial`
+  filter also returns `by` and `by-nd`, which carry attribution obligations this site does not satisfy.
+
+---
+
+## Notable Findings
+
+Surfaced during the 2026-07-14 registry build (and its same-day follow-ups) — review before continuing the publishing cadence:
+
+0. **Image sourcing method established 2026-07-14, and CORRECTED 2026-07-20.** The earlier claim here that no local
+   image-conversion tool exists in this environment is **wrong and has been superseded**. There is still no
+   image-*generation* tool, and no ImageMagick/cwebp/ffmpeg/Pillow on `PATH`, but **`sharp` is available as a
+   project dependency** (`require("sharp")`, libvips 8.17.3) and converts to WebP locally with full control over
+   quality and dimensions. The current standing pipeline, used end-to-end for ART-051/052/053, is:
+   1. Find candidate photo IDs via `WebSearch` restricted to `pexels.com` (the Pexels *search* pages return HTTP 403
+      to `curl` even with a browser User-Agent, so they cannot be scraped directly; individual photo pages are
+      indexed by search engines and that is how IDs are obtained).
+   2. Download via `https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=1400`,
+      which does respond to `curl`.
+   3. **Read each downloaded file with the Read tool and look at it** before using it. This step is not optional and
+      it caught 8 unsuitable candidates in the 2026-07-20 session alone (see ART-053's rejected-candidates list),
+      several of which had entirely plausible titles and would have shipped as topic-irrelevant filler.
+   4. Convert with `sharp` (`quality: 80`, `fit: "inside"`, long edge 1400px) writing straight to `public/blog/`.
+      Note: the conversion script must use a `.cjs` extension and sit **inside the project directory**, because
+      `package.json` sets `"type": "module"` and `sharp` resolves from the script's own location.
+   5. Before downloading, grep this registry for the candidate Pexels ID to confirm it is not already in use. This
+      caught `7203816` in the 2026-07-20 session.
+   **ART-001 still has an unresolved image gap** (see finding #1 below) — this method should be used to close it
+   whenever that article is next touched.
+
+1. **Featured-image policy violation (ART-001) — partially fixed 2026-07-14.** `junk-removal-dubai-complete-guide` referenced the shared homepage `hero.jpg` asset; the code now points to a properly named `/blog/junk-removal-dubai-complete-guide-featured.webp` instead (build verified green), but **that file doesn't exist yet** — someone still needs to produce and add the actual image to `public/blog/` before this is fully resolved.
+2. **Out-of-scope article (ART-007).** `warehouse-junk-removal-dubai` targets a keyword the business's own roadmap marks "out of scope" against the construction/industrial/warehouse exclusion in `CLAUDE.md`. Flag to the business owner rather than silently leaving it live or using it as a template.
+3. **Three untracked keywords (ART-025, ART-027, ART-028)** were published without a corresponding row in `KEYWORD_ROADMAP.md`. They've now been backfilled there as supplementary Published entries — but it means the roadmap can silently fall out of sync with reality if this registry isn't checked before each new article. See [Maintenance](#maintenance).
+4. **Near-duplicate/cannibalization watch list:** tv-disposal-dubai (ART-028) vs. the still-unpublished "tv removal dubai" / "old television disposal dubai"; electronics-disposal-dubai (ART-027) vs. computer-disposal-dubai (ART-032) scope overlap; bed-removal-dubai (ART-025) vs. unpublished "bed frame removal dubai" / "bunk bed removal dubai". None of these are broken today, but the next article in any of these families needs a deliberately different angle, not just a different noun.
+5. Two articles (ART-011 rubbish-removal-dubai, ART-018 old-furniture-removal-dubai, ART-022 sofa-removal-dubai) had `seoTitle` values that weren't cleanly captured in this pass — spot-check them directly in `blogContent.ts` before quoting their meta title elsewhere.
+6. **Post-Generation QA Gate added 2026-07-14 (`ARTICLE_STANDARDS.md` §42), and its first real run found genuine defects** in ART-033/034/035, all now fixed (see each article's QA Gate Result note above). Two lessons worth remembering:
+   - **Grep-based checks are only as good as the word list you actually search for.** My first-pass filler-word check for ART-034/035 omitted "actually" from the §17 list even though it's explicitly on it, so 9 real instances shipped before the retroactive full-gate run caught them. When running §42 check 13, copy the word list verbatim from §17 rather than retyping it from memory.
+   - **FAQ uniqueness must be checked against sibling articles, not just within the article being written.** Three near-duplicate FAQs slipped through (ART-033 vs. ART-002 twice, ART-035 vs. ART-001 once) because each article was checked in isolation at write-time. §42 check 10 now explicitly requires cross-checking closely related siblings, not just the current article's own FAQ list.
+   - ART-033 was also written before `ARTICLE_STANDARDS.md` existed this session at all, so it had a much larger gap (33 em dashes, 6 filler words) than ART-034/035, which were written under the standards but still had the "actually"/cross-article-FAQ gaps above. If any *future* article predates a standards update, re-run the full §42 gate against it rather than assuming it's still compliant.
+7. **ART-036/037/038 (2026-07-15) were drafted without reading `ARTICLE_STANDARDS.md`/`ARTICLE_REGISTRY.md`/
+   `KEYWORD_ROADMAP.md` at all** — the QA gate, registry, and roadmap sync were only run after the fact when the user
+   pointed out the QA report was missing. The retroactive gate run still found real defects (6 banned filler words
+   across the 3 articles, and 2 articles with 2 em dashes each against the 1-per-article limit) — all fixed and
+   reverified, see each article's QA Gate Result note above. Two of the three topics turned out to be genuine,
+   previously-unpublished roadmap keywords ("gym equipment removal dubai" C03 #17, "end of tenancy junk removal
+   dubai" C09 #2) picked independently of the roadmap and only matched to it during this retroactive sync — going
+   forward, **read `KEYWORD_ROADMAP.md` for topic selection before drafting**, not after, so keyword matching isn't
+   left to chance. Local image conversion via `sharp` (confirmed present in `node_modules`, 0.34.5) was used for
+   these three instead of the CDN-only WebP method from the ART-033/034/035 precedent — both are valid per §40
+   requirement 7; prefer local `sharp` conversion when available since it gives more control over final dimensions.
+
+8. **"Municipality" is no longer used in new content (set 2026-07-24, ART-064).** The site owner instructed
+   mid-session that the word must not appear in new articles, and that Cluster 10 keywords should ship without it
+   (`dubai municipality waste disposal rules` → `dubai waste disposal rules`). ART-064 and ART-065 comply and the
+   QA gate now greps for `municipal*` as a hard check. **Older articles were not retrofitted** and still contain
+   it — ART-011 `waste-collection-dubai` has an FAQ "Is your waste collection Dubai Municipality compliant?" and
+   ART-018 `old-furniture-removal-dubai` names it in the intro. That inconsistency is known and deliberate rather
+   than an oversight; flag it to the owner if a cleanup pass is wanted. Any *new* Cluster 10 article follows
+   ART-064's convention, not the older pages'. A useful side effect: dropping the authority name makes §21
+   compliance easier, because it removes the temptation to attribute specific procedures to a named body.
+9. **Cluster 10 is now open, and its two live articles are informational rather than transactional.** ART-064 and
+   ART-065 are the first entries in the roadmap's designated "internal link equity donor" cluster. Both link *down*
+   into money pages (services, ART-042) rather than competing with them, which is the behaviour the source roadmap
+   intends for this cluster. Keep that pattern: a Cluster 10 article that starts reading like a service page is
+   cannibalising something. Note also that Cluster 10 content is flagged time-sensitive in the source roadmap and
+   carries a six-month review cadence (see [How to record content refreshes](#how-to-record-content-refreshes)) —
+   the first review for these two falls due around 2027-01-24.
+10. **ART-066/067/068 carry an owner-specified `publishedAt` of 2026-07-25, which was not the session date.** The
+    session that authored them ran on **2026-07-26**, and the site owner explicitly instructed that these three
+    articles be dated 25/07/2026. That is a deliberate, recorded exception to `ARTICLE_STANDARDS.md` §35, which
+    otherwise requires `publishedAt` to be the real authoring date. It is logged here because §35 exists to stop
+    dates being *guessed or copied*, and a future audit comparing these three against session history would
+    otherwise read the one-day gap as exactly the drift §35 is written to prevent. The dates are internally
+    consistent (`publishedAt` = `updatedAt` = 2026-07-25 in `blogContent.ts`, the Index, the detail blocks and the
+    rendered `datePublished` schema). **Do not treat this as precedent** — the default remains the real session
+    date unless the owner instructs otherwise for a specific batch.
+11. **Cluster 01 Priority 2 is now the active tier, and Priority 1 is exhausted across every cluster.** As of
+    2026-07-25, every remaining Priority-1 row in `KEYWORD_ROADMAP.md` is a recorded skip or suppression candidate.
+    Two High-value Cluster 01 Priority-2 rows were passed over in this batch and are flagged for an owner decision
+    rather than written: **#12 "full house junk removal dubai"** (all three natural angles held by ART-054/039/035)
+    and **#14 "junk removal price per truck load dubai"** (truck-fraction pricing is ART-002's core mechanic, and
+    Cluster 01 already carries three pricing URLs). Both are left `Not Published` as expansion candidates. Anyone
+    picking up the cadence should read the 2026-07-25 sync-log entry before assuming those two are simply unwritten.
+12. **Pexels search pages are reachable again, which makes Notable Finding #0 step 1 stale.** As of **2026-07-26**,
+    `https://www.pexels.com/search/<query>/` returns **HTTP 200** to `curl` with a browser User-Agent, where both
+    finding #0 and the `pexels-image-sourcing-workflow` Claude memory record a hard 403 and prescribe WebSearch-based
+    photo-ID discovery as the workaround. Direct scraping now works and is far faster. Two helper scripts sit in the
+    project root as untracked dotfiles and should be kept: **`.pxsearch.sh`** (Pixabay) and **`.pxlsearch.sh`**
+    (Pexels, added this session), each taking `<query> <outdir> <count>`, plus **`.sheet.cjs`**, which composites a
+    labelled 4-across contact sheet so 16 candidates can be reviewed in one Read call instead of sixteen. The
+    inspect-before-use rule in finding #0 step 3 is unchanged and remains non-optional; it rejected 15 candidates this
+    session. Also worth knowing: **Pixabay is not a usable source for appliance photography** (freezer and refrigerator
+    queries return almost entirely clipart and vector art), and Pexels returns **zero** results for several natural
+    phrasings ("cluttered garage", "broken furniture", "damaged sofa"), so literal two-word queries work better than
+    descriptive ones on both sites.
+13. **A previously *rejected* image was re-used this session after cropping, and that is deliberate.** Pixabay
+    `bulky-waste-6517349` was rejected on 2026-07-25 for a visible beer-brand sign (a §21 judgement). It is now
+    ART-070's featured image, with the sign removed by crop and the result re-inspected at full resolution. The
+    rejection **stands for the uncropped frame**. Flagged because the rejected-candidates lists in this file are meant
+    to stop candidates being re-tried, and this is the first case where the right answer was to fix the image rather
+    than discard it. When a rejected candidate is otherwise the best available fit and the disqualifying element is
+    peripheral, cropping is a legitimate resolution — record it against both the article and the original rejection so
+    the two entries do not read as contradicting each other.
+14. **Cluster 04 Priority 2 was skipped for three consecutive sessions (2026-07-25 through 2026-07-27), and this
+    was a process gap, not a deliberate pass.** Every one of those sessions' "Next up" notes moved from Cluster 03
+    Priority 2 straight to Cluster 05 Priority 2, even though Cluster 04 precedes Cluster 05 in the documented
+    cluster order and its own Priority 1 tier had already been fully resolved (skips/suppressions recorded) back on
+    2026-07-21. The likely cause: the 2026-07-21 sync-log entry's phrase "the cluster moves to Priority 2" was
+    immediately followed by a sentence about Cluster 05 Priority 1, which was accurate at the time (Priority 1
+    still outranked Priority 2 anywhere in the file) but nothing in the following sessions' "Next up" lists ever
+    routed back to pick up C04 Priority 2 once Priority 1 was exhausted everywhere on 2026-07-25. ART-075/076/077
+    (2026-07-28) are the first three articles to close that gap. **Worth a standing check going forward**: when
+    building a "Next up" list, re-scan every cluster's Priority-2 tier in cluster order from C01, not just the
+    cluster the previous session happened to be working in, since a similar gap could recur for any cluster whose
+    Priority-2 tier sits behind a cluster that was still on Priority 1 when it was last checked.
+15. **Two more near-duplicate keyword pairs were found and resolved by publishing one side, same handling as the
+    `wardrobe removal`/`wardrobe disposal` and C09 tenancy-cluster pairs.** C04 #14 "probate house clearance dubai"
+    and #15 "deceased estate clearance dubai" target the same real-world scenario (a family clearing a relative's
+    home) under different nouns; #15 was published as ART-076 and #14 is now a suppression candidate pointing at
+    it. C04 #16 "hoarder house clearance dubai" and #17 "hoarding cleanup dubai" are the same pattern; #16 was
+    published as ART-077 and #17 is now a suppression candidate pointing at it. Both pairs were present in the
+    roadmap's own Cluster 04 table before this session and had not been flagged; future sessions reading Cluster 04
+    should treat #14 and #17 as resolved, not as open rows.
+16. **A British-English synonym pair went unflagged in Cluster 04 for over a week, and was only caught by checking
+    the previous session's "Next up" list against the site rather than treating it as pre-cleared.** C04 #10 "flat
+    clearance dubai" is the same keyword as C04 #4 "apartment clearance dubai" ("flat" being the standard British
+    English word for what UAE listings call an apartment), and #4 has been an explicit expansion candidate for
+    ART-041/ART-036/ART-052 since 2026-07-20. Three separate "Next up" notes (2026-07-28's sync-log entry among them)
+    carried #10 forward as an open row without anyone checking it against #4, because the two rows sit nine places
+    apart in the same cluster table and don't share a noun. Caught this session only because every candidate keyword
+    was individually grepped against the live site before drafting, not assumed clean from its roadmap status alone.
+    **Worth a standing check going forward**: British/American spelling and word-choice variants (flat/apartment,
+    rubbish/garbage/trash, already covered by the roadmap's own instructions for the primary keyword) should be
+    checked against *every other row in the same cluster table*, not just against published articles, since a
+    same-cluster collision like this one can hide in plain sight for several sessions.
+17. **A keyword the previous session called "genuinely unclaimed" was actually owned at the service-page level, and
+    the miss came from checking only `blogContent.ts`.** The 2026-07-29 entry left C04 #22 "garden clearance dubai"
+    open with the note "genuinely unclaimed and unchecked," which was true only for blog articles — nobody had
+    grepped `serviceContent.ts` or `areaContent.ts`. This session's check found the live
+    `/services/garden-waste-removal-dubai` page's own `seoTitle` is "Garden Waste Removal Dubai \| Green Waste &
+    Garden Clearance," a verbatim match, and that "Villa & Garden Clearance" appears in the `seoTitle` of at least
+    eight separate area pages. Both are stronger ownership signals than several rows already blocked elsewhere on a
+    tag-only or single-mention basis. **Standing check going forward**: before calling any keyword "unclaimed,"
+    grep all three content files (`blogContent.ts`, `serviceContent.ts`, `areaContent.ts`), not `blogContent.ts`
+    alone — a service or area page's `seoTitle` carries the same blocking weight as a blog article's.
+18. **Every blog image is rendered inside a 16:9 `object-cover` box, and the conversion pipeline was not producing
+    16:9 files.** `FeaturedImage.tsx:20` and the `case "image"` branch of `ArticleContent.tsx:107` both wrap the
+    image in `aspect-[16/9]` with `object-cover`. The standing `.convert.cjs` recipe recorded in finding #0 step 4
+    (`fit: "inside"`, long edge 1400) preserves the source aspect ratio, so any portrait source shipped as a
+    portrait file and was then centre-cropped by the browser with nobody looking at the result. At least two live
+    images are 933×1400 portraits under that treatment (`waste-disposal-cost-dubai-bags-for-collection.webp`,
+    `waste-disposal-cost-dubai-glass-recycling.webp`); they are not broken, but what a reader sees is not what the
+    session that chose them inspected. **From 2026-08-01 the pipeline converts to 1400×788 explicitly**
+    (`fit: "cover"`, `position: sharp.strategy.attention`), so the crop is a decision made and checked here rather
+    than one made by CSS. Two caveats found immediately: `attention` picks the *busiest* band, not the *subject*
+    band, and on both portrait featured images this session it chose wrong (a blurred background on the paint tins,
+    a blank white door on the moving boxes). For a portrait source, prefer an explicit `sharp.extract` band
+    (`{left: 0, top: Y, width: W, height: W * 9 / 16}`) chosen by eye, and **always re-open the converted file at
+    full size** — a bad crop is invisible in a contact sheet of the originals, because the originals are fine.
+    Retrofitting older images is optional and was not done; flag it if a visual cleanup pass is ever wanted.
+
+---
+
+## Maintenance
+
+### How to update an existing article
+1. Find the article's `Article ID` in the [Index](#index) and its block in [Article Details](#article-details).
+2. Make the content change in `src/lib/blogContent.ts` first (the code is the actual source of truth for the live
+   page — this registry describes it, it doesn't drive it).
+3. Update the article's `updatedAt` field in `blogContent.ts` to today's ISO date.
+4. In this registry: update the same detail block's `Last Updated Date`, and bump `Status` to `Updated` (not
+   `Published`) for that entry — `Updated` signals "content has changed since first publish," which matters for
+   refresh-cycle planning (see below). Update `Word Count` only if the edit materially changed length (a typo fix
+   doesn't need a new estimate; a new section does).
+5. If the edit changed the primary keyword, meta title, or meta description, update those fields too, and re-check
+   for cannibalization against every other row before saving.
+6. Update the [Summary](#summary) `Updated Articles` count.
+
+### How to record content refreshes
+A "refresh" (re-verifying facts, updating prices/dates, expanding thin sections — as opposed to a small copy fix)
+should always leave a trail:
+- Bump `updatedAt` in `blogContent.ts` and `Last Updated Date` here.
+- Add a one-line dated note to the article's `Notes` field, e.g. `Refreshed 2026-10-01: updated 2026 pricing table,
+  added 2 FAQs.` Don't delete prior notes — append.
+- Cluster 10 (Dubai Disposal Guides & Regulations) content is explicitly time-sensitive per the source SEO roadmap —
+  review it every six months regardless of whether anything else prompted a refresh; log that review here even if no
+  changes were needed (`Reviewed 2026-01-14: no changes needed.`).
+- Set `Status` to `Updated` for the duration between a refresh and the next one; it's fine for it to stay `Updated`
+  rather than reverting to `Published` — the field means "has this ever been revised," not "is a revision in
+  progress."
+
+### How to avoid duplicate keywords
+- Before writing anything, search this file's [Index](#index) for the exact primary keyword and obvious synonyms
+  (rubbish/garbage/trash, removal/pickup/collection/disposal, dubai/uae) — this mirrors the cannibalization guardrail
+  already documented in `KEYWORD_ROADMAP.md`.
+- Also grep the codebase directly (`src/lib/blogContent.ts`, `src/lib/serviceContent.ts`, `src/lib/areaContent.ts`)
+  for the phrase — this registry is a description of that code, not a replacement for checking it, and it can drift
+  (see Notable Findings #3 above).
+- If two articles are about the same noun but genuinely different intents (e.g. "mattress removal dubai" = service,
+  "how to dispose of a mattress in dubai" = decision guide), that's fine — keep them, but link them to each other via
+  `relatedArticles` and note the differentiation in both `Notes` fields so a future session doesn't merge or duplicate
+  them by mistake.
+
+### How to keep the registry synchronized with KEYWORD_ROADMAP.md
+This drifted out of sync once already (see Notable Findings) — prevent a repeat:
+1. **Every time an article is published**, do both in the same session: add/update its row here, AND flip the
+   matching keyword's `Status` from `Not Published` to `Published` in the relevant `KEYWORD_ROADMAP.md` cluster
+   table. If the published keyword has no matching row at all (an untracked/ad-hoc keyword), add a new row to that
+   cluster's table (or to the Published Keywords section if it doesn't cleanly fit a cluster) rather than leaving it
+   unrecorded.
+2. **Every time `KEYWORD_ROADMAP.md`'s Summary is updated**, its `Published` count must equal this file's `Published
+   Articles` count. If they don't match, one of the two files is stale — resolve by re-reading `blogContent.ts`
+   directly (it's the ground truth for both).
+3. **Periodically** (recommended: every 25 articles, matching the roadmap's own "audit every 50 published articles"
+   internal-link-graph guidance at half that cadence), re-run a full slug audit like this session's — grep every
+   `^  slug: "` in `blogContent.ts` and diff it against this registry's Index — to catch any article that was
+   published without going through this checklist.
