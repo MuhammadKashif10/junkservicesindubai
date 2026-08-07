@@ -2,7 +2,7 @@ const sharp = require("sharp");
 const fs = require("fs");
 const path = require("path");
 
-const S = "C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-junkservicesindubai/8b6bb000-98cc-42c7-86be-fe57308948f5/scratchpad/final";
+const S = "C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-junkservicesindubai/c25f7197-3e94-4fe2-9cba-5cacf836c4b5/scratchpad/final";
 const OUT = "D:/Projects/Dubai/junkservicesindubai/public/blog";
 const LIMIT = 260 * 1024;
 
@@ -12,27 +12,27 @@ const LIMIT = 260 * 1024;
 // explicit: sharp.strategy.attention has twice picked the wrong band on a
 // portrait whose subject sits low in the frame.
 const jobs = [
-  // ART-102 storage unit clean out dubai
-  { src: "px-37691781.jpg", crop: { left: 0, top: 70, width: 1200, height: 675 },
-    name: "storage-unit-clean-out-dubai-featured.webp" },
-  { src: "px-29653988.jpg", crop: { left: 0, top: 750, width: 1200, height: 675 },
-    name: "storage-unit-clean-out-dubai-stored-boxes.webp" },
-  { src: "px-5759145.jpg", crop: { left: 0, top: 120, width: 1200, height: 675 },
-    name: "storage-unit-clean-out-dubai-facility-aisle.webp" },
-  // ART-103 balcony junk removal dubai
-  { src: "px-16150782.jpg", crop: { left: 0, top: 600, width: 1200, height: 675 },
-    name: "balcony-junk-removal-dubai-featured.webp" },
-  { src: "px-30963921.jpg", crop: { left: 0, top: 60, width: 1200, height: 675 },
-    name: "balcony-junk-removal-dubai-weathered-furniture.webp" },
-  { src: "px-32587066.jpg", crop: { left: 0, top: 400, width: 1200, height: 675 },
-    name: "balcony-junk-removal-dubai-tower-balconies.webp" },
-  // ART-104 maid room clearance dubai
-  { src: "px-35618218.jpg", crop: { left: 0, top: 110, width: 1200, height: 675 },
-    name: "maid-room-clearance-dubai-featured.webp" },
-  { src: "px-35110643.jpg", crop: { left: 0, top: 650, width: 1200, height: 675 },
-    name: "maid-room-clearance-dubai-narrow-doorway.webp" },
-  { src: "px-4820731.jpg", crop: { left: 0, top: 500, width: 1200, height: 675 },
-    name: "maid-room-clearance-dubai-overflow-store.webp" },
+  // ART-105 junk removal for property managers dubai
+  { src: "px-7937362.jpg", crop: { left: 0, top: 80, width: 1400, height: 788 },
+    name: "junk-removal-for-property-managers-dubai-featured.webp" },
+  { src: "px-7533757.jpg", crop: { left: 0, top: 80, width: 1400, height: 788 },
+    name: "junk-removal-for-property-managers-dubai-unit-corridor.webp" },
+  { src: "px-33094438.jpg", crop: { left: 0, top: 80, width: 1400, height: 788 },
+    name: "junk-removal-for-property-managers-dubai-residential-block.webp" },
+  // ART-106 diy junk removal vs professional service
+  { src: "px-4971224.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
+    name: "diy-junk-removal-vs-professional-dubai-featured.webp" },
+  { src: "px-14356376.jpg", crop: { left: 0, top: 790, width: 1400, height: 788 },
+    name: "diy-junk-removal-vs-professional-dubai-dumped-sofa.webp" },
+  { src: "px-4487485.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
+    name: "diy-junk-removal-vs-professional-dubai-loading-crew.webp" },
+  // ART-107 baby furniture disposal dubai
+  { src: "px-37185810.jpg", crop: { left: 0, top: 620, width: 1400, height: 788 },
+    name: "baby-furniture-disposal-dubai-featured.webp" },
+  { src: "px-7491085.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
+    name: "baby-furniture-disposal-dubai-dismantled-cot.webp" },
+  { src: "px-4713256.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
+    name: "baby-furniture-disposal-dubai-nursery-corner.webp" },
 ];
 
 (async () => {

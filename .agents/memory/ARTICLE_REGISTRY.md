@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 104 |
-| Published Articles | 104 |
+| Total Articles | 107 |
+| Published Articles | 107 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 15.4% (77 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 16.0% (80 / 500) |
 
-**Why "Completion Percentage" isn't just 104/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 104 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **77** target
+**Why "Completion Percentage" isn't just 107/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 107 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **80** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 77/500 as the honest "roadmap
-progress" figure; use 104 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 80/500 as the honest "roadmap
+progress" figure; use 107 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -157,6 +157,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-102 | storage unit clean out dubai | storage-unit-clean-out-dubai | C01 | Published | 2026-08-06 | 2026-08-06 | 1,578 |
 | ART-103 | balcony junk removal dubai | balcony-junk-removal-dubai | C01 | Published | 2026-08-06 | 2026-08-06 | 1,428 |
 | ART-104 | maid room clearance dubai | maid-room-clearance-dubai | C01 | Published | 2026-08-06 | 2026-08-06 | 1,415 |
+| ART-105 | junk removal for property managers dubai | junk-removal-for-property-managers-dubai | C01 | Published | 2026-08-07 | 2026-08-07 | 1,396 |
+| ART-106 | diy junk removal vs professional service | diy-junk-removal-vs-professional-dubai | C01 | Published | 2026-08-07 | 2026-08-07 | 1,331 |
+| ART-107 | baby furniture disposal dubai | baby-furniture-disposal-dubai | C02 | Published | 2026-08-07 | 2026-08-07 | 1,321 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -4128,6 +4131,166 @@ resolves from the script's own location; a copy in the scratchpad fails with `MO
   `suitcase boxes`, `single bed room`, `narrow hallway`. This is consistent with the standing note that literal
   one- and two-word queries outperform descriptive multi-word ones on Pexels: `attic`, `storeroom`, `balcony` and
   `packing boxes` all returned full result sets while their descriptive equivalents returned nothing.
+
+### ART-105 — junk-removal-for-property-managers-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal for property managers dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #22, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/junk-removal-for-property-managers-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-07 |
+| Last Updated Date | 2026-08-07 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 4 in-body links (`/blog/abandoned-tenant-belongings-dubai`, `/blog/junk-removal-truck-dubai`, `/blog/junk-removal-cost-dubai`, `/services/house-clearance-dubai`) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, jvc, dubai-marina, dubai-hills-estate, al-furjan |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/junk-removal-for-property-managers-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Junk Removal for Property Managers Dubai \| Turnarounds (54 chars) |
+| Meta Description | Junk removal for property managers in Dubai: how unit turnarounds are scheduled, how building access is arranged once, and what a managed portfolio needs. (154 chars) |
+| Word Count | 1,396 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #22, the row the 2026-08-06 entry flagged as needing a check against ART-092 before being taken. **The overlap was checked and is real but partial, so the row was taken with hard scoping rather than skipped.** Zero hits for "property manager" in any tag, title, `seoTitle`, slug or H2 across all three content files; the 26 blog hits are almost all one repeated scenario clause ("tenants, homeowners, landlords, property managers and businesses"), plus one H3 on ART-019 scoped to appliance swaps between leases. **The organising claim is that a property manager is not booking a clearance, they are running a schedule**, which is the axis that keeps it clear of ART-092: that article is one landlord at one unit dealing with one incident of abandoned possessions, with a record-first stage; this one is the recurring multi-unit relationship. Contributions found nowhere else on the site: **access arranged once per building rather than once per job** (a six-item `ul` covering standing security clearance, a named bay, permitted hours and the basement ramp height limit), a five-row `table` of what a managed account needs that a household does not, and a seven-step `ol` for sequencing a multi-unit day highest-floor-down so the lift runs in one direction. **Deliberately does not consume:** C04 #20 `landlord house clearance dubai`, which stays blocked at pillar level by the `/services/house-clearance-dubai` page's own "landlord clearouts" `seoDescription`; this article takes neither "landlord" nor "house clearance" in a tag, heading or metadata field, and is scoped to junk removal across a portfolio rather than a single property clearance. |
+
+### ART-106 — diy-junk-removal-vs-professional-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | diy junk removal vs professional service |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #25, Priority 3) |
+| Search Intent | Comparison |
+| URL / Slug | `/blog/diy-junk-removal-vs-professional-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-07 |
+| Last Updated Date | 2026-08-07 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 6 in-body links (`/blog/cheap-junk-removal-dubai`, `/blog/do-you-need-a-permit-to-remove-junk-in-dubai`, `/blog/junk-recycling-donation-dubai`, `/blog/single-item-junk-removal-dubai`, `/blog/hazardous-household-waste-disposal-dubai`, `/services/junk-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, garbage-removal-dubai |
+| Related Area Pages | jvc, dubai-marina, arabian-ranches, business-bay, motor-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/diy-junk-removal-vs-professional-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | DIY Junk Removal vs Professional Service in Dubai (49 chars) |
+| Meta Description | DIY junk removal in Dubai hits one problem before the lifting: where the load can legitimately go. What each route requires, and when each one is right. (152 chars) |
+| Word Count | 1,331 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #25, and **the closest call in this batch.** ART-033 `cheap-junk-removal-dubai` carries a dedicated H2 reading "DIY vs a Cheap Professional Crew: Which Is Cheaper?" plus a matching key takeaway, which under the standing tag-plus-dedicated-H2 criterion looks like a block. It was taken anyway, on a distinction worth recording: **ART-033's H2 is one paragraph and answers only the cost question, and ART-033 signals the DIY intent in no tag, title, `seoTitle`, slug or meta description.** All 11 "DIY" hits sitewide are incidental body prose apart from that H2 and two takeaways. The two URLs therefore target different primary keywords with no metadata-level competition. **The article is scoped hard away from cost to keep it that way**: it carries no pricing section at all and hands the money comparison to ART-033 by in-body link in its opening section, which is the same split already blessed for ART-095 → ART-055. **The organising claim is that the DIY blocker in Dubai is the destination rather than the lifting** — communal bins and chutes are not for furniture, and a disposal site is not a public drop-off — so a crew is mainly being booked to solve where the load goes. That claim appears nowhere else on the site as an article spine. Contributions: a six-row side-by-side `table` of what each route requires whose decisive row is "somewhere that will take the load", a four-item `groups` block on what people underestimate (route not weight, building rules, the vehicle, the second person), and a six-step `ol` for doing it yourself without getting stuck. §21 discipline: no fine, law or authority is named anywhere; the licensing point is framed exactly as ART-100 already frames it, with the obligation sitting on the operator. |
+
+### ART-107 — baby-furniture-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | baby furniture disposal dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #23, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/baby-furniture-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-07 |
+| Last Updated Date | 2026-08-07 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 5 in-body links (`/blog/mattress-removal-dubai`, `/blog/bed-removal-dubai`, `/blog/house-clearance-expats-leaving-uae`, `/blog/junk-recycling-donation-dubai`, `/services/furniture-removal-dubai`) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | jvc, arabian-ranches, dubai-hills-estate, mudon, the-springs |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/baby-furniture-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Baby Furniture Disposal Dubai \| Cots, Prams & Nurseries (55 chars) |
+| Meta Description | Baby furniture disposal in Dubai: which items can safely be passed on, which should not, how a cot comes apart, and how a nursery is cleared in one visit. (154 chars) |
+| Word Count | 1,321 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C02 #23, one of the rows the 2026-08-05 session grep-verified as unclaimed and left unwritten. **Re-verified this session and genuinely empty:** zero hits for "baby furniture" or "nursery furniture" anywhere in the three content files, zero baby, cot or nursery FAQs among the site's 797 FAQ questions, and only two incidental mentions in total (a "cot and bunk mattresses" clause in ART-008's size list, and "a nursery becoming a home office" as a room-conversion example). **The organising claim is that baby furniture is sorted on its history rather than its condition** — an item in perfect order may still not be safe to pass on — which makes this the only furniture category on the site where "is it still good?" is the wrong question. That claim drives the whole article and cannot be transplanted from any other piece. Contributions: a six-row `table` pairing each item class with its usual second life and the check to run first (the mattress and car-seat rows being the two that surprise readers), the mechanic that a cot was assembled inside the room and reduces to flat sections in minutes, and a three-way `groups` block on why nurseries get cleared, including the genuinely local point that bulky low-value baby items are the first category to fall off an expat shipping list and that departures cluster from June to August. **Consumes C02 #39 `nursery furniture removal dubai`**, which is the same keyword under a synonym and now carries "nursery furniture removal Dubai" as a verbatim tag here; #39 is annotated as a suppression candidate pointing at this article. §21 discipline: no law, authority or standard is named; the safety material is limited to what a reader can verify on the item itself (a manufacturer's printed expiry date on a car seat) and to the stable general point that expectations for children's products change over time. |
+
+**QA Gate Result (§42) — ART-105/106/107:** Full 18-point gate run via `.qagate.cjs` and passed after two fix
+passes. Build green with all three routes in the SSG output (**166 static pages, up from 163; 107 blog paths, up
+from 104**). Structure for all three is deliberate and identical: 7 H2s, 7 FAQs, 5 key takeaways, 2 inline images,
+and 1 `ul` + 1 `ol` + 1 `table` + 1 `groups` block each. Word counts 1,396 / 1,331 / 1,321. `quickAnswer` 51 / 51 /
+52 words, all inside the 40–60 band. Meta title lengths 54 / 49 / 55 and meta description lengths 154 / 152 / 154,
+all inside the gate's 45–62 and 138–160 bands. Zero em dashes across all three, zero banned CTA phrases, zero `AED`
+figures and zero `municipal*` hits.
+
+The automated pass produced **two** failures, both on ART-106: a `seoDescription` one character over the 160 limit,
+and **`actually` ×1** in an H2 ("Where a DIY Load Can Actually Go"). The `actually` trap therefore **did** recur
+after skipping the 2026-08-06 batch, and the reason is worth recording: it appeared in a *heading*, not in body
+prose. The 2026-08-06 note that the trap is pulled in by expectation-versus-reality constructions holds, and this
+article is built on exactly that construction ("you think the problem is lifting, it is the destination"), which is
+the one shape that invites the word. **A comparison article should have its headings greped for §17 words
+separately from its body**, because a heading is written fast and reads as emphatic rather than as filler.
+
+**Check 10 (FAQ near-duplicates) again earned its keep, and again the script could not see either collision.**
+Running it as a scan of question *shapes* across all 797 live FAQ questions, per the 2026-08-06 note, surfaced two
+on ART-106:
+- "Can I leave an old sofa or mattress next to my building's bins?" sat **one word** from the live "Can I leave a
+  sofa or mattress next to my building's bins?". That question family turns out to be thoroughly owned already:
+  **six** near-variants exist across the site (fridge, bulky items, old furniture, bedside table, communal bins).
+  Replaced outright with "What most often goes wrong with a DIY clearance?", which nothing on the site asks and
+  which suits the article better anyway.
+- "Do I need my building's permission to move a bulky item out myself?" sat close to the live "Do I need a building
+  permit to move junk out of a high-rise apartment?" in both shape and subject. Rephrased to "Will my building let
+  me move a sofa out on my own?" to move it off the `Do I need…` shape entirely.
+
+Generalisable point to carry forward: **before writing an FAQ, grep the existing question set for the question's
+opening shape (`Can I leave…`, `Do I need…`, `How long does…`) rather than for its topic.** The bins collision was
+invisible to a topic search because the DIY article and the bulky-waste articles are not adjacent by subject. The
+whole gate and the build were both re-run after these changes rather than just the affected checks, per §42.
+
+**Image Sourcing Report (§40, requirement 15) — ART-105/106/107:** all 9 images from **Pexels** under the Pexels
+License (free commercial use, no attribution required). Every finalist was opened and inspected at full size before
+use, and every converted output was re-opened at output size afterwards. Conversion was done locally with `sharp`,
+cropped to an explicit 16:9 band per image, then resized to 1400×788 at quality 82.
+
+**Pipeline finding this session, and the most useful one in a while: `WebFetch` reaches Pexels search pages when
+`curl` cannot.** `pexels.com/search/` returned **HTTP 403** to `curl` with a browser User-Agent all session (as on
+2026-08-05), and Pixabay returned 403 as well, so `.pxlsearch.sh` and `.pxfetch.sh` were both unusable. The
+**Openverse fallback that rescued the 2026-08-05 batch was tried first and was not good enough this time**: filtered
+to `license=cc0,pdm` its pool for these topics is overwhelmingly library and museum archive material (the "baby cot"
+query returned eight results, of which six were early-1900s hospital photographs), so all 32 Openverse candidates
+were rejected on relevance. What worked instead: **`WebFetch` on the Pexels search URL returns the rendered page and
+happily lists 24 `/photo/<slug>-<id>/` URLs per query**, and `images.pexels.com` continues to answer `curl` with
+HTTP 200 for the actual downloads. That combination restores the full Pexels catalogue without the search-page 403,
+and it is faster than the `WebSearch`-based ID discovery recorded in Notable Finding #0 step 1, which returns mostly
+category pages rather than individual photo IDs. A throwaway `.ovfetch.cjs` (Openverse, `<query> <outdir> <count>`,
+writes a provenance manifest) was written this session and is worth keeping for the next 403 episode, but prefer the
+WebFetch route first.
+
+The registry ID filter caught **14 collisions across five search rounds** before anything was written, including
+three exact re-uses (`5025669`, `7464373`, `8962383`) and eleven same-shoot proximity matches. Two whole ID
+clusters turned out to be already spent: `7464xxx` (the green-sofa movers shoot) and `4246xxx` (the carrying-boxes-
+downstairs shoot).
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-105 Featured | Three people with a tablet standing in a bare, unfurnished apartment | Pexels photo `7937362` — Pexels License | `public/blog/junk-removal-for-property-managers-dubai-featured.webp` (46KB, 1400×788) | "Three people standing with a tablet in a bare, unfurnished apartment with white walls and an untreated concrete floor" | `junk-removal-for-property-managers-dubai-featured.webp` |
+| ART-105 Inline 1 | Facade of a low-rise residential block with open walkways over parking bays | Pexels photo `33094438` — Pexels License | `public/blog/junk-removal-for-property-managers-dubai-residential-block.webp` (69KB, 1400×788) | "Facade of a low-rise residential block showing three floors of open walkways with railings, above a row of marked parking bays" | `junk-removal-for-property-managers-dubai-residential-block.webp` |
+| ART-105 Inline 2 | Internal apartment corridor lined with closed doors | Pexels photo `7533757` — Pexels License | `public/blog/junk-removal-for-property-managers-dubai-unit-corridor.webp` (32KB, 1400×788) | "Narrow internal corridor of an apartment with several closed doors along it, a console table and a small potted plant" | `junk-removal-for-property-managers-dubai-unit-corridor.webp` |
+| ART-106 Featured | Couple lifting a grey three-seater sofa among flattened cartons | Pexels photo `4971224` — Pexels License | `public/blog/diy-junk-removal-vs-professional-dubai-featured.webp` (80KB, 1400×788) | "Man and woman at either end of a pale grey three-seater sofa, lifting it in a room with flattened cardboard cartons on the floor" | `diy-junk-removal-vs-professional-dubai-featured.webp` |
+| ART-106 Inline 1 | Torn pink velvet sofa abandoned on tarmac beside a kerb | Pexels photo `14356376` — Pexels License | `public/blog/diy-junk-removal-vs-professional-dubai-dumped-sofa.webp` (218KB, 1400×788) | "Pink buttoned velvet sofa with torn upholstery and stuffing spilling out, abandoned on tarmac beside a kerb and a rendered wall" | `diy-junk-removal-vs-professional-dubai-dumped-sofa.webp` |
+| ART-106 Inline 2 | Two gloved workers passing cardboard boxes into the back of a van | Pexels photo `4487485` — Pexels License | `public/blog/diy-junk-removal-vs-professional-dubai-loading-crew.webp` (82KB, 1400×788) | "Two workers in gloves and body warmers passing cardboard boxes into the open rear doors of a van in an outdoor yard" | `diy-junk-removal-vs-professional-dubai-loading-crew.webp` |
+| ART-107 Featured | White cot on castors with pink bedding beside a display cabinet and a pram | Pexels photo `37185810` — Pexels License | `public/blog/baby-furniture-disposal-dubai-featured.webp` (58KB, 1400×788) | "White wooden cot on castors made up with pink bedding, beside a glazed display cabinet of soft toys and a folded pram in the corner" | `baby-furniture-disposal-dubai-featured.webp` |
+| ART-107 Inline 1 | Man lifting a detached cot side panel away from a part-dismantled frame | Pexels photo `7491085` — Pexels License | `public/blog/baby-furniture-disposal-dubai-dismantled-cot.webp` (52KB, 1400×788) | "Man in a white t-shirt lifting a detached white wooden cot side panel of vertical slats away from a partly dismantled frame" | `baby-furniture-disposal-dubai-dismantled-cot.webp` |
+| ART-107 Inline 2 | Small nursery with a white cot beside a window and built-in book shelves | Pexels photo `4713256` — Pexels License | `public/blog/baby-furniture-disposal-dubai-nursery-corner.webp` (74KB, 1400×788) | "Small nursery with a white cot draped in a cream blanket beside a sash window and built-in shelves of children's books" | `baby-furniture-disposal-dubai-nursery-corner.webp` |
+
+**Rejected image candidates this session (recorded so the next session does not re-try them):**
+- **All 32 Openverse CC0/PDM candidates** across the queries `baby cot`, `nursery furniture`, `high chair`, `empty
+  apartment`, `apartment keys`, `pickup truck load` and `moving furniture` — **rejected as a group on relevance.**
+  The CC0/PDM pool skews hard to library and museum archives: `baby cot` returned Library of Congress hospital
+  wards and a 1900s newspaper clipping, `empty apartment` returned stock texture backdrops and a car park. Openverse
+  remains a valid *licence* fallback but is a poor *subject* match for domestic-interior topics.
+- Pexels `8482868` (agent handing over keys) — **rejected** because all three people wear face masks, which dates
+  the image conspicuously. A new defect class for this list, alongside foreign-language signage and brand marks.
+- Pexels `30169297` (moving truck) — **rejected** for large "Mudanzas" company branding along the vehicle side.
+- Pexels `35896091` (porter carrying a shoulder-pole load up stone steps) — **rejected** for Chinese-language
+  characters carved into the rock face, the same defect that killed candidates on 2026-08-05 and 2026-08-06.
+- Pexels `7620776` (man on a step ladder holding boxes and paper bags) — **rejected on relevance**: reads as a
+  shopping or delivery scene rather than a clearance.
+- Pexels `10953471`, `23524135`, `8123019` (apartment corridors) — **rejected** as too dim; all three read as
+  hotel or back-of-house corridors rather than residential units.
+- Pexels `15003118`, `4559056`, `11233594`, `15963800`, `18410136`, `10946123` (abandoned furniture) — **rejected**
+  for reading as derelict or ruined buildings, which is the wrong register for a Dubai kerbside-dumping point.
+  `14356376` was used instead: the same subject in a maintained street setting.
+- Pexels `33679977` (worker loading a boxed washing machine) — **rejected** for prominent appliance brand names
+  across the carton.
+- **Dead Pexels/Openverse queries this session:** `storage room clutter` (Openverse, zero results), `high chair`
+  (Openverse, two results, both archival), `freight elevator` (Pexels, returns cargo ships, bridges and grain
+  elevators, no building lifts at all). Consistent with the standing note that literal short queries outperform
+  descriptive ones.
 
 ---
 

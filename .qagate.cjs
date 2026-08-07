@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "storage-unit-clean-out-dubai",
-  "balcony-junk-removal-dubai",
-  "maid-room-clearance-dubai",
+  "junk-removal-for-property-managers-dubai",
+  "diy-junk-removal-vs-professional-dubai",
+  "baby-furniture-disposal-dubai",
 ];
 
 
@@ -22,15 +22,15 @@ const SLUGS = [
 // Openverse. The IDs below are therefore Pexels photo IDs, and the ±200
 // same-shoot proximity heuristic is meaningful again for them.
 const SOURCE_IDS = {
-  "storage-unit-clean-out-dubai-featured.webp": 37691781,
-  "storage-unit-clean-out-dubai-stored-boxes.webp": 7217849,
-  "storage-unit-clean-out-dubai-facility-aisle.webp": 5759145,
-  "balcony-junk-removal-dubai-featured.webp": 16150782,
-  "balcony-junk-removal-dubai-weathered-furniture.webp": 30963921,
-  "balcony-junk-removal-dubai-tower-balconies.webp": 32587066,
-  "maid-room-clearance-dubai-featured.webp": 35618218,
-  "maid-room-clearance-dubai-narrow-doorway.webp": 35110643,
-  "maid-room-clearance-dubai-overflow-store.webp": 4820731,
+  "junk-removal-for-property-managers-dubai-featured.webp": 7937362,
+  "junk-removal-for-property-managers-dubai-unit-corridor.webp": 7533757,
+  "junk-removal-for-property-managers-dubai-residential-block.webp": 33094438,
+  "diy-junk-removal-vs-professional-dubai-featured.webp": 4971224,
+  "diy-junk-removal-vs-professional-dubai-dumped-sofa.webp": 14356376,
+  "diy-junk-removal-vs-professional-dubai-loading-crew.webp": 4487485,
+  "baby-furniture-disposal-dubai-featured.webp": 37185810,
+  "baby-furniture-disposal-dubai-dismantled-cot.webp": 7491085,
+  "baby-furniture-disposal-dubai-nursery-corner.webp": 4713256,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
