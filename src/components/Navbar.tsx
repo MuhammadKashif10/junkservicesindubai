@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { HiMenu, HiX } from "react-icons/hi";
 import { Container } from "./Container";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo.webp";
 
 const NAV = [
   { to: "/", label: "Home" },

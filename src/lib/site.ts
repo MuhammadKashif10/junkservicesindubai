@@ -37,14 +37,14 @@ import {
   meydanContent,
   nadAlShebaContent,
 } from "./areaContent";
-import furniture from "@/assets/furniture.jpg";
-import appliance from "@/assets/appliance.jpg";
-import garbage from "@/assets/garbage.jpg";
-import garden from "@/assets/garden.jpg";
-import clearance from "@/assets/clearance.jpg";
-import mattress from "@/assets/mattress.jpg";
-import electronics from "@/assets/electronics.jpg";
-import hero from "@/assets/hero.jpg";
+import furniture from "@/assets/furniture.webp";
+import appliance from "@/assets/appliance.webp";
+import garbage from "@/assets/garbage.webp";
+import garden from "@/assets/garden.webp";
+import clearance from "@/assets/clearance.webp";
+import mattress from "@/assets/mattress.webp";
+import electronics from "@/assets/electronics.webp";
+import hero from "@/assets/hero.webp";
 
 export const SITE = {
   name: "Junk Services Dubai",

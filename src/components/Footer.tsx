@@ -4,7 +4,7 @@ import { FaWhatsapp, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/
 import { Container } from "./Container";
 import { FooterMap } from "./FooterMap";
 import { SITE, SERVICES, AREAS, serviceUrl, areaUrl, waLink, telLink } from "@/lib/site";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo.webp";
 
 export function Footer() {
   return (

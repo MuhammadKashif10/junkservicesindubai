@@ -7,7 +7,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FAQ } from "@/components/FAQ";
 import { faqPageJsonLd, webPageJsonLd, breadcrumbId } from "@/lib/schema";
 import { AREAS, FAQS, areaUrl, waLink } from "@/lib/site";
-import dubai from "@/assets/dubai.jpg";
+import dubai from "@/assets/dubai.webp";
 
 export function AreasPage({ title, description }: { title: string; description: string }) {
   return (

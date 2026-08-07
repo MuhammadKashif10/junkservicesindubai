@@ -11,8 +11,8 @@ import { BlogCard } from "@/components/blog/BlogCard";
 import { GoogleReviews } from "@/components/GoogleReviews";
 import { SITE, SERVICES, AREAS, FAQS, areaUrl, waLink, telLink } from "@/lib/site";
 import { latestPosts } from "@/lib/blog";
-import hero from "@/assets/hero.jpg";
-import dubai from "@/assets/dubai.jpg";
+import hero from "@/assets/hero.webp";
+import dubai from "@/assets/dubai.webp";
 
 const FEATURES = [
   { icon: FaClock, title: "Same Day Junk Removal", desc: "Book today, gone today with reliable same day junk removal dubai across all major areas." },

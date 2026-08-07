@@ -23,7 +23,7 @@ import {
   waLink,
   telLink,
 } from "@/lib/site";
-import dubai from "@/assets/dubai.jpg";
+import dubai from "@/assets/dubai.webp";
 
 export function generateStaticParams() {
   return AREAS.map((a) => ({ slug: a.slug }));

@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/seo";
 import { blogListingJsonLd, webPageJsonLd, breadcrumbId, BLOG_ID } from "@/lib/schema";
 import { SITE, waLink } from "@/lib/site";
 import { BLOG_POSTS, blogUrl } from "@/lib/blog";
-import dubai from "@/assets/dubai.jpg";
+import dubai from "@/assets/dubai.webp";
 
 const TITLE = `Blog | Junk Removal Tips & Guides for Dubai — ${SITE.name}`;
 const DESCRIPTION =

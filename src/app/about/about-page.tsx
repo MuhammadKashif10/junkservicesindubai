@@ -5,8 +5,8 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { webPageJsonLd, breadcrumbId, LOCALBUSINESS_ID } from "@/lib/schema";
 import { waLink } from "@/lib/site";
-import hero from "@/assets/hero.jpg";
-import furniture from "@/assets/furniture.jpg";
+import hero from "@/assets/hero.webp";
+import furniture from "@/assets/furniture.webp";
 
 const VALUES = [
   "On-time, every time",

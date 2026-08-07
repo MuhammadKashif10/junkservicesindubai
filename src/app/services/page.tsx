@@ -9,7 +9,7 @@ import { ServiceCard } from "@/components/ServiceCard";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FAQ } from "@/components/FAQ";
 import { SITE, SERVICES, FAQS, waLink } from "@/lib/site";
-import hero from "@/assets/hero.jpg";
+import hero from "@/assets/hero.webp";
 
 const TITLE = `Services | Junk, Furniture, Garbage & Waste Removal Dubai — ${SITE.name}`;
 const DESCRIPTION =
