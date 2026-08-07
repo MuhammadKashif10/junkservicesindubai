@@ -6,9 +6,11 @@ const nextConfig: NextConfig = {
   // separate Phase 3 cleanup item.
   eslint: { ignoreDuringBuilds: true },
 
-  // Serve modern formats first. next/image will negotiate AVIF → WebP → original
-  // per the request's Accept header, shrinking the local JPG/PNG assets 60–80%.
+  // Image optimization is disabled: next/image emits the source file as-is
+  // instead of routing through /_next/image. `formats` is retained but inert
+  // while `unoptimized` is true (no Accept-header negotiation happens).
   images: {
+    unoptimized: true,
     formats: ["image/avif", "image/webp"],
   },
 };
