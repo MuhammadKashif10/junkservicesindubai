@@ -1,11 +1,9 @@
 import { FaMapMarkerAlt } from "react-icons/fa";
 import { Container } from "./Container";
-
-// Single verified Google Business Profile location, shown identically on every
-// area page. No area-specific addresses, no hardcoded area names.
-const MAP_QUERY = "Al Safa Street 19 Dubai";
-const MAP_EMBED = `https://www.google.com/maps?q=${encodeURIComponent(MAP_QUERY)}&output=embed`;
-const MAP_DIRECTIONS = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(MAP_QUERY)}`;
+// Single verified Google Business Profile location from @/lib/location, shown
+// identically on every area page. No area-specific addresses, no hardcoded
+// area names, and no second copy of the map URLs.
+import { MAP_EMBED, MAP_DIRECTIONS } from "@/lib/location";
 
 export function AreaLocationSection() {
   return (

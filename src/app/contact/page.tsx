@@ -7,6 +7,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ContactForm } from "@/components/ContactForm";
 import { SITE, AREAS, waLink, telLink } from "@/lib/site";
+import { MAP_EMBED } from "@/lib/location";
 
 const TITLE = `Contact Us | Book Our Junk Removal Services — ${SITE.name}`;
 const DESCRIPTION =
@@ -97,8 +98,8 @@ export default function ContactPage() {
             <SectionHeading eyebrow="Send a Message" title="We'll get back fast" subtitle="Most responses go out within 15 minutes during business hours." center={false} />
             <div className="mt-6 overflow-hidden rounded-3xl border border-border shadow-soft">
               <iframe
-                title="Dubai map"
-                src="https://www.google.com/maps?q=Dubai&output=embed"
+                title="Our Dubai location — Street 19, Al Safa 1"
+                src={MAP_EMBED}
                 width="100%"
                 height="320"
                 loading="lazy"

@@ -5,7 +5,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { StickyCTA } from "@/components/StickyCTA";
 import { SITE, SERVICES, AREAS } from "@/lib/site";
-import { MAP_DIRECTIONS } from "@/lib/location";
+import { BUSINESS_ADDRESS, BUSINESS_COORDS, GOOGLE_MAPS_URL } from "@/lib/location";
 import { GOOGLE_REVIEWS, GOOGLE_REVIEW_COUNT, GOOGLE_AVERAGE_RATING } from "@/lib/googleReviews";
 import { ORGANIZATION_ID, LOCALBUSINESS_ID, serviceEntityId, websiteJsonLd } from "@/lib/schema";
 import "@/styles.css";
@@ -91,7 +91,7 @@ const organizationJsonLd = {
     height: 512,
   },
   sameAs: [
-    MAP_DIRECTIONS,
+    GOOGLE_MAPS_URL,
     "https://www.facebook.com/share/1JbSHknboq/",
   ],
   contactPoint: {
@@ -129,14 +129,11 @@ const localBusinessJsonLd = {
   description: SITE.tagline,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "19th St - Al Safa 1",
-    addressLocality: "Dubai",
-    addressCountry: "AE",
+    ...BUSINESS_ADDRESS,
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 25.17363,
-    longitude: 55.2407944,
+    ...BUSINESS_COORDS,
   },
   areaServed: AREAS.map((a) => ({
     "@type": "Place",

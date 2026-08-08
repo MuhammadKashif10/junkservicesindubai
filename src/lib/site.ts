@@ -62,7 +62,9 @@ export const SITE = {
   phoneDisplay: "+971 56 725 6386",
   whatsapp: "971567256386",
   email: "info@junkserviceindubai.com",
-  address: "Dubai, United Arab Emirates",
+  // Verified Google Business Profile address. Structured parts + coordinates
+  // live in ./location.ts; this is the visible one-line form.
+  address: "Street 19, Al Safa 1, Dubai, UAE",
   tagline:
     "Professional junk removal dubai services. Fast, affordable & same-day garbage removal, furniture disposal, waste collection, and junk pickup across all Dubai areas.",
 };
