@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 107 |
-| Remaining (Not Published) | 420 |
-| Completion percentage | 20.3% |
+| Published | 110 |
+| Remaining (Not Published) | 417 |
+| Completion percentage | 20.9% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 420 remain after the 2026-08-07 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~133 (68 flipped to Published — see [Sync log](#sync-log)) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 417 remain after the 2026-08-08 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~130 (71 flipped to Published — see [Sync log](#sync-log)) |
 | Informational + Comparison remaining | 287 |
 
-Completion % = Published ÷ (Published + Remaining) = 107 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-07.
+Completion % = Published ÷ (Published + Remaining) = 110 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-08.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -1205,6 +1205,77 @@ newest entry at the end (entries run oldest first, matching the order they were 
     been contaminated** by the 2026-08-06 contradiction finding: ART-070 states "There is no basement or loft" in
     its body, so the "loft" half of that row falls under the same block as C01 #19. **C06 #13, C09 #24 and C10 #6
     must not be written** under the standing §21 rule.
+- **2026-08-08** — Published ART-108 "coffee table removal dubai" (C02 #25, Priority 3, Transactional), ART-109
+  "chair disposal dubai" (C02 #19, Priority 3, Transactional) and ART-110 "bed bug infested furniture disposal
+  dubai" (C02 #28, Priority 3, Transactional). All three flipped `Not Published` → `Published`. Updated Summary:
+  Published 107→110, Remaining 420→417, Completion 20.3%→20.9%. Registry roadmap-progress figure 80/500→83/500
+  (16.0%→16.6%). **Process followed correctly:** this file, `ARTICLE_REGISTRY.md` and `ARTICLE_STANDARDS.md` were
+  all read in full before topic selection and drafting, continuing directly from the previous entry's "Next up"
+  list, which named exactly these three rows plus #24 as the cheapest unchecked Cluster 02 Priority-3 Transactional
+  rows.
+  - **All three rows were re-checked at write time rather than trusted from the previous entry's note**, per the
+    standing lesson that a "stays open" annotation is only as current as its date (2026-08-07 entry). All three
+    were confirmed genuinely unclaimed: zero "chair disposal/removal/collection" ownership at tag, heading, title
+    or `seoTitle` level anywhere (only a dining-set-scoped H3 on ART-030); zero "coffee table" hits outside two
+    passing mentions; zero "bed bug"/"infested" ownership anywhere, with ART-070's pest clause and ART-008's
+    mattress-scoped bed bug material both re-confirmed as too thin to block.
+  - **C02 #24 "armchair disposal dubai" was deliberately skipped, not missed, and is a new kind of block worth
+    recording alongside the 2026-08-06 "contradiction block" category.** ART-068 `single-item-junk-removal-dubai`
+    does not claim the phrase at title, slug, `seoTitle` or tag level, but it uses a single armchair as its running
+    example throughout: featured image, opening line ("One broken armchair does not feel like enough..."), three of
+    its images and one FAQ. This is **thematic/imagery ownership**, distinct from both the tag-level block (C02 #17
+    dresser) and the title-level block (C01 #23/#24) criteria already in use. Taking both "chair disposal dubai"
+    and "armchair disposal dubai" in the same session risked self-cannibalizing on an already-blurry line, so only
+    the broader row (#19) was taken. Left `Not Published`, annotated in the Cluster 02 table with a defensible
+    future angle (upholstered lounge-chair mechanics: fabric/foam condition, donation eligibility, single-person
+    lift difficulty from shape rather than weight) that ART-068 never attempts, flagged for a scoping decision
+    rather than suppressed unilaterally.
+  - **The batch is differentiated by axis, drawn from one cluster on purpose.** All three are Cluster 02 Priority-3
+    Transactional rows, and none share a noun or a mechanic: ART-108 owns *material* (marble/glass weight versus
+    footprint), ART-109 owns *quantity* (single chair / matched set / stack, each priced differently), and ART-110
+    owns *sequence* (containment before a shared corridor, not material or item type at all). No same-batch overlap
+    risk beyond the armchair adjacency already resolved by skipping C02 #24.
+  - **ART-108 deliberately does not restate ART-086's volume-vs-weight pricing mechanic or ART-067's truck-capacity
+    content**, linking up to both. **ART-109 deliberately scopes out office chairs on castors**, already owned by
+    ART-021's dedicated H3 "Office Chairs and Seating" (the C05 #7 block recorded 2026-07-28), and links to it
+    rather than restating it. **ART-110 deliberately scopes out mattress-specific bed bug handling**, already
+    covered in ART-008, and hands that case back by link; it also states explicitly, as its own scope boundary,
+    that a removal crew handles disposal only and never diagnosis or pest treatment, the same discipline already
+    used for data destruction (ART-057) and probate advice (ART-076).
+  - **§21/§38 discipline held**: ART-110 names no pest control company, product, chemical or treatment method
+    anywhere, framing the crew's role strictly as wrapping, lifting and disposal. No `municipal*` hit anywhere in
+    the batch, enforced by the QA gate script.
+  - Full `ARTICLE_STANDARDS.md` §42 gate run via `.qagate.cjs` (updated with this batch's `SLUGS`/`SOURCE_IDS`) and
+    passed for all three after two fix passes. First pass found 10 defects: five banned §17 filler words across the
+    batch ("actually" ×1, "clearly" ×1, "simply" ×3) and three missing structural-variety blocks (chair-disposal-
+    dubai had no `table`; bed-bug-infested-furniture-disposal-dubai had no `ol`, `table` or `groups`). **A second
+    pass caught a new trap: two of the filler-word replacements ("really" ×2) were themselves on the §17 banned
+    list**, worth carrying forward as its own check — a filler-word fix must be re-run against the same list, not
+    assumed clean because it replaced a flagged word. The three missing blocks were added as genuine content (a
+    chair-quantity pricing table, a furniture-type `groups` block, a condition-routing table, a preparation `ol`)
+    rather than filler, which lifted ART-110's H2 count from 6 to 7 and word count from 833 to 1,099. Second gate
+    run passed clean; see `ARTICLE_REGISTRY.md` ART-108/109/110 for the full result and image report.
+  - **Image pipeline finding worth carrying forward: `sharp`'s `position: "attention"` crop strategy misjudged
+    subject location on this batch's mostly-portrait (1200×1800) sources when force-fit to the 1400×788 landscape
+    box**, cropping the chair out of ART-109's featured image entirely on the first attempt and zooming ART-108's
+    featured image into an unrecognisable close-up of wood grain. Switching to `position: "center"` fixed every
+    image on the first retry. Prefer `"center"` over `"attention"` for portrait-to-landscape conversions unless the
+    subject is known to sit off-centre in the source.
+  - **Next up** (documented order): Cluster 02 Priority 3's remaining open Transactional rows are **#17 `dresser
+    removal dubai`** (already blocked, see the 2026-08-07 entry — skip) and the grep-verified-clean list from
+    2026-08-05: **C03 #20 `stove and cooktop disposal dubai`**, **C04 #25 `studio apartment clearance dubai`** and
+    **C04 #27 `furnished apartment clearance dubai`**. **C03 #20 was re-checked this session and found blocked**,
+    reversing the 2026-08-05 "grep-verified" note: ART-073 `oven-removal-dubai`'s own `title` and `seoTitle` read
+    "Electric & Gas Oven **Collection**" / "...Ovens, Cookers and Hobs", it carries a dedicated H2 "Which Ovens,
+    Cookers and Hobs Get Collected" with a table row for "Gas hob / cooktop", and "stove"/"cooktop" are synonyms for
+    "hob" that the 2026-08-05 grep missed by searching only the literal strings. **This is the same stale-reservation
+    lesson the 2026-08-07 entry already recorded — a "grep-verified" note is only as current as the article set it
+    was checked against, and a synonym family (stove/cooktop/hob) can defeat a literal-string grep even when the
+    check was genuinely run.** C03 #20 is now a suppression candidate pointing at `/blog/oven-removal-dubai`. C04
+    #25 and #27 remain unchecked this session and are the cheapest next picks. After Cluster 02, Cluster 01
+    Priority 3's Informational tail (#27–#35) is next in cluster order. **C02 #24 `armchair disposal dubai`** stays
+    open pending the scoping decision above. **C06 #13, C09 #24 and C10 #6 must not be written** under the standing
+    §21 rule, and **C01 #19, C03 #20 and C10 #5 are all suppression candidates.**
 
 ---
 
@@ -1459,16 +1530,16 @@ Pillar: `/furniture-removal-dubai/` (**live** — expand, don't rebuild). Phase 
 | 16 | bookshelf removal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-05 as ART-101 `bookshelf-removal-dubai`, the highest-priority open **Transactional** row left anywhere once every P1/P2 row in C01–C05 and C09 was checked and found blocked. "bookshelf"/"bookcase" returned only incidental non-tag mentions. Organised around the *contents outweighing the frame*: two loads, not one. Flat-pack coverage is scoped to bookcase-specific failure modes and hands the general case to ART-026. Leaves #17, #23 and #25 open) |
 | 17 | dresser removal dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-07** — a dresser *is* a chest of drawers, and ART-026 `wardrobe-removal-dubai` owns that item: a dedicated `table` row "Chest of drawers / tallboy" with its own handling note, plus "a single chest of drawers" used twice as the canonical low-end example in both its pricing section and its pricing FAQ, and again in its `finalThoughts`. Same shape as the already-recorded blocks on #18 and #27. **Suppression candidate** pointing at `/blog/wardrobe-removal-dubai`) |
 | 18 | cabinet removal dubai | Transactional | Medium | 3 | Not Published |
-| 19 | chair disposal dubai | Transactional | Medium | 3 | Not Published |
+| 19 | chair disposal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-08 as ART-109 `chair-disposal-dubai`. Checked and cleared: zero "chair disposal/removal/collection" hits as a tag, heading, title or `seoTitle` anywhere; only a dining-set-scoped H3 on ART-030. Deliberately scoped **out** office chairs on castors, already owned by ART-021's dedicated H3. Differentiated from single-item pricing (ART-068) by *quantity*: single chair / matched set / stack, each priced differently) |
 | 20 | rug and carpet disposal dubai | Transactional | Medium | 3 | Published |
 | 21 | garden furniture disposal dubai | Transactional | Medium | 3 | Not Published |
 | 22 | patio furniture removal dubai | Transactional | Medium | 3 | Not Published |
 | 23 | baby furniture disposal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-07 as ART-107 `baby-furniture-disposal-dubai`, taken from the 2026-08-05 grep-verified cleared-and-unwritten list and re-verified genuinely empty: zero "baby furniture"/"nursery furniture" hits sitewide and zero baby, cot or nursery FAQs among 797 live FAQ questions. Organised around baby furniture being sorted on **history rather than condition** — an item in perfect order may still not be safe to pass on — which is a question no other furniture article on the site asks. **Consumes #39 below**) |
-| 24 | armchair disposal dubai | Transactional | Medium | 3 | Not Published |
-| 25 | coffee table removal dubai | Transactional | Medium | 3 | Not Published |
+| 24 | armchair disposal dubai | Transactional | Medium | 3 | Not Published (**checked and deliberately skipped 2026-08-08** — not blocked at title/tag level, but ART-068 `single-item-junk-removal-dubai` uses a single armchair as its running example throughout: featured image, opening line, three of its images and one FAQ. That is thematic/imagery ownership rather than intent ownership, but taking both "chair disposal dubai" and this row in the same session risked self-cannibalizing on an already-blurry line, so only the broader "chair disposal dubai" (#19) was taken this batch. Flagged for a scoping decision before it is written: a defensible angle is upholstered lounge-chair mechanics (fabric/foam condition, donation eligibility, single-person lift difficulty from shape rather than weight) that ART-068 never attempts) |
+| 25 | coffee table removal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-08 as ART-108 `coffee-table-removal-dubai`. Checked and cleared: zero "coffee table" hits anywhere outside one passing mention each in the furniture service page's item list and `junk-removal-truck-dubai`'s pricing example. Organised around material rather than size: a marble or glass top is heavier than its footprint suggests, which differentiates it from ART-002's general truck-fraction pricing model. Links up to ART-086 and ART-067 rather than restating their pricing/volume mechanics) |
 | 26 | bunk bed removal dubai | Transactional | Medium | 3 | Not Published |
 | 27 | flat pack furniture disposal dubai | Transactional | Medium | 3 | Not Published |
-| 28 | bed bug infested furniture disposal dubai | Transactional | Medium | 3 | Not Published |
+| 28 | bed bug infested furniture disposal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-08 as ART-110 `bed-bug-infested-furniture-disposal-dubai`. Re-checked and cleared: ART-070 still gives pests only one clause inside a list (per the 2026-07-26 note), and ART-008 discusses bed bugs but scoped strictly to mattresses. This article is scoped to upholstered furniture generally and hands the mattress-specific case back to ART-008 by link. Organised around sequence — containment before the piece crosses a shared corridor or lift — rather than material, and states explicitly that a removal crew handles disposal only, never pest diagnosis or treatment) |
 | 29 | sell vs donate vs dispose old furniture | Comparison | Medium | 3 | Not Published |
 | 30 | heavy furniture removal without lift | Informational | Medium | 3 | Not Published |
 | 31 | can you throw furniture in the dumpster in dubai | Informational | Medium | 3 | Not Published |

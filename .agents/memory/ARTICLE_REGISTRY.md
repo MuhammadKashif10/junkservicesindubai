@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 107 |
-| Published Articles | 107 |
+| Total Articles | 110 |
+| Published Articles | 110 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 16.0% (80 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 16.6% (83 / 500) |
 
-**Why "Completion Percentage" isn't just 107/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 107 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **80** target
+**Why "Completion Percentage" isn't just 110/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 110 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **83** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 80/500 as the honest "roadmap
-progress" figure; use 107 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 83/500 as the honest "roadmap
+progress" figure; use 110 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -160,6 +160,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-105 | junk removal for property managers dubai | junk-removal-for-property-managers-dubai | C01 | Published | 2026-08-07 | 2026-08-07 | 1,396 |
 | ART-106 | diy junk removal vs professional service | diy-junk-removal-vs-professional-dubai | C01 | Published | 2026-08-07 | 2026-08-07 | 1,331 |
 | ART-107 | baby furniture disposal dubai | baby-furniture-disposal-dubai | C02 | Published | 2026-08-07 | 2026-08-07 | 1,321 |
+| ART-108 | coffee table removal dubai | coffee-table-removal-dubai | C02 | Published | 2026-08-08 | 2026-08-08 | 1,347 |
+| ART-109 | chair disposal dubai | chair-disposal-dubai | C02 | Published | 2026-08-08 | 2026-08-08 | 1,085 |
+| ART-110 | bed bug infested furniture disposal dubai | bed-bug-infested-furniture-disposal-dubai | C02 | Published | 2026-08-08 | 2026-08-08 | 1,099 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -4291,6 +4294,133 @@ downstairs shoot).
   (Openverse, two results, both archival), `freight elevator` (Pexels, returns cargo ships, bridges and grain
   elevators, no building lifts at all). Consistent with the standing note that literal short queries outperform
   descriptive ones.
+
+---
+
+### ART-108 — coffee-table-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | coffee table removal dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #25, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/coffee-table-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-08 |
+| Last Updated Date | 2026-08-08 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 4 in-body links (`/blog/junk-removal-cost-dubai`, `/blog/junk-recycling-donation-dubai`, `/blog/single-item-junk-removal-dubai`, `/services/furniture-removal-dubai`) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, arabian-ranches, mudon |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/coffee-table-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Coffee Table Removal Dubai \| Glass, Marble & Wood (49 chars) |
+| Meta Description | Coffee table removal in Dubai explained: how glass and marble tops are handled, which legs come off, what changes the price, and where a table goes afterwards. (159 chars) |
+| Word Count | 1,347 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C02 #25 "coffee table removal dubai", taken from the 2026-08-05 grep-verified cleared-and-unwritten list and re-verified genuinely empty this session: zero "coffee table" hits anywhere in `blogContent.ts`/`serviceContent.ts`/`areaContent.ts` outside one passing mention in the furniture service page's living-room item list and one line in `junk-removal-truck-dubai`'s pricing example. The organising claim is that a coffee table is priced on **material, not size**: a marble or thick glass top is heavier than its footprint suggests, which is the article's differentiator from the general truck-fraction pricing model in ART-002. Contributions: a four-row `table` on which leg styles come apart cleanly (hairpin, screw-in, welded, fixed pedestal), a `groups` block on donate/recycle/dispose routing, and the villa-driveway-vs-tower-lift access framing already established for other furniture articles. Deliberately does **not** restate ART-086's volume-vs-weight pricing mechanic or ART-067's truck-capacity content, linking up to both rather than repeating them. Cross-linked with the same-batch ART-109 (chair-disposal-dubai) via `relatedArticles`. |
+
+### ART-109 — chair-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | chair disposal dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #19, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/chair-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-08 |
+| Last Updated Date | 2026-08-08 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 2 in-body links (`/blog/office-furniture-removal-dubai`, `/services/furniture-removal-dubai`) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, dubai-hills-estate, the-springs |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/chair-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Chair Disposal Dubai \| Single Chairs, Sets & Stacks (51 chars) |
+| Meta Description | Chair disposal in Dubai explained: how single chairs and full sets are collected, what decides donation over disposal, and what changes the price. (146 chars) |
+| Word Count | 1,085 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C02 #19 "chair disposal dubai". Checked at every layer before drafting: zero "chair disposal", "chair removal" or "chair collection" hits as a tag, heading, title or `seoTitle` anywhere in the three content files; the only prior coverage is an H3 "Dining Table and Chair Removal" inside ART-030 (`old-furniture-removal-dubai`), which is a dining-set-scoped subsection rather than dedicated chair coverage, and a "Dining Tables and Chairs" H3 in the same article. This article deliberately scopes **out** office chairs on castors, since ART-021 `office-furniture-removal-dubai` already carries a dedicated H3 "Office Chairs and Seating" plus "office chair removal Dubai" as a verbatim tag (the same block the roadmap recorded against C05 #7 on 2026-07-28); the body states this boundary explicitly and links to ART-021 rather than restating it. **A sibling `armchair disposal dubai` (C02 #24) was considered and deliberately not taken in this batch**: ART-068 `single-item-junk-removal-dubai` uses a single armchair as its running example throughout (featured image, intro, three of its images and one FAQ), which is thematic/imagery ownership rather than title-level ownership, but taking both "chair" and "armchair" as separate URLs in one session risked self-cannibalization on an already-blurry line. Left `Not Published`, flagged in `KEYWORD_ROADMAP.md` for a scoping decision before it is written. Organising structure: a three-row `table` splitting single chair / matched set / mixed stack by pricing basis, differentiating this article from ART-068 by *quantity* rather than by item. Cross-linked with the same-batch ART-108 (coffee-table-removal-dubai) via `relatedArticles`. |
+
+### ART-110 — bed-bug-infested-furniture-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | bed bug infested furniture disposal dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #28, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/bed-bug-infested-furniture-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-08 |
+| Last Updated Date | 2026-08-08 |
+| Internal Links Added | 10 (5 services + 5 areas) + 3 relatedArticles + 4 in-body links (`/blog/mattress-removal-dubai`, `/blog/sofa-removal-dubai`, `/blog/junk-removal-for-property-managers-dubai`, `/services/furniture-removal-dubai`) |
+| Related Service Pages | furniture-removal-dubai, sofa-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, downtown-dubai, jbr |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/bed-bug-infested-furniture-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Bed Bug Infested Furniture Disposal Dubai \| Safe Removal (56 chars) |
+| Meta Description | How infested furniture is disposed of safely in Dubai: wrapping and bagging before it leaves the room, what is never donated, and what a crew won't do. (151 chars) |
+| Word Count | 1,099 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C02 #28 "bed bug infested furniture disposal dubai", left open since the 2026-07-26 entry recorded that ART-070 `garage-clean-out-dubai` gives pests one clause inside a list with no dedicated section. Re-checked this session: zero hits for "bed bug" or "infested" as a tag, heading, title or `seoTitle` anywhere; ART-008 `mattress-removal-dubai` discusses bed bugs but scoped strictly to mattresses (one paragraph plus one FAQ), so this article is explicitly scoped to **upholstered furniture generally** (sofas, armchairs, upholstered chairs) and hands the mattress-specific case back to ART-008 by in-body link rather than restating it. The organising claim is sequence, not material: containment happens **before** the piece crosses a shared corridor or lift, which is the spine of the whole article. Written with an explicit scope boundary stating a removal crew handles disposal only, never diagnosis or pest treatment, which is a licensed pest control specialist's job — this keeps the business from being framed as offering a service it does not provide, the same discipline used for data destruction (ART-057) and probate advice (ART-076). §21/§38 discipline: no pest control company, product or treatment method is named anywhere. Structure: a `groups` block on which furniture types this applies to, a `table` contrasting confirmed-infestation vs merely-worn condition and their different routes, and a closing `ol` on preparing for a wrapped collection — the three structural blocks were added in a fix pass after the first gate run flagged their absence (see QA Gate Result below). |
+
+**QA Gate Result (§42) — ART-108/109/110:** Full 18-point gate run via `.qagate.cjs` (updated with this batch's
+`SLUGS`/`SOURCE_IDS`) and passed after two fix passes. `npm run build` (via `next build`) confirmed green with all
+three routes in the SSG output — **169 static pages, up from 166; 110 blog paths, up from 107**. Word counts
+1,347 / 1,085 / 1,099. `quickAnswer` 49 / 55 / 50 words, all inside the 40–60 band. Meta
+title lengths 49 / 51 / 56 and meta description lengths 159 / 146 / 151, all inside the gate's 45–62 and 138–160
+bands. Zero em dashes across all three, zero banned CTA phrases, zero `AED` figures, zero `municipal*` hits, all
+links/images/metadata verified unique via the automated checks.
+
+The first gate pass found 10 defects: **banned §17 filler words** — "actually" ×1 (coffee table intro), "clearly"
+×1 (coffee table body), "simply" ×2 (chair body), "actually" ×1 and "simply" ×1 (bed bug body) — and **three missing
+structural-variety blocks**: chair-disposal-dubai had no `table` block, bed-bug-infested-furniture-disposal-dubai had
+no `ol`, `table` or `groups` block. All filler words were replaced (a second pass then caught that two of the
+replacement words, "really" ×2, were themselves on the §17 list — worth noting as its own small trap: a banned-word
+fix can introduce a different banned word if the replacement is not itself checked against the list). The three
+missing blocks were added as genuine content (a chair-quantity pricing `table`, a furniture-type `groups` block, a
+condition-routing `table`, and a preparation `ol`) rather than as filler, which also lifted bed-bug-infested-
+furniture-disposal-dubai's H2 count from 6 to 7 and its word count from 833 to 1,099. Second gate run passed clean
+on both articles.
+
+**Image Sourcing Report (§40, requirement 15) — ART-108/109/110:** all 9 images from **Pexels** under the Pexels
+License (free commercial use, no attribution required). Sourced via `WebFetch` on `pexels.com/search/<query>/`
+pages, since `curl` returned HTTP 403 to both `pexels.com` and `pixabay.com` search pages in this session's
+environment (`images.pexels.com` itself answered `curl` with HTTP 200 for the actual downloads, consistent with the
+2026-08-07 finding). Every candidate ID was checked against a full extract of every Pexels/Pixabay ID previously
+recorded in this file (252 IDs) before download, both for exact matches and the ±200 same-shoot proximity heuristic.
+Two exact-match collisions were caught this way and replaced before any image work was done: a "man carrying a
+table" candidate (`7218595`, already recorded against ART-105) and a "chairs piled outside a shed" candidate
+(`9714795`, already recorded). Conversion was done locally with `sharp`, resized to 1400×788 with `fit: "cover"` and
+`position: "center"` (not `"attention"`, which on this batch's mostly-portrait 1200×1800 sources picked
+low-information regions — cropping the chair out of the chair-disposal featured image entirely on the first attempt
+and zooming the coffee-table featured image into an unrecognisable close-up; `"center"` produced correct results on
+every image on the first retry and is worth preferring over `"attention"` for portrait-to-landscape conversions
+going forward).
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-108 Featured | Square wooden coffee table with a hairpin leg bracket beside a leather sofa and armchair | Pexels photo `18288703` — Pexels License | `public/blog/coffee-table-removal-dubai-featured.webp` (103KB, 1400×788) | "Square wooden coffee table with an angled black hairpin leg bracket standing on a rug beside a leather sofa and armchair" | `coffee-table-removal-dubai-featured.webp` |
+| ART-108 Inline 1 | Close-up of a glass coffee table corner on a wooden shelf with a brass leg and a book | Pexels photo `5825721` — Pexels License | `public/blog/coffee-table-removal-dubai-glass-top.webp` (39KB, 1400×788) | "Close-up of a glass coffee table corner resting on a wooden shelf with a brass leg beside a hardback book on a patterned rug" | `coffee-table-removal-dubai-glass-top.webp` |
+| ART-108 Inline 2 | Wooden coffee table with thin hairpin legs holding a vase of flowers and a straw hat | Pexels photo `8678699` — Pexels License | `public/blog/coffee-table-removal-dubai-hairpin-legs.webp` (27KB, 1400×788) | "Wooden coffee table with thin black hairpin legs holding a glass vase of flowers and a straw hat, beside a white sofa" | `coffee-table-removal-dubai-hairpin-legs.webp` |
+| ART-109 Featured | Vintage wooden chair with a green upholstered seat and back against a wood-panelled wall | Pexels photo `15948887` — Pexels License | `public/blog/chair-disposal-dubai-featured.webp` (85KB, 1400×788) | "Vintage wooden chair with a green upholstered seat and backrest standing against a textured wood-panelled wall" | `chair-disposal-dubai-featured.webp` |
+| ART-109 Inline 1 | Jumbled pile of worn plastic stadium-style chair seats with metal frames | Pexels photo `12594623` — Pexels License | `public/blog/chair-disposal-dubai-scrap-pile.webp` (29KB, 1400×788) | "Pile of worn plastic stacking chair seats with metal frames jumbled together, showing cracked and faded surfaces" | `chair-disposal-dubai-scrap-pile.webp` |
+| ART-109 Inline 2 | Blue and tan plastic stacking chairs piled against a brick wall in a cluttered storeroom | Pexels photo `34889783` — Pexels License | `public/blog/chair-disposal-dubai-stacked-storage.webp` (149KB, 1400×788) | "Blue and tan plastic stacking chairs piled against a brick wall in a cluttered storage area with shelving in the background" | `chair-disposal-dubai-stacked-storage.webp` |
+| ART-110 Featured | Cream upholstered two-seat sofa with worn, sun-faded cushions in a bright panelled room | Pexels photo `13086783` — Pexels License | `public/blog/bed-bug-infested-furniture-disposal-dubai-featured.webp` (60KB, 1400×788) | "Cream upholstered two-seat sofa with worn, sun-faded cushions standing in a bright room beside a white column" | `bed-bug-infested-furniture-disposal-dubai-featured.webp` |
+| ART-110 Inline 1 | Close-up of a stained, sun-faded velvet armchair back showing patchy discolouration | Pexels photo `10941238` — Pexels License | `public/blog/bed-bug-infested-furniture-disposal-dubai-worn-upholstery.webp` (58KB, 1400×788) | "Close-up of a stained and sun-faded velvet armchair back showing patchy discolouration across the fabric" | `bed-bug-infested-furniture-disposal-dubai-worn-upholstery.webp` |
+| ART-110 Inline 2 | Two people in aprons and gloves wrapping a wooden table in clear plastic sheeting | Pexels photo `7256204` — Pexels License | `public/blog/bed-bug-infested-furniture-disposal-dubai-wrapping.webp` (117KB, 1400×788) | "Two people in aprons and gloves wrapping a wooden table in clear plastic sheeting inside a room before moving it" | `bed-bug-infested-furniture-disposal-dubai-wrapping.webp` |
+
+**Rejected/avoided image candidates this session:**
+- Pexels `29244012` — **rejected**: close-up of a person field-stripping a firearm, surfaced under a "marble table
+  heavy" query with no relevance to the article; recorded here as an example of an off-topic ID a broad query can
+  return.
+- Pexels `11461004` — **rejected**: a building demolition scene, out of scope per the `CLAUDE.md`
+  construction/demolition boundary even as an incidental background image.
+- The `7217xxx`–`7218xxx` "movers carrying furniture" shoot — **avoided rather than mined further**, confirmed
+  heavily used already (ART-105's inline images and other prior articles sit inside this same ID range); several
+  clean-looking candidates from it were passed over in favour of a fresh search rather than risking a same-shoot
+  read even where the exact ID was not yet recorded.
+- A cafe interior candidate (`33500816`, round coffee table) — **rejected** for visible branded takeaway cup
+  signage in the background, the same defect class recorded against ART-107's rejected candidates.
 
 ---
 

@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "junk-removal-for-property-managers-dubai",
-  "diy-junk-removal-vs-professional-dubai",
-  "baby-furniture-disposal-dubai",
+  "coffee-table-removal-dubai",
+  "chair-disposal-dubai",
+  "bed-bug-infested-furniture-disposal-dubai",
 ];
 
 
@@ -17,20 +17,19 @@ const SLUGS = [
 // lets the gate catch the one reuse class md5 and path checks cannot see: the
 // same stock photo (or another frame from the same shoot) already live on
 // another article under a different crop and filename.
-// This batch returned to the Pexels pipeline: pexels.com answered HTTP 200 to
-// curl throughout the session, unlike the 2026-08-05 batch which fell back to
-// Openverse. The IDs below are therefore Pexels photo IDs, and the ±200
-// same-shoot proximity heuristic is meaningful again for them.
+// This batch used the Pexels search pipeline via WebFetch (curl returned 403 to
+// pexels.com search pages in this environment, but images.pexels.com itself
+// answered 200, and WebFetch could read the search result pages directly).
 const SOURCE_IDS = {
-  "junk-removal-for-property-managers-dubai-featured.webp": 7937362,
-  "junk-removal-for-property-managers-dubai-unit-corridor.webp": 7533757,
-  "junk-removal-for-property-managers-dubai-residential-block.webp": 33094438,
-  "diy-junk-removal-vs-professional-dubai-featured.webp": 4971224,
-  "diy-junk-removal-vs-professional-dubai-dumped-sofa.webp": 14356376,
-  "diy-junk-removal-vs-professional-dubai-loading-crew.webp": 4487485,
-  "baby-furniture-disposal-dubai-featured.webp": 37185810,
-  "baby-furniture-disposal-dubai-dismantled-cot.webp": 7491085,
-  "baby-furniture-disposal-dubai-nursery-corner.webp": 4713256,
+  "coffee-table-removal-dubai-featured.webp": 18288703,
+  "coffee-table-removal-dubai-glass-top.webp": 5825721,
+  "coffee-table-removal-dubai-hairpin-legs.webp": 8678699,
+  "chair-disposal-dubai-featured.webp": 15948887,
+  "chair-disposal-dubai-scrap-pile.webp": 12594623,
+  "chair-disposal-dubai-stacked-storage.webp": 34889783,
+  "bed-bug-infested-furniture-disposal-dubai-featured.webp": 13086783,
+  "bed-bug-infested-furniture-disposal-dubai-worn-upholstery.webp": 10941238,
+  "bed-bug-infested-furniture-disposal-dubai-wrapping.webp": 7256204,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

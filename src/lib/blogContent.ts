@@ -31975,7 +31975,805 @@ const babyFurnitureDisposalDubai: BlogPost = {
   ],
 };
 
+const coffeeTableRemovalDubai: BlogPost = {
+  slug: "coffee-table-removal-dubai",
+  title: "Coffee Table Removal Dubai: Glass, Marble and Wood Handled Right",
+  excerpt:
+    "A coffee table looks like the simplest piece in the room, but glass tops crack, marble is heavier than it looks, and hairpin legs only unscrew if nobody has painted over the fixings. Here is how removal works in practice.",
+  seoTitle: "Coffee Table Removal Dubai | Glass, Marble & Wood",
+  seoDescription:
+    "Coffee table removal in Dubai explained: how glass and marble tops are handled, which legs come off, what changes the price, and where a table goes afterwards.",
+  featuredImage: "/blog/coffee-table-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Square wooden coffee table with an angled black hairpin leg bracket standing on a rug beside a leather sofa and armchair",
+  category: "Guides",
+  tags: [
+    "coffee table removal Dubai",
+    "glass table disposal Dubai",
+    "marble table removal Dubai",
+    "living room furniture removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-08",
+  updatedAt: "2026-08-08",
+  intro:
+    "A coffee table is small enough to look like a five-minute job and awkward enough to prove that assumption wrong. This guide covers how glass, marble and wood tops are each handled, which legs come apart and which do not, and what changes the price of a collection.",
+  quickAnswer:
+    "Yes, coffee tables are collected as a routine booking in Dubai, whole or dismantled. Glass and marble tops are padded and carried flat rather than tilted, removable legs are unscrewed where the fixings allow, and a table in good condition is usually set aside for donation rather than disposal.",
+  body: [
+    { kind: "h2", text: "What Coffee Table Removal Involves" },
+    {
+      kind: "p",
+      spans: [
+        "A crew treats a coffee table as two problems, not one: the top and the base. The top decides how carefully the piece has to be carried, and the base decides whether it travels as one unit or comes apart first.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Most Dubai living rooms hold one of three types: a solid wood or engineered-wood table on fixed or hairpin legs, a glass-topped table on a metal or wood frame, and a marble or stone-topped table, often on a pedestal base. Each is priced and handled the same way in terms of booking, but differently on the day.",
+      ],
+    },
+
+    { kind: "h2", text: "Why a Small Table Can Be Deceptively Heavy" },
+    {
+      kind: "p",
+      spans: [
+        "Furniture is generally priced on the space it fills in the truck, not what it weighs, which is why a coffee table catches people out. A marble or thick glass top can be genuinely heavy for its size while barely using any load volume, and that mismatch is the single most common surprise on a coffee table booking.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This is worth flagging when you book rather than discovering on the day. Mention the top material and, if you know it, roughly how thick it is, so the crew brings enough people and the right padding rather than improvising at the door. Our guide to ",
+        { text: "junk removal costs in Dubai", href: "/blog/junk-removal-cost-dubai" },
+        " covers how loads are priced more generally.",
+      ],
+    },
+
+    { kind: "h2", text: "Glass and Marble Tops Need Their Own Handling" },
+    {
+      kind: "p",
+      spans: [
+        "A glass or marble top is never tilted onto an edge and dragged, because that is exactly the motion that turns a hairline chip into a crack that runs the length of the piece. It is lifted flat, kept flat through the doorway or lift, and padded on both faces before it goes anywhere near a stairwell.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/coffee-table-removal-dubai-glass-top.webp",
+      alt: "Close-up of a glass coffee table corner resting on a wooden shelf with a brass leg beside a hardback book on a patterned rug",
+      caption:
+        "A glass top is carried flat and padded on both faces, never tilted onto an edge.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Marble behaves differently but gets the same respect. It does not chip as easily as glass along an edge, but it can crack across its width if it is lifted from one corner while unsupported at the other end, especially on a thinner decorative slab rather than a structural worktop cut. Two-person lifts are standard for anything in stone.",
+      ],
+    },
+
+    { kind: "h2", text: "Which Legs Come Off and Which Do Not" },
+    {
+      kind: "p",
+      spans: [
+        "Whether a table travels whole or in pieces depends entirely on how the legs are attached, and this is the detail worth checking before the crew arrives if you want the table kept rather than disposed of.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Leg type", "How it is handled", "What to expect"],
+      rows: [
+        [
+          "Hairpin or bolt-on metal legs",
+          "Unscrewed from the underside where the fixings are accessible",
+          "Usually comes apart cleanly if the screws have not rusted or been overtightened",
+        ],
+        [
+          "Screw-in wooden legs",
+          "Twisted out by hand or with a wrench",
+          "Common on flat-pack tables, sometimes stiff after years in place",
+        ],
+        [
+          "Welded metal frame",
+          "Carried as one rigid piece",
+          "No disassembly possible, so access is measured for the whole shape",
+        ],
+        [
+          "Fixed pedestal or trestle base",
+          "Top lifted off separately where it is not fixed down",
+          "Common on marble tables, and the heaviest single piece of the job",
+        ],
+      ],
+      caption:
+        "Hairpin and screw-in legs are the two styles most likely to come off, which is worth knowing if the table is being kept.",
+    },
+    {
+      kind: "image",
+      src: "/blog/coffee-table-removal-dubai-hairpin-legs.webp",
+      alt: "Wooden coffee table with thin black hairpin legs holding a glass vase of flowers and a straw hat, beside a white sofa",
+      caption:
+        "Hairpin legs are usually the easiest style to remove, provided the fixing screws are not painted over or seized.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A fixing that has been painted over or tightened past its thread often shears rather than turns, and forcing it is how a table meant for donation ends up as scrap instead. If the table is being kept, it is worth confirming with the crew that it is being dismantled for reuse rather than disposal, since the two are handled with different levels of care.",
+      ],
+    },
+
+    { kind: "h2", text: "Getting a Coffee Table Out of an Apartment or Villa" },
+    {
+      kind: "p",
+      spans: [
+        "Size is rarely the problem in a Dubai tower. A coffee table clears a service lift far more easily than a sofa or wardrobe does, so the constraint is usually the top rather than the floor plan: a marble slab still needs two people and a flat carry even when the lift itself is no trouble.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a villa in a community such as Arabian Ranches or Mudon, direct driveway access removes the lift question entirely, and a solid wood table in sound condition is more likely to leave whole for donation rather than being dismantled on site. The trade is usually just distance from the front door to the vehicle rather than any access constraint.",
+      ],
+    },
+
+    { kind: "h2", text: "Donate, Resell or Recycle" },
+    {
+      kind: "p",
+      spans: [
+        "Condition decides the route, and a coffee table in good shape is one of the more sought-after donation items, since it is small enough for most households to find room for.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Donation and reuse",
+          text: "Solid wood, glass or stone tops with no structural damage, cracks or missing legs. These are set aside rather than loaded with general waste.",
+        },
+        {
+          label: "Recycling",
+          text: "Broken glass, scrap metal frames and marble offcuts are separated by material rather than treated as one mixed load.",
+        },
+        {
+          label: "Disposal",
+          text: "Water-damaged veneer, delaminated engineered wood, or a base too unstable to be reused safely.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "recycling and donation routes in Dubai", href: "/blog/junk-recycling-donation-dubai" },
+        " covers how sorted material is handled once it leaves the property.",
+      ],
+    },
+
+    { kind: "h2", text: "What Moves the Price" },
+    {
+      kind: "ul",
+      items: [
+        "Top material, since marble and thick glass both need extra care and sometimes an extra pair of hands.",
+        "Whether the legs come off, which changes handling time rather than truck volume.",
+        "Access, meaning a service lift booking in a tower against direct driveway access at a villa.",
+        "Whether the table is being collected on its own or as part of a wider furniture clearance.",
+        "Condition, since a table being set aside for donation is handled differently from one going for disposal.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A coffee table on its own is a normal single-item booking, and our guide to ",
+        { text: "single item junk removal", href: "/blog/single-item-junk-removal-dubai" },
+        " explains how those are scheduled and priced.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing for Collection Day" },
+    {
+      kind: "ol",
+      items: [
+        "Clear everything off the top: books, trays, remotes and decorative pieces are not part of the collection.",
+        "Note whether the top is glass, marble or wood when you book, so the right padding and crew size are arranged.",
+        "Check the leg fixings if the table is being kept, and flag it when you book so it is dismantled for reuse rather than disposal.",
+        "Photograph the table from a couple of angles, including the underside of the legs if you are unsure how they attach.",
+        "Book the service lift with a window rather than a single slot if you are in a tower.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Glass and marble tops are carried flat and padded, never tilted onto an edge.",
+    "A coffee table is often heavier than its size suggests, especially in marble, which is easy to underestimate when booking.",
+    "Hairpin and screw-in legs usually come apart cleanly unless the fixings are painted over or seized.",
+    "A table in good condition is a strong donation candidate and is handled differently from one going for disposal.",
+    "Size rarely blocks access in a Dubai tower; the top material is the more common constraint.",
+  ],
+  faqs: [
+    {
+      q: "Do you remove coffee tables with glass tops?",
+      a: "Yes. Glass tops are carried flat and padded on both faces rather than tilted onto an edge, which is what protects them from chipping or cracking in transit.",
+    },
+    {
+      q: "Can the legs be unscrewed to make the table easier to carry?",
+      a: "Often, yes. Hairpin and screw-in legs usually come off cleanly, though fixings that have rusted, been overtightened or painted over can be stiff. Fixed or welded frames are carried as one piece.",
+    },
+    {
+      q: "What happens to a coffee table that's still in good condition?",
+      a: "It is set aside for donation or reuse rather than loaded with general waste. Coffee tables are a small piece most households can find room for, which makes them one of the easier donation items to place.",
+    },
+    {
+      q: "Does a marble coffee table cost more to remove than a wooden one?",
+      a: "It can, mainly because of handling time rather than truck space. Marble is heavier for its size than most people expect and often needs a two-person lift, which is worth mentioning when you book.",
+    },
+    {
+      q: "What if the glass top is already cracked or broken?",
+      a: "It is still collected, but flag it when you book so the crew brings the right protection for sharp edges. Broken glass is separated for recycling rather than mixed with general waste.",
+    },
+    {
+      q: "Do I need to clear the table myself before the crew arrives?",
+      a: "Just remove anything sitting on top, such as books, trays or decorative items. The crew handles the lifting, padding and any leg removal.",
+    },
+    {
+      q: "Can a coffee table be collected along with other furniture in the same visit?",
+      a: "Yes, and this is the common case. A coffee table is often cleared alongside a sofa or the rest of a living room set in one booking rather than separately.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The mistake worth avoiding with a coffee table is treating every top the same way. Glass, marble and wood each need a different kind of care, and knowing which one you have before the crew arrives is what keeps a small job from turning into a damaged piece or a longer visit than expected.",
+    ],
+    [
+      "Photograph the table, note the top material, and check the leg fixings if it is being kept. Our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " team handles glass, marble and wood the same visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Coffee Table",
+    paragraphs: [
+      [
+        "Send a photo of the table and let us know the top material and your area. We will confirm crew size, whether the legs need removing, and a flat price before anyone is dispatched.",
+      ],
+      [
+        "WhatsApp Us the photo, Book a Pickup for a slot that suits you, or Arrange Collection alongside a wider furniture clearance.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Mudon", slug: "mudon" },
+  ],
+  relatedArticles: [
+    "chair-disposal-dubai",
+    "bookshelf-removal-dubai",
+    "broken-furniture-removal-dubai",
+  ],
+};
+
+const chairDisposalDubai: BlogPost = {
+  slug: "chair-disposal-dubai",
+  title: "Chair Disposal Dubai: Single Chairs, Sets and Stacks",
+  excerpt:
+    "A chair rarely gets its own booking until there are several of them, or one that will not fold flat. Here is how chair collection works in Dubai, from a single dining chair to a full set.",
+  seoTitle: "Chair Disposal Dubai | Single Chairs, Sets & Stacks",
+  seoDescription:
+    "Chair disposal in Dubai explained: how single chairs and full sets are collected, what decides donation over disposal, and what changes the price.",
+  featuredImage: "/blog/chair-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Vintage wooden chair with a green upholstered seat and backrest standing against a textured wood-panelled wall",
+  category: "Guides",
+  tags: [
+    "chair disposal Dubai",
+    "dining chair removal Dubai",
+    "stacking chair collection Dubai",
+    "used chair donation Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-08",
+  updatedAt: "2026-08-08",
+  intro:
+    "One chair rarely feels worth a phone call, and a set of six feels like it should be simple. Neither assumption holds up in practice. This guide covers how single chairs, matched sets and stacks of spares are each collected in Dubai, what decides whether a chair is donated or scrapped, and what changes the price.",
+  quickAnswer:
+    "Yes, chairs are collected in Dubai as single items or full sets, with no minimum load. A single chair is priced against the callout and labour rather than truck volume, while a matched set is usually collected as one job. Chairs in sound condition are set aside for donation before anything is treated as waste.",
+  body: [
+    { kind: "h2", text: "How Chair Collection Works" },
+    {
+      kind: "p",
+      spans: [
+        "A chair booking covers three different situations, and each is handled slightly differently: one chair on its own, a matched set of four or six from a dining table, and a stack of spares that has built up in a store room or maid's room over time.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A single chair is treated the same way any single item is: a normal booking with no minimum, priced against the callout rather than a fraction of a truck. A set or a stack is priced as one job covering the whole group, which is usually more efficient than booking each chair separately.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Situation", "How it's priced", "Typical source"],
+      rows: [
+        [
+          "Single chair",
+          "Against the callout and labour, not truck volume",
+          "One broken or unwanted piece",
+        ],
+        [
+          "Matched set (4 to 8)",
+          "As one job covering the whole set",
+          "A dining table being replaced or cleared",
+        ],
+        [
+          "Mixed stack of spares",
+          "As one job, with sorting for donation flagged separately",
+          "A store room, garage or maid's room clear-out",
+        ],
+      ],
+      caption:
+        "Quantity is what changes the pricing basis, not which type of chair it is.",
+    },
+
+    { kind: "h2", text: "Dining Chairs, Office Chairs and Where the Lines Sit" },
+    {
+      kind: "p",
+      spans: [
+        "This guide covers general household seating: dining chairs, stacking chairs, accent chairs and the kind of spare chair that ends up in storage. Office chairs on castors have their own handling because of the gas lift and wheelbase, and are covered in our ",
+        { text: "office furniture removal", href: "/blog/office-furniture-removal-dubai" },
+        " guide instead.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A dining set bought and cleared together is usually collected with the table in one visit rather than as two separate jobs, since the crew is already on site and the chairs add little extra time once the table itself is being handled.",
+      ],
+    },
+
+    { kind: "h2", text: "Condition Decides Donation or Disposal" },
+    {
+      kind: "p",
+      spans: [
+        "A chair that is structurally sound but unwanted is one of the easier donation items, since a single spare chair or a matched set both have obvious next homes. A chair that has failed is a different job entirely.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Donation and reuse",
+          text: "Stable joints, an intact seat and no structural cracks. Matched sets are especially easy to place, since most people want more than one.",
+        },
+        {
+          label: "Recycling",
+          text: "Metal-framed stacking chairs and plastic garden or patio chairs are separated by material once collected, rather than treated as general waste.",
+        },
+        {
+          label: "Disposal",
+          text: "A cracked frame, a seat that has given way, or joints loose enough that the chair is no longer safe to sit on.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/chair-disposal-dubai-scrap-pile.webp",
+      alt: "Pile of worn plastic stacking chair seats with metal frames jumbled together, showing cracked and faded surfaces",
+      caption:
+        "A chair with a cracked frame or a seat past repair is recycled by material rather than passed on.",
+    },
+
+    { kind: "h2", text: "Stacks, Sets and Storage Clear-Outs" },
+    {
+      kind: "p",
+      spans: [
+        "Stacking chairs bought for a majlis, a large gathering or a home office that changed use are the most common source of a genuine multi-chair booking. They store efficiently, which is exactly why they tend to accumulate rather than get cleared one at a time.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/chair-disposal-dubai-stacked-storage.webp",
+      alt: "Blue and tan plastic stacking chairs piled against a brick wall in a cluttered storage area with shelving in the background",
+      caption:
+        "Stacking chairs that build up in storage are usually cleared as one job covering the whole stack.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the stack has been in a garage or storeroom for a while, expect some variation in condition within the same group: a few chairs may be worth donating while others in the same stack have degraded past that point. Flagging this when you book means the crew can sort on collection rather than treat the whole stack as one outcome.",
+      ],
+    },
+
+    { kind: "h2", text: "Getting Chairs Out of an Apartment or Villa" },
+    {
+      kind: "p",
+      spans: [
+        "A single chair or even a set of six rarely challenges a service lift the way larger furniture does, so access is usually straightforward in a Dubai tower. The exception is a bulky upholstered dining or accent chair with a wide frame, which is measured the same way a small armchair would be.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a villa, driveway access removes the lift question, and a full set of stacking chairs from a majlis or garden is usually the larger job in practice, purely because of how many pieces are involved rather than any single chair being difficult.",
+      ],
+    },
+
+    { kind: "h2", text: "What Moves the Price" },
+    {
+      kind: "ul",
+      items: [
+        "Quantity, since a single chair is priced differently from a set of six or a full stack.",
+        "Whether chairs are being sorted for donation rather than cleared as one load.",
+        "Access, meaning a tower's service lift booking against direct villa driveway access.",
+        "Bulk per chair, since a wide upholstered accent chair takes more room than a stacking dining chair.",
+        "Whether the chairs are collected alongside a table or other furniture in the same visit.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing for Collection Day" },
+    {
+      kind: "ol",
+      items: [
+        "Count the chairs and separate any you want kept for donation from those going for disposal.",
+        "Group matched sets together so the crew can confirm quantity quickly on arrival.",
+        "Flag any chair with a cracked frame or a seat that is no longer safe to sit on.",
+        "Photograph a stack from storage before it is moved, since it helps confirm quantity and condition ahead of time.",
+        "Book the service lift with a window rather than a single slot if you are clearing a large stack in a tower.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A single chair is a normal booking with no minimum, priced against the callout rather than truck volume.",
+    "Matched sets and stacks of spares are priced as one job, usually more efficient than booking chairs separately.",
+    "Structurally sound chairs, especially matched sets, are strong donation candidates.",
+    "Office chairs on castors are handled separately because of the gas lift and wheelbase.",
+    "Condition can vary within one stack, so flag it at booking rather than assuming the whole group is one outcome.",
+  ],
+  faqs: [
+    {
+      q: "Will someone collect just a single chair?",
+      a: "Yes. A single chair is booked and priced like any other single item, with no minimum load required.",
+    },
+    {
+      q: "Can you collect a full set of dining chairs with the table?",
+      a: "Yes, and this is the common booking. The set is usually cleared alongside the table in one visit rather than as separate jobs.",
+    },
+    {
+      q: "What happens to chairs that are still in good condition?",
+      a: "They are set aside for donation rather than treated as waste. Matched sets in particular are easy to place, since most people want more than one chair.",
+    },
+    {
+      q: "Do you take office chairs on wheels?",
+      a: "Office chairs are handled, but as a separate category because of the gas lift mechanism and wheelbase. See our office furniture removal guide for how those are collected.",
+    },
+    {
+      q: "Can a stack of spare chairs from storage be collected in one visit?",
+      a: "Yes. A stack is priced as one job covering the whole group, which is usually more efficient than clearing it a few chairs at a time.",
+    },
+    {
+      q: "What if some chairs in a stack are fine and others are broken?",
+      a: "Mention it when you book. The crew can sort sound chairs for donation from those going for disposal on the day rather than treating the whole stack the same way.",
+    },
+    {
+      q: "Is a plastic garden chair handled differently from a wooden dining chair?",
+      a: "Both are collected the same way on the day, but they are recycled through different material streams afterwards: plastic and metal frames separately from wood.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Chairs rarely justify their own thinking until there are several of them, which is exactly when a bit of sorting pays off. Separating what is worth donating from what has genuinely failed, before the crew arrives, is what keeps a matched set from being treated as one outcome.",
+    ],
+    [
+      "Count what you have, flag anything broken, and book by quantity rather than guessing. Our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " team clears a single chair or a full stack in the same visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Chairs",
+    paragraphs: [
+      [
+        "Send a photo and a count of the chairs, along with your area and floor. We will confirm a flat price and whether any sorting for donation is needed before the crew arrives.",
+      ],
+      [
+        "WhatsApp Us the photo, Book a Pickup for a convenient slot, or Arrange Collection alongside a wider furniture clearance.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Jumeirah Village Circle", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "The Springs", slug: "the-springs" },
+  ],
+  relatedArticles: [
+    "coffee-table-removal-dubai",
+    "office-furniture-removal-dubai",
+    "single-item-junk-removal-dubai",
+  ],
+};
+
+const bedBugInfestedFurnitureDisposalDubai: BlogPost = {
+  slug: "bed-bug-infested-furniture-disposal-dubai",
+  title: "Bed Bug Infested Furniture Disposal Dubai: Getting It Out Safely",
+  excerpt:
+    "Infested furniture needs to leave the home without spreading the problem through a corridor, a shared lift or the rest of the load. Here is how it is bagged, handled and collected in Dubai.",
+  seoTitle: "Bed Bug Infested Furniture Disposal Dubai | Safe Removal",
+  seoDescription:
+    "How infested furniture is disposed of safely in Dubai: wrapping and bagging before it leaves the room, what is never donated, and what a crew won't do.",
+  featuredImage: "/blog/bed-bug-infested-furniture-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Cream upholstered two-seat sofa with worn, sun-faded cushions standing in a bright room beside a white column",
+  category: "Guides",
+  tags: [
+    "bed bug furniture disposal Dubai",
+    "infested furniture removal Dubai",
+    "furniture disposal hygiene Dubai",
+    "sofa disposal Dubai bed bugs",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-08",
+  updatedAt: "2026-08-08",
+  intro:
+    "Furniture that has picked up an infestation is not a normal collection, because how it leaves the property matters as much as that it leaves at all. This guide covers how infested sofas, chairs and other upholstered pieces are wrapped and handled, what is never donated, and where treatment fits before disposal.",
+  quickAnswer:
+    "Infested furniture in Dubai is wrapped or bagged in the room before it moves, never carried loose through shared corridors or lifts. It is treated as disposal rather than donation, and a junk removal crew handles the removal only, not the pest treatment, which needs a licensed pest control specialist.",
+  body: [
+    { kind: "h2", text: "Why This Is Not a Normal Collection" },
+    {
+      kind: "p",
+      spans: [
+        "An infested piece of furniture carries a real risk of spreading the problem to a shared corridor, a lift, a neighbouring unit or the rest of a truck load if it is handled the way ordinary furniture is. The difference is entirely in the sequence: containment happens before the piece is moved, not after.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This applies mainly to upholstered furniture: sofas, armchairs, upholstered dining chairs and mattresses, since fabric and padding are what an infestation lives in. Our guide to ",
+        { text: "mattress removal", href: "/blog/mattress-removal-dubai" },
+        " covers the same wrapping principle for mattresses specifically.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sofas and armchairs",
+          text: "The most common source, given deep upholstery and cushions. Loose cushions are bagged separately from the frame.",
+        },
+        {
+          label: "Mattresses",
+          text: "Wrapped the same way as any mattress leaving the property, with the wrapping treated as a hygiene seal rather than just protection in transit.",
+        },
+        {
+          label: "Upholstered dining or accent chairs",
+          text: "Handled individually if only one piece is affected, rather than assuming the whole set needs the same treatment.",
+        },
+        {
+          label: "Hard furniture",
+          text: "Tables, wardrobes and other non-upholstered pieces are a much lower risk and are usually cleared as a normal collection.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Wrapping and Bagging Before Anything Moves" },
+    {
+      kind: "p",
+      spans: [
+        "The piece is wrapped or bagged inside the room it came from, before it crosses a hallway, a lift or a stairwell. This single step is what keeps a contained problem from becoming a building-wide one, and it is done regardless of how far the piece has to travel afterwards.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/bed-bug-infested-furniture-disposal-dubai-wrapping.webp",
+      alt: "Two people in aprons and gloves wrapping a wooden table in clear plastic sheeting inside a room before moving it",
+      caption:
+        "Wrapping happens in the room the item came from, before it crosses a shared corridor or lift.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A sofa or armchair is typically sealed in heavy plastic sheeting, with any loose cushions bagged separately rather than left exposed. The wrapped piece then travels directly to the vehicle without being set down in a communal area on the way.",
+      ],
+    },
+
+    { kind: "h2", text: "What This Guide Does Not Cover" },
+    {
+      kind: "p",
+      spans: [
+        "A junk removal crew handles the disposal side: wrapping, lifting and hauling the piece away for responsible disposal. Identifying an infestation, confirming its extent and treating the rest of a property are jobs for a licensed pest control specialist, and a removal crew does not carry out treatment or make a diagnosis.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you suspect an infestation but are not certain, it is worth having it confirmed before booking a large removal, since the wrapping and handling steps are only needed for a genuinely affected piece rather than for furniture that is merely worn.",
+      ],
+    },
+
+    { kind: "h2", text: "Why Donation Is Never the Route" },
+    {
+      kind: "p",
+      spans: [
+        "Infested furniture is disposed of, never donated or resold, regardless of how good the piece otherwise looks. Passing on a piece with a live infestation moves the problem into someone else's home, which is the one outcome the wrapping and sealing process exists to prevent.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/bed-bug-infested-furniture-disposal-dubai-worn-upholstery.webp",
+      alt: "Close-up of a stained and sun-faded velvet armchair back showing patchy discolouration across the fabric",
+      caption:
+        "Visible staining alone does not mean infestation, but a piece with a confirmed problem is disposed of, not donated.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "This is a different call from ordinary condition-based sorting. A worn or stained sofa in otherwise sound shape can usually still be donated, which our ",
+        { text: "sofa removal", href: "/blog/sofa-removal-dubai" },
+        " guide covers, but that route closes entirely once an infestation is confirmed.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Furniture condition", "Route", "Handling"],
+      rows: [
+        [
+          "Confirmed infestation",
+          "Disposal only, never donation or resale",
+          "Wrapped or bagged in the room before it moves",
+        ],
+        [
+          "Worn, stained or faded but no infestation",
+          "Usually still donated or resold",
+          "Handled as a normal collection",
+        ],
+        [
+          "Uncertain, not yet confirmed",
+          "Have it confirmed first",
+          "Treated as normal until confirmed one way or the other",
+        ],
+      ],
+      caption:
+        "Condition alone does not decide the route. A confirmed infestation closes the donation route regardless of how the piece otherwise looks.",
+    },
+
+    { kind: "h2", text: "What Happens After Collection" },
+    {
+      kind: "ul",
+      items: [
+        "The wrapped piece stays sealed through loading and transport, rather than being unwrapped for sorting.",
+        "It is kept apart from other furniture in the same load rather than stacked directly against it.",
+        "It is taken for disposal as waste rather than routed through any donation or resale stream.",
+        "Any bagged cushions or loose covers travel with the main piece rather than separately.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking a Same-Building or Multi-Unit Situation" },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai tower, an infestation sometimes affects more than one unit, particularly in a building with a high turnover of short-let or rental tenants. Coordinating a single visit that clears more than one affected unit reduces how many times wrapped furniture has to pass through shared corridors and lifts.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A landlord or property manager dealing with several units in one building can arrange this kind of coordinated visit rather than booking each unit separately. Our guide to ",
+        { text: "junk removal for property managers", href: "/blog/junk-removal-for-property-managers-dubai" },
+        " covers how multi-unit access is arranged more generally.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing for a Wrapped Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Have the infestation confirmed by a pest control specialist before booking, if you are not already certain.",
+        "Identify every affected piece rather than just the most obvious one, since an infestation often spreads to more than one item in a room.",
+        "Keep the affected furniture in the room it is already in rather than moving it yourself before the crew arrives.",
+        "Mention every affected piece by name when you book, so the crew brings enough wrapping material.",
+        "Avoid vacuuming or disturbing the furniture heavily right before collection, which can spread rather than contain the problem.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Infested furniture is wrapped or bagged inside the room it came from, before it crosses any shared space.",
+    "This applies mainly to upholstered pieces: sofas, armchairs, upholstered chairs and mattresses.",
+    "A removal crew handles disposal only; treatment and diagnosis are a licensed pest control specialist's job.",
+    "Infested furniture is always disposed of, never donated or resold, regardless of its condition otherwise.",
+    "Coordinating multiple affected units in one building reduces how often wrapped furniture crosses shared corridors.",
+  ],
+  faqs: [
+    {
+      q: "How is infested furniture removed without spreading the problem?",
+      a: "It is wrapped or bagged inside the room it came from before it moves, then carried directly to the vehicle without being set down in a shared corridor or lift along the way.",
+    },
+    {
+      q: "Will you treat the infestation as well as removing the furniture?",
+      a: "No. A removal crew handles the wrapping, lifting and disposal of the furniture itself. Diagnosing and treating an infestation is a licensed pest control specialist's job, not the removal crew's.",
+    },
+    {
+      q: "Can infested furniture be donated if it's otherwise in good condition?",
+      a: "No. Infested furniture is always disposed of rather than donated or resold, regardless of how sound the piece otherwise looks, since passing it on would move the problem into someone else's home.",
+    },
+    {
+      q: "What types of furniture does this apply to?",
+      a: "Mainly upholstered pieces, since fabric and padding are what an infestation lives in: sofas, armchairs, upholstered dining chairs and mattresses. Hard furniture like tables is a much lower risk.",
+    },
+    {
+      q: "I'm not sure if it's a genuine infestation. Should I book removal anyway?",
+      a: "Have it confirmed first if you are not certain. The wrapping and sealing steps are specifically for a confirmed infestation, and worn or stained furniture without one can usually go through a normal donation or disposal route instead.",
+    },
+    {
+      q: "Can multiple affected units in the same building be handled together?",
+      a: "Yes. Coordinating a single visit for several units reduces how many times wrapped furniture passes through shared corridors and lifts, which is worth arranging directly with the crew.",
+    },
+    {
+      q: "Is the wrapped furniture kept separate from other items being collected?",
+      a: "Yes. It stays sealed through loading and transport and is kept apart from other furniture in the same load rather than stacked against it.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The step that matters most with infested furniture is the one that happens before it ever leaves the room. Wrapping and sealing on the spot is what keeps a contained problem from becoming a shared corridor's problem, and it is not a step worth skipping to save a few minutes.",
+    ],
+    [
+      "Have the infestation confirmed, then book the removal separately from any treatment. Our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " team handles the wrapping and disposal safely.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Infested Furniture",
+    paragraphs: [
+      [
+        "Tell us the piece, your area and floor, and whether the infestation has been confirmed. We will confirm how it will be wrapped and a flat price before the crew arrives.",
+      ],
+      [
+        "WhatsApp Us the details, Book a Pickup for a slot that suits you, or Contact Us to coordinate a multi-unit visit in the same building.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "JBR", slug: "jbr" },
+  ],
+  relatedArticles: [
+    "mattress-removal-dubai",
+    "sofa-removal-dubai",
+    "junk-removal-for-property-managers-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  coffeeTableRemovalDubai,
+  chairDisposalDubai,
+  bedBugInfestedFurnitureDisposalDubai,
   babyFurnitureDisposalDubai,
   diyJunkRemovalVsProfessionalDubai,
   junkRemovalForPropertyManagersDubai,
