@@ -17,6 +17,11 @@ export default function ReviewsCarousel() {
     <Swiper
       modules={[Autoplay, Pagination, A11y, Keyboard]}
       loop
+      // Without this the wrapper is sized by the single tallest review in the
+      // whole set, so every card — including "Fast" — is padded out to that
+      // height. autoHeight sizes the slider to the reviews actually in view,
+      // so short rows stay short; cards within a row still match each other.
+      autoHeight
       autoplay={{ delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true }}
       grabCursor
       keyboard={{ enabled: true }}
@@ -33,7 +38,9 @@ export default function ReviewsCarousel() {
         nextSlideMessage: "Next review",
         paginationBulletMessage: "Go to review {{index}}",
       }}
-      className="google-reviews-swiper !pb-12 mt-10"
+      // pb reserves the strip the pagination sits in (it's absolutely
+      // positioned at bottom:0), so this value sets the gap above the dots.
+      className="google-reviews-swiper !pb-[60px] mt-10"
     >
       {GOOGLE_REVIEWS.map((review) => (
         <SwiperSlide key={review.id} className="!h-auto">

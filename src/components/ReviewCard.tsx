@@ -21,8 +21,14 @@ export function ReviewCard({ review }: { review: GoogleReview }) {
         <FcGoogle className="h-6 w-6 shrink-0" aria-hidden="true" />
       </div>
 
-      <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-foreground">
-        &ldquo;{review.text}&rdquo;
+      {/* flex-1 makes the quote absorb the height difference between a
+          four-word review and a four-hundred-character one (Swiper stretches
+          every slide in a row to the tallest card). justify-center then
+          balances a short quote in the middle of that space instead of
+          stranding it against the header, while a long quote fills the box
+          and is never clipped. */}
+      <blockquote className="mt-4 flex flex-1 flex-col justify-center text-sm leading-relaxed text-foreground">
+        <p className="text-pretty">&ldquo;{review.text}&rdquo;</p>
       </blockquote>
 
       <figcaption className="mt-5 flex items-center justify-between gap-3 border-t border-border pt-4">
