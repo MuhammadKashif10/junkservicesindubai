@@ -3698,3 +3698,851 @@ export const nadAlShebaContent: AreaContent = {
     },
   ],
 };
+
+// ─── Town Square (Nshama) ────────────────────────────────────────────────────
+export const townSquareContent: AreaContent = {
+  seoTitle: "Junk Removal Town Square Dubai | Townhouse Clearance",
+  seoDescription:
+    "Junk removal in Town Square Dubai for Nshama townhouses and low-rise apartments. End-of-tenancy clear-outs, flat-pack furniture, garden waste, same-day pickup. WhatsApp us to book.",
+  intro:
+    "Junk removal in Town Square Dubai is the collection and responsible disposal of unwanted furniture, appliances, garden waste and clutter from the Nshama community's townhouses and low-rise apartment buildings. Our crews work around near-identical townhouse rows, small residential lifts and tight visitor parking to clear it all for you, often the same day. Book a Pickup on WhatsApp or Call Now to arrange collection.",
+  body: [
+    { kind: "h2", text: "Junk Removal Across Nshama's Town Square" },
+    {
+      kind: "p",
+      spans: [
+        "Town Square is Nshama's 750-acre family community out on Al Qudra Road, built as long rows of townhouses and clusters of low-rise apartment buildings arranged around Town Square Park and its retail centre. Sub-communities like Zahra, Hayat Boulevard, Naseem, Noor and Safi sit alongside sixteen community gardens and a network of jogging and cycling trails. It's an affordable, first-home neighbourhood with a young population and a high rate of tenant turnover, which means clear-outs here happen constantly — a townhouse emptied at the end of a tenancy one week, an apartment refreshed the next. We know the community's layout and its access points, so we reach your home without circling the loops.",
+      ],
+    },
+    { kind: "h2", text: "What We Clear in Town Square" },
+    {
+      kind: "p",
+      spans: [
+        "Town Square homes split between three- and four-bedroom townhouses and studio to three-bedroom apartments, so the jobs mix household furniture, appliances, small-garden waste and the packaging that piles up in a young community. We take sofas, beds, wardrobes and dining sets, fridges and washing machines, mattresses, bikes, garage and store-room clutter, and the sagging flat-pack pieces that don't survive a second move. For a whole home our ",
+        { text: "Junk Removal Dubai", href: "/services/junk-removal-dubai" },
+        " service clears the full mix in one visit; ",
+        { text: "Furniture Removal Dubai", href: "/services/furniture-removal-dubai" },
+        " handles the heavy pieces on their own; and when the handover date is tomorrow, ",
+        { text: "Same-Day Junk Removal Dubai", href: "/services/same-day-junk-removal-dubai" },
+        " gets a crew to you quickly. We also clear small retail and salon units around the Town Square retail centre.",
+      ],
+    },
+    { kind: "h2", text: "Finding Your Home in Town Square's Look-Alike Rows" },
+    {
+      kind: "p",
+      spans: [
+        "The practical challenge in Town Square is navigation and parking rather than height. The townhouse rows are deliberately uniform, so one street of Naseem or Zahra looks much like the next, and crews who don't know the community lose time hunting for a plot number. The low-rise apartment blocks have small passenger lifts shared by every resident and no dedicated service lift, so a wardrobe or a fridge comes down carefully and quickly to avoid tying the lift up. Visitor bays are scarce and residents' parking is tightly allocated, so we position the vehicle close to your door only for as long as the load takes. We also plan the run out along Al Qudra Road in advance, because Town Square sits well away from the city centre and we'd rather arrive on time than early.",
+      ],
+    },
+    { kind: "h2", text: "Common Junk Removal Scenarios in Town Square" },
+    {
+      kind: "p",
+      spans: ["A few situations come up repeatedly in Town Square:"],
+    },
+    {
+      kind: "ul",
+      items: [
+        "End-of-tenancy townhouse and apartment clear-outs, emptied and left broom-clean before the handover inspection.",
+        "Families upsizing from a Town Square apartment into a townhouse, with the old furniture cleared the same day.",
+        "Worn flat-pack furniture and mattresses cleared from first homes and shared rentals.",
+        "New-handover clear-outs of packaging, protective wrap and unwanted pieces as owners move in.",
+        "Small townhouse gardens, balconies and store rooms cleared of cuttings, old planters and bikes.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Whatever the home, we bring the right-sized crew and a flat, upfront price agreed before we start.",
+      ],
+    },
+    { kind: "h2", text: "Why Town Square Residents Choose Us" },
+    {
+      kind: "p",
+      spans: [
+        "We are a local, fully insured junk removal team that works across Town Square's townhouses and apartment blocks regularly. Our uniformed crews carry items out by hand, protect lift interiors, stairwells and doorways, keep the shared lift free between loads, and sort what we collect for reuse, donation or responsible disposal in line with Dubai Municipality waste guidance. Because we already know the sub-communities and their plot numbering, there's no time wasted finding your door — just a quick, tidy collection at a price you agreed up front.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Junk Pickup in Town Square",
+    paragraphs: [
+      [
+        "Need a townhouse or apartment cleared in Town Square? Tell us your sub-community and plot or building number and what needs to go, and our crew will carry it all out, load it and clear it at a flat, upfront price, often the same day. You won't lift a thing.",
+      ],
+      [
+        "WhatsApp Us a photo and a location pin for fast pricing, Call Now to speak with our team, or Schedule a Pickup at a time that suits you. Handing a home back at end of tenancy? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+    { anchor: "Damac Hills 2", slug: "damac-hills-2" },
+    { anchor: "Wadi Al Safa 3", slug: "wadi-al-safa-3" },
+    { anchor: "Motor City", slug: "motor-city" },
+  ],
+  faqs: [
+    {
+      q: "How do you find the right townhouse in Town Square's identical rows?",
+      a: "Town Square's townhouse rows in Zahra, Naseem and Noor look much alike, so we ask for your sub-community, street and plot number with a location pin on WhatsApp. With that our crew drives straight to your door instead of circling the community's loops looking for the address.",
+    },
+    {
+      q: "Can you take furniture down from a Town Square apartment with only a passenger lift?",
+      a: "Yes. The low-rise blocks here have small shared passenger lifts rather than dedicated service lifts, so we bring enough crew to move sofas, wardrobes and appliances down in as few trips as possible. We protect the lift interior and keep it free between loads so other residents aren't held up.",
+    },
+    {
+      q: "Do you clear a Town Square townhouse at the end of a tenancy?",
+      a: "Yes. End-of-tenancy clear-outs are one of our most common Town Square jobs. We empty the townhouse completely, including the store room, garage space and small garden, and leave it broom-clean for the handover inspection. Tell us your checkout date and we'll schedule the pickup around it.",
+    },
+    {
+      q: "Will your vehicle fit with Town Square's limited visitor parking?",
+      a: "Yes. Visitor bays in Town Square are scarce and residents' parking is allocated, so we position the vehicle close to your door only for as long as the load takes, then move off. We keep the collection quick so the street and the parking stay clear for your neighbours.",
+    },
+    {
+      q: "Do you collect worn flat-pack furniture and mattresses from Town Square homes?",
+      a: "Yes. Town Square is full of first homes and shared rentals, so tired flat-pack wardrobes, desks, bed frames and mattresses are a regular pickup for us. We dismantle what needs breaking down, carry it out, and sort it for recycling or responsible disposal rather than leaving it beside the bins.",
+    },
+  ],
+};
+
+// ─── Jumeirah Village Triangle (JVT) ─────────────────────────────────────────
+export const jvtContent: AreaContent = {
+  seoTitle: "Junk Removal JVT | Jumeirah Village Triangle Pickup",
+  seoDescription:
+    "Junk removal in JVT (Jumeirah Village Triangle) for Nakheel villas, townhouses and new apartment buildings across Districts 1–9. Garden waste, same-day pickup. WhatsApp us to book.",
+  intro:
+    "Junk removal in JVT (Jumeirah Village Triangle) is the collection and responsible disposal of unwanted furniture, appliances, garden waste and clutter from the community's Nakheel villas, townhouses and newer apartment buildings. Our crews work around JVT's nine districts, triangular street grid and narrow on-street parking to clear it all for you, often the same day. Book a Pickup on WhatsApp or Call Now to arrange collection.",
+  body: [
+    { kind: "h2", text: "Junk Removal Across Jumeirah Village Triangle" },
+    {
+      kind: "p",
+      spans: [
+        "Jumeirah Village Triangle is Nakheel's quieter, villa-led half of the Jumeirah Village masterplan, sitting where Sheikh Mohammed Bin Zayed Road (E311) meets Al Khail Road (E44). Nine districts of Mediterranean- and Arabian-style villas and townhouses — the largest concentrations in Districts 5, 6, 8 and 9 — are laid out on a triangular grid of tree-lined streets, with landscaped gardens, tennis and basketball courts, a community centre for shops and supermarkets, and a growing band of newer low- and mid-rise apartment buildings along the edges. It's a green, pet-friendly, family neighbourhood, and the clear-outs reflect that: full homes, real gardens and years of accumulated family clutter.",
+      ],
+    },
+    { kind: "h2", text: "What We Clear in JVT" },
+    {
+      kind: "p",
+      spans: [
+        "Most JVT homes are three- to five-bedroom villas and townhouses with their own gardens, so the loads are house-sized: sofas, beds, wardrobes and dining sets, fridges and washing machines, maids'-room and store-room contents, old patio furniture, and the grass, hedge cuttings and branches from the garden. For a complete property our ",
+        { text: "House & Villa Clearance Dubai", href: "/services/house-clearance-dubai" },
+        " service empties it room by room; ",
+        { text: "Garden Waste Removal Dubai", href: "/services/garden-waste-removal-dubai" },
+        " clears the green waste; and ",
+        { text: "Furniture Removal Dubai", href: "/services/furniture-removal-dubai" },
+        " handles the heavy pieces on their own. We also clear the studio to three-bedroom apartments in JVT's newer buildings.",
+      ],
+    },
+    { kind: "h2", text: "JVT's Triangular Districts, Streets and Access" },
+    {
+      kind: "p",
+      spans: [
+        "JVT's layout is its own puzzle. The community is built as a triangle of numbered districts crossed by looping and dead-end streets, and because the villa designs repeat across the districts, an address given as a district number alone rarely gets a crew to the right gate. There are no service lifts in the villas and townhouses, so every wardrobe, mattress and appliance is carried down the internal stairs and across the driveway by hand, often from a second or third floor. Parking is on-street and the roads are narrow, with newer apartment buildings still going up in places, so we position the vehicle where it won't block a neighbour or through-traffic. We ask for your district, street and villa number with a location pin, and plan the approach before the crew sets off.",
+      ],
+    },
+    { kind: "h2", text: "Common Junk Removal Scenarios in JVT" },
+    {
+      kind: "p",
+      spans: ["A few situations come up repeatedly in JVT:"],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Full villa and townhouse clear-outs for families leaving JVT, emptied room by room.",
+        "End-of-tenancy move-outs cleared and left broom-clean before the handover inspection.",
+        "Garden waste, old patio sets and worn planters cleared from the villa gardens.",
+        "Heavy furniture carried down from upper villa floors where there is no lift.",
+        "Apartment clear-outs from JVT's newer low- and mid-rise buildings around the community edges.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Whatever the home, we bring the right-sized crew and a flat, upfront price agreed before we start.",
+      ],
+    },
+    { kind: "h2", text: "Why JVT Residents Choose Us" },
+    {
+      kind: "p",
+      spans: [
+        "We are a local, fully insured junk removal team that clears JVT villas, townhouses and apartments week in, week out. Our uniformed crews carry items down internal villa stairs without a lift, protect banisters, floors and doorways on the way, and sort what we collect for reuse, donation, composting or responsible disposal in line with Dubai Municipality waste guidance. Because we already know the districts and how the triangle's streets connect, there's no wasted time finding your villa — just a thorough collection at a price you agreed up front.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Junk Pickup in JVT",
+    paragraphs: [
+      [
+        "Need a villa, townhouse or apartment cleared in Jumeirah Village Triangle? Tell us your district and villa number and what needs to go, and our crew will carry it all out — furniture, appliances and garden waste — and clear it at a flat, upfront price, often the same day. You won't lift a thing.",
+      ],
+      [
+        "WhatsApp Us a photo and a location pin for fast pricing, Call Now to speak with our team, or Schedule a Pickup at a time that suits you. Clearing the garden as well? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Sports City", slug: "sports-city" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  faqs: [
+    {
+      q: "Do you cover all nine districts of Jumeirah Village Triangle?",
+      a: "Yes. We clear homes across all of JVT's districts, from the villa-heavy Districts 5, 6, 8 and 9 to the newer apartment buildings around the community edges. Share your district, street and villa or building number and we'll reach you directly rather than circling the triangle.",
+    },
+    {
+      q: "Can you carry heavy furniture down from an upper floor of a JVT villa?",
+      a: "Yes. JVT villas and townhouses have no service lifts, so our crew carries beds, wardrobes and appliances down the internal stairs by hand, dismantling anything that won't turn on the landing. We bring enough crew for the size of the home and protect the banisters and floors as we go.",
+    },
+    {
+      q: "Do you clear garden waste from JVT villa gardens?",
+      a: "Yes. JVT's villas and townhouses have real gardens, so grass cuttings, hedge trimmings, branches, old patio furniture and cracked planters are a regular part of the job. We clear the green waste alongside the household items in one visit and separate it for composting or recycling where possible.",
+    },
+    {
+      q: "How is a JVT collection different from one in JVC?",
+      a: "JVT is the villa-and-townhouse side of Jumeirah Village, laid out on a triangular district grid, so most jobs are full-home clear-outs with garden waste and stair carries. JVC has far more lift-free apartment blocks around its circle. We plan the crew and vehicle differently for each.",
+    },
+    {
+      q: "Where will your vehicle park on JVT's narrow streets?",
+      a: "We park on the street as close to your villa as the road allows, keeping clear of driveways, corners and through-traffic, and we work quickly so the road isn't blocked. Where a neighbouring building is still under construction, we plan the approach in advance so access on the day is straightforward.",
+    },
+  ],
+};
+
+// ─── Jumeirah Lake Towers (JLT) ──────────────────────────────────────────────
+export const jltContent: AreaContent = {
+  seoTitle: "Junk Removal JLT | Jumeirah Lake Towers Apartment & Office",
+  seoDescription:
+    "Junk removal in JLT (Jumeirah Lake Towers) for cluster apartments and DMCC free-zone offices. Service-lift permits, basement height limits, same-day pickup. WhatsApp us to book.",
+  intro:
+    "Junk removal in JLT (Jumeirah Lake Towers) is the collection and responsible disposal of unwanted furniture, appliances, office fit-out items and clutter from the apartments and DMCC free-zone offices stacked across its lettered clusters. Our crews work with tower service lifts, move permits and low basement clearances to clear it all for you, often the same day. Book a Pickup on WhatsApp or Call Now to arrange collection.",
+  body: [
+    { kind: "h2", text: "Junk Removal Built for JLT's Clusters and Towers" },
+    {
+      kind: "p",
+      spans: [
+        "Jumeirah Lake Towers is a dense vertical neighbourhood of towers arranged in lettered clusters around four artificial lakes, sitting across Sheikh Zayed Road from Dubai Marina and served by the DMCC and Sobha Realty metro stations. What makes JLT unusual is that homes and businesses share the same buildings: an apartment on one floor, a DMCC free-zone office on the next, and cafés, clinics and retail on the podium below. That means we're clearing a two-bedroom flat in Cluster C one morning and a shut-down office in Cluster J the same afternoon. We know the clusters, their loading bays and their building management routines, so a collection here runs to plan.",
+      ],
+    },
+    { kind: "h2", text: "What We Clear in JLT" },
+    {
+      kind: "p",
+      spans: [
+        "From JLT apartments we take sofas, beds, wardrobes, fridges, washing machines, mattresses, boxes and store-room overflow; from the offices we take desks, workstations, task chairs, meeting tables, pedestals, filing cabinets, whiteboards and dead IT equipment. For a full apartment or office our ",
+        { text: "Junk Removal Dubai", href: "/services/junk-removal-dubai" },
+        " service handles the whole mix in one visit; when a licence expiry or a handover date leaves no room to wait, ",
+        { text: "Same-Day Junk Removal Dubai", href: "/services/same-day-junk-removal-dubai" },
+        " gets a crew to you fast; and for the heavy pieces alone, ",
+        { text: "Furniture Removal Dubai", href: "/services/furniture-removal-dubai" },
+        " does the lifting. We also clear retail and clinic units along the cluster podiums.",
+      ],
+    },
+    { kind: "h2", text: "Cluster Access, Service Lifts and Basement Height Limits" },
+    {
+      kind: "p",
+      spans: [
+        "JLT's access rules are the reason to use a crew that already works here. Most towers require the service lift to be booked with building management and only allow moves inside set hours, often against a move permit or refundable deposit; offices in the free zone usually need the paperwork settled before anything leaves the floor. The cluster basements have height-restricted entry barriers, so a tall vehicle can't simply drive in — we use the tower's loading bay or the surface bays and carry to it rather than gambling on the ramp. Add lettered clusters that are easy to confuse, paid public parking and roads that clog at the start and end of the working day, and timing matters: we book the lift, clear the paperwork with security and concierge, and work in a window that doesn't tie up the building.",
+      ],
+    },
+    { kind: "h2", text: "Common Junk Removal Scenarios in JLT" },
+    {
+      kind: "p",
+      spans: ["A handful of situations come up again and again in JLT:"],
+    },
+    {
+      kind: "ul",
+      items: [
+        "End-of-tenancy apartment move-outs, cleared and left broom-clean before the checkout inspection.",
+        "DMCC office clear-outs when a company downsizes, relocates within the free zone or closes a licence.",
+        "Desks, workstations and old IT equipment removed after an office refresh, ahead of a new tenant.",
+        "Furniture and appliance upgrades, with the old pieces gone the same day the new ones are delivered.",
+        "Podium-level retail, salon and clinic units cleared of fittings, stock and display units.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Whatever the space, we bring the right-sized crew and a flat, upfront price agreed before we start.",
+      ],
+    },
+    { kind: "h2", text: "Why JLT Residents and Businesses Choose Us" },
+    {
+      kind: "p",
+      spans: [
+        "We are a local, fully insured junk removal team working across JLT's clusters almost every day, for households and businesses alike. Our uniformed crews handle the service-lift booking and building paperwork with you, protect lift interiors, lobby floors and corridors, work outside peak hours when a tower requires it, and sort what we collect for reuse, donation, recycling or responsible disposal in line with Dubai Municipality waste guidance. Because we know which cluster you mean and how its loading bay works, there's no hold-up at the barrier — just a fast, tidy collection at a price you agreed up front.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Junk Pickup in JLT",
+    paragraphs: [
+      [
+        "Need an apartment or office cleared in Jumeirah Lake Towers? Tell us your cluster, tower and floor and what needs to go, and our crew will handle the service-lift booking, the lifting and the loading — clearing it at a flat, upfront price, often the same day. You won't touch a thing.",
+      ],
+      [
+        "WhatsApp Us a photo for fast pricing, Call Now to speak with our team, or Schedule a Pickup inside your building's move hours. Closing or relocating a DMCC office? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Jumeirah Beach Residence", slug: "jbr" },
+    { anchor: "The Greens", slug: "the-greens" },
+    { anchor: "Jumeirah Islands", slug: "jumeirah-islands" },
+    { anchor: "JVT", slug: "jvt" },
+  ],
+  faqs: [
+    {
+      q: "Do you arrange the service lift and move permit for a JLT tower?",
+      a: "Yes. Most JLT towers require the service lift to be booked with building management and moves to happen inside set hours, sometimes against a permit or deposit. We go through that with you before the visit and work within the window, so the collection doesn't stall at the concierge desk.",
+    },
+    {
+      q: "Can you clear a DMCC free-zone office in JLT?",
+      a: "Yes. Office clear-outs are a large part of our JLT work. We remove desks, workstations, chairs, meeting tables, filing cabinets and old IT equipment when a company downsizes, relocates or closes a licence, working to your building's approvals so the unit is empty for handover to the next tenant.",
+    },
+    {
+      q: "Can your vehicle get into a JLT basement car park?",
+      a: "The cluster basements have height-restricted entry barriers that many collection vehicles can't clear, so we don't rely on them. We use the tower's loading bay or surface parking and carry to the vehicle from there, which is usually quicker than negotiating the ramp anyway.",
+    },
+    {
+      q: "How do you make sure you come to the right JLT cluster?",
+      a: "JLT's lettered clusters and similar tower names are easy to mix up, so we ask for your cluster letter, tower name and floor, plus a location pin on WhatsApp. That gets the crew to the correct lobby first time instead of driving between lakes looking for the building.",
+    },
+    {
+      q: "Can you collect from a JLT apartment outside business hours?",
+      a: "Yes, where the building allows it. Some JLT towers restrict moves to particular hours to keep the lifts free, and cluster roads are busiest at the start and end of the working day. Tell us the window your building permits and we'll schedule the crew to fit inside it.",
+    },
+  ],
+};
+
+// ─── Oud Metha ───────────────────────────────────────────────────────────────
+export const oudMethaContent: AreaContent = {
+  seoTitle: "Junk Removal Oud Metha | Older Building & Office Pickup",
+  seoDescription:
+    "Junk removal in Oud Metha for older low-rise apartment buildings, offices and clinics near Wafi and the Green Line. Stair carries, kerbside loading, same-day pickup. WhatsApp us to book.",
+  intro:
+    "Junk removal in Oud Metha is the collection and responsible disposal of unwanted furniture, appliances and long-accumulated clutter from the district's older apartment buildings, offices and clinics. Our crews work around lift-free walk-ups, narrow stairwells and paid kerbside parking to clear it all for you, often the same day. Book a Pickup on WhatsApp or Call Now to arrange collection.",
+  body: [
+    { kind: "h2", text: "Junk Removal in Established Oud Metha" },
+    {
+      kind: "p",
+      spans: [
+        "Oud Metha is one of old Dubai's settled inland neighbourhoods, sitting between Bur Dubai and the Creek with tree-lined streets, low- and mid-rise apartment blocks and a strong civic character. Wafi Mall and Al Nasr Leisureland anchor its leisure side, hospitals, clinics and long-standing schools line Oud Metha Road, and the Green Line's Oud Metha station keeps it connected. Many buildings here have stood for decades and their residents have stayed just as long, so a clear-out in Oud Metha is rarely a single sofa — it's years of belongings coming out of a flat, a storeroom and a balcony at once. We work these older buildings often and plan for what they demand.",
+      ],
+    },
+    { kind: "h2", text: "What We Clear in Oud Metha" },
+    {
+      kind: "p",
+      spans: [
+        "From Oud Metha flats we remove sofas, beds, wardrobes and heavy dining sets, fridges, washing machines and air-conditioning units, mattresses, carpets, balcony clutter and the boxes that fill an old store room. From its commercial side we clear consulting-room furniture, reception seating, desks, filing cabinets and shop fittings. For a whole property our ",
+        { text: "Junk Removal Dubai", href: "/services/junk-removal-dubai" },
+        " service takes the full mix in one visit; ",
+        { text: "Appliance Disposal Dubai", href: "/services/appliance-disposal-dubai" },
+        " handles old white goods responsibly; and for a flat that has to be emptied completely, ",
+        { text: "House & Villa Clearance Dubai", href: "/services/house-clearance-dubai" },
+        " works through it room by room.",
+      ],
+    },
+    { kind: "h2", text: "Older Buildings, Narrow Stairwells and Kerbside Loading" },
+    {
+      kind: "p",
+      spans: [
+        "Oud Metha's building stock is the job. Many of its blocks predate the era of dedicated service lifts: where there is a lift it is small and shared, and where there isn't, a wardrobe or a fridge comes down a narrow, turning stairwell by hand. Older furniture is heavier and solid rather than flat-pack, so pieces frequently have to be dismantled on the landing before they'll clear the turn. Outside, parking is paid, metered and in short supply on streets that carry hospital, school and office traffic through most of the day, which leaves a narrow kerbside window for loading. We bring enough crew to keep that window short, protect the stairwell and the entrance on the way down, and time the visit away from the school run wherever we can.",
+      ],
+    },
+    { kind: "h2", text: "Common Junk Removal Scenarios in Oud Metha" },
+    {
+      kind: "p",
+      spans: ["A few situations come up repeatedly in Oud Metha:"],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Long-term residents downsizing or leaving the UAE, with decades of belongings cleared from a single flat.",
+        "End-of-tenancy move-outs from older buildings, emptied before the handover inspection.",
+        "Heavy, solid wardrobes and beds dismantled and carried down a lift-free stairwell.",
+        "Old fridges, washing machines and wall units taken away for responsible disposal or recycling.",
+        "Clinic, office and small shop units cleared of furniture, fittings and files before a new tenant moves in.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Whatever the property, we bring the right-sized crew and a flat, upfront price agreed before we start.",
+      ],
+    },
+    { kind: "h2", text: "Why Oud Metha Chooses Us" },
+    {
+      kind: "p",
+      spans: [
+        "We are a local, fully insured junk removal team that clears Oud Metha's older buildings regularly and is equipped for their stairs. Our uniformed crews dismantle solid furniture where the landing demands it, protect stairwells, banisters and entrance doors, keep the kerbside loading brief on busy streets, and sort what we collect for reuse, donation, recycling or responsible disposal in line with Dubai Municipality waste guidance. Because we know how these buildings are laid out before we arrive, the job stays quick and considerate — at a price you agreed up front.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Junk Pickup in Oud Metha",
+    paragraphs: [
+      [
+        "Need a flat, clinic or office cleared in Oud Metha? Tell us your building, floor and whether there's a working lift, and our crew will bring the right numbers, carry everything down and clear it at a flat, upfront price, often the same day. You won't lift a thing.",
+      ],
+      [
+        "WhatsApp Us a photo for fast pricing, Call Now to speak with our team, or Schedule a Pickup at a quieter time of day. Emptying a long-held family flat? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Creek Harbour", slug: "dubai-creek-harbour" },
+    { anchor: "Al Safa", slug: "al-safa" },
+  ],
+  faqs: [
+    {
+      q: "Can you remove furniture from an Oud Metha building with no service lift?",
+      a: "Yes. Many older Oud Metha blocks have only a small shared passenger lift, or none at all, so our crew carries furniture and appliances down the stairwell by hand. Tell us the floor and whether the lift works when you book, and we'll send enough crew to do it safely in one visit.",
+    },
+    {
+      q: "Do you dismantle heavy old wardrobes and beds in Oud Metha flats?",
+      a: "Yes. The solid wooden wardrobes, beds and dining sets common in Oud Metha's older flats often won't clear a narrow stairwell turn intact. We dismantle them on the landing, carry the pieces down, and take the fittings with us so nothing is left behind in the corridor.",
+    },
+    {
+      q: "Where will your vehicle park on Oud Metha's paid, busy streets?",
+      a: "We use the nearest legal paid bay or a short kerbside stop as close to your entrance as the street allows, and we keep the vehicle there only as long as the load takes. We plan the visit away from the busiest hospital and school traffic so the loading window stays clear.",
+    },
+    {
+      q: "Can you clear a clinic, office or small shop unit in Oud Metha?",
+      a: "Yes. Alongside the flats, we clear the district's commercial units — consulting-room and reception furniture, desks, filing cabinets, shelving and shop fittings — so the space is empty for the next tenant. Tell us the unit size and access and we'll schedule the crew accordingly.",
+    },
+    {
+      q: "Can you empty a flat that a family has lived in for decades?",
+      a: "Yes. Whole-flat clear-outs after many years in Oud Metha are one of our most common jobs here. We work through room by room including the store room and balcony, set aside anything still usable for donation or reuse, and leave the flat empty and broom-clean for handover.",
+    },
+  ],
+};
+
+// ─── Al Safa ─────────────────────────────────────────────────────────────────
+export const alSafaContent: AreaContent = {
+  seoTitle: "Junk Removal Al Safa | Villa & Garden Clearance Dubai",
+  seoDescription:
+    "Junk removal in Al Safa, home to our own Dubai base on Street 19. Mature villa gardens, heavy old furniture, Al Wasl Road apartments, same-day pickup. WhatsApp us to book.",
+  intro:
+    "Junk removal in Al Safa is the collection and responsible disposal of unwanted furniture, appliances, garden waste and household clutter from the district's long-established villas and the apartment buildings along its main roads. Our own Dubai base is here on Al Safa Street 19, so we reach these streets faster than anywhere else in the city. Book a Pickup on WhatsApp or Call Now to arrange collection.",
+  body: [
+    { kind: "h2", text: "Junk Removal in Al Safa — Our Own Neighbourhood" },
+    {
+      kind: "p",
+      spans: [
+        "Al Safa is a mature inner-city villa district running between Al Wasl Road and Sheikh Zayed Road, split into Al Safa 1 and Al Safa 2 and wrapped around Safa Park and the stretch of the Dubai Water Canal beside it, with Jumeirah on one side and Al Manara and Al Wasl on the others. Its streets are older, wide and heavily planted — big detached villas on generous plots, mature trees, and a scattering of low-rise apartment buildings and boutique offices along the main roads. It is also where our verified Dubai location sits, on Al Safa Street 19, which means an Al Safa collection is usually the shortest run our crews make all day.",
+      ],
+    },
+    { kind: "h2", text: "What We Clear in Al Safa" },
+    {
+      kind: "p",
+      spans: [
+        "Al Safa jobs are villa-sized: full rooms of furniture, several appliances at once, garage and store-room contents, majlis seating, and the substantial garden waste that mature planting produces. We also clear the smaller apartments and offices along Al Wasl Road and the Sheikh Zayed Road edge. For a whole property our ",
+        { text: "House & Villa Clearance Dubai", href: "/services/house-clearance-dubai" },
+        " service empties it room by room; ",
+        { text: "Garden Waste Removal Dubai", href: "/services/garden-waste-removal-dubai" },
+        " takes the cuttings, branches and old planters; and ",
+        { text: "Furniture Removal Dubai", href: "/services/furniture-removal-dubai" },
+        " handles the heavy pieces on their own. We clear household contents only — we don't take building or renovation debris.",
+      ],
+    },
+    { kind: "h2", text: "Mature Gardens, Older Villas and Main-Road Access" },
+    {
+      kind: "p",
+      spans: [
+        "Two things shape an Al Safa collection. The first is the gardens: decades-old trees and hedges on large plots generate far more green waste than a newer community's landscaping, and a single tidy-up can fill a load before the household items are even touched. The second is the age of the homes — long-held villas hold solid, heavy furniture, deep built-in storage and majlis pieces that need several crew and, sometimes, dismantling before they'll clear a doorway. Access itself is generally kind: villas have driveways and there are no service lifts to book. The pressure point is the main roads, where Al Wasl and Sheikh Zayed Road traffic and the park-side kerbs get busy, so we bring the vehicle onto the residential street and keep the loading tight.",
+      ],
+    },
+    { kind: "h2", text: "Common Junk Removal Scenarios in Al Safa" },
+    {
+      kind: "p",
+      spans: ["A few situations come up repeatedly in Al Safa:"],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Full villa clear-outs when a long-settled family moves on from an Al Safa home.",
+        "High volumes of garden waste from mature trees, hedges and planting after a garden tidy.",
+        "Heavy majlis seating, solid wardrobes and old built-in furniture removed by hand.",
+        "End-of-tenancy villa handovers cleared and left broom-clean before the inspection.",
+        "Apartment and small-office clear-outs along Al Wasl Road and the Sheikh Zayed Road edge.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Whatever the property, we bring the right-sized crew and a flat, upfront price agreed before we start.",
+      ],
+    },
+    { kind: "h2", text: "Why Al Safa Residents Choose Us" },
+    {
+      kind: "p",
+      spans: [
+        "We are a local, fully insured junk removal team based in Al Safa itself, on Street 19, so this is the neighbourhood we know best and reach quickest — often the difference between a pickup today and a pickup tomorrow. Our uniformed crews carry heavy furniture out by hand while protecting floors, doorways and driveways, bring the capacity for large garden loads, and sort what we collect for reuse, donation, composting or responsible disposal in line with Dubai Municipality waste guidance. You get a fast, tidy collection from a team just down the road, at a price you agreed up front.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Junk Pickup in Al Safa",
+    paragraphs: [
+      [
+        "Need a villa, garden or apartment cleared in Al Safa? Tell us your street and what needs to go, and our crew — based here on Al Safa Street 19 — will carry it all out and clear it at a flat, upfront price, often within hours. You won't lift a thing.",
+      ],
+      [
+        "WhatsApp Us a photo for fast pricing, Call Now to speak with our team, or Schedule a Pickup at a time that suits you. Clearing a full villa and its garden together? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Jumeirah 1", slug: "jumeirah-1" },
+    { anchor: "Jumeirah 2", slug: "jumeirah-2" },
+    { anchor: "Umm Suqeim", slug: "umm-suqeim" },
+    { anchor: "Oud Metha", slug: "oud-metha" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  faqs: [
+    {
+      q: "How quickly can you reach a villa in Al Safa?",
+      a: "Faster than almost anywhere else we serve. Our verified Dubai location is on Al Safa Street 19, so an Al Safa collection is a short run for the crew and we can often fit a pickup in on the same day you call, subject to crew availability and the size of the load.",
+    },
+    {
+      q: "Can you clear the large volume of garden waste from an Al Safa villa?",
+      a: "Yes. Al Safa's mature trees and long-established hedges produce far more green waste than newer communities, sometimes filling a load on their own. We clear branches, cuttings, leaves and old planters alongside the household items and separate the green waste for composting or recycling where possible.",
+    },
+    {
+      q: "Do you remove heavy, solid furniture from older Al Safa villas?",
+      a: "Yes. Long-held Al Safa homes tend to hold solid wooden wardrobes, beds and majlis seating rather than flat-pack. Our crew is sized and equipped for that lifting, dismantling pieces where a doorway demands it and carrying everything out without damaging floors or frames.",
+    },
+    {
+      q: "Is Al Safa the same place as Wadi Al Safa 3?",
+      a: "No — they are separate parts of Dubai. Al Safa is the established villa district beside Safa Park, between Al Wasl Road and Sheikh Zayed Road. Wadi Al Safa 3 is a newer sub-community out in Dubailand near Al Ain Road. We serve both, but they are different areas, so tell us which one you mean when you book.",
+    },
+    {
+      q: "Do you clear an Al Safa villa before it changes hands?",
+      a: "Yes. We empty the household contents — furniture, appliances, garage, store rooms and garden — so the villa is clear before a sale or handover, and leave it broom-clean for inspection. We handle the clear-out only; we don't take construction, renovation or demolition debris.",
+    },
+  ],
+};
+
+// ─── Jumeirah Islands ────────────────────────────────────────────────────────
+export const jumeirahIslandsContent: AreaContent = {
+  seoTitle: "Junk Removal Jumeirah Islands | Lakeside Villa Clearance",
+  seoDescription:
+    "Discreet junk removal in Jumeirah Islands for lakeside villas, townhouses and mansions across the 46 island clusters. Gated access, garden waste, full clear-outs. WhatsApp us to book.",
+  intro:
+    "Junk removal in Jumeirah Islands is the discreet collection and responsible disposal of unwanted furniture, appliances, garden waste and household clutter from the community's lakeside villas, townhouses and mansions. Our crews work around gated security registration, narrow island causeways and large three-storey homes to clear it all for you, often the same day. Book a Pickup on WhatsApp or Call Now to arrange collection.",
+  body: [
+    { kind: "h2", text: "Junk Removal Across the Jumeirah Islands Clusters" },
+    {
+      kind: "p",
+      spans: [
+        "Jumeirah Islands is Nakheel's gated lakeside community of 46 man-made islands, each holding a cluster of around sixteen homes ringed by water, greenery and more than five kilometres of lakeside walking and cycling tracks. Its 800-odd properties — spacious villas, a smaller number of townhouses and a set of mansions — sit behind 24-hour security, with the Clubhouse and the Jumeirah Islands Pavilion serving residents inside the gates. Homes here are large, well furnished and privately held, and the clear-outs match: several rooms at a time, quality pieces worth passing on, and gardens that produce serious volumes of green waste.",
+      ],
+    },
+    { kind: "h2", text: "What We Clear in Jumeirah Islands" },
+    {
+      kind: "p",
+      spans: [
+        "A Jumeirah Islands job is usually a multi-room load: bedroom and living-room furniture across two or three floors, dining sets, maids'-room and store-room contents, garage clutter, pool and patio furniture, and the trimmings from mature lakeside landscaping. For a whole property our ",
+        { text: "House & Villa Clearance Dubai", href: "/services/house-clearance-dubai" },
+        " service empties it room by room; ",
+        { text: "Garden Waste Removal Dubai", href: "/services/garden-waste-removal-dubai" },
+        " clears the green waste from the gardens and lake frontage; and ",
+        { text: "Appliance Disposal Dubai", href: "/services/appliance-disposal-dubai" },
+        " takes away old fridges, washers and built-in white goods for responsible disposal.",
+      ],
+    },
+    { kind: "h2", text: "Gated Entry, Island Causeways and Three-Storey Carries" },
+    {
+      kind: "p",
+      spans: [
+        "Getting into Jumeirah Islands takes planning, and getting around it takes local knowledge. The community is fully gated with 24-hour security, so crews and vehicles have to be registered ahead of the visit rather than turning up at the barrier. Inside, each island cluster is reached by its own causeway off a looping lakeside road, and the internal streets are narrow with limited turning room, so we choose the approach and the parking spot before the crew arrives. The homes themselves are large and often run to three floors with no lift, which means wardrobes, beds and appliances are carried down internal staircases by hand. Residents value privacy, so we keep the vehicle contained to your driveway and the job quiet from start to finish.",
+      ],
+    },
+    { kind: "h2", text: "Common Junk Removal Scenarios in Jumeirah Islands" },
+    {
+      kind: "p",
+      spans: ["A few situations come up repeatedly in Jumeirah Islands:"],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Full villa and mansion clear-outs before a family relocates or a property changes hands.",
+        "Discreet furniture refreshes, where good-quality pieces are removed for donation or reuse rather than scrapped.",
+        "Garden and lakeside landscaping waste cleared from mature planting, alongside old pool and patio furniture.",
+        "Heavy furniture carried down from second and third floors where the villa has no lift.",
+        "End-of-tenancy handovers, with the home emptied and left broom-clean before the inspection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Whatever the property, we bring the right-sized crew and a flat, upfront price agreed before we start.",
+      ],
+    },
+    { kind: "h2", text: "Why Jumeirah Islands Residents Choose Us" },
+    {
+      kind: "p",
+      spans: [
+        "We are a local, fully insured junk removal team that clears Jumeirah Islands homes discreetly and at the scale they demand. Our uniformed crews arrange the security registration in advance, coordinate with household staff where you prefer, protect staircases, floors and driveways during the carry, and sort what we collect for reuse, donation, composting or responsible disposal in line with Dubai Municipality waste guidance. Because we already know the causeways and the cluster layout, there's no circling the lakes looking for your villa — just a quiet, thorough collection at a price you agreed up front.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Junk Pickup in Jumeirah Islands",
+    paragraphs: [
+      [
+        "Need a villa, townhouse or garden cleared in Jumeirah Islands? Tell us your cluster and villa number and what needs to go, and our crew will arrange the gate registration, carry it all out and clear it discreetly at a flat, upfront price, often the same day. You won't lift a thing.",
+      ],
+      [
+        "WhatsApp Us a photo for fast pricing, Call Now to speak with our team, or Schedule a Pickup to fit around your household. Clearing a full property before a move? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Emirates Hills", slug: "emirates-hills" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "The Greens", slug: "the-greens" },
+    { anchor: "Jumeirah Golf Estates", slug: "jumeirah-golf-estates" },
+  ],
+  faqs: [
+    {
+      q: "Do you arrange security clearance to enter Jumeirah Islands?",
+      a: "Yes. Jumeirah Islands is gated with 24-hour security, so we register the crew and vehicle with you before the visit rather than arriving unannounced at the barrier. Share your cluster and villa number when you book and we'll have the access sorted so there's no delay at the gate.",
+    },
+    {
+      q: "Can you carry furniture down from the upper floors of a Jumeirah Islands villa?",
+      a: "Yes. These villas often run to three floors with no lift, so our crew carries beds, wardrobes and appliances down the internal staircase by hand, dismantling anything that won't turn on the landing. We bring enough crew for the size of the home and protect the stairs and floors throughout.",
+    },
+    {
+      q: "Will your vehicle fit on the narrow island cluster roads?",
+      a: "Yes. The causeways and lakeside cluster roads are narrow with limited turning room, so we plan the approach and the parking spot in advance and use a vehicle sized for the access. We keep it on your driveway where possible so the cluster road stays clear for neighbours.",
+    },
+    {
+      q: "Can you clear garden waste from a Jumeirah Islands lakeside garden?",
+      a: "Yes. The mature planting and lake frontage here generate substantial green waste. We clear hedge cuttings, branches, leaves, old planters and worn pool or patio furniture alongside the household items in the same visit, and separate the green waste for composting or recycling where possible.",
+    },
+    {
+      q: "Is the collection handled discreetly for a Jumeirah Islands property?",
+      a: "Yes. Privacy matters in this community, so our uniformed crews work quietly, keep the vehicle and the load contained to your driveway, and coordinate with you or your household staff on timing. Good-quality furniture is set aside for donation or reuse rather than simply thrown away.",
+    },
+  ],
+};
+
+// ─── Umm Suqeim ──────────────────────────────────────────────────────────────
+export const ummSuqeimContent: AreaContent = {
+  seoTitle: "Junk Removal Umm Suqeim | Beachside Villa Clearance",
+  seoDescription:
+    "Junk removal in Umm Suqeim 1, 2 and 3 for beachside villas and Al Wasl Road apartments. Sun-worn patio furniture, garden waste, villa clear-outs. WhatsApp us to book a pickup.",
+  intro:
+    "Junk removal in Umm Suqeim is the collection and responsible disposal of unwanted furniture, appliances, garden waste and outdoor clutter from the district's beachside villas and the apartment buildings along Al Wasl Road. Our crews work around narrow residential side streets, weekend beach traffic and sun-damaged outdoor items to clear it all for you, often the same day. Book a Pickup on WhatsApp or Call Now to arrange collection.",
+  body: [
+    { kind: "h2", text: "Junk Removal Across Umm Suqeim 1, 2 and 3" },
+    {
+      kind: "p",
+      spans: [
+        "Umm Suqeim is Dubai's coastal villa belt, running in three numbered sections between Jumeirah Beach Road and Al Wasl Road with Burj Al Arab, Jumeirah Beach Hotel and Wild Wadi at its western end and Kite Beach, Sunset Beach and Umm Suqeim Park along its shoreline. Behind that seafront the neighbourhood is quietly residential: older Emirati family villas, rebuilt modern homes, villa-share rentals and a scattering of low-rise apartment buildings and small offices on the main roads. It's a settled, high-turnover mix of long-term owners and shorter-term tenants, so we clear everything here from a whole family home to a single sun-ruined patio set.",
+      ],
+    },
+    { kind: "h2", text: "What We Clear in Umm Suqeim" },
+    {
+      kind: "p",
+      spans: [
+        "Because Umm Suqeim is villa territory a stone's throw from the sea, the loads combine indoor and outdoor items in a way most Dubai districts don't. Inside we take sofas, beds, wardrobes, dining sets, fridges and washing machines; outside we take rusted patio furniture, faded parasols, sun-perished sun loungers, worn pool equipment, old barbecues and beach gear, along with the garden's cuttings and branches. For a full home our ",
+        { text: "House & Villa Clearance Dubai", href: "/services/house-clearance-dubai" },
+        " service empties it room by room; ",
+        { text: "Garden Waste Removal Dubai", href: "/services/garden-waste-removal-dubai" },
+        " clears the green waste; and ",
+        { text: "Waste Removal Dubai", href: "/services/waste-removal-dubai" },
+        " handles the accumulated household waste and outdoor clutter in one go.",
+      ],
+    },
+    { kind: "h2", text: "Salt Air, Side Streets and Beach-Day Traffic" },
+    {
+      kind: "p",
+      spans: [
+        "Living by the coast changes what needs clearing and when we can get to it. Salt air and constant sun wear outdoor furniture, garden fittings and pool equipment out far faster than inland, so Umm Suqeim households replace patio sets, loungers and parasols on a short cycle and the old ones need taking away — often corroded, brittle and awkward to lift without falling apart. Access is a second consideration: the residential streets running inland off Jumeirah Beach Road are narrow, lined with parked cars and busiest at weekends and evenings when Kite Beach and Sunset Beach draw crowds and beach traffic backs up along the main road. We time collections outside those peaks where we can, park close without blocking a neighbour's gate, and keep the load moving.",
+      ],
+    },
+    { kind: "h2", text: "Common Junk Removal Scenarios in Umm Suqeim" },
+    {
+      kind: "p",
+      spans: ["A few situations come up repeatedly in Umm Suqeim:"],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Sun-damaged and rusted patio furniture, loungers, parasols and barbecues cleared from villa gardens and roof terraces.",
+        "Full villa clear-outs for families leaving a long-held Umm Suqeim home.",
+        "End-of-tenancy move-outs from villa shares and rented homes, cleared before the handover inspection.",
+        "Old pool equipment, garden fittings and beach gear removed alongside household furniture.",
+        "Apartment and small-office clear-outs from the low-rise buildings along Al Wasl Road and Jumeirah Beach Road.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Whatever the property, we bring the right-sized crew and a flat, upfront price agreed before we start.",
+      ],
+    },
+    { kind: "h2", text: "Why Umm Suqeim Residents Choose Us" },
+    {
+      kind: "p",
+      spans: [
+        "We are a local, fully insured junk removal team working the coastal strip from Al Safa through Jumeirah to Umm Suqeim, so we're rarely far away. Our uniformed crews handle corroded, fragile outdoor items without leaving rust and debris behind on your terrace, carry heavy furniture out by hand, protect floors and gateways, and sort what we collect for reuse, donation, composting or responsible disposal in line with Dubai Municipality waste guidance. Because we know the side streets and when the beach roads clog, the collection lands when we said it would — at a price you agreed up front.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Junk Pickup in Umm Suqeim",
+    paragraphs: [
+      [
+        "Need a villa, garden or terrace cleared in Umm Suqeim? Tell us your street in Umm Suqeim 1, 2 or 3 and what needs to go, and our crew will carry it all out — furniture, appliances and worn outdoor items — and clear it at a flat, upfront price, often the same day. You won't lift a thing.",
+      ],
+      [
+        "WhatsApp Us a photo for fast pricing, Call Now to speak with our team, or Schedule a Pickup outside the busy beach hours. Emptying a whole villa before a move? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Al Safa", slug: "al-safa" },
+    { anchor: "Jumeirah 2", slug: "jumeirah-2" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Jumeirah 1", slug: "jumeirah-1" },
+  ],
+  faqs: [
+    {
+      q: "Do you take rusted, sun-damaged patio furniture from an Umm Suqeim villa?",
+      a: "Yes. Salt air and sun wear outdoor furniture out quickly this close to the beach, so corroded patio sets, brittle loungers, faded parasols and old barbecues are one of our most common Umm Suqeim pickups. We lift them carefully so they don't break apart and sweep up the rust and debris left behind.",
+    },
+    {
+      q: "Do you serve Umm Suqeim 1, 2 and 3?",
+      a: "Yes. We cover the whole district, from the streets behind Jumeirah Beach Road through to the Al Wasl Road side, across Umm Suqeim 1, 2 and 3. Tell us your section and street number and the crew will come straight to your villa or building.",
+    },
+    {
+      q: "Can you collect without getting stuck in Kite Beach traffic?",
+      a: "Yes. The beach roads and side streets are busiest at weekends and in the evenings, so we schedule Umm Suqeim collections outside those peaks wherever your timing allows. If you need a weekend pickup we plan the approach in advance so the crew still arrives when we said.",
+    },
+    {
+      q: "Can you clear an Umm Suqeim villa share at the end of a tenancy?",
+      a: "Yes. Villa shares and rented homes turn over regularly here. We clear the rooms, shared areas, store rooms and garden completely and leave the property broom-clean for the handover inspection. Tell us your checkout date when you book and we'll schedule around it.",
+    },
+    {
+      q: "Do you remove old pool equipment and garden fittings in Umm Suqeim?",
+      a: "Yes. Alongside furniture and green waste we take out old pool pumps, filters, covers, worn decking furniture and disused garden fittings. We separate metals and electricals for recycling where possible rather than sending everything to the same place.",
+    },
+  ],
+};
+
+// ─── Wadi Al Safa 3 (Dubailand) ──────────────────────────────────────────────
+export const wadiAlSafa3Content: AreaContent = {
+  seoTitle: "Junk Removal Wadi Al Safa 3 | Dubailand Villa Clearance",
+  seoDescription:
+    "Junk removal in Wadi Al Safa 3, Dubailand — gated villas, townhouses and low-rise apartments off Al Ain Road. New-handover and end-of-tenancy clear-outs. WhatsApp us to book.",
+  intro:
+    "Junk removal in Wadi Al Safa 3 is the collection and responsible disposal of unwanted furniture, appliances, garden waste and moving-in clutter from this Dubailand sub-community's villas, townhouses and low-rise apartment buildings. Our crews work around plot-numbered addresses, part-built streets and the long run out to Dubailand to clear it all in one planned visit, often the same day. Book a Pickup on WhatsApp or Call Now to arrange collection.",
+  body: [
+    { kind: "h2", text: "Junk Removal Across Wadi Al Safa 3, Dubailand" },
+    {
+      kind: "p",
+      spans: [
+        "Wadi Al Safa 3 is a roughly three-square-kilometre freehold sub-community in Dubailand, set between Al Ain Road (E66) and Emirates Road (E611) with direct access onto Sheikh Mohammed Bin Zayed Road and Global Village a short drive away. Despite the shared name it has nothing to do with Al Safa near Safa Park on the other side of the city — this is inland Dubailand, and it is a patchwork rather than a single masterplan: gated villa and townhouse developments, standalone low-rise apartment buildings and plots still filling in, spread across a wide area of newer streets. It draws families who want space and value away from the coast, and the clear-outs here reflect a community still settling in.",
+      ],
+    },
+    { kind: "h2", text: "What We Clear in Wadi Al Safa 3" },
+    {
+      kind: "p",
+      spans: [
+        "Homes here are mainly villas and townhouses with gardens, plus studio to three-bedroom apartments in the low-rise blocks, so the loads run from full-home furniture and appliances to move-in packaging and garden cuttings. We take sofas, beds, wardrobes and dining sets, fridges and washing machines, store-room and garage clutter, flattened boxes and protective wrap, and green waste from the gardens. For a whole property our ",
+        { text: "Junk Removal Dubai", href: "/services/junk-removal-dubai" },
+        " service clears the full mix in one visit; ",
+        { text: "House & Villa Clearance Dubai", href: "/services/house-clearance-dubai" },
+        " empties a home room by room; and ",
+        { text: "Garden Waste Removal Dubai", href: "/services/garden-waste-removal-dubai" },
+        " takes the cuttings and trimmings.",
+      ],
+    },
+    { kind: "h2", text: "Plot Numbers, New Streets and Planning One Visit" },
+    {
+      kind: "p",
+      spans: [
+        "Wadi Al Safa 3 is spread out and still developing, which makes two things matter. The first is finding you: addresses here are often given as plot or development names rather than well-known landmarks, several developments look alike from the road, and mapping apps lag behind newly opened streets — so a location pin saves the crew a long detour. The second is capacity. This is a genuine drive from central Dubai, and gated developments within the sub-community need the crew registered at their own security gate, so we'd rather send the right-sized vehicle and crew once than come back for a second load. There are no service lifts in the villas and townhouses, so everything is carried out by hand across the driveway.",
+      ],
+    },
+    { kind: "h2", text: "Common Junk Removal Scenarios in Wadi Al Safa 3" },
+    {
+      kind: "p",
+      spans: ["A few situations come up repeatedly in Wadi Al Safa 3:"],
+    },
+    {
+      kind: "ul",
+      items: [
+        "New-handover clear-outs of packaging, protective wrap and unwanted furniture brought from a previous home.",
+        "End-of-tenancy villa, townhouse and apartment move-outs, emptied before the handover inspection.",
+        "Full home clear-outs for families moving on to or from Dubailand.",
+        "Garden waste and old planters cleared from villa and townhouse gardens after a tidy.",
+        "Store rooms, garages and maids' rooms decluttered in the larger villas.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Whatever the home, we bring the right-sized crew and a flat, upfront price agreed before we start.",
+      ],
+    },
+    { kind: "h2", text: "Why Wadi Al Safa 3 Residents Choose Us" },
+    {
+      kind: "p",
+      spans: [
+        "We are a local, fully insured junk removal team that covers Dubailand's sub-communities properly rather than treating them as too far out. Our uniformed crews plan the run and the gate registration before setting off, arrive with capacity sized to your home so one visit does it, carry everything out by hand without service lifts, and sort what we collect for reuse, donation, composting or responsible disposal in line with Dubai Municipality waste guidance. You get a straight answer on timing and a tidy collection at a price you agreed up front.",
+      ],
+    },
+  ],
+  cta: {
+    heading: "Book a Junk Pickup in Wadi Al Safa 3",
+    paragraphs: [
+      [
+        "Need a villa, townhouse or apartment cleared in Wadi Al Safa 3? Tell us your development and plot number and what needs to go, and our crew will bring the right vehicle, carry it all out and clear it at a flat, upfront price, often the same day. You won't lift a thing.",
+      ],
+      [
+        "WhatsApp Us a photo and a location pin for fast pricing, Call Now to speak with our team, or Schedule a Pickup at a time that suits you. Just moved in and buried in packaging? Contact Us and we'll arrange collection.",
+      ],
+    ],
+  },
+  relatedAreas: [
+    { anchor: "Al Barari", slug: "al-barari" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Nad Al Sheba", slug: "nad-al-sheba" },
+    { anchor: "Town Square", slug: "town-square" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+  ],
+  faqs: [
+    {
+      q: "Is Wadi Al Safa 3 the same area as Al Safa in Dubai?",
+      a: "No. Wadi Al Safa 3 is a freehold sub-community in Dubailand, inland between Al Ain Road and Emirates Road. Al Safa is the established villa district beside Safa Park, near Al Wasl Road and Sheikh Zayed Road. They share part of a name but are far apart, so tell us which one you need when you book.",
+    },
+    {
+      q: "How do you find an address in Wadi Al Safa 3?",
+      a: "Addresses here are usually given as a development and plot number, and some streets are newer than the mapping apps, so we ask for a location pin on WhatsApp along with your development name. That gets the crew straight to your gate rather than driving between look-alike developments.",
+    },
+    {
+      q: "Do you charge more to come out to Dubailand?",
+      a: "We agree a flat, upfront price with you before the crew sets off, based on the volume, the items and the access — no surprises added on the day. Because Wadi Al Safa 3 is a longer run, we plan the vehicle and crew size to clear everything in one visit rather than returning for a second load.",
+    },
+    {
+      q: "Can you clear the packaging and old furniture after a new handover?",
+      a: "Yes. New-handover clear-outs are one of our most common jobs in Wadi Al Safa 3. We take away flattened boxes, protective wrap, polystyrene and any furniture you've brought from a previous home and decided against, so the villa or apartment is usable straight away.",
+    },
+    {
+      q: "Do you need gate access for a gated development in Wadi Al Safa 3?",
+      a: "Yes, where your development is gated we arrange for the crew and vehicle to be registered at its security gate before we arrive. Share the development name and your plot or unit number when you book and we'll sign the team in ahead of time so there's no wait at the barrier.",
+    },
+  ],
+};

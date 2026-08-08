@@ -36,6 +36,14 @@ import {
   jbrContent,
   meydanContent,
   nadAlShebaContent,
+  townSquareContent,
+  jvtContent,
+  jltContent,
+  oudMethaContent,
+  alSafaContent,
+  jumeirahIslandsContent,
+  ummSuqeimContent,
+  wadiAlSafa3Content,
 } from "./areaContent";
 import furniture from "@/assets/furniture.webp";
 import appliance from "@/assets/appliance.webp";
@@ -180,6 +188,15 @@ export const AREAS: Area[] = [
   { name: "Jumeirah Beach Residence", slug: "jbr", ...jbrContent },
   { name: "Meydan", slug: "meydan", ...meydanContent },
   { name: "Nad Al Sheba", slug: "nad-al-sheba", ...nadAlShebaContent },
+  // Phase 5 area batch (authored content)
+  { name: "Town Square", slug: "town-square", ...townSquareContent },
+  { name: "JVT", slug: "jvt", ...jvtContent },
+  { name: "JLT", slug: "jlt", ...jltContent },
+  { name: "Oud Metha", slug: "oud-metha", ...oudMethaContent },
+  { name: "Al Safa", slug: "al-safa", ...alSafaContent },
+  { name: "Jumeirah Islands", slug: "jumeirah-islands", ...jumeirahIslandsContent },
+  { name: "Umm Suqeim", slug: "umm-suqeim", ...ummSuqeimContent },
+  { name: "Wadi Al Safa 3", slug: "wadi-al-safa-3", ...wadiAlSafa3Content },
 ];
 
 // Homepage / brand-level FAQ set. Service- and area-specific sets live on
