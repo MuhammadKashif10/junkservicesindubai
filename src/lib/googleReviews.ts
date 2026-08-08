@@ -23,6 +23,16 @@ export const GOOGLE_REVIEWS: GoogleReview[] = [
   { id: "zee-cee", name: "Zee Cee", rating: 5, text: "Had a very good experience with them. Very good service." },
   { id: "anna-cook", name: "Anna Cook", rating: 5, text: "Same day service, quick responses, very efficient! Will use services again." },
   { id: "josh-rodger", name: "Josh Rodger", rating: 5, text: "Excellent service + quick." },
+  { id: "ashna-basheer", name: "Ashna Basheer", rating: 5, text: "I called them for furniture removal, they have completed the task with extreme professionalism." },
+  { id: "michael-hanna", name: "Michael Hanna", rating: 5, text: "Extremely helpful, even when the security of the building was not helping. Adnan and Khalil were more than up to the task and cleaned right after them." },
+  { id: "tawnya-tamayo", name: "Tawnya Tamayo", rating: 5, text: "I sent a WhatsApp to inquire about items being picked up. They asked for pictures and soon after I sent and they scheduled a pickup which came within the hour. Two very courteous men came to pick up a variety of items from a golf club set to mainly children’s toys, unopened boxes of crafts and projects, stuffed animals, purses and puzzles.... they packed everything up very quickly and efficiently and had pleasant demeanors. Highly recommend. Thank you kindly!" },
+  { id: "cristian-rodriguez", name: "Cristian Rodriguez", rating: 5, text: "Fast" },
+  { id: "cristina-mures-bautista", name: "Dra. Cristina Mures Bautista", rating: 5, text: "The guys came and did an excellent job helping us to assemble a few cabinets that no one could do. They were fast, efficient and polite, very helpful and I will call them more times for help with our furniture. Excellent job, 10 out of 10!" },
+  { id: "tony-delos-santos", name: "Tony Delos Santos", rating: 5, text: "Thank you for the service." },
+  { id: "marc", name: "Marc", rating: 5, text: "Quick response, fair price and fast collection. I would recommend!" },
+  { id: "andreask-keeler", name: "Andreask Keeler", rating: 5, text: "Fast. Smooth. Reliable. 3 things you want when booking any service. They responded to my initial inquiry within minutes and at my house the next day. Work was done thoroughly and they communicated the whole way." },
+  { id: "juan-castano", name: "Juan Castano", rating: 5, text: "Great and quick service. Highly recommended." },
+  { id: "alex-martin", name: "Alex Martin", rating: 5, text: "Excellent Job" },
 ];
 
 export const GOOGLE_REVIEW_COUNT = GOOGLE_REVIEWS.length;
