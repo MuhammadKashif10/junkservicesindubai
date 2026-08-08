@@ -15,7 +15,7 @@ export function AreaLocationSection() {
               Find Our Dubai Team
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-              Our verified Dubai location is in Al Safa, Street 19. From there our mobile junk
+              Our verified Dubai location is on 19th Street in Al Safa First. From there our mobile junk
               removal crews serve communities across Dubai, including the area you're viewing now.
               We come directly to your property, so there is no need to visit an office.
             </p>
@@ -30,7 +30,7 @@ export function AreaLocationSection() {
           </div>
           <div className="overflow-hidden rounded-3xl border border-border shadow-soft">
             <iframe
-              title="Our Dubai location — Al Safa, Street 19"
+              title="Our Dubai location — 19th St, Al Safa First"
               src={MAP_EMBED}
               width="100%"
               height="320"

@@ -26,7 +26,7 @@ export function FooterMap() {
       </div>
       <div className="overflow-hidden rounded-xl border border-border shadow-soft">
         <iframe
-          title="Our Dubai location — Al Safa, Street 19"
+          title="Our Dubai location — 19th St, Al Safa First"
           src={MAP_EMBED}
           width="100%"
           height="150"

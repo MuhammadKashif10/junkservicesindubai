@@ -98,7 +98,7 @@ export default function ContactPage() {
             <SectionHeading eyebrow="Send a Message" title="We'll get back fast" subtitle="Most responses go out within 15 minutes during business hours." center={false} />
             <div className="mt-6 overflow-hidden rounded-3xl border border-border shadow-soft">
               <iframe
-                title="Our Dubai location — Street 19, Al Safa 1"
+                title="Our Dubai location — 19th St, Al Safa First"
                 src={MAP_EMBED}
                 width="100%"
                 height="320"

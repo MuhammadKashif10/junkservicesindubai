@@ -4,14 +4,16 @@
 // PostalAddress/GeoCoordinates in the LocalBusiness JSON-LD.
 // Never hardcode an address, a lat/lng or a maps URL in a component.
 
+// Transcribed verbatim from the Google Business Profile "About" panel:
+// "85-71 19th St - Al Safa First - Al Safa - Dubai".
 export const BUSINESS_ADDRESS = {
-  streetAddress: "Street 19, Al Safa 1",
+  streetAddress: "85-71 19th St - Al Safa First - Al Safa",
   addressLocality: "Dubai",
   addressCountry: "AE",
 } as const;
 
 /** Human-readable one-line address used in visible UI (footer, contact). */
-export const BUSINESS_ADDRESS_LINE = "Street 19, Al Safa 1, Dubai, UAE";
+export const BUSINESS_ADDRESS_LINE = "85-71 19th St - Al Safa First - Al Safa - Dubai";
 
 /** Exact Google Business Profile pin. */
 export const BUSINESS_COORDS = {
