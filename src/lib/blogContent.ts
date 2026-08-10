@@ -32770,7 +32770,873 @@ const bedBugInfestedFurnitureDisposalDubai: BlogPost = {
   ],
 };
 
+const microwaveDisposalDubai: BlogPost = {
+  slug: "microwave-disposal-dubai",
+  title: "Microwave Disposal Dubai: Why It Is E-Waste, Not Rubbish",
+  excerpt:
+    "A microwave is light enough to carry out one-handed, which is exactly why it ends up in the wrong bin. Where an old one should go in Dubai, and how to get a single unit collected.",
+  seoTitle: "Microwave Disposal Dubai | E-Waste, Not General Rubbish",
+  seoDescription:
+    "How to dispose of an old microwave in Dubai: why it counts as e-waste, what is inside one, how to prepare it, and how to get a single unit collected.",
+  featuredImage: "/blog/microwave-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Cream countertop microwave on a wooden sideboard beside a coffee machine, a glass kettle and a wall cabinet of mugs",
+  category: "Guides",
+  tags: [
+    "microwave disposal Dubai",
+    "microwave removal Dubai",
+    "old microwave pickup Dubai",
+    "kitchen e-waste Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-10",
+  updatedAt: "2026-08-10",
+  intro:
+    "A microwave is the one kitchen appliance light enough to carry out under one arm, which is exactly why so many end up in a bin store or a rubbish chute. It belongs in neither. This guide covers why a microwave is handled as electrical waste in Dubai, what sits inside the casing that makes stripping it a bad idea, and how to get a single unit collected without paying for a trip it cannot fill.",
+  quickAnswer:
+    "A microwave is electrical waste in Dubai, not general rubbish, so it should not go into a building bin or a rubbish chute. A working unit can be donated, and a dead one is broken down for its metal casing and circuit boards. Because a single microwave is light, most people book it alongside other items.",
+  body: [
+    { kind: "h2", text: "Why a Microwave Is Electrical Waste, Not General Rubbish" },
+    {
+      kind: "p",
+      spans: [
+        "A microwave is an electrical appliance, and electrical appliances are kept out of general household waste in Dubai because of what they are made of rather than how big they are. The casing is recoverable steel, the interior carries a transformer and a control board, and none of that belongs in a landfill stream.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Size is what misleads people. A fridge is too big for a bin on sight, so nobody tries. A microwave fits through a chute opening in most Dubai towers, which makes the wrong route feel available. Building management in a lot of towers will also refuse electricals left in the bin store, and the unit sits there until somebody removes it properly.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The wider category is covered in our guide to ",
+        { text: "electronics disposal in Dubai", href: "/blog/electronics-disposal-dubai" },
+        ". This page stays with the microwave itself, because it sits awkwardly between a kitchen appliance and a piece of consumer electronics and gets treated as neither.",
+      ],
+    },
+
+    { kind: "h2", text: "Countertop, Built-In and Over-Range Units Are Different Jobs" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Countertop units",
+          text: "The common case. It unplugs, lifts off the worktop and needs no tools. This is the unit most households in apartments have.",
+        },
+        {
+          label: "Built-in units in a trim kit",
+          text: "Slotted into a cabinet housing and held by a surrounding frame. The unit itself comes out; the trim kit and the cabinetry around it stay with the property.",
+        },
+        {
+          label: "Over-range combination units",
+          text: "Mounted on a wall bracket above a hob and often hard-wired rather than plugged in. Isolation by a competent person comes first, then the unit lifts off its bracket.",
+        },
+        {
+          label: "Light commercial units",
+          text: "Heavier, all-steel, and usually found in a staff pantry or a small food outlet rather than a home. Same disposal route, more weight to carry.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where a unit is hard-wired or plumbed into a cabinet run, the boundary is the same one that applies to every fitted appliance: the appliance is collected, and cabinetry, worktop and wiring alterations belong to a fitter or a licensed contractor. Our ",
+        { text: "oven removal", href: "/blog/oven-removal-dubai" },
+        " guide sets out the same line for built-in cooking appliances.",
+      ],
+    },
+
+    { kind: "h2", text: "What Is Inside a Microwave, and Why It Should Not Be Opened" },
+    {
+      kind: "p",
+      spans: [
+        "A microwave contains a high-voltage capacitor that can hold a charge after the unit is unplugged, sitting alongside the magnetron and the transformer that drive it. That is the reason a microwave is the one small kitchen appliance nobody should open up at home, whatever the online scrap value of the copper inside suggests.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It is also why a broken microwave is worth no more as parts than it is as a whole unit to a household. The recovery happens at a facility with the equipment to discharge and separate it safely, not on a balcony with a screwdriver.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/microwave-disposal-dubai-ewaste-pile.webp",
+      alt: "Pile of discarded electronics against a wall including a beige CRT monitor, a desktop printer, a telephone, circuit boards and tangled cables",
+      caption:
+        "A microwave joins the same e-waste stream as computers and monitors, where the steel, boards and copper are separated under controlled conditions.",
+    },
+
+    { kind: "h2", text: "Donate, Recycle or Dispose: Which Route a Microwave Takes" },
+    {
+      kind: "p",
+      spans: [
+        "Condition decides the route, and with a microwave the test is unusually binary. It either heats reliably or it does not, and there is no partly working middle ground worth passing to somebody else.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Condition", "Route", "What happens to it"],
+      rows: [
+        [
+          "Working, clean, under about eight years old",
+          "Donation or resale first",
+          "Passed on for reuse, which is the highest-value outcome and the fastest",
+        ],
+        [
+          "Working but heavily worn or stained inside",
+          "Usually recycling",
+          "Few charities accept a kitchen appliance that cannot be cleaned back to hygienic",
+        ],
+        [
+          "Dead, sparking or with a damaged door seal",
+          "Recycling only",
+          "Casing separated as steel, board and magnetron handled as e-waste",
+        ],
+        [
+          "Door glass cracked or the unit fire-damaged",
+          "Disposal, handled apart from the load",
+          "Kept separate from items being sorted for reuse",
+        ],
+      ],
+      caption:
+        "A damaged door seal moves a unit out of the donation route regardless of whether it still runs, because the seal is what contains the energy inside.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where a unit is genuinely reusable, the donation and resale routes we use across every collection are described in our guide to ",
+        { text: "junk recycling and donation", href: "/blog/junk-recycling-donation-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing a Microwave for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Unplug the unit and leave it unplugged for a while before the crew arrives rather than pulling the plug as they walk in.",
+        "Lift out the glass turntable and the roller ring underneath it, since both are loose and the plate breaks the moment the unit is tilted.",
+        "Wipe out the interior if the unit is going for donation, because a clean cavity is the difference between reuse and recycling.",
+        "Tape the door shut with a strip of masking tape so it cannot swing open on the stairs or in the lift.",
+        "Say at booking whether the unit is a countertop, built-in or over-range model, so the crew arrives knowing whether a bracket is involved.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/microwave-disposal-dubai-wiping-out.webp",
+      alt: "Person in a checked shirt wiping the front of a stainless steel microwave on a granite worktop, holding a spray bottle",
+      caption:
+        "Ten minutes with a cloth is what keeps a working unit in the donation stream rather than the recycling one.",
+    },
+
+    { kind: "h2", text: "Booking One Small Item Without Paying for a Whole Trip" },
+    {
+      kind: "p",
+      spans: [
+        "The honest position on a single microwave is that the cost sits in the journey rather than in the item. A crew travelling to a tower in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " spends the same time on access, lift and loading whether it carries out one microwave or six appliances, and that is what a small pickup is paying for.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Combine it with the rest of the kitchen e-waste: the dead kettle, the toaster, the old air fryer and the drawer of chargers.",
+        "Add it to a collection you already have booked, such as a sofa or a mattress going the same day.",
+        "Hold it until a move-out clearance, when the whole flat is being emptied anyway.",
+        "Ask neighbours in the same tower, since one visit can cover several units in the same building.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "How a genuinely single-item booking is priced and handled is covered in our guide to ",
+        { text: "single item junk removal", href: "/blog/single-item-junk-removal-dubai" },
+        ", and the wider appliance picture sits in ",
+        { text: "appliance removal cost", href: "/blog/appliance-removal-cost-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Where a Microwave Ends Up After Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A microwave leaving a Dubai apartment is not one object to a recycler. It is four material streams held together by screws, and separating them is the whole point of routing it correctly.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "The outer casing and inner cavity are steel, which is the heaviest part and the most straightforwardly recyclable.",
+        "The transformer and magnetron carry copper and other recoverable metals.",
+        "The control board follows the same route as any other circuit board in the e-waste stream.",
+        "The glass turntable, door glass and plastic trim are separated rather than shredded in with the metal.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A microwave is electrical waste in Dubai and belongs out of the general bin and the rubbish chute.",
+    "It holds a high-voltage capacitor that can retain charge after unplugging, so it should never be opened at home.",
+    "A clean, working unit under roughly eight years old is worth offering for donation before disposal.",
+    "Remove the glass turntable and roller ring before collection, since both are loose and break easily.",
+    "The cost of a single microwave pickup sits in the trip, so it is worth combining with other items.",
+  ],
+  faqs: [
+    {
+      q: "Can I put an old microwave down my building's rubbish chute?",
+      a: "No. A microwave is electrical waste, so it belongs out of the chute and out of the general bin store. Many Dubai buildings will refuse electricals left in the bin area, and the unit stays there until somebody arranges a proper collection.",
+    },
+    {
+      q: "Is it worth taking a microwave apart for the copper inside?",
+      a: "No. A microwave holds a high-voltage capacitor that can keep a charge after the unit is unplugged, so opening one at home is not worth the recoverable metal. Separation is done at a facility equipped to discharge it safely.",
+    },
+    {
+      q: "Do you collect a microwave that is built into a cabinet run?",
+      a: "Yes, the appliance itself is collected. The surrounding trim kit and cabinetry stay with the property, and any hard-wired unit needs isolating by a competent person before it comes out of its housing.",
+    },
+    {
+      q: "Should I take the glass plate out before the crew arrives?",
+      a: "Yes. The glass turntable and the roller ring under it are both loose, and the plate tends to break as soon as the unit is tilted to carry. Taking them out first also lets you wipe the cavity in the same minute.",
+    },
+    {
+      q: "Can a microwave that still works be donated instead of scrapped?",
+      a: "Often, yes. A clean unit that heats reliably and is under roughly eight years old is offered for reuse first. A cracked door glass or a damaged seal rules it out regardless of whether it still runs.",
+    },
+    {
+      q: "How do I get one microwave collected without booking a big clearance?",
+      a: "Combine it with whatever else is going, since the cost of a small pickup is mostly the journey. The kitchen's dead kettle, toaster and small electronics usually fill a collection alongside it.",
+    },
+    {
+      q: "Does the microwave in a furnished rental belong to me or the landlord?",
+      a: "Check the inventory list signed at move-in. A microwave supplied with a furnished unit stays with the property, and only an appliance you bought yourself during the tenancy comes out at handover.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A microwave gets disposed of badly for one reason: it is small enough to make the wrong route feel reasonable. Treating it as electrical waste from the start avoids the bin store standoff, keeps a working unit in circulation, and puts a dead one somewhere its steel and boards are recovered instead of buried.",
+    ],
+    [
+      "If there is a microwave sitting on a worktop waiting for a decision, group it with whatever else the kitchen has retired and clear the lot in one visit. Our ",
+      { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+      " crews handle it alongside the larger white goods.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for an Old Microwave",
+    paragraphs: [
+      [
+        "Send a photo of the unit with your area and floor, and tell us whether it is a countertop, built-in or over-range model. We will confirm a flat price before anyone travels.",
+      ],
+      [
+        "WhatsApp Us the details, Book a Pickup for a slot that suits you, or Contact Us to add it to a collection you already have arranged.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "The Greens", slug: "the-greens" },
+  ],
+  relatedArticles: [
+    "electronics-disposal-dubai",
+    "appliance-removal-cost-dubai",
+    "single-item-junk-removal-dubai",
+  ],
+};
+
+const studioApartmentClearanceDubai: BlogPost = {
+  slug: "studio-apartment-clearance-dubai",
+  title: "Studio Apartment Clearance Dubai: Emptying a One-Room Home",
+  excerpt:
+    "A studio holds far more than its floor area suggests, and there is nowhere to stage the job while it happens. How a one-room clearance is sequenced and what drives the time on site.",
+  seoTitle: "Studio Apartment Clearance Dubai | One-Room Clear-Outs",
+  seoDescription:
+    "How a studio apartment clearance works in Dubai: where the volume hides, why a small flat is not a small job, and how a one-room clear-out is sequenced.",
+  featuredImage: "/blog/studio-apartment-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Studio apartment with a double bed, round wooden dining table, dark chairs and a wall-mounted television all in one room",
+  category: "Guides",
+  tags: [
+    "studio apartment clearance Dubai",
+    "studio clear-out Dubai",
+    "small apartment clearance Dubai",
+    "one room clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-10",
+  updatedAt: "2026-08-10",
+  intro:
+    "Clearing a studio is not a scaled-down version of clearing a flat with rooms in it. Everything lives in one space, which means there is nowhere to stack what is going while the crew works around what is staying. This guide covers where the volume in a studio hides, why a small property is rarely a proportionally small job, and the order a one-room clearance runs in.",
+  quickAnswer:
+    "A studio apartment clearance in Dubai empties a single-room home of furniture, appliances, wardrobe contents and balcony items in one visit, usually with two crew and a single vehicle run. The floor area is small, but building access takes as long as it does for a larger flat, which is what shapes the booking.",
+  body: [
+    { kind: "h2", text: "What a Studio Clearance Involves" },
+    {
+      kind: "p",
+      spans: [
+        "A studio clearance empties one continuous space: the sleeping and living area, the kitchenette, the bathroom, the wardrobe run and the balcony where there is one. There is no spare bedroom to work out of, so the sequence matters more than it does in a larger property.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Studios sit heavily in a handful of Dubai communities. Towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "JVC", href: "/areas/jvc" },
+        " carry a lot of them, and turnover is faster than in family stock, because a studio is often a first lease, a short posting or a rental held from abroad.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This guide is about the clearance itself. Where the job is a whole-property clear-out at a scale beyond one room, ",
+        { text: "full house clearance", href: "/blog/full-house-clearance-dubai" },
+        " covers the larger version, and the building-access side of any tower collection sits in ",
+        { text: "apartment junk removal", href: "/blog/apartment-junk-removal-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Where the Volume Hides in a Studio" },
+    {
+      kind: "p",
+      spans: [
+        "People consistently underestimate a studio, because they estimate by floor area rather than by storage depth. A studio designed for one person is built with tall, deep storage precisely because the floor is small, and that storage is usually full.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "The wardrobe run",
+          text: "Often floor to ceiling and two metres wide, holding clothes, luggage, bedding and the boxes pushed onto the top shelf on move-in day.",
+        },
+        {
+          label: "Under the bed",
+          text: "Storage beds and ottoman bases are standard in studios. Whatever went under there at the start of the tenancy is still there.",
+        },
+        {
+          label: "The kitchenette",
+          text: "Small in footprint, dense in contents: crockery, pans, small appliances and a cupboard of part-used dry goods.",
+        },
+        {
+          label: "The balcony",
+          text: "In a studio the balcony is overflow storage rather than a sitting area, so it often holds a drying rack, a suitcase and whatever did not fit inside.",
+        },
+        {
+          label: "The utility cupboard",
+          text: "The narrow cupboard by the entrance or beside the bathroom, holding cleaning gear, a vacuum, tools and spare linen.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/studio-apartment-clearance-dubai-packed-boxes.webp",
+      alt: "Sunlit floor covered with packed cardboard boxes of several sizes stacked beside a window and a grey curtain",
+      caption:
+        "A studio's contents look modest on the shelves and substantial once they are boxed and standing on the floor.",
+    },
+
+    { kind: "h2", text: "Why a Small Property Is Not a Proportionally Small Job" },
+    {
+      kind: "p",
+      spans: [
+        "The part of a clearance that scales with property size is the carrying. The part that does not is everything around it: the lift booking, the security pass, the loading bay slot, the walk from the bay to the lift core and the wait for a service lift shared with the rest of the tower.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That fixed overhead is identical for a studio on the twenty-eighth floor and a three-bedroom on the same floor. It is why a studio clearance rarely costs a third of a three-bedroom one, and why crews prefer to schedule two studios in the same building back to back.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["What changes with a studio", "What does not"],
+      rows: [
+        ["Number of items carried", "Lift booking and building approval"],
+        ["Time spent loading the vehicle", "Travel to the building and parking"],
+        ["Crew size, often two rather than four", "Distance from the loading bay to the lift"],
+        ["Number of vehicle runs, usually one", "Waiting time for a shared service lift"],
+      ],
+      caption:
+        "The right-hand column is the same whatever the unit size, which is why small clearances are priced closer to larger ones than floor area suggests.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "What drives a clearance price across property types is set out in ",
+        { text: "house clearance cost", href: "/blog/house-clearance-cost-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Clearing a Room You Are Still Standing In" },
+    {
+      kind: "p",
+      spans: [
+        "In a studio the crew cannot work in one room while you sort another. Everything happens in the same eight or ten metres, so a sequence that keeps a clear path to the door is worth agreeing before anyone starts lifting.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Empty the wardrobe and the under-bed storage first, while there is still floor to put things down on.",
+        "Move anything you are keeping onto the balcony or into the bathroom, the two spaces a clearance crew does not need to cross.",
+        "Clear the soft items next: bedding, curtains, rugs and clothing, which are bulky, light and quick to bag.",
+        "Take the kitchenette down before the furniture, so nothing fragile is being carried past a bed frame in transit.",
+        "Break down and remove the bed and the large furniture last, since these are what open up the route to the door.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where only part of the studio is being cleared rather than the whole unit, ",
+        { text: "partial house clearance", href: "/blog/partial-house-clearance-dubai" },
+        " covers how a defined list is scoped and priced instead.",
+      ],
+    },
+
+    { kind: "h2", text: "The Kitchenette Is Its Own Small Job" },
+    {
+      kind: "p",
+      spans: [
+        "A studio kitchenette is a metre and a half of worktop with an under-counter fridge, a worktop oven or hob, a microwave and a sink. It reads as trivial and takes longer than expected, because almost everything in it is a separate waste stream.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/studio-apartment-clearance-dubai-kitchenette.webp",
+      alt: "Compact white kitchenette with an under-counter fridge, a worktop oven, a microwave on a shelf, a kettle and a small stainless sink",
+      caption:
+        "A studio kitchenette packs three or four appliances into a metre and a half, each on a different disposal route.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The appliances go through the e-waste route rather than the general load, which our guide to ",
+        { text: "microwave disposal", href: "/blog/microwave-disposal-dubai" },
+        " covers for the smallest of them. Unopened dry goods are worth setting aside for donation rather than binning at the end of a tenancy.",
+      ],
+    },
+
+    { kind: "h2", text: "What Stays Behind in a Furnished Studio" },
+    {
+      kind: "p",
+      spans: [
+        "A large share of Dubai studios are let furnished, and in those units the bed, the wardrobe and the white goods belong to the landlord. Only what you bought during the tenancy comes out, and the inventory signed at move-in is the document that settles it.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Anything named on the move-in inventory stays exactly where the list records it.",
+        "Fitted joinery, built-in wardrobes and fixed shelving are part of the property, not contents.",
+        "A replacement you bought for a landlord-supplied item that failed is usually expected to remain in its place.",
+        "Everything you brought in yourself, including anything added to the balcony, comes out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The handover side of this, including the timing against an inspection, is covered in ",
+        { text: "end of tenancy junk removal", href: "/blog/end-of-tenancy-junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A studio clearance is usually one visit, two crew and a single vehicle run, but the access work matches a larger flat.",
+    "Volume hides in the wardrobe run, under the bed, the utility cupboard and the balcony rather than on the floor.",
+    "Sequence matters because there is no second room to stage the job in, so clear storage before furniture.",
+    "The kitchenette holds three or four appliances that each follow a different disposal route.",
+    "In a furnished studio, only what you bought during the tenancy leaves; the inventory list settles the rest.",
+  ],
+  faqs: [
+    {
+      q: "Is a studio cleared in one visit or does it usually need two?",
+      a: "One visit in almost every case. A studio's contents fit a single vehicle run, and the limiting factor is the building's lift availability rather than the volume being carried.",
+    },
+    {
+      q: "Why does clearing a studio not cost a third of clearing a three bedroom?",
+      a: "Because most of the work around a clearance does not scale with floor area. Lift booking, building approval, parking, the walk from the loading bay and waiting for a shared service lift are the same whatever the unit size.",
+    },
+    {
+      q: "My studio has one wardrobe, so why is the load bigger than expected?",
+      a: "Studio storage is built tall and deep to compensate for the small floor, and it is usually full. A two-metre wardrobe run, a storage bed base and a utility cupboard together hold more than the visible room suggests.",
+    },
+    {
+      q: "Can the crew work while I am still living in the studio?",
+      a: "Yes, and it is the normal situation. Agree a sequence first so there is always a clear path to the door, and move what you are keeping into the bathroom or onto the balcony before the crew starts.",
+    },
+    {
+      q: "Do you take the kitchenette appliances as part of a studio clearance?",
+      a: "Yes, provided they are yours rather than the landlord's. The under-counter fridge, worktop oven, microwave and small electricals are separated from the general load and routed as e-waste.",
+    },
+    {
+      q: "Can two studios in the same building be cleared on the same visit?",
+      a: "Yes, and it is worth arranging. One lift booking and one loading bay slot can cover both units, which removes the part of the job that would otherwise be duplicated.",
+    },
+    {
+      q: "What happens to the furniture that came with a furnished studio?",
+      a: "It stays. Anything recorded on the inventory signed at move-in belongs to the landlord and remains in the unit, and only items you brought in or bought during the tenancy are cleared.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A studio clearance is short on carrying and long on everything else, which is the opposite of how most people picture it. Agreeing the sequence and having the building access arranged in advance is what turns it into a two-hour job rather than a morning of waiting for a lift.",
+    ],
+    [
+      "Photograph the wardrobe open, the balcony and the kitchenette rather than the room as a whole, because that is where the load sits. Our ",
+      { text: "house clearance", href: "/services/house-clearance-dubai" },
+      " team can scope a studio from those three pictures.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Studio Clearance",
+    paragraphs: [
+      [
+        "Send photos of the wardrobe, the kitchenette and the balcony with your building and floor, and tell us your handover date. We will confirm a flat price and a slot that fits the lift booking.",
+      ],
+      [
+        "WhatsApp Us the photos, Book a Pickup for a date before your inspection, or Contact Us to arrange two units in the same tower together.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Dubai Production City", slug: "dubai-production-city" },
+  ],
+  relatedArticles: [
+    "apartment-junk-removal-dubai",
+    "full-house-clearance-dubai",
+    "end-of-tenancy-junk-removal-dubai",
+  ],
+};
+
+const divorceHouseClearanceDubai: BlogPost = {
+  slug: "divorce-house-clearance-dubai",
+  title: "Divorce House Clearance Dubai: Clearing a Separated Household",
+  excerpt:
+    "Every other clearance has one person deciding. This one has two, often in different places. How the list is agreed in advance and what a removal crew will and will not decide on the day.",
+  seoTitle: "Divorce House Clearance Dubai | Separating a Household",
+  seoDescription:
+    "Clearing a home in Dubai when a household separates: agreeing the list in advance, the three destinations items take, and what a crew will not decide.",
+  featuredImage: "/blog/divorce-house-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Emptied living room with bare wooden flooring, two curtained windows and an open front door showing a garden beyond",
+  category: "Guides",
+  tags: [
+    "divorce house clearance Dubai",
+    "separating household clearance Dubai",
+    "clearing a shared home Dubai",
+    "household split clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-10",
+  updatedAt: "2026-08-10",
+  intro:
+    "Clearing a home after a separation is mechanically the same work as any other clearance and organisationally nothing like it. Every other job has one person deciding what goes; this one has two, frequently in different homes and sometimes in different countries. This guide covers how the list gets agreed before the day, the three places a household's contents end up, and the decisions a removal crew will not make on anyone's behalf.",
+  quickAnswer:
+    "A divorce house clearance in Dubai works from a written list agreed by both parties before the crew arrives. Items each person is keeping go with their own mover, and the clearance crew removes only the third group that neither is taking. Anything not on the agreed list is left in place rather than loaded.",
+  body: [
+    { kind: "h2", text: "What Makes This Different from Any Other Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "In an ordinary clearance the crew is given a scope and works through it. Here the scope is the hard part, because two people have to agree it and the crew has no standing to settle a disagreement about who owns a dining table.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That changes what preparation looks like. The value of a written list is not tidiness, it is that it removes every judgement call from the day itself. Where a list exists, the job runs like any other clearance. Where it does not, the crew spends the visit waiting for phone calls.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The parallel case on this site is a ",
+        { text: "deceased estate clearance", href: "/blog/deceased-estate-clearance-dubai" },
+        ", where the same discipline applies for a different reason: the crew handles the removal and stays entirely out of who is entitled to what.",
+      ],
+    },
+
+    { kind: "h2", text: "Three Destinations, Not One" },
+    {
+      kind: "p",
+      spans: [
+        "A normal clearance has one destination: out. A separating household has three, and only the third one is a clearance crew's job. Naming the three out loud early is what stops the day turning into a negotiation.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "What the first person keeps",
+          text: "Goes to their new address with a moving company. A junk removal crew is not a household mover and does not deliver kept belongings.",
+        },
+        {
+          label: "What the second person keeps",
+          text: "The same, to a second address and often on a different date, which is why the two collections rarely share a day.",
+        },
+        {
+          label: "What neither keeps",
+          text: "The clearance itself. Furniture that suits neither new home, worn white goods, and everything a shared household accumulated that nobody wants twice.",
+        },
+        {
+          label: "What is still undecided",
+          text: "Left in place. An item without an agreed destination is not loaded, and a crew will not choose a pile for it.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The line between a mover and a clearance crew comes up constantly here, and it is set out in ",
+        { text: "relocation clearance", href: "/blog/relocation-clearance-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Agreeing the List Before the Crew Arrives" },
+    {
+      kind: "ol",
+      items: [
+        "Walk the property once, separately if that is easier, and photograph every room including storage and the balcony.",
+        "Mark each item against one of the three destinations, working from the photographs rather than from memory.",
+        "Put the undecided items on their own list instead of leaving them unmarked, so their status is deliberate.",
+        "Share the marked list with each other and with whoever is booking, so all three parties are working from one document.",
+        "Confirm the clearance list in writing on the day before, since the agreed list is what the crew works to.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/divorce-house-clearance-dubai-labelling.webp",
+      alt: "Person sitting on a wooden floor writing on a sealed cardboard box with a marker, with more boxes stacked against a teal wall",
+      caption:
+        "Marking boxes by destination rather than by contents is what keeps the third pile from absorbing things nobody meant to lose.",
+    },
+
+    { kind: "h2", text: "What a Removal Crew Will and Will Not Decide" },
+    {
+      kind: "p",
+      spans: [
+        "This is worth stating plainly, because the boundary protects both people. A crew clears what the agreed list says and nothing else, and it has no view on ownership, fairness or entitlement.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "The crew will work to the written list and confirm anything ambiguous before it is loaded.",
+        "The crew will leave anything not on the list exactly where it stands.",
+        "The crew will not decide which of two people an item belongs to.",
+        "The crew will not advise on how possessions should be divided, which is a matter for each person's own legal advice.",
+        "The crew will not accept an instruction from one party to remove an item the other has flagged.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where an item's status changes mid-visit, the practical answer is always the same: it stays, and it goes in a later booking once agreed. Reversing a disposal is not possible, and leaving something behind costs a second short visit at most.",
+      ],
+    },
+
+    { kind: "h2", text: "When One Person Has Already Left the Property" },
+    {
+      kind: "p",
+      spans: [
+        "In Dubai this is the common shape rather than the exception, because a separation often coincides with one person leaving the country. Somebody instructs the clearance remotely, and the person on the ground handles access.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That works cleanly with two things in place: a marked list both parties have seen, and a photo record taken on the day. Photographing each room before loading and again once it is clear gives the absent party the same view of the visit as the person who was there.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/divorce-house-clearance-dubai-sorted-boxes.webp",
+      alt: "Two open cardboard boxes and a stack of hardback books with a roll of tape on a rustic wooden bench against a white wall",
+      caption:
+        "Grouping items by destination before the day is what makes a remote instruction workable.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where the departure is permanent, the wider set of tasks around leaving is covered in ",
+        {
+          text: "house clearance for expats leaving the UAE",
+          href: "/blog/house-clearance-expats-leaving-uae",
+        },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Working to a Handover Date Nobody Can Move" },
+    {
+      kind: "p",
+      spans: [
+        "The pressure in these clearances almost never comes from the clearing. It comes from a lease end or a sale completion that was fixed before the household separated, and which does not wait for the decisions to finish.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Fixed date", "What has to be finished", "Where the pressure lands"],
+      rows: [
+        [
+          "Tenancy handover",
+          "Property empty of contents and inspection-ready",
+          "The final week, once both movers have been",
+        ],
+        [
+          "Property sale completion",
+          "Everything not included in the sale removed",
+          "Fixtures and fittings that one party assumed were staying",
+        ],
+        [
+          "One party's flight out",
+          "That person's own belongings shipped or cleared",
+          "The undecided list, which loses a decision-maker",
+        ],
+        [
+          "A landlord's re-let date",
+          "Clearance and any cleaning completed in sequence",
+          "Booking two trades into a short window",
+        ],
+      ],
+      caption:
+        "Booking the clearance backwards from the fixed date, rather than forwards from when decisions finish, is what keeps the handover intact.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where the date is a tenancy handover, the condition and evidence side is covered in ",
+        {
+          text: "how to get your security deposit back",
+          href: "/blog/how-to-get-your-security-deposit-back-dubai",
+        },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "The Items Nobody Wants" },
+    {
+      kind: "p",
+      spans: [
+        "The third pile in a separated household is usually larger than either person expects, and it is weighted towards the pieces that were bought jointly: the sofa, the dining set, the bed, the larger appliances. None of those suit two smaller homes, and neither person tends to want them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Much of it is in good condition, which matters. Furniture that is sound gets offered for donation or resale before disposal, so a household breaking up does not mean a truck of usable furniture going to waste. Items that are worn, damaged or no longer safe follow the ordinary disposal route.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "The clearance works from a written list both parties have agreed before the crew arrives.",
+    "Contents split three ways: each person's own mover, and a clearance crew for what neither is keeping.",
+    "Anything undecided is left in place rather than loaded, because a disposal cannot be reversed.",
+    "A crew makes no decision about ownership and gives no advice on how possessions should be divided.",
+    "Book backwards from the fixed handover or completion date rather than forwards from when decisions finish.",
+  ],
+  faqs: [
+    {
+      q: "What happens if we cannot agree about an item on the day?",
+      a: "It stays where it is. Anything without an agreed destination is left in place rather than loaded, and it can go in a short second visit once the two of you have settled it.",
+    },
+    {
+      q: "Do you deliver each person's belongings to their new address?",
+      a: "No. A clearance crew removes what neither person is keeping. Belongings going to a new home are a moving company's job, and the two usually happen on separate dates.",
+    },
+    {
+      q: "Can one person book the clearance if the other has already left the UAE?",
+      a: "Yes, provided the list of what is being removed has been agreed by both. A photo record taken before and after the visit gives the absent party the same view of what left the property.",
+    },
+    {
+      q: "Will the crew decide which of us an item belongs to?",
+      a: "No. A removal crew has no standing to decide ownership and will not act on one party's instruction about an item the other has flagged. The written list is the only thing the crew works to.",
+    },
+    {
+      q: "Is there a record of what was taken away?",
+      a: "Yes. Room-by-room photographs before loading and after the property is clear are worth asking for, and they matter more here than in an ordinary clearance because two people need the same account of the day.",
+    },
+    {
+      q: "The tenancy ends before we have finished deciding. What now?",
+      a: "Work backwards from the handover date. Clear the agreed list on schedule, and move the undecided items to one person's address or into storage rather than letting an unresolved decision hold up the handback.",
+    },
+    {
+      q: "What happens to good furniture that neither of us wants?",
+      a: "Sound furniture is offered for donation or resale before disposal is considered. Jointly bought sofas, dining sets and beds make up most of this group, and much of it is in reusable condition.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The work in a separation clearance sits almost entirely before the van arrives. Two people who have marked a list against three destinations get a straightforward morning; two people who have not get a crew standing in a hallway waiting for an answer neither of them wants to give.",
+    ],
+    [
+      "Do the walk-through with a camera, mark the list, and treat the undecided pile as its own category rather than a problem to solve on the day. Our ",
+      { text: "house clearance", href: "/services/house-clearance-dubai" },
+      " team handles the third pile and stays out of the first two.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for a Separating Household",
+    paragraphs: [
+      [
+        "Send the agreed list with photos of each room and your handover date. We will confirm a flat price for the items being removed and leave everything else exactly where it stands.",
+      ],
+      [
+        "WhatsApp Us the list, Schedule a Pickup ahead of your handover, or Speak With Our Team about a second short visit for anything still being decided.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "deceased-estate-clearance-dubai",
+    "relocation-clearance-dubai",
+    "full-house-clearance-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  microwaveDisposalDubai,
+  studioApartmentClearanceDubai,
+  divorceHouseClearanceDubai,
   coffeeTableRemovalDubai,
   chairDisposalDubai,
   bedBugInfestedFurnitureDisposalDubai,

@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 110 |
-| Remaining (Not Published) | 417 |
-| Completion percentage | 20.9% |
+| Published | 113 |
+| Remaining (Not Published) | 414 |
+| Completion percentage | 21.4% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 417 remain after the 2026-08-08 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~130 (71 flipped to Published — see [Sync log](#sync-log)) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 414 remain after the 2026-08-10 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~127 (74 flipped to Published — see [Sync log](#sync-log)) |
 | Informational + Comparison remaining | 287 |
 
-Completion % = Published ÷ (Published + Remaining) = 110 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-08.
+Completion % = Published ÷ (Published + Remaining) = 113 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-10.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -1277,6 +1277,85 @@ newest entry at the end (entries run oldest first, matching the order they were 
     open pending the scoping decision above. **C06 #13, C09 #24 and C10 #6 must not be written** under the standing
     §21 rule, and **C01 #19, C03 #20 and C10 #5 are all suppression candidates.**
 
+- **2026-08-10** — Published ART-111 "microwave disposal dubai" (C03 #21, Priority 3, Transactional), ART-112
+  "studio apartment clearance dubai" (C04 #25, Priority 3, Transactional) and ART-113 "divorce house clearance
+  dubai" (C04 #28, Priority 3, Transactional). All three flipped `Not Published` → `Published`. Updated Summary:
+  Published 110→113, Remaining 417→414, Completion 20.9%→21.4%. Registry roadmap-progress figure 83/500→86/500
+  (16.6%→17.2%). **Process followed correctly:** this file, `ARTICLE_REGISTRY.md` and `ARTICLE_STANDARDS.md` were
+  all read in full before topic selection and drafting.
+  - **The previous entry's "next up" list was incomplete, and following it literally would have skipped a whole
+    cluster.** The 2026-08-08 entry named C03 #20 and C04 #25/#27 as the next picks, jumping from Cluster 02
+    straight past Cluster 03's Priority-3 tier on the strength of a single blocked row. The documented order is
+    Priority → intent → **cluster order C01→C10**, so C03 #21 through #28 all sit ahead of any C04 row. They were
+    checked this session and **seven of the eight are blocked**, so the previous entry's conclusion was right by
+    accident; the reasoning was not. **Generalisable lesson: a "next up" list is a shortlist, not a substitute for
+    walking the order.** Re-derive the order from the rule each session rather than resuming from the last note.
+  - **Cluster 03 Priority 3 is now fully checked and is effectively exhausted for Transactional intent.** Every row
+    is annotated in the table with its evidence: #20 stove/cooktop (blocked 2026-08-08), #22 window ac, #23 laptop,
+    #24 printer, #25 small appliance, #26 treadmill and #28 bulk appliance for landlords are all blocked, and #27
+    "appliance removal for kitchen renovation" **must not be written at all** under the `CLAUDE.md`
+    construction/renovation boundary. Only #21 was writable.
+  - **#22 "window ac removal dubai" is the fourth recurrence of the stale-reservation failure.** The 2026-07-16
+    entry explicitly reserved it as open when ART-044 shipped. ART-044 in fact names window units in its
+    `quickAnswer`, carries a `groups` item labelled "Window units", and answers them in an FAQ. The reservation was
+    written in the same session as the article that closed it. This is now a standing pattern rather than an
+    incident: **treat every "stays open" annotation as expired on sight and re-grep it.**
+  - **Two blocks came from outside `blogContent.ts`, which is where these checks usually stop.** C04 #26 "townhouse
+    clearance dubai" is blocked by **area-page `seoTitle`s** (Mudon carries "Villa & Townhouse Clearance Dubai"
+    verbatim, plus Town Square and The Springs), exactly the criterion that closed C04 #22 garden clearance on
+    2026-07-30. C04 #29 "kitchen clearance dubai" is blocked by ART-047's `seoTitle` ("Café & Kitchen Clearance")
+    plus ART-051's dedicated H2 "Why Clearing a Whole Kitchen Costs Less Per Item". **Grep `areaContent.ts` and
+    `serviceContent.ts` `seoTitle`s before clearing any property-type or room-scoped clearance keyword** — 43 area
+    pages carry property-type clearance phrases in their titles and none of them are visible from the blog file.
+  - **C02 #27 "flat pack furniture disposal dubai" produced a new block category worth naming: multi-parent
+    restatement with no single owner.** No article blocks it at tag, title or heading level, and the literal string
+    returns zero hits, but the hyphenated form plus "particleboard" is covered three times (ART-026, ART-070,
+    ART-101) and the whole teachable mechanic is already told in near-identical terms in each. This differs from the
+    tag-level, title-level, thematic/imagery and contradiction block categories already recorded: here **no parent
+    is strong enough to block alone, and the union leaves nothing to write.** Left open and flagged rather than
+    suppressed. C04 #27 "furnished apartment clearance dubai" is the same shape with four parents.
+  - **The batch is differentiated by axis, and the two same-cluster articles were checked against each other before
+    drafting.** ART-111 owns *category* (a microwave is e-waste, not a white good), ART-112 owns *scale* (one room,
+    no staging space, fixed access overhead), ART-113 owns *decision-makers* (two people, three destinations). The
+    only same-batch adjacency was that a studio has a kitchenette, resolved by having ART-112 link to ART-111 for
+    the appliance itself and keep its own kitchenette section to the multi-stream point.
+  - **ART-113 is the first article on this site for a genuinely sensitive personal situation since ART-076**, and
+    was written to the same discipline: neutral and practical, no legal or financial advice, no counselling
+    register, no invented client story, and an explicit boundary that the crew decides nothing about ownership and
+    will not act on one party's instruction about an item the other has flagged. §21 held strictly — no claim about
+    matrimonial property law or any UAE legal process appears anywhere. The mover-versus-clearance line is stated
+    plainly so the article does not imply a household-removals service the business does not offer.
+  - **QA:** one fix pass, four defects, all §17 filler words: "obviously" ×1 (ART-111 body) and "actually" ×3
+    (ART-112). **"actually" has now recurred in four consecutive batches**, and one instance this time sat in an
+    `excerpt` rather than body prose. Add metadata fields to the separate-grep rule the 2026-08-07 entry created for
+    headings. Every replacement was re-checked against the full §17 list per the 2026-08-08 trap. Check 10 passed
+    clean on the first run, with no FAQ collision against the 800+ live questions, which is the first clean check-10
+    run in several batches. Build green with **180 static pages** and 113 blog paths (up from 110), all three
+    routes confirmed in the SSG output and in `sitemap.xml`, and schema confirmed in the built HTML. **The
+    previous entry's "169 static pages" does not reconcile with 180 after adding three articles** — see the
+    registry QA block; the earlier page-count figures appear to have been carried forward rather than measured,
+    and 180 is what this session's build actually printed.
+  - **Image pipeline:** `curl` against `pexels.com/search/` returned a 33-byte redirect stub this session rather
+    than the 403 recorded on 2026-08-07, but `WebFetch` on the same URLs worked and listed 24 IDs per query, and
+    `images.pexels.com` answered `curl` with HTTP 200 for every download. **`WebFetch` search discovery is now
+    reliable across three sessions and should stay the first thing tried.** Eleven candidates were filtered out
+    pre-download by the ±200 proximity check against 263 recorded IDs. One candidate (`4568707`) passed every ID and
+    licence check and still produced an unusable crop, caught only by viewing the converted output — **view the
+    output, do not just generate it.** The "old furniture left in room" query family was abandoned wholesale for
+    ART-113 because it returns abandoned-building photography, wrong in tone for the topic.
+  - **Still outstanding, and again not cleared:** the table/prose sync gap on **C03 #3/#4**, **C04 #1–#4, #8 and
+    #9**, **C05 #7–#13** and **C06 #10**. Unchanged for five entries now.
+  - **Next up** (documented order, Priority 3 Transactional, cluster order): Clusters 01 through 04 are now fully
+    checked at Priority 3 for Transactional intent, with every remaining row annotated. **Cluster 05 Priority 3 is
+    the next untouched block**, where `school furniture removal dubai` (#30) returns **zero hits sitewide** and is
+    the cheapest verified pick, followed by #22 `conference table removal dubai` and #23 `reception furniture
+    removal dubai` (one incidental hit each). Note that **#24 office partition removal, #25 shop fitting removal
+    and #13 office fit out clearance are all fit-out strip-out work and sit outside business scope** per the
+    boundary ART-057 and ART-058 already state; #26 `cafe clearance dubai` is blocked by ART-047's `seoTitle`. After
+    Cluster 05, the Informational tails of Cluster 01 (#27–#35) and Cluster 02 (#29–#36) are next. **C06 #13, C09
+    #24 and C10 #6 must not be written** under the standing §21 rule, and **C03 #27 must not be written** under the
+    construction/renovation boundary.
+
 ---
 
 ## Cannibalization guardrails
@@ -1526,19 +1605,19 @@ Pillar: `/furniture-removal-dubai/` (**live** — expand, don't rebuild). Phase 
 | 12 | how to dispose of a mattress in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-03** on the stricter 2026-07-27 reading used for C03 #12 — ART-008's `seoTitle` is "Mattress Removal Dubai \| Easy Old Mattress **Disposal** & Recycling", it carries "old mattress disposal Dubai" as a verbatim tag, and it already has two dedicated H2s doing exactly this row's job: "Responsible Mattress Disposal: Your Options" and "Common Mattress Disposal Mistakes to Avoid". Note this **contradicts** the [guardrails](#cannibalization-guardrails) row that pairs it against #14 as "the resident's decision guide" — that pairing predates ART-008's H2 structure. Expansion candidate for ART-008, not a new URL) |
 | 13 | where to donate furniture in dubai | Informational | Medium | 2 | Not Published (**checked and skipped 2026-08-03** — ART-038 `junk-recycling-donation-dubai` carries "furniture donation Dubai" as a verbatim tag and a dedicated H2 "Stream One: Donation and Resale". The same tag-plus-dedicated-H2 criterion that closed #12 applies. ART-038 is short at ~650 words, so this is the strongest **expansion candidate** in Cluster 02 rather than a suppression: the depth a standalone article would add belongs inside ART-038) |
 | 14 | mattress recycling dubai | Informational | Medium | 2 | Not Published (**checked and skipped 2026-08-03** — ART-008's `seoTitle` ends "& **Recycling**" and "mattress recycling Dubai" is one of its verbatim tags. **Suppression candidate** pointing at `/blog/mattress-removal-dubai`. See the note on #12 about the stale guardrails row that pairs these two) |
-| 15 | dining set disposal dubai | Transactional | Medium | 3 | Not Published |
+| 15 | dining set disposal dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10** — ART-030 `dining-table-removal-dubai` owns the phrase thematically at every level short of its title: it uses "dining set" as its running noun throughout ("every dining set is dismantled and carried out in one visit"), carries a dedicated `table` introduced as "the dining sets a crew handles most across Dubai", and one of its inline images has the alt text "...showing apartment dining set collection". Same criterion as the C02 #17 dresser block. **Suppression candidate** pointing at `/blog/dining-table-removal-dubai`) |
 | 16 | bookshelf removal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-05 as ART-101 `bookshelf-removal-dubai`, the highest-priority open **Transactional** row left anywhere once every P1/P2 row in C01–C05 and C09 was checked and found blocked. "bookshelf"/"bookcase" returned only incidental non-tag mentions. Organised around the *contents outweighing the frame*: two loads, not one. Flat-pack coverage is scoped to bookcase-specific failure modes and hands the general case to ART-026. Leaves #17, #23 and #25 open) |
 | 17 | dresser removal dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-07** — a dresser *is* a chest of drawers, and ART-026 `wardrobe-removal-dubai` owns that item: a dedicated `table` row "Chest of drawers / tallboy" with its own handling note, plus "a single chest of drawers" used twice as the canonical low-end example in both its pricing section and its pricing FAQ, and again in its `finalThoughts`. Same shape as the already-recorded blocks on #18 and #27. **Suppression candidate** pointing at `/blog/wardrobe-removal-dubai`) |
-| 18 | cabinet removal dubai | Transactional | Medium | 3 | Not Published |
+| 18 | cabinet removal dubai | Transactional | Medium | 3 | Not Published (**checked and passed over 2026-08-10** — not a clean block, but a keyword with no single referent. "Cabinet" resolves to at least four items already owned elsewhere: filing cabinets (ART-021, ART-048), bedside and shoe cabinets (ART-026, which lists them in its wider storage-set section), media consoles (C02 #40) and **fitted kitchen cabinetry, which is out of business scope entirely** per the `CLAUDE.md` construction/renovation boundary and is stated as such in ART-072 and ART-073. Any article would spend its length disambiguating rather than answering. Flagged for a scoping decision rather than suppressed) |
 | 19 | chair disposal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-08 as ART-109 `chair-disposal-dubai`. Checked and cleared: zero "chair disposal/removal/collection" hits as a tag, heading, title or `seoTitle` anywhere; only a dining-set-scoped H3 on ART-030. Deliberately scoped **out** office chairs on castors, already owned by ART-021's dedicated H3. Differentiated from single-item pricing (ART-068) by *quantity*: single chair / matched set / stack, each priced differently) |
 | 20 | rug and carpet disposal dubai | Transactional | Medium | 3 | Published |
-| 21 | garden furniture disposal dubai | Transactional | Medium | 3 | Not Published |
-| 22 | patio furniture removal dubai | Transactional | Medium | 3 | Not Published |
+| 21 | garden furniture disposal dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10**, confirming the cannibalization note the 2026-07-19 entry raised and left undecided. ART-050 `outdoor-furniture-removal-dubai` carries **"garden furniture removal Dubai" as a verbatim tag**, and "garden furniture" appears in the body of ART-040, ART-035 and several area pages as the standard villa item set. **Suppression candidate** pointing at `/blog/outdoor-furniture-removal-dubai`) |
+| 22 | patio furniture removal dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10** — same block as #21 above and the same 2026-07-19 note. A patio set is the outdoor furniture ART-050 already owns, and "patio" also appears across `serviceContent.ts` and 25 times in `areaContent.ts` as ordinary villa vocabulary. **Suppression candidate** pointing at `/blog/outdoor-furniture-removal-dubai`) |
 | 23 | baby furniture disposal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-07 as ART-107 `baby-furniture-disposal-dubai`, taken from the 2026-08-05 grep-verified cleared-and-unwritten list and re-verified genuinely empty: zero "baby furniture"/"nursery furniture" hits sitewide and zero baby, cot or nursery FAQs among 797 live FAQ questions. Organised around baby furniture being sorted on **history rather than condition** — an item in perfect order may still not be safe to pass on — which is a question no other furniture article on the site asks. **Consumes #39 below**) |
 | 24 | armchair disposal dubai | Transactional | Medium | 3 | Not Published (**checked and deliberately skipped 2026-08-08** — not blocked at title/tag level, but ART-068 `single-item-junk-removal-dubai` uses a single armchair as its running example throughout: featured image, opening line, three of its images and one FAQ. That is thematic/imagery ownership rather than intent ownership, but taking both "chair disposal dubai" and this row in the same session risked self-cannibalizing on an already-blurry line, so only the broader "chair disposal dubai" (#19) was taken this batch. Flagged for a scoping decision before it is written: a defensible angle is upholstered lounge-chair mechanics (fabric/foam condition, donation eligibility, single-person lift difficulty from shape rather than weight) that ART-068 never attempts) |
 | 25 | coffee table removal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-08 as ART-108 `coffee-table-removal-dubai`. Checked and cleared: zero "coffee table" hits anywhere outside one passing mention each in the furniture service page's item list and `junk-removal-truck-dubai`'s pricing example. Organised around material rather than size: a marble or glass top is heavier than its footprint suggests, which differentiates it from ART-002's general truck-fraction pricing model. Links up to ART-086 and ART-067 rather than restating their pricing/volume mechanics) |
-| 26 | bunk bed removal dubai | Transactional | Medium | 3 | Not Published |
-| 27 | flat pack furniture disposal dubai | Transactional | Medium | 3 | Not Published |
+| 26 | bunk bed removal dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10**, and one of the strongest heading-level blocks recorded. ART-025 `bed-removal-dubai` carries a **dedicated H3 "Bunk Beds, Kids Beds and Guest-Room Frames"** with its own paragraph on why bunk and loft beds must be taken apart from the top down, plus "bunk beds" named in its `excerpt`, `seoDescription`, `quickAnswer` and two further body sections. Same criterion as C02 #3 bed frame. **Suppression candidate** pointing at `/blog/bed-removal-dubai`) |
+| 27 | flat pack furniture disposal dubai | Transactional | Medium | 3 | Not Published (**checked and skipped 2026-08-10 — a new block category worth recording: multi-parent restatement with no single owner.** The literal strings "flat pack" and "flatpack" return zero hits, but the hyphenated form and its synonym "particleboard" are covered three separate times: ART-026 has a `table` row "Flat-pack particleboard" with its own handling note, ART-070 has a `groups` item "Flat-pack and particleboard furniture" plus a paragraph on board delaminating in an unconditioned room, and ART-101 has a paragraph opening "Flat-pack units deserve the warning" plus an FAQ. **No single article blocks it at tag or title level, but the entire teachable mechanic — particleboard holds a screw thread once, the board itself has no scrap value, only the metal fixings are recovered — is already told three times in near-identical terms.** A fourth URL would be restatement. Flagged for a decision, not suppressed unilaterally) |
 | 28 | bed bug infested furniture disposal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-08 as ART-110 `bed-bug-infested-furniture-disposal-dubai`. Re-checked and cleared: ART-070 still gives pests only one clause inside a list (per the 2026-07-26 note), and ART-008 discusses bed bugs but scoped strictly to mattresses. This article is scoped to upholstered furniture generally and hands the mattress-specific case back to ART-008 by link. Organised around sequence — containment before the piece crosses a shared corridor or lift — rather than material, and states explicitly that a removal crew handles disposal only, never pest diagnosis or treatment) |
 | 29 | sell vs donate vs dispose old furniture | Comparison | Medium | 3 | Not Published |
 | 30 | heavy furniture removal without lift | Informational | Medium | 3 | Not Published |
@@ -1589,14 +1668,14 @@ before publishing, see [Future Service Pages](#future-service-pages)). Phase 2, 
 | 18 | how to dispose of an old ac unit in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-03** — ART-044's `seoTitle` is "Air Conditioner Removal Dubai \| **Old AC Unit** Collection", it carries "AC unit disposal Dubai" as a tag, and three of its six H2s are this row's article: "Why an Old AC Unit Can't Go Out With Normal Waste", "Disconnection Comes First" and "What Happens to Old AC Units After Collection". Same block as C03 #12. Expansion candidate for ART-044) |
 | 19 | where to recycle electronics in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-03** — the same block that closed C03 #4 "electronics recycling dubai". ART-027's `seoTitle` is "Electronics Disposal Dubai \| E-Waste Removal & **Recycling**", it carries both "electronic waste recycling Dubai" and "electronics recycling Dubai" as verbatim tags, and it has a dedicated H2 "Where Your Old Electronics Go: Recycling and Recovery". Expansion candidate for ART-027) |
 | 20 | stove and cooktop disposal dubai | Transactional | Medium | 3 | Not Published |
-| 21 | microwave disposal dubai | Transactional | Medium | 3 | Not Published |
-| 22 | window ac removal dubai | Transactional | Medium | 3 | Not Published |
-| 23 | laptop disposal dubai | Transactional | Medium | 3 | Not Published |
-| 24 | printer disposal dubai | Transactional | Medium | 3 | Not Published |
-| 25 | small appliance disposal dubai | Transactional | Medium | 3 | Not Published |
-| 26 | treadmill removal dubai | Transactional | Medium | 3 | Not Published |
+| 21 | microwave disposal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-10 as ART-111 `microwave-disposal-dubai`, the only genuinely open Transactional row left in this cluster once #20 and #22 through #28 were all re-checked and found blocked. Cleared on the example-versus-intent distinction: microwaves appear in roughly ten articles but only ever as one item inside a list, with zero tag, title, `seoTitle`, H2 or H3 ownership anywhere. Organised around category rather than size, on the claim that a microwave is the one kitchen appliance light enough to make the wrong disposal route feel available. Carries no pricing section, deferring to ART-051 and ART-068, and hands general e-waste to ART-027) |
+| 22 | window ac removal dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10, reversing the 2026-07-16 note that reserved this row as open.** ART-044 `air-conditioner-removal-dubai` names window units in its `quickAnswer`, carries a `groups` item labelled literally **"Window units"**, repeats them in a keyTakeaway and answers them in an FAQ. This is the stale-reservation lesson from 2026-08-07 recurring again: the reservation was never wrong when written, it was simply never re-checked. **Suppression candidate** pointing at `/blog/air-conditioner-removal-dubai`) |
+| 23 | laptop disposal dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10** — two dedicated H3s against it: ART-027 `electronics-disposal-dubai` has "Computers, Laptops and Phones" and ART-032 `computer-disposal-dubai` has "Home Desktop and Laptop Computers". ART-027 also names laptops in its `excerpt`, `seoDescription` and `quickAnswer`. Same criterion that blocked C03 #18/#19 and C05 #20. **Suppression candidate**; if the topic is wanted it is an expansion of ART-032, not a new URL) |
+| 24 | printer disposal dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10** — the same two-parent block as #23, and stronger. ART-027 carries **two** dedicated H3s naming printers ("Printers, Routers and Everyday Gadgets" and "Printers, Copiers and Office Machines") plus a `table` row "Office and IT equipment / Printers, copiers, routers, UPS units", and ART-032 has an FAQ whose question names printers directly. **Suppression candidate** pointing at `/blog/electronics-disposal-dubai`) |
+| 25 | small appliance disposal dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10** — ART-009 `appliance-removal-dubai` carries a **dedicated H3 "Small Appliances and Electronics Recycling"**, and "Small appliances and electronics" also appears as a `groups` label on ART-018 and a `table` row on ART-051. Dedicated-H3 criterion. **Suppression candidate** pointing at `/blog/appliance-removal-dubai`) |
+| 26 | treadmill removal dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10** — the strongest possible block, at title level. The `title` of ART-037 is "Gym Equipment Removal Dubai: **Treadmills**, Weights and Home Gym Clearouts", its `seoTitle` is "Gym Equipment Removal Dubai | **Treadmills** and Weights", and **"treadmill removal Dubai" is a verbatim tag**. **Suppression candidate** pointing at `/blog/gym-equipment-removal-dubai`) |
 | 27 | appliance removal for kitchen renovation | Transactional | Medium | 3 | Not Published |
-| 28 | bulk appliance disposal for landlords | Transactional | Medium | 3 | Not Published |
+| 28 | bulk appliance disposal for landlords | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10** — a three-parent block. ART-019 `household-appliance-pickup-dubai` has a dedicated paragraph opening "Between leases, landlords and property managers regularly refresh a unit's appliances", ART-105 `junk-removal-for-property-managers-dubai` owns the whole recurring-portfolio schedule, and ART-094 `move-out-appliance-disposal-dubai` owns the landlord-inventory boundary. Unlike the C01 #22 case, where an overlap of *actor* was judged not to be an overlap of *intent*, here the actor **and** the item **and** the recurrence are all already held. Expansion candidate for ART-019) |
 | 29 | repair vs replace vs dispose appliances | Comparison | Medium | 3 | Not Published |
 | 30 | is it illegal to dump appliances in dubai | Informational | Medium | 3 | Not Published |
 | 31 | refrigerant removal rules before fridge disposal | Informational | Medium | 3 | Not Published |
@@ -1649,11 +1728,11 @@ Pillar: `/house-clearance-dubai/` (**live** — expand, don't rebuild). Phase 2,
 | 22 | garden clearance dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-07-30** — the live `/services/garden-waste-removal-dubai` service page carries this exact phrase in its own `seoTitle` ("Garden Waste Removal Dubai \| Green Waste & Garden Clearance"), and the phrase "Villa & Garden Clearance" also appears verbatim in the `seoTitle` of at least 8 area pages. This is real pillar-level ownership, the same criterion that has blocked other rows since 2026-07-20, not merely "genuinely unclaimed" as the 2026-07-29 entry assumed without checking `serviceContent.ts`/`areaContent.ts`. Expansion candidate for the garden-waste-removal-dubai service page, not a new article) |
 | 23 | pre renovation house clearance dubai | Transactional | Medium | 2 | Not Published |
 | 24 | house clearance checklist dubai | Informational | Medium | 2 | Published (shipped 2026-08-03 as ART-095 `house-clearance-checklist-dubai`. Organised by *time* — two weeks out, the week before, the day before, on the day — a structure no live C04 article uses. Carries no pricing section, deferring to ART-055) |
-| 25 | studio apartment clearance dubai | Transactional | Medium | 3 | Not Published |
-| 26 | townhouse clearance dubai | Transactional | Medium | 3 | Not Published |
-| 27 | furnished apartment clearance dubai | Transactional | Medium | 3 | Not Published |
-| 28 | divorce house clearance dubai | Transactional | Low | 3 | Not Published |
-| 29 | kitchen clearance dubai | Transactional | Medium | 3 | Not Published |
+| 25 | studio apartment clearance dubai | Transactional | Medium | 3 | Published (shipped 2026-08-10 as ART-112 `studio-apartment-clearance-dubai`, from the 2026-08-08 cheapest-next-picks list and re-verified at write time rather than trusted: two passing "studio apartment" mentions sitewide, both inside ART-035, and zero ownership at tag, title, `seoTitle` or heading level. Deliberately does **not** build a timing-by-property-size section, since ART-054 holds that in a `table` row and in its own `quickAnswer`, and hands building-access logistics to ART-041. Owns the single-room constraint instead: storage depth rather than floor area, and a fixed access overhead that does not scale down with unit size) |
+| 26 | townhouse clearance dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10 at area-page `seoTitle` level**, the same criterion that blocked C04 #22 garden clearance on 2026-07-30. Three live area pages carry it: Mudon ("Junk Removal Mudon | Villa and **Townhouse Clearance Dubai**", the keyword verbatim), Town Square ("| **Townhouse Clearance**") and The Springs ("| **Townhouse and Garden Clearance**"), with JVC and Al Furjan carrying "Townhouse" in theirs as well. Real pillar-level ownership. Expansion candidate for the area pages, not a new article) |
+| 27 | furnished apartment clearance dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10** — a four-parent block on its only distinguishing angle. The landlord-inventory boundary is the whole content of this keyword, and it is already held by ART-036 (a dedicated paragraph plus an FAQ, both on what stays in a furnished rental), ART-094 (whose `quickAnswer` defines scope as "the white goods you bought during the tenancy"), ART-062 (a paragraph on finding the inventory before clearing) and ART-078 (an FAQ on items that came with the property). ART-061 additionally carries an FAQ asking whether a furnished apartment costs less to clear, and the live house-clearance service page has an FAQ mentioning "part-furnished or fully furnished" properties. Nothing is left for a fifth URL. **Suppression candidate**) |
+| 28 | divorce house clearance dubai | Transactional | Low | 3 | Published (shipped 2026-08-10 as ART-113 `divorce-house-clearance-dubai`. **Zero hits for "divorce" anywhere in `blogContent.ts`, `serviceContent.ts` or `areaContent.ts`** — the cleanest grep result of any row checked in months. Taken as the third pick because #26 and #29 were both checked and found blocked, leaving this as the next open Transactional row in the documented order despite its Low value rating. Organised on an axis no other clearance article uses: the number of decision-makers. Written on the ART-076 precedent for sensitive topics, with no legal or financial advice anywhere and an explicit boundary that the crew decides nothing about ownership) |
+| 29 | kitchen clearance dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10** — a `seoTitle` block plus a dedicated-H2 block. ART-047 `restaurant-equipment-removal-dubai` has the `seoTitle` "Restaurant Equipment Removal Dubai | Cafe and **Kitchen Clearance**" and carries "commercial kitchen clearance Dubai" as a verbatim tag, and ART-051 `appliance-removal-cost-dubai` carries a **dedicated H2 "Why Clearing a Whole Kitchen Costs Less Per Item"**. The fitted-kitchen half of the topic is out of business scope entirely per `CLAUDE.md`, and is already stated as such by ART-072, ART-073 and the appliance service page. The loose-contents angle is real but has nowhere left to stand. Flagged for a decision) |
 | 30 | bedroom clearance dubai | Transactional | Medium | 3 | Not Published |
 | 31 | loft and store room clearance dubai | Transactional | Medium | 3 | Not Published |
 | 32 | house clearance vs junk removal | Comparison | Medium | 3 | Not Published |

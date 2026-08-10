@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 110 |
-| Published Articles | 110 |
+| Total Articles | 113 |
+| Published Articles | 113 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 16.6% (83 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 17.2% (86 / 500) |
 
-**Why "Completion Percentage" isn't just 110/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 110 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **83** target
+**Why "Completion Percentage" isn't just 113/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 113 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **86** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 83/500 as the honest "roadmap
-progress" figure; use 110 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 86/500 as the honest "roadmap
+progress" figure; use 113 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -163,6 +163,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-108 | coffee table removal dubai | coffee-table-removal-dubai | C02 | Published | 2026-08-08 | 2026-08-08 | 1,347 |
 | ART-109 | chair disposal dubai | chair-disposal-dubai | C02 | Published | 2026-08-08 | 2026-08-08 | 1,085 |
 | ART-110 | bed bug infested furniture disposal dubai | bed-bug-infested-furniture-disposal-dubai | C02 | Published | 2026-08-08 | 2026-08-08 | 1,099 |
+| ART-111 | microwave disposal dubai | microwave-disposal-dubai | C03 | Published | 2026-08-10 | 2026-08-10 | 1,394 |
+| ART-112 | studio apartment clearance dubai | studio-apartment-clearance-dubai | C04 | Published | 2026-08-10 | 2026-08-10 | 1,254 |
+| ART-113 | divorce house clearance dubai | divorce-house-clearance-dubai | C04 | Published | 2026-08-10 | 2026-08-10 | 1,299 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -4421,6 +4424,137 @@ going forward).
   read even where the exact ID was not yet recorded.
 - A cafe interior candidate (`33500816`, round coffee table) — **rejected** for visible branded takeaway cup
   signage in the background, the same defect class recorded against ART-107's rejected candidates.
+
+### ART-111 — microwave-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | microwave disposal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #21, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/microwave-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-10 |
+| Last Updated Date | 2026-08-10 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 7 in-body links (`/blog/electronics-disposal-dubai`, `/blog/oven-removal-dubai`, `/blog/junk-recycling-donation-dubai`, `/areas/business-bay`, `/blog/single-item-junk-removal-dubai`, `/blog/appliance-removal-cost-dubai`, `/services/appliance-disposal-dubai`) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, jvc, dubai-marina, the-greens |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/microwave-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Microwave Disposal Dubai \| E-Waste, Not General Rubbish (55 chars) |
+| Meta Description | How to dispose of an old microwave in Dubai: why it counts as e-waste, what is inside one, how to prepare it, and how to get a single unit collected. (149 chars) |
+| Word Count | 1,394 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C03 #21, and the **only genuinely open Transactional row left in Cluster 03 Priority 3** once every other row was re-checked this session (see the roadmap sync log for the seven blocks found). Microwaves appear across roughly ten live articles, but only ever as one item inside a list — no tag, title, `seoTitle`, H2 or H3 anywhere carries the word. The two strongest signals found were **example-level, not intent-level**: ART-009 uses "a single microwave" twice as its no-minimum pricing example, and ART-051 carries a table row "Microwave or small appliance". That is the same shape as the C02 #24 armchair block recorded 2026-08-08, but materially weaker (no featured image, no opening line, no FAQ), so the row was judged writable with hard scoping. The organising claim is **category, not size**: a microwave is the one kitchen appliance light enough to make the wrong disposal route feel available, and the article is built on why it is e-waste rather than a white good. Scoped **out** of general electronics (handed to ART-027 by link in the first section), out of pricing (handed to ART-051 and ART-068), and out of built-in cooking appliances (handed to ART-073). The technical spine — a high-voltage capacitor that can hold charge after unplugging, which is why the unit should never be opened for scrap copper — is stable, verifiable engineering fact rather than a regulatory claim, keeping it inside the §21 boundary. The fitted-appliance boundary from `CLAUDE.md` is restated explicitly for built-in and over-range units: the appliance is collected, cabinetry and wiring alterations are a fitter's or licensed contractor's job. Structure: a four-way `groups` block on unit types, a condition-routing `table`, a five-step preparation `ol`, and two `ul` blocks (combining a small pickup; the four material streams a microwave separates into). |
+
+### ART-112 — studio-apartment-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | studio apartment clearance dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #25, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/studio-apartment-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-10 |
+| Last Updated Date | 2026-08-10 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 9 in-body links (`/areas/business-bay`, `/areas/jvc`, `/blog/full-house-clearance-dubai`, `/blog/apartment-junk-removal-dubai`, `/blog/house-clearance-cost-dubai`, `/blog/partial-house-clearance-dubai`, `/blog/microwave-disposal-dubai`, `/blog/end-of-tenancy-junk-removal-dubai`, `/services/house-clearance-dubai`) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | business-bay, jvc, dubai-marina, dubai-production-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/studio-apartment-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Studio Apartment Clearance Dubai \| One-Room Clear-Outs (54 chars) |
+| Meta Description | How a studio apartment clearance works in Dubai: where the volume hides, why a small flat is not a small job, and how a one-room clear-out is sequenced. (152 chars) |
+| Word Count | 1,254 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #25, on the "cheapest next picks" list the 2026-08-08 entry left open, and re-verified genuinely unclaimed this session rather than trusted from that note: only two "studio apartment" hits sitewide, both passing mentions inside ART-035 (one body clause, one FAQ answer), plus one "clearing a studio at short notice" scenario line on the house-clearance service page. Zero ownership at tag, title, `seoTitle`, slug, H2 or H3 level. **The one real adjacency was checked and designed around:** ART-054 `full-house-clearance-dubai` carries a table row "Studio or one bedroom apartment / 2 crew / Two to four hours" and says "A studio takes a couple of hours with two crew" in its own `quickAnswer`, so this article deliberately **does not** build a timing-by-property-size section and hands that framing back to ART-054 by link. Differentiated from ART-041 `apartment-junk-removal-dubai` on the same principle: building access, lift booking and loading-bay logistics are ART-041's entire subject and are handed to it by in-body link in the first section, while this article owns **the single-room constraint** instead — there is no second room to stage the job in, so sequence replaces staging. The two organising claims, neither of which appears anywhere else on the site, are that a studio's volume hides in storage depth rather than floor area (a `groups` block on the five places it accumulates) and that the fixed access overhead does not scale down with unit size (a two-column `table` separating what changes from what does not). Deliberately does **not** consume C04 #4 "apartment clearance dubai" or #10 "flat clearance dubai", both still expansion candidates. The furnished-studio section is held to four `ul` lines and links out, since the landlord-inventory boundary is already held by ART-036, ART-094, ART-062 and ART-078 — the multi-parent block that closed C04 #27 this session. Structure: `groups`, `table`, five-step `ol` on clearing sequence, and a `ul` on what stays in a furnished unit. |
+
+### ART-113 — divorce-house-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | divorce house clearance dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #28, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/divorce-house-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-10 |
+| Last Updated Date | 2026-08-10 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 5 in-body links (`/blog/deceased-estate-clearance-dubai`, `/blog/relocation-clearance-dubai`, `/blog/house-clearance-expats-leaving-uae`, `/blog/how-to-get-your-security-deposit-back-dubai`, `/services/house-clearance-dubai`) |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | dubai-marina, arabian-ranches, downtown-dubai, dubai-hills-estate |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/divorce-house-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Divorce House Clearance Dubai \| Separating a Household (54 chars) |
+| Meta Description | Clearing a home in Dubai when a household separates: agreeing the list in advance, the three destinations items take, and what a crew will not decide. (150 chars) |
+| Word Count | 1,299 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #28, and **the cleanest grep result of any row checked in months: zero hits for "divorce" across `blogContent.ts`, `serviceContent.ts` and `areaContent.ts`.** Taken as the third pick because C04 #26 "townhouse clearance dubai" and #29 "kitchen clearance dubai" were both checked and found blocked this session (see roadmap sync log), leaving #28 as the next open Transactional row in the documented order despite its Low commercial-value rating. The organising claim is **number of decision-makers**, an axis no other clearance article on the site uses: every other clearance has one person deciding scope, this one has two, frequently in different homes or different countries. That produces three genuinely new mechanics — a written list agreed *before* the day because the crew cannot arbitrate ownership; three destinations rather than one, of which only the third is a clearance crew's job; and a fixed handover date that does not wait for the decisions to finish. Written on the **ART-076 precedent for sensitive topics**: neutral and practical throughout, no legal or financial advice, no counselling tone, no invented client story, and an explicit scope boundary stating the crew makes no decision about ownership and will not act on one party's instruction about an item the other has flagged. §21 held strictly: no claim about matrimonial property law, asset division or any UAE legal process appears anywhere, and readers are pointed to their own legal advice. The mover-versus-clearance distinction is stated plainly (a junk removal crew does not deliver kept belongings to a new address) and handed to ART-075 by link, which also keeps the article from over-claiming a service the business does not offer. Deliberately does **not** consume C04 #37 "clearing a house after a death in dubai" or #41 "clearing a property remotely from abroad" — the remote-instruction section here is one scenario inside a separation, not the general case. Structure: a four-way `groups` block on the three destinations plus the undecided pile, a five-step `ol` on agreeing the list, a `ul` on what a crew will and will not decide, and a `table` mapping four fixed-date scenarios to where the pressure lands. |
+
+**QA Gate Result (§42) — ART-111/112/113:** Full 18-point gate run via `.qagate.cjs` (updated with this batch's
+`SLUGS`/`SOURCE_IDS`) and passed after one fix pass. `npm run build` (via `next build`) confirmed green with all
+three routes in the SSG output — **180 static pages and 113 blog paths, up from 110**. All three
+`/blog/<slug>.html` files were confirmed present in `.next/server/app/blog/`, all three slugs confirmed in the
+generated `sitemap.xml`, and the built HTML of each confirmed to carry `BlogPosting`, `FAQPage` (7 `Question` /
+7 `Answer`), `BreadcrumbList` and `SpeakableSpecification` JSON-LD. **Discrepancy worth recording: the previous
+entry logged 169 static pages, and 169 + 3 does not equal 180.** The 169/166/163 figures in the last few entries do
+not reconcile with the route counts (43 areas + 9 services + 113 blog + 12 fixed routes = 177 by hand, and the
+build reports 180), so those earlier numbers appear to have been transcribed rather than measured. 180 is the
+figure `Generating static pages (180/180)` actually printed this session. Word counts
+1,394 / 1,254 / 1,299. `quickAnswer` 56 / 54 / 55 words, all inside the 40–60 band. Meta title lengths 55 / 54 / 54
+and meta description lengths 149 / 152 / 150, all inside the gate's 45–62 and 138–160 bands. Zero em dashes across
+all three, zero banned CTA phrases, zero `AED` figures, zero `municipal*` hits, and all links, images, metadata and
+FAQ questions verified unique by the automated checks — **no FAQ collision against the 800+ live questions on the
+first pass**, which is the first clean run on check 10 in several batches.
+
+The first gate pass found 4 defects, all §17 filler words and all in the same two articles: "obviously" ×1
+(microwave body) and "actually" ×3 (studio excerpt, studio body, studio `finalThoughts`). **"actually" has now
+recurred in four consecutive batches**, and this time it appeared once in an `excerpt` — a field the eye skips
+because it is not body prose. Grep metadata fields separately from body text, alongside the 2026-08-07 lesson about
+greping headings separately. Every replacement was re-checked against the full §17 list before the second run, per
+the trap recorded on 2026-08-08 where two replacement words were themselves banned; the replacements used here
+("too big for a bin on sight", "drives the time on site", "what drives a clearance price", "where the load sits")
+are all clean. Second gate run passed with zero content failures.
+
+**Image Sourcing Report (§40, requirement 15) — ART-111/112/113:** all 9 images from **Pexels** under the Pexels
+License (free commercial use, no attribution required). Sourced via `WebFetch` on `pexels.com/search/<query>/`
+pages: `curl` against those search URLs returned only a bare redirect stub this session (a 33-byte
+`/search/?q=...` body, not the 403 recorded on 2026-08-07, but equally unusable), while `images.pexels.com`
+answered `curl` with HTTP 200 for every actual download. **`WebFetch` on the search pages remains the reliable
+discovery path and should stay the first thing tried.** Every candidate ID was checked against a fresh extract of
+every Pexels/Pixabay ID previously recorded in this file (**263 IDs**) before download, for both exact matches and
+the ±200 same-shoot proximity heuristic, and candidates were also checked pairwise against each other so no two
+images in this batch come from one shoot. Conversion was done locally with `sharp` at explicit crop bands (never
+`position: "attention"`, per the 2026-08-08 finding), resized to 1400×788.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-111 Featured | Cream countertop microwave on a wooden sideboard beside a coffee machine and a mug cabinet | Pexels photo `17633099` — Pexels License | `public/blog/microwave-disposal-dubai-featured.webp` (85KB, 1400×788) | "Cream countertop microwave on a wooden sideboard beside a coffee machine, a glass kettle and a wall cabinet of mugs" | `microwave-disposal-dubai-featured.webp` |
+| ART-111 Inline 1 | Person wiping the front of a stainless steel microwave on a granite worktop | Pexels photo `5591849` — Pexels License | `public/blog/microwave-disposal-dubai-wiping-out.webp` (78KB, 1400×788) | "Person in a checked shirt wiping the front of a stainless steel microwave on a granite worktop, holding a spray bottle" | `microwave-disposal-dubai-wiping-out.webp` |
+| ART-111 Inline 2 | Pile of discarded electronics against a wall: CRT monitor, printer, telephone, circuit boards | Pexels photo `10251355` — Pexels License | `public/blog/microwave-disposal-dubai-ewaste-pile.webp` (123KB, 1400×788) | "Pile of discarded electronics against a wall including a beige CRT monitor, a desktop printer, a telephone, circuit boards and tangled cables" | `microwave-disposal-dubai-ewaste-pile.webp` |
+| ART-112 Featured | Studio apartment with a bed, round dining table and television all in one room | Pexels photo `29252568` — Pexels License | `public/blog/studio-apartment-clearance-dubai-featured.webp` (69KB, 1400×788) | "Studio apartment with a double bed, round wooden dining table, dark chairs and a wall-mounted television all in one room" | `studio-apartment-clearance-dubai-featured.webp` |
+| ART-112 Inline 1 | Compact white kitchenette with an under-counter fridge, worktop oven, microwave and small sink | Pexels photo `19685797` — Pexels License | `public/blog/studio-apartment-clearance-dubai-kitchenette.webp` (73KB, 1400×788) | "Compact white kitchenette with an under-counter fridge, a worktop oven, a microwave on a shelf, a kettle and a small stainless sink" | `studio-apartment-clearance-dubai-kitchenette.webp` |
+| ART-112 Inline 2 | Sunlit floor covered with packed cardboard boxes of several sizes beside a window | Pexels photo `4568695` — Pexels License | `public/blog/studio-apartment-clearance-dubai-packed-boxes.webp` (45KB, 1400×788) | "Sunlit floor covered with packed cardboard boxes of several sizes stacked beside a window and a grey curtain" | `studio-apartment-clearance-dubai-packed-boxes.webp` |
+| ART-113 Featured | Emptied living room with bare wooden flooring, two curtained windows and an open front door | Pexels photo `38483628` — Pexels License | `public/blog/divorce-house-clearance-dubai-featured.webp` (96KB, 1400×788) | "Emptied living room with bare wooden flooring, two curtained windows and an open front door showing a garden beyond" | `divorce-house-clearance-dubai-featured.webp` |
+| ART-113 Inline 1 | Two open cardboard boxes and a stack of books with a roll of tape on a rustic bench | Pexels photo `4498114` — Pexels License | `public/blog/divorce-house-clearance-dubai-sorted-boxes.webp` (33KB, 1400×788) | "Two open cardboard boxes and a stack of hardback books with a roll of tape on a rustic wooden bench against a white wall" | `divorce-house-clearance-dubai-sorted-boxes.webp` |
+| ART-113 Inline 2 | Person sitting on the floor writing on a sealed cardboard box with a marker | Pexels photo `7647750` — Pexels License | `public/blog/divorce-house-clearance-dubai-labelling.webp` (51KB, 1400×788) | "Person sitting on a wooden floor writing on a sealed cardboard box with a marker, with more boxes stacked against a teal wall" | `divorce-house-clearance-dubai-labelling.webp` |
+
+**Rejected/avoided image candidates this session:**
+- Pexels `8142976` (studio apartment with open kitchen), `4246098` (covered sofa and packed boxes), `4553261`
+  (boxes by a white door), `4569338` (boxes on a bed), `7203787` (man holding a box), `6612077` / `6612093`
+  (rooms with moving boxes), `5353938` (empty green-walled living room), `11018247`, `8146336` and `7031603`
+  (empty rooms) — **all filtered out before download** by the ±200 proximity check against the 263 recorded IDs.
+  `7203787` alone sat near eight recorded IDs, confirming that the `7203xxx` relocation shoot is heavily mined.
+- Pexels `4568707` (stacked boxes behind a white door) — **downloaded, converted, then rejected on inspection.**
+  A 1400×2100 portrait whose 16:9 band is dominated by a blurred door face with the boxes clipped at the frame
+  edge. Replaced with `4568695` from the same search. Worth recording as a recurring class: a portrait source can
+  pass every ID and licence check and still produce an unusable landscape crop, so **converted output must be
+  viewed, not just generated** — the check that caught this is the same one that caught ART-109's cropped-out
+  chair on 2026-08-08.
+- The "old furniture left in room" search family (`8859700`, `20817326`, `6226812`, `34771932`, `33674644` and
+  others) — **avoided wholesale for ART-113.** Every result was an abandoned or decaying interior, a register that
+  reads as dereliction rather than a household separating, and wrong in tone for a sensitive topic. Recorded as a
+  query-level lesson: "old furniture left" surfaces urbex photography, not domestic clearance.
 
 ---
 

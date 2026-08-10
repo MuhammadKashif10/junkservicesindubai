@@ -5,7 +5,7 @@
 # cheapest point in the pipeline, per the 2026-08-04 process note).
 UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 Q=$(echo "$1" | sed 's/ /%20/g'); OUT="$2"; N="${3:-16}"
-USED="C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-junkservicesindubai/c25f7197-3e94-4fe2-9cba-5cacf836c4b5/scratchpad/used-ids.json"
+USED="C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-junkservicesindubai/d9c76292-0794-44eb-8d34-e614ec60bdeb/scratchpad/used-ids.json"
 mkdir -p "$OUT"
 curl -s -A "$UA" --max-time 60 "https://www.pexels.com/search/$Q/" -o "$OUT/.page.html"
 grep -o 'https://images\.pexels\.com/photos/[0-9]*/[^"?\\ ]*\.jpe\?g' "$OUT/.page.html" \

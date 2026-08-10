@@ -2,37 +2,37 @@ const sharp = require("sharp");
 const fs = require("fs");
 const path = require("path");
 
-const S = "C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-junkservicesindubai/c25f7197-3e94-4fe2-9cba-5cacf836c4b5/scratchpad/final";
+const S = "C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-junkservicesindubai/d9c76292-0794-44eb-8d34-e614ec60bdeb/scratchpad/cand";
 const OUT = "D:/Projects/Dubai/junkservicesindubai/public/blog";
 const LIMIT = 260 * 1024;
 
 // Both FeaturedImage and inline ArticleContent images render inside an
 // aspect-[16/9] container with object-cover, so crop to 16:9 here rather than
 // letting the browser hard-crop a portrait source. Every band below is
-// explicit: sharp.strategy.attention has twice picked the wrong band on a
-// portrait whose subject sits low in the frame.
+// explicit: sharp.strategy.attention has repeatedly picked the wrong band on a
+// portrait whose subject sits low in the frame (see the 2026-08-08 note).
 const jobs = [
-  // ART-105 junk removal for property managers dubai
-  { src: "px-7937362.jpg", crop: { left: 0, top: 80, width: 1400, height: 788 },
-    name: "junk-removal-for-property-managers-dubai-featured.webp" },
-  { src: "px-7533757.jpg", crop: { left: 0, top: 80, width: 1400, height: 788 },
-    name: "junk-removal-for-property-managers-dubai-unit-corridor.webp" },
-  { src: "px-33094438.jpg", crop: { left: 0, top: 80, width: 1400, height: 788 },
-    name: "junk-removal-for-property-managers-dubai-residential-block.webp" },
-  // ART-106 diy junk removal vs professional service
-  { src: "px-4971224.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
-    name: "diy-junk-removal-vs-professional-dubai-featured.webp" },
-  { src: "px-14356376.jpg", crop: { left: 0, top: 790, width: 1400, height: 788 },
-    name: "diy-junk-removal-vs-professional-dubai-dumped-sofa.webp" },
-  { src: "px-4487485.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
-    name: "diy-junk-removal-vs-professional-dubai-loading-crew.webp" },
-  // ART-107 baby furniture disposal dubai
-  { src: "px-37185810.jpg", crop: { left: 0, top: 620, width: 1400, height: 788 },
-    name: "baby-furniture-disposal-dubai-featured.webp" },
-  { src: "px-7491085.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
-    name: "baby-furniture-disposal-dubai-dismantled-cot.webp" },
-  { src: "px-4713256.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
-    name: "baby-furniture-disposal-dubai-nursery-corner.webp" },
+  // ART-111 microwave disposal dubai
+  { src: "px-17633099.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
+    name: "microwave-disposal-dubai-featured.webp" },
+  { src: "px-5591849.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
+    name: "microwave-disposal-dubai-wiping-out.webp" },
+  { src: "px-10251355.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
+    name: "microwave-disposal-dubai-ewaste-pile.webp" },
+  // ART-112 studio apartment clearance dubai
+  { src: "px-29252568.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
+    name: "studio-apartment-clearance-dubai-featured.webp" },
+  { src: "px-19685797.jpg", crop: { left: 0, top: 100, width: 1400, height: 788 },
+    name: "studio-apartment-clearance-dubai-kitchenette.webp" },
+  { src: "px-4568695.jpg", crop: { left: 0, top: 620, width: 1400, height: 788 },
+    name: "studio-apartment-clearance-dubai-packed-boxes.webp" },
+  // ART-113 divorce house clearance dubai
+  { src: "px-38483628.jpg", crop: { left: 0, top: 131, width: 1400, height: 788 },
+    name: "divorce-house-clearance-dubai-featured.webp" },
+  { src: "px-4498114.jpg", crop: { left: 0, top: 90, width: 1400, height: 788 },
+    name: "divorce-house-clearance-dubai-sorted-boxes.webp" },
+  { src: "px-7647750.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
+    name: "divorce-house-clearance-dubai-labelling.webp" },
 ];
 
 (async () => {

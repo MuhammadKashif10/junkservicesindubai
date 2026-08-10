@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "coffee-table-removal-dubai",
-  "chair-disposal-dubai",
-  "bed-bug-infested-furniture-disposal-dubai",
+  "microwave-disposal-dubai",
+  "studio-apartment-clearance-dubai",
+  "divorce-house-clearance-dubai",
 ];
 
 
@@ -17,19 +17,20 @@ const SLUGS = [
 // lets the gate catch the one reuse class md5 and path checks cannot see: the
 // same stock photo (or another frame from the same shoot) already live on
 // another article under a different crop and filename.
-// This batch used the Pexels search pipeline via WebFetch (curl returned 403 to
-// pexels.com search pages in this environment, but images.pexels.com itself
-// answered 200, and WebFetch could read the search result pages directly).
+// This batch used the Pexels search pipeline via WebFetch (curl returned a bare
+// redirect stub for pexels.com search pages in this environment, but
+// images.pexels.com itself answered 200, and WebFetch read the search result
+// pages directly and listed 24 photo IDs per query).
 const SOURCE_IDS = {
-  "coffee-table-removal-dubai-featured.webp": 18288703,
-  "coffee-table-removal-dubai-glass-top.webp": 5825721,
-  "coffee-table-removal-dubai-hairpin-legs.webp": 8678699,
-  "chair-disposal-dubai-featured.webp": 15948887,
-  "chair-disposal-dubai-scrap-pile.webp": 12594623,
-  "chair-disposal-dubai-stacked-storage.webp": 34889783,
-  "bed-bug-infested-furniture-disposal-dubai-featured.webp": 13086783,
-  "bed-bug-infested-furniture-disposal-dubai-worn-upholstery.webp": 10941238,
-  "bed-bug-infested-furniture-disposal-dubai-wrapping.webp": 7256204,
+  "microwave-disposal-dubai-featured.webp": 17633099,
+  "microwave-disposal-dubai-wiping-out.webp": 5591849,
+  "microwave-disposal-dubai-ewaste-pile.webp": 10251355,
+  "studio-apartment-clearance-dubai-featured.webp": 29252568,
+  "studio-apartment-clearance-dubai-kitchenette.webp": 19685797,
+  "studio-apartment-clearance-dubai-packed-boxes.webp": 4568695,
+  "divorce-house-clearance-dubai-featured.webp": 38483628,
+  "divorce-house-clearance-dubai-sorted-boxes.webp": 4498114,
+  "divorce-house-clearance-dubai-labelling.webp": 7647750,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
