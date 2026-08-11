@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "microwave-disposal-dubai",
-  "studio-apartment-clearance-dubai",
-  "divorce-house-clearance-dubai",
+  "filing-cabinet-disposal-dubai",
+  "conference-table-removal-dubai",
+  "school-furniture-removal-dubai",
 ];
 
 
@@ -22,15 +22,15 @@ const SLUGS = [
 // images.pexels.com itself answered 200, and WebFetch read the search result
 // pages directly and listed 24 photo IDs per query).
 const SOURCE_IDS = {
-  "microwave-disposal-dubai-featured.webp": 17633099,
-  "microwave-disposal-dubai-wiping-out.webp": 5591849,
-  "microwave-disposal-dubai-ewaste-pile.webp": 10251355,
-  "studio-apartment-clearance-dubai-featured.webp": 29252568,
-  "studio-apartment-clearance-dubai-kitchenette.webp": 19685797,
-  "studio-apartment-clearance-dubai-packed-boxes.webp": 4568695,
-  "divorce-house-clearance-dubai-featured.webp": 38483628,
-  "divorce-house-clearance-dubai-sorted-boxes.webp": 4498114,
-  "divorce-house-clearance-dubai-labelling.webp": 7647750,
+  "filing-cabinet-disposal-dubai-featured.webp": 6549358,
+  "filing-cabinet-disposal-dubai-archived-files.webp": 8371710,
+  "filing-cabinet-disposal-dubai-emptying-drawer.webp": 12911315,
+  "conference-table-removal-dubai-featured.webp": 5511124,
+  "conference-table-removal-dubai-long-table.webp": 3906592,
+  "conference-table-removal-dubai-cable-spine.webp": 8574469,
+  "school-furniture-removal-dubai-featured.webp": 19199263,
+  "school-furniture-removal-dubai-classroom-desks.webp": 8500630,
+  "school-furniture-removal-dubai-lockers.webp": 37991788,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

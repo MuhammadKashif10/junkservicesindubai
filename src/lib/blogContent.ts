@@ -33633,7 +33633,836 @@ const divorceHouseClearanceDubai: BlogPost = {
   ],
 };
 
+const filingCabinetDisposalDubai: BlogPost = {
+  slug: "filing-cabinet-disposal-dubai",
+  title: "Filing Cabinet Disposal Dubai: Clearing Storage That Is Still Full",
+  excerpt:
+    "A filing cabinet is the one office item you decide to get rid of while it is still loaded. What to do with the paper, why the drawers come out first, and where the steel ends up.",
+  seoTitle: "Filing Cabinet Disposal Dubai | Office Storage Removal",
+  seoDescription:
+    "Clearing filing cabinets from a Dubai office: emptying drawers first, what happens to the paper inside, cabinet weights, access, and where the steel ends up.",
+  featuredImage: "/blog/filing-cabinet-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Wall of numbered light wood filing drawers with metal label holders, with a person's hand reaching towards one drawer",
+  category: "Guides",
+  tags: [
+    "filing cabinet disposal Dubai",
+    "office storage removal Dubai",
+    "archive clearance Dubai",
+    "pedestal drawer disposal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-11",
+  updatedAt: "2026-08-11",
+  intro:
+    "Most office furniture is empty by the time anyone decides to remove it. A filing cabinet is not. It is usually still holding the paper that was the reason to keep it, which makes disposal a two-part job: deal with the contents, then deal with the steel. This guide covers both parts, in the order they have to happen.",
+  quickAnswer:
+    "Filing cabinet disposal in Dubai starts with emptying every drawer, since a loaded steel cabinet is too heavy to move safely and can tip. Paper is separated into what you keep, what needs destroying and what can be recycled. The emptied cabinet is then collected and routed for resale or metal recycling.",
+  body: [
+    { kind: "h2", text: "Why Filing Cabinets Are Cleared Last" },
+    {
+      kind: "p",
+      spans: [
+        "In an office clearance the desks and chairs go early because nothing has to be decided about them. Cabinets sit until the end, because emptying one means someone has to look at what is inside and rule on whether it is still needed.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That is a records decision, not a furniture decision, and it belongs to whoever owns the paperwork rather than to whoever is booking the collection. Where the two are different people, the cabinet is the item that holds up the schedule.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The wider furniture side of the same clearance is covered in ",
+        { text: "office furniture removal", href: "/blog/office-furniture-removal-dubai" },
+        ", which handles desks, chairs and meeting tables as one coordinated collection.",
+      ],
+    },
+
+    { kind: "h2", text: "Empty Every Drawer Before the Crew Arrives" },
+    {
+      kind: "p",
+      spans: [
+        "This is the one preparation step that changes the job rather than tidying it. A four-drawer steel cabinet packed with files can weigh more than three times its empty weight, and the load sits high.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Work top drawer down, so the cabinet's centre of gravity drops as you go rather than staying high.",
+        "Open one drawer at a time. Two open drawers on an unanchored cabinet is how they tip.",
+        "Box the contents by drawer and label the box with the drawer it came from, so nothing has to be re-sorted later.",
+        "Check the back of the bottom drawer, where paperwork slides down and gets missed.",
+        "Leave the drawers closed and, if you have the key, unlocked once the cabinet is empty.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/filing-cabinet-disposal-dubai-emptying-drawer.webp",
+      alt: "Person in a dark floral jacket crouching beside a white under-desk pedestal drawer unit, pulling the drawer open with both hands",
+      caption:
+        "Pedestal drawers under desks hold as much as a full cabinet drawer and are the ones most often forgotten on the day.",
+    },
+
+    { kind: "h2", text: "What Happens to the Paper Inside" },
+    {
+      kind: "p",
+      spans: [
+        "Paper from a cleared cabinet splits four ways, and knowing which pile each file belongs to before the day is what keeps a clearance moving.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Records you still need",
+          text: "Boxed and moved with the business, or scanned before the cabinet goes. Decide this first, because it is the only pile that cannot be recreated.",
+        },
+        {
+          label: "Confidential paper for destruction",
+          text: "Handled through a document destruction provider before collection. A junk removal crew does not provide certified destruction, and sensitive files should not go into a mixed load.",
+        },
+        {
+          label: "Ordinary paper for recycling",
+          text: "Bulk paper with nothing sensitive in it, kept loose and dry so it stays in the paper stream rather than being downgraded.",
+        },
+        {
+          label: "Everything that is not paper",
+          text: "Ring binders, plastic wallets, hanging file frames and old media. These are separated because they contaminate a paper load.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where the cabinet sits next to old computers or backup media, the device side is a separate process covered in ",
+        { text: "computer disposal", href: "/blog/computer-disposal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/filing-cabinet-disposal-dubai-archived-files.webp",
+      alt: "Close-up of cream paper document bundles tied with cloth ribbon standing upright in an open archive drawer",
+      caption:
+        "Older archives are often tied or bundled rather than filed, which slows sorting more than the volume does.",
+    },
+
+    { kind: "h2", text: "Cabinet Types and What Each One Takes to Move" },
+    {
+      kind: "p",
+      spans: [
+        "Not everything called a filing cabinet moves the same way. The differences that matter are height, whether it is steel or laminate board, and whether it comes apart.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Type", "What it is", "What the move needs"],
+      rows: [
+        [
+          "Under-desk pedestal",
+          "Two or three shallow drawers on castors",
+          "One person once emptied, rolls to the lift",
+        ],
+        [
+          "Two-drawer steel",
+          "Waist height, often used as a side surface",
+          "Two people, clears a standard doorway upright",
+        ],
+        [
+          "Four-drawer steel",
+          "Full height, the heaviest common type",
+          "Two people and a sack trolley, tipped and walked",
+        ],
+        [
+          "Side-opening tambour",
+          "Wide shutter-front unit with internal shelves",
+          "Wider than most doors, shelves out first",
+        ],
+        [
+          "Laminate board storage",
+          "Chipboard carcass with a wood-effect finish",
+          "Dismantled in place, since the panels break at the joints",
+        ],
+      ],
+      caption:
+        "Height and construction decide the method. Weight decides how many people are on the job.",
+    },
+
+    { kind: "h2", text: "Getting Cabinets Out of a Dubai Office Tower" },
+    {
+      kind: "p",
+      spans: [
+        "Most offices here sit inside managed towers, and the building rather than the furniture sets the pace. A cabinet that takes ten minutes to move across a floor can take an hour to get out of the building.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Service lift booking, which is a fixed window in most Business Bay and DIFC towers rather than something arranged on the day.",
+        "Floor protection through common areas, which building management usually requires before a heavy item moves.",
+        "Loading bay access and a time slot, since bays are shared with deliveries for the whole building.",
+        "Fire door widths on the route out, which are often narrower than the office door the cabinet came through.",
+        "Out-of-hours working where the corridor is shared with other tenants still trading.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where a whole floor is being handed back rather than tidied, the sequencing sits inside a wider plan, set out in ",
+        {
+          text: "how to plan an office clearance",
+          href: "/blog/how-to-plan-an-office-clearance-dubai",
+        },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Where the Cabinet Itself Ends Up" },
+    {
+      kind: "p",
+      spans: [
+        "A steel filing cabinet is one of the better office items to be getting rid of, because almost none of it is waste. Sound cabinets hold their value with smaller businesses, and the ones past use are close to pure metal.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cabinets that still lock, run smoothly and are free of dents are offered for resale or donation first. What is left is stripped of its plastic runners and handles and goes into the metal stream, the same route described in ",
+        { text: "scrap metal removal", href: "/blog/scrap-metal-removal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Laminate board units are the exception. Chipboard carcasses rarely survive being taken apart and are the one part of a storage clearance most likely to be disposed of rather than reused.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Empty every drawer before collection day, working from the top drawer down and one drawer at a time.",
+    "A loaded four-drawer cabinet is a tipping hazard and is too heavy to move safely with its contents in.",
+    "Split the paper four ways: keep, destroy, recycle, and everything that is not paper.",
+    "Confidential files go through a document destruction provider, not into a mixed removal load.",
+    "Sound steel cabinets are resold or donated; the rest is close to pure metal and recycles well.",
+  ],
+  faqs: [
+    {
+      q: "Do I have to empty the filing cabinets before you collect them?",
+      a: "Yes. A loaded cabinet is unsafe to move and can tip when a drawer opens in transit. Emptying also keeps you in control of paperwork you may still need, which is not something a removal crew can judge.",
+    },
+    {
+      q: "Can you take a filing cabinet if the key is lost and it is locked?",
+      a: "Usually yes, but tell us at booking. A locked cabinet that cannot be opened has to be treated as loaded, which changes the crew size and means we cannot confirm it is empty before it leaves.",
+    },
+    {
+      q: "How heavy is a four-drawer steel filing cabinet?",
+      a: "Empty, it is a two-person lift. Full of files it can weigh over three times as much, with the load sitting high, which is why the drawers come out before anything else happens.",
+    },
+    {
+      q: "Do you shred the documents that are inside?",
+      a: "No. Certified document destruction sits outside what we provide, so confidential paper should be dealt with by a shredding provider before collection. We can schedule the cabinet pickup around that work.",
+    },
+    {
+      q: "Is a used filing cabinet worth anything?",
+      a: "Sound steel cabinets that lock and run smoothly have steady second-hand demand among smaller businesses in Dubai, so they are offered for resale or donation before disposal is considered.",
+    },
+    {
+      q: "Can you remove storage furniture outside office hours?",
+      a: "Yes. Most towers restrict heavy movements to booked service-lift windows anyway, and those often fall early morning or evening. Tell us your building and we will work to the slot it allows.",
+    },
+    {
+      q: "What about the ring binders and plastic wallets?",
+      a: "They are separated from the paper. Binders, plastic wallets and hanging file frames contaminate a paper recycling load, so they are pulled out and routed separately.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The furniture half of this job is routine. The paper half is the one that decides how long it takes, and it is the only part a removal crew cannot do for you.",
+    ],
+    [
+      "Empty the drawers, split the contents four ways, and book the collection for after that work is done rather than around it. Our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " crews handle the cabinets once they are clear.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Office Storage Furniture",
+    paragraphs: [
+      [
+        "Send photos of the cabinets, a count by type, and your floor and building. We will confirm a flat price and a service-lift window that suits your tower.",
+      ],
+      [
+        "WhatsApp Us the list, Schedule a Pickup for once the drawers are cleared, or Speak With Our Team about phasing a larger archive room.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+  ],
+  relatedArticles: [
+    "office-furniture-removal-dubai",
+    "office-furniture-liquidation-dubai",
+    "computer-disposal-dubai",
+  ],
+};
+
+const conferenceTableRemovalDubai: BlogPost = {
+  slug: "conference-table-removal-dubai",
+  title: "Conference Table Removal Dubai: Getting a Boardroom Table Out",
+  excerpt:
+    "A boardroom table is one object bigger than the door it has to leave through. How tables come apart, what the route out needs, and why measuring the opening matters more than the weight.",
+  seoTitle: "Conference Table Removal Dubai | Boardroom Collection",
+  seoDescription:
+    "Removing a boardroom table in Dubai: measuring the route out, how tops and bases separate, cable modules, glass and stone tops, and lift and door constraints.",
+  featuredImage: "/blog/conference-table-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Meeting room with a pale segmented conference table surrounded by orange upholstered chairs, a glass partition wall and a concrete column",
+  category: "Guides",
+  tags: [
+    "conference table removal Dubai",
+    "boardroom table removal Dubai",
+    "meeting room furniture removal Dubai",
+    "office table dismantling Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-11",
+  updatedAt: "2026-08-11",
+  intro:
+    "A boardroom table is rarely difficult because of its weight. It is difficult because it was carried into the room in pieces, assembled there, and has been sitting in a room whose door is narrower than the table ever was. This guide covers how conference tables come apart and what the route out of a Dubai office demands.",
+  quickAnswer:
+    "Conference table removal in Dubai is a dismantling job rather than a lifting job, because a boardroom table is almost always wider than the door it has to leave through. The top is separated from the base, cable and power modules are unclipped, and the parts are carried out individually.",
+  body: [
+    { kind: "h2", text: "Why a Boardroom Table Is Not Just Large Furniture" },
+    {
+      kind: "p",
+      spans: [
+        "Desks and cabinets are sized to pass through doorways. Boardroom tables are not, because they were delivered flat and built in the room. That single fact drives everything else about the job.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It also explains why an in-house team so often stalls halfway. The table comes away from the wall without trouble, reaches the door, and stops. At that point the room is unusable and the handover date is closer than it was.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/conference-table-removal-dubai-long-table.webp",
+      alt: "Long dark polished boardroom table photographed down its length with a row of black leather executive chairs and a projector screen at the far end",
+      caption:
+        "A single-slab table like this leaves in one piece or not at all, so the door width decides the method before anyone touches it.",
+    },
+
+    { kind: "h2", text: "Measure the Route Out, Not the Table" },
+    {
+      kind: "p",
+      spans: [
+        "The useful measurement is the narrowest point between the table and the loading bay. A table's own dimensions only tell you what has to fit through it.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Measure the boardroom door opening with the door removed from its hinges, since that is often the widest it gets.",
+        "Walk the corridor and note the tightest turn, which is usually a corner rather than a doorway.",
+        "Measure the service lift's internal depth and its door height, not just its floor area.",
+        "Check the fire door on the lift lobby, commonly the narrowest opening on the whole route.",
+        "Compare the smallest of those numbers against the table's shortest usable dimension to decide how far it has to come apart.",
+      ],
+    },
+
+    { kind: "h2", text: "How Conference Tables Come Apart" },
+    {
+      kind: "p",
+      spans: [
+        "Most boardroom tables belong to one of four families, and each separates differently. Identifying which one you have before the day sets the crew size and the time.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Segmented modular tops",
+          text: "Two or more sections bolted together under the surface with alignment pins. These are the most straightforward, since each section clears a normal door.",
+        },
+        {
+          label: "Single-slab veneer tops",
+          text: "One continuous piece on a separate base. The base comes off, but the top does not get smaller, so the door decides whether it leaves whole.",
+        },
+        {
+          label: "Glass or stone tops",
+          text: "A separate top lifted clear of its frame and carried upright by several people. Weight is concentrated and edges chip, so these are handled on their own.",
+        },
+        {
+          label: "Cable-managed tables",
+          text: "Tables with a central spine, flip-up power boxes and a cable tray beneath. The modules unclip and the tray drops out before the top can lift.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/conference-table-removal-dubai-cable-spine.webp",
+      alt: "Close-up along a wooden meeting table showing a recessed central metal spine with two flip-up power sockets and a rectangular cable port",
+      caption:
+        "The central spine and power modules come out first. On a cable-managed table nothing else moves until they do.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Any power module still wired into a floor box is isolated by the building's own electrician before the table is touched. A removal crew disconnects nothing that is live.",
+      ],
+    },
+
+    { kind: "h2", text: "What Each Table Type Needs on the Day" },
+    {
+      kind: "table",
+      headers: ["Table type", "Crew and method", "Main constraint"],
+      rows: [
+        [
+          "Segmented modular, 8 to 12 seats",
+          "Two people, unbolt into sections",
+          "Finding the fixings, often hidden under the top",
+        ],
+        [
+          "Single-slab veneer, 10 seats",
+          "Three or four people, base off, top carried flat",
+          "Door width, since the top does not reduce",
+        ],
+        [
+          "Glass top with metal frame",
+          "Four people, top carried upright and blanketed",
+          "Edge damage and a safe set-down point",
+        ],
+        [
+          "Stone or composite top",
+          "Four or more, top moved on its edge",
+          "Concentrated weight over a short span",
+        ],
+        [
+          "Large cable-managed boardroom",
+          "Three or four, modules and tray out first",
+          "Live power that has to be isolated in advance",
+        ],
+      ],
+      caption:
+        "Crew size follows the top, not the seat count. A ten-seat glass table is a bigger job than a twelve-seat modular one.",
+    },
+
+    { kind: "h2", text: "Glass Walls, Columns and Shared Corridors" },
+    {
+      kind: "p",
+      spans: [
+        "Dubai boardrooms tend to sit on the glazed perimeter or behind a glass partition wall, which is the constraint most people forget. A partition costs far more to replace than the table is worth.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Glass partition walls and their frames, which are protected before a rigid panel moves past them.",
+        "Structural columns inside meeting rooms, which shorten the swing available for a long top.",
+        "Corner offices where the only route out crosses an occupied open-plan floor.",
+        "Shared lift lobbies, where other tenants set the hours a large item can be moved.",
+        "Raised access flooring, which limits how much point load a trolley can carry.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where the table is one item in a larger office collection, it is worth booking with the rest rather than alone, as covered in ",
+        { text: "office furniture removal", href: "/blog/office-furniture-removal-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "What Happens to the Table After Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Boardroom tables hold their value better than most office furniture, because they are bought infrequently and tend to be lightly used. A sound table with an undamaged top is offered for resale or donation first.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where the top is damaged, the table separates cleanly into materials: veneer and board to disposal, the steel or aluminium base and frame to the metal stream, and glass handled on its own. Keeping the fixings with the sections is what makes resale possible at all, so they are bagged and taped to the underside rather than discarded.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A boardroom table was assembled in the room, so removal is a dismantling job rather than a lifting one.",
+    "Measure the narrowest point on the route out, not the table itself.",
+    "Segmented tops separate into door-width sections; single-slab, glass and stone tops do not get smaller.",
+    "Cable spines and power modules come out first, and anything live is isolated by the building's electrician.",
+    "Sound tables are resold or donated, and fixings are kept with the sections to make that possible.",
+  ],
+  faqs: [
+    {
+      q: "Can a conference table be removed without taking it apart?",
+      a: "Only if its shortest dimension clears every opening on the route out, including the lift lobby fire door. Most boardroom tables do not, which is why they are dismantled in the room they were built in.",
+    },
+    {
+      q: "How many people does it take to move a boardroom table?",
+      a: "Two for a segmented modular table, and four or more for a glass or stone top. Crew size follows the top's construction rather than how many people the table seats.",
+    },
+    {
+      q: "What happens to a glass or stone tabletop?",
+      a: "It is lifted clear of its frame, blanketed and carried upright by several people, then handled separately from the base. Glass and stone are kept apart from the rest of the load because edges chip easily.",
+    },
+    {
+      q: "Do you disconnect the power sockets built into the table?",
+      a: "No. Anything still wired into a floor box is isolated by the building's electrician first. Once it is dead, the modules and cable tray unclip and come out before the top is lifted.",
+    },
+    {
+      q: "Our boardroom is behind a glass partition wall. Is that a problem?",
+      a: "It is the main thing we plan around. Partitions and their frames are protected before a rigid panel passes, since replacing glazing costs far more than the table is worth.",
+    },
+    {
+      q: "Is a used boardroom table worth reselling?",
+      a: "Often, yes. Meeting tables are bought infrequently and see light use, so a sound table with an undamaged top has real second-hand value and is offered for resale or donation before disposal.",
+    },
+    {
+      q: "How long does it take to clear a boardroom?",
+      a: "A segmented table and its chairs is usually a morning. A single-slab or stone-topped table can take longer, mostly because of the route out and the service-lift window rather than the dismantling itself.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The measurement that matters is not the one printed on the table's spec sheet. It is the narrowest doorway between the boardroom and the loading bay, and it decides everything about how the table leaves.",
+    ],
+    [
+      "Photograph the underside, the door and the lift before booking, and the job becomes predictable. Our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " crews bring the tools to take the table apart in the room.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for a Boardroom Table",
+    paragraphs: [
+      [
+        "Send photos of the table from above and underneath, plus the door and lift on the route out. We will confirm the crew size, the method and a flat price before the day.",
+      ],
+      [
+        "WhatsApp Us the photos, Book a Pickup around your service-lift window, or Speak With Our Team about clearing the whole meeting room at once.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+  ],
+  relatedArticles: [
+    "office-furniture-removal-dubai",
+    "office-desk-removal-dubai",
+    "how-to-plan-an-office-clearance-dubai",
+  ],
+};
+
+const schoolFurnitureRemovalDubai: BlogPost = {
+  slug: "school-furniture-removal-dubai",
+  title: "School Furniture Removal Dubai: Clearing a Site in the Holidays",
+  excerpt:
+    "School clearances are counted by room, not by item, and they happen in a window the academic calendar sets. What comes out, what stays, and how a term break shapes the whole job.",
+  seoTitle: "School Furniture Removal Dubai | Classroom Clearance",
+  seoDescription:
+    "Clearing school furniture in Dubai: classroom desks and chairs, lockers, library shelving and staff rooms, planned around term breaks and site access rules.",
+  featuredImage: "/blog/school-furniture-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty lecture room with rows of pale wooden bench desks and blue folding seats beside tall curtained windows and a lectern",
+  category: "Guides",
+  tags: [
+    "school furniture removal Dubai",
+    "classroom clearance Dubai",
+    "education furniture disposal Dubai",
+    "campus furniture removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-11",
+  updatedAt: "2026-08-11",
+  intro:
+    "Clearing school furniture is unlike any other commercial job in one respect: the date is fixed by the academic calendar rather than by a lease. The furniture is repetitive and the volumes are large, but the real constraint is that the work has to fit inside a term break. This guide covers what comes out of a school site, how the job is counted and priced, and how the calendar shapes it.",
+  quickAnswer:
+    "School furniture removal in Dubai clears classroom desks and chairs, lockers, library shelving and staff room furniture, usually during a term break when the site is empty. Jobs are counted by room rather than by item, and usable desks and chairs are offered for donation or resale before anything is recycled.",
+  body: [
+    { kind: "h2", text: "Why the Work Happens in a Term Break" },
+    {
+      kind: "p",
+      spans: [
+        "A school cannot lose a corridor for a day while it is teaching in it. That makes the summer break, and to a lesser extent the winter and spring breaks, the only realistic windows for anything larger than a single classroom.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai's long summer break is when most of it happens, and it is also when refurbishment and repainting are scheduled. A furniture clearance usually has to finish before those trades start, not run alongside them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That compresses a large job into a short window, which is why school clearances are booked further ahead than almost any other commercial collection on this site.",
+      ],
+    },
+
+    { kind: "h2", text: "What a School Furniture Clearance Covers" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Classroom furniture",
+          text: "Student desks and chairs, teacher desks, trapezoidal and stackable tables, and the mobile trays and storage units that sit under them.",
+        },
+        {
+          label: "Corridor and changing storage",
+          text: "Banks of lockers, cubby units, coat rails and bag storage. Lockers are the heaviest repeated item on most sites.",
+        },
+        {
+          label: "Library and resource rooms",
+          text: "Free-standing shelving, low browser units, reading seating and trolleys, plus the resource cupboards behind them.",
+        },
+        {
+          label: "Staff and admin areas",
+          text: "Staff room seating, desks, meeting tables and filing storage, which are ordinary office items in an education setting.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "What is not included is anything fixed into the building. Bolted lab benching, built-in cupboards and fixed seating are part of the fabric of the room and belong to a fit-out contractor rather than a furniture collection.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/school-furniture-removal-dubai-classroom-desks.webp",
+      alt: "Sunlit classroom with rows of individual wooden lift-lid desks paired with black and blue moulded plastic chairs",
+      caption:
+        "Loose single desks are the highest-count item on a school site and the easiest to place for reuse.",
+    },
+
+    { kind: "h2", text: "Counting by Room Rather Than by Item" },
+    {
+      kind: "p",
+      spans: [
+        "Nobody counts three hundred identical chairs one at a time, and a price built that way would be wrong anyway. School furniture is repetitive, so the load is estimated from room counts and a standard fit-out per room type.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "List the rooms being cleared by type: classrooms, labs, library, staff rooms, storage.",
+        "Give a typical contents count for one room of each type rather than for every room.",
+        "Note the rooms that differ from the standard, which is usually the library and the older blocks.",
+        "Add the corridor items separately, since lockers and shelving are counted by run length rather than by unit.",
+        "Confirm which floors the rooms sit on, because a first-floor block without a lift changes the labour more than the volume does.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The pricing logic is the same one used for any large commercial job, described in ",
+        { text: "commercial junk removal", href: "/blog/commercial-junk-removal-dubai" },
+        ", but the repetition works in a school's favour: a crew clearing its twentieth identical classroom is faster than one clearing its first.",
+      ],
+    },
+
+    { kind: "h2", text: "Access on a School Site" },
+    {
+      kind: "p",
+      spans: [
+        "Schools control their sites tightly, and the access arrangements are agreed with the school rather than assumed. Even in a holiday period there are usually staff, summer programmes or contractors on site.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A single agreed vehicle gate, which is often not the gate parents use.",
+        "Crew details provided in advance, since schools set their own site entry requirements.",
+        "Routes that avoid any area still in use by a summer programme or holiday club.",
+        "Playground and soft-surface areas that a loaded trolley cannot cross.",
+        "Stairwell-only blocks, common in older Dubai campuses, where everything is carried down.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/school-furniture-removal-dubai-lockers.webp",
+      alt: "Row of pale beige metal school lockers with combination locks and louvred vents above a wooden floor and dark skirting",
+      caption:
+        "Locker runs are usually bolted to each other and to the wall, so they come apart in sections rather than moving as a bank.",
+    },
+
+    { kind: "h2", text: "Classroom Electronics and AV Equipment" },
+    {
+      kind: "p",
+      spans: [
+        "Furniture is rarely the only thing leaving a refurbished classroom. Projectors, interactive whiteboards, document cameras, desktop computers and the laptop trolleys that charge a class set all tend to come out in the same week.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "These are handled as a separate stream rather than loaded with the desks. Anything that stored data, including school-owned laptops and tablets, should be wiped and removed from the school's asset register before it leaves the site, which is a task for the IT team rather than the crew. The device side is covered in ",
+        { text: "computer disposal", href: "/blog/computer-disposal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Wall-mounted screens and projector mounts are worth flagging at booking. Taking a screen off its bracket is straightforward; the bracket itself is fixed to the building and usually stays.",
+      ],
+    },
+
+    { kind: "h2", text: "Where School Furniture Goes Next" },
+    {
+      kind: "p",
+      spans: [
+        "School furniture is built to survive children, which means a lot of what comes out of a refurbishment is still serviceable. Demand for used classroom furniture in Dubai is steady among smaller nurseries, training centres and community groups.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Typical condition on removal", "Usual route"],
+      rows: [
+        [
+          "Moulded plastic chairs",
+          "Sound, sometimes marked",
+          "Donation or resale in bulk",
+        ],
+        [
+          "Single student desks",
+          "Scratched tops, solid frames",
+          "Resale, or metal recovery if the top is failing",
+        ],
+        [
+          "Metal lockers",
+          "Dented doors, working locks",
+          "Metal recycling after fittings are stripped",
+        ],
+        [
+          "Library shelving",
+          "Good, rarely damaged",
+          "Resale to another education or community site",
+        ],
+        [
+          "Laminate storage units",
+          "Swollen edges where cleaned often",
+          "Disposal, since chipboard rarely survives dismantling",
+        ],
+      ],
+      caption:
+        "The split is close to the reverse of an office clearance: more goes to reuse and less to disposal.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Sorting for reuse happens before anything is loaded for disposal, following the same order set out in ",
+        { text: "junk recycling and donation", href: "/blog/junk-recycling-donation-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "School clearances run inside term breaks, and the summer window fills early.",
+    "Fixed lab benching, built-in cupboards and fixed seating are building fabric, not furniture collection.",
+    "Jobs are counted by room type and a standard fit-out, not by counting identical items.",
+    "Site access is agreed with the school in advance, including the gate, the route and crew details.",
+    "More school furniture goes to reuse than in an office clearance, because it is built to last.",
+  ],
+  faqs: [
+    {
+      q: "When should a school book a furniture clearance?",
+      a: "As early in the academic year as the plan allows. The summer break is when nearly all of this work happens, and the window fills long before it starts because refurbishment trades are booked into the same weeks.",
+    },
+    {
+      q: "Can furniture be cleared while the school is still teaching?",
+      a: "A single room or a store cupboard, yes, worked around the timetable. Anything involving corridors, stairwells or a vehicle on site realistically waits for a break, because the route cannot be shared with students.",
+    },
+    {
+      q: "Do you remove fixed laboratory benches?",
+      a: "No. Bolted benching, built-in cupboards and fixed seating are part of the room's fabric and are a fit-out contractor's work. We clear loose furniture, storage and equipment.",
+    },
+    {
+      q: "How is a job with hundreds of identical chairs priced?",
+      a: "By room count and a standard contents figure per room type, not item by item. Repetition makes the work faster per room, and the estimate reflects that rather than multiplying a single-item rate.",
+    },
+    {
+      q: "What happens to desks and chairs that are still usable?",
+      a: "They are offered for donation or resale before disposal. Used classroom furniture has steady demand in Dubai among nurseries, training centres and community groups, and school furniture is generally built to last.",
+    },
+    {
+      q: "Can you clear a library and its shelving?",
+      a: "Yes. Free-standing shelving, browser units, trolleys and reading seating are all removed. Shelving usually comes out in good condition and is one of the items most likely to be placed with another site.",
+    },
+    {
+      q: "What do you need from us before the crew arrives?",
+      a: "The gate to use, a room list by type, the floors involved, and any site entry requirements for the crew. Schools set their own access rules, so we work to yours rather than assuming.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A school clearance is a scheduling problem wearing the costume of a furniture problem. The volumes are large but repetitive, and a crew settles into a rhythm quickly once the rooms are consistent.",
+    ],
+    [
+      "What decides whether it goes well is booking the window early and agreeing access before the break starts. Our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " team works to the school's gate, hours and route.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup for a School Site",
+    paragraphs: [
+      [
+        "Send a room list by type, the floors involved and your term break dates. We will confirm a flat price for the whole site and a schedule that finishes before the refurbishment trades start.",
+      ],
+      [
+        "WhatsApp Us the room list, Schedule a Pickup for the holiday window, or Speak With Our Team about phasing a multi-block campus.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Motor City", slug: "motor-city" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "office-furniture-removal-dubai",
+    "commercial-junk-removal-dubai",
+    "junk-recycling-donation-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  filingCabinetDisposalDubai,
+  conferenceTableRemovalDubai,
+  schoolFurnitureRemovalDubai,
   microwaveDisposalDubai,
   studioApartmentClearanceDubai,
   divorceHouseClearanceDubai,

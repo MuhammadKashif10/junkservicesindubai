@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 113 |
-| Remaining (Not Published) | 414 |
-| Completion percentage | 21.4% |
+| Published | 116 |
+| Remaining (Not Published) | 411 |
+| Completion percentage | 22.0% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 414 remain after the 2026-08-10 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~127 (74 flipped to Published — see [Sync log](#sync-log)) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 411 remain after the 2026-08-11 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~124 (77 flipped to Published — see [Sync log](#sync-log)) |
 | Informational + Comparison remaining | 287 |
 
-Completion % = Published ÷ (Published + Remaining) = 113 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-10.
+Completion % = Published ÷ (Published + Remaining) = 116 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-11.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (80/500 = 16.0%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 20.3% is "how much of everything we've
-ever identified is live," the registry's 16.0% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (89/500 = 17.8%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 22.0% is "how much of everything we've
+ever identified is live," the registry's 17.8% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -1355,6 +1355,72 @@ newest entry at the end (entries run oldest first, matching the order they were 
     Cluster 05, the Informational tails of Cluster 01 (#27–#35) and Cluster 02 (#29–#36) are next. **C06 #13, C09
     #24 and C10 #6 must not be written** under the standing §21 rule, and **C03 #27 must not be written** under the
     construction/renovation boundary.
+- **2026-08-11** — Published ART-114 `filing cabinet disposal dubai` (C05 #21), ART-115 `conference table removal
+  dubai` (C05 #22) and ART-116 `school furniture removal dubai` (C05 #30), all Priority 3, all Transactional. All
+  three flipped `Not Published` → `Published`. Summary updated: Published 113→116, Remaining 414→411, Completion
+  21.4%→22.0%; the registry's roadmap-progress figure moves 86→89 of 500 (17.2%→17.8%).
+  - **The order was re-derived from the rule rather than resumed from the previous entry's "next up" note, per that
+    entry's own lesson — and doing so changed the pick.** The note named #30, #22 and #23 as the cheapest verified
+    candidates and did not mention **#21 `filing cabinet disposal dubai`**, which is the first Transactional row in
+    Cluster 05's Priority-3 block by row order and turned out to be writable. Walking the order surfaced a row a
+    shortlist had skipped. Priority 1 and 2 were re-verified as exhausted across all ten clusters before starting.
+  - **#21 was taken on the C01 #25 precedent rather than blocked on the C05 #20 precedent, and the distinction is
+    worth stating because it recurs.** Filing cabinets are covered in body content six times, including two
+    dedicated **H3** sections and one FAQ. What decided it is that the coverage carries **no intent signal**: no
+    tag, title, `seoTitle`, slug or meta description anywhere on the site contains the phrase, and the literal
+    string returned zero hits. C05 #20 was blocked because ART-032 held it at *tag* level plus a dedicated H2.
+    **The working rule this batch confirms: body coverage without an intent signal is an overlap to scope around;
+    body coverage with a tag, title or slug behind it is a block.**
+  - **#23 `reception furniture removal dubai` produced a block category this file has not recorded before: a
+    scope-risk deferral.** Nothing blocks it on any usual criterion (one incidental H3 hit sitewide), but its
+    headline item, a bespoke fixed reception counter, is the same fit-out strip-out work that puts #24 and #25 out
+    of business scope. Scoping the desk out is defensible on the ART-044 ducted-AC precedent, but what remains is
+    thin and sits on ART-088's existing H3. Left open with an explicit decision required, not suppressed.
+  - **The long-standing table/prose sync gap is now closed.** All 16 rows flagged as outstanding in six consecutive
+    entries since 2026-08-03 (**C03 #3/#4, C04 #1–#4/#8/#9, C05 #7–#13, C06 #10**) have been annotated in place
+    with their existing block reasons. No decision was reopened; the tables simply now agree with the log, so a
+    reader checking the table first no longer sees a clean `Not Published` on a row that was blocked months ago.
+  - **The batch is differentiated by axis, and all three are same-cluster, so they were checked against each other
+    before drafting.** ART-114 owns *contents* (the item is still full, so it is a records job first), ART-115 owns
+    *geometry* (one object wider than its door, so it is a dismantling job), ART-116 owns *scale and calendar*
+    (hundreds of identical items inside a term break). The only same-batch adjacency was that schools have staff
+    rooms with filing storage, resolved by keeping ART-116's staff-room line to one clause in a `groups` block.
+  - **A pre-existing contradiction between two live articles was resolved rather than inherited.** ART-005 says the
+    crew "arranges secure shredding", while ART-057 states certified data destruction sits outside what the
+    business provides. ART-114 takes the stricter reading, routes confidential paper to a shredding provider and
+    offers only to schedule around it. **ART-005's line should be revised to match** and is logged here as an
+    expansion/correction candidate.
+  - **§21 held across all three.** No fine, permit, authority, regulator or legal-retention claim appears anywhere.
+    ART-116 was the risk case, since school clearances invite safeguarding and inspection claims; it says only that
+    schools set their own site entry requirements. The `CLAUDE.md` fit-out boundary is stated explicitly in both
+    ART-115 (partitions are an obstacle, never an item) and ART-116 (bolted lab benching is building fabric).
+  - **QA:** one fix pass, one defect: the §17 word "actually" ×1, in ART-115's `intro`. **That word has now
+    recurred in five consecutive batches**, each time in a field the previous entry's fix did not cover (body, then
+    headings, then `excerpt`, now `intro`). Stop treating it as a location problem and grep the §17 list across
+    every field of the post object. Build green with **183 static pages** and 116 blog paths, which reconciles
+    against the previous entry's 180 for the first time in several batches.
+  - **Image pipeline — the finding of the session, and it is a gap in the gate itself.** Pexels `1370294` passed
+    the exact-ID check, passed the ±200 proximity check against all 256 recorded IDs, and was still **the same
+    photograph as a live site image** (ART-005's `office-junk-removal-dubai-filing-cabinets.webp`) under a
+    different crop and filename. It passed because **its ID was never recorded**, so the `SOURCE_IDS` manifest had
+    nothing to match. The manifest only covers articles published after it was introduced. **A 16×16 greyscale
+    signature comparison against every existing `public/blog/*.webp` is now required before any batch ships**: the
+    confirmed duplicate scored 15.0 against its twin, every genuinely distinct pair scored 21.6+, and one 15.5
+    scoring pair was confirmed a false positive (two flat pale textures). Treat under 20 as a suspect needing
+    visual comparison. Six further candidates were rejected only after conversion and viewing, reconfirming the
+    2026-08-10 rule that output must be viewed rather than just generated. New failure mode recorded: a live search
+    page can list a photo ID whose direct image URL returns **HTTP 404** (`19316513`).
+  - **Next up** (documented order, Priority 3 Transactional, cluster order): Cluster 05's remaining Transactional
+    P3 rows are **#27 `salon and spa clearance dubai`**, **#29 `clinic furniture disposal dubai`**, **#31 `out of
+    hours office clearance dubai`** and **#32 `showroom clearance dubai`**. Of these, **#31 returns zero hits
+    sitewide for "out of hours"** and is the cheapest verified pick, but check it against ART-088's H3
+    "After-Hours and Weekend Scheduling" first, which is likely to block it. **#27 and #29 both carry a
+    `groups` label "Clinics, salons and studios" on ART-034** and both have plumbed or fixed fixtures raising the
+    same scope risk that deferred #23. **#32 should be checked against the Published #14 retail store clearance
+    (ART-076) before anything else.** #23, #26 and #28 are now annotated and should not be re-derived from scratch.
+    After Cluster 05, the Informational tails of Cluster 01 (#27–#35) and Cluster 02 (#29–#36) are next. **C06 #13,
+    C09 #24 and C10 #6 must not be written** under the standing §21 rule, and **C03 #27 and C05 #13 must not be
+    written** under the construction/renovation boundary.
 
 ---
 
@@ -1650,8 +1716,8 @@ before publishing, see [Future Service Pages](#future-service-pages)). Phase 2, 
 |---|---|---|---|---|---|
 | 1 | washing machine removal dubai | Transactional | High | 1 | Published |
 | 2 | air conditioner removal dubai | Transactional | High | 1 | Published |
-| 3 | e waste pickup dubai | Transactional | High | 1 | Not Published |
-| 4 | electronics recycling dubai | Transactional | High | 1 | Not Published |
+| 3 | e waste pickup dubai | Transactional | High | 1 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Blocked by ART-029 `electronics-disposal-dubai` and ART-032 at title level) |
+| 4 | electronics recycling dubai | Transactional | High | 1 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Blocked by ART-029's `seoTitle`, which carries the recycling sense of this row) |
 | 5 | appliance removal cost dubai | Commercial | High | 1 | Published |
 | 6 | how to dispose of a fridge in dubai | Informational | High | 1 | Published |
 | 7 | freezer removal dubai | Transactional | Medium | 2 | Published |
@@ -1704,15 +1770,15 @@ Pillar: `/house-clearance-dubai/` (**live** — expand, don't rebuild). Phase 2,
 
 | # | Keyword | Intent | Comm. Value | Priority | Status |
 |---|---|---|---|---|---|
-| 1 | house clearance dubai | Transactional | High | 1 | Not Published |
-| 2 | house clearance services dubai | Transactional | High | 1 | Not Published |
-| 3 | villa clearance dubai | Transactional | High | 1 | Not Published |
-| 4 | apartment clearance dubai | Transactional | High | 1 | Not Published |
+| 1 | house clearance dubai | Transactional | High | 1 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. This is Cluster 04's own **pillar** keyword and is owned by the live `/services/house-clearance-dubai` page, whose `seoTitle` is "House & Villa Clearance Dubai | Full Property Clearouts". Expansion candidate for the service page, never a blog URL) |
+| 2 | house clearance services dubai | Transactional | High | 1 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. A pure service-suffix synonym of #1, blocked by the same live service page) |
+| 3 | villa clearance dubai | Transactional | High | 1 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Carried verbatim in the `/services/house-clearance-dubai` `seoTitle` and by ART-040) |
+| 4 | apartment clearance dubai | Transactional | High | 1 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Blocked by ART-041 `apartment-junk-removal-dubai` and the house-clearance service page; ART-112 has since taken the studio sub-case) |
 | 5 | full house clearance dubai | Transactional | High | 1 | Published |
 | 6 | house clearance for expats leaving uae | Transactional | High | 1 | Published |
 | 7 | house clearance cost dubai | Commercial | High | 1 | Published |
-| 8 | house clearance quote dubai | Commercial | High | 1 | Not Published |
-| 9 | how much does house clearance cost in dubai | Informational | High | 1 | Not Published |
+| 8 | house clearance quote dubai | Commercial | High | 1 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Also constrained by the `CLAUDE.md` banned-phrase rule, which forbids "quote" phrasing in copy and metadata; the pricing intent is held by ART-055) |
+| 9 | how much does house clearance cost in dubai | Informational | High | 1 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Blocked by ART-055 `house-clearance-cost-dubai`, which owns the phrase in slug, title and `seoTitle`) |
 | 10 | flat clearance dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-07-29** — "flat" is the British-English synonym for "apartment"; an unflagged internal near-duplicate of #4 "apartment clearance dubai", itself an expansion candidate for ART-041/ART-036/ART-052 since 2026-07-20. Same handling as #4, not an independent row) |
 | 11 | partial house clearance dubai | Transactional | Medium | 2 | Published |
 | 12 | house clearance and cleaning dubai | Transactional | High | 2 | Not Published (checked 2026-07-29 — a non-tenancy angle is plausible, but restatement risk against ART-063's clearance-then-cleaning sequencing mechanic was judged too high to take this session. Genuinely open, not a suppression candidate) |
@@ -1767,13 +1833,13 @@ Phase 2, Days 101–125.
 | 4 | commercial waste collection dubai | Transactional | High | 1 | Not Published (skipped 2026-07-22 — owned by the live `/services/waste-removal-dubai` page, whose `seoTitle` is literally "Waste Removal Dubai \| General & Commercial Waste Collection", and by ART-012 `waste-collection-dubai`, which carries the exact tag and a dedicated H2. Expansion candidate, not a new article — see [Sync log](#sync-log)) |
 | 5 | office clearance cost dubai | Commercial | High | 1 | Published |
 | 6 | office desk removal dubai | Transactional | High | 2 | Published |
-| 7 | office chair disposal dubai | Transactional | High | 2 | Not Published |
-| 8 | cubicle removal dubai | Transactional | Medium | 2 | Not Published |
-| 9 | workstation removal dubai | Transactional | Medium | 2 | Not Published |
-| 10 | office equipment disposal dubai | Transactional | High | 2 | Not Published |
-| 11 | office electronics disposal dubai | Transactional | High | 2 | Not Published |
-| 12 | server and it equipment disposal dubai | Transactional | Medium | 2 | Not Published |
-| 13 | office fit out clearance dubai | Transactional | Medium | 2 | Not Published |
+| 7 | office chair disposal dubai | Transactional | High | 2 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Blocked by ART-109 `chair-disposal-dubai` and by ART-088's "office chair removal Dubai" tag) |
+| 8 | cubicle removal dubai | Transactional | Medium | 2 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Also sits close to the fit-out strip-out boundary that puts #24 and #25 outside business scope) |
+| 9 | workstation removal dubai | Transactional | Medium | 2 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Blocked by ART-031 `office-desk-removal-dubai` and ART-088, both of which cover workstations by name) |
+| 10 | office equipment disposal dubai | Transactional | High | 2 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Blocked by ART-005 `office-junk-removal-dubai` at pillar level) |
+| 11 | office electronics disposal dubai | Transactional | High | 2 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Blocked by ART-032 `computer-disposal-dubai`, which carries "IT equipment disposal Dubai" as a verbatim tag) |
+| 12 | server and it equipment disposal dubai | Transactional | Medium | 2 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Same ART-032 tag-level block as #11 and #20) |
+| 13 | office fit out clearance dubai | Transactional | Medium | 2 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. **Must not be written** regardless of overlap: fit-out strip-out sits outside business scope under the `CLAUDE.md` construction/renovation boundary, as ART-057 and ART-058 both state) |
 | 14 | retail store clearance dubai | Transactional | Medium | 2 | Published |
 | 15 | restaurant equipment removal dubai | Transactional | Medium | 2 | Published |
 | 16 | hotel furniture removal dubai | Transactional | Medium | 2 | Published |
@@ -1781,16 +1847,16 @@ Phase 2, Days 101–125.
 | 18 | how much does office clearance cost in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — blocked on sight by the Published #5, exactly as ART-059's own registry note predicted when it flagged this row as a suppression candidate. ART-059 `office-clearance-cost-dubai` owns the phrase in its slug, `title` and `seoTitle` and is the canonical office-clearance pricing page. **Suppression candidate** pointing at `/blog/office-clearance-cost-dubai`) |
 | 19 | how to plan an office clearance | Informational | Medium | 2 | Published (shipped 2026-08-04 as ART-096 `how-to-plan-an-office-clearance-dubai`, the row ART-057 explicitly left open. Organised as a timeline counted backwards from the handback date plus a four-role internal ownership matrix — axes ART-057, ART-058 and ART-059 all lack. Carries no pricing section and no what-stays/what-goes table) |
 | 20 | secure it asset disposal dubai | Informational | Medium | 2 | Not Published (**checked and skipped 2026-08-04** — ART-032 `computer-disposal-dubai` carries "IT equipment disposal Dubai" as a verbatim tag, a dedicated H2 on the data risk, an eight-step preparation `ol` covering wiping and asset tags, and two FAQs on data handling and disposal records. Same criterion that blocked C03 #18/#19. Note also that ART-057 states plainly that **certified data destruction sits outside what this business provides**. ART-032 is an old-standard ~2,850-word article, so this is an **expansion candidate for ART-032**, not a new URL) |
-| 21 | filing cabinet disposal dubai | Transactional | Medium | 3 | Not Published |
-| 22 | conference table removal dubai | Transactional | Medium | 3 | Not Published |
-| 23 | reception furniture removal dubai | Transactional | Medium | 3 | Not Published |
+| 21 | filing cabinet disposal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-11 as ART-114 `filing-cabinet-disposal-dubai`, the first unchecked P3 Transactional row in Cluster 05 row order. **Taken on the C01 #25 precedent, not blocked on the C05 #20 precedent** — the coverage is real but carries no intent signal: filing cabinets are a dedicated **H3** inside a what-we-remove list on ART-005 and ART-088, a `ul` line plus one FAQ on ART-097, and incidental elsewhere, but appear in **no tag, title, `seoTitle`, slug or meta description sitewide**, and "filing cabinet disposal" returned zero hits. Organised around the mechanic that this is the one office item disposed of **while it is still full**, making it a records job before a furniture job. Carries no resale-value section, leaving that to ART-097. Resolves the pre-existing ART-005 vs ART-057 tension on shredding by stating the certified-destruction boundary plainly) |
+| 22 | conference table removal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-11 as ART-115 `conference-table-removal-dubai`, and the cleanest row in the batch: zero hits for "conference table removal", and "conference" appears exactly once sitewide, as ART-088's H3 "Meeting and Conference Tables". Organised around **geometry rather than mass** — the table was assembled in the room and is by definition wider than its door, so removal is a dismantling job. Does **not** consume #23 or #24: partitions appear only as a protected obstacle on the route out, never as an item removed, keeping the fit-out boundary intact. States that live power modules are isolated by the building's electrician, not the crew) |
+| 23 | reception furniture removal dubai | Transactional | Medium | 3 | Not Published (**checked and deferred 2026-08-11**, a *scope-risk* deferral rather than an overlap block, which is a new category for this file. Only one incidental hit sitewide (ART-088's H3 "Reception, Breakout and Partitions") plus one in `areaContent.ts`, so nothing blocks it on the usual criteria. The problem is the headline item: a Dubai reception desk is typically **bespoke fixed joinery**, bolted and cabled into the building, the same fit-out strip-out category that puts #24 and #25 out of business scope. Scoping the desk out is possible on the ART-044 ducted-AC precedent, but what remains (visitor seating, coffee tables, display units) is thin and sits directly on ART-088's existing H3. **Do not write without an explicit decision on whether the reception counter is in or out of scope.** If it is written, the only defensible angle found was *business continuity*: reception is the one space that has to stay presentable and working while it is cleared) |
 | 24 | office partition removal dubai | Transactional | Medium | 3 | Not Published |
 | 25 | shop fitting removal dubai | Transactional | Medium | 3 | Not Published |
-| 26 | cafe clearance dubai | Transactional | Medium | 3 | Not Published |
+| 26 | cafe clearance dubai | Transactional | Medium | 3 | Not Published (**re-checked and confirmed blocked 2026-08-11** — ART-047 `restaurant-equipment-removal-dubai`'s `seoTitle` is verbatim "Restaurant Equipment Removal Dubai | Café & Kitchen Clearance". Title-level, the strongest criterion this file uses. **Suppression candidate** pointing at `/blog/restaurant-equipment-removal-dubai`) |
 | 27 | salon and spa clearance dubai | Transactional | Low | 3 | Not Published |
-| 28 | gym equipment disposal dubai commercial | Transactional | Medium | 3 | Not Published |
+| 28 | gym equipment disposal dubai commercial | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-11** — ART-037 `gym-equipment-removal-dubai` names commercial gyms in its **`quickAnswer`**, carries a `ul` item "A commercial gym refurbishing or replacing its equipment", and answers this row outright in a near-verbatim FAQ: "Can you collect from a commercial gym, not just a home setup?". quickAnswer plus list item plus a verbatim FAQ. **Suppression candidate** pointing at `/blog/gym-equipment-removal-dubai`) |
 | 29 | clinic furniture disposal dubai | Transactional | Low | 3 | Not Published |
-| 30 | school furniture removal dubai | Transactional | Medium | 3 | Not Published |
+| 30 | school furniture removal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-11 as ART-116 `school-furniture-removal-dubai`. **Zero hits sitewide** for "school furniture" or "school clearance"; the only prior "school" hits are area-page references to *school-run traffic* and one takeaway listing schools among business premises, a different intent with no tag, title or heading anywhere. Organised around **institutional scale plus a fixed external calendar**: the window is set by term dates rather than a lease, which no other commercial clearance article uses. Prices by room type and standard fit-out rather than per item. Scopes out bolted lab benching, built-in cupboards and fixed seating as building fabric, per the `CLAUDE.md` boundary) |
 | 31 | out of hours office clearance dubai | Transactional | Medium | 3 | Not Published |
 | 32 | showroom clearance dubai | Transactional | Medium | 3 | Not Published |
 | 33 | commercial vs residential junk removal | Comparison | Medium | 3 | Not Published |
@@ -1827,7 +1893,7 @@ publishing, see [Future Service Pages](#future-service-pages)). Phase 3, Days 12
 | 7 | food waste disposal dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-07-31** — ART-013 `garbage-collection-dubai` carries a dedicated H3 "General & Food Waste", a key takeaway on food waste turning in the Dubai heat, and several body passages on daily collection for high-output properties. Past the "materially deeper coverage" bar. Expansion candidate for ART-013) |
 | 8 | bulk trash pickup dubai | Transactional | High | 2 | Not Published (**skipped 2026-07-31** — same intent as the Published ART-042 `bulky-waste-collection-dubai` under a third pair of synonyms, alongside `bulky item pickup dubai` and `bulky waste disposal dubai`, both already in the Suppressed list as collisions with that same article. **Suppression candidate** pointing at ART-042) |
 | 9 | moving day waste disposal dubai | Transactional | Medium | 2 | Published (shipped 2026-08-01 as ART-089 `moving-day-waste-disposal-dubai`, on exactly the residential, debris-only angle the 2026-07-31 entry made a condition of taking this row. ART-075 keeps the surplus-furniture pile and is linked from the opening section; ART-058 keeps the commercial case) |
-| 10 | skip bin hire dubai | Transactional | Medium | 2 | Not Published |
+| 10 | skip bin hire dubai | Transactional | Medium | 2 | Not Published (**annotated 2026-08-11 to close the long-standing table/prose sync gap.** The decision itself is not new and is not being reopened: the sync log recorded this row as blocked at the time it was checked, but the table was never updated to match, so a reader checking the table first saw a clean `Not Published`. Flagged as outstanding in six consecutive entries from 2026-08-03 onward. See the [Sync log](#sync-log) entry for the date this row was originally checked. Blocked by ART-045 `junk-removal-vs-skip-hire-dubai`, and the business does not hire out skips, so the transactional intent cannot be served honestly) |
 | 11 | waste disposal cost dubai | Commercial | High | 2 | Published |
 | 12 | how to dispose of household waste in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — ART-064 `dubai-waste-disposal-rules` carries "household waste Dubai" as a verbatim tag *and* three H2s doing exactly this row's job: "What Belongs in a Household Bin", "What Never Belongs in a Household Bin" and "What to Do With Everything the Bin Will Not Take". Same criterion that closed C02 #12 and C03 #18. **Expansion candidate for ART-064**) |
 | 13 | fines for illegal dumping in dubai | Informational | Medium | 2 | Not Published (**must not be written** under the standing §21 no-fines/no-authority rule — see [Sync log](#sync-log)) |

@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 113 |
-| Published Articles | 113 |
+| Total Articles | 116 |
+| Published Articles | 116 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 17.2% (86 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 17.8% (89 / 500) |
 
-**Why "Completion Percentage" isn't just 113/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 113 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **86** target
+**Why "Completion Percentage" isn't just 116/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 116 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **89** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 86/500 as the honest "roadmap
-progress" figure; use 113 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 89/500 as the honest "roadmap
+progress" figure; use 116 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -166,6 +166,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-111 | microwave disposal dubai | microwave-disposal-dubai | C03 | Published | 2026-08-10 | 2026-08-10 | 1,394 |
 | ART-112 | studio apartment clearance dubai | studio-apartment-clearance-dubai | C04 | Published | 2026-08-10 | 2026-08-10 | 1,254 |
 | ART-113 | divorce house clearance dubai | divorce-house-clearance-dubai | C04 | Published | 2026-08-10 | 2026-08-10 | 1,299 |
+| ART-114 | filing cabinet disposal dubai | filing-cabinet-disposal-dubai | C05 | Published | 2026-08-11 | 2026-08-11 | 1,134 |
+| ART-115 | conference table removal dubai | conference-table-removal-dubai | C05 | Published | 2026-08-11 | 2026-08-11 | 1,050 |
+| ART-116 | school furniture removal dubai | school-furniture-removal-dubai | C05 | Published | 2026-08-11 | 2026-08-11 | 1,100 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -4555,6 +4558,145 @@ images in this batch come from one shoot. Conversion was done locally with `shar
   others) — **avoided wholesale for ART-113.** Every result was an abandoned or decaying interior, a register that
   reads as dereliction rather than a household separating, and wrong in tone for a sensitive topic. Recorded as a
   query-level lesson: "old furniture left" surfaces urbex photography, not domestic clearance.
+
+### ART-114 — filing-cabinet-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | filing cabinet disposal dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #21, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/filing-cabinet-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-11 |
+| Last Updated Date | 2026-08-11 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 5 in-body links (`/blog/office-furniture-removal-dubai`, `/blog/computer-disposal-dubai`, `/blog/how-to-plan-an-office-clearance-dubai`, `/blog/scrap-metal-removal-dubai`, `/services/junk-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, jlt, dubai-internet-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/filing-cabinet-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Filing Cabinet Disposal Dubai \| Office Storage Removal (54 chars) |
+| Meta Description | Clearing filing cabinets from a Dubai office: emptying drawers first, what happens to the paper inside, cabinet weights, access, and where the steel ends up. (157 chars) |
+| Word Count | 1,134 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #21, the first unchecked Priority-3 Transactional row in Cluster 05 row order. **Taken despite multi-parent coverage, on the ART-106 precedent rather than blocked on the C05 #20 precedent** — the distinction is what carries the intent. Filing cabinets appear as a dedicated **H3** inside a "what we remove" enumeration on ART-005 (`Filing Cabinets, Storage and Archives`) and ART-088 (`Filing Cabinets and Storage Furniture`), as a `ul` line and one FAQ on ART-097, and incidentally on ART-032, ART-057 and ART-096 — but in **no tag, title, `seoTitle`, slug or meta description anywhere on the site**, and the literal string "filing cabinet disposal" returned **zero hits** across all three content files. That is weaker than the tag-plus-H2-plus-FAQ block that closed C05 #20 and matches the shape that was taken for C01 #25. The organising claim is that **a filing cabinet is the one office item you decide to dispose of while it is still full**, which makes it a records job before it is a furniture job. Scoped hard away from the two axes the parents already own: it carries **no resale-value section** (ART-097's territory, handed over by implication rather than restated) and does not repeat ART-097's "flag documents at booking" disclaimer, replacing it with a four-way split of the paper itself. **§21 and the ART-057 boundary held:** the article states plainly that certified document destruction sits outside what the business provides and routes confidential paper to a shredding provider, which resolves rather than repeats the pre-existing tension between ART-005's "arranges secure shredding" line and ART-057's boundary. No fine, permit, authority or legal-retention claim appears anywhere; the article says the retention decision belongs to whoever owns the paperwork and stops there. Structure: a five-step `ol` on emptying drawers top-down, a four-way `groups` block on the paper streams, a five-row `table` mapping cabinet type to move method, and a `ul` on tower access constraints. |
+
+### ART-115 — conference-table-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | conference table removal dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #22, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/conference-table-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-11 |
+| Last Updated Date | 2026-08-11 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 2 in-body links (`/blog/office-furniture-removal-dubai`, `/services/furniture-removal-dubai`) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | difc, business-bay, downtown-dubai, dubai-design-district |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/conference-table-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Conference Table Removal Dubai \| Boardroom Collection (53 chars) |
+| Meta Description | Removing a boardroom table in Dubai: measuring the route out, how tops and bases separate, cable modules, glass and stone tops, and lift and door constraints. (158 chars) |
+| Word Count | 1,050 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #22, and **the cleanest row in the batch**: "conference table removal" returns zero hits sitewide and the word "conference" appears exactly once across all three content files, as ART-088's H3 "Meeting and Conference Tables" inside a what-we-remove list. No tag, title, slug or meta signal anywhere. The organising claim is **geometry rather than mass**: a boardroom table was delivered flat and assembled in the room, so it is by definition larger than the door it must leave through, which makes removal a dismantling job. That axis is unused by any other furniture article on the site, all of which are organised around weight, volume or category. Deliberately does **not** consume C05 #23 (reception furniture) or #24 (office partitions); partitions appear only as a protected obstacle on the route out, never as an item removed, keeping the `CLAUDE.md` fit-out boundary intact. Two scope boundaries are stated explicitly: **live power modules are isolated by the building's own electrician before the crew touches the table**, and bracket-style fixings into the building stay. Structure: a five-step `ol` on measuring the route rather than the table, a four-family `groups` block on how tops separate, a five-row `table` mapping table type to crew size and constraint, and a `ul` on glass partitions, columns and shared corridors. The "after-hours" angle was left to ART-088, which already carries a dedicated H3 on it, so no scheduling section appears here. |
+
+### ART-116 — school-furniture-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | school furniture removal dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #30, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/school-furniture-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-11 |
+| Last Updated Date | 2026-08-11 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 4 in-body links (`/blog/commercial-junk-removal-dubai`, `/blog/computer-disposal-dubai`, `/blog/junk-recycling-donation-dubai`, `/services/furniture-removal-dubai`) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, garbage-removal-dubai |
+| Related Area Pages | motor-city, arabian-ranches, dubai-hills-estate, jvc |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/school-furniture-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | School Furniture Removal Dubai \| Classroom Clearance (52 chars) |
+| Meta Description | Clearing school furniture in Dubai: classroom desks and chairs, lockers, library shelving and staff rooms, planned around term breaks and site access rules. (156 chars) |
+| Word Count | 1,100 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #30, and **zero hits sitewide for "school furniture" or "school clearance"**. The only prior "school" hits are area-page references to *school-run traffic* (Jumeirah 2's JESS timing FAQ, JVC, DIP) and one takeaway line on ART-034 listing schools among business premises — all a different intent entirely, and none carries the phrase in a tag, title or heading. Taken as the third pick after **C05 #23 was deferred and #26 and #28 were checked and blocked** this session (see roadmap sync log). The organising claim is **institutional scale plus a fixed external calendar**: hundreds of identical items, and a window set by term dates rather than by a lease, which is an axis no other commercial clearance article on the site uses. That produces two genuinely new mechanics: pricing counted **by room type and a standard fit-out** rather than per item, and a job that must finish before refurbishment trades start rather than running alongside them. **Scope boundary stated explicitly and twice**: bolted lab benching, built-in cupboards and fixed seating are building fabric and belong to a fit-out contractor, keeping the `CLAUDE.md` construction/renovation line intact on a topic that invites crossing it. **§21 held:** the article says schools set their own site entry requirements and stops there — no authority, regulator, safeguarding rule, permit or inspection regime is named anywhere. The AV/electronics H2 was added after the first gate run, not as padding but because "what happens to the projectors and laptop trolleys" is the obvious unanswered follow-up in a classroom refurbishment; it hands the device side to ART-032 by link and adds the asset-register point, which is the school-specific part. Structure: a four-way `groups` block on what the clearance covers, a five-step `ol` on counting by room, a `ul` on site access, and a five-row `table` mapping item to typical condition and route. |
+
+**QA Gate Result (§42) — ART-114/115/116:** Full 18-point gate run via `.qagate.cjs` (updated with this batch's
+`SLUGS`/`SOURCE_IDS`) and passed after one fix pass. `npm run build` confirmed green with all three routes in the
+SSG output — **183 static pages and 116 blog paths, up from 180 and 113**, which reconciles exactly against the
+previous entry for the first time in several batches (180 + 3 = 183). All three `/blog/<slug>.html` files were
+confirmed present in `.next/server/app/blog/`, all three slugs confirmed in the generated `sitemap.xml`, and the
+built HTML of each confirmed to carry `BlogPosting`, `FAQPage` (7 `Question` / 7 `Answer`), `BreadcrumbList` and
+`SpeakableSpecification` JSON-LD. Word counts 1,134 / 1,050 / 1,100. `quickAnswer` 52 / 50 / 51 words, all inside
+the 40–60 band. Meta title lengths 54 / 53 / 52 and meta description lengths 157 / 158 / 156, all inside the gate's
+45–62 and 138–160 bands. Zero em dashes across all three, zero banned CTA phrases, zero `AED` figures, zero
+`municipal*` hits, and all links, images, metadata and FAQ questions verified unique by the automated checks. Check
+10 passed clean on the first run for the second consecutive batch, with no FAQ collision against the 800+ live
+questions.
+
+The first gate pass found **1 content defect**: the §17 filler word "actually" ×1, in ART-115's `intro`.
+**"actually" has now recurred in five consecutive batches** and this time landed in `intro`, a field that is
+neither body prose nor an obvious metadata field — the two places the last two entries told us to grep separately.
+The practical fix is to stop treating this as a location problem: **grep the §17 list across the whole post object,
+every field, rather than trying to remember which field was missed last time.** The replacement ("demands") was
+re-checked against the full §17 list per the 2026-08-08 trap. Second gate run passed with zero content failures.
+
+**Image Sourcing Report (§40, requirement 15) — ART-114/115/116:** all 9 images from **Pexels** under the Pexels
+License (free commercial use, no attribution required). Sourced via `WebFetch` on `pexels.com/search/<query>/`
+pages, which worked on the first attempt for every query and is now reliable across four consecutive sessions;
+`images.pexels.com` answered `curl` with HTTP 200 for every download except one dead ID (`19316513`, HTTP 404 with
+a 27-byte body, which is a new failure mode worth knowing: a live search page can list an ID whose direct image URL
+no longer resolves). Every candidate was checked against a fresh extract of every Pexels/Pixabay ID recorded in
+this file (**256 IDs**) for exact matches and ±200 same-shoot proximity, and pairwise against each other.
+Conversion was done locally with `sharp` at `position: "centre"`, resized to 1400×788 at quality 80.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-114 Featured | Wall of numbered wooden filing drawers with metal label holders, a hand reaching towards one | Pexels photo `6549358` — Pexels License | `public/blog/filing-cabinet-disposal-dubai-featured.webp` (62KB, 1400×788) | "Wall of numbered light wood filing drawers with metal label holders, with a person's hand reaching towards one drawer" | `filing-cabinet-disposal-dubai-featured.webp` |
+| ART-114 Inline 1 | Paper document bundles tied with cloth ribbon standing upright in an open archive drawer | Pexels photo `8371710` — Pexels License | `public/blog/filing-cabinet-disposal-dubai-archived-files.webp` (27KB, 1400×788) | "Close-up of cream paper document bundles tied with cloth ribbon standing upright in an open archive drawer" | `filing-cabinet-disposal-dubai-archived-files.webp` |
+| ART-114 Inline 2 | Person crouching to pull open a white under-desk pedestal drawer unit in a bright office | Pexels photo `12911315` — Pexels License | `public/blog/filing-cabinet-disposal-dubai-emptying-drawer.webp` (46KB, 1400×788) | "Person in a dark floral jacket crouching beside a white under-desk pedestal drawer unit, pulling the drawer open with both hands" | `filing-cabinet-disposal-dubai-emptying-drawer.webp` |
+| ART-115 Featured | Meeting room with a segmented conference table, orange chairs, glass partition and column | Pexels photo `5511124` — Pexels License | `public/blog/conference-table-removal-dubai-featured.webp` (150KB, 1400×788) | "Meeting room with a pale segmented conference table surrounded by orange upholstered chairs, a glass partition wall and a concrete column" | `conference-table-removal-dubai-featured.webp` |
+| ART-115 Inline 1 | Long dark boardroom table shot down its length with leather chairs and a projector screen | Pexels photo `3906592` — Pexels License | `public/blog/conference-table-removal-dubai-long-table.webp` (50KB, 1400×788) | "Long dark polished boardroom table photographed down its length with a row of black leather executive chairs and a projector screen at the far end" | `conference-table-removal-dubai-long-table.webp` |
+| ART-115 Inline 2 | Recessed central metal spine in a wooden meeting table with flip-up power sockets | Pexels photo `8574469` — Pexels License | `public/blog/conference-table-removal-dubai-cable-spine.webp` (72KB, 1400×788) | "Close-up along a wooden meeting table showing a recessed central metal spine with two flip-up power sockets and a rectangular cable port" | `conference-table-removal-dubai-cable-spine.webp` |
+| ART-116 Featured | Empty lecture room with rows of bench desks and blue folding seats beside tall windows | Pexels photo `19199263` — Pexels License | `public/blog/school-furniture-removal-dubai-featured.webp` (59KB, 1400×788) | "Empty lecture room with rows of pale wooden bench desks and blue folding seats beside tall curtained windows and a lectern" | `school-furniture-removal-dubai-featured.webp` |
+| ART-116 Inline 1 | Sunlit classroom with rows of individual lift-lid desks and moulded plastic chairs | Pexels photo `8500630` — Pexels License | `public/blog/school-furniture-removal-dubai-classroom-desks.webp` (51KB, 1400×788) | "Sunlit classroom with rows of individual wooden lift-lid desks paired with black and blue moulded plastic chairs" | `school-furniture-removal-dubai-classroom-desks.webp` |
+| ART-116 Inline 2 | Row of beige metal school lockers with combination locks above a wooden floor | Pexels photo `37991788` — Pexels License | `public/blog/school-furniture-removal-dubai-lockers.webp` (53KB, 1400×788) | "Row of pale beige metal school lockers with combination locks and louvred vents above a wooden floor and dark skirting" | `school-furniture-removal-dubai-lockers.webp` |
+
+**Rejected image candidates this session** (six rejected, five of them only after conversion and inspection):
+- Pexels `3773984` ("steel cabinets with yellow labels") — **downloaded, converted, rejected on sight.** The photo
+  is a wall of pigeonhole storage bins labelled "BIN 11", not filing cabinets. A search-result caption can name the
+  right object and show a different one.
+- Pexels `8872563` ("stack of files on document drawers") — **rejected across two crop positions.** Both
+  `attention` and `top` bands produced mostly floor or wall panelling with the drawer unit clipped.
+- Pexels `12485504` — vintage card-catalogue drawers in black and white; wrong object and off-brand for the site's
+  colour treatment.
+- Pexels `8297703` and `6538582` — both captioned as file/drawer scenes, both crop to a person or a hand with no
+  cabinet visible.
+- Pexels `32559192` — a genuine filing cabinet, but a shabby-chic domestic interior that reads nothing like a
+  Dubai office.
+- Pexels `19316513` — listed on the search page but its direct image URL returns **HTTP 404**.
+- Pexels `37829288` (classroom with blue desks) — converted, then rejected: the 16:9 band is chair legs and floor
+  tiling. Its neighbour `37829287` was avoided as the same shoot.
+
+**⚠️ The finding that matters this session, and it is a new block class: `1370294` passed every automated check and
+was still a duplicate of a live site image.** It was selected as ART-114's featured, converted, and only caught by
+opening `public/blog/office-junk-removal-dubai-filing-cabinets.webp` for comparison — **the same photograph, a
+different crop, under a different filename, already live on ART-005.** It passed because **its ID was never
+recorded in this file**, so the `SOURCE_IDS` manifest check the 2026-08-03 entry introduced had nothing to match
+against. That check is only as complete as the ID history behind it, and the ID history does not cover articles
+published before the manifest existed. Two things follow, and both are standing instructions:
+1. **The ID check cannot clear an image on its own.** Before any batch ships, run a perceptual comparison of each
+   new file against every existing `public/blog/*.webp`, not just an ID lookup.
+2. A 16×16 greyscale mean-absolute-difference signature separates the two cases cleanly and is cheap to run: the
+   confirmed duplicate scored **15.0**, and every genuinely distinct pair in this batch scored **21.6 or higher**.
+   Treat anything **under 20 as a suspect requiring visual comparison**. One pair did score 15.5
+   (`school-furniture-removal-dubai-lockers` against `moving-day-waste-disposal-dubai-bubble-wrap`) and was
+   confirmed a **false positive** on inspection: both are flat, pale, repetitive textures, which is the signature's
+   known weakness. The replacement featured image (`6549358`) scored 27.6 against its nearest neighbour.
 
 ---
 
