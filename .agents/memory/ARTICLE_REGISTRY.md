@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 116 |
-| Published Articles | 116 |
+| Total Articles | 119 |
+| Published Articles | 119 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 17.8% (89 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 18.4% (92 / 500) |
 
-**Why "Completion Percentage" isn't just 116/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 116 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **89** target
+**Why "Completion Percentage" isn't just 119/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 119 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **92** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 89/500 as the honest "roadmap
-progress" figure; use 116 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 92/500 as the honest "roadmap
+progress" figure; use 119 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -169,6 +169,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-114 | filing cabinet disposal dubai | filing-cabinet-disposal-dubai | C05 | Published | 2026-08-11 | 2026-08-11 | 1,134 |
 | ART-115 | conference table removal dubai | conference-table-removal-dubai | C05 | Published | 2026-08-11 | 2026-08-11 | 1,050 |
 | ART-116 | school furniture removal dubai | school-furniture-removal-dubai | C05 | Published | 2026-08-11 | 2026-08-11 | 1,100 |
+| ART-117 | bedroom clearance dubai | bedroom-clearance-dubai | C04 | Published | 2026-08-12 | 2026-08-12 | 1,127 |
+| ART-118 | salon and spa clearance dubai | salon-and-spa-clearance-dubai | C05 | Published | 2026-08-12 | 2026-08-12 | 1,073 |
+| ART-119 | clinic furniture disposal dubai | clinic-furniture-disposal-dubai | C05 | Published | 2026-08-12 | 2026-08-12 | 1,044 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -4697,6 +4700,171 @@ published before the manifest existed. Two things follow, and both are standing 
    (`school-furniture-removal-dubai-lockers` against `moving-day-waste-disposal-dubai-bubble-wrap`) and was
    confirmed a **false positive** on inspection: both are flat, pale, repetitive textures, which is the signature's
    known weakness. The replacement featured image (`6549358`) scored 27.6 against its nearest neighbour.
+
+### ART-117 — bedroom-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | bedroom clearance dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #30, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/bedroom-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-12 |
+| Last Updated Date | 2026-08-12 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 6 in-body links (`/blog/end-of-tenancy-junk-removal-dubai`, `/blog/bed-removal-dubai`, `/blog/wardrobe-removal-dubai`, `/blog/junk-recycling-donation-dubai`, `/services/house-clearance-dubai`, `/services/furniture-removal-dubai`) |
+| Related Service Pages | furniture-removal-dubai, house-clearance-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, arabian-ranches |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/bedroom-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Bedroom Clearance Dubai \| Beds, Wardrobes and Contents (54 chars) |
+| Meta Description | Clearing a bedroom in Dubai: bed frames, mattresses, free-standing wardrobes and the contents, planned around the last night anyone sleeps in the room. (151 chars) |
+| Word Count | 1,127 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #30, a row that **had never been checked in any prior session** — it appears nowhere in the roadmap sync log and was surfaced only by re-deriving the selection order from the rule rather than resuming from the previous entry's "next up" note. Taken on the C05 #21 precedent: "bedroom clearance" returns exactly **one hit sitewide, in alt text**, and the phrase appears in **no tag, title, `seoTitle`, slug or meta description anywhere**. The nearest coverage is an H2 "Preparing Your Bedroom for Collection" on ART-025 and ART-026, but both are *preparation* sections inside single-item articles, a different intent from clearing the room as a unit. Area and service `seoTitle`s were grepped per the 2026-08-10 rule before clearing it: all 17 clearance-bearing area titles are **property-type** (villa, townhouse, garden), never room-scoped, so nothing blocks it there either. The organising claim is **sequence**: the bedroom is the one room that cannot be cleared early because somebody sleeps in it until handover morning, which compresses the two heaviest items in the property into the narrowest window. The second axis is that one bedroom produces **more separate disposal streams than any other room**, so it is sorted in the room rather than after loading. Deliberately does **not** restate ART-025 or ART-026's dismantling mechanics, handing both off by link and keeping only what a whole-room job adds (repeated trips over one protected route). The strongest Dubai-specific detail is that **fitted wardrobes belong to the property in a large share of Dubai apartments** and are excluded from the clearance, which changes what the job actually consists of. Structure: a four-way `groups` block, a six-row `table` mapping item to route, a `ul` on access, and a six-step `ol` for handover morning. |
+
+### ART-118 — salon-and-spa-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | salon and spa clearance dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #27, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/salon-and-spa-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-12 |
+| Last Updated Date | 2026-08-12 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 4 in-body links (`/blog/office-furniture-liquidation-dubai`, `/blog/hazardous-household-waste-disposal-dubai`, `/blog/commercial-junk-removal-dubai`, `/services/junk-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, garbage-removal-dubai |
+| Related Area Pages | business-bay, jumeirah, dubai-marina, jlt |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/salon-and-spa-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Salon and Spa Clearance Dubai \| Equipment Clearout (50 chars) |
+| Meta Description | Clearing a salon or spa in Dubai: styling chairs, trolleys, treatment couches and stock, plus which plumbed fixtures stay with the unit at handback. (148 chars) |
+| Word Count | 1,073 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #27. **The previous entry flagged this row as carrying a scope risk that had deferred C05 #23, and that reasoning was tested and found not to transfer.** Both rows share a `groups` label ("Clinics, salons and studios") on ART-034, and both contain fixed plumbed items. The difference is what survives the scope-out: for #23, removing the bespoke reception counter left only visitor seating already held by ART-088; for a salon, removing the backwash units leaves styling chairs, trolleys, treatment couches, lockers, retail display and loose equipment, which is a substantial article rather than a thin one. "salon" returns 18 hits and "spa" **zero**, all of the salon hits being incidental "salons and clinics" premises lists inside waste-collection articles, with **no tag, title, `seoTitle`, slug or heading** anywhere. The organising claim is **the ownership boundary**: a salon is the clearest case on the site where half a room is the operator's loose equipment and half is the landlord's plumbed fit-out, and the working test given is plumbing and fixings. The `CLAUDE.md` fit-out boundary is stated explicitly ("stripping out fixed joinery and plumbed fixtures is fit-out contractor work and sits outside what a clearance crew does"). Second axis is **resale value**, which is genuinely higher for salon equipment than office furniture. **§21 held:** opened chemicals are routed using the site's own established phrasing ("chemicals fall under separate regulated handling") with no authority, fine or regulation named. Structure: a four-way `groups` block, a `ul` on what stays with the unit, a six-row resale `table`, a second `ul` on mall access, and a six-step preparation `ol`. |
+
+### ART-119 — clinic-furniture-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | clinic furniture disposal dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #29, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/clinic-furniture-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-12 |
+| Last Updated Date | 2026-08-12 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 4 in-body links (`/blog/filing-cabinet-disposal-dubai`, `/blog/computer-disposal-dubai`, `/blog/commercial-junk-removal-dubai`, `/services/furniture-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, garbage-removal-dubai |
+| Related Area Pages | oud-metha, business-bay, jumeirah, dubai-marina |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/clinic-furniture-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Clinic Furniture Disposal Dubai \| Medical Practice Clearout (59 chars) |
+| Meta Description | Disposing of clinic furniture in Dubai: waiting room seating, consultation desks, cabinets and couches, cleared and signed off before any collection is booked. (159 chars) |
+| Word Count | 1,044 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #29. "clinic" returns 37 hits, every one of them an incidental "shops, cafés, salons and clinics" premises list, with **no tag, title, `seoTitle`, slug or heading** anywhere. The organising claim is **the decontamination gate**, and it is the inverse of every other clearance article on the site: elsewhere the crew arrives and assesses what can move, whereas here nothing is even booked until the practice confirms each item is clean and clear of clinical material. That single reversal produces the whole structure. The scope-out is **already sitewide-consistent rather than newly asserted** — six existing articles state that medical or clinical waste falls under separate regulated handling, and this article inherits that line rather than contradicting it. A second, deliberately different scope-out reason is used for specialist medical equipment (dental chairs, imaging, autoclaves): these are excluded because **the supplier decommissions them under an agreement the practice already holds**, not because they are building fabric, which keeps the reasoning distinct from ART-118's fit-out line in the same batch. **Records are handed to ART-114 by link rather than restated**, since ART-114 published one day earlier and owns the "disposed of while still full" mechanic; this article keeps its records material to one paragraph and one FAQ. Phasing is framed as **releasing rooms a pair at a time while the appointment book runs**, deliberately avoiding after-hours scheduling, which ART-088 holds at H3 level and which blocked C05 #31 this session. **§21 held strictly:** no health authority, regulator, licensing body, law or fine appears anywhere; every actionable specific is handed to the practice's own contractor, IT support or electrician. Structure: a four-way `groups` block, a six-step sign-off `ol`, a `ul` on non-furniture equipment, and a six-row reuse `table`. |
+
+**QA Gate Result (§42) — ART-117/118/119:** Full 18-point gate run via `.qagate.cjs` (updated with this batch's
+`SLUGS`/`SOURCE_IDS`) and **passed with zero content defects on the first run**, which is the first clean first pass
+recorded in this file. `npm run build` exited 0 with all three routes in the SSG output, `/blog/[slug]` reporting
+**119 blog paths** (the three new ones plus "[+116 more paths]").
+
+**The "static pages" figure is deliberately not carried forward this entry, because it has never been reproducible.**
+The 2026-08-10 entry already flagged that 169 → 180 did not reconcile and suspected earlier figures were copied
+rather than measured; 183 was then recorded on 2026-08-11. Rather than assert 186 by adding three to a number of
+unknown provenance, this session **counted the artefacts directly**: `.next/server/app` contains **178 prerendered
+`.html` files, 119 of them under `/blog`**, and the generated `sitemap.xml` contains **177 `<loc>` entries**. Those
+three numbers are measured and repeatable with the one-line `node` counts recorded in this session. They are *not*
+the same metric as the build log's "Generating static pages (N/N)" line, which counts route-tree entries including
+ones that emit no `.html`. **Future entries should quote the measured artefact counts above and stop propagating the
+build-log figure**, or capture the full build log rather than its tail if that figure is wanted.
+
+All three `/blog/<slug>.html` files confirmed present in `.next/server/app/blog/`, all three
+slugs confirmed in the generated `sitemap.xml`, and the built HTML of each confirmed to carry `BlogPosting`,
+`FAQPage` (7 `Question` / 7 `Answer`), `BreadcrumbList` and `SpeakableSpecification` JSON-LD. Word counts
+1,127 / 1,073 / 1,044. `quickAnswer` 47 / 48 / 50 words, all inside the 40–60 band. Meta title lengths 54 / 50 / 59
+and meta description lengths 151 / 148 / 159, all inside the gate's 45–62 and 138–160 bands. Zero em dashes across
+all three, zero banned CTA phrases, zero `AED` figures, zero `municipal*` hits, and all links, images, metadata and
+FAQ questions verified unique by the automated checks. Check 10 passed clean on the first run for the third
+consecutive batch, with no FAQ collision against the 800+ live questions.
+
+**On the clean first pass, and why it is not luck:** the previous entry's closing instruction was to stop treating
+the recurring §17 filler word as a location problem and instead grep the banned list across every field of the post
+object. `.qagate.cjs` already does exactly that through `fullText()`, which walks `title`, `excerpt`, `seoTitle`,
+`seoDescription`, `intro`, `quickAnswer`, `featuredImageAlt`, every body block, `keyTakeaways`, every FAQ, every
+`finalThoughts` paragraph and the whole `cta`. The five-batch "actually" streak is broken. The lesson to carry
+forward is narrower than it looks: **the gate was always capable of catching these; what changed is drafting against
+the list rather than drafting and then repairing.**
+
+**Image Sourcing Report (§40, requirement 15) — ART-117/118/119:** all 9 images from **Pexels** under the Pexels
+License (free commercial use, no attribution required). Discovery via `WebFetch` on `pexels.com/search/<query>/`
+pages, reliable for a fifth consecutive session; `images.pexels.com` answered `curl` with HTTP 200 for all 15
+downloaded candidates. Every candidate was filtered **before download** against a fresh extract of every
+Pexels/Pixabay ID recorded in this file (**290 IDs**) for exact matches and ±200 same-shoot proximity, and pairwise
+against each other. Conversion was done locally with `sharp` using **explicit crop bands rather than a strategy**,
+resized to 1400×788 at quality 82. All nine converted files were opened and viewed before the batch shipped, per the
+2026-08-10 rule.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-117 Featured | Bedroom with tall black wardrobes standing open and emptied beside an unmade grey bed | Pexels photo `8142055` — Pexels License | `public/blog/bedroom-clearance-dubai-featured.webp` (43KB, 1400×788) | "Bedroom with tall black wardrobes standing open and completely emptied of shelves and clothes beside an unmade grey striped bed" | `bedroom-clearance-dubai-featured.webp` |
+| ART-117 Inline 1 | Open storage unit with coats on wooden hangers, wire baskets of folded clothing and boxes above | Pexels photo `12945027` — Pexels License | `public/blog/bedroom-clearance-dubai-clothes-and-hangers.webp` (142KB, 1400×788) | "Open storage unit with coats and shirts on wooden hangers, wire baskets of folded clothing, paper bags and boxes on the shelf above" | `bedroom-clearance-dubai-clothes-and-hangers.webp` |
+| ART-117 Inline 2 | Bare mattress on a grey upholstered bed base in an otherwise empty room | Pexels photo `7005699` — Pexels License | `public/blog/bedroom-clearance-dubai-stripped-bed.webp` (61KB, 1400×788) | "Bare mattress on a grey upholstered bed base in an otherwise empty room with pale wood flooring and fitted wall units" | `bedroom-clearance-dubai-stripped-bed.webp` |
+| ART-118 Featured | Empty barber shop at night, chrome and leather chairs facing mirrors and wall-mounted basins | Pexels photo `9146943` — Pexels License | `public/blog/salon-and-spa-clearance-dubai-featured.webp` (168KB, 1400×788) | "Empty barber shop at night with five chrome and black leather chairs on the tiled floor facing framed mirrors and white wall-mounted wash basins" | `salon-and-spa-clearance-dubai-featured.webp` |
+| ART-118 Inline 1 | Salon styling station: leather chair on a castor base beneath a circular ring-light mirror | Pexels photo `7750144` — Pexels License | `public/blog/salon-and-spa-clearance-dubai-styling-station.webp` (89KB, 1400×788) | "Salon styling station with a black leather chair on a chrome five-star castor base beneath a circular ring-light mirror and shelved product bottles" | `salon-and-spa-clearance-dubai-styling-station.webp` |
+| ART-118 Inline 2 | Spa treatment room with a padded massage couch in white towelling by a tall window | Pexels photo `6628520` — Pexels License | `public/blog/salon-and-spa-clearance-dubai-treatment-room.webp` (70KB, 1400×788) | "Spa treatment room with a padded massage couch dressed in white towelling, a folded tan blanket and a small round side table by a tall window" | `salon-and-spa-clearance-dubai-treatment-room.webp` |
+| ART-119 Featured | Clinic waiting area with a granite reception counter and rows of navy upholstered chairs | Pexels photo `8459996` — Pexels License | `public/blog/clinic-furniture-disposal-dubai-featured.webp` (50KB, 1400×788) | "Bright clinic waiting area with a granite-topped reception counter and rows of navy upholstered wooden-framed chairs beside a low coffee table" | `clinic-furniture-disposal-dubai-featured.webp` |
+| ART-119 Inline 1 | Powered treatment couch with a black pedestal base, foot control cable across the floor | Pexels photo `14267571` — Pexels License | `public/blog/clinic-furniture-disposal-dubai-treatment-couch.webp` (54KB, 1400×788) | "Powered treatment couch with a cream padded top and black pedestal base in a consultation room, its foot control cable trailing across the tiled floor" | `clinic-furniture-disposal-dubai-treatment-couch.webp` |
+| ART-119 Inline 2 | Glass-fronted white medical storage cabinet holding labelled trays and boxed supplies | Pexels photo `5827294` — Pexels License | `public/blog/clinic-furniture-disposal-dubai-storage-cabinet.webp` (26KB, 1400×788) | "Glass-fronted white medical storage cabinet holding labelled trays, bottles and boxed supplies beside an examination couch and an adjustable lamp" | `clinic-furniture-disposal-dubai-storage-cabinet.webp` |
+
+**Pre-download rejections this session** (the ±200 proximity filter was run before any bytes were fetched, per the
+2026-08-04 process note, so these cost nothing):
+- Pexels `3958956` ("spacious empty bedroom with wooden floor closet") — **exact ID match** against a recorded ID.
+  It was the single best featured candidate for ART-117 on caption alone, and would have been a straight duplicate.
+- Pexels `7195805`, `7195796` (salon backwash chairs) — both within 200 of recorded `7195874`. **The entire 7195xxx
+  backwash family is unusable**, which is worth recording because it is the most on-topic imagery available for the
+  fixture-line argument ART-118 is built on; `9146943` was chosen partly because it shows wall-mounted basins in the
+  background and carries the same point without the blocked shoot.
+- Pexels `18984373` (open closet, empty black hangers) — within 200 of recorded `18984514`.
+- Pexels `8146206` — within 200 of four recorded IDs (`8146144`, `8146159`, `8146322`, `8146330`).
+- Pexels `6489090` (near `6489084`), `6538905` (near `6538926`), `7533767` (near `7533757`).
+
+**Intra-batch shoot conflict caught during selection, not by a script:** the spa and clinic search results overlap
+in the `7789xxx` range (`7789646`/`7789652` are spa massage rooms, `7789601`/`7789609`/`7789616` are clinic exam
+rooms). Taking one for ART-118 and another for ART-119 would have put **two frames from the same shoot on two
+articles in the same batch** — a same-shoot collision the ±200 check against *recorded* IDs cannot see, because
+neither ID is recorded yet. The `SOURCE_IDS` pairwise check in `.qagate.cjs` compares new files against recorded
+IDs, not against each other across articles. **Standing instruction: when two articles in one batch draw from
+adjacent subject matter, check the candidate pools against each other before downloading.** Resolved by dropping
+the whole `7789xxx` family and using `6628520` for the spa and `14267571` for the clinic.
+
+**Perceptual duplicate check (the 2026-08-11 standing instruction) — run and passed.** A new `.imgsig.cjs` compares
+a 16×16 greyscale signature of each new file against **every one of the 377 existing `public/blog/*.webp`** and
+against the other new files, using RMS difference. **Zero suspects below the 20 threshold**, and the closest match
+across all 3,393 comparisons was **31.5** (`clinic-furniture-disposal-dubai-storage-cabinet` against
+`computer-disposal-dubai-home-computer`, two pale interiors with a rectangular object centre-frame), comfortably
+above both the 15.0 confirmed-duplicate score and the 21.6 distinct-pair floor recorded last session. The check is
+now a committed script rather than a one-off, so the next batch runs it by changing one array.
+
+**⚠️ Tooling trap found this session, worth its own note: do not run Prettier on `src/lib/blogContent.ts`.** A
+routine `npx prettier --check` on the edited file reported style issues, and `--write` then rewrote **2,105
+insertions and 440 deletions across the whole 34,000-line file** — the file has never been Prettier-clean, and
+nothing enforces it, because `next.config.ts` sets `eslint: { ignoreDuringBuilds: true }` so neither `lint` nor
+`build` ever touches formatting. The reformat was reverted with `git checkout --` and the batch's own block spliced
+back in from a copy. Two useful facts came out of it: **a correct article batch is a purely additive diff with zero
+deletions** (this batch: 861 insertions, 0 deletions), which is a cheap way to confirm nothing else was disturbed;
+and **Prettier's rendering of a correctly hand-written article object is byte-identical to the hand-written one**,
+so recovering from an accidental reformat only means reverting the pre-existing lines, never retyping the article.
+
+**One filename was changed after conversion**: `bedroom-clearance-dubai-wardrobe-contents.webp` was renamed to
+`bedroom-clearance-dubai-clothes-and-hangers.webp`. There is no path collision either way, since the convention
+prefixes every filename with its slug, but a live image already exists at
+`wardrobe-removal-dubai-wardrobe-contents.webp` and carrying an identical descriptor on two different articles makes
+this report harder to read and invites a false duplicate flag in future audits. The new descriptor is also more
+literally accurate to what the photo shows.
 
 ---
 

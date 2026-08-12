@@ -5,7 +5,7 @@
 # cheapest point in the pipeline, per the 2026-08-04 process note).
 UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 Q=$(echo "$1" | sed 's/ /%20/g'); OUT="$2"; N="${3:-16}"
-USED="C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-junkservicesindubai/d9c76292-0794-44eb-8d34-e614ec60bdeb/scratchpad/used-ids.json"
+USED="C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-adnanGMB/4cd19f80-f60c-44c2-86d2-01ad264cbe41/scratchpad/used-ids.json"
 mkdir -p "$OUT"
 curl -s -A "$UA" --max-time 60 "https://www.pexels.com/search/$Q/" -o "$OUT/.page.html"
 grep -o 'https://images\.pexels\.com/photos/[0-9]*/[^"?\\ ]*\.jpe\?g' "$OUT/.page.html" \
@@ -28,7 +28,7 @@ if(drop.length) console.error("  filtered out: "+drop.join(" "));
 head -n "$N" "$OUT/urls.txt" > "$OUT/dl.txt"
 while read -r u; do
   id=$(echo "$u" | awk -F/ '{print $5}')
-  curl -s -A "$UA" --max-time 60 -o "$OUT/px-$id.jpg" "${u%%\?*}?auto=compress&cs=tinysrgb&w=1200"
+  curl -s -A "$UA" --max-time 60 -o "$OUT/px-$id.jpg" "${u%%\?*}?auto=compress&cs=tinysrgb&w=1400"
 done < "$OUT/dl.txt"
 find "$OUT" -type f -name "*.jpg" -size -3k -delete 2>/dev/null
 echo "  downloaded: $(ls "$OUT" | grep -c '\.jpg$')"

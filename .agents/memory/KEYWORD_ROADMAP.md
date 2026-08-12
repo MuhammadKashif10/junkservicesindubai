@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 116 |
-| Remaining (Not Published) | 411 |
-| Completion percentage | 22.0% |
+| Published | 119 |
+| Remaining (Not Published) | 408 |
+| Completion percentage | 22.6% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 411 remain after the 2026-08-11 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~124 (77 flipped to Published — see [Sync log](#sync-log)) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 408 remain after the 2026-08-12 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~121 (80 flipped to Published — see [Sync log](#sync-log)) |
 | Informational + Comparison remaining | 287 |
 
-Completion % = Published ÷ (Published + Remaining) = 116 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-11.
+Completion % = Published ÷ (Published + Remaining) = 119 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-12.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (89/500 = 17.8%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 22.0% is "how much of everything we've
-ever identified is live," the registry's 17.8% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (92/500 = 18.4%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 22.6% is "how much of everything we've
+ever identified is live," the registry's 18.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -1422,6 +1422,89 @@ newest entry at the end (entries run oldest first, matching the order they were 
     C09 #24 and C10 #6 must not be written** under the standing §21 rule, and **C03 #27 and C05 #13 must not be
     written** under the construction/renovation boundary.
 
+- **2026-08-12** — Published ART-117 `bedroom clearance dubai` (**C04 #30**), ART-118 `salon and spa clearance dubai`
+  (C05 #27) and ART-119 `clinic furniture disposal dubai` (C05 #29), all Priority 3, all Transactional. All three
+  flipped `Not Published` → `Published`. Summary updated: Published 116→119, Remaining 411→408, Completion
+  22.0%→22.6%; the registry's roadmap-progress figure moves 89→92 of 500 (17.8%→18.4%).
+  - **Re-deriving the order caught a whole cluster the previous entry had skipped, which is the second time in three
+    batches that walking the rule beat following the note.** The 2026-08-11 entry stated Priority 1 and 2 were
+    "re-verified as exhausted across all ten clusters" and pointed straight at Cluster 05's Priority-3 Transactional
+    rows. Neither claim survived checking. A scan for cleanly-annotated rows found **six Priority-2 rows still
+    reading `Not Published`** (C04 #23, C10 #4/#5/#6/#8/#11), and in cluster order **C04 #30 sits ahead of every
+    Cluster 05 row**. Five of the six P2 rows turned out to be blocked-but-unannotated or must-not-write, but
+    **C10 #11 is genuinely open** and **C04 #30 had never been checked in any session** — it appears nowhere in this
+    log. It was writable, and it became the first article of this batch.
+  - **The recurring failure is now precisely diagnosable, and it is not carelessness.** Every "next up" note is
+    written by a session that has just spent its effort on three specific rows, so the note records *where that
+    session stopped*, not *where the order resumes*. The 2026-08-10 entry named this ("a next-up list is a
+    shortlist, not a substitute for walking the order") and the 2026-08-11 entry proved it again, yet its own
+    closing note then repeated the mistake by jumping to Cluster 05. **Treat the "Next up" section as a set of
+    pre-cleared candidates only, and always re-derive Priority → intent → cluster order from scratch first.**
+  - **The table/prose sync gap is the mechanism that hides these rows, and it was only partly closed last entry.**
+    The 2026-08-11 entry closed 16 rows and declared the gap shut, but it closed only the rows it had listed;
+    **C10 #4, #5 and #8 were recorded as blocked on 2026-08-05 and never annotated**, so they still read as clean
+    Priority-2 rows nine days later. They are annotated now, along with #6 and #11. The general fix is that a row
+    checked and rejected in prose must be annotated in its table row **in the same edit**, not added to an
+    "outstanding" list.
+  - **C10 #11 `dubai disposal guide for new residents` is now the highest-priority unwritten row in the file** and
+    was deliberately not taken this session, because it needs a scoping decision against ART-064 rather than a grep.
+    It has sat open through seven batches on that basis. A defensible split is proposed in its table annotation
+    (ART-064 owns the rules, #11 owns the first-six-months practical sequence). **It should be resolved before the
+    queue moves further into Priority 3**, since a P2 row outranks everything in Cluster 05.
+  - **Two Cluster 05 rows were checked and closed this session.** **#31 `out of hours office clearance dubai`** is
+    blocked, exactly as predicted: "out of hours" returns zero hits, but that is a synonym-family miss of the kind
+    that defeated C03 #20 (stove/cooktop/hob), and "after-hours" returns 38 hits including ART-088's dedicated H3
+    plus four `groups` titles. **#32 `showroom clearance dubai`** is deferred as a **near-duplicate SERP intent**
+    rather than on any heading or tag: ART-076's `seoTitle` is verbatim "Retail Shop Clearance Dubai | Store &
+    Stockroom Clearance", and a showroom is a store. Both are suppression candidates.
+  - **A scope-risk warning was tested rather than inherited, and it did not transfer.** The previous entry flagged
+    C05 #27 and #29 as carrying the same plumbed-fixture risk that deferred #23. The distinguishing question is not
+    *does the topic contain fixed fixtures* but *what survives once they are scoped out*. For #23, scoping out the
+    bespoke reception counter left only visitor seating ART-088 already held. For a salon, scoping out the backwash
+    units still leaves chairs, trolleys, couches, lockers, retail display and loose equipment. **Record the rule as:
+    a scope-risk deferral must be re-derived per row, because the deferral turns on the residue, not the risk.**
+  - **The batch is differentiated by axis, and the two same-cluster articles were checked against each other before
+    drafting.** ART-117 owns *sequence* (the room is slept in until handover morning), ART-118 owns *ownership* (which
+    half of the room is the landlord's), ART-119 owns *release* (nothing is booked until the practice signs it off).
+    The one same-batch adjacency was that both #27 and #29 involve fixed items, resolved by giving them **different
+    exclusion reasons**: ART-118 excludes plumbed fixtures as landlord fit-out, ART-119 excludes dental chairs and
+    imaging because the supplier decommissions them under an agreement the practice already holds. Neither restates
+    the other's argument.
+  - **§21 held across all three.** No authority, regulator, fine, permit or law is named anywhere. ART-119 was the
+    risk case, since clinical waste invites regulatory claims; it **inherits the site's existing phrasing** (six live
+    articles already state that medical or clinical waste falls under separate regulated handling) rather than
+    asserting anything new, and hands every actionable specific to the practice's own contractor, IT support or
+    electrician. ART-118 routes opened salon chemicals the same way. The `CLAUDE.md` fit-out boundary is stated
+    explicitly in ART-118.
+  - **QA: zero content defects on the first gate run, the first clean first pass recorded.** The five-batch
+    "actually" streak is broken. The cause is not a better grep — `.qagate.cjs`'s `fullText()` already walked every
+    field — but drafting against the §17 list instead of drafting and then repairing. Build exited 0 with 119 blog
+    paths. **The "static pages" figure has been dropped as unreproducible** (169 → 180 → 183 never reconciled and the
+    2026-08-10 entry suspected it was being copied); this session counted artefacts directly instead: **178
+    prerendered `.html` files, 119 under `/blog`, and 177 `<loc>` entries in `sitemap.xml`**. See the registry.
+  - **Image pipeline — a new collision class the ID check structurally cannot see.** The spa and clinic candidate
+    pools both contained `7789xxx` IDs (spa massage rooms and clinic exam rooms from the same shoot). Taking one for
+    each article would have put two frames from one shoot on two articles **in the same batch**, which the ±200
+    proximity check cannot catch because it compares new IDs against *recorded* IDs and neither was recorded yet.
+    Caught by eye during selection. **Standing instruction: when two articles in a batch draw on adjacent subject
+    matter, check the candidate pools against each other before downloading.** Separately, the pre-download filter
+    earned its place: `3958956` was the best featured candidate for ART-117 on caption alone and was an **exact ID
+    match** with a recorded image, and the entire `7195xxx` salon-backwash family (the most on-topic imagery for
+    ART-118's central argument) was blocked by recorded `7195874`. The 16×16 greyscale check mandated last entry is
+    now a committed script, `.imgsig.cjs`: **zero suspects across 3,393 comparisons**, closest match 31.5. `curl`
+    fetched one Pexels search page then reverted to the 40-byte redirect stub; **WebFetch discovery worked first
+    time for all six queries and is now reliable across five sessions.**
+  - **Next up** (documented order, re-derive it anyway): **C10 #11 at Priority 2 outranks everything below and needs
+    a scoping decision, not a grep.** After that, Priority 3 Transactional in cluster order resumes at **C04 #31
+    `loft and store room clearance dubai`** (contaminated on the "loft" half by ART-070's "There is no basement or
+    loft" — the store-room half may still be writable and has not been checked), then Cluster 06's large untouched
+    Transactional block (**#15–#28**), then Cluster 09 (**#25–#29**). Cluster 05 Priority 3 is now exhausted for
+    Transactional intent: #21/#22/#27/#29/#30 published, #23 deferred on scope, #24/#25 out of business scope,
+    #26/#28/#31 blocked, #32 deferred. **C04 #23 `pre renovation house clearance dubai` (Priority 2) remains the one
+    row needing an owner decision** rather than a Claude decision, per this file's own "borderline clusters" note.
+    **C06 #13, C09 #24 and C10 #6 must not be written** under the standing §21 rule, and **C03 #27 and C05 #13 must
+    not be written** under the construction/renovation boundary.
+
 ---
 
 ## Cannibalization guardrails
@@ -1799,7 +1882,7 @@ Pillar: `/house-clearance-dubai/` (**live** — expand, don't rebuild). Phase 2,
 | 27 | furnished apartment clearance dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10** — a four-parent block on its only distinguishing angle. The landlord-inventory boundary is the whole content of this keyword, and it is already held by ART-036 (a dedicated paragraph plus an FAQ, both on what stays in a furnished rental), ART-094 (whose `quickAnswer` defines scope as "the white goods you bought during the tenancy"), ART-062 (a paragraph on finding the inventory before clearing) and ART-078 (an FAQ on items that came with the property). ART-061 additionally carries an FAQ asking whether a furnished apartment costs less to clear, and the live house-clearance service page has an FAQ mentioning "part-furnished or fully furnished" properties. Nothing is left for a fifth URL. **Suppression candidate**) |
 | 28 | divorce house clearance dubai | Transactional | Low | 3 | Published (shipped 2026-08-10 as ART-113 `divorce-house-clearance-dubai`. **Zero hits for "divorce" anywhere in `blogContent.ts`, `serviceContent.ts` or `areaContent.ts`** — the cleanest grep result of any row checked in months. Taken as the third pick because #26 and #29 were both checked and found blocked, leaving this as the next open Transactional row in the documented order despite its Low value rating. Organised on an axis no other clearance article uses: the number of decision-makers. Written on the ART-076 precedent for sensitive topics, with no legal or financial advice anywhere and an explicit boundary that the crew decides nothing about ownership) |
 | 29 | kitchen clearance dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10** — a `seoTitle` block plus a dedicated-H2 block. ART-047 `restaurant-equipment-removal-dubai` has the `seoTitle` "Restaurant Equipment Removal Dubai | Cafe and **Kitchen Clearance**" and carries "commercial kitchen clearance Dubai" as a verbatim tag, and ART-051 `appliance-removal-cost-dubai` carries a **dedicated H2 "Why Clearing a Whole Kitchen Costs Less Per Item"**. The fitted-kitchen half of the topic is out of business scope entirely per `CLAUDE.md`, and is already stated as such by ART-072, ART-073 and the appliance service page. The loose-contents angle is real but has nowhere left to stand. Flagged for a decision) |
-| 30 | bedroom clearance dubai | Transactional | Medium | 3 | Not Published |
+| 30 | bedroom clearance dubai | Transactional | Medium | 3 | Published (shipped 2026-08-12 as ART-117 `bedroom-clearance-dubai`. **This row had never been checked in any prior session** — it appears nowhere in this Sync log and was surfaced only by re-deriving the selection order from the rule instead of resuming from the previous entry's "next up" note, which pointed straight at Cluster 05 and skipped it. Taken on the C05 #21 precedent: "bedroom clearance" returns **one hit sitewide, in alt text**, and the phrase appears in no tag, title, `seoTitle`, slug or meta description. Nearest coverage is an H2 "Preparing Your Bedroom for Collection" on ART-025 and ART-026, but both are preparation sections inside single-item articles, a different intent from clearing the room as a unit. Area and service `seoTitle`s were grepped per the 2026-08-10 rule: all 17 clearance-bearing area titles are property-type (villa, townhouse, garden), never room-scoped. Organised around **sequence** — the bedroom is the one room that cannot be cleared early because somebody sleeps in it until handover morning) |
 | 31 | loft and store room clearance dubai | Transactional | Medium | 3 | Not Published |
 | 32 | house clearance vs junk removal | Comparison | Medium | 3 | Not Published |
 | 33 | what happens during a house clearance | Informational | Medium | 3 | Not Published |
@@ -1853,12 +1936,12 @@ Phase 2, Days 101–125.
 | 24 | office partition removal dubai | Transactional | Medium | 3 | Not Published |
 | 25 | shop fitting removal dubai | Transactional | Medium | 3 | Not Published |
 | 26 | cafe clearance dubai | Transactional | Medium | 3 | Not Published (**re-checked and confirmed blocked 2026-08-11** — ART-047 `restaurant-equipment-removal-dubai`'s `seoTitle` is verbatim "Restaurant Equipment Removal Dubai | Café & Kitchen Clearance". Title-level, the strongest criterion this file uses. **Suppression candidate** pointing at `/blog/restaurant-equipment-removal-dubai`) |
-| 27 | salon and spa clearance dubai | Transactional | Low | 3 | Not Published |
+| 27 | salon and spa clearance dubai | Transactional | Low | 3 | Published (shipped 2026-08-12 as ART-118 `salon-and-spa-clearance-dubai`. **The previous entry's scope-risk warning was tested and found not to transfer from #23.** Both share ART-034's `groups` label "Clinics, salons and studios" and both contain plumbed fixtures, but what survives the scope-out differs: removing #23's bespoke reception counter left only visitor seating already held by ART-088, whereas removing a salon's backwash units still leaves styling chairs, trolleys, treatment couches, lockers, retail display and loose equipment. "salon" returns 18 hits and "spa" **zero**; every salon hit is an incidental "salons and clinics" premises list inside a waste-collection article, with no tag, title, `seoTitle`, slug or heading anywhere. Organised around **the ownership boundary** — the working test given is plumbing and fixings — plus resale value, which is genuinely higher for salon equipment than office furniture. States the `CLAUDE.md` fit-out boundary explicitly) |
 | 28 | gym equipment disposal dubai commercial | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-11** — ART-037 `gym-equipment-removal-dubai` names commercial gyms in its **`quickAnswer`**, carries a `ul` item "A commercial gym refurbishing or replacing its equipment", and answers this row outright in a near-verbatim FAQ: "Can you collect from a commercial gym, not just a home setup?". quickAnswer plus list item plus a verbatim FAQ. **Suppression candidate** pointing at `/blog/gym-equipment-removal-dubai`) |
-| 29 | clinic furniture disposal dubai | Transactional | Low | 3 | Not Published |
+| 29 | clinic furniture disposal dubai | Transactional | Low | 3 | Published (shipped 2026-08-12 as ART-119 `clinic-furniture-disposal-dubai`. "clinic" returns 37 hits, every one an incidental "shops, cafés, salons and clinics" premises list, with no tag, title, `seoTitle`, slug or heading anywhere. Organised around **the decontamination gate**, the inverse of every other clearance article on this site: nothing is booked until the practice confirms each item is clean and clear of clinical material. The clinical-waste scope-out is **inherited rather than newly asserted** — six existing articles already state that medical or clinical waste falls under separate regulated handling. Specialist medical equipment is excluded on a **deliberately different ground** from ART-118's fit-out line, namely that the supplier decommissions it under an agreement the practice already holds. Records are handed to ART-114 by link rather than restated. Phasing is framed as releasing rooms a pair at a time, avoiding the after-hours ground that blocked #31) |
 | 30 | school furniture removal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-11 as ART-116 `school-furniture-removal-dubai`. **Zero hits sitewide** for "school furniture" or "school clearance"; the only prior "school" hits are area-page references to *school-run traffic* and one takeaway listing schools among business premises, a different intent with no tag, title or heading anywhere. Organised around **institutional scale plus a fixed external calendar**: the window is set by term dates rather than a lease, which no other commercial clearance article uses. Prices by room type and standard fit-out rather than per item. Scopes out bolted lab benching, built-in cupboards and fixed seating as building fabric, per the `CLAUDE.md` boundary) |
-| 31 | out of hours office clearance dubai | Transactional | Medium | 3 | Not Published |
-| 32 | showroom clearance dubai | Transactional | Medium | 3 | Not Published |
+| 31 | out of hours office clearance dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-12**, exactly as the previous entry predicted. The literal string "out of hours" returns **zero** hits, but that is a synonym-family miss of the kind that defeated the C03 #20 stove/cooktop/hob check: "after-hours" returns **38** hits and "after hours" 16. ART-088 carries the dedicated H3 "After-Hours and Weekend Scheduling", and four further articles carry `groups` titles on it ("After-Hours and Weekend Scheduling", "After-Hours, Minimal Disruption", "Same-Day and After-Hours Slots" ×2). Heading level plus four intent-bearing labels. **Suppression candidate.** Note also that ART-119 deliberately avoided this ground when framing clinic phasing) |
+| 32 | showroom clearance dubai | Transactional | Medium | 3 | Not Published (**checked and deferred 2026-08-12** on near-duplicate SERP intent rather than on a heading or tag. "showroom" returns 21 hits and none is an intent signal, so it does not fail the usual criteria. What blocks it is that **ART-076 `retail-shop-clearance-dubai`'s `seoTitle` is verbatim "Retail Shop Clearance Dubai \| Store & Stockroom Clearance"** and its `title` adds "Shop Floors, Stockrooms and Fit-Outs" — a showroom is a store, and the two resolve to the same commercial SERP. ART-088 also carries the `groups` label "Retail units and showrooms" covering display fixtures and mannequins, the exact content a showroom article would need. The d3 area page separately describes "office and showroom clear-outs" in its own copy. **Suppression candidate pointing at `/blog/retail-shop-clearance-dubai`**; if it is ever written, the only untaken axis found was clearing between seasonal collections rather than at end of lease) |
 | 33 | commercial vs residential junk removal | Comparison | Medium | 3 | Not Published |
 | 34 | office clearance checklist dubai | Informational | Medium | 3 | Not Published (**suppression candidate as of 2026-08-04** — consumed by ART-096 `how-to-plan-an-office-clearance-dubai`, which is the checklist in timeline form. Do not write without an explicit decision) |
 | 35 | office move out clearance requirements dubai | Informational | Medium | 3 | Not Published (**suppression candidate as of 2026-08-04** — split between ART-057 (what the landlord expects back) and ART-096 (what has to be settled and when). Nothing is left for a third URL) |
@@ -2116,14 +2199,14 @@ equity for money pages; designated equity donor, should link deliberately into P
 | 1 | dubai municipality bulky waste collection | Informational | High | 1 | Not Published (**skipped 2026-07-24, with the site owner** — selected for that day's batch, then rejected once the authority name was dropped from the keyword per instruction, because "dubai bulky waste collection" is the Published C01 #7 with the city word moved. ART-042's `seoTitle`, title and slug all carry the head term. Expansion candidate for ART-042, not a new article. C10 #10 was written in its place) |
 | 2 | dubai municipality waste disposal rules | Informational | High | 1 | Published (shipped 2026-07-24 as **"dubai waste disposal rules"**, without the authority name, on the site owner's explicit instruction — see [Sync log](#sync-log). Same intent and cluster; the word "municipality" appears nowhere in ART-064) |
 | 3 | how to book dubai municipality bulk waste pickup | Informational | High | 1 | Not Published (**suppression candidate** — resolves to the same intent as #1, and both collide with the Published ART-042 `bulky-waste-collection-dubai`, whose `seoTitle` already reads "Bulky Waste Collection Dubai \| What Counts & How to Book". Do not write without an explicit decision) |
-| 4 | dubai municipality waste app guide | Informational | Medium | 2 | Not Published |
-| 5 | tadweer services dubai explained | Informational | Medium | 2 | Not Published |
-| 6 | illegal dumping fines dubai | Informational | High | 2 | Not Published |
+| 4 | dubai municipality waste app guide | Informational | Medium | 2 | Not Published (**annotated 2026-08-12 to close a table/prose sync gap the 2026-08-11 entry did not cover.** The decision is not new and is not being reopened: it was recorded as blocked in the [Sync log](#sync-log) on 2026-08-05, but the table was never updated, so a reader checking the table first saw a clean `Not Published` on a Priority-2 row — which is exactly what happened this session. Blocked because describing a specific government app's features cannot be verified or kept stable; §21) |
+| 5 | tadweer services dubai explained | Informational | Medium | 2 | Not Published (**annotated 2026-08-12 to close a table/prose sync gap**, same cause as #4 above; decision unchanged from 2026-08-05. Blocked: zero "Tadweer" hits anywhere in the codebase, and the keyword requires naming and explaining a specific authority's services; §21. **Suppression candidate**) |
+| 6 | illegal dumping fines dubai | Informational | High | 2 | Not Published (**must not be written** under the standing §21 no-fines/no-authority rule, unchanged since 2026-08-05 and restated in every entry since. Annotated in the table 2026-08-12) |
 | 7 | do you need a permit to remove junk in dubai | Informational | Medium | 2 | Published (shipped 2026-08-05 as ART-100 `do-you-need-a-permit-to-remove-junk-in-dubai`. Every "permit" hit in the codebase was a *building* move-out permit or NOC, never a government one, so nothing was claimed. Written to assert **no** legal position: no fine, fee, authority or law, and zero `municipal*` hits. Its value is the three-way disambiguation of the word "permit" — the operator's licence, the building's approval, and routine kerbside collection. Deliberately leaves #17, #18 and #19 open) |
-| 8 | dubai bulk waste collection schedule guide | Informational | Medium | 2 | Not Published |
+| 8 | dubai bulk waste collection schedule guide | Informational | Medium | 2 | Not Published (**annotated 2026-08-12 to close a table/prose sync gap**, same cause as #4 and #5 above; decision unchanged from 2026-08-05. Blocked on two grounds: a genuine collection schedule cannot be sourced or kept current (§21), and what remains after removing the schedule is ART-042's territory) |
 | 9 | how to dispose of electronics legally in dubai | Informational | High | 2 | Published (shipped 2026-08-05 as ART-099 `how-to-dispose-of-electronics-legally-in-dubai`, the row the [guardrails](#cannibalization-guardrails) table has held open by design as the *regulation* half of its pair with the blocked C03 #3 `e waste pickup dubai`. ART-027 owns the service and mentions compliance only in passing; this owns the obligation and the question of who must hold the licence. §21-safe throughout: no fines, fees, authorities or law references) |
 | 10 | dubai can i leave furniture by the bin | Informational | Medium | 2 | Published |
-| 11 | dubai disposal guide for new residents | Informational | Medium | 2 | Not Published |
+| 11 | dubai disposal guide for new residents | Informational | Medium | 2 | Not Published (**annotated 2026-08-12; genuinely open and now the single highest-priority unwritten row in the whole file.** Not blocked — the 2026-08-05 entry recorded it as "not blocked, but not taken" and it has stayed that way through seven subsequent batches because it needs a scoping decision against ART-064 `dubai-waste-disposal-rules`, which opens by addressing new-resident confusion over layered rules. That is real two-parent overlap, not a block. **Being Priority 2, it outranks every Cluster 05 Priority-3 row and should be resolved before the queue moves further into Priority 3.** The defensible split, if it is taken: ART-064 owns *the rules*, while this row owns *the first-six-months practical sequence* — what to do with the packaging from a new fit-out, what the building takes versus what it does not, and how a furnished handover differs from an empty one) |
 | 12 | dulsco waste services explained | Informational | Medium | 3 | Not Published |
 | 13 | dubai landfill locations guide | Informational | Medium | 3 | Not Published |
 | 14 | dubai recycling centre opening hours guide | Informational | Medium | 3 | Not Published |

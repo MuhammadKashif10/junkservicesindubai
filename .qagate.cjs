@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "filing-cabinet-disposal-dubai",
-  "conference-table-removal-dubai",
-  "school-furniture-removal-dubai",
+  "bedroom-clearance-dubai",
+  "salon-and-spa-clearance-dubai",
+  "clinic-furniture-disposal-dubai",
 ];
 
 
@@ -17,20 +17,20 @@ const SLUGS = [
 // lets the gate catch the one reuse class md5 and path checks cannot see: the
 // same stock photo (or another frame from the same shoot) already live on
 // another article under a different crop and filename.
-// This batch used the Pexels search pipeline via WebFetch (curl returned a bare
-// redirect stub for pexels.com search pages in this environment, but
-// images.pexels.com itself answered 200, and WebFetch read the search result
-// pages directly and listed 24 photo IDs per query).
+// This batch used WebFetch for Pexels search discovery (curl fetched one search
+// page successfully and then reverted to the 40-byte redirect stub recorded on
+// 2026-08-08, so WebFetch remains the reliable discovery path across four
+// sessions). images.pexels.com answered curl with HTTP 200 for every download.
 const SOURCE_IDS = {
-  "filing-cabinet-disposal-dubai-featured.webp": 6549358,
-  "filing-cabinet-disposal-dubai-archived-files.webp": 8371710,
-  "filing-cabinet-disposal-dubai-emptying-drawer.webp": 12911315,
-  "conference-table-removal-dubai-featured.webp": 5511124,
-  "conference-table-removal-dubai-long-table.webp": 3906592,
-  "conference-table-removal-dubai-cable-spine.webp": 8574469,
-  "school-furniture-removal-dubai-featured.webp": 19199263,
-  "school-furniture-removal-dubai-classroom-desks.webp": 8500630,
-  "school-furniture-removal-dubai-lockers.webp": 37991788,
+  "bedroom-clearance-dubai-featured.webp": 8142055,
+  "bedroom-clearance-dubai-clothes-and-hangers.webp": 12945027,
+  "bedroom-clearance-dubai-stripped-bed.webp": 7005699,
+  "salon-and-spa-clearance-dubai-featured.webp": 9146943,
+  "salon-and-spa-clearance-dubai-styling-station.webp": 7750144,
+  "salon-and-spa-clearance-dubai-treatment-room.webp": 6628520,
+  "clinic-furniture-disposal-dubai-featured.webp": 8459996,
+  "clinic-furniture-disposal-dubai-treatment-couch.webp": 14267571,
+  "clinic-furniture-disposal-dubai-storage-cabinet.webp": 5827294,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

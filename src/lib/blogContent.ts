@@ -34459,6 +34459,864 @@ const schoolFurnitureRemovalDubai: BlogPost = {
   ],
 };
 
+const bedroomClearanceDubai: BlogPost = {
+  slug: "bedroom-clearance-dubai",
+  title: "Bedroom Clearance Dubai: Clearing the Room You Sleep In Last",
+  excerpt:
+    "A bedroom is the last room in any Dubai home to be emptied, because somebody is still sleeping in it. What comes out, where each part of it goes, and how to clear the room on handover morning.",
+  seoTitle: "Bedroom Clearance Dubai | Beds, Wardrobes and Contents",
+  seoDescription:
+    "Clearing a bedroom in Dubai: bed frames, mattresses, free-standing wardrobes and the contents, planned around the last night anyone sleeps in the room.",
+  featuredImage: "/blog/bedroom-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Bedroom with tall black wardrobes standing open and completely emptied of shelves and clothes beside an unmade grey striped bed",
+  category: "Guides",
+  tags: [
+    "bedroom clearance Dubai",
+    "bedroom furniture removal Dubai",
+    "clearing a bedroom Dubai",
+    "master bedroom clearout Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-12",
+  updatedAt: "2026-08-12",
+  intro:
+    "A bedroom is the one room in a Dubai home that cannot be cleared early. Every other room can be emptied days ahead of a handover, but somebody is still sleeping in this one until the final morning. That single constraint shapes how a bedroom clearance is booked, sequenced and priced, and it is the reason this room is so often left in a rush.",
+  quickAnswer:
+    "A bedroom clearance in Dubai removes the bed, mattress, free-standing wardrobe, drawers and the contents of the room in one visit. Most Dubai apartments come with fitted wardrobes that stay with the property, so the loose furniture and the belongings inside it are usually the whole job.",
+  body: [
+    { kind: "h2", text: "Why the Bedroom Is Cleared Last" },
+    {
+      kind: "p",
+      spans: [
+        "A tenant handing back a flat can empty the living room, the kitchen and the spare room over a week. The bedroom stays furnished until the night before, because it is where they are sleeping.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That compresses the largest and heaviest furniture in the property into the narrowest window. A bed frame and a wardrobe are the two hardest items in most Dubai homes to move, and they are the two that get left until a morning that also has an inspection, a cleaner and a flight in it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Booking the room as its own job, rather than as an afterthought to a ",
+        { text: "wider end of tenancy clearance", href: "/blog/end-of-tenancy-junk-removal-dubai" },
+        ", is what stops that morning going wrong.",
+      ],
+    },
+
+    { kind: "h2", text: "What Comes Out of a Bedroom" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sleeping",
+          text: "The bed frame, base, headboard and slats, plus the mattress sitting on top of them. This is the bulk of the weight and nearly all of the awkwardness.",
+        },
+        {
+          label: "Storage",
+          text: "Free-standing wardrobes, chests of drawers, bedside tables and the boxes stored under the bed.",
+        },
+        {
+          label: "Soft furnishings",
+          text: "Curtains, rugs, cushions, linen, pillows and duvets, which take up far more vehicle space than their weight suggests.",
+        },
+        {
+          label: "Personal contents",
+          text: "Clothes, shoes, books, paperwork and whatever is still in the drawers on the day.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fitted wardrobes are the useful exception in Dubai. A large share of apartments here are handed over with built-in wardrobes already installed, and those belong to the property rather than the tenant. They stay, they are not part of the clearance, and their doors usually need taping back while the rest of the room comes out past them.",
+      ],
+    },
+
+    { kind: "h2", text: "One Room, Five Different Destinations" },
+    {
+      kind: "p",
+      spans: [
+        "A bedroom holds more separate disposal routes than any other room in a home. Nothing in it goes to the same place, which is why a bedroom clearance is sorted before it is loaded rather than after.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "What decides its route", "Usual destination"],
+      rows: [
+        [
+          "Mattress",
+          "Age, staining, whether it holds its shape",
+          "Recycling where the materials allow",
+        ],
+        [
+          "Bed frame and base",
+          "Solid timber or particleboard",
+          "Resale if solid, board recycling if not",
+        ],
+        [
+          "Free-standing wardrobe",
+          "Whether it survives being taken apart",
+          "Rarely resold once it is flat on the floor",
+        ],
+        ["Clothes and shoes", "Clean, wearable, pairs still together", "Donation"],
+        [
+          "Linen, pillows and duvets",
+          "Hygiene rather than wear",
+          "Textile recycling more often than donation",
+        ],
+        ["Lamps and small electricals", "Working order", "Handled as electronics, not furniture"],
+      ],
+      caption:
+        "Sorting happens in the room, because once a mattress is under a wardrobe in the vehicle it is too late to separate them.",
+    },
+    {
+      kind: "image",
+      src: "/blog/bedroom-clearance-dubai-clothes-and-hangers.webp",
+      alt: "Open storage unit with coats and shirts on wooden hangers, wire baskets of folded clothing, paper bags and boxes on the shelf above",
+      caption:
+        "Contents are the slow part of a bedroom clearance. The furniture is heavy, but the drawers are what take the time.",
+    },
+
+    { kind: "h2", text: "Getting a Bed and Wardrobe Out of the Room" },
+    {
+      kind: "p",
+      spans: [
+        "Both items were assembled where they stand. A king or super-king frame does not leave a Dubai bedroom whole, and a full-height wardrobe rarely clears the door upright, so both come apart before either moves. The item-level mechanics are covered in ",
+        { text: "bed removal", href: "/blog/bed-removal-dubai" },
+        " and ",
+        { text: "wardrobe removal", href: "/blog/wardrobe-removal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "What a whole-room clearance adds is that all of it leaves at once, so the route out has to hold up under repeated trips rather than one careful carry.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Service lift dimensions, which decide whether a headboard travels flat or standing.",
+        "Corridor turns on a shared landing, where a long base has to be tipped on its end.",
+        "Fitted wardrobe doors that open into the route out and get taped back first.",
+        "Lift booking hours in towers, which are often shorter than the working day.",
+        "A loading bay for the vehicle rather than the visitor bay by the entrance.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/bedroom-clearance-dubai-stripped-bed.webp",
+      alt: "Bare mattress on a grey upholstered bed base in an otherwise empty room with pale wood flooring and fitted wall units",
+      caption:
+        "Once the linen is off, the mattress and the base separate and travel as two different disposal streams.",
+    },
+
+    { kind: "h2", text: "Clothes, Linen and What Can Be Donated" },
+    {
+      kind: "p",
+      spans: [
+        "Dubai has a constant flow of arriving residents, which keeps demand for wearable second-hand clothing steady. Clothes and shoes in good condition are the most reliably donatable thing in the whole room.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bedding is the opposite. Used pillows, duvets and mattress protectors are refused almost everywhere on hygiene grounds, so they are routed to textile recycling rather than offered for reuse. Sorting for donation follows the same order set out in ",
+        { text: "junk recycling and donation", href: "/blog/junk-recycling-donation-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The practical rule is that anything you would hand to a friend can be donated, and anything you would not should go straight into the recycling stream without a detour.",
+      ],
+    },
+
+    { kind: "h2", text: "Clearing the Room on Handover Morning" },
+    {
+      kind: "p",
+      spans: [
+        "A bedroom cleared on the last morning works if the preparation happened the night before. The order below is what a crew arriving at eight o'clock is hoping to find.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Strip the bed the night before and bag the linen apart from the clothes.",
+        "Empty the bedside drawers, which is where documents, chargers and keys hide.",
+        "Leave wardrobe doors open so the crew can see what is still inside them.",
+        "Keep the suitcase you are flying with in another room, well away from the load.",
+        "Confirm the service lift booking covers the slot the crew is arriving in.",
+        "Walk the room once with the crew before anything is carried out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the whole property is going at the same time, the bedroom becomes the last stage of a ",
+        { text: "full house clearance", href: "/services/house-clearance-dubai" },
+        " rather than a job of its own, and the sequencing works the same way.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "The bedroom is cleared last because someone sleeps in it until handover morning.",
+    "Fitted wardrobes belong to the property in most Dubai apartments and stay behind.",
+    "One bedroom produces at least five separate disposal streams, sorted before loading.",
+    "Bed frames and full-height wardrobes come apart in the room before either one moves.",
+    "Clothes donate well, bedding almost never does, and it goes to textile recycling instead.",
+  ],
+  faqs: [
+    {
+      q: "Can a bedroom be cleared on the same morning as the handover?",
+      a: "Yes, provided the room is stripped and the drawers are emptied the night before. The furniture itself is quick once it is clear; it is the contents that make a morning clearance run late.",
+    },
+    {
+      q: "Do the built-in wardrobes get removed too?",
+      a: "No. Fitted wardrobes in Dubai apartments belong to the property and stay with it. Only free-standing wardrobes, chests and drawer units are part of a bedroom clearance.",
+    },
+    {
+      q: "Should we take the bed apart before the crew arrives?",
+      a: "There is no need. Crews dismantle the frame, base and headboard on site, and doing it yourself often makes the carry harder because loose fixings go missing.",
+    },
+    {
+      q: "What happens to a mattress that is stained or sagging?",
+      a: "It goes for recycling rather than donation. Charities and resale buyers refuse mattresses with staining or a lost shape, so those are stripped for materials where the construction allows it.",
+    },
+    {
+      q: "Is clearing one bedroom cheaper than clearing the whole apartment?",
+      a: "Per item it is usually more expensive, because the access overhead of booking a lift and parking a vehicle is the same whether one room or four are being emptied. Clearing several rooms in one visit spreads that cost.",
+    },
+    {
+      q: "Can you take the clothes as well as the furniture?",
+      a: "Yes. Wearable clothing and paired shoes are sorted for donation, and worn textiles go to recycling. Tell the crew if any bags are staying with you so they are kept out of the load.",
+    },
+    {
+      q: "What if the wardrobe will not fit through the bedroom door?",
+      a: "It comes apart in the room. Full-height wardrobes are routinely assembled where they stand and rarely clear a doorway upright, so dismantling is the normal route out rather than a complication.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A bedroom clearance looks like a furniture job and behaves like a timing one. The weight is in the bed and the wardrobe, but the risk sits in the fact that the room stays lived in until the last possible hour.",
+    ],
+    [
+      "Deal with the contents the night before and the furniture takes care of itself. Our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " crews work to the lift slot you have booked and clear the room in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for a Bedroom Clearance",
+    paragraphs: [
+      [
+        "Send a photo of the room with the wardrobe doors open and tell us the floor you are on. We will confirm a price for the room and a slot that fits your handover morning.",
+      ],
+      [
+        "WhatsApp Us the photos, Book a Pickup for handover day, or Speak With Our Team about clearing the rest of the property at the same time.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "bed-removal-dubai",
+    "wardrobe-removal-dubai",
+    "end-of-tenancy-junk-removal-dubai",
+  ],
+};
+
+const salonAndSpaClearanceDubai: BlogPost = {
+  slug: "salon-and-spa-clearance-dubai",
+  title: "Salon and Spa Clearance Dubai: What Leaves and What Stays",
+  excerpt:
+    "Half a salon belongs to the operator and half belongs to the unit. Knowing which half is which before the crew arrives is what keeps a salon or spa clearance from becoming a dispute with the landlord.",
+  seoTitle: "Salon and Spa Clearance Dubai | Equipment Clearout",
+  seoDescription:
+    "Clearing a salon or spa in Dubai: styling chairs, trolleys, treatment couches and stock, plus which plumbed fixtures stay with the unit at handback.",
+  featuredImage: "/blog/salon-and-spa-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty barber shop at night with five chrome and black leather chairs on the tiled floor facing framed mirrors and white wall-mounted wash basins",
+  category: "Guides",
+  tags: [
+    "salon clearance Dubai",
+    "spa clearance Dubai",
+    "salon equipment removal Dubai",
+    "beauty salon furniture disposal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-12",
+  updatedAt: "2026-08-12",
+  intro:
+    "Clearing a salon or spa raises a question almost no other commercial clearance does: which half of the room is yours to take. A treatment room is part loose equipment and part plumbed fit-out, and the line between them is rarely written down anywhere the operator can find it. This guide sets out what leaves, what stays with the unit, and what the loose equipment is worth before it is scrapped.",
+  quickAnswer:
+    "A salon or spa clearance in Dubai removes styling chairs, trolleys, treatment couches, reception and retail furniture, lockers and loose equipment. Plumbed backwash units, wall-fixed mirrors, built-in counters and water heaters stay with the unit, because they form part of the landlord's fit-out rather than the operator's equipment.",
+  body: [
+    { kind: "h2", text: "What a Salon or Spa Clearance Covers" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Styling and treatment",
+          text: "Styling chairs, barber chairs, treatment couches, therapist stools and the trolleys that sit beside each one.",
+        },
+        {
+          label: "Reception and retail",
+          text: "Free-standing counters, display shelving, waiting seating and the product stands along the walls.",
+        },
+        {
+          label: "Back of house",
+          text: "Staff lockers, laundry and towel storage, stock shelving and staff room seating.",
+        },
+        {
+          label: "Loose equipment",
+          text: "Dryers, steamers, sterilising units, ring lights and the small electricals that live on each station.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Volumes are modest by commercial standards, but the item count is high and almost nothing stacks. A ten-station salon holds more separate objects than an office of the same floor area.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/salon-and-spa-clearance-dubai-styling-station.webp",
+      alt: "Salon styling station with a black leather chair on a chrome five-star castor base beneath a circular ring-light mirror and shelved product bottles",
+      caption:
+        "A styling station is loose equipment: the chair, the trolley and the mirror unit all roll or lift away from the wall.",
+    },
+
+    { kind: "h2", text: "The Line Between Your Equipment and the Fit-Out" },
+    {
+      kind: "p",
+      spans: [
+        "The working test is plumbing and fixings. If an item connects to water or is bolted through the wall into the structure, it is part of the unit. If it stands on the floor or rolls, it is equipment and it leaves with you.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Backwash basins and the pipework behind them.",
+        "Mirrors bolted through the tiling rather than hung on a bracket.",
+        "Reception counters built into the floor or the wall.",
+        "Water heaters, extraction units and anything wired into the wall.",
+        "Shelving fixed to the structure rather than free-standing.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Stripping out fixed joinery and plumbed fixtures is fit-out contractor work and sits outside what a clearance crew does. Getting this agreed with the landlord in writing before the day is the single most useful thing an operator can do, because the same backwash unit can be a fixture in one lease and an asset in another.",
+      ],
+    },
+
+    { kind: "h2", text: "Why Salon Equipment Is Worth Listing Before It Is Scrapped" },
+    {
+      kind: "p",
+      spans: [
+        "Salon equipment holds its value better than office furniture. Dubai has a steady turnover of small operators opening and closing units, and a working styling chair has a buyer in a way that a used office desk does not.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "What a buyer checks", "Usual route"],
+      rows: [
+        [
+          "Styling and barber chairs",
+          "Whether the hydraulic pump still holds height",
+          "Resale to an incoming operator",
+        ],
+        [
+          "Trolleys and stools",
+          "Castors, frame, no rust at the joints",
+          "Resale in bulk rather than singly",
+        ],
+        [
+          "Treatment couches",
+          "Vinyl unsplit, mechanism working",
+          "Resale if sound, disposal if the upholstery has gone",
+        ],
+        [
+          "Dryers and steamers",
+          "Working, complete, with the arm intact",
+          "Resale, or electronics recycling if failed",
+        ],
+        [
+          "Reception and display units",
+          "Free-standing rather than built in",
+          "Resale if loose, disposal if it was fixed",
+        ],
+        [
+          "Retail stock stands",
+          "Condition and whether they are branded",
+          "Often refused for resale if heavily branded",
+        ],
+      ],
+      caption:
+        "Photograph each station while it is still assembled. Equipment sells from a picture of a working room, not from a pile in a corner.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Anything a buyer takes is one less item to pay to remove, which is the same arithmetic set out in ",
+        { text: "office furniture liquidation", href: "/blog/office-furniture-liquidation-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Product Stock, Opened Bottles and What Cannot Be Taken" },
+    {
+      kind: "p",
+      spans: [
+        "Sealed retail stock is straightforward and travels as ordinary goods. Opened professional product is not, and it is the part of a salon clearance most often left to the last minute.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bleaches, developers, solvents and acetone-based removers are chemicals, and chemicals fall under separate regulated handling rather than a standard collection. They are kept out of the load and dealt with through the route set out for ",
+        {
+          text: "hazardous household waste",
+          href: "/blog/hazardous-household-waste-disposal-dubai",
+        },
+        ", not mixed in with the furniture.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Used towels and gowns are worth separating too. Clean linen has resale or donation value in bulk; anything stained goes to textile recycling.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/salon-and-spa-clearance-dubai-treatment-room.webp",
+      alt: "Spa treatment room with a padded massage couch dressed in white towelling, a folded tan blanket and a small round side table by a tall window",
+      caption:
+        "Treatment couches are loose equipment even when they look built in, and they are among the better resale items in a spa.",
+    },
+
+    { kind: "h2", text: "Clearing a Unit Without Disturbing the Neighbours" },
+    {
+      kind: "p",
+      spans: [
+        "Most Dubai salons sit in a mall unit or a tower podium, sharing a wall with a business that is still trading. That shapes the schedule more than the volume does.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Mall units usually work to an overnight or early-morning window agreed with centre management.",
+        "The service corridor and goods lift are booked, not assumed, and both have size limits.",
+        "Trolleys are floor-protected, since polished mall flooring marks easily.",
+        "Water is isolated at the unit before any backwash chair is disconnected from its trap.",
+        "Noise-generating work is kept away from a neighbouring treatment business still seeing clients.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The wider scheduling logic for trading premises is covered in ",
+        { text: "commercial junk removal", href: "/blog/commercial-junk-removal-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing the Unit Before the Crew Arrives" },
+    {
+      kind: "ol",
+      items: [
+        "Agree in writing with the landlord which fixed items are staying, before anything is touched.",
+        "Photograph each station while it is still assembled and standing.",
+        "Empty every trolley and drawer, because loose blades and tools are the usual injury on this job.",
+        "Separate sealed stock from opened product, since the two have different destinations.",
+        "Book the loading dock and goods lift for the slot the crew is coming in.",
+        "Label anything an incoming operator has already agreed to buy so it does not get loaded.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Plumbed backwash units, fixed mirrors and built-in counters stay with the unit at handback.",
+    "Chairs, trolleys, couches, lockers and loose equipment all leave with the operator.",
+    "Salon equipment resells well in Dubai, so list it before booking it for disposal.",
+    "Opened chemicals are kept out of the load and handled through a separate regulated route.",
+    "Mall and podium units work to an agreed overnight window and a booked goods lift.",
+  ],
+  faqs: [
+    {
+      q: "Do you remove the backwash units and their basins?",
+      a: "No. Anything plumbed into the water supply is part of the unit's fit-out and stays unless the landlord specifically asks for it to be stripped out, which is fit-out contractor work rather than a clearance.",
+    },
+    {
+      q: "Can a salon be cleared overnight so trading is not affected?",
+      a: "In most mall and podium units that is the only option, and centre management sets the window. The schedule is agreed with the building before the booking is confirmed.",
+    },
+    {
+      q: "What happens to styling chairs that still work?",
+      a: "They are the best resale item in a salon and are offered to incoming operators before disposal. A chair whose hydraulic pump still holds height has a buyer in Dubai far more reliably than used office furniture does.",
+    },
+    {
+      q: "Can you take opened bleach, developer and colour stock?",
+      a: "No. Those are chemicals and fall under separate regulated handling, so they are kept out of the load entirely. Set them aside before the day and deal with them through a dedicated route.",
+    },
+    {
+      q: "Who decides whether a mirror stays or goes?",
+      a: "How it is attached decides it. A mirror hung on a bracket comes away with the equipment; one bolted through the tiling into the wall is treated as part of the unit and stays.",
+    },
+    {
+      q: "Is a spa different from a hair salon to clear?",
+      a: "The equipment differs but the principle does not. Treatment couches, stools and trolleys leave, while plumbed wet areas, fixed shower fittings and built-in cabinetry stay with the unit.",
+    },
+    {
+      q: "What should we do with used towels and gowns?",
+      a: "Separate them by condition. Clean linen has donation or bulk resale value, while stained or worn textiles go to recycling rather than being loaded with the furniture.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A salon clearance goes wrong in one of two ways: something was taken that the landlord expected to stay, or something was left that the operator could have sold. Both are decided before the crew arrives, not on the day.",
+    ],
+    [
+      "Settle the fixture list in writing, photograph the stations while they are standing, and the removal itself is a straightforward ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " job.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for a Salon or Spa",
+    paragraphs: [
+      [
+        "Send photos of each station and the treatment rooms, and tell us which items the landlord has confirmed are staying. We will price the loose equipment and work to your building's access window.",
+      ],
+      [
+        "WhatsApp Us the photos, Schedule a Pickup for an overnight slot, or Speak With Our Team about clearing in phases while you are still trading.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "commercial-junk-removal-dubai",
+    "retail-shop-clearance-dubai",
+    "office-furniture-liquidation-dubai",
+  ],
+};
+
+const clinicFurnitureDisposalDubai: BlogPost = {
+  slug: "clinic-furniture-disposal-dubai",
+  title: "Clinic Furniture Disposal Dubai: Cleared Before It Is Collected",
+  excerpt:
+    "A clinic is the one site where furniture cannot be booked for collection until somebody confirms it is clinically clear. What that sign-off covers, what a crew will not touch, and how a practice clears rooms without closing.",
+  seoTitle: "Clinic Furniture Disposal Dubai | Medical Practice Clearout",
+  seoDescription:
+    "Disposing of clinic furniture in Dubai: waiting room seating, consultation desks, cabinets and couches, cleared and signed off before any collection is booked.",
+  featuredImage: "/blog/clinic-furniture-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Bright clinic waiting area with a granite-topped reception counter and rows of navy upholstered wooden-framed chairs beside a low coffee table",
+  category: "Guides",
+  tags: [
+    "clinic furniture disposal Dubai",
+    "medical furniture removal Dubai",
+    "clinic clearance Dubai",
+    "healthcare furniture disposal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-12",
+  updatedAt: "2026-08-12",
+  intro:
+    "Clinic furniture disposal works in the opposite order to every other commercial clearance. Elsewhere the crew arrives and decides what can be moved; in a healthcare setting nothing is even booked until the practice has confirmed each item is clean and clear of clinical material. This guide covers what that sign-off involves, what a removal crew will not handle at all, and how a working practice clears rooms without shutting.",
+  quickAnswer:
+    "Clinic furniture disposal in Dubai covers waiting room seating, consultation desks, storage and instrument cabinets, treatment couches and staff furniture. Every item is cleaned and confirmed clear of clinical material by the practice before collection is booked. Clinical waste, sharps and specialist medical equipment are handled by separate contractors entirely.",
+  body: [
+    { kind: "h2", text: "What Clinic Furniture Disposal Covers" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Waiting and reception",
+          text: "Waiting seating, coffee tables, free-standing reception counters, magazine racks and display stands.",
+        },
+        {
+          label: "Consultation rooms",
+          text: "Desks, chairs, examination couches, weighing stations, trolleys and free-standing privacy screens.",
+        },
+        {
+          label: "Storage",
+          text: "Instrument and supply cabinets, shelving, lockers and records storage furniture.",
+        },
+        {
+          label: "Staff areas",
+          text: "Staff room seating, pantry furniture, admin desks and lockers, which are ordinary office items in a clinical setting.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "By volume a clinic clears like a small office. What makes it different is that every item has to be released before it can be lifted.",
+      ],
+    },
+
+    { kind: "h2", text: "Nothing Leaves Until the Practice Signs It Off" },
+    {
+      kind: "p",
+      spans: [
+        "The sign-off is the whole job. A removal crew is not qualified to judge whether a cabinet is clean, so the practice confirms it and the crew works from that confirmation.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "The practice confirms in writing that each listed item has been cleaned and is clear of clinical material.",
+        "Sharps bins, dressings and anything contaminated leave beforehand through the clinic's own clinical waste contractor.",
+        "Drawers, cabinets and fridges are emptied by clinic staff rather than by the crew.",
+        "Patient records are removed and dealt with separately before any storage furniture is moved.",
+        "Medicines and refrigerated stock are returned or destroyed through the practice's usual route.",
+        "Only then is the furniture booked as an ordinary collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Records storage is the step most often underestimated, because cabinets are usually still full when the clearance is planned. That problem, and the reason a full cabinet is a records job before it is a furniture job, is covered in ",
+        { text: "filing cabinet disposal", href: "/blog/filing-cabinet-disposal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/clinic-furniture-disposal-dubai-storage-cabinet.webp",
+      alt: "Glass-fronted white medical storage cabinet holding labelled trays, bottles and boxed supplies beside an examination couch and an adjustable lamp",
+      caption:
+        "A supply cabinet is straightforward furniture once it is empty, and impossible to book while it is not.",
+    },
+
+    { kind: "h2", text: "Clinical Waste Is a Separate Stream" },
+    {
+      kind: "p",
+      spans: [
+        "Clinical and medical waste falls under separate regulated handling and is never part of a furniture collection. This is the same boundary applied across every other category on this site, including chemicals and asbestos.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In practice that means a clearance crew arrives after the clinical waste contractor has finished, not alongside them. If sharps bins or contaminated dressings are still on site, the furniture collection waits.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Stating this plainly matters, because it sets what a practice manager should have arranged before booking. A crew that finds clinical material in a drawer will stop and leave the item.",
+      ],
+    },
+
+    { kind: "h2", text: "Specialist Medical Equipment Is Not Furniture" },
+    {
+      kind: "p",
+      spans: [
+        "A clinic contains a category of item that looks like furniture and is not. These are decommissioned by the manufacturer or the supplier who installed them, on a service agreement the practice already holds.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Dental chairs and their delivery units, which are plumbed and cabled into the room.",
+        "Imaging and scanning equipment, decommissioned by the manufacturer.",
+        "Autoclaves and sterilisers plumbed into the wall.",
+        "Anything connected to a gas cylinder or a sealed supply line.",
+        "Powered treatment couches still wired into a floor outlet, until an electrician isolates them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Desktop computers and any device that held patient data are their own stream again, and are wiped and removed from the asset register by the practice's IT support before collection, as covered in ",
+        { text: "computer disposal", href: "/blog/computer-disposal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/clinic-furniture-disposal-dubai-treatment-couch.webp",
+      alt: "Powered treatment couch with a cream padded top and black pedestal base in a consultation room, its foot control cable trailing across the tiled floor",
+      caption:
+        "A powered couch is collected as furniture once it is unplugged and isolated, but not while the floor outlet is live.",
+    },
+
+    { kind: "h2", text: "What Can Be Reused, and What Cannot" },
+    {
+      kind: "p",
+      spans: [
+        "Reuse is narrower here than in an office clearance. Anything that was in direct patient contact carries a presumption against resale, while the administrative half of a clinic behaves like ordinary commercial furniture.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "What decides reuse", "Usual route"],
+      rows: [
+        [
+          "Waiting room seating",
+          "Fabric condition and frame integrity",
+          "Resale or donation in sets",
+        ],
+        [
+          "Consultation desks and chairs",
+          "Ordinary office wear",
+          "Resale, the strongest category in a clinic",
+        ],
+        [
+          "Instrument and supply cabinets",
+          "Glass, locks and shelf runners sound",
+          "Resale once confirmed empty and cleaned",
+        ],
+        [
+          "Examination and treatment couches",
+          "Vinyl unsplit, mechanism working",
+          "Resale if sound, disposal if upholstery has split",
+        ],
+        [
+          "Medicine fridges",
+          "Working, and confirmed emptied",
+          "Handled as an appliance rather than as furniture",
+        ],
+        [
+          "Privacy screens",
+          "Free-standing rather than track-mounted",
+          "Loose screens collected, fixed ceiling tracks stay",
+        ],
+      ],
+      caption:
+        "Split vinyl is the usual reason a couch is disposed of rather than resold, because the surface can no longer be wiped down reliably.",
+    },
+
+    { kind: "h2", text: "Clearing a Clinic That Cannot Close" },
+    {
+      kind: "p",
+      spans: [
+        "Most Dubai clinics are refurbishing or consolidating rather than shutting, so the site keeps seeing patients throughout. The job is phased by room instead of run as a single clearance.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "One or two consultation rooms are released at a time, cleared, and handed back before the next pair is emptied. That keeps the appointment book running and keeps crew movement away from waiting patients.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The route out is agreed to avoid the patient-facing corridor wherever the building allows a staff or service entrance instead. Where a clinic sits in a mixed-use tower, this is the same access planning described in ",
+        { text: "commercial junk removal", href: "/blog/commercial-junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Furniture is booked only after the practice confirms each item is clean and clinically clear.",
+    "Clinical waste, sharps and dressings leave beforehand through the clinic's own contractor.",
+    "Dental chairs, imaging equipment and autoclaves are decommissioned by their suppliers, not a crew.",
+    "Patient records and data-bearing devices are dealt with before any storage furniture moves.",
+    "A working clinic is cleared a room or two at a time so the appointment book keeps running.",
+  ],
+  faqs: [
+    {
+      q: "Do you collect clinical or medical waste along with the furniture?",
+      a: "No. Clinical waste falls under separate regulated handling and never travels with a furniture collection. It leaves beforehand through the clinic's own clinical waste contractor.",
+    },
+    {
+      q: "Who has to confirm the furniture is clean before collection?",
+      a: "The practice does. A removal crew cannot assess whether an item is clinically clear, so the clinic confirms each listed item has been cleaned and the crew works from that confirmation.",
+    },
+    {
+      q: "Can you remove a dental chair?",
+      a: "No. Dental chairs and their delivery units are plumbed and cabled into the room and are decommissioned by the supplier who installed them, usually under an agreement the practice already holds.",
+    },
+    {
+      q: "What happens to examination couches that are still in good condition?",
+      a: "They are offered for resale, provided the vinyl is unsplit and the mechanism works. A split surface is the usual reason a couch is disposed of instead, because it can no longer be wiped down reliably.",
+    },
+    {
+      q: "Can a clinic be cleared while it is still seeing patients?",
+      a: "Yes, by phasing it. One or two consultation rooms are released, cleared and handed back before the next pair is emptied, which keeps the appointment book running throughout.",
+    },
+    {
+      q: "What needs to happen to cabinets holding patient records?",
+      a: "Records are removed and dealt with separately before the furniture is moved. A cabinet that is still full cannot be booked as a furniture collection, whatever its condition.",
+    },
+    {
+      q: "Is a medicine fridge treated as furniture?",
+      a: "No, it is handled as an appliance, and only once the practice confirms it has been emptied and defrosted. Its contents are returned or destroyed through the clinic's usual route first.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The furniture in a clinic is unremarkable. What makes the job different is the order of operations: the clinical side has to be finished and confirmed before the ordinary side can even be scheduled.",
+    ],
+    [
+      "A practice that settles the sign-off, the records and the specialist equipment first will find the rest is a routine ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " booking.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About a Clinic Clearance",
+    paragraphs: [
+      [
+        "Send a room list with the items in each, and tell us which rooms can be released first. We will price the furniture and schedule around your appointment book.",
+      ],
+      [
+        "WhatsApp Us the room list, Schedule a Pickup once your sign-off is complete, or Arrange Collection in phases across a refurbishment.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Oud Metha", slug: "oud-metha" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "commercial-junk-removal-dubai",
+    "filing-cabinet-disposal-dubai",
+    "office-furniture-removal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
   filingCabinetDisposalDubai,
   conferenceTableRemovalDubai,
@@ -34576,4 +35434,7 @@ export const blogPosts: BlogPost[] = [
   householdAppliancePickupDubai,
   mattressPickupDubai,
   officeFurnitureRemovalDubai,
+  bedroomClearanceDubai,
+  salonAndSpaClearanceDubai,
+  clinicFurnitureDisposalDubai,
 ];
