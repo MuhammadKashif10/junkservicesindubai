@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "bedroom-clearance-dubai",
-  "salon-and-spa-clearance-dubai",
-  "clinic-furniture-disposal-dubai",
+  "dubai-disposal-guide-for-new-residents",
+  "holiday-home-waste-removal-dubai",
+  "event-waste-cleanup-dubai",
 ];
 
 
@@ -22,15 +22,15 @@ const SLUGS = [
 // 2026-08-08, so WebFetch remains the reliable discovery path across four
 // sessions). images.pexels.com answered curl with HTTP 200 for every download.
 const SOURCE_IDS = {
-  "bedroom-clearance-dubai-featured.webp": 8142055,
-  "bedroom-clearance-dubai-clothes-and-hangers.webp": 12945027,
-  "bedroom-clearance-dubai-stripped-bed.webp": 7005699,
-  "salon-and-spa-clearance-dubai-featured.webp": 9146943,
-  "salon-and-spa-clearance-dubai-styling-station.webp": 7750144,
-  "salon-and-spa-clearance-dubai-treatment-room.webp": 6628520,
-  "clinic-furniture-disposal-dubai-featured.webp": 8459996,
-  "clinic-furniture-disposal-dubai-treatment-couch.webp": 14267571,
-  "clinic-furniture-disposal-dubai-storage-cabinet.webp": 5827294,
+  "dubai-disposal-guide-for-new-residents-featured.webp": 19899087,
+  "dubai-disposal-guide-for-new-residents-flat-pack-assembly.webp": 5805491,
+  "dubai-disposal-guide-for-new-residents-building-waste-point.webp": 29445899,
+  "holiday-home-waste-removal-dubai-featured.webp": 35972950,
+  "holiday-home-waste-removal-dubai-changeover.webp": 3772615,
+  "holiday-home-waste-removal-dubai-balcony-seating.webp": 4933155,
+  "event-waste-cleanup-dubai-featured.webp": 8885022,
+  "event-waste-cleanup-dubai-party-table.webp": 3843176,
+  "event-waste-cleanup-dubai-bagged-waste.webp": 18365315,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

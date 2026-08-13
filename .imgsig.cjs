@@ -10,15 +10,15 @@ const path = require("path");
 
 const DIR = "D:/Projects/Dubai/adnanGMB/public/blog";
 const NEW = [
-  "bedroom-clearance-dubai-featured.webp",
-  "bedroom-clearance-dubai-clothes-and-hangers.webp",
-  "bedroom-clearance-dubai-stripped-bed.webp",
-  "salon-and-spa-clearance-dubai-featured.webp",
-  "salon-and-spa-clearance-dubai-styling-station.webp",
-  "salon-and-spa-clearance-dubai-treatment-room.webp",
-  "clinic-furniture-disposal-dubai-featured.webp",
-  "clinic-furniture-disposal-dubai-treatment-couch.webp",
-  "clinic-furniture-disposal-dubai-storage-cabinet.webp",
+  "dubai-disposal-guide-for-new-residents-featured.webp",
+  "dubai-disposal-guide-for-new-residents-flat-pack-assembly.webp",
+  "dubai-disposal-guide-for-new-residents-building-waste-point.webp",
+  "holiday-home-waste-removal-dubai-featured.webp",
+  "holiday-home-waste-removal-dubai-changeover.webp",
+  "holiday-home-waste-removal-dubai-balcony-seating.webp",
+  "event-waste-cleanup-dubai-featured.webp",
+  "event-waste-cleanup-dubai-party-table.webp",
+  "event-waste-cleanup-dubai-bagged-waste.webp",
 ];
 const THRESHOLD = 20;
 

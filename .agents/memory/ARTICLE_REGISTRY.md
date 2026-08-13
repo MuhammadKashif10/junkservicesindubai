@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 119 |
-| Published Articles | 119 |
+| Total Articles | 122 |
+| Published Articles | 122 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 18.4% (92 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 19.0% (95 / 500) |
 
-**Why "Completion Percentage" isn't just 119/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 119 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **92** target
+**Why "Completion Percentage" isn't just 122/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 122 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **95** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 92/500 as the honest "roadmap
-progress" figure; use 119 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 95/500 as the honest "roadmap
+progress" figure; use 122 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -172,6 +172,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-117 | bedroom clearance dubai | bedroom-clearance-dubai | C04 | Published | 2026-08-12 | 2026-08-12 | 1,127 |
 | ART-118 | salon and spa clearance dubai | salon-and-spa-clearance-dubai | C05 | Published | 2026-08-12 | 2026-08-12 | 1,073 |
 | ART-119 | clinic furniture disposal dubai | clinic-furniture-disposal-dubai | C05 | Published | 2026-08-12 | 2026-08-12 | 1,044 |
+| ART-120 | dubai disposal guide for new residents | dubai-disposal-guide-for-new-residents | C10 | Published | 2026-08-13 | 2026-08-13 | 1,202 |
+| ART-121 | waste removal for holiday homes dubai | holiday-home-waste-removal-dubai | C06 | Published | 2026-08-13 | 2026-08-13 | 1,231 |
+| ART-122 | event waste cleanup dubai | event-waste-cleanup-dubai | C06 | Published | 2026-08-13 | 2026-08-13 | 1,150 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -4865,6 +4868,159 @@ prefixes every filename with its slug, but a live image already exists at
 `wardrobe-removal-dubai-wardrobe-contents.webp` and carrying an identical descriptor on two different articles makes
 this report harder to read and invites a false duplicate flag in future audits. The new descriptor is also more
 literally accurate to what the photo shows.
+
+---
+
+### ART-120 — dubai-disposal-guide-for-new-residents
+| Field | Value |
+|---|---|
+| Primary Keyword | dubai disposal guide for new residents |
+| Topic Cluster | Cluster 10 — Dubai Disposal Guides & Regulations (roadmap #11, Priority 2) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/dubai-disposal-guide-for-new-residents` |
+| Status | Published |
+| Publication Date | 2026-08-13 |
+| Last Updated Date | 2026-08-13 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 5 in-body links (`/blog/dubai-waste-disposal-rules`, `/blog/moving-day-waste-disposal-dubai`, `/blog/move-out-furniture-disposal-dubai`, `/services/junk-removal-dubai`, `/services/waste-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, furniture-removal-dubai, garbage-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/dubai-disposal-guide-for-new-residents-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Dubai Disposal Guide for New Residents \| First Year (51 chars) |
+| Meta Description | New to Dubai? How household disposal works here: what your building sets, what needs a booked collection, and the packaging your first months will produce. (155 chars) |
+| Word Count | 1,202 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | **The row this file has called its highest-priority unwritten keyword since 2026-08-05, resolved at last.** It was never blocked; it sat open through eight batches because it needed a scoping decision against ART-064 `dubai-waste-disposal-rules`, which opens by addressing exactly this reader. The decision taken is the split the roadmap itself proposed, tightened by two further boundaries found at write time: **ART-064 owns the rules, this article owns the shape of the system.** Three sections that a naive version of this article would have written were deliberately not written, because each is already owned. Bin-rule lists go to ART-064 by link. Household container setup and the rinse-as-you-go routine go to ART-097 `waste-segregation-at-home-dubai`, which owns "Where the Bins Physically Go". Packing cartons, wrap and tape from the move itself go to ART-089 `moving-day-waste-disposal-dubai`, and the article states the distinction explicitly: **furnishing waste is not moving waste**, it arrives later, in smaller batches, over a longer period, from the deliveries that fill an empty apartment. What survives that triple scope-out is the organising claim: **a newcomer's problem is not the rules, it is that the system has a different shape from the one they left**, and no live article states that, because every live article is written for somebody who already lives here. The four expectations that do not transfer (no kerbside bulky day, the building rather than the city as the operative authority, large items as a booked service rather than a scheduled one, sorting that varies by property) are the `groups` block the whole piece hangs from. **§21 held strictly:** no authority, app, regulator, fine, permit or law appears anywhere, and the gate's `municipal*` check passed clean; this follows ART-064's own precedent, where the word "municipality" appears nowhere despite the keyword containing it. Structure: a four-way `groups` block, a five-step ask-your-building `ol`, two `ul` blocks, and a three-row handover `table`. |
+
+### ART-121 — holiday-home-waste-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | waste removal for holiday homes dubai |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #27, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/holiday-home-waste-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-13 |
+| Last Updated Date | 2026-08-13 |
+| Internal Links Added | 9 (4 services + 5 areas) + 3 relatedArticles + 7 in-body links (`/areas/dubai-marina`, `/areas/jbr`, `/blog/waste-disposal-cost-dubai`, `/blog/junk-removal-for-property-managers-dubai`, `/blog/mattress-removal-dubai`, `/blog/balcony-junk-removal-dubai`, `/services/junk-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, garbage-removal-dubai, waste-removal-dubai, furniture-removal-dubai |
+| Related Area Pages | dubai-marina, jbr, palm-jumeirah, downtown-dubai, bluewaters-island |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/holiday-home-waste-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Holiday Home Waste Removal Dubai \| Guest Changeovers (52 chars) |
+| Meta Description | Waste removal for Dubai holiday homes and short lets: what guests leave behind, timing collections to the changeover window, and recurring or one-off clears. (157 chars) |
+| Word Count | 1,231 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | First article taken from Cluster 06's large untouched Priority-3 Transactional block (#15–#28), reached only after #15 through #26 were each checked and closed (see the roadmap table annotations). "holiday home" returns 16 incidental hits and "short-let" 18, none of them a tag, title, `seoTitle`, slug or heading; the closest prior claim is a single `ul` item on ART-004 ("Holiday-home and short-let turnovers") and one mattress-scoped FAQ on ART-008. Organised around **the changeover window**: checkout and check-in often fall hours apart, so the constraint is never the volume of waste, it is the length of the gap it has to leave in. **The adjacency that needed handling was ART-105 `junk-removal-for-property-managers-dubai`, not any Cluster 06 row.** ART-105 owns the recurring multi-unit portfolio relationship, including the phrases "turnaround windows" and access "arranged once per building", which is genuinely close. Resolved by *cycle length and waste origin* rather than by actor: ART-105 is tenancy turnover across a portfolio, measured in leases, clearing a departing tenant's furniture; this article is a short-let cycle measured in nights, clearing **guest-generated bagged waste, delivery packaging and part-used consumables**, none of which ART-105 mentions. The multi-building portfolio case is handed to ART-105 by in-body link rather than claimed. Mattress handling is handed to ART-008 and balcony access to ART-103, keeping both undisturbed. The second half of the article covers the seasonal inventory clear (retired mattresses, sofa beds, outdoor furniture and bulk linen), which is the only part that is a furniture job rather than a waste job. Structure: a five-way `groups` block, a six-step changeover `ol`, two `ul` blocks, and a three-row scheduling `table`. |
+
+### ART-122 — event-waste-cleanup-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | event waste cleanup dubai |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #28, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/event-waste-cleanup-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-13 |
+| Last Updated Date | 2026-08-13 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 5 in-body links (`/blog/apartment-junk-removal-dubai`, `/blog/balcony-junk-removal-dubai`, `/areas/arabian-ranches`, `/areas/dubai-hills-estate`, `/services/garbage-removal-dubai`) |
+| Related Service Pages | garbage-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | arabian-ranches, dubai-hills-estate, jumeirah, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/event-waste-cleanup-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Event Waste Cleanup Dubai \| After a Party or Gathering (54 chars) |
+| Meta Description | Clearing up after a gathering in Dubai: how much waste a party produces, why to book the collection beforehand, and how villas, apartments and offices differ. (158 chars) |
+| Word Count | 1,150 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 06 #28, taken in the same batch as #27 and checked against it before drafting. The only prior claim anywhere is a **single `groups` label on the garbage-removal service page** ("After-event waste: party leftovers, packaging and bottles from gatherings"), which is one item inside a five-item what-we-collect list carrying no tag, title, `seoTitle`, slug or heading. Cleared on the **C05 #21 filing-cabinet precedent**: real coverage that carries no intent signal is not a block. Organised around the claim that **event waste is a volume problem, not a waste-type problem** — every material a gathering produces is ordinary household waste with an existing route, and the only unusual things about it are the quantity and the fact that all of it appears in one evening. That framing produces the article's most useful section, which is that the collection should be booked *before* the event rather than after, so bags never spend a night in a corridor. **Differentiated from ART-121 in the same batch by recurrence and by origin:** ART-121 owns the repeating short-let cycle and guest-generated waste at a property the owner may never visit; this owns the one-off spike a single gathering creates at a property somebody lives in. Neither restates the other, and they share no section. A dedicated H2 states that **hired tables, marquees, lighting and staging are collected by their supplier and are not waste**, which is the one genuine risk in an event clearance. Scoped deliberately to private, community and office gatherings; large commercial exhibition and venue work is not claimed, keeping the `CLAUDE.md` warehouse/industrial boundary intact. Seasonality is treated as an availability fact (Ramadan and Eid, National Day, the New Year period and the cooler months concentrate gatherings into the same weekends) with no authority, permit or regulation named. Structure: a five-way `groups` block, a six-step booking `ol`, two `ul` blocks, and a four-row gathering-type `table`. |
+
+**QA Gate Result (§42) — ART-120/121/122:** Full 18-point gate run via `.qagate.cjs` (updated with this batch's
+`SLUGS`/`SOURCE_IDS`). **Three content defects on the first run, all in metadata or intro copy, all fixed before the
+registries were touched:** `seoDescription` 161 chars on ART-121 (one over the 160 ceiling, fixed by replacing
+"recurring versus one-off clears" with "recurring or one-off clears"), and the §17 filler word **"actually"** once
+each in the ART-121 and ART-122 intros. Second run: **GATE PASS, 0 failures.**
+
+**The "actually" streak resumed after exactly one clean batch, and the location is diagnostic.** The previous entry
+recorded the first clean first pass and attributed it to drafting against the §17 list rather than repairing
+afterwards. Both recurrences this session were in the **intro**, in the identical construction ("what guests
+actually leave behind", "how much a gathering actually produces"), and both survived because the intro is written
+first, before the §17 list is fully in mind. **Narrower instruction for the next batch: re-read the `intro` and
+`excerpt` against the banned list last, not first** — they are drafted earliest and checked least, and every
+"actually" recorded in this file for six batches has been in a lead paragraph or an H2, never in body prose.
+
+Word counts 1,202 / 1,231 / 1,150. `quickAnswer` 52 / 55 / 56 words, all inside the 40–60 band. Meta title lengths
+51 / 52 / 54 and meta description lengths 155 / 157 / 158, all inside the gate's 45–62 and 138–160 bands. Zero em
+dashes across all three, zero banned CTA phrases, zero `AED` figures, zero `municipal*` hits, and all links, images,
+metadata and FAQ questions verified unique by the automated checks. H2 counts 6 / 6 / 6, FAQ counts 7 / 7 / 7, and
+every body carries `groups`, `ol`, `ul` and `table` blocks plus two inline images.
+
+**Image Sourcing Report (§40, requirement 15) — ART-120/121/122:** all 9 images from **Pexels** under the Pexels
+License (free commercial use, no attribution required). Discovery via `WebFetch` on `pexels.com/search/<query>/`
+pages, reliable for a sixth consecutive session; `images.pexels.com` answered `curl` with HTTP 200 for all 15
+downloaded candidates. Every candidate was filtered **before download** against a fresh extract of every
+Pexels/Pixabay ID recorded in this file (**319 IDs**) for exact matches and ±200 same-shoot proximity. Conversion
+was done locally with `sharp`, resized to fit within 1400×1100 at quality 82. All converted files were opened and
+viewed before the batch shipped, per the 2026-08-10 rule.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-120 Featured | Bright apartment hallway opening into a bedroom on one side and a compact kitchen on the other | Pexels photo `19899087` — Pexels License | `public/blog/dubai-disposal-guide-for-new-residents-featured.webp` (46KB, 1400×934) | "Bright apartment hallway with white walls and pale wood flooring, opening into a bedroom on one side and a compact white kitchen on the other" | `dubai-disposal-guide-for-new-residents-featured.webp` |
+| ART-120 Inline 1 | Colour-coded waste containers in a metal frame in a tiled building corridor, brooms beside them | Pexels photo `29445899` — Pexels License | `public/blog/dubai-disposal-guide-for-new-residents-building-waste-point.webp` (64KB, 1400×788) | "Green, black and red waste containers standing in a metal frame against a wall in a tiled building corridor, with two brooms leaning beside them" | `dubai-disposal-guide-for-new-residents-building-waste-point.webp` |
+| ART-120 Inline 2 | Part-assembled flat-pack cabinet with an instruction sheet, hammer, screwdrivers and tape measure | Pexels photo `5805491` — Pexels License | `public/blog/dubai-disposal-guide-for-new-residents-flat-pack-assembly.webp` (93KB, 1400×934) | "Part-assembled flat-pack cabinet with a printed instruction sheet, hammer, two screwdrivers, loose screws and a tape measure resting on its top panel" | `dubai-disposal-guide-for-new-residents-flat-pack-assembly.webp` |
+| ART-121 Featured | Sunlit open-plan living room with two grey sofas and floor-to-ceiling balcony doors over a city | Pexels photo `35972950` — Pexels License | `public/blog/holiday-home-waste-removal-dubai-featured.webp` (96KB, 1400×1050) | "Sunlit open-plan living room with two grey sofas, a low coffee table and floor-to-ceiling balcony doors looking out over a hillside city at golden hour" | `holiday-home-waste-removal-dubai-featured.webp` |
+| ART-121 Inline 1 | Housekeeping staff member carrying folded white linen along a corridor beside a laundry trolley | Pexels photo `3772615` — Pexels License | `public/blog/holiday-home-waste-removal-dubai-changeover.webp` (84KB, 1400×1017) | "Housekeeping staff member in a white shirt and black tie carrying a stack of folded white linen along a corridor, with a laundry trolley and cleaning supplies behind" | `holiday-home-waste-removal-dubai-changeover.webp` |
+| ART-121 Inline 2 | High-floor balcony with a rattan corner sofa and glass table overlooking offices and rooftops | Pexels photo `4933155` — Pexels License | `public/blog/holiday-home-waste-removal-dubai-balcony-seating.webp` (116KB, 1400×934) | "High-floor apartment balcony with a rattan corner sofa, beige cushions and a glass-topped table, overlooking office buildings and rooftops under a cloudy sky" | `holiday-home-waste-removal-dubai-balcony-seating.webp` |
+| ART-122 Featured | Living room after a gathering: plastic cups and bottles on a low table, popcorn across the floor | Pexels photo `8885022` — Pexels License | `public/blog/event-waste-cleanup-dubai-featured.webp` (84KB, 1400×934) | "Living room after a gathering with red plastic cups and empty glass bottles on a low wooden table, popcorn scattered across the floor and a checked throw over a leather sofa" | `event-waste-cleanup-dubai-featured.webp` |
+| ART-122 Inline 1 | Outdoor party table with stacked paper cups, layered paper plates, wooden cutlery and garlands | Pexels photo `3843176` — Pexels License | `public/blog/event-waste-cleanup-dubai-party-table.webp` (106KB, 825×1100) | "Outdoor party table with stacked gold and pink paper cups, layered paper plates, wooden cutlery in a tub, folded napkins, hanging tassel garlands and two balloons" | `event-waste-cleanup-dubai-party-table.webp` |
+| ART-122 Inline 2 | Pile of filled white refuse sacks tied with orange ties, stacked on tarmac in strong sunlight | Pexels photo `18365315` — Pexels License | `public/blog/event-waste-cleanup-dubai-bagged-waste.webp` (162KB, 1400×934) | "Pile of filled white refuse sacks tied with bright orange ribbon ties, stacked on tarmac in strong sunlight" | `event-waste-cleanup-dubai-bagged-waste.webp` |
+
+**Pre-download rejections (proximity filter, cost nothing):**
+- Pexels `8142052` (sleek contemporary apartment interior) — within 200 of recorded `8142055`, which is **ART-117's
+  own featured image from the previous batch**. Caught by eye first and confirmed by the filter.
+- Pexels `4554429`, `4554417`, `4554426` and the rest of the cottonbro flat-pack family — all within 200 of recorded
+  `4554427`. **The entire 4554xxx shoot is unusable**, which matters because it is the most on-topic imagery
+  available for ART-120's furnishing-waste section; `5805491` was chosen instead.
+- Pexels `34406294`, `34406297`, `34406298` (colour-coded recycling bins in a row) — already recorded in this file.
+- Pexels `29252630` (near recorded `29252568`), `26571197` (adjacent to a candidate rejected on content, below).
+
+**Post-download rejections, and the process lesson worth recording: five of the first nine images failed on content
+after conversion, none of which the ID filter could have caught.** The proximity check tests *provenance*, not
+*suitability*, and every one of these was rejected only because it was opened and looked at:
+- `34754643` (beachfront apartment) — a wine bottle and two glasses on the table, plus a grey Northern-European
+  beach. Rejected on the `CLAUDE.md` cultural-tone rule for an international readership, and on plausibility.
+- `26571207` (serviced apartment) — mountains through the balcony door and a **Spanish-language rental sign**
+  visible on the terrace.
+- `11886773` (refuse sacks by a service door) — cold, grey, Eastern-European stairwell with a Cyrillic notice.
+- `17548775` (refuse sacks on grass) — **bare-branched winter trees** and a Soviet-era block. Unusable for Dubai.
+- `11211127` and `3787027` (messy kitchens, tried in succession for ART-121) — the first carried wine bottles and
+  Turkish-language branding, the second read as poverty rather than a holiday-let changeover.
+
+**Standing instruction added: the visual check is not a formality and must budget for replacement, not just
+approval.** The 2026-08-10 rule requires every converted file to be opened before shipping; this session is the
+first where doing so rejected **the majority of the batch**. Two failure classes recur and are worth naming so a
+future session filters for them at search time rather than after download: **(1) seasonal and geographic giveaways**
+(bare winter trees, snow, mountains, foreign-language signage) on any image meant to read as Dubai, and
+**(2) alcohol**, which is common in party, hospitality and holiday-rental stock and fails the cultural-tone rule.
+Adding "no winter, no mountains, no visible alcohol" to the WebFetch discovery prompt itself cut the second round's
+rejection rate to zero.
+
+**Intra-batch adjacency check (the 2026-08-12 standing instruction) — run and cleared.** ART-121 and ART-122 both
+needed bagged-waste imagery, which is precisely the pool-overlap class the previous entry flagged. The candidate
+pools were compared against each other before downloading: the two surviving bag images (`11886773` and `18365315`)
+came from different photographers, colours and settings, and in the event only `18365315` shipped, so no collision
+was possible. ART-120 and ART-121 also overlapped on modern-apartment interiors and were separated deliberately by
+**furnished versus empty**: ART-120's featured frame is a bare hallway, ART-121's is a fully furnished living room.
+
+**Perceptual duplicate check (`.imgsig.cjs`) — run and passed.** All 9 new files compared against **every one of the
+386 existing `public/blog/*.webp`**. **Zero suspects below the 20 threshold.** Closest match across the batch was
+**39.9** (`dubai-disposal-guide-for-new-residents-featured` against `waste-collection-dubai-featured`), comfortably
+above the 31.5 recorded last session and far above the 15.0 confirmed-duplicate score.
+
+**`blogContent.ts` was not run through Prettier**, per the trap recorded in the ART-119 entry and the standing
+memory note. The batch is a purely additive diff.
 
 ---
 
