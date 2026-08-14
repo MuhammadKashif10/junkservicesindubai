@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "dubai-disposal-guide-for-new-residents",
-  "holiday-home-waste-removal-dubai",
-  "event-waste-cleanup-dubai",
+  'heavy-furniture-removal-without-lift-dubai',
+  'repair-replace-or-dispose-appliances-dubai',
+  'house-clearance-vs-junk-removal-dubai',
 ];
 
 
@@ -22,15 +22,15 @@ const SLUGS = [
 // 2026-08-08, so WebFetch remains the reliable discovery path across four
 // sessions). images.pexels.com answered curl with HTTP 200 for every download.
 const SOURCE_IDS = {
-  "dubai-disposal-guide-for-new-residents-featured.webp": 19899087,
-  "dubai-disposal-guide-for-new-residents-flat-pack-assembly.webp": 5805491,
-  "dubai-disposal-guide-for-new-residents-building-waste-point.webp": 29445899,
-  "holiday-home-waste-removal-dubai-featured.webp": 35972950,
-  "holiday-home-waste-removal-dubai-changeover.webp": 3772615,
-  "holiday-home-waste-removal-dubai-balcony-seating.webp": 4933155,
-  "event-waste-cleanup-dubai-featured.webp": 8885022,
-  "event-waste-cleanup-dubai-party-table.webp": 3843176,
-  "event-waste-cleanup-dubai-bagged-waste.webp": 18365315,
+  'heavy-furniture-removal-without-lift-dubai-featured.webp': 5729628,
+  'heavy-furniture-removal-without-lift-dubai-stairwell-turn.webp': 5301094,
+  'heavy-furniture-removal-without-lift-dubai-dismantling.webp': 31755426,
+  'repair-replace-or-dispose-appliances-dubai-featured.webp': 38190070,
+  'repair-replace-or-dispose-appliances-dubai-kitchen-fridge.webp': 6996088,
+  'repair-replace-or-dispose-appliances-dubai-washing-machine.webp': 27177591,
+  'house-clearance-vs-junk-removal-dubai-featured.webp': 34574611,
+  'house-clearance-vs-junk-removal-dubai-packed-boxes.webp': 8963079,
+  'house-clearance-vs-junk-removal-dubai-loaded-van.webp': 7843987,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

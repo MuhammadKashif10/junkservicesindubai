@@ -10,15 +10,15 @@ const path = require("path");
 
 const DIR = "D:/Projects/Dubai/adnanGMB/public/blog";
 const NEW = [
-  "dubai-disposal-guide-for-new-residents-featured.webp",
-  "dubai-disposal-guide-for-new-residents-flat-pack-assembly.webp",
-  "dubai-disposal-guide-for-new-residents-building-waste-point.webp",
-  "holiday-home-waste-removal-dubai-featured.webp",
-  "holiday-home-waste-removal-dubai-changeover.webp",
-  "holiday-home-waste-removal-dubai-balcony-seating.webp",
-  "event-waste-cleanup-dubai-featured.webp",
-  "event-waste-cleanup-dubai-party-table.webp",
-  "event-waste-cleanup-dubai-bagged-waste.webp",
+  'heavy-furniture-removal-without-lift-dubai-featured.webp',
+  'heavy-furniture-removal-without-lift-dubai-stairwell-turn.webp',
+  'heavy-furniture-removal-without-lift-dubai-dismantling.webp',
+  'repair-replace-or-dispose-appliances-dubai-featured.webp',
+  'repair-replace-or-dispose-appliances-dubai-kitchen-fridge.webp',
+  'repair-replace-or-dispose-appliances-dubai-washing-machine.webp',
+  'house-clearance-vs-junk-removal-dubai-featured.webp',
+  'house-clearance-vs-junk-removal-dubai-packed-boxes.webp',
+  'house-clearance-vs-junk-removal-dubai-loaded-van.webp',
 ];
 const THRESHOLD = 20;
 

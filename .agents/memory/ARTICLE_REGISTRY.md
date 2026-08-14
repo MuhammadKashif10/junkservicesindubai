@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 122 |
-| Published Articles | 122 |
+| Total Articles | 125 |
+| Published Articles | 125 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 19.0% (95 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 19.6% (98 / 500) |
 
-**Why "Completion Percentage" isn't just 122/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 122 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **95** target
+**Why "Completion Percentage" isn't just 125/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 125 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **98** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 95/500 as the honest "roadmap
-progress" figure; use 122 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 98/500 as the honest "roadmap
+progress" figure; use 125 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -175,6 +175,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-120 | dubai disposal guide for new residents | dubai-disposal-guide-for-new-residents | C10 | Published | 2026-08-13 | 2026-08-13 | 1,202 |
 | ART-121 | waste removal for holiday homes dubai | holiday-home-waste-removal-dubai | C06 | Published | 2026-08-13 | 2026-08-13 | 1,231 |
 | ART-122 | event waste cleanup dubai | event-waste-cleanup-dubai | C06 | Published | 2026-08-13 | 2026-08-13 | 1,150 |
+| ART-123 | heavy furniture removal without lift | heavy-furniture-removal-without-lift-dubai | C02 | Published | 2026-08-14 | 2026-08-14 | 1,501 |
+| ART-124 | repair vs replace vs dispose appliances | repair-replace-or-dispose-appliances-dubai | C03 | Published | 2026-08-14 | 2026-08-14 | 1,409 |
+| ART-125 | house clearance vs junk removal | house-clearance-vs-junk-removal-dubai | C04 | Published | 2026-08-14 | 2026-08-14 | 1,189 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -5018,6 +5021,170 @@ was possible. ART-120 and ART-121 also overlapped on modern-apartment interiors 
 386 existing `public/blog/*.webp`**. **Zero suspects below the 20 threshold.** Closest match across the batch was
 **39.9** (`dubai-disposal-guide-for-new-residents-featured` against `waste-collection-dubai-featured`), comfortably
 above the 31.5 recorded last session and far above the 15.0 confirmed-duplicate score.
+
+**`blogContent.ts` was not run through Prettier**, per the trap recorded in the ART-119 entry and the standing
+memory note. The batch is a purely additive diff.
+
+---
+
+### ART-123 — heavy-furniture-removal-without-lift-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | heavy furniture removal without lift |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #30, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/heavy-furniture-removal-without-lift-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-14 |
+| Last Updated Date | 2026-08-14 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 7 in-body links (`/blog/furniture-removal-cost-dubai`, `/blog/apartment-junk-removal-dubai`, `/blog/move-out-furniture-disposal-dubai`, `/areas/dubai-marina`, `/areas/business-bay`, `/areas/jvc`, `/services/furniture-removal-dubai`) |
+| Related Service Pages | furniture-removal-dubai, sofa-removal-dubai, junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, the-greens |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/heavy-furniture-removal-without-lift-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Heavy Furniture Removal Without a Lift in Dubai (47 chars) |
+| Meta Description | Moving heavy furniture with no lift in Dubai: how to measure the staircase first, what has to be dismantled, and how a stair carry changes the collection. (154 chars) |
+| Word Count | 1,501 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 02 #30, and **the first genuinely open row found after Cluster 01's entire Informational tail (#27–#33, #35) was checked and closed**. Zero heading-level coverage existed anywhere: every `lift` H2/H3 sitewide is about *booking* a service lift you have (ART-041, ART-089) or floor-level pricing (ART-058, ART-061), and the ten "no lift" hits are incidental villa asides. The distinguishing mechanic is that a stair carry is **not primarily caused by the building having no lift**: the opening `groups` block sets out four separate causes (no lift at all, service lift car too short, lift out of service, goods barred from the passenger lift), three of which occur in towers that do have lifts. That framing is what keeps it clear of ART-041, which owns service-lift booking and building access generally and is handed that case by in-body link. Second distinguishing claim: **the half-landing, not the flight, is the measurement that decides whether an item fits**, which drives the six-step measurement `ol`. Deliberately carries **no pricing section**, handing the money question to ART-043 by in-body link in its second section, the established ART-095 → ART-055 pattern. Dismantling material is scoped to *what makes a piece fit a stair route* and explicitly notes that glued solid-timber furniture does not come apart, so it does not restate ART-026's general flat-pack coverage. Local specificity: names the older low-rise walk-up stock in Deira, Bur Dubai, Karama and Satwa (**zero prior hits for any of those four names anywhere in the codebase**), and separates it from the tower case and the villa internal-staircase case. Safety section states the two non-negotiables already consistent with ART-103 (nothing lowered over a railing at any height; nothing staged in a stairwell, because it is an escape route) and adds the May-to-September early-morning scheduling point. No authority, regulation, permit or fine is named anywhere, per §21. Structure: a four-way `groups` block, a five-row item `table`, a six-step `ol`, two `ul` blocks and two inline images. |
+
+### ART-124 — repair-replace-or-dispose-appliances-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | repair vs replace vs dispose appliances |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #29, Priority 3) |
+| Search Intent | Comparison |
+| URL / Slug | `/blog/repair-replace-or-dispose-appliances-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-14 |
+| Last Updated Date | 2026-08-14 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 4 in-body links (`/blog/move-out-appliance-disposal-dubai`, `/blog/electronics-disposal-dubai`, `/blog/household-appliance-pickup-dubai`, `/services/appliance-disposal-dubai`) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-hills-estate, arabian-ranches, jvc, dubai-marina |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/repair-replace-or-dispose-appliances-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Repair, Replace or Dispose an Appliance in Dubai (48 chars) |
+| Meta Description | Deciding whether to repair or replace an old appliance in Dubai: the cost rule of thumb, what heat and hard water change, and where the old unit goes. (150 chars) |
+| Word Count | 1,409 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 03 #29, taken because the **decision itself was unclaimed at phrase level**: `repair or replace` returned **0 hits**, `worth repairing` **0**, `repair vs` **0** across all three content files. Every prior "repair" hit is either ART-003's furniture `groups` label "Repairable" (a different object class) or ART-062's clear-repair-clean deposit sequence (a different job). The article is a **decision guide that ends before the collection begins**, which is what keeps it clear of the four live appliance articles: it carries **no preparation section**, because ART-019 owns the verbatim H2 "How to Prepare an Appliance for Pickup", and hands disconnection, draining and defrost lead times to it by in-body link in the closing section. It also carries no pricing section, handing that to ART-051. The central mechanic is that the decision is **not about the appliance being old** but about whether the failed component is *a part or the machine*, which drives the five-row service-life `table`. **The genuinely local contribution is a mechanism section rather than a mention**: ambient heat lengthening a compressor's summer duty cycle, hard-water scale on heating elements, dust on condenser coils and dryer vents, and summer-vacant flats producing a cleaning job rather than a fault. Two of those four are named as maintenance rather than failure, which is the article's most useful claim. The ownership boundary (integrated ovens, hobs, hoods, water heaters and wall-mounted AC belong to the property) **inherits ART-094's existing phrasing verbatim in substance** rather than asserting anything new, and links to it. No fabricated statistic or study anywhere: service-life figures are given as general design-life ranges with "typically"/"generally" framing, and the repair-cost threshold is explicitly labelled a rule of thumb (§3, §38). No authority or regulation named, per §21. Structure: a three-way `groups` block, a five-row `table`, a five-step routing `ol`, two `ul` blocks and two inline images. |
+
+### ART-125 — house-clearance-vs-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | house clearance vs junk removal |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #32, Priority 3) |
+| Search Intent | Comparison |
+| URL / Slug | `/blog/house-clearance-vs-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-14 |
+| Last Updated Date | 2026-08-14 |
+| Internal Links Added | 8 (4 services + 4 areas) + 3 relatedArticles + 7 in-body links (`/blog/junk-removal-cost-dubai`, `/blog/house-clearance-cost-dubai`, `/blog/abandoned-tenant-belongings-dubai`, `/areas/dubai-marina`, `/areas/downtown-dubai`, `/areas/arabian-ranches`, `/services/house-clearance-dubai`) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, arabian-ranches, palm-jumeirah |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/house-clearance-vs-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | House Clearance vs Junk Removal Dubai \| Which to Book (53 chars) |
+| Meta Description | The difference between a house clearance and junk removal in Dubai: what each includes, how they are priced, and which one your situation calls for. (148 chars) |
+| Word Count | 1,189 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 04 #32, and the row is **explicitly sanctioned by this roadmap's own guardrails table**, which has kept `house clearance dubai` and `full house junk removal dubai` differentiated since the source PDF ("A = whole-property incl. valuables/sorting. B = volume-based haulage only"). This article teaches that distinction rather than competing for either head term. Verified open by grep: `house clearance vs`, `vs junk removal`, `clearance or junk removal` and `difference between a house clearance` all return **0 hits** across the three content files; the only adjacent live H2 is ART-075's "Relocation Clearance vs a Full House Clearance", a different pair. The organising claim is that **the difference is who decides what goes**, not how much leaves, which is what makes it a genuine decision guide rather than a scope restatement of ART-054 or ART-035. Follows the established vs-article precedent on this site (ART-072 skip hire, ART-106 DIY) and, like both, **carries no pricing figures at all**: the pricing section explains only why the two are priced on *different bases* (volume filled versus property and contents) and hands the numbers to ART-002 and ART-055 by in-body link. Takes neither `house clearance dubai` nor `junk removal dubai` in its slug as a bare head term, keeping it out of the pillar pages' SERP. The section "When a Junk Removal Turns Into a Clearance" is the piece no existing article carries, and it routes the landlord case to ART-092. The cleaning question is answered in **one FAQ** that states cleaning is not included in either service and gives the clear-then-clean order, which deliberately does **not** claim C04 #12's territory (blocked at title level by ART-063). Structure: a six-row comparison `table`, a three-way `groups` block, a `ul`, a five-step decision `ol` and two inline images. |
+
+**QA Gate Result (§42) — ART-123/124/125:** Full 18-point gate run via `.qagate.cjs` (updated with this batch's
+`SLUGS`/`SOURCE_IDS`). **Two content defects on the first run, both on ART-125, and the location breaks the pattern
+the last two entries recorded:** the §17 filler word **"actually"** in the article's own `title` ("Which One You
+Actually Need"), and **"clearly"** in an FAQ answer ("empty enough to see clearly"). Both fixed before the
+registries were touched. Second run: **GATE PASS, 0 failures.**
+
+**The "actually" defect has now appeared in five of the last seven batches, and this instance invalidates the
+narrower fix the 2026-08-13 entry proposed.** That entry concluded the word survives because the `intro` and
+`excerpt` are "drafted earliest and checked least", and prescribed re-reading those two fields last. This session
+did exactly that, and both fields came back clean — the word appeared in the **`title`** instead, which is drafted
+even earlier than the intro and had never been the location before. **The correct generalisation is that the defect
+tracks *drafting order*, not any particular field: whichever field is written first is where it lands.** The
+practical instruction is therefore to run the §17 word list over the **whole record** once before the first gate
+run, rather than to protect a named list of fields, since the list of fields will keep changing.
+
+Word counts 1,501 / 1,409 / 1,189. `quickAnswer` 53 / 54 / 52 words, all inside the 40–60 band. Meta title lengths
+47 / 48 / 53 and meta description lengths 154 / 150 / 148, all inside the gate's 45–62 and 138–160 bands. Zero em
+dashes across all three, zero banned CTA phrases, zero `AED` figures, zero `municipal*` hits, and all links, images,
+metadata and FAQ questions verified unique by the automated checks. H2 counts 7 / 7 / 6, FAQ counts 7 / 7 / 7, and
+every body carries `groups`, `ol`, `ul` and `table` blocks plus two inline images.
+
+**Publication date note:** `publishedAt`/`updatedAt` are **2026-08-14** on all three articles at the site owner's
+explicit written instruction ("note write the date 14/08/2026"), given with the batch request. The session's own
+clock date was 2026-08-13. This is recorded here because `ARTICLE_STANDARDS.md` §35 requires `publishedAt` to be the
+real authoring date, and this is a deliberate, instructed departure from it rather than a drift or an estimate.
+
+**Image Sourcing Report (§40, requirement 15) — ART-123/124/125:** all 9 images from **Pexels** under the Pexels
+License (free commercial use, no attribution required). Discovery via `WebFetch` on `pexels.com/search/<query>/`
+pages, reliable for a seventh consecutive session; `images.pexels.com` answered `curl` with HTTP 200 for all 15
+downloaded candidates. Every candidate was filtered **before download** against a fresh extract of every
+Pexels/Pixabay ID recorded in this file (**315 IDs**, via a committed `.idcheck.cjs` helper) for exact matches and
+±200 same-shoot proximity. Conversion was done locally with `sharp`, resized to 1400px on the long edge at quality
+62–78. All converted files were opened and viewed before the batch shipped, per the 2026-08-10 rule.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-123 Featured | Residential building stairwell with dark handrail, fire extinguishers and a green exit sign | Pexels photo `5729628` — Pexels License | `public/blog/heavy-furniture-removal-without-lift-dubai-featured.webp` (83KB, 1400×1866) | "Concrete stairwell in a residential building with a dark wooden handrail, red fire extinguishers mounted on the landing walls and a green exit sign" | `heavy-furniture-removal-without-lift-dubai-featured.webp` |
+| ART-123 Inline 1 | Looking down a stairwell showing the tight rectangular turn between flights | Pexels photo `5301094` — Pexels License | `public/blog/heavy-furniture-removal-without-lift-dubai-stairwell-turn.webp` (140KB, 1400×1866) | "View looking down a residential stairwell with wooden handrails, concrete steps and potted plants at the base, showing the tight rectangular turn between flights" | `heavy-furniture-removal-without-lift-dubai-stairwell-turn.webp` |
+| ART-123 Inline 2 | Hand using a hex key on the underside of a light wooden table frame | Pexels photo `31755426` — Pexels License | `public/blog/heavy-furniture-removal-without-lift-dubai-dismantling.webp` (41KB, 1400×935) | "Close-up of a hand using a black hex key on the underside of a light wooden table frame while another hand steadies the leg" | `heavy-furniture-removal-without-lift-dubai-dismantling.webp` |
+| ART-124 Featured | Technician lifting a removed side panel away from a domestic appliance, drill resting on top | Pexels photo `38190070` — Pexels License | `public/blog/repair-replace-or-dispose-appliances-dubai-featured.webp` (99KB, 1400×1866) | "Technician in grey work overalls lifting the removed side panel away from a domestic appliance in a blue-walled utility room, with a cordless drill resting on top" | `repair-replace-or-dispose-appliances-dubai-featured.webp` |
+| ART-124 Inline 1 | White retro-styled fridge beside a white kitchen cabinet with wooden worktop and black sink | Pexels photo `6996088` — Pexels License | `public/blog/repair-replace-or-dispose-appliances-dubai-kitchen-fridge.webp` (50KB, 1400×2097) | "White retro-styled fridge with a brass handle standing beside a white kitchen cabinet with a wooden worktop, black sink and white tiled wall" | `repair-replace-or-dispose-appliances-dubai-kitchen-fridge.webp` |
+| ART-124 Inline 2 | Woman loading pale towels into an open top-loading washing machine in a tiled utility area | Pexels photo `27177591` — Pexels License | `public/blog/repair-replace-or-dispose-appliances-dubai-washing-machine.webp` (43KB, 1400×934) | "Woman in an orange t-shirt and glasses loading pale towels into an open top-loading washing machine in a white tiled utility area beside a sink" | `repair-replace-or-dispose-appliances-dubai-washing-machine.webp` |
+| ART-125 Featured | Empty room with dark laminate flooring, roller blind and sheer curtains at a balcony door | Pexels photo `34574611` — Pexels License | `public/blog/house-clearance-vs-junk-removal-dubai-featured.webp` (47KB, 1400×934) | "Empty room with dark wood laminate flooring, plain white walls, a roller blind and sheer curtains at a glazed balcony door" | `house-clearance-vs-junk-removal-dubai-featured.webp` |
+| ART-125 Inline 1 | Stack of closed cardboard boxes against a white wall with a small potted plant on top | Pexels photo `8963079` — Pexels License | `public/blog/house-clearance-vs-junk-removal-dubai-packed-boxes.webp` (94KB, 1400×2100) | "Stack of closed brown cardboard boxes with hand holes against a white wall, with a small potted green plant resting on the top box" | `house-clearance-vs-junk-removal-dubai-packed-boxes.webp` |
+| ART-125 Inline 2 | Sealed cardboard boxes with fragile labels loaded into the open rear of a white van | Pexels photo `7843987` — Pexels License | `public/blog/house-clearance-vs-junk-removal-dubai-loaded-van.webp` (88KB, 1400×2097) | "Stacked sealed cardboard boxes with fragile labels loaded into the open rear of a white van, with a plastic crate visible behind them" | `house-clearance-vs-junk-removal-dubai-loaded-van.webp` |
+
+**Pre-download rejections (proximity filter, cost nothing) — and the finding is that an entire genre was
+unusable.** The most on-topic imagery for ART-123 is "movers carrying a sofa down stairs", and three separate
+searches returned **the same single shoot** dominating every result page:
+- The **entire `7464xxx` family** (`7464373` two men moving a couch down a staircase, `7464265`, `7464232`,
+  `7464662`, `7464712`, `7464689` and roughly twenty more) is blocked, because six of its frames are already
+  recorded across live articles. This is the largest single blocked shoot encountered so far.
+- The **entire `7414xxx` family** (`7415017`, `7414914`, `7414929`, `7414930`, `7414921`, `7414940` — all "man
+  carrying box up staircase") blocked by recorded `7414956`.
+- The **entire `4246xxx` family** (`4246102`, `4246104`, `4246087`, `4246086`, `4246092`, `4246103`, `4246093` —
+  all "couple carrying box on stairs") blocked by recorded `4246098` and `4246119`.
+- Also blocked: `7218483`/`7218532` (near `7218121`/`7218595`/`7218600`), `7217785` (near `7217849`), the
+  `4553xxx`, `4554xxx`, `4568xxx` and `4569xxx` moving-box families, `5805494`/`5805487`/`5805489` (near
+  `5805491`), `32588542`/`32588540` (near `32588548`), `3958953` (near `3958956`), `5353938` (near `5353945`),
+  `5025513` (near `5025669`).
+
+**The consequence is a deliberate change of concept, recorded because it will recur.** With every
+furniture-on-stairs photograph unusable, ART-123's featured image became **the route rather than the act**: a
+residential stairwell with fire extinguishers and an exit sign, which carries the article's argument (the staircase
+*is* the constraint) at least as well as a posed carry would, and supports the escape-route safety point directly.
+**Standing note: when a shoot family is exhausted, change what the image depicts rather than settling for a weaker
+frame of the same subject.**
+
+**Post-download rejections, all caught by opening the file (three of thirteen):**
+- `34263631` (movers loading a truck outside a building) — **Turkish-language shopfront signage** ("ÖZEN BÜFE") and
+  Turkish political posters across the frame, plus people in jackets. A textbook instance of the foreign-signage
+  class named in the 2026-08-13 entry.
+- `4391486` (man loading boxes into a van) — **blue beanie and bare-branched winter trees**, the seasonal-giveaway
+  class from the same entry. Replaced with `7843987`, which is boxes in a van with no people and no season.
+- `6555465` (furnished living room) — a **wall radiator** and Northern-European window joinery. Recorded because
+  radiators are a *new* member of the geographic-giveaway class and are common in furnished-interior stock, which is
+  exactly the pool ART-125 draws on.
+- `4906517` (narrow stairs behind a doorway) — rejected on tone rather than geography: dark, peeling and reading as
+  derelict, which misrepresents the buildings the article describes.
+
+**Intra-batch adjacency check (the 2026-08-12 standing instruction) — run, and it changed a selection.** ART-123 and
+ART-125 both draw on interiors and both had cardboard-box candidates in their pools; ART-123's boxes-on-stairs
+options were dropped entirely so the box imagery sits only on ART-125. Within ART-123 itself, the featured and first
+inline are **both stairwells**, which was the batch's one real duplication risk: they were kept because they are
+opposite views of the subject (looking up a flight along the wall versus looking down the well at the turn), and the
+signature check confirmed it at **43.1**, far above the suspect threshold.
+
+**Perceptual duplicate check (`.imgsig.cjs`) — run and passed.** All 9 new files compared against **every one of the
+395 existing `public/blog/*.webp`** (3,555 comparisons) plus each other. **Zero suspects below the 20 threshold.**
+Closest match across the batch was **28.3** (`repair-replace-or-dispose-appliances-dubai-kitchen-fridge` against
+`hazardous-household-waste-disposal-dubai-featured`, two bright white-walled interiors), comfortably clear of the
+15.0 confirmed-duplicate score and of the 15.5 known false positive.
 
 **`blogContent.ts` was not run through Prettier**, per the trap recorded in the ART-119 entry and the standing
 memory note. The batch is a purely additive diff.
