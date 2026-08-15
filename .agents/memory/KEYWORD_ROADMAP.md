@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 125 |
-| Remaining (Not Published) | 402 |
-| Completion percentage | 23.7% |
+| Published | 128 |
+| Remaining (Not Published) | 399 |
+| Completion percentage | 24.3% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 402 remain after the 2026-08-14 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~119 (82 flipped to Published — see [Sync log](#sync-log); the 2026-08-14 batch was Informational/Comparison only, so this figure is unchanged) |
-| Informational + Comparison remaining | 283 |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 399 remain after the 2026-08-15 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~119 (82 flipped to Published — see [Sync log](#sync-log); the 2026-08-14 and 2026-08-15 batches were both Informational only, so this figure is unchanged) |
+| Informational + Comparison remaining | 280 |
 
-Completion % = Published ÷ (Published + Remaining) = 125 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-14.
+Completion % = Published ÷ (Published + Remaining) = 128 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-15.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (98/500 = 19.6%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 23.7% is "how much of everything we've
-ever identified is live," the registry's 19.6% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (101/500 = 20.2%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 24.3% is "how much of everything we've
+ever identified is live," the registry's 20.2% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -1647,6 +1647,62 @@ newest entry at the end (entries run oldest first, matching the order they were 
     must not be written** under the standing §21 rule, and **C03 #27, C05 #13, C05 #24 and C05 #25 must not be
     written** under the construction/renovation boundary.
 
+- **2026-08-15** — Published ART-126 `is-it-illegal-to-dump-appliances-in-dubai` (**C03 #30**), ART-127
+  `donating-working-appliances-in-dubai` (**C03 #35**) and ART-128 `where-to-sell-broken-appliances-in-dubai`
+  (**C03 #38**), all Priority 3 Informational. All three flipped `Not Published` → `Published`. Summary updated:
+  Published 125→128, Remaining 402→399, Completion 23.7%→24.3%; the registry's roadmap-progress figure moves
+  98→101 of 500 (19.6%→20.2%).
+  - **Followed the previous entry's own "next up" list in order, and it closed out Cluster 03 Priority 3 in full.**
+    C03 #31 `refrigerant removal rules before fridge disposal` was checked first, exactly as instructed, and found
+    blocked: ART-023 `refrigerator-removal-dubai` carries a dedicated H2 "Why Safe Refrigerant Handling Matters"
+    covering the row outright. That left #30, #35 and #38 as the batch's three picks, in cluster order. **Cluster 03
+    Priority 3 has no open row left anywhere** — every P3 row from #20 through #38 is now either Published or a
+    recorded suppression candidate.
+  - **The §21 risk flagged against C03 #30 by the previous entry did not materialise, and it's worth recording why,
+    since the same flag will recur on other legal-sounding rows.** The risk was that answering "is it illegal"
+    would require inventing a specific fine amount or naming an enforcement authority. It didn't: the article states
+    plainly that dumping is illegal and that fines apply, which is the same unquantified pattern already used in
+    over a dozen live articles across multiple clusters, and never fabricates a figure or a body name. The
+    generalisable lesson is that a §21 flag on a legal-sounding query means *check whether the site already has a
+    safe, unquantified way to answer it* before assuming the row is unwritable.
+  - **Two C04 rows from the previous entry's "next up" list were checked this session even though nothing from C04
+    was published, so the finding is recorded here rather than left for a future session to redo.** **C04 #33**
+    `what happens during a house clearance` is blocked by ART-054's own dedicated H2 "How the Day Runs, Room by
+    Room". **C04 #41** `clearing a property remotely from abroad`, the row the previous entry called "the most
+    promising unchecked row in the file," is blocked outright: ART-052 `house-clearance-expats-leaving-uae`'s own
+    `quickAnswer`, title and a dedicated FAQ all state the job can be arranged after the resident has already flown.
+    Both are now annotated in their table rows. **C04 #36, #39 and #40 remain genuinely unchecked** and are the
+    most promising open rows in the cluster: #40 `house clearance and charity donation dubai` in particular has
+    real, unduplicated substance (charity collection lead times, what charities will and won't take, how it's
+    arranged around a clearance booking) scattered across several live articles but owned as a dedicated topic by
+    none of them.
+  - **QA: seven content defects on the first gate run, six of them the recurring "actually" filler and one "very"/
+    "clearly"/"simply" each.** Consistent with the 2026-08-13 and 2026-08-14 entries' finding that the defect tracks
+    drafting order rather than a specific field: this batch's instances landed in an `intro`, a body paragraph, an
+    FAQ question and a `title`/H2 pair, not the same field twice. All fixed before the registries were touched.
+    Second run: **GATE PASS, 0 failures.**
+  - **One in-body link was written with the wrong path and would have shipped as a dead link.** All three articles'
+    links to the appliance-disposal-dubai service page were first written as `/appliance-disposal-dubai`, missing
+    the `/services/` prefix `serviceUrl()` always adds. The build does not error on this, so it was only caught by
+    manually checking every href against `serviceUrl()` before running the QA gate. Recorded as a standing check in
+    `ARTICLE_REGISTRY.md`'s Notable Findings.
+  - **Image pipeline: Pexels/Pixabay direct scraping is blocked again this session** (a Cloudflare challenge on
+    every search page), reversing the 2026-07-26 finding. Fell back to `WebSearch`-based photo-ID discovery, which
+    is slower and rejected far more candidates than usual: a US-style back-alley dumpster with graffiti, a garbage
+    truck already on this file's own rejected list, a retro desk telephone, a phone screen showing an unrelated
+    breakup text thread, a tool pegboard with a visible "SEARS" brand wrench and North American electrical outlets,
+    a laundry room with winter trees visible through the window, and building photos carrying partial business
+    signage or a colour-cast artefact. Full detail, including a version-mismatch `sharp` environment bug and a
+    Node/IPv6 build bug also found and fixed this session, is in `ARTICLE_REGISTRY.md`'s Notable Finding #19.
+    `.imgsig.cjs` passed with **zero suspects** across all 404 existing images, closest match 21.5.
+  - **Next up** (documented order, re-derive it anyway): Priority 2 still has **no open row that is not an owner
+    decision** (C04 #23, C04 #20). Priority 3 is now **exhausted across every cluster, Cluster 03 included**. The
+    queue resumes on cluster order alone at **C04 #36 `what to keep and what to clear`**, then **C04 #39 `clearing a
+    rented villa in dubai`** and **C04 #40 `house clearance and charity donation dubai`** (the strongest of the
+    three on a quick read — see above), before moving to Cluster 05. **C06 #13, C06 #19, C09 #24 and C10 #6 must not
+    be written** under the standing §21 rule, and **C03 #27, C05 #13, C05 #24 and C05 #25 must not be written**
+    under the construction/renovation boundary.
+
 ---
 
 ## Cannibalization guardrails
@@ -1976,15 +2032,15 @@ before publishing, see [Future Service Pages](#future-service-pages)). Phase 2, 
 | 27 | appliance removal for kitchen renovation | Transactional | Medium | 3 | Not Published |
 | 28 | bulk appliance disposal for landlords | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10** — a three-parent block. ART-019 `household-appliance-pickup-dubai` has a dedicated paragraph opening "Between leases, landlords and property managers regularly refresh a unit's appliances", ART-105 `junk-removal-for-property-managers-dubai` owns the whole recurring-portfolio schedule, and ART-094 `move-out-appliance-disposal-dubai` owns the landlord-inventory boundary. Unlike the C01 #22 case, where an overlap of *actor* was judged not to be an overlap of *intent*, here the actor **and** the item **and** the recurrence are all already held. Expansion candidate for ART-019) |
 | 29 | repair vs replace vs dispose appliances | Comparison | Medium | 3 | Published (shipped 2026-08-14 as ART-124 `repair-replace-or-dispose-appliances-dubai`. Verified open at phrase level: `repair or replace` **0 hits**, `worth repairing` **0**, `repair vs` **0** across all three content files. Scoped as a **decision guide that ends before the collection begins** — it carries no preparation section, because ART-019 owns the verbatim H2 "How to Prepare an Appliance for Pickup", and no pricing section, which goes to ART-051. Service-life figures are given as general design-life ranges and the cost threshold is labelled a rule of thumb, with no invented statistic) |
-| 30 | is it illegal to dump appliances in dubai | Informational | Medium | 3 | Not Published |
-| 31 | refrigerant removal rules before fridge disposal | Informational | Medium | 3 | Not Published |
+| 30 | is it illegal to dump appliances in dubai | Informational | Medium | 3 | Published (shipped 2026-08-15 as ART-126 `is-it-illegal-to-dump-appliances-in-dubai`. The "obvious §21 risk" flagged in the 2026-08-14 entry turned out to be about inventing fine amounts or a named authority, not about the topic itself: the article states plainly that dumping is illegal and fines apply, the same unquantified pattern already used across a dozen-plus live articles, and never fabricates a figure or an authority name. Complies with the 2026-07-24 "no Municipality" instruction. Links out to C03 #35 for the direct-handover exception rather than explaining it in full) |
+| 31 | refrigerant removal rules before fridge disposal | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-15** — ART-023 `refrigerator-removal-dubai` carries a **dedicated H2 "Why Safe Refrigerant Handling Matters"**, covering exactly this row: why the gas can't be released, and that it's recovered by a licensed handler before dismantling. **Suppression candidate** pointing at `/blog/refrigerator-removal-dubai`) |
 | 32 | how to prepare an appliance for pickup | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — ART-019 `household-appliance-pickup-dubai` carries a **verbatim H2 of this exact keyword**, "How to Prepare an Appliance for Pickup". ART-124 was written in the same session and deliberately carries no preparation section for this reason, handing the question to ART-019 by link. **Suppression candidate**) |
 | 33 | appliance trade in programs dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** on the **C07 #6 precedent**, the same ground as C02 #34: the query cannot be answered without naming specific retailers' trade-in schemes and their current terms, which cannot be verified or kept current, and a page titled for the query that withholds the list is clickbait under §38. Applies equally to #34 `appliance take back schemes uae`, which is the same query under a synonym) |
 | 34 | appliance take back schemes uae | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — an internal near-duplicate of #33 above and blocked on the identical unverifiable-third-party ground. The two are one row, not two) |
-| 35 | donating working appliances in dubai | Informational | Medium | 3 | Not Published |
+| 35 | donating working appliances in dubai | Informational | Medium | 3 | Published (shipped 2026-08-15 as ART-127 `donating-working-appliances-in-dubai`. Checked against ART-124, which gives donation one `ol` item plus a single FAQ on cosmetic faults and no dedicated section; this article owns the logistics ART-124 never covers, namely which charities can and can't collect large appliances and where a large appliance actually finds a taker in Dubai. Does not repeat ART-124's cosmetic-fault FAQ) |
 | 36 | data wiping before disposing electronics | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — the same block that closed C05 #20 `secure it asset disposal dubai` on 2026-08-04. ART-032 `computer-disposal-dubai` carries a dedicated H2 on the data risk, an eight-step preparation `ol` covering wiping and asset tags, and two FAQs on data destruction, with 35 "wipe" hits sitewide. **Suppression candidate**) |
 | 37 | appliance disposal fees explained | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — ART-051 `appliance-removal-cost-dubai`'s `seoTitle` is "Appliance Removal Cost Dubai: What Sets the Price", which is this row. **Suppression candidate**) |
-| 38 | where to sell broken appliances in dubai | Informational | Medium | 3 | Not Published |
+| 38 | where to sell broken appliances in dubai | Informational | Medium | 3 | Published (shipped 2026-08-15 as ART-128 `where-to-sell-broken-appliances-in-dubai`. Differentiated from ART-051 (prices removal, not resale) and ART-048 `scrap-metal-removal-dubai` (owns the metal-recovery destination in full; this article links up to it rather than restating). Carries no removal-pricing content of its own) |
 | 39 | water dispenser disposal dubai | Transactional | Low | 4 | Not Published |
 | 40 | vacuum cleaner disposal dubai | Transactional | Low | 4 | Not Published |
 | 41 | game console and gaming pc disposal dubai | Transactional | Medium | 4 | Not Published |
@@ -2035,7 +2091,7 @@ Pillar: `/house-clearance-dubai/` (**live** — expand, don't rebuild). Phase 2,
 | 30 | bedroom clearance dubai | Transactional | Medium | 3 | Published (shipped 2026-08-12 as ART-117 `bedroom-clearance-dubai`. **This row had never been checked in any prior session** — it appears nowhere in this Sync log and was surfaced only by re-deriving the selection order from the rule instead of resuming from the previous entry's "next up" note, which pointed straight at Cluster 05 and skipped it. Taken on the C05 #21 precedent: "bedroom clearance" returns **one hit sitewide, in alt text**, and the phrase appears in no tag, title, `seoTitle`, slug or meta description. Nearest coverage is an H2 "Preparing Your Bedroom for Collection" on ART-025 and ART-026, but both are preparation sections inside single-item articles, a different intent from clearing the room as a unit. Area and service `seoTitle`s were grepped per the 2026-08-10 rule: all 17 clearance-bearing area titles are property-type (villa, townhouse, garden), never room-scoped. Organised around **sequence** — the bedroom is the one room that cannot be cleared early because somebody sleeps in it until handover morning) |
 | 31 | loft and store room clearance dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-13**, exactly as the previous entry predicted for the loft half and for a reason it did not anticipate on the store-room half. The loft half is a **contradiction block**, the same category as C04 #19 basement: ART-070 states in its own body "There is no basement or loft. A villa here has no cellar and no usable roof space", and publishing an article premised on Dubai lofts would contradict a live page, which `ARTICLE_STANDARDS.md` §14 forbids outright. The eight "loft" hits sitewide are otherwise all **loft beds**, a different referent. The store-room half then fails on its own: "store room" and "storeroom" return 164 combined hits, and ART-104 `maid-room-clearance-dubai` is organised around the room's **two lives, staff accommodation versus overflow store**, while ART-062 carries an FAQ on items left in the storeroom. Neither half is writable. **Suppression candidate**) |
 | 32 | house clearance vs junk removal | Comparison | Medium | 3 | Published (shipped 2026-08-14 as ART-125 `house-clearance-vs-junk-removal-dubai`, and the row is **sanctioned by this file's own guardrails table**, which has kept `house clearance dubai` and `full house junk removal dubai` differentiated since the source PDF. Verified open: `house clearance vs`, `vs junk removal` and `difference between a house clearance` all return **0 hits**. Organised around *who decides what goes* rather than how much leaves, takes neither head term as a bare keyword, and carries no pricing figures, handing those to ART-002 and ART-055) |
-| 33 | what happens during a house clearance | Informational | Medium | 3 | Not Published |
+| 33 | what happens during a house clearance | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-15** — ART-054 `full-house-clearance-dubai` carries a dedicated H2 "**How the Day Runs, Room by Room**", which narrates the clearance from the crew's side and is this row verbatim. **Suppression candidate** pointing at `/blog/full-house-clearance-dubai`) |
 | 34 | how long does a house clearance take | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — ART-054 `full-house-clearance-dubai` carries a dedicated H2 "**How Long a Full Clearance Takes by Property Size**", which is this row verbatim. **Suppression candidate**) |
 | 35 | how to prepare for a house clearance | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — ART-095 `house-clearance-checklist-dubai` is this row, at `title` level: "House Clearance Checklist for Dubai: **What to Do Before the Crew Arrives**", organised as staged preparation. **Suppression candidate**) |
 | 36 | what to keep and what to clear | Informational | Medium | 3 | Not Published |
@@ -2043,7 +2099,7 @@ Pillar: `/house-clearance-dubai/` (**live** — expand, don't rebuild). Phase 2,
 | 38 | how to find a trustworthy clearance company | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — the same block that closed C01 #17 and #31: ART-001 carries the verbatim H2 "How to Choose a Reliable Junk Removal Company in Dubai" and nine articles repeat the pattern with different nouns. Consolidating those into one canonical page is the defensible move, not a tenth competing URL) |
 | 39 | clearing a rented villa in dubai | Informational | Medium | 3 | Not Published |
 | 40 | house clearance and charity donation dubai | Informational | Medium | 3 | Not Published |
-| 41 | clearing a property remotely from abroad | Informational | Medium | 3 | Not Published |
+| 41 | clearing a property remotely from abroad | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-15, confirming the risk the 2026-08-14 entry flagged.** ART-052 `house-clearance-expats-leaving-uae` carries this outright: its own `quickAnswer` states the job "can be arranged remotely if you have already flown," a dedicated FAQ ("A property can be cleared after you have flown, provided access, a written brief and completion photos are agreed first"), and the title/excerpt frame the whole article around clearing a home "even if you have already flown." ART-075 and ART-083 also touch remote/overseas coordination for their own scenarios. **Suppression candidate** pointing at `/blog/house-clearance-expats-leaving-uae`) |
 | 42 | penthouse clearance dubai | Transactional | Low | 4 | Not Published |
 | 43 | house clearance vs decluttering service | Comparison | Medium | 4 | Not Published |
 | 44 | dealing with sentimental items during clearance | Informational | Low | 4 | Not Published |

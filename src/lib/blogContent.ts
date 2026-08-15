@@ -37133,7 +37133,708 @@ const houseClearanceVsJunkRemovalDubai: BlogPost = {
   ],
 };
 
+const isItIllegalToDumpAppliancesInDubai: BlogPost = {
+  slug: "is-it-illegal-to-dump-appliances-in-dubai",
+  title: "Is It Illegal to Dump Appliances in Dubai?",
+  excerpt:
+    "Leaving a fridge or washing machine by the bins is not a grey area. Here's what counts as illegal dumping in Dubai, why appliances are treated differently, and the legal route instead.",
+  seoTitle: "Is It Illegal to Dump Appliances in Dubai? | The Rules",
+  seoDescription:
+    "Leaving a fridge or washing machine by the bins counts as illegal dumping in Dubai. Here's what the rules cover and the legal route instead.",
+  featuredImage: "/blog/is-it-illegal-to-dump-appliances-in-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty modern apartment hallway with dark wood doors, grey walls and a white brick accent wall leading to a front door",
+  category: "Guides",
+  tags: [
+    "illegal dumping Dubai",
+    "appliance disposal rules Dubai",
+    "fly tipping Dubai",
+    "appliance collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-15",
+  updatedAt: "2026-08-15",
+  intro:
+    "Yes, leaving an old fridge, washing machine or any other appliance beside the communal bins, in a stairwell or on an empty plot is illegal dumping under Dubai's waste rules. This guide covers what counts as dumping, why appliances are treated more strictly than a bag of household rubbish, and what the legal route looks like. It also covers who ends up responsible when an appliance is found dumped, and the one situation that isn't dumping at all.",
+  quickAnswer:
+    "Yes. Leaving a fridge, washing machine or any other appliance beside communal bins, in a stairwell, car park or on an empty plot counts as illegal dumping in Dubai, and it can bring fines traced back to the resident or unit. The legal route is a booked appliance collection or your building's approved bulky-item process.",
+  body: [
+    { kind: "h2", text: "Yes, Dumping an Appliance Is Illegal in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "The direct answer is yes. Setting a fridge, washing machine, air conditioner or any other appliance down outside a proper collection route is illegal dumping, whether it ends up beside a bin room, in a stairwell, or on a patch of empty land.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This isn't a grey area that depends on the building or the community. Every layer of Dubai's waste rules, from the emirate level down to your own building's bin room policy, excludes appliances from general waste and treats leaving one outside that system as an offence.",
+      ],
+    },
+
+    { kind: "h2", text: "What Counts as Dumping an Appliance" },
+    {
+      kind: "p",
+      spans: [
+        "Dumping covers more situations than people expect, and most of them don't feel like dumping at the time.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Leaving a fridge or washing machine next to the communal bins instead of inside them, since it was never going to fit inside them in the first place.",
+        "Setting an appliance down in a stairwell, corridor or car park to deal with later.",
+        "Placing one on an empty plot or patch of waste ground near a villa community such as Arabian Ranches or The Springs.",
+        "Handing an appliance to an informal scrap collector who has no licence and no fixed collection route.",
+        "Leaving an appliance outside your villa gate on a day that isn't your community's scheduled bulky collection.",
+      ],
+    },
+
+    { kind: "h2", text: "Why Appliances Are Held to a Stricter Standard" },
+    {
+      kind: "p",
+      spans: [
+        "A bag of kitchen waste and an old washing machine aren't judged by the same rule, and there are real reasons for the gap.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Weight and hazard",
+          text: "An appliance is heavy enough to injure whoever eventually has to move it, and several types still hold water, electricity or pressurised gas that a bag of rubbish never does.",
+        },
+        {
+          label: "Refrigerant and hazardous components",
+          text: "Fridges, freezers and air conditioners contain refrigerant gases that need recovering by a licensed handler rather than released into the air by leaving a unit to corrode outdoors.",
+        },
+        {
+          label: "Recoverable material",
+          text: "Every appliance holds metal, plastics and electronics meant for a proper recycling stream rather than left to rust in the open or buried with general waste.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/is-it-illegal-to-dump-appliances-in-dubai-corroded-metal.webp",
+      alt: "Close-up of a weathered metal surface with peeling blue-green paint and dark orange rust spreading across cracked layers",
+      caption:
+        "Left outside instead of collected, a casing corrodes fast in Dubai's heat and humidity, well before anyone gets around to moving it.",
+    },
+
+    { kind: "h2", text: "Who Is Responsible, and How It Gets Traced Back" },
+    {
+      kind: "p",
+      spans: [
+        "Responsibility usually lands with whoever left the appliance, not with the property or the building generally. A tenant who dumps a fridge is the one who answers for it, and a landlord is responsible only for how a clearance they arranged themselves disposes of what it removes.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tracing an appliance back to a unit is easier than people assume. In towers across Dubai Marina and JVC, bin rooms and communal areas are routinely covered by CCTV, and that footage, alongside delivery records and a neighbour's report, is exactly what connects a dumped item back to whoever left it. Building management typically escalates a repeated problem rather than letting it continue.",
+      ],
+    },
+
+    { kind: "h2", text: "The Legal Route for an Old Appliance" },
+    {
+      kind: "p",
+      spans: [
+        "Every appliance excluded from general waste has a legal route that takes about as much effort as dumping it, minus the risk.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Situation", "Legal route"],
+      rows: [
+        [
+          "A single old appliance to remove",
+          "Book a licensed collection that lifts it directly from inside your home",
+        ],
+        [
+          "Several appliances during a move or refit",
+          "Arrange one bulky collection sized to the load instead of several trips",
+        ],
+        [
+          "An appliance that still works",
+          "Hand it directly to its next owner instead of routing it through disposal",
+        ],
+        [
+          "Unsure whether an operator is licensed",
+          "Ask before booking; a legitimate company confirms it without hesitation",
+        ],
+      ],
+      caption: "None of these routes take longer than carrying the appliance to an empty plot yourself.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A licensed collection also solves the access problem dumping doesn't. An appliance coming down several floors or out of a villa gate needs disconnection and careful handling either way, so paying for that once through a proper booking removes the reason to leave it outside instead. Full detail on how a booking works is in ",
+        { text: "household appliance pickup", href: "/blog/household-appliance-pickup-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Giving an Appliance Directly to Someone Isn't Dumping" },
+    {
+      kind: "p",
+      spans: [
+        "One situation confuses people, and it's worth separating from everything above. Handing a working appliance directly to a neighbour, a community group or a buyer who collects it themselves isn't dumping. It's a private handover between two people, and it's the fastest, cheapest way to get a working appliance out of a property.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The difference is that someone has agreed to take it before it leaves your hands. Leaving it somewhere on the assumption that a person might is what turns the same appliance into a dumping case. The mechanics of a direct handover, including where a taker turns up, are covered in ",
+        { text: "donating a working appliance", href: "/blog/donating-working-appliances-in-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "If You've Already Left One Somewhere" },
+    {
+      kind: "ol",
+      items: [
+        "Remove it as soon as possible rather than waiting to see whether anyone reports it.",
+        "Tell your building or community management before they find it themselves, since a quick fix reads differently to a repeated pattern.",
+        "Book a proper collection for the same item rather than moving it to a second informal spot.",
+        "If it belongs to a neighbour or a previous resident, report it rather than dealing with someone else's appliance yourself.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A single mistake corrected quickly rarely becomes a real problem. What building management and the wider rules are built to catch is the pattern, not the one-off.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Leaving any appliance outside a proper collection route counts as illegal dumping, wherever it ends up.",
+    "Appliances are excluded from general waste for safety, environmental and material reasons a household bin was never built to handle.",
+    "Responsibility usually lands with whoever left the appliance, and tracing it back is easier than most people assume.",
+    "A booked collection or a direct handover both take about the same effort as dumping, without the risk.",
+    "Correcting a mistake quickly matters more than the mistake itself.",
+  ],
+  faqs: [
+    {
+      q: "Is it illegal to leave an old fridge by the communal bins in Dubai?",
+      a: "Yes. A fridge is too large and too hazardous for a household bin, and leaving it beside one instead of booking a collection counts as illegal dumping.",
+    },
+    {
+      q: "Can I get fined for dumping a broken washing machine?",
+      a: "Yes, fines apply to illegal dumping in Dubai, and they can be traced back to the unit or resident responsible through delivery records, CCTV or a neighbour's report.",
+    },
+    {
+      q: "Is giving my old appliance to a scrap collector considered dumping?",
+      a: "Not if the collector is licensed and takes the appliance directly from you. It becomes a problem only if the appliance is left somewhere for an unlicensed collector to find later.",
+    },
+    {
+      q: "Does leaving an appliance on an empty plot count as dumping?",
+      a: "Yes. An empty plot isn't a legal disposal route, and leaving any appliance there is treated the same as leaving it beside a bin room.",
+    },
+    {
+      q: "If a tenant dumps an appliance, is the tenant or the landlord responsible?",
+      a: "The tenant, in almost every case, since they're the one who left the item. A landlord becomes responsible only for appliances left behind during a clearance they arranged themselves.",
+    },
+    {
+      q: "What is the legal way to get rid of an old appliance in Dubai?",
+      a: "Book a licensed appliance collection that takes it directly from inside your home, or hand a working unit to someone who has agreed to take it. Leaving it anywhere unattended is not legal.",
+    },
+    {
+      q: "Is it illegal to put an appliance outside my villa gate for collection?",
+      a: "Only outside your community's scheduled bulky collection day. Outside that window, an appliance left at the gate is functionally the same as dumping it.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Dumping an appliance rarely saves real time over booking a proper collection. It just moves the effort from you to whoever has to trace it, remove it and deal with the consequences afterward.",
+    ],
+    [
+      "If you're clearing an appliance that still works, ",
+      { text: "donating it directly", href: "/blog/donating-working-appliances-in-dubai" },
+      " usually gets it gone faster than any collection could. For everything else, a licensed appliance removal is exactly the route the rules point toward.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About Getting an Old Appliance Collected",
+    paragraphs: [
+      [
+        "Send us a photo of what needs to go and where it is, and we'll confirm the price and a collection window before anyone arrives.",
+      ],
+      [
+        "WhatsApp Us for the fastest response, Call Now if you'd rather talk it through, or Book a Pickup for a fridge, washing machine or any other appliance ready to leave.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+  ],
+  relatedArticles: [
+    "household-appliance-pickup-dubai",
+    "donating-working-appliances-in-dubai",
+    "dubai-waste-disposal-rules",
+  ],
+};
+
+const donatingWorkingAppliancesDubai: BlogPost = {
+  slug: "donating-working-appliances-in-dubai",
+  title: "Donating a Working Appliance in Dubai: What Works",
+  excerpt:
+    "Traditional charities rarely have the logistics to collect a fridge or washing machine. Here's how a working appliance finds its next owner in Dubai, and when to stop waiting.",
+  seoTitle: "Donating a Working Appliance in Dubai | What Works",
+  seoDescription:
+    "Most charities in Dubai can't collect a fridge or washing machine. Here's how to donate a working appliance, and when to book a collection instead.",
+  featuredImage: "/blog/donating-working-appliances-in-dubai-featured.webp",
+  featuredImageAlt:
+    "Close-up of a hand wiping the inside of an open mint-green microwave with a folded green cloth on a wooden kitchen counter",
+  category: "Guides",
+  tags: [
+    "donating appliances Dubai",
+    "give away appliance Dubai",
+    "working appliance donation Dubai",
+    "second-hand appliances Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-15",
+  updatedAt: "2026-08-15",
+  intro:
+    "A working appliance is worth more handed to its next owner than routed through disposal, but the obvious first step, calling a charity, rarely works for anything larger than a microwave. This guide covers where a working fridge, washing machine or small appliance finds a taker in Dubai, how to get it ready, and how long to wait before switching to a collection instead.",
+  quickAnswer:
+    "A working appliance is best donated directly, since most charities in Dubai can't collect large items like fridges or washing machines. List it in a building group, a community WhatsApp group, or a marketplace 'free' listing, and allow about a week before your moving date. If nobody responds in time, book a collection instead.",
+  body: [
+    { kind: "h2", text: "A Working Appliance Is Worth More Donated Than Recycled" },
+    {
+      kind: "p",
+      spans: [
+        "Recycling recovers the metal and components inside an appliance. Donation keeps the whole thing in use, which is worth more to everyone involved: the next owner gets a functioning fridge or washing machine for nothing, and you skip the cost and effort of a collection entirely.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai's turnover works in your favour here. New arrivals furnish a home from nothing several times a year in any given building, and a free, working appliance solves a real problem for someone who would otherwise be buying new.",
+      ],
+    },
+
+    { kind: "h2", text: "What a Traditional Charity Will and Won't Take" },
+    {
+      kind: "p",
+      spans: [
+        "Calling a charity is the instinct most people reach for first, and it works well for some categories and poorly for others.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Charities usually take",
+          text: "Small, light items: microwaves, kettles, toasters, fans and anything one person can carry to a drop-off point without help.",
+        },
+        {
+          label: "Charities usually can't take",
+          text: "Fridges, washing machines, ovens and anything needing two people or a trolley, since collecting and storing large appliances is a logistics problem most charities aren't set up to solve.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This isn't a lack of willingness. A charity built around clothing and small household goods doesn't have the van, the storage space or the staff to move a washing machine, and asking one to collect a fridge usually ends in a polite no.",
+      ],
+    },
+
+    { kind: "h2", text: "Where a Large Appliance Finds a Taker in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "For anything too big for a charity to collect, the fastest route is a direct handover rather than an organisation in the middle.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Your building's community WhatsApp or Telegram group, where a free listing for a working fridge or washing machine usually gets a response within a day.",
+        "A neighbourhood Facebook group covering your area, which works especially well in villa communities such as Arabian Ranches or Al Furjan where turnover is high.",
+        "Dubizzle or Facebook Marketplace, listed as 'free to collector' rather than for sale, which moves faster than a priced listing and skips negotiation entirely.",
+        "Outgoing colleagues or building staff, who often know someone furnishing a home from nothing and welcome the offer directly.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/donating-working-appliances-in-dubai-kitchen-appliances.webp",
+      alt: "Bright modern kitchen with a stainless steel oven, gas hob, kettle, coffee machine and open shelving stacked with crockery",
+      caption: "Large kitchen appliances like these take longer to place than a small one, so list them as early as possible.",
+    },
+
+    { kind: "h2", text: "Getting an Appliance Ready to Give Away" },
+    {
+      kind: "p",
+      spans: [
+        "A listing moves faster when the appliance is genuinely ready to collect, not just described as working.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Clean it inside and out before photographing it. A tidy appliance photographs as more valuable than an identical dirty one.",
+        "Test it through a full cycle if it's a washing machine, or a full cooling cycle overnight if it's a fridge, so you can honestly confirm it works.",
+        "Photograph any cosmetic fault rather than leaving it out of the listing. A dent or a scratch rarely stops someone taking a free, working appliance.",
+        "Note the size and any access constraint, such as a narrow doorway or a lift booking the collector will need to arrange.",
+        "Disconnect it only once a collection time is confirmed, so it stays usable if a first arrangement falls through.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/donating-working-appliances-in-dubai-countertop-appliances.webp",
+      alt: "Black SMEG toaster and kettle on a dark marble kitchen counter beneath open shelving holding a black pot and two ceramic cups",
+      caption: "A small, clean countertop appliance like this is usually claimed within a day of listing it.",
+    },
+
+    { kind: "h2", text: "How Long to Wait Before You Book a Collection Instead" },
+    {
+      kind: "p",
+      spans: [
+        "A small appliance in good condition is usually claimed within a day or two of listing it. A large one, particularly a fridge or washing machine, can take closer to a week, since a taker needs their own transport or trolley sorted before they can collect.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you're working against a moving date, list the appliance as soon as you know it's going, not once packing starts. That gives donation the runway it needs before the deadline forces a decision either way.",
+      ],
+    },
+
+    { kind: "h2", text: "When Donation Isn't Realistic" },
+    {
+      kind: "p",
+      spans: [
+        "Not every working appliance is worth trying to place, and it's worth recognising the cases early rather than losing days to a listing nobody answers.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "The moving date is days away and nobody has responded to the listing yet.",
+        "The appliance is old enough that a taker would likely decline it even working, which is common with anything nearing the end of its typical service life.",
+        "The model is unusual or oversized in a way that limits who can take it, such as a commercial-sized unit from a serviced apartment.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "None of that means the appliance has to go to waste. Where a working appliance doesn't find a taker in time, a licensed ",
+        { text: "appliance collection", href: "/services/appliance-disposal-dubai" },
+        " still routes it toward recycling rather than general disposal, and a booking can usually be arranged on short notice.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Traditional charities take small appliances well and large ones rarely, since collection and storage is the real limit.",
+    "A building or community group finds a taker for a large appliance faster than a charity or a priced listing usually can.",
+    "List an appliance as soon as you know it's leaving, not once a moving date is close.",
+    "A small appliance is typically claimed within a day or two; a large one can take up to a week.",
+    "An appliance that doesn't find a taker in time still has a recycling route, not just disposal.",
+  ],
+  faqs: [
+    {
+      q: "Do charities in Dubai collect old fridges or washing machines?",
+      a: "Rarely. Most charities can take small items like microwaves or kettles, but collecting and storing a fridge or washing machine is beyond what their vans and storage space can handle.",
+    },
+    {
+      q: "What's the fastest way to give away a working appliance in Dubai?",
+      a: "A building or community WhatsApp group. A free listing there usually reaches someone in the same building or nearby within a day, faster than a charity or a priced marketplace listing.",
+    },
+    {
+      q: "Should I test an appliance before listing it as working?",
+      a: "Yes. Run a washing machine through a full cycle and let a fridge cool overnight before listing it, so the listing is accurate and you avoid a wasted handover.",
+    },
+    {
+      q: "Is it safe to give away an appliance without the original box or receipt?",
+      a: "Yes. Neither is expected for a free, working appliance. What matters to a taker is that it runs and that collection is straightforward.",
+    },
+    {
+      q: "Do I need to disconnect the appliance before someone collects it?",
+      a: "Not until a collection time is confirmed. Leaving it connected keeps it usable in case a first arrangement falls through.",
+    },
+    {
+      q: "How long should I wait for a donation taker before giving up?",
+      a: "About a day or two for a small appliance, and up to a week for something large like a fridge or washing machine. List early if you're working to a moving date.",
+    },
+    {
+      q: "What happens to a working appliance that doesn't find a taker?",
+      a: "It still doesn't need to go to landfill. A booked appliance collection routes working units toward recycling or resale streams rather than general disposal.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Donation works best in Dubai when it skips the middleman. A direct listing to a neighbour, a community group or a marketplace almost always beats waiting on a charity that was never built to move a washing machine.",
+    ],
+    [
+      "Once the deadline is closer than the response, switch to a booked ",
+      { text: "appliance collection", href: "/services/appliance-disposal-dubai" },
+      " rather than letting a good appliance sit unused until it turns into a disposal problem instead of a donation.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team If a Working Appliance Runs Out of Time",
+    paragraphs: [
+      [
+        "If a donation listing hasn't found a taker and your moving date is close, we can collect the appliance and route it for recycling or resale instead of leaving it behind.",
+      ],
+      [
+        "WhatsApp Us a photo and your timeline, Call Now to talk it through, or Schedule a Pickup for the date you need it gone.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "repair-replace-or-dispose-appliances-dubai",
+    "appliance-removal-cost-dubai",
+    "is-it-illegal-to-dump-appliances-in-dubai",
+  ],
+};
+
+const whereToSellBrokenAppliancesDubai: BlogPost = {
+  slug: "where-to-sell-broken-appliances-in-dubai",
+  title: "Where to Sell a Broken Appliance in Dubai (and When You Can't)",
+  excerpt:
+    "A broken appliance is a hard sell, but it isn't worthless. Here's who buys one in Dubai, what to expect, and when recycling is the honest next step.",
+  seoTitle: "Where to Sell a Broken Appliance in Dubai | Real Options",
+  seoDescription:
+    "Most broken appliances don't sell to households. Here's who buys one in Dubai, for parts or scrap, what to expect, and when to recycle instead.",
+  featuredImage: "/blog/where-to-sell-broken-appliances-in-dubai-featured.webp",
+  featuredImageAlt:
+    "Technician in a blue t-shirt wearing magnifying loupe glasses, using a screwdriver to repair the open circuit board of a small appliance on a cluttered workbench",
+  category: "Guides",
+  tags: [
+    "sell broken appliance Dubai",
+    "broken appliance for parts Dubai",
+    "scrap appliance Dubai",
+    "faulty appliance disposal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-15",
+  updatedAt: "2026-08-15",
+  intro:
+    "Most broken appliances don't sell to a household buyer, because nobody wants to pay for a fault they can't test in person. This guide covers who buys a broken appliance in Dubai, for parts or for scrap, what kind of return to expect, and when the honest answer is to recycle it instead of trying to sell it.",
+  quickAnswer:
+    "Most broken appliances have little resale value in Dubai, since a buyer can't test a fault they haven't seen in person. The realistic market is 'for parts' listings on Dubizzle or Facebook Marketplace, aimed at repair technicians rather than households. If nobody responds within a few days, recycling or a booked collection is the honest next step.",
+  body: [
+    { kind: "h2", text: "Why a Broken Appliance Is a Hard Sell" },
+    {
+      kind: "p",
+      spans: [
+        "A household buyer wants an appliance that works the day it arrives, and a broken one can't offer that. Photos and a description can't prove a compressor still runs or a drum still spins, so most buyers scroll straight past a listing for anything described as faulty.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The exception is anyone who wants the appliance for something other than using it whole: a technician sourcing a part, or a scrap buyer interested in the metal rather than the function. Selling to that narrower audience means pricing and describing the item differently from a working one.",
+      ],
+    },
+
+    { kind: "h2", text: "Who Buys a Broken Appliance in Dubai" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Repair technicians and small workshops",
+          text: "Looking for a specific working part, such as a compressor, a motor, a control board or a door seal, rather than the whole appliance.",
+        },
+        {
+          label: "Scrap metal buyers",
+          text: "Paying for the metal content once an appliance is collected, not for the appliance as a functioning unit.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Both groups look at the appliance differently from a household buyer, which is exactly why a listing aimed at them needs to say 'for parts' or 'for scrap' rather than 'faulty, as is'. Where the metal itself ends up once it's collected is covered in ",
+        { text: "scrap metal removal", href: "/blog/scrap-metal-removal-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Listing a Broken Appliance for Parts" },
+    {
+      kind: "p",
+      spans: [
+        "A for-parts listing works the same way whether it's posted from an apartment in Business Bay or a villa in Arabian Ranches.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "State the fault in the first line, not buried at the end. A technician searching for parts is looking for exactly that fault.",
+        "Include the brand and model number if you have it, since a part buyer is matching against their own repair, not browsing generally.",
+        "Photograph the fault itself alongside the whole appliance, so a buyer can judge whether the part they need is intact.",
+        "Price it low and say so upfront. A for-parts listing priced like a working appliance won't move.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/where-to-sell-broken-appliances-in-dubai-listing-online.webp",
+      alt: "Man sitting on a grey sofa in a minimalist living room, typing on a laptop resting on his lap",
+      caption: "A clear, upfront listing gets a for-parts response faster than a vague 'faulty, as is' post ever does.",
+    },
+
+    { kind: "h2", text: "What Return to Expect" },
+    {
+      kind: "p",
+      spans: [
+        "Set expectations before listing, and the process is far less frustrating. A for-parts sale on a large appliance typically returns a small fraction of what a working unit would fetch, and only for models still common enough that a technician is actively sourcing parts for them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Scrap value is smaller still and is based on weight and metal type rather than the appliance itself, which is why it's usually a fallback rather than a first choice. Small appliance repair workshops cluster in Dubai's industrial districts such as Al Quoz, and a listing with clear photos of the fault saves a technician there a wasted trip out to see it.",
+      ],
+    },
+
+    { kind: "h2", text: "When Selling Isn't the Right Call" },
+    {
+      kind: "ul",
+      items: [
+        "The fault involves a refrigerant leak, water damage to internal electronics, or exposed wiring, all of which make the unit unsafe to move or store informally.",
+        "The model is old enough that no technician is sourcing parts for it anymore.",
+        "You need the appliance gone quickly and don't have days to wait on a for-parts listing to attract a buyer.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In any of these cases, recycling through a booked collection gets the same metal recovered without the wait or the safety risk of an informal sale.",
+      ],
+    },
+
+    { kind: "h2", text: "Selling for Parts vs Scrapping vs Booking a Collection" },
+    {
+      kind: "table",
+      headers: ["", "For parts", "Scrap", "Booked collection"],
+      rows: [
+        [
+          "Best for",
+          "A working component in an otherwise dead unit",
+          "Pure metal value once nothing else is usable",
+          "Anything you need gone on a schedule",
+        ],
+        [
+          "Typical return",
+          "Small, and only for common models",
+          "Smallest, based on weight alone",
+          "None, but no wait either",
+        ],
+        [
+          "Time to result",
+          "Days, if a technician is searching for that part",
+          "Same-day once a buyer is found",
+          "Same-day or next-day, booked directly",
+        ],
+      ],
+      caption: "Selling and scrapping both take longer than booking a collection, and neither guarantees a buyer.",
+    },
+  ],
+  keyTakeaways: [
+    "A broken appliance rarely sells to a household buyer, since nobody wants to pay for a fault they can't test.",
+    "The real market is technicians sourcing parts and scrap buyers paying for metal, not general resale.",
+    "State the fault upfront in any listing; it's what a for-parts buyer is searching for.",
+    "Refrigerant leaks, water-damaged electronics and exposed wiring should skip selling entirely and go straight to a licensed collection.",
+    "A booked collection is the only option with a guaranteed result and no wait.",
+  ],
+  faqs: [
+    {
+      q: "Can I sell a fridge that no longer cools?",
+      a: "Not to a household buyer. A technician may buy it for parts such as the compressor or thermostat, and a scrap buyer will pay for the metal, but neither pays what a working fridge would fetch.",
+    },
+    {
+      q: "Do scrap buyers pay for broken appliances in Dubai?",
+      a: "Yes, but for the metal content by weight rather than for the appliance as a whole. It's the smallest return of the available options.",
+    },
+    {
+      q: "Is it worth listing a broken washing machine online?",
+      a: "Only if you price and describe it as for parts. A washing machine listed as broken with no context rarely gets a response.",
+    },
+    {
+      q: "Should I mention the fault when listing a broken appliance?",
+      a: "Always, and in the first line. A part buyer is searching for that specific fault, so leaving it out just wastes everyone's time.",
+    },
+    {
+      q: "Can I sell an appliance with a refrigerant leak?",
+      a: "No. A refrigerant leak makes an appliance unsafe to store or move informally, so recycling through a licensed collection is the right route, not a private sale.",
+    },
+    {
+      q: "What's the fastest way to get rid of a broken appliance nobody wants to buy?",
+      a: "Book a collection. It removes the appliance on a schedule and still routes any recoverable metal to recycling, without waiting on a buyer who may never appear.",
+    },
+    {
+      q: "Is scrap value ever worth more than selling for parts?",
+      a: "Rarely. A working part is usually worth more to a technician than the same appliance's metal is worth to a scrap buyer, so try a for-parts listing first if the model is common enough.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Selling a broken appliance can work, but only for the right model and the right kind of buyer, and it always takes longer than a household sale would.",
+    ],
+    [
+      "Where the fault makes it unsafe, or the wait isn't worth it, a booked ",
+      { text: "appliance collection", href: "/services/appliance-disposal-dubai" },
+      " gets the same result without the delay.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About a Broken Appliance",
+    paragraphs: [
+      [
+        "If a broken appliance isn't worth trying to sell, or the listing has run its course, we can collect it directly and route anything recoverable to the right stream.",
+      ],
+      [
+        "WhatsApp Us a photo of the fault, Call Now to talk through the options, or Book a Pickup for a straightforward collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "scrap-metal-removal-dubai",
+    "repair-replace-or-dispose-appliances-dubai",
+    "appliance-removal-cost-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  isItIllegalToDumpAppliancesInDubai,
+  donatingWorkingAppliancesDubai,
+  whereToSellBrokenAppliancesDubai,
   filingCabinetDisposalDubai,
   conferenceTableRemovalDubai,
   schoolFurnitureRemovalDubai,

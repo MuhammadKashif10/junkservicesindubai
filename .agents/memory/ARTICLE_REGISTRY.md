@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 125 |
-| Published Articles | 125 |
+| Total Articles | 128 |
+| Published Articles | 128 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 19.6% (98 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 20.2% (101 / 500) |
 
-**Why "Completion Percentage" isn't just 125/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 125 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **98** target
+**Why "Completion Percentage" isn't just 128/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 128 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **101** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 98/500 as the honest "roadmap
-progress" figure; use 125 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 101/500 as the honest "roadmap
+progress" figure; use 128 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -178,6 +178,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-123 | heavy furniture removal without lift | heavy-furniture-removal-without-lift-dubai | C02 | Published | 2026-08-14 | 2026-08-14 | 1,501 |
 | ART-124 | repair vs replace vs dispose appliances | repair-replace-or-dispose-appliances-dubai | C03 | Published | 2026-08-14 | 2026-08-14 | 1,409 |
 | ART-125 | house clearance vs junk removal | house-clearance-vs-junk-removal-dubai | C04 | Published | 2026-08-14 | 2026-08-14 | 1,189 |
+| ART-126 | is it illegal to dump appliances in dubai | is-it-illegal-to-dump-appliances-in-dubai | C03 | Published | 2026-08-15 | 2026-08-15 | 1,168 |
+| ART-127 | donating working appliances in dubai | donating-working-appliances-in-dubai | C03 | Published | 2026-08-15 | 2026-08-15 | 1,034 |
+| ART-128 | where to sell broken appliances in dubai | where-to-sell-broken-appliances-in-dubai | C03 | Published | 2026-08-15 | 2026-08-15 | 887 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -5191,6 +5194,148 @@ memory note. The batch is a purely additive diff.
 
 ---
 
+### ART-126 — is-it-illegal-to-dump-appliances-in-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | is it illegal to dump appliances in dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #30, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/is-it-illegal-to-dump-appliances-in-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-15 |
+| Last Updated Date | 2026-08-15 |
+| Internal Links Added | 7 (3 services + 4 areas) + 3 relatedArticles + 2 in-body links (`/blog/household-appliance-pickup-dubai`, `/blog/donating-working-appliances-in-dubai`) |
+| Related Service Pages | appliance-disposal-dubai, waste-removal-dubai, junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, the-springs |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/is-it-illegal-to-dump-appliances-in-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Is It Illegal to Dump Appliances in Dubai? \| The Rules (54 chars) |
+| Meta Description | Leaving a fridge or washing machine by the bins counts as illegal dumping in Dubai. Here's what the rules cover and the legal route instead. (140 chars) |
+| Word Count | 1,168 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 03 #30, next in the roadmap's own documented cluster-order sequence after #29 (Published) and #31 (blocked — see roadmap sync log). The row was flagged in the roadmap as carrying "obvious §21 risk," which on inspection meant the risk of inventing specific fine amounts or a named enforcing authority, not that the topic itself was unwritable: the article states plainly that dumping is illegal and that fines apply, the same unquantified pattern already used in over a dozen live articles (e.g. ART-001, ART-008, ART-009), and never invents a figure, a bylaw number or an authority name. Follows the 2026-07-24 standing instruction to avoid the word "Municipality" (verified 0 hits). Differentiated from **ART-127**: this article's "Giving an Appliance Directly to Someone Isn't Dumping" section states the direct-handover exception and links out to ART-127 rather than explaining how a handover is actually arranged, which is ART-127's whole subject. Two images only (featured + one inline): a third candidate was drafted, converted and then removed after the featured/inline pairing already covered the two strongest visual ideas (the corridor and the corrosion) and no further Pexels candidate cleared the geographic/brand/safety filters documented in Notable Finding #19 and the Image Sourcing Report below — see that report's rejected-candidates list. |
+
+### ART-127 — donating-working-appliances-in-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | donating working appliances in dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #35, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/donating-working-appliances-in-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-15 |
+| Last Updated Date | 2026-08-15 |
+| Internal Links Added | 7 (3 services + 4 areas) + 3 relatedArticles + 2 in-body links (both `/services/appliance-disposal-dubai`) |
+| Related Service Pages | appliance-disposal-dubai, waste-removal-dubai, junk-removal-dubai |
+| Related Area Pages | arabian-ranches, al-furjan, jvc, dubai-marina |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/donating-working-appliances-in-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Donating a Working Appliance in Dubai \| What Works (50 chars) |
+| Meta Description | Most charities in Dubai can't collect a fridge or washing machine. Here's how to donate a working appliance, and when to book a collection instead. (147 chars) |
+| Word Count | 1,034 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 03 #35, checked and confirmed open at grep level (no dedicated H2/title/tag ownership anywhere in the three content files). The only prior touchpoint is ART-124 `repair-replace-or-dispose-appliances-dubai`, which gives donation one line inside a four-step "keep, sell, donate, recycle" `ol` plus a single FAQ on cosmetic faults; this article deliberately does **not** repeat that FAQ question and instead owns the logistics ART-124 never covers: which charities realistically can and can't collect large appliances, where a large appliance actually finds a taker (building/community groups, not a charity), how to prepare a listing, and how long to wait before switching to a paid collection. Links up to the live appliance-disposal-dubai service page rather than restating pricing. Real, verifiable platforms named (Dubizzle, Facebook Marketplace, WhatsApp/Telegram community groups) match the precedent already set by ART-003 and ART-018. |
+
+### ART-128 — where-to-sell-broken-appliances-in-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | where to sell broken appliances in dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #38, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/where-to-sell-broken-appliances-in-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-15 |
+| Last Updated Date | 2026-08-15 |
+| Internal Links Added | 7 (3 services + 4 areas) + 3 relatedArticles + 2 in-body links (`/blog/scrap-metal-removal-dubai`, `/services/appliance-disposal-dubai`) |
+| Related Service Pages | appliance-disposal-dubai, waste-removal-dubai, junk-removal-dubai |
+| Related Area Pages | business-bay, arabian-ranches, jvc, dubai-marina |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/where-to-sell-broken-appliances-in-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Where to Sell a Broken Appliance in Dubai \| Real Options (56 chars) |
+| Meta Description | Most broken appliances don't sell to households. Here's who buys one in Dubai, for parts or scrap, what to expect, and when to recycle instead. (143 chars) |
+| Word Count | 887 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 03 #38, checked and confirmed open (0 hits for "sell broken," "for parts," "broken appliance" as a dedicated section anywhere else on the site). Differentiated from **ART-051** `appliance-removal-cost-dubai`, which prices removal, not resale, and from **ART-048** `scrap-metal-removal-dubai`, which owns the metal-recovery destination in full; this article links up to ART-048 for that half rather than restating it, and carries no removal-pricing content of its own. Word count (887) sits at the lower end of the usual band because the topic is genuinely thin once the honest answer ("most buyers pay very little or nothing") is given in full — padding it further would violate §2/§11 rather than serve the reader. Comparison `table` (parts vs scrap vs booked collection) is the AEO-appropriate format for the decision the query implies. |
+
+**QA Gate Result (§42) — ART-126/127/128:** Full 18-point gate run manually (no `.qagate.cjs` update this session).
+First pass found four §17 filler-word instances, all the recurring **"actually"** defect (see the pattern noted in
+the ART-123–125 entries): once in ART-126's `intro`, once in a body paragraph, once in an FAQ question, and three
+times across ART-127's own `title`/H2/intro. A fifth defect was **"very"** in an ART-126 body paragraph, and a
+sixth and seventh were **"clearly"** and **"simply"** in ART-128 (one body line, one FAQ answer). All seven fixed in
+place; **the "actually" defect is now confirmed present in every one of the last four batches**, regardless of which
+field is checked last, which continues to support the 2026-08-14 entry's generalisation that it tracks drafting
+order rather than a specific field — the practical fix remains running the full §17 list over the entire record
+before the first gate pass, not after. Second run: **GATE PASS, 0 failures.** Zero em dashes across all three
+articles, zero banned CTA phrases, zero "Municipality"/"municipal" hits (per the 2026-07-24 standing instruction),
+all `seoTitle`/`seoDescription` values verified unique by grep across all 128 articles, all FAQ questions verified
+against the full sitewide FAQ set (945 questions, 0 exact-duplicates), and every internal link (`relatedServices`,
+`relatedAreas`, `relatedArticles`, in-body hrefs) confirmed to resolve to a real slug in `SERVICES`, `AREAS` or
+`BLOG_POSTS`. `quickAnswer` word counts 55 / 54 / 57, all inside 40–60. H2 counts 7 / 6 / 6, FAQ counts 7 / 7 / 7.
+Every body carries `groups`, `ul`/`ol` and at least one `image`; ART-126 and ART-128 also carry a `table`. Full
+production build (`next build`) exited 0 with all three routes present in the static output (195 total prerendered
+pages, up from 192 before this batch — 3 new `/blog/[slug]` pages).
+
+**One href bug caught only by the build, not by the grep-based checks:** all three articles' in-body links to the
+appliance-disposal-dubai service page were first written as `href: "/appliance-disposal-dubai"` (missing the
+`/services/` prefix `serviceUrl()` always adds). This didn't fail the build — Next.js renders a broken relative link
+without erroring — so it would have shipped as a dead link had it not been caught by manually reviewing every href
+against `serviceUrl(slug) = \`/services/${slug}\`` before running the QA gate. **Standing check going forward: verify
+in-body service links carry the `/services/` prefix explicitly, since nothing in the automated checks catches a
+malformed-but-syntactically-valid href.**
+
+**Image Sourcing Report (§40, requirement 15) — ART-126/127/128:** all 7 images from **Pexels**, Pexels License
+(free for commercial use, no attribution required). Discovery method was **WebSearch** restricted to
+`site:pexels.com` rather than direct scraping, because both `.pxlsearch.sh` (Pexels) and `.pxsearch.sh` (Pixabay)
+hit a Cloudflare bot challenge this session — see Notable Finding #19 for the full diagnosis, including the unrelated
+CRLF bug in both scripts that was fixed in the same session. Every candidate ID was grepped against this registry
+before downloading; two rejected on that basis alone (`128421`, already used on `scrap-metal-removal-dubai`;
+`8142983`, already used elsewhere). Every remaining candidate was downloaded and opened with the Read tool before
+selection, which rejected far more than usual for this batch:
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-126 Featured | Empty modern apartment hallway with dark wood doors and a white brick accent wall | Pexels photo `7533836` — Pexels License | `public/blog/is-it-illegal-to-dump-appliances-in-dubai-featured.webp` (60KB, 1400×934) | "Empty modern apartment hallway with dark wood doors, grey walls and a white brick accent wall leading to a front door" | `is-it-illegal-to-dump-appliances-in-dubai-featured.webp` |
+| ART-126 Inline 1 | Close-up of weathered, rusted metal with peeling blue-green paint | Pexels photo `6728549` — Pexels License | `public/blog/is-it-illegal-to-dump-appliances-in-dubai-corroded-metal.webp` (186KB, 1100×735) | "Close-up of a weathered metal surface with peeling blue-green paint and dark orange rust spreading across cracked layers" | `is-it-illegal-to-dump-appliances-in-dubai-corroded-metal.webp` |
+| ART-127 Featured | Hand wiping the inside of an open mint-green microwave with a green cloth | Pexels photo `9462228` — Pexels License | `public/blog/donating-working-appliances-in-dubai-featured.webp` (41KB, 933×1400) | "Close-up of a hand wiping the inside of an open mint-green microwave with a folded green cloth on a wooden kitchen counter" | `donating-working-appliances-in-dubai-featured.webp` |
+| ART-127 Inline 1 | Black SMEG toaster and kettle on a dark marble counter beneath open shelving | Pexels photo `10015486` — Pexels License | `public/blog/donating-working-appliances-in-dubai-countertop-appliances.webp` (87KB, 1050×1400) | "Black SMEG toaster and kettle on a dark marble kitchen counter beneath open shelving holding a black pot and two ceramic cups" | `donating-working-appliances-in-dubai-countertop-appliances.webp` |
+| ART-127 Inline 2 | Bright modern kitchen with a stainless steel oven, gas hob, kettle and coffee machine | Pexels photo `6510427` — Pexels License | `public/blog/donating-working-appliances-in-dubai-kitchen-appliances.webp` (87KB, 1400×933) | "Bright modern kitchen with a stainless steel oven, gas hob, kettle, coffee machine and open shelving stacked with crockery" | `donating-working-appliances-in-dubai-kitchen-appliances.webp` |
+| ART-128 Featured | Technician using a screwdriver to repair the open circuit board of a small appliance | Pexels photo `31718639` — Pexels License | `public/blog/where-to-sell-broken-appliances-in-dubai-featured.webp` (114KB, 787×1400) | "Technician in a blue t-shirt wearing magnifying loupe glasses, using a screwdriver to repair the open circuit board of a small appliance on a cluttered workbench" | `where-to-sell-broken-appliances-in-dubai-featured.webp` |
+| ART-128 Inline 1 | Man using a laptop on a grey sofa in a minimalist living room | Pexels photo `6633593` — Pexels License | `public/blog/where-to-sell-broken-appliances-in-dubai-listing-online.webp` (54KB, 933×1400) | "Man sitting on a grey sofa in a minimalist living room, typing on a laptop resting on his lap" | `where-to-sell-broken-appliances-in-dubai-listing-online.webp` |
+
+**Rejected candidates this session, recorded so they are not re-tried:** Pexels `5566804` (a US-style back-alley
+dumpster, graffiti tag visible, discarded teddy bears and cardboard against it — golden-hour but unmistakably
+American commercial-dumpster architecture); `11115604` (garbage truck, already recorded as rejected in this file for
+"HEAVE AWAY" branding in a snowy suburb — re-surfaced and re-rejected on the same grounds); `6170640` (a retro
+push-button desk telephone, anachronistic for a 2026 context); `6669795` (a phone screen showing a visible breakup
+text conversation, entirely off-topic and inappropriate); `909256` (a tool pegboard with a visible "SEARS" brand
+wrench and North American NEMA electrical outlets); `3935334` (a US-style laundry room with bare winter trees
+visible through the window, the seasonal-giveaway class); `10586212` (a building entrance with partial "KUPKA"
+business signage visible); `17672408` (a low-rise building with a film light-leak colour-cast artefact and dated
+architecture); `4221389` and `5353945` (both already recorded as in use elsewhere on the site); `128421`, `8142983`
+(already recorded as in use, caught by the pre-download registry grep before spending a download on them); `6373160`
+(a blank product-mockup phone with no scene, rejected as decorative filler rather than a genuine depiction of
+anything in the article); `909256`'s query sibling `7415053` (part of the recorded-blocked `7414xxx` moving-box
+family) and `4554234` (part of the recorded-blocked `4554xxx` flat-pack family) were not downloaded at all, having
+been excluded by the pre-download registry grep and standing-family-block notes. **Standing note reinforced by this
+batch: North American commercial dumpsters, NEMA outlets, and "SEARS"-style hardware-store branding are a
+geographic-giveaway class alongside the winter/mountain and alcohol classes the 2026-08-13 and 2026-08-14 entries
+already named.**
+
+**Perceptual duplicate check (`.imgsig.cjs`) — run and passed.** All 7 new files compared against all 404 existing
+`public/blog/*.webp` files. **Zero suspects below the 20 threshold.** Closest match was **21.5**
+(`is-it-illegal-to-dump-appliances-in-dubai-corroded-metal` against `garden-waste-removal-dubai-pruning-branches`,
+both textured close-ups with no shared subject), comfortably clear of the 15.0 confirmed-duplicate score. The script
+itself needed a portability fix this session — see Notable Finding #19.
+
+**`blogContent.ts` was not run through Prettier**, per the standing trap. The batch is a purely additive diff plus
+one corrective edit (removing a since-superseded image block from ART-126, and its matching entry from
+`.imgsig.cjs`'s file list, before either was committed to this registry).
+
+---
+
 ## Notable Findings
 
 Surfaced during the 2026-07-14 registry build (and its same-day follow-ups) — review before continuing the publishing cadence:
@@ -5346,6 +5491,32 @@ Surfaced during the 2026-07-14 registry build (and its same-day follow-ups) — 
     (`{left: 0, top: Y, width: W, height: W * 9 / 16}`) chosen by eye, and **always re-open the converted file at
     full size** — a bad crop is invisible in a contact sheet of the originals, because the originals are fine.
     Retrofitting older images is optional and was not done; flag it if a visual cleanup pass is ever wanted.
+19. **Three environment failures surfaced in the same 2026-08-15 session, all specific to running this project on a
+    Linux/WSL machine rather than the Windows environment most prior sessions used — recorded so the next session on
+    this machine doesn't re-diagnose them from scratch.**
+    - **Pexels/Pixabay search pages are Cloudflare-challenged again**, reversing the 2026-07-26 finding that direct
+      scraping worked. Both `.pxlsearch.sh` and `.pxsearch.sh` returned a "Just a moment..." challenge page instead
+      of results. A second, unrelated bug compounded this: both scripts have **CRLF line endings**, which breaks
+      their `\` line-continuations under `bash` on Linux with a syntax error before the network call even happens;
+      fixed in place with `sed -i 's/\r$//'`. With scraping blocked, image discovery fell back to `WebSearch`
+      restricted to `site:pexels.com`, extracting photo IDs from result titles/URLs, then downloading directly via
+      `https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=1400`, which is
+      **not** behind the challenge and returns real files to `curl`. This is slower and less precise than a real
+      search (no thumbnail grid to scan), so expect to burn more candidate downloads per accepted image.
+    - **The project's own `sharp` install cannot `dlopen` on this machine's `/mnt/d` (WSL DrvFs) mount, and the fix
+      is a version match, not just a platform match.** `npm install --no-save @img/sharp-linux-x64` alone pulled the
+      **latest** binary (0.35.3) against the project's pinned `sharp@0.34.5`, which fails
+      `ERR_DLOPEN_FAILED: libvips-cpp.so.8.17.3: cannot open shared object file`. The fix is installing the
+      **matching** versions explicitly: `npm install --no-save @img/sharp-linux-x64@0.34.5
+      @img/sharp-libvips-linux-x64@1.2.4`. `.imgsig.cjs`'s hardcoded `DIR = "D:/Projects/..."` also only works on
+      native Windows; changed to `path.join(__dirname, "public/blog")` so it runs on either OS without editing.
+    - **`npm run build` fails on `next/font`'s Google Fonts fetch with `ETIMEDOUT`, even though `curl` to the same
+      hosts succeeds instantly.** The cause is IPv6: this sandbox's outbound IPv6 route is broken, and Node's
+      `fetch` (undici) tries IPv6 first via Happy Eyeballs and hangs rather than falling back to IPv4 in time; `curl`
+      does not have this problem because it tries IPv4 first by default here. `dns.setDefaultResultOrder` does
+      **not** fix it (undici has its own resolution path), but running the build with
+      `NODE_OPTIONS="--dns-result-order=ipv4first --no-network-family-autoselection" npm run build` does. This is a
+      session/environment setting, not a code change, and doesn't need to be repeated inside `next.config.ts`.
 
 ---
 

@@ -8,17 +8,15 @@ const sharp = require("sharp");
 const fs = require("fs");
 const path = require("path");
 
-const DIR = "D:/Projects/Dubai/adnanGMB/public/blog";
+const DIR = path.join(__dirname, "public/blog");
 const NEW = [
-  'heavy-furniture-removal-without-lift-dubai-featured.webp',
-  'heavy-furniture-removal-without-lift-dubai-stairwell-turn.webp',
-  'heavy-furniture-removal-without-lift-dubai-dismantling.webp',
-  'repair-replace-or-dispose-appliances-dubai-featured.webp',
-  'repair-replace-or-dispose-appliances-dubai-kitchen-fridge.webp',
-  'repair-replace-or-dispose-appliances-dubai-washing-machine.webp',
-  'house-clearance-vs-junk-removal-dubai-featured.webp',
-  'house-clearance-vs-junk-removal-dubai-packed-boxes.webp',
-  'house-clearance-vs-junk-removal-dubai-loaded-van.webp',
+  'is-it-illegal-to-dump-appliances-in-dubai-featured.webp',
+  'is-it-illegal-to-dump-appliances-in-dubai-corroded-metal.webp',
+  'donating-working-appliances-in-dubai-featured.webp',
+  'donating-working-appliances-in-dubai-countertop-appliances.webp',
+  'donating-working-appliances-in-dubai-kitchen-appliances.webp',
+  'where-to-sell-broken-appliances-in-dubai-featured.webp',
+  'where-to-sell-broken-appliances-in-dubai-listing-online.webp',
 ];
 const THRESHOLD = 20;
 
