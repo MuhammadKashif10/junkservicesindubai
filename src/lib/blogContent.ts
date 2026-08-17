@@ -37831,7 +37831,881 @@ const whereToSellBrokenAppliancesDubai: BlogPost = {
   ],
 };
 
+// ─── Clearing a Rented Villa in Dubai ────────────────────────────────────────
+export const clearingARentedVillaDubai: BlogPost = {
+  slug: "clearing-a-rented-villa-in-dubai",
+  title: "Clearing a Rented Villa in Dubai: What Goes and What Stays",
+  excerpt:
+    "A villa rental has far more fixed to it than an apartment does, and the line between your belongings and the landlord's runs through the wardrobes, the kitchen and the garden.",
+  seoTitle: "Clearing a Rented Villa in Dubai | What Stays Behind",
+  seoDescription:
+    "Clearing a rented villa in Dubai: how to tell your belongings from the landlord's fixtures, what the garden and garage change, and what to agree in writing.",
+  featuredImage: "/blog/clearing-a-rented-villa-in-dubai-featured.webp",
+  featuredImageAlt:
+    "Hand holding a door key on a ring with a small house-shaped keyring, with a bright hallway and open doorway blurred behind",
+  category: "Guides",
+  tags: [
+    "clearing a rented villa Dubai",
+    "villa tenancy handover Dubai",
+    "tenant fixtures Dubai",
+    "villa move out clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-17",
+  updatedAt: "2026-08-17",
+  intro:
+    "Most of a rented villa's contents are obvious. The argument, where there is one, is about the built-in wardrobes, the kitchen units, the shed at the end of the garden and the shelving somebody screwed to the garage wall. This guide sets out where the line usually falls between a tenant's belongings and the landlord's property in a Dubai villa, and what to settle in writing before a crew starts unscrewing anything.",
+  quickAnswer:
+    "Clearing a rented villa in Dubai means removing everything you brought and leaving everything fixed to the property. Built-in wardrobes, fitted kitchens, water heaters and installed air conditioning stay. Free-standing furniture, appliances you bought and garden items you added leave with you. The tenancy inventory decides anything unclear, so check it before booking.",
+  body: [
+    { kind: "h2", text: "Why a Rented Villa Is Harder to Clear Than a Rented Apartment" },
+    {
+      kind: "p",
+      spans: [
+        "In an apartment the boundary is short. There is a fitted kitchen, usually a set of built-in wardrobes, and the rest of what you can see is yours. A villa moves that boundary a long way outward, because the property includes a garden, a driveway, a garage and often an outbuilding or two, and each of those has fixed elements of its own.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The second difference is time. Villa tenancies in Dubai tend to run longer than apartment ones, and a household that has been in the same villa for six years has usually added things to it. A shade sail goes up over the terrace, a shed appears at the side of the house, somebody plants trees. By the time the tenancy ends, those additions look like part of the property to everyone except the person who paid for them.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["", "Rented apartment", "Rented villa"],
+      rows: [
+        [
+          "Fixed elements",
+          "Kitchen, wardrobes, bathroom fittings",
+          "All of those, plus garden, irrigation, external lighting, garage",
+        ],
+        [
+          "Outdoor space",
+          "A balcony at most",
+          "Garden, terrace, driveway and often a yard",
+        ],
+        [
+          "Tenant additions",
+          "Free-standing furniture, a few wall fixings",
+          "Sheds, decking, planting, shade structures, garage shelving",
+        ],
+        [
+          "Where disputes start",
+          "Wall damage and fitted appliances",
+          "The garden and anything the tenant installed outdoors",
+        ],
+      ],
+      caption:
+        "The list of things that might reasonably belong to either party is far longer in a villa.",
+    },
+
+    { kind: "h2", text: "The Tenancy Inventory Decides It" },
+    {
+      kind: "p",
+      spans: [
+        "The inventory signed at the start of the tenancy is the document that settles almost every question here. It lists what the property contained when you took it on, which by definition means everything else arrived with you.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Find it before you book anything. If the villa was handed over part-furnished, the inventory is the only record of which appliances came with the property and which you bought, and six years is long enough for nobody to remember reliably. Where an item is genuinely absent from the list and you are unsure, ask the landlord or agent in writing rather than deciding on the day.",
+      ],
+    },
+
+    { kind: "h2", text: "Inside the Villa: What Stays Fixed" },
+    {
+      kind: "p",
+      spans: [
+        "The interior list is close to what any Dubai rental would have, and it is the shorter half of the job.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Built-in storage",
+          text: "Fitted wardrobes, linen cupboards and any joinery screwed to the structure. These stay even where you paid to have them refaced or fitted out with extra rails.",
+        },
+        {
+          label: "The kitchen",
+          text: "Units, worktops and anything integrated behind a cabinet door. A free-standing cooker or fridge you bought yourself is a different matter and leaves with you.",
+        },
+        {
+          label: "Services",
+          text: "Air conditioning, water heaters, extractors and the water tank are part of the building. None of these are a tenant's to remove, and they are not items a removal crew will touch in a rented property.",
+        },
+        {
+          label: "Window treatments",
+          text: "Tracks and rails usually stay; the curtains hanging on them are usually yours. Check the inventory, because part-furnished villas often list soft furnishings.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/clearing-a-rented-villa-in-dubai-fitted-wardrobes.webp",
+      alt: "Floor-to-ceiling fitted wardrobes in pale grey wood with a central open recess and drawer bank, in an empty tiled bedroom with a tall window",
+      caption:
+        "Built-in wardrobes are part of the property. What comes out of them is yours; the units themselves stay.",
+    },
+
+    { kind: "h2", text: "The Garden Is Where Most Disputes Start" },
+    {
+      kind: "p",
+      spans: [
+        "Outdoor space is the part of a villa tenancy people think about last and argue about most. The general rule is that living landscaping and installed systems belong to the property, and free-standing items belong to whoever bought them.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Planting in the ground stays, including trees and shrubs you paid for and put in yourself. Once it is rooted in the landlord's soil it is part of the garden.",
+        "Plants in pots are yours, and worth deciding on early because they are heavy, awkward and often the last thing anyone thinks about.",
+        "Irrigation lines, external lighting and anything wired or plumbed in stays, even where you installed it.",
+        "Garden furniture, parasols, barbecues, play equipment and free-standing planters leave with you.",
+        "Decking, pergolas and shade structures fixed to the ground or the building sit in between, and need a written answer before anyone dismantles them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai summers make this worse than it sounds. Outdoor furniture, plastic storage and rattan pieces degrade quickly in the heat, so a good deal of what is sitting in a villa garden at the end of a long tenancy is no longer worth moving to the next home. That is a disposal decision rather than a packing one, and our ",
+        { text: "garden waste removal", href: "/services/garden-waste-removal-dubai" },
+        " service covers the green side of it in the same visit.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/clearing-a-rented-villa-in-dubai-villa-frontage.webp",
+      alt: "Modern two-storey villa with white rendered walls and timber cladding behind a trimmed hedge and low boundary wall, seen from the street under a hazy sky",
+      caption:
+        "A villa handover includes the outside of the property, not only the rooms inside it.",
+    },
+
+    { kind: "h2", text: "The Garage, the Store and the Maid's Room" },
+    {
+      kind: "p",
+      spans: [
+        "Villas absorb storage in a way apartments cannot, and the overflow rooms are usually the ones holding the most volume on handover day. A garage in particular tends to accumulate items that never made it back inside, which is why a ",
+        { text: "garage clean out", href: "/blog/garage-clean-out-dubai" },
+        " is often the largest single part of a villa clearance.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Shelving is the recurring question. Free-standing racking is yours and leaves. Anything bolted to a wall usually stays unless the landlord asks for it to come out, and either answer is fine as long as it is agreed rather than assumed. The staff room has its own considerations, covered in ",
+        { text: "maid's room clearance", href: "/blog/maid-room-clearance-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Getting the Villa Empty by Handover" },
+    {
+      kind: "p",
+      spans: [
+        "The sequence matters more than the speed, because a villa clearance has an outdoor half that behaves differently from the indoor half.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Read the inventory and mark anything you are unsure about, before you sort a single room.",
+        "Send the landlord or agent a short written list of the items in question and get an answer back in writing.",
+        "Arrange the community gate pass, since villa communities across Dubai want notice before a vehicle comes in.",
+        "Clear the outdoor areas first, because they are exposed, slow to load and the easiest part to underestimate.",
+        "Leave the rooms you are still living in until last, then book the collection for the day the property has to be empty rather than the day you move.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A whole-property job of this kind is a ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " rather than a single collection, and it is worth describing it that way when you book so the crew and the time window are sized for a garden as well as a house.",
+      ],
+    },
+
+    { kind: "h2", text: "What to Agree in Writing First" },
+    {
+      kind: "ul",
+      items: [
+        "Anything you installed outdoors that is fixed to the ground or the building.",
+        "Any appliance the inventory does not name outright.",
+        "Whether wall-fixed shelving and brackets come out or stay in place.",
+        "What the landlord expects the garden to look like at handover, since a bare bed and a planted one are different results.",
+        "The date the property has to be empty, which is often earlier than the date the tenancy ends.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "None of this needs to be formal. A message thread with the agent that shows a question asked and answered is enough to stop a deduction argument later, and it takes an afternoon to put together.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Everything fixed to the villa stays; everything you brought leaves with you.",
+    "The tenancy inventory is the document that settles disputed items, so find it before booking.",
+    "Planting in the ground belongs to the garden even when the tenant paid for it.",
+    "Sheds, decking and shade structures need a written answer before anyone dismantles them.",
+    "Clear the outdoor areas first, since they are slower to load than the rooms inside.",
+  ],
+  faqs: [
+    {
+      q: "Who owns the plants and trees in a rented villa garden?",
+      a: "Anything planted in the ground belongs to the property, including trees and shrubs the tenant paid for. Plants in pots stay the tenant's and can be taken or cleared with the rest of the load.",
+    },
+    {
+      q: "Can I take a garden shed I bought and installed myself?",
+      a: "Usually yes, if it is free-standing and not built on a poured base. Confirm it in writing with the landlord first, because a shed that has been in place for years is often assumed to belong to the property.",
+    },
+    {
+      q: "What happens if something is not listed on the tenancy inventory?",
+      a: "Treat it as unresolved rather than yours. Ask the landlord or agent in writing before the clearance date, since an item absent from the inventory is exactly the kind of thing that turns into a deduction argument at handover.",
+    },
+    {
+      q: "Do outdoor lights or a pergola I installed have to come down?",
+      a: "It depends on what the landlord wants and how it was fixed. Anything wired or plumbed in normally stays. A bolted-down pergola can go either way, so get a written answer before arranging removal.",
+    },
+    {
+      q: "Is a water heater or water tank ever the tenant's to remove?",
+      a: "No. Water heaters, tanks and installed air conditioning are part of the building in a rented villa, and a removal crew will not disconnect them from a property you do not own.",
+    },
+    {
+      q: "Can a rented villa be cleared while I am still living in it?",
+      a: "Yes, and it is often the better approach. Outdoor areas, the garage and any storeroom can be emptied in one visit well before handover, leaving only the rooms in daily use for a final collection.",
+    },
+    {
+      q: "Does the removal crew decide what stays and what goes?",
+      a: "No. The crew works from what you point out and never rules on ownership. Anything you have not resolved with the landlord should be set aside rather than loaded, since an item removed by mistake is difficult to undo.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A villa clearance goes wrong in the garden far more often than in the house. The rooms sort themselves out; the shed, the pots, the shade sail and the shelving are what nobody has an answer for on the morning it all has to be gone.",
+    ],
+    [
+      "Settle those few questions in writing, clear the outside before the inside, and the rest is a straightforward ",
+      { text: "villa junk removal", href: "/blog/villa-junk-removal-dubai" },
+      " job with a deadline attached.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About Your Villa Handover",
+    paragraphs: [
+      [
+        "Tell us the community, the number of rooms and what is sitting in the garden and garage. We will size the crew for the outdoor half as well as the indoor one and work to your handover date.",
+      ],
+      [
+        "WhatsApp Us photos of the garden and storage areas, or Schedule a Pickup for the day the villa has to be empty.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Mudon", slug: "mudon" },
+  ],
+  relatedArticles: [
+    "villa-junk-removal-dubai",
+    "end-of-tenancy-junk-removal-dubai",
+    "maid-room-clearance-dubai",
+    "how-to-get-your-security-deposit-back-dubai",
+  ],
+};
+
+// ─── House Clearance and Charity Donation in Dubai ───────────────────────────
+export const houseClearanceCharityDonationDubai: BlogPost = {
+  slug: "house-clearance-charity-donation-dubai",
+  title: "Donating to Charity During a House Clearance in Dubai",
+  excerpt:
+    "Most of what a household clears is still usable. Whether any of it reaches a charity comes down to when you ask rather than how generous you are.",
+  seoTitle: "House Clearance and Charity Donation Dubai | Lead Times",
+  seoDescription:
+    "How charity donation works around a house clearance in Dubai: what charities accept in bulk, the notice a collection needs, and how to sequence the two.",
+  featuredImage: "/blog/house-clearance-charity-donation-dubai-featured.webp",
+  featuredImageAlt:
+    "Two people sorting folded clothing into a clear plastic storage box and a cardboard carton, one of them writing on a clipboard",
+  category: "Guides",
+  tags: [
+    "house clearance charity donation Dubai",
+    "donating household items Dubai",
+    "charity collection Dubai",
+    "clearance donation lead time Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-17",
+  updatedAt: "2026-08-17",
+  intro:
+    "The donatable half of a house clearance is decided by the calendar more than by goodwill. Charities plan collection rounds weeks ahead, and a clearance booked for Thursday cannot wait for one. This guide covers what a charity will take from a whole household, how much notice a collection needs, and how to run the donation alongside the clearance instead of against it.",
+  quickAnswer:
+    "Charity donation works around a house clearance in Dubai when it is arranged first. Charities plan collection rounds weeks ahead and accept clothing, kitchenware, books and sound furniture, but rarely large appliances. Book the charity collection before the clearance date, and let the removal crew take whatever is left over.",
+  body: [
+    { kind: "h2", text: "Donation Is a Scheduling Problem Before It Is a Sorting One" },
+    {
+      kind: "p",
+      spans: [
+        "Households almost always intend to donate. What stops it is that the clearance has a fixed date and the charity does not. A removal crew can be booked in a day or two; a charity collection round is planned weeks out and rarely absorbs a late request.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That mismatch is why so much usable furniture leaves on a truck rather than going to someone who wanted it. The decision to donate has to be made early enough for somebody else's schedule to accommodate it, which in practice means starting the conversation before you book the clearance rather than after.",
+      ],
+    },
+
+    { kind: "h2", text: "What a Charity Will Take From a Whole Household" },
+    {
+      kind: "p",
+      spans: [
+        "Acceptance is about condition and handling, not sentiment. A charity has to store, transport and pass on whatever it receives, so anything that costs more to move than it returns gets declined.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Readily accepted",
+          text: "Clothing, shoes, bed linen in good condition, kitchenware, crockery, books, toys and small household goods. This is the largest category in most homes and the easiest to move, because it packs into boxes and needs no dismantling.",
+        },
+        {
+          label: "Accepted with a look first",
+          text: "Sofas, dining sets, wardrobes, desks and shelving in sound, clean condition. Send photos before anything is promised, since a charity is deciding whether it can place the piece as much as whether it wants it.",
+        },
+        {
+          label: "Rarely accepted",
+          text: "Large appliances, mattresses, anything stained or torn, damaged flat-pack furniture and items missing structural parts. Collecting and storing a fridge is a logistics problem rather than a willingness one.",
+        },
+        {
+          label: "Not a donation question at all",
+          text: "Broken items, expired household chemicals and anything unsafe. These need a disposal route rather than an offer, and pretending otherwise puts the cost onto the charity.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/house-clearance-charity-donation-dubai-clothing-rails.webp",
+      alt: "Two packed rails of second-hand shirts, jackets and trousers on hangers against a plain wall",
+      caption:
+        "Clothing and soft goods are the easiest category to place, which is why they are the part of a clearance most likely to be collected.",
+    },
+
+    { kind: "h2", text: "Why Volume Changes the Answer" },
+    {
+      kind: "p",
+      spans: [
+        "A charity that will happily take one armchair may decline eleven pieces from the same villa. The limiting factor is storage and vehicle space on a given round, not the quality of what you are offering.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This matters most in Dubai because whole-household clearances here are common and often large. A family leaving the country empties a four-bedroom villa in one go, which can be more furniture than a single collection round can absorb.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Splitting the offer places more of it than a single approach does. A few ways to do that:",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Offer the furniture to one charity and the clothing, books and kitchenware to another, since the two categories rarely compete for the same van space.",
+        "Ask whether a charity can take part of the furniture now and the rest on its next round, rather than treating it as one yes-or-no answer.",
+        "Pass smaller items to a building or community group, which moves in days rather than weeks.",
+        "Keep a list of what has been accepted by whom, so nothing is promised twice and nothing is forgotten on clearance day.",
+      ],
+    },
+
+    { kind: "h2", text: "The Three Routes the Usable Half Can Take" },
+    {
+      kind: "p",
+      spans: [
+        "Every clearance resolves its donatable items through one of three routes, and most households end up using more than one.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "A charity collection booked separately",
+          text: "Best for the largest and best-condition items. It needs the most notice and gives the most certainty about where things end up, because you are dealing with the recipient directly.",
+        },
+        {
+          label: "Routed by the removal crew",
+          text: "Best for the long tail. Set usable items aside, point them out at collection, and they can be directed to reuse rather than disposal as part of the load. No separate appointment is needed.",
+        },
+        {
+          label: "Delivered by you",
+          text: "Best for small, high-value-to-someone items and anything a specific person has already agreed to take. Practical for a car boot's worth, impractical for a household.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The second route is the one people overlook. Where items go after a collection is a settled part of how a load is handled, set out in ",
+        { text: "recycling and donation in Dubai", href: "/blog/junk-recycling-donation-dubai" },
+        ", and it costs nothing to flag the good pieces when you book.",
+      ],
+    },
+
+    { kind: "h2", text: "How Much Notice Each Route Needs" },
+    {
+      kind: "table",
+      headers: ["Route", "Notice needed", "Best for"],
+      rows: [
+        [
+          "Charity collection",
+          "Two weeks or more, depending on the round",
+          "Large furniture and full boxes of household goods",
+        ],
+        [
+          "Removal crew routing",
+          "Mention it when booking",
+          "Mixed usable items across a whole property",
+        ],
+        [
+          "Delivering it yourself",
+          "As long as it takes you",
+          "A few small items, or a recipient already agreed",
+        ],
+        [
+          "Passing items to neighbours",
+          "Days, through a community group",
+          "Plants, pantry stock and anything awkward to transport",
+        ],
+      ],
+      caption:
+        "Only one of these routes runs to somebody else's calendar, and it is the one that needs booking first.",
+    },
+    {
+      kind: "image",
+      src: "/blog/house-clearance-charity-donation-dubai-crockery-stacks.webp",
+      alt: "Tall stack of white bowls beside three brown bowls on a shelf inside a dark kitchen cupboard",
+      caption:
+        "Kitchenware is the category charities place most easily, and the one a household can box fastest while waiting on a collection date.",
+    },
+
+    { kind: "h2", text: "What Happens to the Rest" },
+    {
+      kind: "p",
+      spans: [
+        "Nothing donatable is wasted by not being donated. Items that no charity takes are checked for reusable material and recyclable content before disposal is considered, which is how a mixed load is handled as standard rather than as a favour.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Being realistic about this category early is what keeps the donation pile clean. A torn sofa in the giveaway stack does not become donatable by sitting there, and it makes the rest of the pile harder for a charity to assess. Broken and heavily worn items belong with the ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " load from the start.",
+      ],
+    },
+
+    { kind: "h2", text: "Running Both in the Same Week" },
+    {
+      kind: "ol",
+      items: [
+        "Walk the property and separate usable from unusable before contacting anybody, so you know roughly how much you are offering.",
+        "Photograph the furniture you want placed, since almost every charity decides from photos first.",
+        "Contact charities at least two weeks before your clearance date and get the round date confirmed in writing.",
+        "Box the clothing, books and kitchenware while you wait, so the collection is a lift rather than a sort.",
+        "Book the clearance for a date after the charity round, not the same day.",
+        "Flag anything still usable to the crew on the day, so the remainder is routed for reuse rather than disposal.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The order is what makes it work. A clearance booked first turns every donation into a race, and the race is usually lost to a collection round that was full before you called.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Charity collections run to their own rounds and need weeks of notice, not days.",
+    "Clothing, books and kitchenware are the easiest categories to place; large appliances are the hardest.",
+    "A charity that takes one item may decline a whole villa's worth, so split large offers.",
+    "Usable items flagged at collection can be routed to reuse without a separate appointment.",
+    "Book the charity round first and the clearance second, never the other way around.",
+  ],
+  faqs: [
+    {
+      q: "How far ahead should I contact a charity before a house clearance?",
+      a: "At least two weeks, and longer for a full property. Charities plan collection rounds well in advance, so a request made in the same week as the clearance usually cannot be fitted in.",
+    },
+    {
+      q: "Will a charity collect from the property, or do I have to deliver?",
+      a: "Many will collect larger furniture, but it depends on the charity and the round. Smaller items are more often dropped off, so confirm which applies before you plan the rest of the clearance around it.",
+    },
+    {
+      q: "Do charities take soft furnishings like curtains, cushions and rugs?",
+      a: "Often yes, provided they are clean and undamaged. Anything stained, faded through by sun exposure or holding an odour is usually declined on hygiene grounds, the same standard applied to bedding.",
+    },
+    {
+      q: "Is it faster to donate through the removal company or arrange it myself?",
+      a: "Through the removal company. Flagging usable items when you book needs no separate appointment, while arranging a charity collection yourself takes weeks but gives you more say in where specific pieces go.",
+    },
+    {
+      q: "Does donating part of the load reduce the clearance cost?",
+      a: "It can, because a clearance is priced partly on volume and anything collected beforehand is volume the crew no longer moves. The saving is real but modest, and it should not be the reason for choosing donation.",
+    },
+    {
+      q: "Do I need to clean or repair items before donating them?",
+      a: "Clean, yes. Repair, no. A charity will decline anything needing work, so a broken item is better sent for recycling than offered, but a usable piece is far more likely to be accepted if it arrives presentable.",
+    },
+    {
+      q: "What if a charity accepts some items and refuses the rest?",
+      a: "That is the normal outcome. Keep the refused items with the clearance load rather than trying a second charity at short notice, and they will be checked for reuse and recycling before anything is disposed of.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Donating from a clearance is less about willingness than about sequence. The households that place the most are not the most generous ones, they are the ones who made the calls before the removal date was set.",
+    ],
+    [
+      "Give the charity a fortnight, box what you can while you wait, and book the ",
+      { text: "full house clearance", href: "/blog/full-house-clearance-dubai" },
+      " for the week after their round.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection Around Your Donation Date",
+    paragraphs: [
+      [
+        "Tell us which items are going to a charity and when their round is, and we will book the clearance for after it rather than around it.",
+      ],
+      [
+        "WhatsApp Us a few photos of the property, or Book a Pickup for the remainder once the donations have been collected.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "junk-recycling-donation-dubai",
+    "full-house-clearance-dubai",
+    "house-clearance-checklist-dubai",
+    "donating-working-appliances-in-dubai",
+  ],
+};
+
+// ─── Commercial vs Residential Junk Removal in Dubai ─────────────────────────
+export const commercialVsResidentialJunkRemovalDubai: BlogPost = {
+  slug: "commercial-vs-residential-junk-removal-dubai",
+  title: "Commercial vs Residential Junk Removal: What Changes",
+  excerpt:
+    "The load can look identical and the job still runs differently. What separates a business clearance from a household one is who has to approve it and what has to be documented.",
+  seoTitle: "Commercial vs Residential Junk Removal Dubai | Compared",
+  seoDescription:
+    "Commercial vs residential junk removal in Dubai: who approves the booking, when the work can happen, how each is priced, and which one your job falls under.",
+  featuredImage: "/blog/commercial-vs-residential-junk-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty open-plan office with pale bench desks, black mesh chairs and yellow acoustic screens beside floor-to-ceiling windows",
+  category: "Guides",
+  tags: [
+    "commercial vs residential junk removal Dubai",
+    "business clearance Dubai",
+    "choosing a junk removal service Dubai",
+    "office vs home clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-17",
+  updatedAt: "2026-08-17",
+  intro:
+    "A business clearing twenty desks and a family clearing a villa can produce the same volume and still need two different bookings. The difference has little to do with the items. It sits in who signs the work off, when the building will allow it, and what has to exist on paper afterwards. This guide sets out where the two diverge and how to tell which one you are booking.",
+  quickAnswer:
+    "Residential junk removal is booked by one household and priced on the volume the load fills. Commercial junk removal serves business premises, usually needs building approval and an approvals chain inside the company, runs around trading hours, and ends with an invoice issued to the business. The items themselves are often identical.",
+  body: [
+    { kind: "h2", text: "The Items Are Often the Same. The Approvals Are Not." },
+    {
+      kind: "p",
+      spans: [
+        "A desk is a desk. What changes between a household collection and a business one is everything wrapped around the desk: who is allowed to authorise its removal, which hours the building will permit the work in, and what record the company needs once it is gone.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["", "Residential", "Commercial"],
+      rows: [
+        [
+          "Who books",
+          "The occupant, owner or a family member",
+          "An office manager, facilities lead or owner, often on someone else's authority",
+        ],
+        [
+          "Who else has to agree",
+          "Building management for a lift booking, at most",
+          "Building management, the landlord, and usually an internal approver",
+        ],
+        [
+          "When it happens",
+          "Around the household's day",
+          "Around trading hours and the building's service window",
+        ],
+        [
+          "Priced on",
+          "Volume, access and labour",
+          "Volume and access, plus timing restrictions and crew size",
+        ],
+        [
+          "Ends with",
+          "The items gone",
+          "The items gone and an invoice in the company's name",
+        ],
+      ],
+      caption:
+        "Nothing in this table is about what is being removed. All of it is about who is involved.",
+    },
+
+    { kind: "h2", text: "Who Has to Say Yes Before the Van Is Booked" },
+    {
+      kind: "p",
+      spans: [
+        "A household decides in an afternoon. One person looks at a pile, agrees a price and picks a day. There is no one else to consult unless the building needs a lift slot.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A business rarely has that. The person arranging the collection often needs a spend approval before confirming, the landlord or building may require notice, and in a shared or serviced office the operator has rules of its own. None of those steps are difficult, but they run in sequence and each one has its own turnaround, which is why a business clearance is planned in weeks where a household one is planned in days.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/commercial-vs-residential-junk-removal-dubai-apartment-living-room.webp",
+      alt: "Corner of a furnished apartment living room with a beige sofa, patterned cushions and a mustard throw, with a high-rise tower visible through the window",
+      caption:
+        "A household collection needs one decision-maker. That single fact drives most of the difference in how the two jobs run.",
+    },
+
+    { kind: "h2", text: "When the Work Is Allowed to Happen" },
+    {
+      kind: "p",
+      spans: [
+        "Residential collections are scheduled around the people living there, which makes weekends and evenings useful rather than awkward. A business is the reverse: the premises are busiest exactly when a household is emptiest.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In Dubai this bites hardest on retail and food premises, where clearing during trading hours is not an option, and in towers where goods lifts run to a booked schedule shared with every other tenant. The detail on how a business clearance is sequenced around opening hours sits in ",
+        { text: "commercial junk removal", href: "/blog/commercial-junk-removal-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Why the Two Loads Price Differently" },
+    {
+      kind: "p",
+      spans: [
+        "Both are priced on volume, access and labour. The variables behind those words behave differently.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A commercial load is usually uniform: thirty identical chairs, a run of matching desks, one type of shelving repeated along a wall. It loads predictably and is easier to route to resale or recycling as a batch.",
+        "A residential load is mixed and one-of-a-kind, which slows loading and makes the total harder to judge from a description alone.",
+        "Restricted hours cost money on the commercial side, because a crew working an evening window is a different booking from one working a daytime one.",
+        "Access favours neither consistently. A ground-floor shop is easier than a high-floor apartment; a tower floor with a booked goods lift is harder than a villa driveway.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The practical effect is that identical volumes can quote differently in either direction. A household estimate is set out in ",
+        { text: "junk removal cost", href: "/blog/junk-removal-cost-dubai" },
+        ", and the business equivalent in ",
+        { text: "office clearance cost", href: "/blog/office-clearance-cost-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "What Paperwork Each One Leaves Behind" },
+    {
+      kind: "p",
+      spans: [
+        "This is the difference households are least prepared for when they book on a company's behalf. A residential collection ends when the items leave. A commercial one has an afterlife on paper.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A business normally needs an invoice made out to the company for its own accounts, and often a record it can show a landlord or building manager confirming the premises were cleared and by whom. Where the load includes anything data-bearing, the company will want that handled and recorded separately from the general furniture.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/commercial-vs-residential-junk-removal-dubai-approval-signoff.webp",
+      alt: "Hand signing a printed purchase approval form with a fountain pen on a light wooden desk, with signature lines visible below",
+      caption:
+        "The paperwork is not a formality on the commercial side. It is often what the booking is waiting on.",
+    },
+
+    { kind: "h2", text: "The Jobs That Sit In Between" },
+    {
+      kind: "p",
+      spans: [
+        "Dubai produces a lot of properties that are not cleanly one or the other, and the answer usually follows who is paying rather than what the building looks like.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "A home office",
+          text: "Residential. It is a room in a home, and the desk and chair leave with everything else. Nothing about the booking changes because work happened in it.",
+        },
+        {
+          label: "A business run from a villa",
+          text: "Usually commercial, because the invoice goes to the company and the volume tends to be trade stock rather than household contents.",
+        },
+        {
+          label: "A holiday home between guests",
+          text: "Residential in scope but commercial in rhythm, since it works to a changeover window rather than a household's convenience.",
+        },
+        {
+          label: "A landlord clearing a rented unit",
+          text: "Residential. The property is a home, even though the person paying is a business. What it needs is an invoice, not a different crew.",
+        },
+        {
+          label: "Staff accommodation",
+          text: "Residential in contents and commercial in booking, because a company arranges and pays for it while the rooms clear exactly like any shared home.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Neither service handles fit-out strip-out, renovation or demolition debris. That is construction waste and needs a licensed construction waste carrier, whichever side of this comparison your property sits on.",
+      ],
+    },
+
+    { kind: "h2", text: "Which One to Book" },
+    {
+      kind: "ol",
+      items: [
+        "Work out who the invoice is addressed to. A company name points at a commercial booking regardless of the building type.",
+        "Ask whether anyone other than you has to approve the spend, and start that step first if so.",
+        "Check whether the premises have hours the work cannot happen in.",
+        "Confirm what the building requires: a lift booking, a notice period, or nothing at all.",
+        "Describe the load by what repeats. Thirty of one thing and a mixed room of many are different jobs to size.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Get those five answers together and the booking sizes itself. A general ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " visit covers most of what falls on the residential side, and anything with an approvals chain behind it is better described as a business job from the first message.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "The items are often identical; the approvals, timing and paperwork are what differ.",
+    "A household needs one decision-maker, a business usually needs several in sequence.",
+    "Commercial loads are uniform and predictable; residential loads are mixed and harder to judge.",
+    "A business booking ends with an invoice and often a record for the landlord or building.",
+    "Follow who the invoice is addressed to when a property could be either.",
+  ],
+  faqs: [
+    {
+      q: "I run a business from home. Which service do I book?",
+      a: "Residential, if you are clearing household contents and a desk. It becomes a business booking when the invoice needs to go to the company or the load is trade stock rather than home furniture.",
+    },
+    {
+      q: "Can a company pay for a residential clearance on behalf of an employee?",
+      a: "Yes. This is common with relocation arrangements. The property is cleared as a normal household job and the invoice is issued to the company rather than the resident.",
+    },
+    {
+      q: "Does a landlord clearing a rented flat count as commercial?",
+      a: "No. The contents are household contents and the crew works the same way. The only commercial element is the invoice, which is issued to the landlord or the managing company.",
+    },
+    {
+      q: "Do I need a trade licence to book a commercial collection?",
+      a: "Not to book the collection itself, though a company invoice is normally issued against a business name. Buildings and landlords sometimes ask for their own documentation before allowing work on the premises.",
+    },
+    {
+      q: "Is a holiday home rental a residential or a commercial job?",
+      a: "Residential in what gets cleared, since the contents are household items. The scheduling behaves commercially, because it has to fit a guest changeover rather than a household's own timing.",
+    },
+    {
+      q: "Does staff accommodation count as residential?",
+      a: "Yes for the clearance itself. Rooms, beds and shared kitchens clear like any home. The booking and invoicing run through the employer, which is the only part that behaves like a business job.",
+    },
+    {
+      q: "Do I get an invoice for a residential collection?",
+      a: "Yes, on request. Households often do not need one, but it is always available and is worth asking for where a landlord, an employer or an insurer wants proof the property was cleared.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Sorting these two apart by the contents rarely works, because the contents overlap almost completely. Sorting them by who has to agree and who receives the invoice works nearly every time.",
+    ],
+    [
+      "If your job has one decision-maker and no approval chain, it is a household booking whoever owns the building. If it has three, describe it as a business one and let the ",
+      { text: "commercial clearance", href: "/blog/office-clearance-dubai" },
+      " side of the process start early.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team About Which Booking Fits",
+    paragraphs: [
+      [
+        "Describe the premises, who the invoice goes to and any hours the work cannot happen in. We will tell you which side of this it falls on and size the crew and the window to match.",
+      ],
+      [
+        "WhatsApp Us photos of the space, Call Now for a business booking with a deadline, or Book a Pickup for a straightforward household collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "commercial-junk-removal-dubai",
+    "residential-junk-removal-dubai",
+    "office-junk-removal-dubai",
+    "house-clearance-vs-junk-removal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  commercialVsResidentialJunkRemovalDubai,
+  houseClearanceCharityDonationDubai,
+  clearingARentedVillaDubai,
   isItIllegalToDumpAppliancesInDubai,
   donatingWorkingAppliancesDubai,
   whereToSellBrokenAppliancesDubai,

@@ -2,7 +2,8 @@ const sharp = require("sharp");
 const fs = require("fs");
 const path = require("path");
 
-const S = "C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-adnanGMB/4cd19f80-f60c-44c2-86d2-01ad264cbe41/scratchpad/cand";
+const S =
+  "C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-adnanGMB/2441dc90-fab7-4a79-bb01-585d2d722361/scratchpad/hi";
 const OUT = "D:/Projects/Dubai/adnanGMB/public/blog";
 const LIMIT = 260 * 1024;
 
@@ -11,51 +12,66 @@ const LIMIT = 260 * 1024;
 // letting the browser hard-crop a portrait source. Every band below is
 // explicit: sharp.strategy.attention has repeatedly picked the wrong band on a
 // portrait whose subject sits low in the frame (see the 2026-08-08 note).
+// Sources are 2000px wide; crop height for 16:9 is 1125, then resize to 1400.
 const jobs = [
-  // ART-117 bedroom clearance dubai
-  { src: "px-8142055.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
-    name: "bedroom-clearance-dubai-featured.webp" },
-  { src: "px-12945027.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
-    name: "bedroom-clearance-dubai-wardrobe-contents.webp" },
-  { src: "px-7005699.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
-    name: "bedroom-clearance-dubai-stripped-bed.webp" },
-  // ART-118 salon and spa clearance dubai
-  { src: "px-9146943.jpg", crop: { left: 0, top: 131, width: 1400, height: 788 },
-    name: "salon-and-spa-clearance-dubai-featured.webp" },
-  { src: "px-7750144.jpg", crop: { left: 0, top: 700, width: 1400, height: 788 },
-    name: "salon-and-spa-clearance-dubai-styling-station.webp" },
-  { src: "px-6628520.jpg", crop: { left: 0, top: 1300, width: 1400, height: 788 },
-    name: "salon-and-spa-clearance-dubai-treatment-room.webp" },
-  // ART-119 clinic furniture disposal dubai
-  { src: "px-8459996.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
-    name: "clinic-furniture-disposal-dubai-featured.webp" },
-  { src: "px-14267571.jpg", crop: { left: 0, top: 950, width: 1400, height: 788 },
-    name: "clinic-furniture-disposal-dubai-treatment-couch.webp" },
-  { src: "px-5827294.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
-    name: "clinic-furniture-disposal-dubai-storage-cabinet.webp" },
+  // ART-129 clearing a rented villa in dubai
+  // Landscape 2000x1334. Key and hand sit centre-left; centre band.
+  { src: "px-31015267.jpg", crop: { left: 0, top: 104, width: 2000, height: 1125 },
+    name: "clearing-a-rented-villa-in-dubai-featured.webp" },
+  // Portrait 2000x2667. Band centred on the open recess, drawer bank and the
+  // window reveal, dropping the empty ceiling and most of the bare floor.
+  { src: "px-31759521.jpg", crop: { left: 0, top: 1000, width: 2000, height: 1125 },
+    name: "clearing-a-rented-villa-in-dubai-fitted-wardrobes.webp" },
+  // Portrait 2000x3000. Band on the villa elevation and the hedge below it,
+  // dropping empty sky above and the road in the bottom third.
+  { src: "px-17174766.jpg", crop: { left: 0, top: 620, width: 2000, height: 1125 },
+    name: "clearing-a-rented-villa-in-dubai-villa-frontage.webp" },
+
+  // ART-130 house clearance and charity donation dubai
+  // Landscape 2000x1333. Subject (tub, carton, clipboard) sits low; bias down.
+  { src: "px-6995065.jpg", crop: { left: 0, top: 190, width: 2000, height: 1125 },
+    name: "house-clearance-charity-donation-dubai-featured.webp" },
+  // Landscape 2000x1333. Rails fill the frame; centre band.
+  { src: "px-6068952.jpg", crop: { left: 0, top: 104, width: 2000, height: 1125 },
+    name: "house-clearance-charity-donation-dubai-clothing-rails.webp" },
+  // Portrait 2000x3000. Band on the lower stacks of plates and bowls, dropping
+  // the dark upper shelf. Replaces a 4498118 frame that the QA gate flagged as
+  // the same shoot as ART-113's 4498114.
+  { src: "px-8112377.jpg", crop: { left: 0, top: 1780, width: 2000, height: 1125 },
+    name: "house-clearance-charity-donation-dubai-crockery-stacks.webp" },
+
+  // ART-131 commercial vs residential junk removal dubai
+  // Portrait 2000x3000. Band on the bench desks, chairs and yellow screens,
+  // dropping the exposed-services ceiling that dominates the top half.
+  { src: "px-8297848.jpg", crop: { left: 0, top: 1450, width: 2000, height: 1125 },
+    name: "commercial-vs-residential-junk-removal-dubai-featured.webp" },
+  // Landscape 2000x1333. Sofa and window sit centre; slight downward bias.
+  { src: "px-30554297.jpg", crop: { left: 0, top: 150, width: 2000, height: 1125 },
+    name: "commercial-vs-residential-junk-removal-dubai-apartment-living-room.webp" },
+  // Landscape 2000x1335. Hand, pen and form are centred; centre band.
+  { src: "px-955394.jpg", crop: { left: 0, top: 105, width: 2000, height: 1125 },
+    name: "commercial-vs-residential-junk-removal-dubai-approval-signoff.webp" },
 ];
 
 (async () => {
   for (const j of jobs) {
     const src = path.join(S, j.src);
-    if (!fs.existsSync(src)) {
-      console.log(`MISSING SOURCE: ${src}`);
-      continue;
-    }
-    const dest = path.join(OUT, j.name);
+    const out = path.join(OUT, j.name);
     let q = 82;
-    let info;
-    for (;;) {
-      info = await sharp(src, { failOn: "none" })
+    let buf;
+    do {
+      buf = await sharp(src)
         .extract(j.crop)
-        .resize(1400, 788, { fit: "cover" })
+        .resize(1400, 788, { fit: "fill" })
         .webp({ quality: q })
-        .toFile(dest);
-      if (info.size <= LIMIT || q <= 50) break;
-      q -= 8;
-    }
+        .toBuffer();
+      if (buf.length <= LIMIT) break;
+      q -= 6;
+    } while (q >= 50);
+    fs.writeFileSync(out, buf);
+    const m = await sharp(out).metadata();
     console.log(
-      `${j.name}  ${info.width}x${info.height}  ${Math.round(info.size / 1024)}KB  q${q}`,
+      `${j.name}  ${m.width}x${m.height}  q${q}  ${(buf.length / 1024).toFixed(0)}KB`,
     );
   }
 })();

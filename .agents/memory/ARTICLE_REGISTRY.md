@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 128 |
-| Published Articles | 128 |
+| Total Articles | 131 |
+| Published Articles | 131 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 20.2% (101 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 20.8% (104 / 500) |
 
-**Why "Completion Percentage" isn't just 128/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 128 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **101** target
+**Why "Completion Percentage" isn't just 131/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 131 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **104** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 101/500 as the honest "roadmap
-progress" figure; use 128 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 104/500 as the honest "roadmap
+progress" figure; use 131 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -181,6 +181,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-126 | is it illegal to dump appliances in dubai | is-it-illegal-to-dump-appliances-in-dubai | C03 | Published | 2026-08-15 | 2026-08-15 | 1,168 |
 | ART-127 | donating working appliances in dubai | donating-working-appliances-in-dubai | C03 | Published | 2026-08-15 | 2026-08-15 | 1,034 |
 | ART-128 | where to sell broken appliances in dubai | where-to-sell-broken-appliances-in-dubai | C03 | Published | 2026-08-15 | 2026-08-15 | 887 |
+| ART-129 | clearing a rented villa in dubai | clearing-a-rented-villa-in-dubai | C04 | Published | 2026-08-17 | 2026-08-17 | 1,417 |
+| ART-130 | house clearance and charity donation dubai | house-clearance-charity-donation-dubai | C04 | Published | 2026-08-17 | 2026-08-17 | 1,291 |
+| ART-131 | commercial vs residential junk removal | commercial-vs-residential-junk-removal-dubai | C05 | Published | 2026-08-17 | 2026-08-17 | 1,265 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -5336,6 +5339,201 @@ one corrective edit (removing a since-superseded image block from ART-126, and i
 
 ---
 
+### ART-129 — clearing-a-rented-villa-in-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | clearing a rented villa in dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #39, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/clearing-a-rented-villa-in-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-17 |
+| Last Updated Date | 2026-08-17 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 relatedArticles + 5 in-body links (`/services/garden-waste-removal-dubai`, `/services/house-clearance-dubai`, `/blog/garage-clean-out-dubai`, `/blog/maid-room-clearance-dubai`, `/blog/villa-junk-removal-dubai`) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, garden-waste-removal-dubai |
+| Related Area Pages | arabian-ranches, dubai-hills-estate, the-springs, mudon |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/clearing-a-rented-villa-in-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Clearing a Rented Villa in Dubai \| What Stays Behind (52 chars) |
+| Meta Description | Clearing a rented villa in Dubai: how to tell your belongings from the landlord's fixtures, what the garden and garage change, and what to agree in writing. (156 chars) |
+| Word Count | 1,417 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 04 #39, verified open at write time rather than trusted: **"rented villa" returns two hits sitewide**, both inside ART-104 `maid-room-clearance-dubai` and both passing mentions of fitted furniture belonging to the landlord, with zero ownership at slug, title, `seoTitle`, tag or heading level. The row sits at an intersection **neither parent article owns**: ART-040 `villa-junk-removal-dubai` is owner-side villa logistics (garage, garden, gate access, pricing versus an apartment) and never mentions a tenancy at all, while ART-036 `end-of-tenancy-junk-removal-dubai` is apartment-centric throughout (service lift, building management, tower access). Organised around **the fixture boundary and how far a villa moves it outdoors**, a mechanic no live article carries: planting in the ground versus plants in pots, installed irrigation and external lighting, and the sheds, decking and shade structures that a long villa tenancy makes look like part of the property. Deliberately hands the garage to **ART-069** `garage-clean-out-dubai` and the staff room to **ART-104** rather than restating either, and carries no pricing content, deferring to ART-055. FAQ set checked line by line against the four densest siblings (ART-040, ART-036, ART-104 and ART-062 `how-to-get-your-security-deposit-back-dubai`), which between them hold 28 questions in this space; the garden-ownership, shed, missing-inventory-item and crew-decides-nothing questions are all genuinely new. The last of those follows the **ART-113 precedent** for sensitive-boundary topics: the article states explicitly that the crew rules on nothing and sets aside anything unresolved. **Leaves open, must not be consumed:** C09 #35 "who pays for end of tenancy clearance," which this article deliberately does not answer. |
+
+### ART-130 — house-clearance-charity-donation-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | house clearance and charity donation dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #40, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/house-clearance-charity-donation-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-17 |
+| Last Updated Date | 2026-08-17 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 relatedArticles + 3 in-body links (`/blog/junk-recycling-donation-dubai`, `/services/house-clearance-dubai`, `/blog/full-house-clearance-dubai`) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, dubai-hills-estate |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/house-clearance-charity-donation-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | House Clearance and Charity Donation Dubai \| Lead Times (55 chars) |
+| Meta Description | How charity donation works around a house clearance in Dubai: what charities accept in bulk, the notice a collection needs, and how to sequence the two. (152 chars) |
+| Word Count | 1,291 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 04 #40, and **the highest-footprint row taken in months**: "donation" returns 493 hits across `blogContent.ts`, `serviceContent.ts` and `areaContent.ts`, "donate" 151 and "charity" 34. It was taken anyway because **raw footprint is not ownership** — no `title`, `seoTitle` or dedicated H2 anywhere on the site pairs a house clearance with charity donation. The two nearest articles are both scoped away from it: **ART-038** `junk-recycling-donation-dubai` is the operator-side post-collection three-stream model with no reader action in it, and **ART-127** `donating-working-appliances-in-dubai` (published two days earlier) is scoped to a single working appliance, with its "What a Traditional Charity Will and Won't Take" H2 explicitly about fridges and washing machines. The lead-time, bulk-acceptance and sequencing substance existed only as scattered one-liners in ART-052, ART-095 and ART-096. Organised around **donation as a scheduling problem rather than a sorting one**, on the observation that the charity round is the only part of a clearance running to somebody else's calendar. The bulk mechanic (a charity that takes one armchair may decline eleven from the same villa) appears nowhere else on the site and is the article's strongest single differentiator. Carries a lead-time `table` and a six-step `ol`, the AEO-appropriate formats for a sequencing query. Deliberately does **not** restate the three-stream model, linking up to ART-038 for it instead, and does not consume **C07 #22 "charity shops accepting donations dubai"** or **C08 #18 "donating decluttered items in dubai"**, both of which remain open and are named here so a future session does not read this article as having closed them. |
+
+### ART-131 — commercial-vs-residential-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | commercial vs residential junk removal |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #33, Priority 3) |
+| Search Intent | Comparison |
+| URL / Slug | `/blog/commercial-vs-residential-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-17 |
+| Last Updated Date | 2026-08-17 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 relatedArticles + 5 in-body links (`/blog/commercial-junk-removal-dubai`, `/blog/junk-removal-cost-dubai`, `/blog/office-clearance-cost-dubai`, `/services/junk-removal-dubai`, `/blog/office-clearance-dubai`) |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, waste-removal-dubai, furniture-removal-dubai |
+| Related Area Pages | business-bay, difc, dubai-marina, jlt |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/commercial-vs-residential-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Commercial vs Residential Junk Removal Dubai \| Compared (55 chars) |
+| Meta Description | Commercial vs residential junk removal in Dubai: who approves the booking, when the work can happen, how each is priced, and which one your job falls under. (156 chars) |
+| Word Count | 1,265 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 05 #33, and the row **ART-056's own registry entry explicitly left open**, recording that "the residential contrast here is one framing paragraph, not a comparison section." That is the cleanest hand-off any row in either memory file carries, and it held up on re-verification: **"commercial vs residential" and "residential vs commercial" both return 0 hits sitewide**, and no H2 anywhere pairs the two as a comparison. Organised around **who has to approve the booking and who the invoice is addressed to**, a deliberately different axis from **ART-125** `house-clearance-vs-junk-removal-dubai`, which is organised around who decides what goes; the two comparison articles do not overlap. Takes neither head term as a bare keyword, per the Cluster 01 guardrail. Hands trading-hours sequencing to **ART-056** and pricing to **ART-002** and **ART-059** rather than restating them. The section with no sibling anywhere is **"The Jobs That Sit In Between"** (home office, a business run from a villa, a holiday home between guests, a landlord clearing a rented unit, staff accommodation), which resolves each case by who receives the invoice rather than by building type; staff accommodation in particular is a genuinely Dubai-specific case that appears in no other article. **Business-scope boundary enforced explicitly** per `CLAUDE.md` and the ART-056 precedent: a body paragraph states that neither service handles fit-out strip-out, renovation or demolition debris and that these need a licensed construction waste carrier. FAQ set cross-checked against ART-056 (7 questions) and ART-035 (7 questions); ART-035's "Is residential junk removal cheaper than commercial or office junk removal?" and ART-056's "Do you handle strip-out debris left behind by a fit-out contractor?" were both **deliberately not re-asked**, with the pricing comparison handled in the body and the construction boundary stated as prose instead. |
+
+**QA Gate Result (§42) — ART-129/130/131:** Gate run **manually first and then through `.qagate.cjs`**, and the
+second of those is the reason this entry exists in the form it does: **the automated gate caught three real defects
+that the manual pass had cleared.** The lesson is recorded ahead of everything else because it will recur —
+`.qagate.cjs` was last updated for the ART-123/124/125 batch and was **not run at all** for ART-126/127/128, whose
+entry above says "run manually (no `.qagate.cjs` update this session)". Repointing it at a new batch costs one edit
+to `SLUGS` and one to `SOURCE_IDS`. **Standing instruction: repoint and run `.qagate.cjs` on every batch; a manual
+read is not a substitute for it.** What it caught:
+
+1. **A same-shoot image reuse that `.imgsig.cjs` cannot see.** `house-clearance-charity-donation-dubai-packed-boxes`
+   used Pexels **`4498118`**; ART-113's live `divorce-house-clearance-dubai-sorted-boxes` uses **`4498114`** — four
+   IDs apart, the same bench, books and tape roll from the same shoot under a different crop. The perceptual check
+   passed it (different crops score far apart) and the pre-download registry grep missed it because that grep tests
+   the *exact* ID, which was genuinely absent. Only the proximity rule caught it. The image was **replaced entirely
+   rather than re-cropped**, with a change of subject per the 2026-08-14 instruction: Pexels `8112377`, stacked
+   crockery in a cupboard, which also matches the article's own "readily accepted" category better than boxes did.
+2. **A missing `ul` in ART-130's body.** The article carried a `table`, an `ol`, two `groups` blocks and two images,
+   so it passed §14's structural-variety requirement on a read, but the gate enforces a genuine `ul` and was right
+   to: the "Why Volume Changes the Answer" section had a real list buried in prose. It was split out into four
+   items on how to place a large household's contents across more than one recipient, which improved the section.
+3. **A proximity flag that was correctly cleared, and the clearing is recorded rather than silent.**
+   `commercial-vs-residential-junk-removal-dubai-featured` uses `8297848`, 145 IDs from `8297703`. Checking the
+   registry rather than assuming showed `8297703` appears **only in a rejected-candidates list** (a file/drawer
+   scene) and in **zero** Image Sourcing table rows, so it was never published and no reuse risk exists. Logged in
+   `.qagate.cjs`'s `SHOOT_EXCEPTIONS` with that reason, per the script's own rule.
+
+**First pass (manual) found three §17
+filler-word defects**, all in the recurring family: two instances of **"actually"** and one of **"clearly"**. Their
+locations continue to support the 2026-08-14 generalisation that the defect tracks *drafting order* rather than any
+named field — this batch's three landed in a `ul` item (ART-129), a `seoDescription` (ART-131) and an **H2 heading**
+(ART-131, "When the Work Can Actually Happen" → "When the Work Is Allowed to Happen"), three different field types,
+none of them the `intro`/`excerpt` pair the 2026-08-13 entry originally tried to protect. **The "actually" defect is
+now present in five consecutive batches.** All three fixed before either memory file was touched, and the *entire*
+gate was re-run from the start rather than just the failing item, per §42's own instruction. Final run (manual + `.qagate.cjs`): **GATE PASS,
+0 failures** — 0 em dashes across all three articles, 0 §17 filler words, 0 overused verbs/adjectives, 0 banned
+connectors or openings/closings, 0 banned structural tics, 0 banned CTA phrases, and 0 `municipal*` hits (per the
+2026-07-24 standing instruction). All `seoTitle`, `title`, `slug` and `seoDescription` values verified unique by grep
+across all 131 articles. Every FAQ question checked for exact duplicates against the full sitewide FAQ set, and
+manually against the densest siblings in each cluster (0 duplicates, intra-article and cross-article). Every internal
+link verified programmatically against the real slug lists extracted from `site.ts` and `blogContent.ts`: **12
+in-body hrefs, 24 related-service/area slugs and 12 `relatedArticles` slugs, all resolving**, with the `/services/`
+prefix confirmed on every service link per the standing check added after the ART-126/127/128 batch. `quickAnswer`
+word counts 53 / 50 / 52, all inside 40–60. H2 counts 7 / 7 / 7, FAQ counts 7 / 7 / 7, and every body carries a
+`table`, an `ol`, a `groups` block and two `image` blocks, so no article is an all-paragraph body. Rendered output
+spot-checked in the built HTML: `BlogPosting`, `FAQPage` (7 `Question`/`Answer` pairs), `BreadcrumbList`,
+`SpeakableSpecification` and the canonical URL all present and correct, with `wordCount` 1417 and
+`datePublished` 2026-08-17. Full production build (`next build`) exited 0 with all three routes present in the static
+output (**198 total prerendered pages, up from 195** before this batch). Word counts after the ART-130 list addition: 1,417 / 1,291 / 1,265.
+
+**Two `seoTitle` values were under the §29 50–60 character target on first draft** (44 and 45 characters, for ART-131
+and ART-130) and were lengthened with a real qualifier rather than padding ("| Compared", "| Lead Times"). This is
+the first time the character-length half of §29 has caught anything in this project; it costs nothing to run and is
+worth keeping as an explicit gate step rather than an assumed one.
+
+**Image Sourcing Report (§40, requirement 15) — ART-129/130/131:** all 9 images from **Pexels**, Pexels License
+(free for commercial use, no attribution required). Discovery method was **direct scraping of Pexels search pages**,
+which works again (see Notable Finding #20). Every candidate ID was grepped against this registry before being
+shortlisted; **7 were dropped on that basis alone** (`7061419`, `4498114`, `4554234`, `7156173`, `12594623`,
+`14474007`, `34889783`, plus `37460692`, `36631700`, `19239905`, `30386991`, `7031594` on later queries). Every
+remaining shortlisted candidate was downloaded and opened with the Read tool before selection, per Notable Finding #0
+step 3, which rejected 6 images that had already survived the contact-sheet pass.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-129 Featured | Hand holding a door key on a ring with a small house-shaped keyring, bright hallway behind | Pexels photo `31015267` — Pexels License | `public/blog/clearing-a-rented-villa-in-dubai-featured.webp` (27KB, 1400×788) | "Hand holding a door key on a ring with a small house-shaped keyring, with a bright hallway and open doorway blurred behind" | `clearing-a-rented-villa-in-dubai-featured.webp` |
+| ART-129 Inline 1 | Floor-to-ceiling fitted wardrobes in pale grey wood with a TV recess, in an empty tiled bedroom | Pexels photo `31759521` — Pexels License | `public/blog/clearing-a-rented-villa-in-dubai-fitted-wardrobes.webp` (104KB, 1400×788) | "Floor-to-ceiling fitted wardrobes in pale grey wood with a central open recess and drawer bank, in an empty tiled bedroom with a tall window" | `clearing-a-rented-villa-in-dubai-fitted-wardrobes.webp` |
+| ART-129 Inline 2 | Modern two-storey villa with white render and timber cladding behind a trimmed hedge, from the street | Pexels photo `17174766` — Pexels License | `public/blog/clearing-a-rented-villa-in-dubai-villa-frontage.webp` (83KB, 1400×788) | "Modern two-storey villa with white rendered walls and timber cladding behind a trimmed hedge and low boundary wall, seen from the street under a hazy sky" | `clearing-a-rented-villa-in-dubai-villa-frontage.webp` |
+| ART-130 Featured | Two people sorting folded clothing into a clear storage box and a carton, one writing on a clipboard | Pexels photo `6995065` — Pexels License | `public/blog/house-clearance-charity-donation-dubai-featured.webp` (125KB, 1400×788) | "Two people sorting folded clothing into a clear plastic storage box and a cardboard carton, one of them writing on a clipboard" | `house-clearance-charity-donation-dubai-featured.webp` |
+| ART-130 Inline 1 | Two packed rails of second-hand shirts, jackets and trousers on hangers | Pexels photo `6068952` — Pexels License | `public/blog/house-clearance-charity-donation-dubai-clothing-rails.webp` (73KB, 1400×788) | "Two packed rails of second-hand shirts, jackets and trousers on hangers against a plain wall" | `house-clearance-charity-donation-dubai-clothing-rails.webp` |
+| ART-130 Inline 2 | Tall stack of white bowls beside three brown bowls on a shelf in a dark kitchen cupboard | Pexels photo `8112377` — Pexels License | `public/blog/house-clearance-charity-donation-dubai-crockery-stacks.webp` (35KB, 1400×788) | "Tall stack of white bowls beside three brown bowls on a shelf inside a dark kitchen cupboard" | `house-clearance-charity-donation-dubai-crockery-stacks.webp` |
+| ART-131 Featured | Empty open-plan office with pale bench desks, black mesh chairs and yellow acoustic screens | Pexels photo `8297848` — Pexels License | `public/blog/commercial-vs-residential-junk-removal-dubai-featured.webp` (82KB, 1400×788) | "Empty open-plan office with pale bench desks, black mesh chairs and yellow acoustic screens beside floor-to-ceiling windows" | `commercial-vs-residential-junk-removal-dubai-featured.webp` |
+| ART-131 Inline 1 | Corner of a furnished apartment living room with a beige sofa and a tower visible through the window | Pexels photo `30554297` — Pexels License | `public/blog/commercial-vs-residential-junk-removal-dubai-apartment-living-room.webp` (82KB, 1400×788) | "Corner of a furnished apartment living room with a beige sofa, patterned cushions and a mustard throw, with a high-rise tower visible through the window" | `commercial-vs-residential-junk-removal-dubai-apartment-living-room.webp` |
+| ART-131 Inline 2 | Hand signing a printed purchase approval form with a fountain pen on a light wooden desk | Pexels photo `955394` — Pexels License | `public/blog/commercial-vs-residential-junk-removal-dubai-approval-signoff.webp` (36KB, 1400×788) | "Hand signing a printed purchase approval form with a fountain pen on a light wooden desk, with signature lines visible below" | `commercial-vs-residential-junk-removal-dubai-approval-signoff.webp` |
+
+**Rejected candidates this session, recorded so they are not re-tried:** Pexels `38697706` (a Balinese-style villa
+with thatched eaves and dense tropical planting, opened as the leading villa candidate and rejected because the
+planting reads Southeast Asian rather than Gulf); `29693423` (a villa terrace framed by a **fruiting olive tree**
+under an overcast sky, the Mediterranean-giveaway class); `13573493` (a courtyard with red oxide floor tiles,
+coconut palms and a monsoon sky, reading as Kerala); `20296321` (a North American clapboard house); `36586972` (a
+timber-frame house **under construction**, which would also have implied the out-of-scope construction boundary);
+`8293781` (antique keys arranged over a US mortgage advert reading "YES, You Can Buy a House Now!", brand-and-text
+giveaway); `30793424` and `30793427` (US thrift shopfronts with "FAMILY THRIFT STORE" and "CALIFORNIA Cool STORE"
+signage); `20988575` (a film-grain office whose **EXIT sign carries Chinese characters**, plus a visible film-border
+artefact); `19165510` (soft-focus laminate study carrels, reading as a library rather than an office); `13041127`
+and `34378030` (both **CGI architectural renders** rather than photographs, rejected under §40.6 as not genuinely
+depicting anything); `7031593`/`7031595`/`7031600` (modern villas on temperate lawns under European cloud);
+`7876037` (a signing shot with the word "DIVORCE" legible on the document, which would also have collided with
+ART-113). **The most important single rejection was Pexels `7567600`**, a clean, well-lit hand-signing-a-form shot
+that survived the contact sheet and was the leading candidate for ART-131's paperwork image: opened at full size,
+its document is **legible as a Ukrainian state tax form** ("STATE TAX INSPECTORATE IN CHERKASY CITY"). **This is a
+new member of the geographic-giveaway class and the first one that lives in the *text of the depicted document*
+rather than in architecture, weather, branding or plant life. Standing instruction: in any photograph of paperwork,
+a screen or signage, read the document itself at full resolution before selecting it — a contact sheet will never
+show it.** The replacement, `955394`, carries only generic English business-form wording ("Financial Controller",
+"must approve for the purchase"), which suits the article's approval-chain argument better than the rejected frame
+did.
+
+**Perceptual duplicate check (`.imgsig.cjs`) — run and passed, twice.** All 9 new files compared against all 411
+existing `public/blog/*.webp` files, plus intra-batch. **Zero suspects below the 20 threshold** on both the initial
+conversion and again after every image was re-cropped to 16:9 (see the aspect-ratio finding below). Final run:
+closest match **28.7** (`commercial-vs-residential-junk-removal-dubai-apartment-living-room` against
+`is-it-illegal-to-dump-appliances-in-dubai-corroded-metal`, which share nothing but a mid-tone histogram), next
+closest **39.0**. This is the **widest headroom recorded** in any batch to date — the previous best closest-match was
+21.5 — and it is a direct result of changing the *subject* of an image when a shoot family is exhausted, per the
+2026-08-14 standing instruction, rather than settling for a weaker frame of the same subject.
+
+**Aspect-ratio defect caught before shipping, and it would have shipped silently.** All nine images were first
+converted with `fit: "inside"` at a 1400px long edge, which preserved each source's own orientation and produced
+**four portrait files** (1050×1400 and 933×1400). That is wrong for this codebase: `FeaturedImage.tsx` (line 20) and
+the inline image branch of `ArticleContent.tsx` (line 107) **both render inside `aspect-[16/9]` with
+`object-cover`**, so a portrait source is hard-cropped by the browser to its centre band, discarding roughly 40% of
+the frame with no say in which 40%. Nothing in the build, the QA gate or `.imgsig.cjs` catches this. It was found
+only because the previous session's `.convert.cjs` was still in the working tree carrying a comment that says
+exactly this, and `git diff` surfaced it after that file was overwritten. Measured across the whole library:
+**236 of 420 existing images are 1.78 (16:9)**, with 106 at 1.50 and 40 portrait at 0.67 — so a meaningful minority
+of already-published images are being centre-cropped by the browser today. All nine images in this batch were
+re-fetched at `w=2000`, cropped to an **explicitly chosen 2000×1125 band** per image (documented inline in
+`.convert.cjs`, since `sharp.strategy.attention` has previously picked the wrong band on portraits whose subject sits
+low), then resized to **1400×788**. Each crop was rendered back to a contact sheet and visually checked; one
+(`house-clearance-charity-donation-dubai-packed-boxes`) needed its band moved down 300px because the first crop cut
+off the book stack and tape roll that its own alt text described, and the alt text was then updated to include the
+scissors that the corrected crop reveals. **Standing instruction: convert blog images to 1400×788 with an explicit
+crop band, never with `fit: "inside"`, and view the result before writing the alt text.**
+
+**`blogContent.ts` was not run through Prettier**, per the standing trap. The batch is a purely additive diff: three
+new `BlogPost` objects and three new entries at the head of the `blogPosts` array, with no edits to any existing
+article.
+
+---
+
 ## Notable Findings
 
 Surfaced during the 2026-07-14 registry build (and its same-day follow-ups) — review before continuing the publishing cadence:
@@ -5517,6 +5715,27 @@ Surfaced during the 2026-07-14 registry build (and its same-day follow-ups) — 
       **not** fix it (undici has its own resolution path), but running the build with
       `NODE_OPTIONS="--dns-result-order=ipv4first --no-network-family-autoselection" npm run build` does. This is a
       session/environment setting, not a code change, and doesn't need to be repeated inside `next.config.ts`.
+
+20. **Finding #19's "Pexels is Cloudflare-challenged again" was an environment symptom, not a Pexels change, and the
+    image scripts have two real bugs that were masking as rate limiting (found 2026-08-17).** This session ran on
+    **native Windows** and every one of ~12 Pexels search requests returned **HTTP 200** to `curl` with a browser
+    User-Agent, with no challenge page at any point. Finding #19's diagnosis stands for the Linux/WSL machine it was
+    written on, but it should not be read as a standing statement about Pexels. Two script-level bugs were found and
+    fixed in a scratch copy this session, and **both are still present in `.pxlsearch.sh` in the project root**:
+    - **The search page no longer exposes full `images.pexels.com` URLs.** The current markup yields only
+      `photos/<ID>` path fragments, so `.pxlsearch.sh`'s `grep -o 'https://images\.pexels\.com/photos/...'` matches
+      almost nothing (one hit on a page carrying 29 distinct photo IDs). The fix is to extract the ID with
+      `grep -oE 'photos/[0-9]{4,9}'` and construct the CDN URL as
+      `https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=1400`, which is
+      unchanged and still works.
+    - **Multi-word queries 302-redirect to `/search/?q=<query>` and `.pxlsearch.sh` drops them, because it calls
+      `curl -s` without `-L`.** This produces a zero-result run that looks exactly like rate limiting or a block:
+      `"house keys"` succeeded while `"villa garden patio"` returned 0 in the same batch, purely because of the
+      redirect. **Adding `-L` fixed every failing query.** Any future session seeing intermittent zero-result Pexels
+      runs should check for this before concluding the site is blocking it.
+    Also confirmed this session: `sharp` loads and converts normally on native Windows with no `@img/sharp-*`
+    reinstall, and `npm run build` needs **no** `NODE_OPTIONS` IPv6 workaround here. Both of finding #19's other two
+    items are WSL-specific.
 
 ---
 

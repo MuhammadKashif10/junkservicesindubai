@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 128 |
-| Remaining (Not Published) | 399 |
-| Completion percentage | 24.3% |
+| Published | 131 |
+| Remaining (Not Published) | 396 |
+| Completion percentage | 24.9% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 399 remain after the 2026-08-15 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~119 (82 flipped to Published — see [Sync log](#sync-log); the 2026-08-14 and 2026-08-15 batches were both Informational only, so this figure is unchanged) |
-| Informational + Comparison remaining | 280 |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 396 remain after the 2026-08-17 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~119 (82 flipped to Published — see [Sync log](#sync-log); the 2026-08-14, 2026-08-15 and 2026-08-17 batches were all Informational/Comparison only, so this figure is unchanged) |
+| Informational + Comparison remaining | 277 |
 
-Completion % = Published ÷ (Published + Remaining) = 128 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-15.
+Completion % = Published ÷ (Published + Remaining) = 131 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-17.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (101/500 = 20.2%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 24.3% is "how much of everything we've
-ever identified is live," the registry's 20.2% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (104/500 = 20.8%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 24.9% is "how much of everything we've
+ever identified is live," the registry's 20.8% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -1703,6 +1703,76 @@ newest entry at the end (entries run oldest first, matching the order they were 
     be written** under the standing §21 rule, and **C03 #27, C05 #13, C05 #24 and C05 #25 must not be written**
     under the construction/renovation boundary.
 
+- **2026-08-17** — Published ART-129 `clearing-a-rented-villa-in-dubai` (**C04 #39**), ART-130
+  `house-clearance-charity-donation-dubai` (**C04 #40**) and ART-131
+  `commercial-vs-residential-junk-removal-dubai` (**C05 #33**), all Priority 3. All three flipped `Not Published` →
+  `Published`. Summary updated: Published 128→131, Remaining 399→396, Completion 24.3%→24.9%; the registry's
+  roadmap-progress figure moves 101→104 of 500 (20.2%→20.8%).
+  - **The previous entry's claim that "Priority 3 is now exhausted across every cluster" was wrong, and the error is
+    worth naming because it would have pushed this session two whole priority tiers down.** Re-deriving the
+    selection order from the rule rather than resuming from that note surfaced **68 open Priority-3 rows** across
+    Clusters 05 through 10, none of which have ever been checked. What was actually exhausted was Priority 3 *in the
+    clusters that had been swept* (C01–C04). The same entry's own "Rows deliberately NOT checked" list said as much
+    two paragraphs earlier, so the two halves of that entry contradicted each other. **Standing instruction: "tier
+    exhausted" claims in this log mean "exhausted in the clusters swept so far" unless the entry enumerates every
+    cluster it checked. Re-derive from the tables, never from the previous entry's summary line.**
+  - **C04 #36 was the batch's first pick from the documented queue and did not survive the grep.** It is blocked at
+    `seoTitle` level by ART-080 `downsizing-house-clearance-dubai` ("Downsizing House Clearance Dubai | What to
+    Keep"), which also carries a dedicated H2 and an FAQ on the same decision. Annotated in its table row as a
+    suppression candidate. **Cluster 04's Priority-3 tail is now fully resolved**: #33 through #41 are all either
+    Published or recorded blocks.
+  - **C04 #40 is the highest-footprint row taken in months and is worth recording as a precedent.** "Donation"
+    returns 493 hits sitewide and "charity" 34, a volume that would normally read as saturation. It was taken anyway
+    because **footprint is not ownership**: no title, `seoTitle` or dedicated H2 anywhere pairs a house clearance
+    with charity donation. ART-038 owns the post-collection stream model, ART-127 owns the single working appliance,
+    and the lead-time and bulk-acceptance substance existed only as scattered one-liners. **Generalisable rule: run
+    the ownership check at title/`seoTitle`/H2 level before letting a raw hit count decide a row, in either
+    direction.** The inverse error (assuming a low hit count means open) was already recorded on 2026-07-30.
+  - **C05 #33 was sanctioned in writing by ART-056's own registry entry**, which states that "the residential
+    contrast here is one framing paragraph, not a comparison section" and names the row as left open. That is the
+    cleanest hand-off any row in this file has carried, and it held up: "commercial vs residential" and "residential
+    vs commercial" both return **0 hits**. **Standing note: the registry's `Leaves open:` fields are a genuine
+    queue and should be grepped when the cluster tables look thin.**
+  - **QA: three content defects on the first gate run, all §17 filler, and the drafting-order diagnosis from the
+    last three entries held.** Two instances of "actually" and one "clearly", landing in a `ul` item, a
+    `seoDescription` and an **H2 heading** — three different field types again, none of them the fields the
+    2026-08-13 entry originally tried to protect. Fixed before the registries were touched. Second run: **GATE PASS,
+    0 failures** (0 em dashes, 0 filler, 0 overused verbs, 0 banned connectors, 0 banned CTA phrases, 0 "municipal*",
+    0 structural tics). Build exited 0 with all three routes generated.
+  - **Two `seoTitle`s were under the §29 50–60 character target on first draft** (44 and 45 characters) and were
+    lengthened with a genuine qualifier rather than padding. This is the first time the length check has caught
+    anything; it is cheap to run and worth keeping in the gate.
+  - **Image pipeline: Pexels direct scraping works again on this machine**, reversing the 2026-08-15 finding. That
+    entry's Cloudflare challenge was **specific to the Linux/WSL environment**, not to Pexels: this session ran on
+    native Windows and `https://www.pexels.com/search/<query>/` returned HTTP 200 to `curl` with a browser UA on
+    every request. Two script-level bugs were found and fixed in a scratch copy: the current search page no longer
+    exposes full `images.pexels.com` URLs (only `photos/<ID>` paths, so extract the ID and build the CDN URL), and
+    **multi-word queries 302-redirect to `/search/?q=`, which `.pxlsearch.sh` drops because it lacks `curl -L`**.
+    That second bug explains intermittent zero-result runs, not rate limiting. `.imgsig.cjs` passed with **zero
+    suspects** across 411 existing images, closest match 30.1 against a threshold of 20 — the widest headroom
+    recorded. Rejected after inspection: a Balinese villa with thatched eaves, an olive tree under an overcast sky,
+    a Kerala-style courtyard with red oxide tiles, a US clapboard house, a timber-frame house under construction, a
+    mortgage advert reading "YES, You Can Buy a House Now!", two US thrift shopfronts, a film-grain office with a
+    Chinese exit sign, and **a signing photo whose document was legible as a Ukrainian state tax form** — a new
+    member of the geographic-giveaway class, and a reminder to read the paper in any paperwork shot at full size.
+  - **A silent aspect-ratio defect was caught before shipping and is worth knowing about for every future batch.**
+    The nine images were first converted with `fit: "inside"`, which preserved each source's orientation and left
+    four of them portrait. Both blog image components render inside `aspect-[16/9]` with `object-cover`, so a
+    portrait file is centre-cropped by the browser with no control over which band survives. Nothing in the build,
+    the QA gate or `.imgsig.cjs` detects this. All nine were re-cut to **1400×788 from explicitly chosen crop
+    bands** and visually re-checked. Full detail, including the finding that 40 already-published images are
+    portrait and are being cropped this way today, is in `ARTICLE_REGISTRY.md` under this batch's image report.
+  - **Next up** (documented order, re-derive it anyway): Priority 2 still has **no open row that is not an owner
+    decision** (C04 #23, C04 #20). Priority 3 is **open and largely unchecked from Cluster 05 onward** — roughly 65
+    rows remain across C05–C10, and the queue resumes at **C05 #36 `sustainable office furniture disposal`**, then
+    **C05 #37/#38/#39** (donate / sell / recycle office furniture, which should be checked against ART-083
+    `office-furniture-liquidation-dubai` first, since its H2 "Sorting for Resale, Donation and Removal" may block
+    all three at once), then **C05 #40 `data destruction for office electronics`** (check ART-005's IT-equipment FAQ
+    and ART-032 `computer-disposal-dubai`), **C05 #41** and **C05 #42**. **C05 #42 `landlord requirements for vacating an office` looks the
+    most promising unchecked row in the cluster** on a quick read. **C06 #13, C06 #19, C09 #24 and C10 #6 must not
+    be written** under the standing §21 rule, and **C03 #27, C05 #13, C05 #24 and C05 #25 must not be written**
+    under the construction/renovation boundary.
+
 ---
 
 ## Cannibalization guardrails
@@ -2094,11 +2164,11 @@ Pillar: `/house-clearance-dubai/` (**live** — expand, don't rebuild). Phase 2,
 | 33 | what happens during a house clearance | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-15** — ART-054 `full-house-clearance-dubai` carries a dedicated H2 "**How the Day Runs, Room by Room**", which narrates the clearance from the crew's side and is this row verbatim. **Suppression candidate** pointing at `/blog/full-house-clearance-dubai`) |
 | 34 | how long does a house clearance take | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — ART-054 `full-house-clearance-dubai` carries a dedicated H2 "**How Long a Full Clearance Takes by Property Size**", which is this row verbatim. **Suppression candidate**) |
 | 35 | how to prepare for a house clearance | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — ART-095 `house-clearance-checklist-dubai` is this row, at `title` level: "House Clearance Checklist for Dubai: **What to Do Before the Crew Arrives**", organised as staged preparation. **Suppression candidate**) |
-| 36 | what to keep and what to clear | Informational | Medium | 3 | Not Published |
+| 36 | what to keep and what to clear | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-17 at `seoTitle` level**, the strongest criterion this file uses. ART-080 `downsizing-house-clearance-dubai` carries the `seoTitle` "Downsizing House Clearance Dubai \| **What to Keep**", a dedicated H2 "**What Happens to What You Don't Keep**", a key takeaway on measuring before deciding what to keep, and an FAQ "How do I decide what to keep when downsizing?". The keep/clear decision framework is that article's organising axis, not a section of it. Eleven "what to keep" hits sitewide, all inside C04 articles. **Suppression candidate** pointing at `/blog/downsizing-house-clearance-dubai`) |
 | 37 | clearing a house after a death in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — ART-083 `deceased-estate-clearance-dubai` owns this outright, with 26 "deceased" hits and a dedicated H2 "What Deceased Estate Clearance Involves". Same real-world intent under a plainer noun, the handling already applied to #14 probate. **Suppression candidate**) |
 | 38 | how to find a trustworthy clearance company | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — the same block that closed C01 #17 and #31: ART-001 carries the verbatim H2 "How to Choose a Reliable Junk Removal Company in Dubai" and nine articles repeat the pattern with different nouns. Consolidating those into one canonical page is the defensible move, not a tenth competing URL) |
-| 39 | clearing a rented villa in dubai | Informational | Medium | 3 | Not Published |
-| 40 | house clearance and charity donation dubai | Informational | Medium | 3 | Not Published |
+| 39 | clearing a rented villa in dubai | Informational | Medium | 3 | Published (shipped 2026-08-17 as ART-129 `clearing-a-rented-villa-in-dubai`. Verified open at write time: "rented villa" returns **two hits sitewide**, both inside ART-104 `maid-room-clearance-dubai` and both passing mentions of fitted furniture belonging to the landlord, with zero ownership at slug, title, `seoTitle`, tag or heading level. Sits at an intersection neither parent owns: ART-040 `villa-junk-removal-dubai` is owner-side villa logistics (garage, garden, gate access, pricing vs apartment) and never mentions a tenancy; ART-036 `end-of-tenancy-junk-removal-dubai` is apartment-centric (service lift, building management). Organised around **the fixture boundary and how far a villa moves it outdoors** — planting in the ground versus plants in pots, installed irrigation and lighting, sheds and shade structures a long tenancy makes look like part of the property. Hands the garage to ART-069 and the staff room to ART-104 rather than restating either) |
+| 40 | house clearance and charity donation dubai | Informational | Medium | 3 | Published (shipped 2026-08-17 as ART-130 `house-clearance-charity-donation-dubai`. The heaviest-footprint row taken in months and taken deliberately: "donation" returns 493 hits and "charity" 34, but **none of them own the pairing** at title, `seoTitle` or dedicated-H2 level. ART-038 `junk-recycling-donation-dubai` is the operator's post-collection three-stream model with no reader action; ART-127 `donating-working-appliances-in-dubai` is scoped to a single working appliance. The lead-time, bulk-acceptance and sequencing substance existed only as scattered one-liners in ART-052, ART-095 and the office-clearance timeline article. Organised around **donation as a scheduling problem** — the charity round is the only part of a clearance that runs to somebody else's calendar) |
 | 41 | clearing a property remotely from abroad | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-15, confirming the risk the 2026-08-14 entry flagged.** ART-052 `house-clearance-expats-leaving-uae` carries this outright: its own `quickAnswer` states the job "can be arranged remotely if you have already flown," a dedicated FAQ ("A property can be cleared after you have flown, provided access, a written brief and completion photos are agreed first"), and the title/excerpt frame the whole article around clearing a home "even if you have already flown." ART-075 and ART-083 also touch remote/overseas coordination for their own scenarios. **Suppression candidate** pointing at `/blog/house-clearance-expats-leaving-uae`) |
 | 42 | penthouse clearance dubai | Transactional | Low | 4 | Not Published |
 | 43 | house clearance vs decluttering service | Comparison | Medium | 4 | Not Published |
@@ -2148,7 +2218,7 @@ Phase 2, Days 101–125.
 | 30 | school furniture removal dubai | Transactional | Medium | 3 | Published (shipped 2026-08-11 as ART-116 `school-furniture-removal-dubai`. **Zero hits sitewide** for "school furniture" or "school clearance"; the only prior "school" hits are area-page references to *school-run traffic* and one takeaway listing schools among business premises, a different intent with no tag, title or heading anywhere. Organised around **institutional scale plus a fixed external calendar**: the window is set by term dates rather than a lease, which no other commercial clearance article uses. Prices by room type and standard fit-out rather than per item. Scopes out bolted lab benching, built-in cupboards and fixed seating as building fabric, per the `CLAUDE.md` boundary) |
 | 31 | out of hours office clearance dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-12**, exactly as the previous entry predicted. The literal string "out of hours" returns **zero** hits, but that is a synonym-family miss of the kind that defeated the C03 #20 stove/cooktop/hob check: "after-hours" returns **38** hits and "after hours" 16. ART-088 carries the dedicated H3 "After-Hours and Weekend Scheduling", and four further articles carry `groups` titles on it ("After-Hours and Weekend Scheduling", "After-Hours, Minimal Disruption", "Same-Day and After-Hours Slots" ×2). Heading level plus four intent-bearing labels. **Suppression candidate.** Note also that ART-119 deliberately avoided this ground when framing clinic phasing) |
 | 32 | showroom clearance dubai | Transactional | Medium | 3 | Not Published (**checked and deferred 2026-08-12** on near-duplicate SERP intent rather than on a heading or tag. "showroom" returns 21 hits and none is an intent signal, so it does not fail the usual criteria. What blocks it is that **ART-076 `retail-shop-clearance-dubai`'s `seoTitle` is verbatim "Retail Shop Clearance Dubai \| Store & Stockroom Clearance"** and its `title` adds "Shop Floors, Stockrooms and Fit-Outs" — a showroom is a store, and the two resolve to the same commercial SERP. ART-088 also carries the `groups` label "Retail units and showrooms" covering display fixtures and mannequins, the exact content a showroom article would need. The d3 area page separately describes "office and showroom clear-outs" in its own copy. **Suppression candidate pointing at `/blog/retail-shop-clearance-dubai`**; if it is ever written, the only untaken axis found was clearing between seasonal collections rather than at end of lease) |
-| 33 | commercial vs residential junk removal | Comparison | Medium | 3 | Not Published |
+| 33 | commercial vs residential junk removal | Comparison | Medium | 3 | Published (shipped 2026-08-17 as ART-131 `commercial-vs-residential-junk-removal-dubai`. **Explicitly left open by ART-056's own registry entry**, which records that "the residential contrast here is one framing paragraph, not a comparison section" — the cleanest sanction any row in this file has carried. Re-verified at write time rather than trusted: "commercial vs residential" and "residential vs commercial" both return **0 hits sitewide**, and no H2 anywhere pairs the two as a comparison. Organised around **who has to approve the booking and who the invoice is addressed to**, deliberately a different axis from ART-125's "who decides what goes". Takes neither head term as a bare keyword, hands trading-hours sequencing to ART-056 and pricing to ART-002/ART-059, and adds a section no sibling has: the in-between properties (home office, business run from a villa, holiday home, landlord-owned unit, staff accommodation). Construction/fit-out boundary stated explicitly per `CLAUDE.md`) |
 | 34 | office clearance checklist dubai | Informational | Medium | 3 | Not Published (**suppression candidate as of 2026-08-04** — consumed by ART-096 `how-to-plan-an-office-clearance-dubai`, which is the checklist in timeline form. Do not write without an explicit decision) |
 | 35 | office move out clearance requirements dubai | Informational | Medium | 3 | Not Published (**suppression candidate as of 2026-08-04** — split between ART-057 (what the landlord expects back) and ART-096 (what has to be settled and when). Nothing is left for a third URL) |
 | 36 | sustainable office furniture disposal | Informational | Medium | 3 | Not Published |

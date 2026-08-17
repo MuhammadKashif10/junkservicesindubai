@@ -10,13 +10,15 @@ const path = require("path");
 
 const DIR = path.join(__dirname, "public/blog");
 const NEW = [
-  'is-it-illegal-to-dump-appliances-in-dubai-featured.webp',
-  'is-it-illegal-to-dump-appliances-in-dubai-corroded-metal.webp',
-  'donating-working-appliances-in-dubai-featured.webp',
-  'donating-working-appliances-in-dubai-countertop-appliances.webp',
-  'donating-working-appliances-in-dubai-kitchen-appliances.webp',
-  'where-to-sell-broken-appliances-in-dubai-featured.webp',
-  'where-to-sell-broken-appliances-in-dubai-listing-online.webp',
+  'clearing-a-rented-villa-in-dubai-featured.webp',
+  'clearing-a-rented-villa-in-dubai-fitted-wardrobes.webp',
+  'clearing-a-rented-villa-in-dubai-villa-frontage.webp',
+  'house-clearance-charity-donation-dubai-featured.webp',
+  'house-clearance-charity-donation-dubai-clothing-rails.webp',
+  'house-clearance-charity-donation-dubai-crockery-stacks.webp',
+  'commercial-vs-residential-junk-removal-dubai-featured.webp',
+  'commercial-vs-residential-junk-removal-dubai-apartment-living-room.webp',
+  'commercial-vs-residential-junk-removal-dubai-approval-signoff.webp',
 ];
 const THRESHOLD = 20;
 

@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  'heavy-furniture-removal-without-lift-dubai',
-  'repair-replace-or-dispose-appliances-dubai',
-  'house-clearance-vs-junk-removal-dubai',
+  'clearing-a-rented-villa-in-dubai',
+  'house-clearance-charity-donation-dubai',
+  'commercial-vs-residential-junk-removal-dubai',
 ];
 
 
@@ -22,22 +22,30 @@ const SLUGS = [
 // 2026-08-08, so WebFetch remains the reliable discovery path across four
 // sessions). images.pexels.com answered curl with HTTP 200 for every download.
 const SOURCE_IDS = {
-  'heavy-furniture-removal-without-lift-dubai-featured.webp': 5729628,
-  'heavy-furniture-removal-without-lift-dubai-stairwell-turn.webp': 5301094,
-  'heavy-furniture-removal-without-lift-dubai-dismantling.webp': 31755426,
-  'repair-replace-or-dispose-appliances-dubai-featured.webp': 38190070,
-  'repair-replace-or-dispose-appliances-dubai-kitchen-fridge.webp': 6996088,
-  'repair-replace-or-dispose-appliances-dubai-washing-machine.webp': 27177591,
-  'house-clearance-vs-junk-removal-dubai-featured.webp': 34574611,
-  'house-clearance-vs-junk-removal-dubai-packed-boxes.webp': 8963079,
-  'house-clearance-vs-junk-removal-dubai-loaded-van.webp': 7843987,
+  'clearing-a-rented-villa-in-dubai-featured.webp': 31015267,
+  'clearing-a-rented-villa-in-dubai-fitted-wardrobes.webp': 31759521,
+  'clearing-a-rented-villa-in-dubai-villa-frontage.webp': 17174766,
+  'house-clearance-charity-donation-dubai-featured.webp': 6995065,
+  'house-clearance-charity-donation-dubai-clothing-rails.webp': 6068952,
+  'house-clearance-charity-donation-dubai-crockery-stacks.webp': 8112377,
+  'commercial-vs-residential-junk-removal-dubai-featured.webp': 8297848,
+  'commercial-vs-residential-junk-removal-dubai-apartment-living-room.webp': 30554297,
+  'commercial-vs-residential-junk-removal-dubai-approval-signoff.webp': 955394,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
 // often belong to unrelated uploads. A near-match must be opened at full size
 // and compared against the live image before it is cleared here, with the
 // reason recorded. Exact-ID matches are never allowed an exception.
-const SHOOT_EXCEPTIONS = {};
+const SHOOT_EXCEPTIONS = {
+  // 8297848 (commercial-vs-residential featured, an empty open-plan office) sits
+  // 145 IDs from 8297703. Verified 2026-08-17: 8297703 is NOT live anywhere. It
+  // appears in ARTICLE_REGISTRY.md only inside a REJECTED-candidates list (a
+  // file/drawer scene that cropped to a person or a hand), and in zero Image
+  // Sourcing table rows. The reuse risk this check exists for cannot apply to an
+  // ID that was never published, and the subjects differ entirely.
+  8297848: 'near ID 8297703 was rejected, never published; different subject (open-plan office vs file drawers)',
+};
 
 function loadContent() {
   const src = fs.readFileSync("./src/lib/blogContent.ts", "utf8");
