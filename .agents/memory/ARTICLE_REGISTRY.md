@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 131 |
-| Published Articles | 131 |
+| Total Articles | 134 |
+| Published Articles | 134 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 20.8% (104 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 21.4% (107 / 500) |
 
-**Why "Completion Percentage" isn't just 131/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 131 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **104** target
+**Why "Completion Percentage" isn't just 134/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 134 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **107** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 104/500 as the honest "roadmap
-progress" figure; use 131 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 107/500 as the honest "roadmap
+progress" figure; use 134 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -184,6 +184,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-129 | clearing a rented villa in dubai | clearing-a-rented-villa-in-dubai | C04 | Published | 2026-08-17 | 2026-08-17 | 1,417 |
 | ART-130 | house clearance and charity donation dubai | house-clearance-charity-donation-dubai | C04 | Published | 2026-08-17 | 2026-08-17 | 1,291 |
 | ART-131 | commercial vs residential junk removal | commercial-vs-residential-junk-removal-dubai | C05 | Published | 2026-08-17 | 2026-08-17 | 1,265 |
+| ART-132 | appliance removal for kitchen renovation | appliance-removal-for-kitchen-renovation-dubai | C03 | Published | 2026-08-18 | 2026-08-18 | 1,264 |
+| ART-133 | sustainable office furniture disposal | sustainable-office-furniture-disposal-dubai | C05 | Published | 2026-08-18 | 2026-08-18 | 1,157 |
+| ART-134 | how often is waste collected in dubai | how-often-is-waste-collected-in-dubai | C06 | Published | 2026-08-18 | 2026-08-18 | 1,145 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -5531,6 +5534,196 @@ crop band, never with `fit: "inside"`, and view the result before writing the al
 **`blogContent.ts` was not run through Prettier**, per the standing trap. The batch is a purely additive diff: three
 new `BlogPost` objects and three new entries at the head of the `blogPosts` array, with no edits to any existing
 article.
+
+---
+
+### ART-132 — appliance-removal-for-kitchen-renovation-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | appliance removal for kitchen renovation |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #27, Priority 3) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/appliance-removal-for-kitchen-renovation-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-18 |
+| Last Updated Date | 2026-08-18 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 2 in-body links (`/blog/refrigerator-removal-dubai`, `/blog/repair-replace-or-dispose-appliances-dubai`) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-hills-estate, arabian-ranches, jumeirah, al-barari |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/appliance-removal-for-kitchen-renovation-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Appliance Removal for a Kitchen Renovation in Dubai (51 chars) |
+| Meta Description | Appliance removal for a Dubai kitchen renovation: what a crew clears, how built-in units differ from freestanding ones, and how to time it before demolition. (157 chars) |
+| Word Count | 1,264 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 03 #27, and the **only genuinely open Transactional row in any Priority 1 or 2 tier, in any cluster, at write time** — every P1/P2 Transactional row across all 10 clusters was already a recorded skip, suppression candidate, or a gated judgement call (the closest, C04 #23 "pre renovation house clearance dubai", was deliberately passed over because the roadmap's own "Brand-policy keywords" section requires owner confirmation before publishing it, being adjacent to the `CLAUDE.md` construction/renovation boundary). Organised around **the contractor's schedule, not the resident's**: a renovation clears four to six appliances in one visit timed to a demolition start date the household does not control, which is the axis no sibling article uses. Differentiated from **ART-019** `household-appliance-pickup-dubai` (a single scheduled pickup with no renovation timing or multi-appliance sequencing), **ART-051** `appliance-removal-cost-dubai` (pricing only, no scope or timing content) and **ART-124** `repair-replace-or-dispose-appliances-dubai` (a pre-purchase decision guide that explicitly ends before collection begins). States the `CLAUDE.md` construction/renovation boundary explicitly and repeatedly: cabinetry, countertops, tiling and demolition debris are out of scope throughout, appliances only. The built-in vs freestanding `table` and the gas-hob isolation point are the two pieces of operational detail no other appliance article carries. |
+
+---
+
+### ART-133 — sustainable-office-furniture-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | sustainable office furniture disposal |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #36, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/sustainable-office-furniture-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-18 |
+| Last Updated Date | 2026-08-18 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 2 in-body links (both `/blog/how-to-plan-an-office-clearance-dubai`, once in-body and once in `finalThoughts`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, jlt, dubai-internet-city |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/sustainable-office-furniture-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Sustainable Office Furniture Disposal in Dubai (46 chars) |
+| Meta Description | Sustainable office furniture disposal in Dubai: how desks, chairs and cabinets are sorted for donation, resale and material recovery instead of landfill. (153 chars) |
+| Word Count | 1,157 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 05 #36, selected as the **umbrella row of a four-row near-duplicate cluster** (#36–#39: sustainable disposal, donation, resale, recycling — all effectively the same "what happens to old office furniture" query family). Organised around **material, not triggering event**: what makes office furniture (uniform steel-frame chairs, laminate desks) genuinely easier to sort than mixed household furniture, plus a material-by-material recovery `table`, with donation and resale each given one supporting block rather than full ownership. Differentiated from **ART-083** `office-furniture-liquidation-dubai`, which is triggered by a business closing, relocating or downsizing and organised around the lease-handback deadline; this article has no closure/relocation trigger and no deadline mechanic, and the two were checked against each other explicitly before writing. **Consumes roadmap #39** "office furniture recycling dubai" as the same intent under a synonym (this article's `seoTitle` and H2 "Where Each Material Goes" own that question) — flipped to a suppression candidate in `KEYWORD_ROADMAP.md`. **Deliberately leaves #37 (donation channels) and #38 (resale marketplaces) open** as narrower item-level deep dives, since this article gives each only one block and names no specific recipient or marketplace, consistent with §23's rule against unverifiable third-party claims. |
+
+---
+
+### ART-134 — how-often-is-waste-collected-in-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how often is waste collected in dubai |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #32, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/how-often-is-waste-collected-in-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-18 |
+| Last Updated Date | 2026-08-18 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 3 in-body links (`/blog/waste-segregation-at-home-dubai`, `/blog/waste-collection-dubai` ×2, one in-body and one in `finalThoughts`) |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, garbage-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, town-square |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-often-is-waste-collected-in-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How Often Is Waste Collected in Dubai? \| A Resident Guide (57 chars) |
+| Meta Description | How often is waste collected in Dubai? Apartment chutes are usually cleared daily, villa communities on a set weekly schedule. Here is who decides each. (152 chars) |
+| Word Count | 1,145 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 06 #32, verified open at write time: no dedicated sitewide coverage of routine collection **frequency/cadence** exists. **ART-120** `dubai-disposal-guide-for-new-residents` states there is no scheduled kerbside day for **bulky** items specifically, a different question from routine general-waste cadence, which this article answers instead; the two were checked against each other before writing and do not overlap. **ART-011** `waste-collection-dubai` and **ART-013** `garbage-collection-dubai` were also checked: both describe *this business's own bookable service* (scheduled vs one-off, daily/on-demand), not the resident-facing question of how often the building or community's own system runs, so neither is restated. Organised around **property type**: apartment chute (typically daily) versus villa community (a set schedule, typically two to three times a week) versus who sets each, explicitly stating that no single citywide collection day exists and that building/community management is the only authoritative source for a specific address. No fixed schedule, authority name, fee or fine is invented anywhere, per §21 and the standing 2026-07-24 no-"municipality" instruction (confirmed zero `municipal*` hits). C06 #29 "what can and cannot go in general waste" and #31 "colour coded bins in dubai explained" were both checked in the same session: #29 is blocked by ART-064's existing H2s and flipped to a suppression candidate; #31 was left open on accuracy grounds rather than an overlap block, since confirming current bin-colour conventions without inventing detail was judged too fabrication-prone for this session. |
+
+**QA Gate Result (§42) — ART-132/133/134:** Run via `.qagate.cjs` (SLUGS and SOURCE_IDS repointed at this batch)
+plus a manual read, per the standing instruction that a manual pass alone is not sufficient. **The automated
+reuse check caught one real defect the manual pass and the initial ID-proximity grep both missed**, which is the
+headline finding of this batch and is recorded ahead of the routine pass/fail summary:
+
+1. **A verbatim image reuse that neither the exact-ID grep nor the proximity check could see, because the reused
+   image predates this registry's photo-ID tracking discipline.** The candidate selected for
+   `how-often-is-waste-collected-in-dubai`'s second inline image, Pexels `18311825` (two wheelie bins, one green
+   one white, against a plain rendered wall), was grepped against every ID recorded in this file before download
+   and returned **zero matches**. It is in fact **already live**, byte-for-byte, as `waste-collection-dubai-featured.webp`
+   (ART-011, published 2026-07-06) — the grep missed it because ART-011 predates the 2026-07-14 registry build and
+   was never recorded with a source Pexels ID in the first place, so there was no ID in this file for `18311825`
+   to collide with. Only `.imgsig.cjs`'s perceptual signature check caught it, at a distance of **12.7** (well under
+   the 20 threshold, and effectively a duplicate rather than a same-shoot near-miss). **Standing lesson: the exact-ID
+   and proximity checks in `.qagate.cjs` are only as complete as this file's own historical record, and early
+   articles (roughly pre-2026-07-14) are a blind spot for both.** The image was replaced entirely with a different
+   photograph, Pexels `38559880` (a bright green outdoor litter bin on a metal frame, close up, with a sandy beach
+   and the sea blurred behind it), re-verified clear on both the exact-ID and proximity checks, and re-verified with
+   `.imgsig.cjs` afterwards (closest match to any existing image: 27+, no suspects). The affected `blogContent.ts`
+   image block's `src`, `alt` and `caption` were all updated together, since the caption's original claim ("Villa
+   communities collect from bins like these...") no longer matched the replacement photograph; the new caption makes
+   no location claim beyond what is visible, per §28.
+2. **A second proximity flag, checked and cleared rather than swapped.** `appliance-removal-for-kitchen-renovation-dubai-backsplash-install.webp`
+   uses Pexels `8293686` (a hand pressing a mosaic tile panel onto a wall during a kitchen renovation), 51 IDs from
+   the live `junk-removal-quote-dubai-checklist.webp` source, `8293635` (hands holding a printed home-inspection
+   checklist, photographer RDNE Stock Project). Opened both at full size: different scene, different composition,
+   no shared props, wall, or lighting setup — a plausible adjacent-upload coincidence on a prolific stock account
+   rather than the same shoot. Cleared and logged in `.qagate.cjs`'s `SHOOT_EXCEPTIONS`, same handling as the
+   2026-08-17 batch's `8297848`/`8297703` case.
+3. One further candidate considered for the same slot, Pexels `5025503` (stacked cardboard boxes in a warehouse,
+   evaluated for `sustainable-office-furniture-disposal-dubai`), was **dropped during shortlisting** rather than
+   shipped, after it was found to sit 166 IDs from the live `house-clearance-cost-dubai-loading-van.webp` source
+   (`5025669`), and both are cardboard-box scenes reading as the same stock shoot. Recorded in `.qagate.cjs` so it
+   is not re-tried; no image with this ID appears anywhere in this batch.
+
+Final run (manual + `.qagate.cjs`, after the ID-132 replacement above): **GATE PASS, 0 failures** — 0 em dashes
+across all three articles, 0 §17 filler words (including the "actually" defect, caught **before** either memory
+file was touched this time: two H2 headings, "Where the Old Appliances Actually Go" and "Where Each Material
+Actually Goes", plus five body/FAQ instances, all found by a case-insensitive grep rather than the case-sensitive
+one run first, which is itself worth recording — a case-sensitive grep for a lowercase banned word misses it
+inside a Title Case heading), 0 overused verbs/adjectives, 0 banned connectors or openings/closings, 0 banned
+structural tics, 0 banned CTA phrases, and 0 `municipal*` hits. All `seoTitle`, `title`, `slug` and `seoDescription`
+values verified unique by grep across all 134 articles. Every FAQ question checked for exact duplicates against the
+full sitewide FAQ set (0 duplicates). Every internal link verified programmatically against the real slug lists
+extracted from `site.ts` and `blogContent.ts`: **7 in-body hrefs, 24 related-service/area slugs and 12
+`relatedArticles` slugs, all resolving**. `quickAnswer` word counts 58 / 58 / 56, all inside 40–60. H2 counts 6 / 6
+/ 6, FAQ counts 7 / 6 / 6, and every body carries a `table`, a `ul`, an `ol`, a `groups` block and two inline
+`image` blocks, so no article is an all-paragraph body. `seoTitle` lengths 51 / 46 / 57 chars (45–62 target),
+`seoDescription` lengths 157 / 153 / 152 chars (138–160 target). Word counts: 1,264 / 1,157 / 1,145. Full
+production build (`next build`) exited 0 with all three routes present in the static output.
+
+**Image Sourcing Report (§40, requirement 15) — ART-132/133/134:** all 9 images from **Pexels**, Pexels License
+(free for commercial use, no attribution required). Discovery method: direct Pexels search-page scraping returned
+HTTP 403 on this session's Linux/WSL environment (confirming Notable Finding #19's diagnosis still holds on this
+machine), so **`WebFetch` against `pexels.com/search/<query>/` search-results pages** was used for photo-ID
+discovery instead, extracting IDs and captions directly from the fetched page content; downloads used the
+standard `images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?...` CDN path, which is not behind the challenge.
+Every shortlisted candidate was downloaded and opened with the Read tool before selection, per Notable Finding #0
+step 3 — this rejected roughly a dozen candidates across the session, including branded packaging ("Innova" boxes
+mid-delivery), visible manufacturer logos (Miele/Liebherr ovens, a GE-branded fridge with a US EnergyGuide sticker
+still attached), a Dutch-branded skip container with a phone number, a secondhand-shop storefront with foreign
+signage, an Indonesian municipal waste scene with readable Bahasa text and local shopfront branding, a Batumi
+(Georgia) seafront scene with a Turkish-registered truck and winter clothing, French municipal wheelie bins with
+"adresse"/"Gestion des Déchets" printed labels, and a US-suburban hardwood-floor apartment interior (a geographic
+tell for a Dubai-context photo, per the standing lesson on non-Gulf architecture/flooring/vegetation). Every
+candidate ID was grepped against this registry before being shortlisted, and the one exact reuse that grep could
+not catch (see QA Gate Result item 1 above) was caught downstream by `.imgsig.cjs` instead.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-132 Featured | Modern kitchen mid-renovation, pale blue cabinetry going in, two workers fitting the counter, an appliance housing left open | Pexels photo `15124970` — Pexels License | `public/blog/appliance-removal-for-kitchen-renovation-dubai-featured.webp` (56KB, 1400×788) | "Modern kitchen mid-renovation with pale blue cabinetry installed, an appliance housing left open, and two workers fitting the counter under wooden ceiling panels" | `appliance-removal-for-kitchen-renovation-dubai-featured.webp` |
+| ART-132 Inline 1 | Hand pressing a mosaic tile backsplash panel into place above a counter, brass tap in the foreground | Pexels photo `8293686` — Pexels License | `public/blog/appliance-removal-for-kitchen-renovation-dubai-backsplash-install.webp` (32KB, 1400×788) | "Hand pressing a mosaic tile backsplash panel into place above a kitchen counter during a renovation, with a brass tap visible in the foreground" | `appliance-removal-for-kitchen-renovation-dubai-backsplash-install.webp` |
+| ART-132 Inline 2 | Finished modern kitchen, glossy white cabinetry, black built-in oven and hob, marble flooring | Pexels photo `6265838` — Pexels License | `public/blog/appliance-removal-for-kitchen-renovation-dubai-finished-kitchen.webp` (44KB, 1400×788) | "Finished modern kitchen with glossy white cabinetry, a black built-in oven and hob, and marble flooring after a renovation is complete" | `appliance-removal-for-kitchen-renovation-dubai-finished-kitchen.webp` |
+| ART-133 Featured | Rows of stacked metal-framed chairs folded onto three wheeled trolleys against a plain wall | Pexels photo `31176635` — Pexels License | `public/blog/sustainable-office-furniture-disposal-dubai-featured.webp` (208KB, 1400×788) | "Rows of stacked metal-framed chairs folded onto wheeled trolleys against a plain wall, ready to be moved out" | `sustainable-office-furniture-disposal-dubai-featured.webp` |
+| ART-133 Inline 1 | Warehouse storage aisle, metal furniture frames and boxed components stacked on tall industrial racking | Pexels photo `4170172` — Pexels License | `public/blog/sustainable-office-furniture-disposal-dubai-warehouse-storage.webp` (196KB, 1400×788) | "Warehouse storage aisle with metal furniture frames and boxed components stacked on tall industrial racking" | `sustainable-office-furniture-disposal-dubai-warehouse-storage.webp` |
+| ART-133 Inline 2 | Close-up of a stacked chair's tubular metal frame and moulded seat, backrest-to-seat joint visible | Pexels photo `15316722` — Pexels License | `public/blog/sustainable-office-furniture-disposal-dubai-chair-frame-detail.webp` (84KB, 1400×788) | "Close-up of a stacked chair's tubular metal frame and moulded seat, showing the joints where the backrest connects to the seat" | `sustainable-office-furniture-disposal-dubai-chair-frame-detail.webp` |
+| ART-134 Featured | Aerial view directly overhead of rows of teal waste collection trucks parked in a depot | Pexels photo `8783849` — Pexels License | `public/blog/how-often-is-waste-collected-in-dubai-featured.webp` (232KB, 1400×788) | "Aerial view of rows of teal waste collection trucks parked in a depot, photographed directly from above" | `how-often-is-waste-collected-in-dubai-featured.webp` |
+| ART-134 Inline 1 | Bright green outdoor bin on a metal frame, close up, sandy beach and sea blurred behind it | Pexels photo `38559880` — Pexels License | `public/blog/how-often-is-waste-collected-in-dubai-outdoor-bin.webp` (40KB, 1400×788) | "Bright green outdoor bin fixed to a metal frame, seen close up with a sandy shoreline and the sea blurred behind it" | `how-often-is-waste-collected-in-dubai-outdoor-bin.webp` |
+| ART-134 Inline 2 | Small wall-mounted waste bin on an orange tiled wall in a covered walkway, wrapped with a loose plastic liner | Pexels photo `119812` — Pexels License | `public/blog/how-often-is-waste-collected-in-dubai-bin-detail.webp` (208KB, 1400×788) | "Small wall-mounted waste bin fixed to an orange tiled wall in a covered walkway, wrapped with a loose plastic liner" | `how-often-is-waste-collected-in-dubai-bin-detail.webp` |
+
+**Rejected/replaced candidates this session, recorded so they are not re-tried:** Pexels `2962002` (a vintage ice-cream-style
+refrigerator on an urban sidewalk, reads derelict/abandoned rather than a professional removal context);
+`17139803` (an abandoned, ceiling-collapsed kitchen, same derelict-scene problem); `33679977` (new appliances
+still boxed with visible "Innova" branding, loaded onto a delivery truck, wrong direction entirely — new delivery,
+not old removal, plus a visible brand); `5933476` (a man loading an old fridge into a van with a partial company
+logo and an unrelated biohazard-labelled box visible); `8082207` ("Miele"/"Liebherr" branded built-in ovens and a
+fridge, multiple visible manufacturer logos); `10628460` (a US-market kitchen with a "GE"-branded fridge and its
+yellow EnergyGuide sticker still attached, a US-regulatory geographic tell); `10827191` and `8146322`/`8146144`/
+`8146159`/`8146206`/`8146330` (hardwood-floor American townhouse interiors — `8146322` was already recorded
+elsewhere in this file as rejected after conversion for the same shoot family); `30845629` (a worn office chair
+outside a secondhand shop with a Polish-language sign, "ZAKAZANE", legible); `3964583` (mixed stacked garden
+furniture against a mossy stone wall, a climate-inconsistent scene for Dubai); `9714795` (already on record in
+this file as rejected for reading as a landfill dump); `18103937` (a supermarket produce-crate backyard with
+"fresh fruits"-branded packaging and European houses visible); `32229899` (recycling bins in front of chest-high
+green grass, a rainfall-climate scene inconsistent with Dubai); `14755428` (French municipal wheelie bins with
+printed "adresse"/"Gestion des Déchets" address labels); `14389326` (a Batumi, Georgia seafront promenade,
+identifiable by its clock tower and a Turkish company URL on the truck, with pedestrians in winter coats);
+`8811446` (a Canadian-branded skip container, "HEAVE AWAY", with a phone number printed on it); and, mid-batch,
+`18311825` itself — see QA Gate Result item 1 above for why this one is the most important entry on this list.
+
+**Perceptual duplicate check (`.imgsig.cjs`) — run twice, and the second run is the one that matters.** First run
+(`NEW` list still including the wheelie-bins candidate): **1 suspect**, distance **12.7**, `how-often-is-waste-collected-in-dubai-wheelie-bins.webp`
+against the live `waste-collection-dubai-featured.webp` — see QA Gate Result item 1. Confirmed a genuine duplicate
+by opening both files directly: same photograph, same crop, same wall, post, and shadow. Replaced (Pexels `38559880`
+in, `18311825` out) and the script re-run in full against the updated `public/blog/` contents. Second run: **all 9
+new files compared against all 420 existing `public/blog/*.webp` files, plus intra-batch — 0 suspects below the 20
+threshold.** Closest match **27.5** (`appliance-removal-for-kitchen-renovation-dubai-backsplash-install` against
+`move-out-appliance-disposal-dubai-connection-points`, sharing only a light, neutral colour palette), next closest
+28.4. This batch is the first to have needed a genuine post-detection replacement rather than a pre-emptive
+shortlist drop, and the lesson recorded in QA Gate Result item 1 is the reason: this script is the only check in
+the pipeline that can catch a reuse of an image published before this registry existed.
+
+**`blogContent.ts` was not run through Prettier**, per the standing trap. The batch is a purely additive diff:
+three new `BlogPost` objects inserted before `export const blogPosts`, and three new entries added to the head of
+the `blogPosts` array, with no edits to any pre-existing article aside from the mid-batch `src`/`alt`/`caption`
+correction to ART-134's own second inline image (see QA Gate Result item 1), made before the article was ever
+counted as published.
 
 ---
 

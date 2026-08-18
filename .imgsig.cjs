@@ -10,15 +10,15 @@ const path = require("path");
 
 const DIR = path.join(__dirname, "public/blog");
 const NEW = [
-  'clearing-a-rented-villa-in-dubai-featured.webp',
-  'clearing-a-rented-villa-in-dubai-fitted-wardrobes.webp',
-  'clearing-a-rented-villa-in-dubai-villa-frontage.webp',
-  'house-clearance-charity-donation-dubai-featured.webp',
-  'house-clearance-charity-donation-dubai-clothing-rails.webp',
-  'house-clearance-charity-donation-dubai-crockery-stacks.webp',
-  'commercial-vs-residential-junk-removal-dubai-featured.webp',
-  'commercial-vs-residential-junk-removal-dubai-apartment-living-room.webp',
-  'commercial-vs-residential-junk-removal-dubai-approval-signoff.webp',
+  'appliance-removal-for-kitchen-renovation-dubai-featured.webp',
+  'appliance-removal-for-kitchen-renovation-dubai-backsplash-install.webp',
+  'appliance-removal-for-kitchen-renovation-dubai-finished-kitchen.webp',
+  'sustainable-office-furniture-disposal-dubai-featured.webp',
+  'sustainable-office-furniture-disposal-dubai-warehouse-storage.webp',
+  'sustainable-office-furniture-disposal-dubai-chair-frame-detail.webp',
+  'how-often-is-waste-collected-in-dubai-featured.webp',
+  'how-often-is-waste-collected-in-dubai-outdoor-bin.webp',
+  'how-often-is-waste-collected-in-dubai-bin-detail.webp',
 ];
 const THRESHOLD = 20;
 
