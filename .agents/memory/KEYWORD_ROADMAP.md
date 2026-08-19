@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 134 |
-| Remaining (Not Published) | 393 |
-| Completion percentage | 25.4% |
+| Published | 137 |
+| Remaining (Not Published) | 390 |
+| Completion percentage | 26.0% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 393 remain after the 2026-08-18 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~118 (83 flipped to Published — see [Sync log](#sync-log); the 2026-08-18 batch flipped one further Transactional row, C03 #27) |
-| Informational + Comparison remaining | 275 |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 390 remain after the 2026-08-19 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~118 (83 flipped to Published — see [Sync log](#sync-log); the 2026-08-19 batch flipped no Transactional row, all three being Informational) |
+| Informational + Comparison remaining | 272 |
 
-Completion % = Published ÷ (Published + Remaining) = 134 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-18.
+Completion % = Published ÷ (Published + Remaining) = 137 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-19.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (104/500 = 20.8%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 24.9% is "how much of everything we've
-ever identified is live," the registry's 20.8% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (110/500 = 22.0%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 26.0% is "how much of everything we've
+ever identified is live," the registry's 22.0% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -1810,6 +1810,49 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - **Next up**: C05 #37/#38 (donation/resale deep dives, left open by ART-133), then #40/#41/#42 as the previous
     entry's queue already had it. C06 #30 remains a flagged decision, not an open row. C03 #27 is now Published;
     remove it from any future "must not be written" list — see this entry's flag above instead.
+- **2026-08-19** — Published ART-135 `donate-old-office-furniture-dubai` (**C05 #37**), ART-136
+  `selling-used-office-furniture-dubai` (**C05 #38**) and ART-137 `data-destruction-office-electronics-dubai`
+  (**C05 #40**), all Priority 3, all Informational. These are **exactly the three rows the previous entry's "Next up"
+  queue named, in the order it named them**, which is the first time in this log that a batch has been taken straight
+  off the recorded queue with no substitution. All three flipped `Not Published` → `Published`. Summary updated:
+  Published 134→137, Remaining 393→390, Completion 25.4%→26.0%; the registry's roadmap-progress figure moves 107→110
+  of 500 (21.4%→22.0%).
+  - **Selection order re-derived from scratch before drafting rather than inherited from the queue note.** Every
+    cluster table was scanned for rows whose status is a bare `Not Published` with no recorded block. Result:
+    **zero** clean Priority-1 rows anywhere, **one** clean Priority-2 row (C04 #23 `pre renovation house clearance
+    dubai`, still the gated owner decision — see the flag below), and at Priority 3 **no Transactional or Commercial
+    row remains open in any cluster**. Since the whole remaining P3 tier is Informational or Comparison, the
+    tie-breaker falls through to cluster order C01→C10, and Cluster 05 is the first cluster holding open P3 rows.
+    C05 #37/#38/#40 are therefore correct on the documented rule independently of the queue note, not only because
+    the note pointed at them.
+  - **C04 #23 was deliberately not taken, and this is the point the 2026-08-18 entry asked to be settled.** That
+    entry took C03 #27 across the construction/renovation boundary on an appliances-only reading and explicitly
+    asked the business owner to confirm the scope reading "before any further C03/C05 row anywhere near the
+    construction boundary is taken on the same precedent." No confirmation has been recorded since. C04 #23 is
+    higher priority than everything in this batch and would otherwise have been first pick, so it is being skipped
+    on that instruction rather than overlooked. **It stays the single highest-value open row on the board and needs
+    an owner decision, not another session's judgement call.**
+  - **#37 and #38 were published in the same batch on purpose**, the ART-087/ART-088 (paint/battery) and
+    ART-127/ART-128 (donate/sell appliances) umbrella-and-children precedent, and split by *what the reader wants
+    back*: ART-135 is placement (who takes it, will they collect), ART-136 is money (who buys it, what it returns).
+    ART-135 carries no pricing or resale section and hands the money question to ART-136 by in-body link in its
+    opening section; ART-136 carries no donation section and hands the give-it-away case to ART-135 in its closing
+    section. Neither adds material-sorting content, so ART-133 stays the canonical page for that. See the guardrails
+    rows added below.
+  - **#40 turned out to be an article about a service this business does not provide**, which is the C08 #2/#3
+    (`professional organizer dubai`) shape, and it was written anyway rather than blocked — the difference being
+    that ART-060 set the precedent for covering an adjacent trade honestly while stating plainly which half is
+    provided. Nine sitewide mentions of certified data destruction already say the same thing in one sentence each
+    ("a specialist service booked separately from collection"); ART-137 is that sentence expanded into the reader's
+    own to-do list, and it repeats the existing position word for word rather than softening it. Worth noting for
+    future sessions: an out-of-scope *service* is not automatically an out-of-scope *article*, provided the article
+    is written from the customer's side and never implies the business offers it.
+  - **Next up**: C05 #41 `office clearance for small business` and #42 `landlord requirements for vacating an
+    office`, the last two clean P3 rows in Cluster 05. **#42 must be checked hard against ART-057 first** — this
+    file already records C05 #35 as split between ART-057 (what the landlord expects back) and ART-096, and #42 may
+    resolve to the same ART-057 content under a different phrasing. After Cluster 05 the P3 tier continues into
+    Cluster 07 (#10–#23, the material-by-material recycling rows), then Cluster 09 (#30–#42) and Cluster 10
+    (#12–#33), all Informational.
 
 ---
 
@@ -1879,7 +1922,11 @@ newest entry at the end (entries run oldest first, matching the order they were 
 | dubai waste disposal rules (ART-064) | dubai disposal guide for new residents (ART-120) | Both live and split by *rules versus shape*. A owns what belongs in a household bin, what never does, and the three layers of rule that apply to the same bin. B owns the newcomer's orientation: the four expectations that do not transfer from another country, the building as the operative authority, and the first-year sequence. B carries **no** bin-rule list and hands that question to A by in-body link in its second section. B additionally scopes out household container setup (ART-097) and move packaging (ART-089), stating explicitly that furnishing waste is not moving waste (added 2026-08-13). |
 | household appliance pickup dubai (ART-019) / appliance removal cost dubai (ART-051) / repair vs replace vs dispose appliances (ART-124) | appliance removal for kitchen renovation (ART-132) | All live. A/B/C each own a single scheduled pickup, pricing, and the pre-purchase repair-or-replace decision respectively, none with any renovation timing content. D is organised around the contractor's demolition-start deadline and clearing four to six appliances (built-in and freestanding) in one visit, an axis none of A/B/C uses. D states the `CLAUDE.md` construction/renovation boundary explicitly and repeatedly: cabinetry, tiling and fit-out debris stay out of scope throughout (added 2026-08-18, see the 2026-08-18 sync-log entry for why this row was taken despite a prior "must not be written" flag). |
 | office furniture liquidation dubai (ART-083) | sustainable office furniture disposal (ART-133) | Both live and split by *trigger, not object*. A is the full clear-out of a workspace when a business closes, relocates or downsizes, organised around the lease-handback deadline. B has no closure/relocation trigger and no deadline mechanic; it is organised around *material* (steel frames, laminate board, foam, solid wood) and applies to any office furniture leaving for any reason. Checked against each other explicitly before B was written (added 2026-08-18). |
-| sustainable office furniture disposal (ART-133) | how to donate old office furniture in dubai (C05 #37) / selling used office furniture in dubai (C05 #38) | Not a duplicate pair, recorded because the near-miss is real. ART-133 gives donation one `groups` block and resale one `ul` block, each without naming a specific recipient or marketplace. #37 and #38 remain open as narrower item-level deep dives (donation channels, resale marketplaces specifically) and would not restate ART-133's material-sorting content if written (added 2026-08-18). |
+| sustainable office furniture disposal (ART-133) | donate old office furniture dubai (ART-135) / selling used office furniture dubai (ART-136) | All three now live, and the pair this row anticipated. ART-133 remains the canonical page for **material and recovery**: it gives donation one `groups` block and resale one `ul` block and names no recipient or marketplace. ART-135 and ART-136 own those two routes in full and add **no** material-sorting content of their own, each linking up to ART-133 for what happens to the remainder. ART-133 takes neither "donate" nor "sell" in a title, `seoTitle` or slug (updated 2026-08-19, superseding the 2026-08-18 note that left #37/#38 open). |
+| donate old office furniture dubai (ART-135) | selling used office furniture dubai (ART-136) | Both live, published in one batch and split by *what the reader wants back*, the ART-127/ART-128 shape. A is placement: who takes furniture, the condition bar a recipient applies, matching batches, and who arranges transport. It carries **no** pricing or resale section and hands the money question to B by in-body link in its opening section. B is return: the four buyer routes, a value-by-category table, the cherry-picking problem, and a hard sale cut-off. It carries **no** donation section and hands the give-it-away case to A in its closing section. Each links to the other exactly once (added 2026-08-19). |
+| house clearance charity donation dubai (ART-130) / donating working appliances in dubai (ART-127) | donate old office furniture dubai (ART-135) | All three live and split by *donor and object*. ART-130 is a household clearance organised around notice periods; ART-127 is one working household appliance; ART-135 is a **business** donating a matched batch out of a managed commercial building, where the deciding factors are batch consistency, the service-lift booking and whether the recipient owns a vehicle. ART-135 takes no charity-lead-time framing and no appliance content (added 2026-08-19). |
+| electronics disposal dubai (ART-027) / computer disposal dubai (ART-032) | data destruction for office electronics (ART-137) | All three live and split by *why versus what to do*. ART-027's H2 "Why Safe, Data-Secure Disposal Matters" and ART-032's "Where Your Old Computer Goes: Resale, Donation, Data Security and Recycling" both establish that data is a risk; neither tells a business what to do about it. ART-137 is the method: which devices hold data, wipe versus destroy per storage type, and the sequence before collection day. It carries no e-waste material or recycling-destination section and links out to ART-027 rather than restating it (added 2026-08-19). |
+| data destruction for office electronics (ART-137) | the site's standing "certified destruction is booked separately" line | Not a cannibalization pair — recorded because it is a **consistency** constraint. Nine sitewide places (ART-005, ART-021, ART-056, ART-099, several service pages) state in one sentence each that certified data destruction is a specialist service arranged separately from collection. ART-137 repeats that position verbatim in its `groups` block, an FAQ and its CTA. Any future edit to ART-137 that implies this business performs certified destruction breaks nine other pages at once (added 2026-08-19). |
 | sustainable office furniture disposal (ART-133) | office furniture recycling dubai (C05 #39) | Same intent as the Published ART-133 under a synonym; ART-133's `seoTitle` and H2 "Where Each Material Goes" own the recycling-destination question outright. Suppression candidate pointing at `/blog/sustainable-office-furniture-disposal-dubai` (added 2026-08-18). |
 | waste collection dubai (ART-011) / garbage collection dubai (ART-013) | how often is waste collected in dubai (ART-134) | Both live, split by *whose system it is*. A/B are this business's own bookable service, describing scheduled-vs-one-off and daily/on-demand collection as something a customer books. C is the resident-facing question of how often the *building or community's own* system runs, independent of whether this business is ever booked, and states plainly that no single citywide day exists. C carries no service-booking mechanics of its own beyond the closing CTA (added 2026-08-18). |
 | dubai waste disposal rules (ART-064) | what can and cannot go in general waste (C06 #29) | ART-064 carries this row verbatim across three H2s ("What Belongs in a Household Bin", "What Never Belongs in a Household Bin", "What to Do With Everything the Bin Will Not Take"). Suppression candidate pointing at `/blog/dubai-waste-disposal-rules` (checked 2026-08-18). |
@@ -2266,10 +2313,10 @@ Phase 2, Days 101–125.
 | 34 | office clearance checklist dubai | Informational | Medium | 3 | Not Published (**suppression candidate as of 2026-08-04** — consumed by ART-096 `how-to-plan-an-office-clearance-dubai`, which is the checklist in timeline form. Do not write without an explicit decision) |
 | 35 | office move out clearance requirements dubai | Informational | Medium | 3 | Not Published (**suppression candidate as of 2026-08-04** — split between ART-057 (what the landlord expects back) and ART-096 (what has to be settled and when). Nothing is left for a third URL) |
 | 36 | sustainable office furniture disposal | Informational | Medium | 3 | Published (shipped 2026-08-18 as ART-133 `sustainable-office-furniture-disposal-dubai`. Organised around **material, not event**: what makes office furniture (uniform steel-frame chairs, laminate desks) genuinely easier to sort than mixed household furniture, a material-by-material recovery table, and donation/resale as two of several routes rather than the whole article. Differentiated from ART-083 `office-furniture-liquidation-dubai`, which is triggered by a business closing, relocating or downsizing and organised around the lease handback deadline; this article has no closure/relocation trigger and no deadline mechanic. **Consumes #39** "office furniture recycling dubai" as the same intent under a synonym (this article's own H2 "Where Each Material Goes" is that row's job). Leaves #37 (donation channels) and #38 (resale marketplaces) open as narrower item-level deep dives, since this article gives each only one `groups`/`ul` block rather than full ownership) |
-| 37 | how to donate old office furniture in dubai | Informational | Medium | 3 | Not Published (**left open 2026-08-18** — ART-133 gives donation one `groups` block (what donates well, what doesn't, lead time) and deliberately does not name specific recipients or channels. A future article owning the donation logistics in full, on the ART-127 `donating-working-appliances-in-dubai` precedent, would not restate ART-133's material-sorting content) |
-| 38 | selling used office furniture in dubai | Informational | Medium | 3 | Not Published (**left open 2026-08-18** — ART-133 gives resale one `ul` block (what holds value, what doesn't) and no marketplace or channel detail. A future article owning where/how to sell in full would not restate ART-133's material-sorting content) |
+| 37 | how to donate old office furniture in dubai | Informational | Medium | 3 | Published (shipped 2026-08-19 as ART-135 `donate-old-office-furniture-dubai`, taking the row exactly as the 2026-08-18 entry left it open. Organised around the **recipient's side**: who in Dubai actually takes office furniture (small businesses, training centres, schools, community organisations, site offices), the condition bar they apply, why matching batches place and mixed ones do not, and the transport question that kills most donations. Adds no material-sorting content, so ART-133 is not restated. Differentiated from ART-130 `house-clearance-charity-donation-dubai` (household donor, organised around notice periods during a clearance) and ART-127 `donating-working-appliances-in-dubai` (single household appliance). No valuation, receipt or tax claim is made anywhere, per §21) |
+| 38 | selling used office furniture in dubai | Informational | Medium | 3 | Published (shipped 2026-08-19 as ART-136 `selling-used-office-furniture-dubai`, paired with ART-135 in one batch on the ART-127/ART-128 donate-and-sell precedent. Organised around the **buyer's side and the leftover**: the four routes (trade dealers, marketplaces, the incoming tenant, a staff sale), a category-by-category value table, the cherry-picking problem where every buyer wants the same third of the floor, and a hard sale cut-off so the handback date is never held hostage. Carries no material-recovery section, and hands the unsold remainder to ART-133 and the give-it-away case to ART-135, both by in-body link. Split from ART-135 by *what the reader wants back*: money versus placement) |
 | 39 | office furniture recycling dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-18** — same intent as the Published #36 under a synonym; ART-133's `seoTitle`/H2 "Where Each Material Goes" owns the recycling-destination question. Suppression candidate pointing at `/blog/sustainable-office-furniture-disposal-dubai`) |
-| 40 | data destruction for office electronics | Informational | Medium | 3 | Not Published |
+| 40 | data destruction for office electronics | Informational | Medium | 3 | Published (shipped 2026-08-19 as ART-137 `data-destruction-office-electronics-dubai`, the third row in the 2026-08-18 entry's own "next up" queue. Checked before writing: "data destruction" returns 9 sitewide hits and every one is a single sentence or FAQ stating that certified destruction is a **specialist service booked separately**; no tag, title, `seoTitle`, slug or H2 anywhere carries the phrase. ART-027 `electronics-disposal-dubai` has the awareness H2 "Why Safe, Data-Secure Disposal Matters" and ART-032 `computer-disposal-dubai` has "Where Your Old Computer Goes: Resale, Donation, Data Security and Recycling" — both are *why it matters*, neither is *what to do*, which is this article's job. Written entirely on the customer's side of that boundary and repeats the site's existing position verbatim rather than contradicting it: the crew collects and can record what left, the destruction certificate comes from a specialist. Named no standard, regulation or authority, per §21) |
 | 41 | office clearance for small business | Informational | Medium | 3 | Not Published |
 | 42 | landlord requirements for vacating an office | Informational | Medium | 3 | Not Published |
 | 43 | co working space clearance dubai | Transactional | Low | 4 | Not Published |

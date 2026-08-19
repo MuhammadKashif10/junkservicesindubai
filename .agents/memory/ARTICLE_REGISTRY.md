@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 134 |
-| Published Articles | 134 |
+| Total Articles | 137 |
+| Published Articles | 137 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 21.4% (107 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 22.0% (110 / 500) |
 
-**Why "Completion Percentage" isn't just 134/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 134 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **107** target
+**Why "Completion Percentage" isn't just 137/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 137 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **110** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 107/500 as the honest "roadmap
-progress" figure; use 134 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 110/500 as the honest "roadmap
+progress" figure; use 137 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -187,6 +187,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-132 | appliance removal for kitchen renovation | appliance-removal-for-kitchen-renovation-dubai | C03 | Published | 2026-08-18 | 2026-08-18 | 1,264 |
 | ART-133 | sustainable office furniture disposal | sustainable-office-furniture-disposal-dubai | C05 | Published | 2026-08-18 | 2026-08-18 | 1,157 |
 | ART-134 | how often is waste collected in dubai | how-often-is-waste-collected-in-dubai | C06 | Published | 2026-08-18 | 2026-08-18 | 1,145 |
+| ART-135 | how to donate old office furniture in dubai | donate-old-office-furniture-dubai | C05 | Published | 2026-08-19 | 2026-08-19 | 1,455 |
+| ART-136 | selling used office furniture in dubai | selling-used-office-furniture-dubai | C05 | Published | 2026-08-19 | 2026-08-19 | 1,355 |
+| ART-137 | data destruction for office electronics | data-destruction-office-electronics-dubai | C05 | Published | 2026-08-19 | 2026-08-19 | 1,363 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -5724,6 +5727,151 @@ three new `BlogPost` objects inserted before `export const blogPosts`, and three
 the `blogPosts` array, with no edits to any pre-existing article aside from the mid-batch `src`/`alt`/`caption`
 correction to ART-134's own second inline image (see QA Gate Result item 1), made before the article was ever
 counted as published.
+
+---
+
+### ART-135 — donate-old-office-furniture-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how to donate old office furniture in dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #37, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/donate-old-office-furniture-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-19 |
+| Last Updated Date | 2026-08-19 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 5 in-body links (`/blog/selling-used-office-furniture-dubai`, `/areas/business-bay`, `/blog/data-destruction-office-electronics-dubai`, `/blog/sustainable-office-furniture-disposal-dubai`, `/blog/how-to-plan-an-office-clearance-dubai` in `finalThoughts`) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, jlt, dubai-design-district, oud-metha |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/donate-old-office-furniture-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How to Donate Old Office Furniture in Dubai \| Who Takes It (58 chars) |
+| Meta Description | Donating old office furniture in Dubai: who takes desks and chairs, the condition bar recipients apply, who moves it, and what to do with the rest. (147 chars) |
+| Word Count | 1,455 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 05 #37, taken exactly as ART-133's own registry entry and the 2026-08-18 sync-log entry left it open ("a future article owning the donation logistics in full... would not restate ART-133's material-sorting content"). Organised entirely around the **recipient's side**, which is the axis nothing else on the site covers: who in Dubai takes office furniture (small businesses fitting out a first office, training centres, nurseries and private schools, community organisations, non-profit back offices, site offices and staff accommodation), the condition bar they apply as a five-row accept/decline table, why matching batches place and mixed ones do not, and the transport question that kills most donations. **Adds no material-sorting or recovery content**, so ART-133 stays canonical for that and is linked to rather than restated. Differentiated from **ART-130** `house-clearance-charity-donation-dubai` (household donor, organised around notice periods during a clearance) and **ART-127** `donating-working-appliances-in-dubai` (one working household appliance) by donor and object: this is a business donating a matched batch out of a managed commercial building, where the deciding factors are batch consistency, the service-lift booking window and whether the recipient owns a vehicle at all. **ART-083** `office-furniture-liquidation-dubai` carries an H2 "Sorting for Resale, Donation and Removal", which was checked before writing and judged the ART-033 shape: two paragraphs inside a liquidation article, with no donation intent in any tag, title, `seoTitle` or slug, so not ownership. Deliberately makes **no valuation, receipt, tax or deduction claim** anywhere; the paperwork FAQ says only that practice varies and to agree it with the recipient in advance, per `ARTICLE_STANDARDS.md` §21. Published in the same batch as its sibling ART-136 and links to it once, in the opening section, to hand off the money question. |
+
+### ART-136 — selling-used-office-furniture-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | selling used office furniture in dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #38, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/selling-used-office-furniture-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-19 |
+| Last Updated Date | 2026-08-19 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 4 in-body links (`/areas/difc`, `/blog/office-furniture-liquidation-dubai`, `/blog/donate-old-office-furniture-dubai`, `/blog/sustainable-office-furniture-disposal-dubai` in `finalThoughts`) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | difc, business-bay, dubai-internet-city, jlt |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/selling-used-office-furniture-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Selling Used Office Furniture in Dubai \| What It Is Worth (57 chars) |
+| Meta Description | Selling used office furniture in Dubai: who buys it, which pieces hold value, why buyers cherry-pick a floor, and how to sell without delaying the clearance. (157 chars) |
+| Word Count | 1,355 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 05 #38, the second half of the pair ART-133 left open, published in the same batch as ART-135 on the **ART-087/ART-088** (paint/battery) and **ART-127/ART-128** (donate/sell appliances) umbrella-and-children precedent. Split from ART-135 by *what the reader wants back*: this article is money, ART-135 is placement. Organised around the buyer's side and the leftover: the four routes as a `groups` block (trade dealers out of warehouse units, online marketplaces, the incoming tenant, a staff sale) ranked by **how much of the floor each will take** rather than by price, a six-row value-by-category table, the cherry-picking problem where every buyer wants the same third of the floor, who dismantles and loads, and a hard sale cut-off so the handback date is never held hostage to a slow buyer. Carries **no donation section** and hands that case to ART-135 in its closing section; carries **no material-recovery section** and hands the remainder to ART-133. Checked against **ART-083** `office-furniture-liquidation-dubai` before writing: ART-083 owns the *event* (a business closing, relocating or downsizing) and its "Timing Against a Lease Handback Deadline" H2 covers the whole liquidation timeline, so this article's own sequencing section was deliberately scoped to the **sale process only** and links out to ART-083 for the wider timeline. Also checked against **ART-096** `selling-everything-before-leaving-dubai`, which is a departing resident selling household possessions and carries no office scenario. Site convention observed: **no dirham figures anywhere**; value is described in relative terms (which categories hold value, what moves the price) rather than as prices. |
+
+### ART-137 — data-destruction-office-electronics-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | data destruction for office electronics |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #40, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/data-destruction-office-electronics-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-19 |
+| Last Updated Date | 2026-08-19 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 3 in-body links (`/blog/how-to-plan-an-office-clearance-dubai`, `/blog/electronics-disposal-dubai`, plus `/blog/how-to-plan-an-office-clearance-dubai` in `finalThoughts`) |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | difc, dubai-internet-city, business-bay, dubai-production-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/data-destruction-office-electronics-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Data Destruction for Office Electronics in Dubai (48 chars) |
+| Meta Description | Which office devices still hold data, when wiping is enough and when a drive has to be destroyed, and how to sequence it all before a Dubai office clearance. (157 chars) |
+| Word Count | 1,363 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cluster 05 #40, the third row in the 2026-08-18 entry's own "next up" queue and an untouched bare `Not Published` before this session. Verified open at write time: "data destruction" returns **9** sitewide hits and every one is a single sentence or FAQ stating certified destruction is a specialist service booked separately; **no tag, title, `seoTitle`, slug or H2 anywhere carries the phrase**. **ART-027** `electronics-disposal-dubai` has the H2 "Why Safe, Data-Secure Disposal Matters" and **ART-032** `computer-disposal-dubai` has "Where Your Old Computer Goes: Resale, Donation, Data Security and Recycling" — both establish that data is a risk, neither tells a business what to do about it, which is this article's whole job. **This is an article about a service this business does not provide**, the C08 #2/#3 `professional organizer dubai` shape, and it was written rather than blocked on the **ART-060** precedent (cover the adjacent trade honestly, state plainly which half is provided). It repeats the site's nine existing statements word for word rather than softening them: the specialist shreds and certifies, the crew collects, separates electronics for licensed recyclers and records what left. Organised around **which devices people forget** (multifunction printers, desk handsets, routers and firewalls, access-control panels, network storage, meeting-room displays, loose media in pedestals), then wipe-versus-destroy by **storage type** in a six-row table, then sequencing. Technical claims kept to stable, verifiable ground: delete leaves data recoverable, solid state drives need their own secure erase or key destruction because wear levelling defeats a plain overwrite, encryption-then-factory-reset for phones. **No standard, regulation, authority or fine is named anywhere**, per §21, and the closing H2 restates the site's existing distinction between a collection record and a destruction certificate rather than inventing a new one. |
+
+**QA Gate Result (§42) — ART-135/136/137:** Run via `.qagate.cjs` (SLUGS and SOURCE_IDS repointed at this batch,
+`SHOOT_EXCEPTIONS` emptied since none was needed) plus `.imgsig.cjs`, a full `next build`, and a manual read.
+**GATE PASS, 0 failures** on the final run.
+
+1. **One real defect caught and fixed before the memory files were touched:** the §17 filler word "really" in
+   ART-137's FAQ question "Do office printers really store the documents they scan?". Reworded to "Do office
+   printers store the documents they scan?" and the gate re-run clean. This is the same class of defect the
+   2026-08-18 batch recorded ("actually" ×7) and the same lesson holds: draft-time self-review does not catch these
+   reliably, the mechanical grep does.
+2. **No image defect this batch, and the image checks were run in the right order for once.** Every candidate ID was
+   passed through `.idcheck.cjs` against a freshly rebuilt `.recorded_ids.json` (355 IDs extracted from this file)
+   **before download**, which filtered out `12526862` and `12594623` as exact matches and `5483245`, `12703094`,
+   `12703095` and `9300767` as within-200 same-shoot risks. `.imgsig.cjs` then compared all 9 new files against all
+   429 existing `public/blog/*.webp`: **0 suspects**, closest match **31.4**
+   (`donate-old-office-furniture-dubai-stacked-chairs` against the live `office-clearance-dubai-featured`, sharing
+   only a dark-toned interior palette), next closest 42.9. That is the widest headroom any batch has recorded, and
+   it is the direct result of filtering IDs before download rather than after.
+3. **Four candidates rejected on visual inspection, which is the step Notable Finding #0 step 3 exists for.** All
+   four had entirely plausible search-result captions and would have shipped as topic-irrelevant or
+   geographically-tell-tale filler. See the rejected-candidates list below for the detail.
+
+Mechanical results: **0 em dashes** across all three articles (limit is 1), 0 §17 filler words, 0 overused
+verbs/adjectives, 0 banned connectors, 0 banned openings or closings, 0 banned structural tics, 0 banned CTA
+phrases, 0 `municipal*` hits, and 0 `AED` figures (site convention). All `title`, `seoTitle`, `slug` and
+`seoDescription` values verified unique by the gate across all 137 articles. Every FAQ question checked for exact
+duplicates against the full sitewide FAQ set: **0 duplicates**, within-article or cross-article. Every internal link
+verified programmatically against the real slug lists extracted from `site.ts` and `blogContent.ts`: **12 in-body
+hrefs, 24 related-service/area slugs and 12 `relatedArticles` slugs, all resolving**. `quickAnswer` word counts
+53 / 52 / 51, all inside 40–60. H2 counts 6 / 6 / 6; FAQ counts 7 / 6 / 7; every body carries a `table`, a `ul`, an
+`ol`, a `groups` block and two inline `image` blocks, so no article is an all-paragraph body. `seoTitle` lengths
+58 / 57 / 48 chars (45–62 target); `seoDescription` lengths 147 / 157 / 157 chars (138–160 target). Word counts:
+1,455 / 1,355 / 1,363. Full production build (`next build`) exited 0 with all three routes present in the static
+output and the `/blog/[slug]` count at 137.
+
+**Image Sourcing Report (§40, requirement 15) — ART-135/136/137:** all 9 images from **Pexels**, Pexels License
+(free for commercial use, no attribution required). Discovery method: `curl` against `pexels.com/search/` returned
+**HTTP 403** on this session's Windows/Git Bash environment (5.7KB challenge stub), confirming the standing
+diagnosis, so **`WebFetch` against `pexels.com/search/<query>/` pages** was used for photo-ID discovery, extracting
+IDs and captions from the fetched page content. Downloads used the
+`images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=1400` CDN path, which answered
+`curl` with HTTP 200 for every request. Conversion was local via `sharp` in `.convert.cjs` (crop to 16:9, resize to
+1400×788, WebP quality 82 with a 260KB ceiling). Every shortlisted candidate was downloaded and opened with the
+Read tool before selection.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-135 Featured | Open-plan office with matching white desks and blue-and-white task chairs beside a large window | Pexels photo `6794970` — Pexels License | `public/blog/donate-old-office-furniture-dubai-featured.webp` (62KB, 1400×788) | "Rows of matching white office desks with blue and white task chairs in an open-plan workspace beside a large window" | `donate-old-office-furniture-dubai-featured.webp` |
+| ART-135 Inline 1 | Empty classroom, rows of white study desks with pale wood chairs, olive green wall | Pexels photo `19037688` — Pexels License | `public/blog/donate-old-office-furniture-dubai-classroom-desks.webp` (63KB, 1400×788) | "Empty classroom with rows of white study desks and pale wood chairs on tiled flooring against an olive green wall" | `donate-old-office-furniture-dubai-classroom-desks.webp` |
+| ART-135 Inline 2 | Four tall stacks of upholstered stacking chairs sorted by colour against a grey wall | Pexels photo `33686723` — Pexels License | `public/blog/donate-old-office-furniture-dubai-stacked-chairs.webp` (89KB, 1400×788) | "Four tall stacks of upholstered stacking chairs sorted by colour, black, red, orange and blue, against a grey wall" | `donate-old-office-furniture-dubai-stacked-chairs.webp` |
+| ART-136 Featured | Two mesh-backed office chairs with paper price tags, seen through a reflective shop window | Pexels photo `18435547` — Pexels License | `public/blog/selling-used-office-furniture-dubai-featured.webp` (76KB, 1400×788) | "Two mesh-backed office chairs with paper price tags tied to them, seen through the reflective glass of a shop window" | `selling-used-office-furniture-dubai-featured.webp` |
+| ART-136 Inline 1 | Row of orange leather meeting chairs with chrome frames under a glass-topped boardroom table | Pexels photo `295480` — Pexels License | `public/blog/selling-used-office-furniture-dubai-boardroom-chairs.webp` (33KB, 1400×788) | "Row of orange leather-upholstered meeting chairs with chrome frames tucked under a glass-topped boardroom table" | `selling-used-office-furniture-dubai-boardroom-chairs.webp` |
+| ART-136 Inline 2 | Single black mesh task chair silhouetted against a bright curtained window | Pexels photo `20388126` — Pexels License | `public/blog/selling-used-office-furniture-dubai-single-chair.webp` (120KB, 1400×788) | "Single black mesh-backed task chair with padded armrests silhouetted against a bright curtained window" | `selling-used-office-furniture-dubai-single-chair.webp` |
+| ART-137 Featured | Two dismantled hard disk drives on a white surface, exposed green circuit board and connector pins | Pexels photo `32892856` — Pexels License | `public/blog/data-destruction-office-electronics-dubai-featured.webp` (95KB, 1400×788) | "Two dismantled hard disk drives on a white surface, one showing its exposed green circuit board and connector pins" | `data-destruction-office-electronics-dubai-featured.webp` |
+| ART-137 Inline 1 | Close-up of a multifunction printer's tilted touchscreen control panel and card reader pad | Pexels photo `17235421` — Pexels License | `public/blog/data-destruction-office-electronics-dubai-printer-panel.webp` (30KB, 1400×788) | "Close-up of a multifunction office printer's tilted touchscreen control panel beside a card reader pad" | `data-destruction-office-electronics-dubai-printer-panel.webp` |
+| ART-137 Inline 2 | Three tower servers with perforated front panels and lockable bezels on a rack shelf, blue lighting | Pexels photo `17489152` — Pexels License | `public/blog/data-destruction-office-electronics-dubai-tower-servers.webp` (176KB, 1400×788) | "Three tower servers with perforated front panels and lockable bezels standing side by side on a rack shelf under blue lighting" | `data-destruction-office-electronics-dubai-tower-servers.webp` |
+
+**Rejected/replaced candidates this session, recorded so they are not re-tried:** Pexels `6466143` (a network switch
+patch panel — rejected on **repeated visible "PBI" manufacturer branding across every module**, the same
+brand-logo rule that killed the Miele/Liebherr and GE candidates in earlier batches); `38656959` (chairs stacked in
+a yellow truck — rejected twice over: they are **green plastic garden chairs, not office furniture**, and the truck
+carries a French-language "EXTINCTEUR" label, a geographic tell); `4004473` (a hand photographing a room with a
+smartphone — rejected as a **home study rather than an office**, with a **Dutch-language camera UI** visible on the
+phone screen: "VIERKANT", "FOTO"); `19165510` (rejected as **library study carrels**, not office desks, and too
+soft-focus to read as furniture). Filtered out **before download** by `.idcheck.cjs`: `12526862` and `12594623`
+(exact matches against recorded IDs), `5483245`, `12703094`, `12703095`, `9300767` (all within 200 of a recorded
+ID). Also considered and dropped at shortlist stage without download: the entire `pexels.com/search/second hand
+furniture shop/` result set (every usable frame was an antique or flea-market scene with a Seoul, Istanbul or
+France geographic tell, none of it office furniture) and the `donation volunteers boxes` result set (clothes and
+food donations, genuinely relevant to no section of ART-135 and exactly the "generic stock filler" §40 requirement
+6 forbids).
+
+**`blogContent.ts` was not run through Prettier**, per the standing trap. The batch is a purely additive diff:
+three new `BlogPost` objects inserted immediately before `export const blogPosts`, and three new entries added to
+the head of the `blogPosts` array. **No pre-existing article was edited at all this batch** — the only in-file
+correction was to ART-137's own FAQ wording (see QA Gate Result item 1), made before the article was ever counted
+as published.
 
 ---
 

@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  'appliance-removal-for-kitchen-renovation-dubai',
-  'sustainable-office-furniture-disposal-dubai',
-  'how-often-is-waste-collected-in-dubai',
+  'donate-old-office-furniture-dubai',
+  'selling-used-office-furniture-dubai',
+  'data-destruction-office-electronics-dubai',
 ];
 
 
@@ -22,15 +22,15 @@ const SLUGS = [
 // 2026-08-08, so WebFetch remains the reliable discovery path across four
 // sessions). images.pexels.com answered curl with HTTP 200 for every download.
 const SOURCE_IDS = {
-  'appliance-removal-for-kitchen-renovation-dubai-featured.webp': 15124970,
-  'appliance-removal-for-kitchen-renovation-dubai-backsplash-install.webp': 8293686,
-  'appliance-removal-for-kitchen-renovation-dubai-finished-kitchen.webp': 6265838,
-  'sustainable-office-furniture-disposal-dubai-featured.webp': 31176635,
-  'sustainable-office-furniture-disposal-dubai-warehouse-storage.webp': 4170172,
-  'sustainable-office-furniture-disposal-dubai-chair-frame-detail.webp': 15316722,
-  'how-often-is-waste-collected-in-dubai-featured.webp': 8783849,
-  'how-often-is-waste-collected-in-dubai-outdoor-bin.webp': 38559880,
-  'how-often-is-waste-collected-in-dubai-bin-detail.webp': 119812,
+  'donate-old-office-furniture-dubai-featured.webp': 6794970,
+  'donate-old-office-furniture-dubai-classroom-desks.webp': 19037688,
+  'donate-old-office-furniture-dubai-stacked-chairs.webp': 33686723,
+  'selling-used-office-furniture-dubai-featured.webp': 18435547,
+  'selling-used-office-furniture-dubai-boardroom-chairs.webp': 295480,
+  'selling-used-office-furniture-dubai-single-chair.webp': 20388126,
+  'data-destruction-office-electronics-dubai-featured.webp': 32892856,
+  'data-destruction-office-electronics-dubai-printer-panel.webp': 17235421,
+  'data-destruction-office-electronics-dubai-tower-servers.webp': 17489152,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
@@ -38,20 +38,6 @@ const SOURCE_IDS = {
 // and compared against the live image before it is cleared here, with the
 // reason recorded. Exact-ID matches are never allowed an exception.
 const SHOOT_EXCEPTIONS = {
-  // 8293686 (appliance-removal-for-kitchen-renovation backsplash-install, a hand
-  // pressing a mosaic tile panel onto a wall) sits 51 IDs from the live
-  // junk-removal-quote-dubai-checklist.webp source, 8293635 (hands holding a
-  // printed home-inspection checklist, photographer RDNE Stock Project).
-  // Different scene, different composition, no shared props or setting -- a
-  // plausible adjacent-upload coincidence rather than the same shoot. Recorded
-  // 2026-08-18.
-  8293686: 'near ID 8293635 (live, unrelated checklist-clipboard photo); different subject, cleared on visual comparison',
-  // 5025503 (sustainable-office-furniture-disposal, considered as a cardboard-box
-  // inline candidate) sat 166 IDs from the live house-clearance-cost-dubai
-  // loading-van source, 5025669, and both were cardboard-box scenes from what
-  // reads as the same stock shoot. That candidate was DROPPED, not shipped --
-  // recorded here only so a future session does not re-try it. Not an active
-  // exception; no image with this ID ships in this batch.
 };
 
 function loadContent() {

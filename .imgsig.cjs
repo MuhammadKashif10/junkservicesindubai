@@ -10,15 +10,15 @@ const path = require("path");
 
 const DIR = path.join(__dirname, "public/blog");
 const NEW = [
-  'appliance-removal-for-kitchen-renovation-dubai-featured.webp',
-  'appliance-removal-for-kitchen-renovation-dubai-backsplash-install.webp',
-  'appliance-removal-for-kitchen-renovation-dubai-finished-kitchen.webp',
-  'sustainable-office-furniture-disposal-dubai-featured.webp',
-  'sustainable-office-furniture-disposal-dubai-warehouse-storage.webp',
-  'sustainable-office-furniture-disposal-dubai-chair-frame-detail.webp',
-  'how-often-is-waste-collected-in-dubai-featured.webp',
-  'how-often-is-waste-collected-in-dubai-outdoor-bin.webp',
-  'how-often-is-waste-collected-in-dubai-bin-detail.webp',
+  'donate-old-office-furniture-dubai-featured.webp',
+  'donate-old-office-furniture-dubai-classroom-desks.webp',
+  'donate-old-office-furniture-dubai-stacked-chairs.webp',
+  'selling-used-office-furniture-dubai-featured.webp',
+  'selling-used-office-furniture-dubai-boardroom-chairs.webp',
+  'selling-used-office-furniture-dubai-single-chair.webp',
+  'data-destruction-office-electronics-dubai-featured.webp',
+  'data-destruction-office-electronics-dubai-printer-panel.webp',
+  'data-destruction-office-electronics-dubai-tower-servers.webp',
 ];
 const THRESHOLD = 20;
 
