@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  'donate-old-office-furniture-dubai',
-  'selling-used-office-furniture-dubai',
-  'data-destruction-office-electronics-dubai',
+  'pre-renovation-house-clearance-dubai',
+  'ship-sell-or-dispose-when-relocating-dubai',
+  'renting-storage-vs-disposing-dubai',
 ];
 
 
@@ -17,20 +17,18 @@ const SLUGS = [
 // lets the gate catch the one reuse class md5 and path checks cannot see: the
 // same stock photo (or another frame from the same shoot) already live on
 // another article under a different crop and filename.
-// This batch used WebFetch for Pexels search discovery (curl fetched one search
-// page successfully and then reverted to the 40-byte redirect stub recorded on
-// 2026-08-08, so WebFetch remains the reliable discovery path across four
-// sessions). images.pexels.com answered curl with HTTP 200 for every download.
+// This batch used WebFetch for Pexels search discovery (curl fetched every
+// download directly from images.pexels.com with HTTP 200).
 const SOURCE_IDS = {
-  'donate-old-office-furniture-dubai-featured.webp': 6794970,
-  'donate-old-office-furniture-dubai-classroom-desks.webp': 19037688,
-  'donate-old-office-furniture-dubai-stacked-chairs.webp': 33686723,
-  'selling-used-office-furniture-dubai-featured.webp': 18435547,
-  'selling-used-office-furniture-dubai-boardroom-chairs.webp': 295480,
-  'selling-used-office-furniture-dubai-single-chair.webp': 20388126,
-  'data-destruction-office-electronics-dubai-featured.webp': 32892856,
-  'data-destruction-office-electronics-dubai-printer-panel.webp': 17235421,
-  'data-destruction-office-electronics-dubai-tower-servers.webp': 17489152,
+  'pre-renovation-house-clearance-dubai-featured.webp': 3616756,
+  'pre-renovation-house-clearance-dubai-kitchen-in-progress.webp': 36035072,
+  'pre-renovation-house-clearance-dubai-hallway-repaint.webp': 19503382,
+  'ship-sell-or-dispose-when-relocating-dubai-featured.webp': 7857551,
+  'ship-sell-or-dispose-when-relocating-dubai-photographing-furniture.webp': 6826029,
+  'ship-sell-or-dispose-when-relocating-dubai-donation-box.webp': 7345391,
+  'renting-storage-vs-disposing-dubai-featured.webp': 38573375,
+  'renting-storage-vs-disposing-dubai-covered-furniture.webp': 31670364,
+  'renting-storage-vs-disposing-dubai-sorting-trunk.webp': 6069544,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
@@ -184,14 +182,7 @@ BLOG_POSTS.forEach((p) => {
 {
   let reg = fs.readFileSync("./.agents/memory/ARTICLE_REGISTRY.md", "utf8");
   const idRe = /(?:Pexels|Pixabay|photo)[^0-9]{0,20}`?([0-9]{5,9})`?/g;
-  // Cut THIS batch's own write-up before scanning, or the check fires on itself
-  // the moment the batch is recorded. The batch's detail blocks, gate result,
-  // image report and rejection list are always contiguous and sit at the end of
-  // Article Details, immediately before Notable Findings.
-  // Anchor on the batch's own DETAIL-BLOCK headings, not on the first mention
-  // of the slug — that one is the Index row near the top of the file, and
-  // slicing from there would cut out every recorded ID and make this check
-  // pass on everything.
+  // Cut THIS batch's own write-up before scanning, or the check fires on itself.
   const ownHeads = SLUGS.map((sl) => {
     const m = new RegExp(`^### ART-\\d+ — ${sl}$`, "m").exec(reg);
     return m ? m.index : -1;

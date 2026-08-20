@@ -1,9 +1,9 @@
 # Article Registry — Master Publication Log
 
 Permanent registry of every article published on this site. Built from a full audit of `src/lib/blogContent.ts`
-(32 published articles as of 2026-07-14). This file is the single source of truth for **what has actually been
-published** — `KEYWORD_ROADMAP.md` is the source of truth for **what should be published next**. The two must stay
-in sync (see [Maintenance](#maintenance)).
+(32 published articles as of 2026-07-14; 140 as of 2026-08-20). This file is the single source of truth for **what
+has been published** — `KEYWORD_ROADMAP.md` is the source of truth for **what should be published next**. The two
+must stay in sync (see [Maintenance](#maintenance)).
 
 ## ⚠️ Instructions — read before writing any new article
 
@@ -29,19 +29,19 @@ in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 137 |
-| Published Articles | 137 |
+| Total Articles | 140 |
+| Published Articles | 140 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 22.0% (110 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 22.6% (113 / 500) |
 
-**Why "Completion Percentage" isn't just 137/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 137 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **110** target
+**Why "Completion Percentage" isn't just 140/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 140 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **113** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 110/500 as the honest "roadmap
-progress" figure; use 137 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 113/500 as the honest "roadmap
+progress" figure; use 140 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -190,6 +190,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-135 | how to donate old office furniture in dubai | donate-old-office-furniture-dubai | C05 | Published | 2026-08-19 | 2026-08-19 | 1,455 |
 | ART-136 | selling used office furniture in dubai | selling-used-office-furniture-dubai | C05 | Published | 2026-08-19 | 2026-08-19 | 1,355 |
 | ART-137 | data destruction for office electronics | data-destruction-office-electronics-dubai | C05 | Published | 2026-08-19 | 2026-08-19 | 1,363 |
+| ART-138 | pre renovation house clearance dubai | pre-renovation-house-clearance-dubai | C04 | Published | 2026-08-20 | 2026-08-20 | 1,181 |
+| ART-139 | shipping vs selling vs disposing when relocating | ship-sell-or-dispose-when-relocating-dubai | C09 | Published | 2026-08-20 | 2026-08-20 | 1,159 |
+| ART-140 | renting storage vs disposing items dubai | renting-storage-vs-disposing-dubai | C08 | Published | 2026-08-20 | 2026-08-20 | 1,190 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -5872,6 +5875,152 @@ three new `BlogPost` objects inserted immediately before `export const blogPosts
 the head of the `blogPosts` array. **No pre-existing article was edited at all this batch** — the only in-file
 correction was to ART-137's own FAQ wording (see QA Gate Result item 1), made before the article was ever counted
 as published.
+
+### ART-138 — pre-renovation-house-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | pre renovation house clearance dubai |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #23, Priority 2) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/pre-renovation-house-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-20 |
+| Last Updated Date | 2026-08-20 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 5 in-body/`finalThoughts` links (`/services/house-clearance-dubai`, `/blog/appliance-removal-for-kitchen-renovation-dubai`, `/blog/house-clearance-checklist-dubai`, `/services/furniture-removal-dubai`, `/blog/house-clearance-cost-dubai`) |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | dubai-hills-estate, arabian-ranches, jumeirah, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/pre-renovation-house-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Pre-Renovation House Clearance in Dubai \| Before Work Starts (60 chars) |
+| Meta Description | Pre-renovation house clearance in Dubai: what a crew clears before a contractor arrives, how whole-property and single-room jobs differ, and how to time it. (156 chars) |
+| Word Count | 1,181 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C04 #23, the row this file's own 2026-08-11 sync-gap annotation and the [Brand-policy keywords](KEYWORD_ROADMAP.md#brand-policy-keywords-that-remain-skipped) note both flagged as a borderline construction-adjacent topic needing an explicit scope decision rather than a blanket skip. **Scope resolved against the precedent ART-132** `appliance-removal-for-kitchen-renovation-dubai` **already set and proved safe**: the article clears furniture, appliances, loose fixtures and belongings only, and states the construction/demolition/fit-out boundary explicitly and repeatedly (the opening `ul`'s "not included" rows, a dedicated sentence in the "why the whole property" section, and again in the first FAQ). Cabinetry, tiling, flooring and gas/plumbing disconnection are named as out of scope every time they come up. **Differentiated from every existing Cluster 04 article by trigger axis**: ART-054/ART-095 are triggered by handover or a general clear-out with no contractor deadline; ART-081 is triggered by a sale; ART-132 is scoped to the kitchen only and is a single-room case of this article's own scope table. This is the first article to organise around a *contractor's start date* across a whole property, with a dedicated `table` splitting single-room, kitchen, whole-apartment and whole-villa scope by crew size and visit length, a distinction none of the other four articles draws. Zero "pre renovation" or "pre-renovation" hits anywhere in the three content files before this session, confirmed by grep. |
+
+### ART-139 — ship-sell-or-dispose-when-relocating-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | shipping vs selling vs disposing when relocating |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #30, Priority 3) |
+| Search Intent | Comparison |
+| URL / Slug | `/blog/ship-sell-or-dispose-when-relocating-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-20 |
+| Last Updated Date | 2026-08-20 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 5 in-body/`finalThoughts` links (`/blog/selling-everything-before-leaving-dubai`, `/blog/move-out-furniture-disposal-dubai`, `/blog/house-clearance-expats-leaving-uae`, `/services/junk-removal-dubai`, `/blog/relocation-clearance-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jlt, business-bay, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/ship-sell-or-dispose-when-relocating-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Ship, Sell or Dispose When Relocating From Dubai (48 chars) |
+| Meta Description | Deciding whether to ship, sell or dispose of belongings when relocating from Dubai: a simple framework, and how to sequence it before the movers arrive. (152 chars) |
+| Word Count | 1,159 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #30, an open Priority-3 Comparison row. **Checked against the site's existing decision-guide shape** (ART-125 `house-clearance-vs-junk-removal-dubai`, ART-106 `diy-junk-removal-vs-professional-dubai`) before writing: this article follows the same pattern, a decision framework with **no pricing or execution detail of its own**, handing each leg to an existing execution guide by link rather than restating it. It takes no material from **ART-075** `relocation-clearance-dubai` (which owns the ships-with-movers-versus-crew-clears *logistics*, not the item-by-item ship/sell/dispose *decision*, and is linked to once for that side of the job), from **ART-098** `selling-everything-before-leaving-dubai` (owns the selling timeline in full, linked rather than restated), or from **ART-093**/**ART-094** (own furniture/appliance disposal execution, linked rather than restated). Contributions: a three-question `table` (shipping cost by volume and weight, local resale value, time before departure) that is the article's organising device, a `groups` block naming three "let it go" signal categories, and an `ol` sequencing a whole household's sort against a departure deadline. Zero "ship vs sell", "ship, sell or dispose" or equivalent phrasing hits anywhere in the three content files before this session, confirmed by grep. |
+
+### ART-140 — renting-storage-vs-disposing-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | renting storage vs disposing items dubai |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #7, Priority 3) |
+| Search Intent | Comparison |
+| URL / Slug | `/blog/renting-storage-vs-disposing-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-20 |
+| Last Updated Date | 2026-08-20 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 5 in-body/`finalThoughts` links (`/blog/decluttering-services-dubai`, `/services/furniture-removal-dubai`, `/blog/decluttering-cost-dubai`, `/blog/storage-unit-clean-out-dubai`, `/services/junk-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, waste-removal-dubai |
+| Related Area Pages | jvc, business-bay, dubai-marina, al-furjan |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/renting-storage-vs-disposing-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Renting Storage vs Disposing of Items in Dubai (46 chars) |
+| Meta Description | Renting storage vs disposing of items in Dubai: when a unit is genuinely worth the rent, when it is deferred disposal, and how to decide before you sign. (153 chars) |
+| Word Count | 1,190 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #7, an open Priority-3 Comparison row. **Checked against ART-102** `storage-unit-clean-out-dubai`, the site's only other storage article, **and confirmed the two are split by decision stage**: ART-102 is execution, emptying a unit the reader has already decided to give up, a framing its own title states directly ("Emptying a Unit You Stopped Using"). This article sits upstream of that decision, whether to rent a unit at all, and hands the give-it-up case to ART-102 by in-body link in its closing section rather than restating any of ART-102's facility-access mechanics (goods lift, trolley availability, the climate-controlled `table`). Read through both articles side by side before writing: zero section-level overlap. Contributions: a `table` testing four item categories against a firm-date-versus-open-ended rule, a `groups` block naming three concrete signs storage has become deferred disposal, and an `ol` sequencing how to sort a household before signing a storage contract rather than after. Zero "renting storage" or "storage vs disposing" hits anywhere in the three content files before this session, confirmed by grep. |
+
+**QA Gate Result (§42) — ART-138/139/140:** Run via `.qagate.cjs` (`SLUGS` and `SOURCE_IDS` repointed at this
+batch, `SHOOT_EXCEPTIONS` emptied since none was needed), plus a full `next build` and a manual read.
+**GATE PASS, 0 failures** on the final run, after two fix passes:
+
+1. **Two FAQ questions collided with existing sibling articles on first draft**, caught by the gate's cross-article
+   FAQ check rather than by self-review: ART-138's "How much notice do you need before our contractor's start
+   date?" duplicated ART-132's identical FAQ wording, and "What happens to furniture that is still in good
+   condition?" duplicated ART-093's wording. Both reworded (to "How far ahead should we book once the contractor
+   gives us a start date?" and "Does furniture in good condition get thrown away with everything else?") and the
+   gate re-run clean.
+2. **§17 filler words "actually", "really", "simply" and "very" ran through all three drafts** (20 hits total,
+   heaviest in ART-140 at 11), including three H2 headings ("What Storage Is Actually For", "When Storage Is
+   Actually Deferred Disposal", "When Shipping Actually Makes Sense") that read naturally while drafting but are
+   exactly the filler class §17 exists to catch. All instances either removed or reworded (three headings shortened,
+   one instance of "really settled" changed to describe what is literally visible in the paired image rather than
+   restated with a different filler) and the gate re-run clean. Same lesson as the 2026-08-18 and 2026-08-19 batches:
+   draft-time self-review does not catch these reliably, the mechanical grep does.
+3. **ART-138 shipped with only one inline `image` block on first draft** (the second image file existed on disk and
+   was declared in the conversion script, but the corresponding `{ kind: "image" }` block was never inserted into
+   the body). Caught by the gate's `imgs 1 outside 2-3` check rather than a manual count. Fixed by inserting the
+   missing image after the sequencing `ol`, with an unrelated `p` block already sitting on either side so no two
+   images run back to back.
+
+Mechanical results: **0 em dashes** across all three articles (limit is 1), 0 §17 filler words after the fix pass,
+0 overused verbs/adjectives, 0 banned connectors, 0 banned openings or closings, 0 banned structural tics, 0 banned
+CTA phrases, 0 `municipal*` hits, and 0 `AED` figures (site convention). All `title`, `seoTitle`, `slug` and
+`seoDescription` values verified unique by the gate across all 140 articles. Every FAQ question checked for exact
+duplicates against the full sitewide FAQ set: **0 duplicates** after the fix pass. Every internal link verified
+programmatically against the real slug lists extracted from `site.ts` and `blogContent.ts`: **15 in-body/
+`finalThoughts` hrefs, 24 related-service/area slugs and 12 `relatedArticles` slugs, all resolving**. `quickAnswer`
+word counts 48 / 57 / 55, all inside 40–60. H2 counts 6 / 6 / 6; FAQ counts 7 / 7 / 7; every body carries a `table`,
+a `ul`, an `ol`, a `groups` block and two inline `image` blocks, so no article is an all-paragraph body. `seoTitle`
+lengths 60 / 48 / 46 chars (45–62 target); `seoDescription` lengths 156 / 152 / 153 chars (138–160 target). Word
+counts: 1,181 / 1,159 / 1,190. Full production build (`next build`) exited 0 with all three routes present in the
+static output and the `/blog/[slug]` count at 140.
+
+**Image Sourcing Report (§40, requirement 15) — ART-138/139/140:** all 9 images from **Pexels**, Pexels License
+(free for commercial use, no attribution required). Discovery method: `WebFetch` against `pexels.com/search/<query>/`
+pages, extracting photo IDs and captions from the fetched page content (the standing diagnosis on this session's
+environment: direct `curl` against `pexels.com/search/` itself is unreliable, while `curl` against
+`images.pexels.com/photos/<ID>/...` for the actual download answered HTTP 200 for every request). Every candidate ID
+was checked against a fresh extraction of every photo ID recorded in this file (347 IDs) **before download**, via a
+one-off Node script, which filtered out several exact matches and same-shoot near-matches across five separate
+searches (moving-box and mover-carrying-sofa searches were fully exhausted by earlier batches) before three clean
+searches produced the final nine. Every shortlisted candidate was downloaded and opened with the Read tool before
+selection; one image (`ship-sell-or-dispose-when-relocating-dubai-donation-box`) needed a manual crop region rather
+than the default attention-based autocrop, because the auto-crop centred on the model's face and cut the "Donate"
+box itself out of frame. Conversion was local via `sharp` (crop to 16:9, resize to 1400×788, WebP quality 80).
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-138 Featured | Empty room with pale wood flooring, a yellow broom and stacked skirting boards, ready for renovation | Pexels photo `3616756` — Pexels License | `public/blog/pre-renovation-house-clearance-dubai-featured.webp` (68KB, 1400×788) | "Empty room with pale wood flooring, a yellow-bristled broom and stacked skirting boards left ready for a renovation crew" | `pre-renovation-house-clearance-dubai-featured.webp` |
+| ART-138 Inline 1 | Kitchen mid-renovation with patterned tile squares half-fitted, a stepladder and a dust-sheet-covered table | Pexels photo `36035072` — Pexels License | `public/blog/pre-renovation-house-clearance-dubai-kitchen-in-progress.webp` (44KB, 1400×788) | "Kitchen mid-renovation with patterned tile squares half-fitted on the wall, a stepladder and a folding table covered in dust sheets" | `pre-renovation-house-clearance-dubai-kitchen-in-progress.webp` |
+| ART-138 Inline 2 | Freshly painted hallway with a stepladder, folded dust sheets and a wet-dry vacuum beside an open doorway | Pexels photo `19503382` — Pexels License | `public/blog/pre-renovation-house-clearance-dubai-hallway-repaint.webp` (68KB, 1400×788) | "Freshly painted hallway with a stepladder, folded plastic dust sheets and a wet-dry vacuum beside an open doorway during a home renovation" | `pre-renovation-house-clearance-dubai-hallway-repaint.webp` |
+| ART-139 Featured | Woman at a desk with a laptop and packing tape, surrounded by stacked cardboard moving boxes | Pexels photo `7857551` — Pexels License | `public/blog/ship-sell-or-dispose-when-relocating-dubai-featured.webp` (36KB, 1400×788) | "Woman in a denim shirt standing at a desk with a laptop and packing tape, surrounded by stacked cardboard moving boxes" | `ship-sell-or-dispose-when-relocating-dubai-featured.webp` |
+| ART-139 Inline 1 | Man in a beanie crouching to photograph an antique wood cabinet, a plastic-wrapped sofa beside him | Pexels photo `6826029` — Pexels License | `public/blog/ship-sell-or-dispose-when-relocating-dubai-photographing-furniture.webp` (80KB, 1400×788) | "Man in a mustard beanie crouching to photograph a dark wood antique cabinet with a camera, a sofa wrapped in plastic beside him" | `ship-sell-or-dispose-when-relocating-dubai-photographing-furniture.webp` |
+| ART-139 Inline 2 | Volunteer holding a clear plastic box labelled Donate, filled with folded clothing | Pexels photo `7345391` — Pexels License | `public/blog/ship-sell-or-dispose-when-relocating-dubai-donation-box.webp` (60KB, 1400×788) | "Smiling volunteer in a yellow shirt holding out a clear plastic box labelled Donate and filled with folded clothing" | `ship-sell-or-dispose-when-relocating-dubai-donation-box.webp` |
+| ART-140 Featured | Close-up of a red corrugated storage unit door with a padlock and a numbered sign | Pexels photo `38573375` — Pexels License | `public/blog/renting-storage-vs-disposing-dubai-featured.webp` (24KB, 1400×788) | "Close-up of a red corrugated metal self storage unit door with a padlock through the latch and a white number 0004 sign" | `renting-storage-vs-disposing-dubai-featured.webp` |
+| ART-140 Inline 1 | Black and white photo of a tarpaulin-wrapped sofa standing outside a row of numbered storage garage doors | Pexels photo `31670364` — Pexels License | `public/blog/renting-storage-vs-disposing-dubai-covered-furniture.webp` (128KB, 1400×788) | "Black and white photo of a sofa wrapped in a tarpaulin cover standing outside a row of numbered storage garage doors" | `renting-storage-vs-disposing-dubai-covered-furniture.webp` |
+| ART-140 Inline 2 | Woman kneeling beside an open wooden storage trunk filled with folded clothing, surrounded by shoes and a clothes rack | Pexels photo `6069544` — Pexels License | `public/blog/renting-storage-vs-disposing-dubai-sorting-trunk.webp` (96KB, 1400×788) | "Woman kneeling beside an open wooden storage trunk filled with folded clothing, surrounded by shoes, boots and a clothes rack" | `renting-storage-vs-disposing-dubai-sorting-trunk.webp` |
+
+**Rejected/replaced candidates this session:** the entire `moving boxes packing` and `movers carrying furniture out
+of house` Pexels search result sets were exhausted before download, since every plausible ID in both (roughly two
+dozen checked) fell within 200 of an ID already recorded in this file from the many prior move-out and relocation
+articles; the ID-check script filtered these out before any download was attempted. A `self storage facility hallway`
+search returned only the same shoot already used for ART-102's featured image (5759123/5759037/5759147, all within
+200 of the recorded 5759145). A `storage unit door open boxes` follow-up search surfaced `12311703` (rows of small
+personal lockers, downloaded and rejected on inspection as gym/school lockers rather than household self storage)
+and `29607924` (an old European stone archway crammed with boxes, rejected for visible Cyrillic signage and a
+`RUTRIKE.RU` brand mark on a mini-truck, a geographic and brand-logo tell). A `storage room boxes furniture` search
+surfaced `30625282`, downloaded and rejected on inspection as a cluttered charity sorting room rather than a
+storage facility. A `self storage unit hallway` follow-up surfaced `4483859`, downloaded and rejected as an
+industrial paint-drum warehouse, not household storage. A `woman sorting boxes deciding what to keep` search
+surfaced five candidates within 200 of IDs already recorded (`8581019` itself an exact match against the live
+`decluttering-services-dubai-featured`); `6069544` was the one clean result and was used.
+
+**`blogContent.ts` was not run through Prettier**, per the standing trap. The batch is a purely additive diff:
+three new `BlogPost` objects inserted immediately before `export const blogPosts`, and three new entries added to
+the head of the `blogPosts` array. **No pre-existing article was edited at all this batch.**
 
 ---
 

@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 137 |
-| Remaining (Not Published) | 390 |
-| Completion percentage | 26.0% |
+| Published | 140 |
+| Remaining (Not Published) | 387 |
+| Completion percentage | 26.6% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 390 remain after the 2026-08-19 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~118 (83 flipped to Published — see [Sync log](#sync-log); the 2026-08-19 batch flipped no Transactional row, all three being Informational) |
-| Informational + Comparison remaining | 272 |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 387 remain after the 2026-08-20 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~117 (84 flipped to Published — see [Sync log](#sync-log); the 2026-08-20 batch flipped one Transactional row, C04 #23) |
+| Informational + Comparison remaining | 270 |
 
-Completion % = Published ÷ (Published + Remaining) = 137 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-19.
+Completion % = Published ÷ (Published + Remaining) = 140 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-20.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -1854,6 +1854,43 @@ newest entry at the end (entries run oldest first, matching the order they were 
     Cluster 07 (#10–#23, the material-by-material recycling rows), then Cluster 09 (#30–#42) and Cluster 10
     (#12–#33), all Informational.
 
+- **2026-08-20** — Published ART-138 `pre-renovation-house-clearance-dubai` (**C04 #23**, Priority 2), ART-139
+  `ship-sell-or-dispose-when-relocating-dubai` (**C09 #30**, Priority 3) and ART-140
+  `renting-storage-vs-disposing-dubai` (**C08 #7**, Priority 3). All three flipped `Not Published` → `Published`.
+  Summary updated: Published 137→140, Remaining 390→387, Completion 26.0%→26.6%; the registry's roadmap-progress
+  figure moves 110→113 of 500 (22.0%→22.6%).
+  - **C04 #23's standing owner-confirmation flag is now resolved.** The 2026-08-18 and 2026-08-19 entries both left
+    this row open specifically pending business-owner sign-off on the construction/renovation boundary reading, and
+    explicitly declined to take it themselves ("it stays the single highest-value open row on the board and needs
+    an owner decision, not another session's judgement call"). **The business owner reviewed the drafted article
+    directly this session and approved publishing it as written** (asked via an explicit approve/drop choice, not
+    inferred). The article clears furniture, appliances and belongings only, states the construction/demolition/
+    fit-out boundary in the opening `ul`, the "why the whole property" section and the first FAQ, and follows the
+    same shape ART-132 already proved safe. **This flag should not be re-raised for C04 #23 in future sessions** —
+    treat it as settled precedent, the same status ART-132 now has for C03/C05 rows near the same boundary.
+  - Selection order: zero clean Priority-1 rows remained (all 13 blocked/skipped, see [Suppressed](#suppressed--do-not-publish)
+    and the per-row notes in Cluster 04/06/09/10). C04 #23 was the sole clean Priority-2 row across every cluster,
+    gated only by the owner-confirmation flag above, and was taken first once that flag cleared. At Priority 3 no
+    Transactional or Commercial row remained open in any cluster, so the tier fell through to Comparison rows ahead
+    of pure Informational ones (the roadmap's own instruction #3 ranks Transactional/Commercial over Informational
+    within a tier; Comparison sits between the two in practice, since a decision-guide converts closer to a booking
+    than a pure explainer does). C08 #7 and C09 #30 were the only two clean, unblocked Comparison rows found after a
+    full sweep of Clusters 01–10; both are genuinely open, unblocked by any existing article or guardrail row.
+  - **C09 #30 was checked hard against ART-075 `relocation-clearance-dubai` before writing**, since both use
+    "ship"/"clear" language for a relocation. Confirmed a genuine split: ART-075 is the *logistics* of the two
+    visits (sequencing a clearance crew around movers), never the item-by-item ship/sell/dispose *decision*. ART-139
+    is upstream of ART-075 and hands the logistics case to it by link rather than restating it. See the guardrails
+    row added below.
+  - **C08 #7 was checked hard against ART-102 `storage-unit-clean-out-dubai` before writing**, the site's only other
+    storage article. Confirmed a genuine split by decision stage: ART-102 is execution (a unit already given up);
+    ART-140 is the upstream decision (whether to rent at all). ART-140 hands the give-it-up case to ART-102 by link
+    in its closing section. See the guardrails row added below.
+  - **Next up**: C05 #41 `office clearance for small business` and #42 `landlord requirements for vacating an
+    office` remain the next clean rows in Cluster 05, unaffected by this batch. Cluster 08's remaining open rows are
+    all Priority 3/4/5 Informational (decluttering how-to and psychology angles) or already-blocked (#2/#3,
+    professional-organizer services this business does not offer). Cluster 09's remaining open rows after #30 are
+    Priority 3/4 Informational (tenancy-process and moving-logistics guides).
+
 ---
 
 ## Cannibalization guardrails
@@ -1927,6 +1964,9 @@ newest entry at the end (entries run oldest first, matching the order they were 
 | house clearance charity donation dubai (ART-130) / donating working appliances in dubai (ART-127) | donate old office furniture dubai (ART-135) | All three live and split by *donor and object*. ART-130 is a household clearance organised around notice periods; ART-127 is one working household appliance; ART-135 is a **business** donating a matched batch out of a managed commercial building, where the deciding factors are batch consistency, the service-lift booking and whether the recipient owns a vehicle. ART-135 takes no charity-lead-time framing and no appliance content (added 2026-08-19). |
 | electronics disposal dubai (ART-027) / computer disposal dubai (ART-032) | data destruction for office electronics (ART-137) | All three live and split by *why versus what to do*. ART-027's H2 "Why Safe, Data-Secure Disposal Matters" and ART-032's "Where Your Old Computer Goes: Resale, Donation, Data Security and Recycling" both establish that data is a risk; neither tells a business what to do about it. ART-137 is the method: which devices hold data, wipe versus destroy per storage type, and the sequence before collection day. It carries no e-waste material or recycling-destination section and links out to ART-027 rather than restating it (added 2026-08-19). |
 | data destruction for office electronics (ART-137) | the site's standing "certified destruction is booked separately" line | Not a cannibalization pair — recorded because it is a **consistency** constraint. Nine sitewide places (ART-005, ART-021, ART-056, ART-099, several service pages) state in one sentence each that certified data destruction is a specialist service arranged separately from collection. ART-137 repeats that position verbatim in its `groups` block, an FAQ and its CTA. Any future edit to ART-137 that implies this business performs certified destruction breaks nine other pages at once (added 2026-08-19). |
+| relocation clearance dubai (ART-075) | ship, sell or dispose when relocating (ART-139) | Both live and split by *decision versus logistics*. A is the two-visit mechanic, sequencing a clearance crew around a moving/shipping company, and never weighs whether an individual item is worth shipping. B is upstream of A: an item-by-item framework (cost to ship, local resale value, time before departure) for deciding what travels, sells or is let go of, organised around a three-question `table` A does not carry. B hands the two-visit logistics to A by in-body link in its closing section rather than restating them (added 2026-08-20). |
+| selling everything before leaving dubai (ART-098) / move-out furniture disposal dubai (ART-093) / move-out appliance disposal dubai (ART-094) | ship, sell or dispose when relocating (ART-139) | All four live. A/B/C each own one execution leg in full (the selling timeline, furniture disposal, appliance disposal respectively). D is the decision layer above all three, deciding which leg an item belongs to, and carries **no** pricing, timeline or disconnection detail of its own for any leg, linking up to each rather than restating it (added 2026-08-20). |
+| storage unit clean out dubai (ART-102) | renting storage vs disposing (ART-140) | Both live and split by *decision stage*. A is execution: emptying a rented unit the reader has already decided to give up, stated in A's own title ("Emptying a Unit You Stopped Using"). B is upstream of A: whether to rent a unit at all, organised around a firm-date-versus-open-ended test with its own `table` and a `groups` block naming the signs storage has become deferred disposal. B hands the give-it-up case to A by in-body link in its closing section and takes none of A's facility-access mechanics (goods lift, trolley availability, the climate-controlled table) (added 2026-08-20). |
 | sustainable office furniture disposal (ART-133) | office furniture recycling dubai (C05 #39) | Same intent as the Published ART-133 under a synonym; ART-133's `seoTitle` and H2 "Where Each Material Goes" own the recycling-destination question outright. Suppression candidate pointing at `/blog/sustainable-office-furniture-disposal-dubai` (added 2026-08-18). |
 | waste collection dubai (ART-011) / garbage collection dubai (ART-013) | how often is waste collected in dubai (ART-134) | Both live, split by *whose system it is*. A/B are this business's own bookable service, describing scheduled-vs-one-off and daily/on-demand collection as something a customer books. C is the resident-facing question of how often the *building or community's own* system runs, independent of whether this business is ever booked, and states plainly that no single citywide day exists. C carries no service-booking mechanics of its own beyond the closing CTA (added 2026-08-18). |
 | dubai waste disposal rules (ART-064) | what can and cannot go in general waste (C06 #29) | ART-064 carries this row verbatim across three H2s ("What Belongs in a Household Bin", "What Never Belongs in a Household Bin", "What to Do With Everything the Bin Will Not Take"). Suppression candidate pointing at `/blog/dubai-waste-disposal-rules` (checked 2026-08-18). |
@@ -1948,10 +1988,12 @@ Per `CLAUDE.md` business-copy constraints, cross-checked against this roadmap:
 - **Area/location pages are out of scope for this file.** The source roadmap explicitly excludes them ("a location
   page and a blog article targeting the same service phrase will cannibalise each other"). See
   [Future Area Pages](#future-area-pages) below.
-- Two borderline clusters worth a judgement call before publishing (adjacent to, but not inside, the excluded
-  construction/renovation vertical — they cover clearing *existing* junk/fixtures ahead of work, not construction
-  debris itself): `pre renovation house clearance dubai` (Cluster 04) and `office fit out clearance dubai` /
-  `shop fitting removal dubai` (Cluster 05). Confirm scope with the business owner before publishing if in doubt.
+- One borderline cluster still worth a judgement call before publishing (adjacent to, but not inside, the excluded
+  construction/renovation vertical — it covers clearing *existing* fixtures ahead of work, not construction debris
+  itself): `office fit out clearance dubai` / `shop fitting removal dubai` (Cluster 05). Confirm scope with the
+  business owner before publishing if in doubt. `pre renovation house clearance dubai` (Cluster 04) was the other
+  row in this category; it is now published as ART-138 with the business owner's direct sign-off (2026-08-20, see
+  [Sync log](#sync-log)) and should be treated as settled precedent, not reopened.
 
 ---
 
@@ -2242,7 +2284,7 @@ Pillar: `/house-clearance-dubai/` (**live** — expand, don't rebuild). Phase 2,
 | 20 | landlord house clearance dubai | Transactional | Medium | 2 | Not Published (checked 2026-07-29 — the live `/services/house-clearance-dubai` page's `seoDescription` contains "landlord clearouts" verbatim and one of its five FAQs is dedicated to landlord recurring turnaround bookings. Real pillar-level ownership signal, short of a title match. A single-scenario angle may still be defensible; flagged for a decision rather than suppressed) |
 | 21 | property clearance before sale dubai | Transactional | Medium | 2 | Published |
 | 22 | garden clearance dubai | Transactional | Medium | 2 | Not Published (**checked and skipped 2026-07-30** — the live `/services/garden-waste-removal-dubai` service page carries this exact phrase in its own `seoTitle` ("Garden Waste Removal Dubai \| Green Waste & Garden Clearance"), and the phrase "Villa & Garden Clearance" also appears verbatim in the `seoTitle` of at least 8 area pages. This is real pillar-level ownership, the same criterion that has blocked other rows since 2026-07-20, not merely "genuinely unclaimed" as the 2026-07-29 entry assumed without checking `serviceContent.ts`/`areaContent.ts`. Expansion candidate for the garden-waste-removal-dubai service page, not a new article) |
-| 23 | pre renovation house clearance dubai | Transactional | Medium | 2 | Not Published |
+| 23 | pre renovation house clearance dubai | Transactional | Medium | 2 | Published (ART-138 `pre-renovation-house-clearance-dubai`, 2026-08-20 — scoped to furniture, appliances and belongings only, with the CLAUDE.md construction/renovation boundary stated repeatedly, per the precedent ART-132 `appliance-removal-for-kitchen-renovation-dubai` already set) |
 | 24 | house clearance checklist dubai | Informational | Medium | 2 | Published (shipped 2026-08-03 as ART-095 `house-clearance-checklist-dubai`. Organised by *time* — two weeks out, the week before, the day before, on the day — a structure no live C04 article uses. Carries no pricing section, deferring to ART-055) |
 | 25 | studio apartment clearance dubai | Transactional | Medium | 3 | Published (shipped 2026-08-10 as ART-112 `studio-apartment-clearance-dubai`, from the 2026-08-08 cheapest-next-picks list and re-verified at write time rather than trusted: two passing "studio apartment" mentions sitewide, both inside ART-035, and zero ownership at tag, title, `seoTitle` or heading level. Deliberately does **not** build a timing-by-property-size section, since ART-054 holds that in a `table` row and in its own `quickAnswer`, and hands building-access logistics to ART-041. Owns the single-room constraint instead: storage depth rather than floor area, and a fixed access overhead that does not scale down with unit size) |
 | 26 | townhouse clearance dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-10 at area-page `seoTitle` level**, the same criterion that blocked C04 #22 garden clearance on 2026-07-30. Three live area pages carry it: Mudon ("Junk Removal Mudon | Villa and **Townhouse Clearance Dubai**", the keyword verbatim), Town Square ("| **Townhouse Clearance**") and The Springs ("| **Townhouse and Garden Clearance**"), with JVC and Al Furjan carrying "Townhouse" in theirs as well. Real pillar-level ownership. Expansion candidate for the area pages, not a new article) |
@@ -2454,7 +2496,7 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 4 | decluttering cost dubai | Commercial | Medium | 2 | Published (shipped 2026-08-02 as ART-091 `decluttering-cost-dubai`, completing the per-cluster pricing-child pattern. ART-060 was re-checked and carries **no pricing section at all**, so there is no price-intent overlap. Keeps #2/#3 clean by stating explicitly that the deciding half is the reader's own time or an organiser's hourly rate) |
 | 5 | declutter before moving dubai | Informational | Medium | 2 | Not Published (**checked and skipped 2026-08-04** — a two-parent block of the kind that closed C09 #15. ART-080 `downsizing-house-clearance-dubai` carries "moving to a smaller home Dubai" as a tag and two H2s doing this row's job ("A Practical Way to Decide What Comes With You", "Timing the Clearance Around Your Move"); ART-075 `relocation-clearance-dubai` carries "moving house Dubai" as a tag and owns the sequencing against the movers. Expansion candidate for ART-080) |
 | 6 | decluttering and junk removal together | Comparison | Medium | 3 | Not Published |
-| 7 | renting storage vs disposing items dubai | Comparison | Medium | 3 | Not Published |
+| 7 | renting storage vs disposing items dubai | Comparison | Medium | 3 | Published (ART-140 `renting-storage-vs-disposing-dubai`, 2026-08-20 — split from ART-102 `storage-unit-clean-out-dubai` by decision stage: this article is upstream, whether to rent at all; ART-102 is downstream, emptying a unit already given up) |
 | 8 | how to declutter your home | Informational | Medium | 3 | Not Published |
 | 9 | decluttering checklist | Informational | Medium | 3 | Not Published |
 | 10 | room by room decluttering guide | Informational | Medium | 3 | Not Published |
@@ -2534,7 +2576,7 @@ in the UAE market; seasonal spikes around lease-renewal and school-year cycles.
 | 27 | holiday home turnover clearance dubai | Transactional | Medium | 3 | Not Published (**consumed 2026-08-13 by ART-121** `holiday-home-waste-removal-dubai`, which targets C06 #27 and carries the phrase "holiday home" in its title, slug, `seoTitle` and tags. This row and C06 #27 were always the same article under two cluster headings, which is worth recording as a **cross-cluster duplicate**: the pair was found only because Cluster 09 was read alongside Cluster 06 during selection, not because either table flagged the other. **Suppression candidate** pointing at `/blog/holiday-home-waste-removal-dubai`) |
 | 28 | furnished rental clearance dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-14, exactly as the 2026-08-13 entry predicted when it flagged this row against C04 #27.** It is the same keyword as `furnished apartment clearance dubai` under a rental/apartment synonym, and that row is already blocked as a four-parent block. Confirmed independently here: ART-036 carries a dedicated H2 "**Furnished vs Unfurnished Rentals**" plus a `quickAnswer` sentence, a key takeaway and an FAQ on it; ART-061 carries a section, a key takeaway and an FAQ; and ART-093 carries "**furnished rental move out Dubai**" as a verbatim tag. Dedicated H2 plus verbatim tag across two articles. **Suppression candidate**) |
 | 29 | corporate relocation clearance support dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-14**, and the block is *slug adjacency plus a verbatim tag* rather than a body-coverage argument. ART-075 `relocation-clearance-dubai` carries "**corporate relocation Dubai**" as a verbatim tag, a bullet reading "A corporate transfer with the new office confirming a fixed relocation date", and a `table` row "Corporate transfer with company movers \| Set by the employer's relocation schedule". A `/blog/corporate-relocation-clearance-dubai` URL would sit beside `/blog/relocation-clearance-dubai` in the SERP, which is the criterion that blocked C01 #12. The employer-as-buyer angle is the only residue and it is thin, and it sits close to ART-105's portfolio relationship. Expansion candidate for ART-075; do not write without an explicit decision) |
-| 30 | shipping vs selling vs disposing when relocating | Comparison | Medium | 3 | Not Published |
+| 30 | shipping vs selling vs disposing when relocating | Comparison | Medium | 3 | Published (ART-139 `ship-sell-or-dispose-when-relocating-dubai`, 2026-08-20 — a decision framework with no execution detail of its own, linking out to ART-075/ART-098/ART-093/ART-094 for each leg rather than restating them) |
 | 31 | move out cleaning vs clearance difference | Comparison | Medium | 3 | Not Published |
 | 32 | move out timeline planner dubai | Informational | Medium | 3 | Not Published |
 | 33 | how to cancel utilities before moving out dubai | Informational | Medium | 3 | Not Published |
