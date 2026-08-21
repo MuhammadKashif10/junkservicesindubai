@@ -29,19 +29,19 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 140 |
-| Published Articles | 140 |
+| Total Articles | 143 |
+| Published Articles | 143 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 22.6% (113 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 23.2% (116 / 500) |
 
-**Why "Completion Percentage" isn't just 140/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 140 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **113** target
+**Why "Completion Percentage" isn't just 143/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 143 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **116** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 113/500 as the honest "roadmap
-progress" figure; use 140 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 116/500 as the honest "roadmap
+progress" figure; use 143 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -193,6 +193,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-138 | pre renovation house clearance dubai | pre-renovation-house-clearance-dubai | C04 | Published | 2026-08-20 | 2026-08-20 | 1,181 |
 | ART-139 | shipping vs selling vs disposing when relocating | ship-sell-or-dispose-when-relocating-dubai | C09 | Published | 2026-08-20 | 2026-08-20 | 1,159 |
 | ART-140 | renting storage vs disposing items dubai | renting-storage-vs-disposing-dubai | C08 | Published | 2026-08-20 | 2026-08-20 | 1,190 |
+| ART-141 | office clearance for small business | office-clearance-for-small-business-dubai | C05 | Published | 2026-08-21 | 2026-08-21 | 1,219 |
+| ART-142 | paper recycling dubai | paper-recycling-dubai | C07 | Published | 2026-08-21 | 2026-08-21 | 1,130 |
+| ART-143 | plastic recycling dubai | plastic-recycling-dubai | C07 | Published | 2026-08-21 | 2026-08-21 | 1,066 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -6021,6 +6024,142 @@ surfaced five candidates within 200 of IDs already recorded (`8581019` itself an
 **`blogContent.ts` was not run through Prettier**, per the standing trap. The batch is a purely additive diff:
 three new `BlogPost` objects inserted immediately before `export const blogPosts`, and three new entries added to
 the head of the `blogPosts` array. **No pre-existing article was edited at all this batch.**
+
+---
+
+### ART-141 — office-clearance-for-small-business-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office clearance for small business |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #41, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/office-clearance-for-small-business-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-21 |
+| Last Updated Date | 2026-08-21 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 7 in-body/`finalThoughts` links (`/blog/how-to-plan-an-office-clearance-dubai`, `/blog/office-clearance-dubai` ×2, `/blog/selling-used-office-furniture-dubai`, `/blog/donate-old-office-furniture-dubai`, `/blog/office-clearance-cost-dubai`, `/services/junk-removal-dubai`, `/services/furniture-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, jlt, dubai-internet-city, dubai-design-district |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/office-clearance-for-small-business-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Office Clearance for a Small Business in Dubai (46 chars) |
+| Meta Description | Office clearance for a small business in Dubai: what changes without a facilities team, budgeting for furniture, staying open, and clearing in one visit. (153 chars) |
+| Word Count | 1,219 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C05 #41, the row the 2026-08-20 sync log entry flagged as "next up" once every cleaner Priority 1/2 row across all ten clusters was exhausted. **Checked hard against ART-096** `how-to-plan-an-office-clearance-dubai` before writing, since both cover planning an office clearance. Confirmed a genuine split: ART-096 is written for a business large enough to split the job across four departments (facilities, IT, HR, finance) on an eight-week timeline; this article is written for the opposite case, one person covering all four roles on a runway of days rather than months. It opens by naming that exact contrast and links up to ART-096 and to the pillar `office-clearance-dubai` for handback mechanics rather than restating either. **C05 #42** "landlord requirements for vacating an office" was reviewed as a candidate in the same session and found blocked: `office-clearance-dubai`'s tag list carries "vacating an office Dubai" verbatim and its dedicated H2 "What the Landlord Expects Back" (with a full what-stays/what-goes table) already answers the query at title-tag-and-H2 level. Not written; flagged in the roadmap as a fresh block. Contributions: a `groups` block mapping the four ART-096 roles onto one person, a `table` scoring furniture worth selling/donating against a small-business budget (linking out to the two dedicated furniture-disposition articles rather than repeating their mechanics), and a "staying open" section with no equivalent on any existing office-clearance article, since the corporate-scale articles never address a business that cannot afford downtime. Zero "small business" hits anywhere in the three content files framed as an office-clearance angle before this session, confirmed by grep (existing hits were all donation/resale recipient mentions on ART-135/ART-136). |
+
+### ART-142 — paper-recycling-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | paper recycling dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #10, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/paper-recycling-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-21 |
+| Last Updated Date | 2026-08-21 |
+| Internal Links Added | 7 (3 services + 4 areas) + 4 `relatedArticles` + 5 in-body/`finalThoughts` links (`/blog/recycling-services-dubai` ×2, `/areas/business-bay`, `/areas/jlt`, `/services/waste-removal-dubai`) |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, garbage-removal-dubai |
+| Related Area Pages | business-bay, jlt, jvc, dubai-marina |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/paper-recycling-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Paper Recycling Dubai | What Happens to It & How to Prep It (59 chars) |
+| Meta Description | Paper recycling in Dubai: what qualifies, why heat and contamination ruin a load faster here, how to prepare it, and how home and office streams differ. (152 chars) |
+| Word Count | 1,130 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #10, the first open row in cluster order once Cluster 05's Priority-3 Comparison/Transactional rows and Cluster 06's remaining rows were confirmed exhausted or blocked (§21 no-fines rows). **Checked hard against ART-090** `recycling-services-dubai` before writing, the article with the closest existing coverage: its `groups` block "Materials With a Recovery Route" gives paper and card one combined entry alongside metals and plastics, at the level of *what a booked collection covers*. This article is scoped to a different question, *what happens to paper specifically and how to prepare it*, and states that split explicitly in its opening section rather than repeating ART-090's booking mechanics. Zero "paper recycling" hits as a tag, title, `seoTitle` or dedicated H2 anywhere before this session, confirmed by grep. Contributions: a Dubai-specific heat/humidity section with no equivalent on ART-090 (which does not address speed or pest risk at all), a `groups` block on the four most common contamination causes, and a `table` scoring four paper sub-types against their required preparation. Deliberately does not consume C07 #14 "cardboard recycling dubai", which stays open as a narrower sibling row, since this article treats cardboard as one part of the wider paper stream rather than owning it at heading level. |
+
+### ART-143 — plastic-recycling-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | plastic recycling dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #11, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/plastic-recycling-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-21 |
+| Last Updated Date | 2026-08-21 |
+| Internal Links Added | 7 (3 services + 4 areas) + 4 `relatedArticles` + 6 in-body/`finalThoughts` links (`/blog/recycling-services-dubai` ×2, `/areas/dubai-marina`, `/areas/arabian-ranches`, `/areas/business-bay`, `/services/waste-removal-dubai`) |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, garbage-removal-dubai |
+| Related Area Pages | dubai-marina, arabian-ranches, business-bay, jvc |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/plastic-recycling-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Plastic Recycling Dubai | What's Accepted and What Isn't (56 chars) |
+| Meta Description | Plastic recycling in Dubai: which plastics are accepted, why rigid and soft plastic are handled apart, and how to prepare bottles and containers. (145 chars) |
+| Word Count | 1,066 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #11, taken alongside ART-142 in the same session as the next open row in cluster order. Paired deliberately with ART-142 on the established item-level-sibling pattern (ART-087/ART-088 under ART-085): each article owns one material, links to the shared `recycling-services-dubai` umbrella rather than restating its booking mechanics, and cross-links to the other as a sibling rather than duplicating its content. Organised around the rigid-versus-soft-film split, since that mechanic decides what can and cannot be recycled and has no equivalent on ART-090 (which treats "plastics and glass" as one combined entry with no rigid/film distinction). States that Dubai restricted single-use plastic shopping bags in 2024 as the article's one specific, stable, non-invented local-policy fact, phrased without naming any authority, consistent with the sitewide avoidance of `municipal`/`municipality` and the §21 no-fines/no-authority-name rule. Zero "plastic recycling" hits as a tag, title, `seoTitle` or dedicated H2 anywhere before this session, confirmed by grep. |
+
+**QA Gate Result (§42) — ART-141/142/143:** Run via `.qagate.cjs` (`SLUGS` and `SOURCE_IDS` repointed at this
+batch), plus a full `next build` and a manual read. **GATE PASS, 0 failures** on the final run, after one fix pass:
+
+1. **§17 filler word "actually" ran through all three drafts on first pass** (2 hits in ART-141 including one FAQ
+   question, 3 hits in ART-142 including the `seoTitle`-adjacent `excerpt` and intro, 5 hits in ART-143 including an
+   H2 heading "What Actually Ruins a Plastic Load" and a FAQ question), plus one stray "really" in an ART-141 FAQ
+   question. All instances reworded or removed (the ART-143 H2 shortened to "What Ruins a Plastic Load") and the
+   gate re-run clean. Same recurring lesson as every batch since 2026-08-18: draft-time self-review does not catch
+   filler words reliably, the mechanical grep does.
+2. **ART-142 shipped with no `table` block and ART-143 shipped with no `groups` block on first draft**, each
+   satisfying only three of the four required structural-variety kinds. Caught by the gate's per-kind structural
+   check rather than a manual count. Fixed by adding a paper-sub-type-versus-preparation `table` to ART-142 and a
+   plastic-source `groups` block to ART-143, both slotted into sections that already needed the extra structure
+   rather than bolted on afterward.
+
+Mechanical results: **0 em dashes** across all three articles (limit is 1), 0 §17 filler words after the fix pass,
+0 overused verbs/adjectives, 0 banned connectors, 0 banned openings or closings, 0 banned structural tics, 0 banned
+CTA phrases, 0 `municipal*` hits, and 0 `AED` figures (site convention). All `title`, `seoTitle`, `slug` and
+`seoDescription` values verified unique by the gate across all 143 articles. Every FAQ question checked for exact
+duplicates against the full sitewide FAQ set: **0 duplicates**. Every internal link verified programmatically
+against the real slug lists extracted from `site.ts` and `blogContent.ts`: **18 in-body/`finalThoughts` hrefs, 24
+related-service/area slugs and 12 `relatedArticles` slugs, all resolving**. `quickAnswer` word counts 51 / 54 / 53,
+all inside 40–60. H2 counts 6 / 6 / 6; FAQ counts 7 / 7 / 7; every body carries a `table`, a `ul`, an `ol`, a
+`groups` block and two inline `image` blocks, so no article is an all-paragraph body. `seoTitle` lengths 46 / 59 /
+56 chars (45–62 target); `seoDescription` lengths 153 / 152 / 145 chars (138–160 target). Word counts: 1,219 /
+1,130 / 1,066. Full production build (`next build`) exited 0 with all three routes present in the static output and
+the `/blog/[slug]` count at 143.
+
+**Image Sourcing Report (§40, requirement 15) — ART-141/142/143:** all 9 images from **Pexels**, Pexels License
+(free for commercial use, no attribution required). Discovery method: `WebFetch` against `pexels.com/search/<query>/`
+pages, extracting photo IDs and captions from the fetched page content, then `curl` against
+`images.pexels.com/photos/<ID>/...` for every download (HTTP 200 for every request). Every candidate ID was checked
+against a fresh extraction of every photo ID recorded in this file (374 IDs) **before download**, via a one-off
+Node script, which filtered out several exact and same-shoot near-matches across the searches run this session
+before nine clean images were confirmed. Every shortlisted candidate was downloaded and opened with the Read tool
+before selection. Conversion was local via `sharp` (crop to 16:9, resize to 1400×788, WebP quality 80, quality 68
+for the two densely-textured baled-material close-ups to control file size). Two images (`plastic-recycling-dubai-
+featured` and `plastic-recycling-dubai-crushed-bottles`) needed a manual crop region rather than the default
+attention-based autocrop, because the automatic crop centred on the lower, plain-coloured part of the container
+rather than the bottles themselves.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-141 Featured | Close-up of a hand packing scissors and a notebook into an open cardboard box beside a laptop | Pexels photo `4226209` — Pexels License | `public/blog/office-clearance-for-small-business-dubai-featured.webp` (92KB, 1400×788) | "Close-up of a hand packing red-handled scissors and a striped notebook into an open cardboard box beside a laptop" | `office-clearance-for-small-business-dubai-featured.webp` |
+| ART-141 Inline 1 | Small vacant office room with pale wood flooring, a drop ceiling and a window overlooking a construction site | Pexels photo `35539060` — Pexels License | `public/blog/office-clearance-for-small-business-dubai-empty-office-room.webp` (75KB, 1400×788) | "Small empty office room with pale wood flooring, a drop ceiling and a window overlooking a construction site" | `office-clearance-for-small-business-dubai-empty-office-room.webp` |
+| ART-141 Inline 2 | Cardboard boxes marked fragile stacked beside a hand truck outside a grey loading door | Pexels photo `6169055` — Pexels License | `public/blog/office-clearance-for-small-business-dubai-boxes-on-dolly.webp` (33KB, 1400×788) | "Three cardboard boxes marked fragile stacked beside a hand truck outside a grey loading door" | `office-clearance-for-small-business-dubai-boxes-on-dolly.webp` |
+| ART-142 Featured | Hand dropping crumpled brown paper into a grey bin labelled PAPER against a dramatic green lit backdrop | Pexels photo `7565381` — Pexels License | `public/blog/paper-recycling-dubai-featured.webp` (58KB, 1400×788) | "Hand dropping crumpled brown paper into a grey bin labelled PAPER against a green lit backdrop" | `paper-recycling-dubai-featured.webp` |
+| ART-142 Inline 1 | Close-up of stacked newspaper bundles tied with string | Pexels photo `167538` — Pexels License | `public/blog/paper-recycling-dubai-bundled-newspapers.webp` (138KB, 1400×788) | "Close-up of stacked newspaper bundles tied with string, ready for paper recycling" | `paper-recycling-dubai-bundled-newspapers.webp` |
+| ART-142 Inline 2 | Extreme close-up texture of densely packed flattened cardboard sheets stacked on their edges | Pexels photo `4592995` — Pexels License | `public/blog/paper-recycling-dubai-baled-cardboard.webp` (206KB, 1400×788) | "Close-up texture of densely packed flattened cardboard sheets stacked on their edges" | `paper-recycling-dubai-baled-cardboard.webp` |
+| ART-143 Featured | Row of empty plastic bottles with different coloured caps lined up inside a blue crate against a brick wall | Pexels photo `12644992` — Pexels License | `public/blog/plastic-recycling-dubai-featured.webp` (54KB, 1400×788) | "Row of empty plastic bottles with different coloured caps lined up inside a blue crate against a brick wall" | `plastic-recycling-dubai-featured.webp` |
+| ART-143 Inline 1 | Close-up of crushed and flattened clear plastic water bottles piled together with caps still on | Pexels photo `5719846` — Pexels License | `public/blog/plastic-recycling-dubai-crushed-bottles.webp` (66KB, 1400×788) | "Close-up of crushed and flattened clear plastic water bottles piled together with their caps still on" | `plastic-recycling-dubai-crushed-bottles.webp` |
+| ART-143 Inline 2 | Large industrial bale of clear plastic bottles compressed and wrapped in netting | Pexels photo `2602537` — Pexels License | `public/blog/plastic-recycling-dubai-baled-bottles.webp` (203KB, 1400×788) | "Large industrial bale of clear plastic bottles compressed and wrapped in netting" | `plastic-recycling-dubai-baled-bottles.webp` |
+
+**Rejected/replaced candidates this session:** an initial `small business office boxes packing` search returned
+almost entirely e-commerce shipping/packing shoots (order fulfilment, gift wrapping) rather than an office being
+cleared, so a second, more targeted `empty office desk moving out boxes` search was run instead. Within that
+second search, `7581031` and `7581040` were rejected as an exact match and a same-shoot near-match against an
+already-recorded ID, and `7218587`/`7218504`/`7218678`/`7218515` were rejected as a same-shoot cluster near a
+recorded ID from an unrelated prior "moving boxes labelled kitchen/office" article. A `small business owner desk
+laptop startup office` search for a possible third office image returned only e-commerce/home-office shoots with no
+clearance framing and was abandoned in favour of the dolly/boxes search that produced `6169055`. A `plastic bags
+bundle recycling film` search for a soft-plastic-specific third plastic image surfaced `7565377`, downloaded and
+rejected on inspection: the crushed bottles in frame were being dropped into a bin labelled "GLASS", which would
+visually contradict the article's own sorting guidance. `12492301` (a US recycling depot with a visible U-Haul
+branded box) was considered for the paper article and rejected in favour of the brand-free `4592995` cardboard
+texture close-up. `38117883` (plastic sorting in Dar es Salaam, Tanzania) was excluded from consideration outright
+for its explicit non-UAE geographic tell.
 
 ---
 

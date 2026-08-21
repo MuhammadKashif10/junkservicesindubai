@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  'pre-renovation-house-clearance-dubai',
-  'ship-sell-or-dispose-when-relocating-dubai',
-  'renting-storage-vs-disposing-dubai',
+  'office-clearance-for-small-business-dubai',
+  'paper-recycling-dubai',
+  'plastic-recycling-dubai',
 ];
 
 
@@ -20,15 +20,15 @@ const SLUGS = [
 // This batch used WebFetch for Pexels search discovery (curl fetched every
 // download directly from images.pexels.com with HTTP 200).
 const SOURCE_IDS = {
-  'pre-renovation-house-clearance-dubai-featured.webp': 3616756,
-  'pre-renovation-house-clearance-dubai-kitchen-in-progress.webp': 36035072,
-  'pre-renovation-house-clearance-dubai-hallway-repaint.webp': 19503382,
-  'ship-sell-or-dispose-when-relocating-dubai-featured.webp': 7857551,
-  'ship-sell-or-dispose-when-relocating-dubai-photographing-furniture.webp': 6826029,
-  'ship-sell-or-dispose-when-relocating-dubai-donation-box.webp': 7345391,
-  'renting-storage-vs-disposing-dubai-featured.webp': 38573375,
-  'renting-storage-vs-disposing-dubai-covered-furniture.webp': 31670364,
-  'renting-storage-vs-disposing-dubai-sorting-trunk.webp': 6069544,
+  'office-clearance-for-small-business-dubai-featured.webp': 4226209,
+  'office-clearance-for-small-business-dubai-empty-office-room.webp': 35539060,
+  'office-clearance-for-small-business-dubai-boxes-on-dolly.webp': 6169055,
+  'paper-recycling-dubai-featured.webp': 7565381,
+  'paper-recycling-dubai-bundled-newspapers.webp': 167538,
+  'paper-recycling-dubai-baled-cardboard.webp': 4592995,
+  'plastic-recycling-dubai-featured.webp': 12644992,
+  'plastic-recycling-dubai-crushed-bottles.webp': 5719846,
+  'plastic-recycling-dubai-baled-bottles.webp': 2602537,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

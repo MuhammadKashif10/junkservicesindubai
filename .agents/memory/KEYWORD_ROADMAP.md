@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 140 |
-| Remaining (Not Published) | 387 |
-| Completion percentage | 26.6% |
+| Published | 143 |
+| Remaining (Not Published) | 384 |
+| Completion percentage | 27.1% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 387 remain after the 2026-08-20 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~117 (84 flipped to Published — see [Sync log](#sync-log); the 2026-08-20 batch flipped one Transactional row, C04 #23) |
-| Informational + Comparison remaining | 270 |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 384 remain after the 2026-08-21 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~117 (84 flipped to Published — see [Sync log](#sync-log); the 2026-08-21 batch flipped zero Transactional/Commercial rows, all three were Informational) |
+| Informational + Comparison remaining | 267 |
 
-Completion % = Published ÷ (Published + Remaining) = 140 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-20.
+Completion % = Published ÷ (Published + Remaining) = 143 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-21.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -1890,6 +1890,36 @@ newest entry at the end (entries run oldest first, matching the order they were 
     all Priority 3/4/5 Informational (decluttering how-to and psychology angles) or already-blocked (#2/#3,
     professional-organizer services this business does not offer). Cluster 09's remaining open rows after #30 are
     Priority 3/4 Informational (tenancy-process and moving-logistics guides).
+- **2026-08-21** — Published ART-141 `office-clearance-for-small-business-dubai` (**C05 #41**, Priority 3), ART-142
+  `paper-recycling-dubai` (**C07 #10**, Priority 3) and ART-143 `plastic-recycling-dubai` (**C07 #11**, Priority 3).
+  All three flipped `Not Published` → `Published`. Summary updated: Published 140→143, Remaining 387→384, Completion
+  26.6%→27.1%; the registry's roadmap-progress figure moves 113→116 of 500 (22.6%→23.2%).
+  - Selection order: C05 #41 was taken exactly as the previous entry's "next up" note flagged, the sole clean row
+    left in Cluster 05 at any Priority tier. **C05 #42 was checked in the same session and found blocked**, not
+    taken: ART-057 `office-clearance-dubai` carries "vacating an office Dubai" as a verbatim tag and a dedicated H2
+    "What the Landlord Expects Back" with its own what-stays/what-goes `table`, a title-tag-plus-dedicated-H2 block.
+    Flipped to a suppression candidate below rather than left as a clean row for a future session to rediscover.
+    With Cluster 05 exhausted, Cluster 06 was checked next and found to have zero open Priority-3 rows (both
+    remaining rows are already-blocked §21 no-fines/no-authority rows), so selection fell through to Cluster 07 in
+    row order: #10 `paper recycling dubai` and #11 `plastic recycling dubai`, the first two open rows in that
+    cluster's table.
+  - **ART-141 was checked hard against ART-096** `how-to-plan-an-office-clearance-dubai` before writing, since both
+    cover planning an office clearance. Confirmed a genuine split by business scale: ART-096 assumes four internal
+    departments and an eight-week runway; ART-141 assumes one person covering all four roles on a runway of days.
+    See the guardrails table below for the pairing.
+  - **ART-142 and ART-143 were checked hard against ART-090** `recycling-services-dubai` before writing, the
+    article with the closest existing coverage of both materials. ART-090's `groups` block gives paper/card and
+    plastics/glass one combined entry each, at the level of what a booked collection covers. Both new articles are
+    scoped to a different, narrower question per material: what happens to it and how to prepare it, including a
+    Dubai heat/humidity section (ART-142) and a rigid-versus-soft-film split (ART-143) that ART-090 does not
+    attempt. Paired with each other on the ART-087/ART-088 item-level-sibling precedent, cross-linking rather than
+    duplicating. Full `ARTICLE_STANDARDS.md` §42 QA gate run and passed after one fix pass (0 em dashes, 0 banned
+    words after removing five stray "actually"/"really" instances, all links/images/metadata verified unique, a
+    missing `table` added to ART-142 and a missing `groups` block added to ART-143) — see `ARTICLE_REGISTRY.md`
+    ART-141/142/143 notes for the full QA gate and image sourcing report.
+  - **Next up**: with C05 exhausted and C06 exhausted at Priority 3, Cluster 07 continues in row order from #12
+    `glass recycling dubai`, the next open row after this batch. Clusters 08, 09 and 10 remain open at Priority 3
+    (Informational rows only) if a future session prefers a different cluster.
 
 ---
 
@@ -1970,6 +2000,9 @@ newest entry at the end (entries run oldest first, matching the order they were 
 | sustainable office furniture disposal (ART-133) | office furniture recycling dubai (C05 #39) | Same intent as the Published ART-133 under a synonym; ART-133's `seoTitle` and H2 "Where Each Material Goes" own the recycling-destination question outright. Suppression candidate pointing at `/blog/sustainable-office-furniture-disposal-dubai` (added 2026-08-18). |
 | waste collection dubai (ART-011) / garbage collection dubai (ART-013) | how often is waste collected in dubai (ART-134) | Both live, split by *whose system it is*. A/B are this business's own bookable service, describing scheduled-vs-one-off and daily/on-demand collection as something a customer books. C is the resident-facing question of how often the *building or community's own* system runs, independent of whether this business is ever booked, and states plainly that no single citywide day exists. C carries no service-booking mechanics of its own beyond the closing CTA (added 2026-08-18). |
 | dubai waste disposal rules (ART-064) | what can and cannot go in general waste (C06 #29) | ART-064 carries this row verbatim across three H2s ("What Belongs in a Household Bin", "What Never Belongs in a Household Bin", "What to Do With Everything the Bin Will Not Take"). Suppression candidate pointing at `/blog/dubai-waste-disposal-rules` (checked 2026-08-18). |
+| how to plan an office clearance (ART-096) | office clearance for small business (ART-141) | Both live and split by *business scale*. A assumes four internal departments (facilities, IT, HR, finance) and an eight-week runway counted back from the handback date. B is the opposite case: one person covering all four roles on a runway of days rather than months, opening with that exact contrast and linking up to A rather than restating its timeline mechanics (added 2026-08-21). |
+| office clearance dubai (ART-057) | landlord requirements for vacating an office (C05 #42) | ART-057 carries "vacating an office Dubai" as a verbatim tag and a dedicated H2 "What the Landlord Expects Back" with its own what-stays/what-goes `table`. Suppression candidate pointing at `/blog/office-clearance-dubai` (checked 2026-08-21). |
+| recycling services dubai (ART-090) | paper recycling dubai (ART-142) / plastic recycling dubai (ART-143) | All three live. A owns the **booked-collection** level: the four material streams as one `groups` block, covering what a sorted pickup includes and how to book it. B and C are item-level deep dives one tier below A, each scoped to a single material's own mechanics, paper's heat/humidity/contamination rules and plastic's rigid-versus-soft-film split, that A does not attempt for either material. Same umbrella-and-children shape as `hazardous household waste disposal dubai` (ART-085) and its paint/battery children. B and C also cross-link to each other as siblings rather than duplicating content (added 2026-08-21). |
 
 ## Brand-policy keywords that remain skipped
 
@@ -2359,8 +2392,8 @@ Phase 2, Days 101–125.
 | 38 | selling used office furniture in dubai | Informational | Medium | 3 | Published (shipped 2026-08-19 as ART-136 `selling-used-office-furniture-dubai`, paired with ART-135 in one batch on the ART-127/ART-128 donate-and-sell precedent. Organised around the **buyer's side and the leftover**: the four routes (trade dealers, marketplaces, the incoming tenant, a staff sale), a category-by-category value table, the cherry-picking problem where every buyer wants the same third of the floor, and a hard sale cut-off so the handback date is never held hostage. Carries no material-recovery section, and hands the unsold remainder to ART-133 and the give-it-away case to ART-135, both by in-body link. Split from ART-135 by *what the reader wants back*: money versus placement) |
 | 39 | office furniture recycling dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-18** — same intent as the Published #36 under a synonym; ART-133's `seoTitle`/H2 "Where Each Material Goes" owns the recycling-destination question. Suppression candidate pointing at `/blog/sustainable-office-furniture-disposal-dubai`) |
 | 40 | data destruction for office electronics | Informational | Medium | 3 | Published (shipped 2026-08-19 as ART-137 `data-destruction-office-electronics-dubai`, the third row in the 2026-08-18 entry's own "next up" queue. Checked before writing: "data destruction" returns 9 sitewide hits and every one is a single sentence or FAQ stating that certified destruction is a **specialist service booked separately**; no tag, title, `seoTitle`, slug or H2 anywhere carries the phrase. ART-027 `electronics-disposal-dubai` has the awareness H2 "Why Safe, Data-Secure Disposal Matters" and ART-032 `computer-disposal-dubai` has "Where Your Old Computer Goes: Resale, Donation, Data Security and Recycling" — both are *why it matters*, neither is *what to do*, which is this article's job. Written entirely on the customer's side of that boundary and repeats the site's existing position verbatim rather than contradicting it: the crew collects and can record what left, the destruction certificate comes from a specialist. Named no standard, regulation or authority, per §21) |
-| 41 | office clearance for small business | Informational | Medium | 3 | Not Published |
-| 42 | landlord requirements for vacating an office | Informational | Medium | 3 | Not Published |
+| 41 | office clearance for small business | Informational | Medium | 3 | Published (shipped 2026-08-21 as ART-141 `office-clearance-for-small-business-dubai`. Checked hard against ART-096 `how-to-plan-an-office-clearance-dubai` before writing: ART-096 is written for a business large enough to split the job across four departments on an eight-week timeline, while this article is scoped to the opposite case, one person covering all four roles on a runway of days. Zero "small business" hits framed as an office-clearance angle anywhere before this session, confirmed by grep) |
+| 42 | landlord requirements for vacating an office | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-21** — ART-057 `office-clearance-dubai`'s tag list carries "vacating an office Dubai" verbatim, and it has a dedicated H2 "What the Landlord Expects Back" with a full what-stays/what-goes `table` and a paragraph on digging out the original condition report. Title-tag-plus-dedicated-H2. **Suppression candidate** pointing at `/blog/office-clearance-dubai`) |
 | 43 | co working space clearance dubai | Transactional | Low | 4 | Not Published |
 | 44 | office kitchen and pantry clearance dubai | Transactional | Low | 4 | Not Published |
 | 45 | office decluttering for productivity | Informational | Low | 4 | Not Published |
@@ -2442,8 +2475,8 @@ feeds link equity upward into Clusters 01, 02 and 06.
 | 7 | how to recycle in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — three-parent block, and now consumed by ART-097 `waste-segregation-at-home-dubai` as well. ART-090 owns the sorted collection, ART-038 owns where the material ends up, and ART-097 owns the household routine. **Suppression candidate**) |
 | 8 | what can be recycled in dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — ART-090 `recycling-services-dubai` has a dedicated H2 "Materials With a Recovery Route" that is exactly this row's article, plus an FAQ "Which household items have no recycling route at all?". Expansion candidate for ART-090) |
 | 9 | e waste recycling dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — the same block that closed C03 #4 and #19. ART-027 `electronics-disposal-dubai` carries both "e-waste disposal Dubai" and "electronic waste recycling Dubai" as verbatim tags, has "Recycling" in its `seoTitle`, and has a dedicated H2 "Where Your Old Electronics Go: Recycling and Recovery". Expansion candidate for ART-027) |
-| 10 | paper recycling dubai | Informational | Medium | 3 | Not Published |
-| 11 | plastic recycling dubai | Informational | Medium | 3 | Not Published |
+| 10 | paper recycling dubai | Informational | Medium | 3 | Published (shipped 2026-08-21 as ART-142 `paper-recycling-dubai`. Checked against ART-090 `recycling-services-dubai`, whose `groups` block gives paper and card one combined entry at the level of what a booked collection covers. This article is scoped to a different question, what happens to paper specifically and how to prepare it, including a Dubai heat/humidity section ART-090 does not attempt. Zero "paper recycling" hits as a tag, title, `seoTitle` or dedicated H2 anywhere before this session, confirmed by grep. Does not consume C07 #14 "cardboard recycling dubai", which stays open as a narrower sibling row) |
+| 11 | plastic recycling dubai | Informational | Medium | 3 | Published (shipped 2026-08-21 as ART-143 `plastic-recycling-dubai`, paired with ART-142 in the same batch on the ART-087/ART-088 item-level-sibling precedent. Organised around the rigid-versus-soft-film split, which ART-090 does not attempt since it treats "plastics and glass" as one combined entry. States that Dubai restricted single-use plastic shopping bags in 2024 as its one specific local-policy fact, phrased without naming any authority, per the §21 no-fines/no-authority-name rule. Zero "plastic recycling" hits as a tag, title, `seoTitle` or dedicated H2 anywhere before this session, confirmed by grep) |
 | 12 | glass recycling dubai | Informational | Medium | 3 | Not Published |
 | 13 | metal recycling dubai | Informational | Medium | 3 | Not Published |
 | 14 | cardboard recycling dubai | Informational | Medium | 3 | Not Published |

@@ -41077,7 +41077,771 @@ export const rentingStorageVsDisposingDubai: BlogPost = {
   ],
 };
 
+export const officeClearanceForSmallBusinessDubai: BlogPost = {
+  slug: "office-clearance-for-small-business-dubai",
+  title: "Office Clearance for a Small Business in Dubai",
+  excerpt:
+    "What changes when a small business clears its own office in Dubai: no facilities team splitting the job four ways, a smaller inventory, and a tighter budget that makes selling or donating furniture worth the effort.",
+  seoTitle: "Office Clearance for a Small Business in Dubai",
+  seoDescription:
+    "Office clearance for a small business in Dubai: what changes without a facilities team, budgeting for furniture, staying open, and clearing in one visit.",
+  featuredImage: "/blog/office-clearance-for-small-business-dubai-featured.webp",
+  featuredImageAlt:
+    "Close-up of a hand packing red-handled scissors and a striped notebook into an open cardboard box beside a laptop",
+  category: "Guides",
+  tags: [
+    "office clearance for small business Dubai",
+    "small business office clearance",
+    "SME office clearance Dubai",
+    "clearing a small office Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-21",
+  updatedAt: "2026-08-21",
+  intro:
+    "A small business clearing its own office in Dubai does the same job a large corporate tenant does, minus the departments that usually split it up. This guide covers what genuinely changes at that scale: who ends up owning each part of the job, how to budget when every desk and chair is a real line item, and how to keep serving clients while the office empties out.",
+  quickAnswer:
+    "A small business office clearance in Dubai differs from a corporate one mainly in scale: one person usually owns the whole job instead of four departments, the inventory is a handful of desks and chairs rather than a floor plan, and selling or donating furniture matters more against a tighter budget.",
+  body: [
+    { kind: "h2", text: "What's Different at Small Business Scale" },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "planning an office clearance", href: "/blog/how-to-plan-an-office-clearance-dubai" },
+        " sets out an eight-week timeline split across four internal roles: facilities, IT, HR and finance. That plan assumes a business large enough to have four different people to assign it to.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A small business rarely has that structure. The owner, or one office manager, usually holds every piece of the job at once, and the inventory is a handful of desks and chairs rather than a floor plan with departments on it. The mechanics of ",
+        { text: "an office clearance itself", href: "/blog/office-clearance-dubai" },
+        ", what leaves, what stays, and how the handback works, do not change. What changes is who does the deciding and how much slack there is to do it in.",
+      ],
+    },
+
+    { kind: "h2", text: "One Person Covering Four Roles" },
+    {
+      kind: "p",
+      spans: [
+        "On a corporate clearance, facilities, IT, HR and finance each own a separate slice of the job. On a small business clearance, one person typically covers all four, often alongside running the business that week.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "IT and devices",
+          text: "A handful of laptops and a router rather than a server room. Wipe or back up each device personally before it leaves, since there is rarely a dedicated IT step to catch it later.",
+        },
+        {
+          label: "Leased equipment",
+          text: "A printer, a water dispenser or a coffee machine may still belong to a supplier. Check the invoice folder before anything goes on the truck, since a leased item cleared by mistake becomes a charge, not a saving.",
+        },
+        {
+          label: "Records",
+          text: "Client files and financial records usually fit in a few boxes rather than a store room. Decide what is archived, shredded or kept before the last day, not while the crew is waiting.",
+        },
+        {
+          label: "Staff notice",
+          text: "A team of two or three needs a day to clear personal items, not a formal HR notice period. A quick message the week before is usually enough.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-clearance-for-small-business-dubai-empty-office-room.webp",
+      alt: "Small empty office room with pale wood flooring, a drop ceiling and a window overlooking a construction site",
+      caption: "A small office's entire footprint is often one room like this, which is what makes a single-visit clearance realistic.",
+    },
+
+    { kind: "h2", text: "A Timeline That Fits a Shorter Runway" },
+    {
+      kind: "p",
+      spans: [
+        "Where a corporate handback plans backwards from an eight-week runway, a small business is often working with days rather than months, especially on a rolling lease or a short notice period. The sequence still holds, it just compresses.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Confirm the exact handback date with the landlord or building management and read what the lease says about the condition the unit returns in.",
+        "Back up and wipe every device, and set leased equipment aside from what you own before anything else moves.",
+        "Sort what leaves into sell, donate and dispose, since a small business has less slack to absorb a bad call on any of the three.",
+        "Book building access, a service lift slot if the office is in a tower, and the collection itself in the same call where possible.",
+        "Clear the space on the booked day, with everything already sorted so the visit is a single pass rather than several trips.",
+      ],
+    },
+
+    { kind: "h2", text: "What's Worth Selling, Donating or Just Clearing" },
+    {
+      kind: "p",
+      spans: [
+        "A corporate clearance can treat furniture as a sunk cost and move on. A small business usually cannot, since a matching set of desks or a barely used printer is real money either recovered or left on the table.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item type", "Worth the effort to sell or donate", "Usually simpler to just clear"],
+      rows: [
+        [
+          "Matching desks and task chairs, good condition",
+          "Yes, especially as a set another small business can use as-is",
+          "Only if the style or size is unusual",
+        ],
+        [
+          "A single odd chair or a scuffed side table",
+          "Rarely worth the time it takes to find a buyer",
+          "Yes, clearing it is usually the faster call",
+        ],
+        [
+          "Working printers, monitors and small IT kit",
+          "Yes, there is steady demand from other small offices",
+          "Only once data has been wiped and checked",
+        ],
+        [
+          "Branded signage or bespoke fittings",
+          "No resale market outside your own business",
+          "Yes, unless a landlord or incoming tenant wants it",
+        ],
+      ],
+      caption:
+        "Our guides to selling and donating used office furniture cover both routes in more depth once you know which pieces are worth the effort.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "For the pieces worth the effort, our guides to ",
+        { text: "selling used office furniture", href: "/blog/selling-used-office-furniture-dubai" },
+        " and ",
+        { text: "donating old office furniture", href: "/blog/donate-old-office-furniture-dubai" },
+        " in Dubai cover how to find a buyer or a recipient without holding up your own handback date.",
+      ],
+    },
+
+    { kind: "h2", text: "Staying Open While the Office Empties" },
+    {
+      kind: "p",
+      spans: [
+        "A large business can often absorb a floor going quiet for a few days. A small business usually cannot afford that, since the same one or two people running the clearance are also the ones answering client calls.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Clear non-essential furniture and storage first, keeping one desk and a working laptop until the last possible day.",
+        "Move client-facing work to email or a laptop from home for the final day or two rather than trying to work around an emptying office.",
+        "Book the final collection for a quiet part of the week if client meetings are still happening on site.",
+        "Tell the crew in advance if part of the space needs to stay usable until a specific hour on the day.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-clearance-for-small-business-dubai-boxes-on-dolly.webp",
+      alt: "Three cardboard boxes marked fragile stacked beside a hand truck outside a grey loading door",
+      caption: "A small inventory usually means everything leaves in one loading run rather than several.",
+    },
+
+    { kind: "h2", text: "Booking a Small Office Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "Because the inventory is small, one visit is usually enough, unlike the phased, multi-day clearances a larger floor often needs. Tell us roughly what is leaving, the building and floor, and whether a service lift needs booking.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If cost is the main question before you book, our guide to ",
+        { text: "office clearance cost in Dubai", href: "/blog/office-clearance-cost-dubai" },
+        " breaks down what drives the price for a job this size, and our ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " team handles the collection itself once everything is sorted.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A small business clearance follows the same handback mechanics as a corporate one, but one person usually owns all four roles a larger business splits across departments.",
+    "The timeline compresses from months to days, so sorting sell, donate and dispose decisions early keeps the final collection to a single visit.",
+    "Furniture worth selling or donating matters more proportionally to a small business budget than it does on a large corporate clearance.",
+    "Keeping one desk and a laptop working until the last possible day is usually enough to stay client-facing through the process.",
+    "A small inventory means one loading run is typically enough, rather than the phased visits a larger floor needs.",
+  ],
+  faqs: [
+    {
+      q: "How is clearing a small business office different from a large corporate one?",
+      a: "The mechanics are the same, what leaves, what stays and how handback works, but a small business usually has one person covering the facilities, IT, records and staff-notice roles a larger business splits across four departments, on a much shorter timeline.",
+    },
+    {
+      q: "How far ahead should a small business book its office clearance?",
+      a: "A few days to a week is usually enough once furniture has been sorted into sell, donate and dispose piles. Book earlier if a service lift needs reserving or if some pieces still need a buyer.",
+    },
+    {
+      q: "Can the office stay open while it's being cleared?",
+      a: "Yes. Clear non-essential furniture and storage first and keep one desk and a working laptop until the last day, moving client-facing work to email or a laptop off site for the final day or two if needed.",
+    },
+    {
+      q: "Do I need to handle laptops and IT equipment differently as a small business?",
+      a: "Back up and wipe each device personally before it leaves, since a small office rarely has a dedicated IT step to catch this later. We collect the hardware once it's ready to go.",
+    },
+    {
+      q: "What if only part of the office needs clearing, not all of it?",
+      a: "That's common when a lease ends but the team stays on reduced space. Tell us which area is being cleared and which stays in use, and the crew works around what remains.",
+    },
+    {
+      q: "Is one visit enough for a small office?",
+      a: "For most small offices, yes. A handful of desks, chairs and boxes fits into a single collection once everything is sorted in advance, unlike the multi-day phased clearances a larger floor typically needs.",
+    },
+    {
+      q: "What happens to leased equipment like a printer or coffee machine?",
+      a: "Leased items go back to the supplier, not into the clearance. Check invoices before booking so nothing you don't own ends up on the truck by mistake.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The job a small business faces at handback is the same job a large tenant faces, just without the departments to divide it across. Treat that as the whole difference: sort early, decide what's worth selling or donating, and the rest is one visit.",
+    ],
+    [
+      "When the sorting is done, our ",
+      { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+      " team can clear what's left in a single collection built around your handback date.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Small Business Office Clearance",
+    paragraphs: [
+      [
+        "Tell us what's leaving and your handback date, and we'll clear it in one visit sized to a small office rather than a corporate floor.",
+      ],
+      [
+        "WhatsApp Us a quick list of what's going, Call Now to talk through the timeline, or Schedule a Pickup once you've sorted what's staying.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+  ],
+  relatedArticles: [
+    "office-clearance-dubai",
+    "how-to-plan-an-office-clearance-dubai",
+    "office-clearance-cost-dubai",
+    "sustainable-office-furniture-disposal-dubai",
+  ],
+};
+
+export const paperRecyclingDubai: BlogPost = {
+  slug: "paper-recycling-dubai",
+  title: "Paper Recycling in Dubai: What Happens to It and How to Prepare It",
+  excerpt:
+    "What qualifies as recyclable paper in Dubai, why heat and humidity make preparation matter more here than in cooler climates, and how to keep a paper stream clean enough to stay out of general waste.",
+  seoTitle: "Paper Recycling Dubai | What Happens to It & How to Prep It",
+  seoDescription:
+    "Paper recycling in Dubai: what qualifies, why heat and contamination ruin a load faster here, how to prepare it, and how home and office streams differ.",
+  featuredImage: "/blog/paper-recycling-dubai-featured.webp",
+  featuredImageAlt:
+    "Hand dropping crumpled brown paper into a grey bin labelled PAPER against a green lit backdrop",
+  category: "Guides",
+  tags: [
+    "paper recycling Dubai",
+    "cardboard recycling Dubai",
+    "office paper recycling Dubai",
+    "paper waste Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-21",
+  updatedAt: "2026-08-21",
+  intro:
+    "Paper is the largest recyclable stream by volume in most Dubai homes and by far the largest in most offices, yet it is also the easiest one to ruin before collection. This guide covers what counts as recyclable paper, why Dubai's heat makes preparation stricter than it would be somewhere cooler, and how to keep a load clean enough to stay out of general waste.",
+  quickAnswer:
+    "Paper recycling in Dubai covers dry, clean paper and cardboard: office paper, newspaper, magazines, cartons and packaging. It has to be kept dry and free of food residue, since one contaminated item can pull an entire bag back into general waste. Homes book pickups after a build-up, and offices usually book a repeating collection.",
+  body: [
+    { kind: "h2", text: "What Counts as Recyclable Paper" },
+    {
+      kind: "p",
+      spans: [
+        "Recyclable paper is anything dry, clean and made mostly of paper fibre: office printouts, envelopes, newspaper, magazines, flattened cartons and cardboard packaging. The fibres in each sheet can be pulped and reused several times before they finally wear out.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Office paper, printouts, envelopes and notepads.",
+        "Newspaper, magazines and junk mail.",
+        "Flattened cardboard boxes and cartons.",
+        "Paper bags and clean packaging inserts.",
+        "Shredded paper, kept loose in its own bag rather than mixed into a bin.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "What does not qualify is anything the fibres cannot be separated from cleanly: waxed or laminated paper, tissue and kitchen roll, and anything soaked through with food or liquid. Our ",
+        { text: "recycling services", href: "/blog/recycling-services-dubai" },
+        " guide covers how paper fits alongside the other material streams a collection handles in one visit.",
+      ],
+    },
+
+    { kind: "h2", text: "Why Dubai's Heat Changes the Preparation Rules" },
+    {
+      kind: "p",
+      spans: [
+        "A guide written for a cooler climate can afford to be relaxed about a damp newspaper sitting in a bin for a week. Dubai cannot. Anything holding moisture or food residue turns fast in a store room, a garage or a service corridor during the hotter months, and it draws pests within a day or two.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That single fact is what separates paper prep here from paper prep almost anywhere else. A bag of paper that stays dry and gets collected within a reasonable window is genuinely recyclable. The same bag left damp in a hot storage area for a fortnight is compost with a paper problem, not a recycling load.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/paper-recycling-dubai-bundled-newspapers.webp",
+      alt: "Close-up of stacked newspaper bundles tied with string, ready for paper recycling",
+      caption: "Bundling paper as it accumulates, rather than letting it pile loose, keeps a stack dry and easy to collect.",
+    },
+
+    { kind: "h2", text: "What Ruins a Paper Load" },
+    {
+      kind: "p",
+      spans: [
+        "Paper recycling fails on contamination more than on volume. A recycler judges an entire bag by its worst item, not its average one, which is why a single mistake can downgrade a whole load.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Food and grease",
+          text: "A used pizza box or a food-stained takeaway bag contaminates everything packed around it. Tear off and bin the soiled section rather than the whole box where possible.",
+        },
+        {
+          label: "Wet or damp paper",
+          text: "Moisture breaks down the fibres a recycler needs intact. Store paper somewhere dry, never in an open bin exposed to a bathroom or kitchen.",
+        },
+        {
+          label: "Non-paper attachments",
+          text: "Plastic wallets, hanging file frames, bulldog clips and metal binder rings all have to be pulled out before the paper is baled.",
+        },
+        {
+          label: "Laminated or waxed sheets",
+          text: "Glossy laminate and wax coatings cannot be pulped with ordinary paper, so they belong in general waste instead.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Preparing a Paper Load for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Flatten every cardboard box and pull off tape, labels and any plastic packaging inserts.",
+        "Keep paper dry, stored away from a kitchen, bathroom or anywhere it might get splashed.",
+        "Separate shredded paper into its own bag, since it behaves differently to whole sheets when it is baled.",
+        "Pull binders, plastic wallets and metal fasteners out of any office files before boxing the paper.",
+        "Bundle or box loose paper rather than leaving it stacked without support, so it stays flat for collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A crew collecting a sorted load checks for exactly these things on the way out. Getting them right before collection day is the difference between a clean paper stream and one that gets downgraded to general waste on arrival.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Paper type", "Preparation needed", "Common mistake"],
+      rows: [
+        ["Office paper and printouts", "Keep dry, staples can stay in place", "Left loose in an open tray where a spill can reach it"],
+        ["Newspaper and magazines", "Bundle or box, kept dry", "Stored too long before collection and left to turn damp"],
+        ["Flattened cardboard", "Tape, labels and inserts removed", "Left assembled rather than flattened, wasting collection space"],
+        ["Shredded paper", "Bagged on its own", "Mixed loose with whole sheets instead of kept apart"],
+      ],
+      caption: "The pattern across all four rows: paper stays recyclable when it is dry, flat and sorted before it leaves the building.",
+    },
+
+    { kind: "h2", text: "Homes, Offices and Retail Produce Paper Differently" },
+    {
+      kind: "p",
+      spans: [
+        "How fast paper builds up changes the shape of the booking more than the volume on any single day does. A household fills a bag or two between collections. An office fills a store room. A shop unpacking daily deliveries fills one faster than either.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Homes usually book a collection once paper and cardboard have built up, which suits a villa garage or an apartment's storage space. Offices and retail units in areas like ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " or ",
+        { text: "JLT", href: "/areas/jlt" },
+        " generate enough packaging and printed material that a repeating slot works out better than waiting for a build-up each time.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/paper-recycling-dubai-baled-cardboard.webp",
+      alt: "Close-up texture of densely packed flattened cardboard sheets stacked on their edges",
+      caption: "Cardboard is baled by volume once collected, which is why flattening it before pickup matters more than it does for almost any other material.",
+    },
+
+    { kind: "h2", text: "Booking a Paper Recycling Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Tell us roughly what you have by volume, boxes rather than bag count, along with your building and floor. A villa clearing out a garage full of flattened boxes is a different job from an office booking a repeating slot for its store room.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " team handles paper and cardboard collections alongside general and mixed loads, sorted and kept in its own stream from pickup through to its onward recycling route.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Recyclable paper is anything dry and clean: office paper, newspaper, cartons and packaging, but not waxed, laminated or food-stained material.",
+    "Dubai's heat makes speed and dryness matter more than in cooler climates, since damp or food-stained paper turns and draws pests within days.",
+    "One contaminated item, a greasy box or a wet stack, can downgrade an entire load to general waste, so a recycler judges a bag by its worst item.",
+    "Flattening cardboard, removing plastic fasteners and keeping shredded paper separate are the preparation steps that keep a stream genuinely recyclable.",
+    "Homes typically book after a build-up, while offices and retail units generate paper fast enough to suit a repeating collection slot instead.",
+  ],
+  faqs: [
+    {
+      q: "What paper can be recycled in Dubai?",
+      a: "Dry, clean paper and cardboard: office paper, newspaper, magazines, flattened cartons and paper packaging. Waxed or laminated paper, tissue, kitchen roll and anything soaked with food or liquid cannot be recycled with it.",
+    },
+    {
+      q: "Why does damp or greasy paper matter so much here?",
+      a: "Dubai's heat means anything holding moisture or food residue turns fast, often within a day or two, and a single contaminated item can drag an entire clean bag back into general waste.",
+    },
+    {
+      q: "Can shredded paper go in with regular paper recycling?",
+      a: "Keep it in its own bag rather than mixing it loose with whole sheets. Shredded paper is handled differently when it is baled, and keeping it separate avoids it contaminating a cleaner stream.",
+    },
+    {
+      q: "Do I need to remove staples and paperclips before recycling paper?",
+      a: "Small metal staples and paperclips are fine left in place. Larger attachments like plastic wallets, hanging file frames and bulldog clips should be pulled out before the paper is boxed.",
+    },
+    {
+      q: "How is office paper recycling different from a household collection?",
+      a: "The mechanics are the same, but offices generate paper and cardboard fast enough that a repeating collection slot usually works out better than waiting for a build-up, which suits most household bookings instead.",
+    },
+    {
+      q: "What happens to paper once it's collected?",
+      a: "It is kept in its own stream from pickup, baled by volume and routed onward for pulping and reprocessing. Our recycling services guide covers how paper fits alongside the other material streams a collection handles.",
+    },
+    {
+      q: "Can a pizza box or food-stained cardboard be recycled?",
+      a: "Only the clean, unstained parts. Tear off and discard any greasy or food-stained section, since it contaminates the paper packed around it, and recycle the rest.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Paper recycling in Dubai is less about sorting rules and more about speed and dryness. Keep it clean, keep it dry, and collect it before the heat and humidity turn it into a problem rather than a resource.",
+    ],
+    [
+      "Once a stream builds up, our ",
+      { text: "recycling services", href: "/blog/recycling-services-dubai" },
+      " team collects it alongside metals, plastics and glass in one sorted visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Paper and Cardboard Collection",
+    paragraphs: [
+      [
+        "Whether it's a garage full of flattened boxes or an office store room that needs a repeating slot, we collect paper and cardboard kept in its own stream.",
+      ],
+      [
+        "WhatsApp Us your rough volume, Call Now to set up a repeating office slot, or Schedule a Pickup for a one-off household collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "recycling-services-dubai",
+    "junk-recycling-donation-dubai",
+    "waste-segregation-at-home-dubai",
+    "plastic-recycling-dubai",
+  ],
+};
+
+export const plasticRecyclingDubai: BlogPost = {
+  slug: "plastic-recycling-dubai",
+  title: "Plastic Recycling in Dubai: What's Accepted and What Isn't",
+  excerpt:
+    "Why rigid plastic bottles and containers have a recycling route in Dubai while soft plastic film and bags mostly don't, and how the city's bottled-water habits and 2024 bag restrictions changed what a household needs to sort.",
+  seoTitle: "Plastic Recycling Dubai | What's Accepted and What Isn't",
+  seoDescription:
+    "Plastic recycling in Dubai: which plastics are accepted, why rigid and soft plastic are handled apart, and how to prepare bottles and containers.",
+  featuredImage: "/blog/plastic-recycling-dubai-featured.webp",
+  featuredImageAlt:
+    "Row of empty plastic bottles with different coloured caps lined up inside a blue crate against a brick wall",
+  category: "Guides",
+  tags: [
+    "plastic recycling Dubai",
+    "plastic bottle recycling Dubai",
+    "recyclable plastics Dubai",
+    "plastic waste Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-21",
+  updatedAt: "2026-08-21",
+  intro:
+    "Dubai households go through an unusual amount of bottled water and packaged drinks, which makes plastic one of the biggest recyclable streams most homes produce. This guide covers which plastics have a recycling route, why rigid bottles and soft film are handled apart, and how to prepare a load so it doesn't get downgraded before it leaves your building.",
+  quickAnswer:
+    "Plastic recycling in Dubai accepts rinsed, rigid plastic: water and drink bottles, food tubs and detergent containers. Soft plastic like bags, wrap and film is handled separately because it behaves differently in processing. Empty and rinse containers before collection, since food or liquid residue is the most common reason a load gets rejected.",
+  body: [
+    { kind: "h2", text: "Rigid Plastic Is the Stream With a Route" },
+    {
+      kind: "p",
+      spans: [
+        "Rigid plastic, water bottles, soft drink bottles, food tubs, detergent containers and similar shapes, is the plastic stream with a genuine recycling route in Dubai. Rinsed and empty, it keeps its shape and its material identity through collection and processing.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bottled water is where most of it comes from. Dubai's tap water is treated to a high standard, but bottled water still dominates household and office consumption, which is why plastic bottles are consistently the largest single item in a home's plastic stream, ahead of food packaging or anything else.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Water and soft drink bottles, caps left on or off, either is fine.",
+        "Rigid food containers and tubs, rinsed of any residue.",
+        "Detergent, shampoo and cleaning product bottles.",
+        "Hard plastic packaging that keeps its shape, like a clamshell or a rigid tray.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Bottled water",
+          text: "The single largest source in most homes, given how much of Dubai's daily drinking water comes from bottles rather than the tap.",
+        },
+        {
+          label: "Food packaging",
+          text: "Tubs, trays and containers from groceries and meal deliveries, rinsed before they join the stream.",
+        },
+        {
+          label: "Cleaning and toiletries",
+          text: "Detergent, shampoo and household cleaning bottles, usually empty enough to rinse in a few seconds.",
+        },
+        {
+          label: "Takeaway and delivery",
+          text: "Rigid containers from food delivery, once any sauce or food residue has been rinsed out.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Why Soft Plastic Is Kept Apart" },
+    {
+      kind: "p",
+      spans: [
+        "Plastic bags, cling wrap, bubble wrap and the film around multipack drinks look like the same material as a bottle, but they behave completely differently once processed. Film plastic is bulk rather than weight, it tangles in machinery built for rigid items, and mixing it with bottles contaminates the rigid stream rather than adding to it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai restricted single-use plastic shopping bags in 2024, which has genuinely thinned out the amount of loose film circulating through most homes. What is left, wrap, courier packaging and multipack film, still needs bagging on its own rather than being pushed in with rinsed bottles.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/plastic-recycling-dubai-crushed-bottles.webp",
+      alt: "Close-up of crushed and flattened clear plastic water bottles piled together with their caps still on",
+      caption: "Crushing a bottle from the base keeps the cap and neck intact, which is the shape a recycler needs to identify it.",
+    },
+
+    { kind: "h2", text: "What Ruins a Plastic Load" },
+    {
+      kind: "table",
+      headers: ["Problem", "Why it matters", "The fix"],
+      rows: [
+        [
+          "Liquid or food residue left inside",
+          "Attracts pests fast in Dubai's heat and contaminates everything packed with it",
+          "Rinse at the sink and let it dry before bagging",
+        ],
+        [
+          "Soft film mixed in with rigid bottles",
+          "Tangles processing equipment built for rigid shapes",
+          "Bag film and wrap separately, never loose with bottles",
+        ],
+        [
+          "Bottles left whole rather than crushed",
+          "Wastes space and bulk in the collection vehicle",
+          "Crush from the base, leaving the cap and neck shape intact",
+        ],
+        [
+          "Non-plastic items mixed in",
+          "A glass jar or a metal lid in a plastic bag has to be pulled out by hand",
+          "Sort by material before bagging, not after",
+        ],
+      ],
+      caption: "The pattern across all four rows: a few seconds of prep at home saves a full re-sort further down the line.",
+    },
+
+    { kind: "h2", text: "Preparing Plastic for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Empty and rinse every bottle, tub and container, then let it dry before bagging it.",
+        "Crush bottles from the base rather than the middle, keeping the cap and neck recognisable.",
+        "Bag soft film and wrap on its own, compressed rather than loose, and keep it apart from rigid items.",
+        "Pull out anything that isn't plastic, a metal lid, a glass jar, a paper label if it peels off easily.",
+        "Keep the load dry until collection, since Dubai's heat turns any residue quickly once it's bagged.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This is the household half of what our ",
+        { text: "recycling services", href: "/blog/recycling-services-dubai" },
+        " guide calls a sorted collection. The crew and vehicle are the same as any other pickup; the preparation is what decides whether the plastic stays recoverable once it leaves your building.",
+      ],
+    },
+
+    { kind: "h2", text: "Apartments, Villas and Offices Produce Plastic Differently" },
+    {
+      kind: "p",
+      spans: [
+        "A tower apartment in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " tends to build up bottles and packaging steadily between a service lift slot, while a villa in a community like ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " can stage a larger load in a garage and book less often. An office pantry in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " often produces enough bottled water waste on its own to justify a repeating collection slot rather than waiting for a build-up.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/plastic-recycling-dubai-baled-bottles.webp",
+      alt: "Large industrial bale of clear plastic bottles compressed and wrapped in netting",
+      caption: "Once collected, rigid bottles are baled by the thousand before moving on to reprocessing.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "None of this changes the sorting rules, only how often a collection makes sense. A household books when the stream builds up, while a busy office or a retail unit is usually better served by a fixed repeating slot.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking a Plastic Recycling Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Tell us roughly what you have by volume, bags rather than bottle count, along with your building and floor. Our ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " team collects plastic alongside paper, metal and glass in one sorted visit, kept apart on the vehicle from the point it's loaded.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Rigid plastic bottles and containers have a genuine recycling route in Dubai; soft film like bags and wrap is handled apart because it processes differently.",
+    "Bottled water dominates most households' plastic stream, since Dubai's tap water is safe but bottled water still dominates daily consumption.",
+    "Rinsing and drying every container before bagging is the single step that most decides whether a plastic load stays recoverable.",
+    "Dubai's 2024 restriction on single-use shopping bags has reduced loose film, though wrap and courier packaging still need bagging separately.",
+    "Apartments typically build up a stream between lift slots, villas can stage a larger load and book less often, and offices often suit a repeating collection.",
+  ],
+  faqs: [
+    {
+      q: "Which plastics are recycled in Dubai?",
+      a: "Rigid plastic with a genuine route: water and drink bottles, food tubs and detergent or cleaning bottles, rinsed and empty. Soft plastic like bags and film is handled separately rather than mixed with rigid items.",
+    },
+    {
+      q: "Can plastic bags and bubble wrap be recycled the same way as bottles?",
+      a: "No. Bag and compress soft film separately from rigid bottles and containers, since it behaves differently in processing and contaminates the rigid stream if mixed in loose.",
+    },
+    {
+      q: "Do bottle caps need to come off before recycling?",
+      a: "Either way works. Caps can stay on or be removed before the bottle is crushed, and they don't need to be sorted separately from the bottle itself.",
+    },
+    {
+      q: "Why does a plastic bottle need to be rinsed first?",
+      a: "Leftover liquid or residue attracts pests quickly in Dubai's heat and can contaminate everything packed around it, which is the most common reason a load gets downgraded to general waste.",
+    },
+    {
+      q: "Has Dubai's plastic bag restriction changed what needs recycling?",
+      a: "Since single-use shopping bags were restricted in 2024, less loose plastic film circulates through most homes, though wrap, courier packaging and multipack film still need bagging separately from rigid plastic.",
+    },
+    {
+      q: "Should I crush plastic bottles before collection?",
+      a: "Yes, crushed from the base rather than the middle, which keeps the cap and neck recognisable while saving space in the collection vehicle.",
+    },
+    {
+      q: "How is office plastic recycling different from a household collection?",
+      a: "The sorting rules are identical, but a busy office pantry often produces enough bottled water waste to suit a repeating collection slot, where most households book after a build-up instead.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Plastic recycling in Dubai comes down to one habit more than any other: rinse it, keep it dry, and keep soft film apart from rigid bottles. Everything else follows from getting that split right.",
+    ],
+    [
+      "Once a stream builds up, our ",
+      { text: "recycling services", href: "/blog/recycling-services-dubai" },
+      " team collects it alongside paper, metal and glass in one sorted visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Plastic Recycling Collection",
+    paragraphs: [
+      [
+        "From a villa's garage build-up to a repeating office pantry slot, we collect rinsed plastic kept in its own sorted stream.",
+      ],
+      [
+        "WhatsApp Us your rough volume, Call Now to set up a repeating slot, or Schedule a Pickup for a one-off collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "recycling-services-dubai",
+    "junk-recycling-donation-dubai",
+    "waste-segregation-at-home-dubai",
+    "paper-recycling-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  officeClearanceForSmallBusinessDubai,
+  paperRecyclingDubai,
+  plasticRecyclingDubai,
   preRenovationHouseClearanceDubai,
   shipSellOrDisposeWhenRelocatingDubai,
   rentingStorageVsDisposingDubai,
