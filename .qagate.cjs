@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  'office-clearance-for-small-business-dubai',
-  'paper-recycling-dubai',
-  'plastic-recycling-dubai',
+  'glass-recycling-dubai',
+  'textile-recycling-dubai',
+  'mobile-phone-recycling-dubai',
 ];
 
 
@@ -20,15 +20,15 @@ const SLUGS = [
 // This batch used WebFetch for Pexels search discovery (curl fetched every
 // download directly from images.pexels.com with HTTP 200).
 const SOURCE_IDS = {
-  'office-clearance-for-small-business-dubai-featured.webp': 4226209,
-  'office-clearance-for-small-business-dubai-empty-office-room.webp': 35539060,
-  'office-clearance-for-small-business-dubai-boxes-on-dolly.webp': 6169055,
-  'paper-recycling-dubai-featured.webp': 7565381,
-  'paper-recycling-dubai-bundled-newspapers.webp': 167538,
-  'paper-recycling-dubai-baled-cardboard.webp': 4592995,
-  'plastic-recycling-dubai-featured.webp': 12644992,
-  'plastic-recycling-dubai-crushed-bottles.webp': 5719846,
-  'plastic-recycling-dubai-baled-bottles.webp': 2602537,
+  "glass-recycling-dubai-featured.webp": 17889070,
+  "glass-recycling-dubai-empty-jars.webp": 34261339,
+  "glass-recycling-dubai-broken-shards.webp": 1818066,
+  "textile-recycling-dubai-featured.webp": 38909990,
+  "textile-recycling-dubai-folded-stack.webp": 30569741,
+  "textile-recycling-dubai-fabric-offcuts.webp": 3778061,
+  "mobile-phone-recycling-dubai-featured.webp": 16388464,
+  "mobile-phone-recycling-dubai-opened-handset.webp": 6755075,
+  "mobile-phone-recycling-dubai-charging-cables.webp": 1028674,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

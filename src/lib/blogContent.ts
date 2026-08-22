@@ -41838,6 +41838,871 @@ export const plasticRecyclingDubai: BlogPost = {
   ],
 };
 
+export const glassRecyclingDubai: BlogPost = {
+  slug: "glass-recycling-dubai",
+  title: "Glass Recycling in Dubai: Which Glass Has a Route and Which Does Not",
+  excerpt:
+    "Bottles and jars recycle endlessly, but most of the other glass in a Dubai home cannot go in with them. Here is what belongs in a glass load, what ruins one, and how to move a heavy stream out of a tower.",
+  seoTitle: "Glass Recycling Dubai | Bottles, Jars and What Ruins a Load",
+  seoDescription:
+    "Glass recycling in Dubai: why only bottles and jars have a route, which household glass ruins a load, and how to prepare and move a heavy stream safely.",
+  featuredImage: "/blog/glass-recycling-dubai-featured.webp",
+  featuredImageAlt:
+    "Rows of empty uncapped clear glass bottles standing upright together in warm light",
+  category: "Guides",
+  tags: [
+    "glass recycling Dubai",
+    "glass bottle recycling Dubai",
+    "jar recycling Dubai",
+    "container glass Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-22",
+  updatedAt: "2026-08-22",
+  intro:
+    "Glass is the one household material that never wears out. A jar melted down becomes another jar at full strength, however many times it goes round, which is why it is worth separating even when the volume is small. The catch is that most of the glass in a Dubai home is not the kind a recycler can use. This guide covers which glass has a genuine route, which pieces ruin a load, and how to move a heavy stream out of an apartment without hurting anyone.",
+  quickAnswer:
+    "Glass recycling in Dubai accepts container glass: bottles and food jars, rinsed with lids removed. Drinking glasses, ovenware, mirrors, window panes and light bulbs are made to different formulas and cannot go in with them. Glass is handled by weight rather than volume, so keep boxes small and rigid.",
+  body: [
+    { kind: "h2", text: "Container Glass Is the Only Glass With a Route" },
+    {
+      kind: "p",
+      spans: [
+        "Container glass is the glass that held something: a drink, a sauce, a jam, a coffee, a perfume. It is made to one broad formula and melts at a predictable temperature, which is what lets it be recycled over and over with no loss of strength.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That endless quality sets glass apart from the two streams beside it. Paper fibre shortens a little every time it is pulped, as our ",
+        { text: "paper recycling", href: "/blog/paper-recycling-dubai" },
+        " guide explains, and plastic drops a grade with each cycle. Glass does neither, so the same material can circulate indefinitely.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Drink bottles of any size, rinsed and drained.",
+        "Food jars: jam, sauce, pickles, coffee, honey, baby food.",
+        "Condiment and oil bottles, once the residue is rinsed out.",
+        "Perfume and cosmetic bottles, with pumps and sprayers taken off.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Colour is part of the material rather than a coating on it, and it cannot be removed in processing. Clear, green and amber glass are melted as separate streams, so grouping them loosely at home helps if you have somewhere to put three small boxes instead of one.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/glass-recycling-dubai-empty-jars.webp",
+      alt: "Close-up of empty clear glass jars with open screw-thread necks and their lids removed",
+      caption: "Jars are the half of the glass stream most households forget, and a rinsed jar with the lid off is ready as it stands.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "The kitchen",
+          text: "Sauce, jam and pickle jars are the steadiest source in most homes, ahead of bottles in households that do not buy bottled drinks.",
+        },
+        {
+          label: "The bathroom",
+          text: "Perfume, serum and cosmetic bottles are heavy glass in small packages, and the pump or sprayer on top is a separate material.",
+        },
+        {
+          label: "Entertaining",
+          text: "Hosting over Ramadan, Eid or a National Day weekend produces a short, sharp spike of bottles and jars across a few days.",
+        },
+        {
+          label: "Holiday lets and short stays",
+          text: "A changeover between guests empties a kitchen in one go, so short-let units generate glass in bursts rather than a trickle.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "The Glass in Your Home That Is Not Recyclable Glass" },
+    {
+      kind: "p",
+      spans: [
+        "Most glass objects in a home are not container glass. Drinking glasses, ovenware, mirrors, window panes and light bulbs are each made to a different recipe, with additives that change the melting point. One of them in a load of bottles leaves unmelted lumps in the batch, so the whole load gets downgraded rather than sorted.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Why it is different", "Where it goes instead"],
+      rows: [
+        [
+          "Drinking glasses and tumblers",
+          "Treated for durability, so they melt at a higher temperature than bottle glass",
+          "General waste, wrapped, or reuse if unchipped",
+        ],
+        [
+          "Pyrex and oven dishes",
+          "Borosilicate glass, made not to soften in an oven, which is the opposite of what a recycler needs",
+          "General waste, wrapped in card",
+        ],
+        [
+          "Mirrors",
+          "Backed with a reflective metal coating that cannot be separated from the pane",
+          "Collected as a bulky item alongside furniture",
+        ],
+        [
+          "Window and door panes",
+          "Sheet glass, often toughened or laminated, and part of the building rather than the contents",
+          "Handled by the building's own maintenance team",
+        ],
+        [
+          "Light bulbs and tubes",
+          "Contain wiring, gas or coatings, and tubes need separate handling",
+          "Electronics stream, kept whole and unbroken",
+        ],
+        [
+          "Ceramics, crockery and stoneware",
+          "Not glass at all, and behaves like a stone in a molten batch",
+          "General waste, or donated if the set is intact",
+        ],
+      ],
+      caption: "The rule underneath every row: if it was not made to hold a product on a shelf, it is not container glass.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Mirrored wardrobe doors are the version of this that comes up most in Dubai apartments, where sliding mirrored fronts are close to standard. Those panels leave with the wardrobe on a ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " job rather than going anywhere near a glass box.",
+      ],
+    },
+
+    { kind: "h2", text: "Glass Is the Heavy Stream, Not the Bulky One" },
+    {
+      kind: "p",
+      spans: [
+        "Paper and plastic fill a bag long before they get heavy. Glass does the reverse. A container that looks half empty can be the heaviest thing you carry all week, and a carrier handle will fail under it without warning.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a tower that matters more than it sounds. Buildings across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        " route resident waste through a service lift on a booked slot, and glass is the one recycling stream you cannot carry down a stairwell if that lift is out. Split it across several rigid boxes rather than building one you cannot lift.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villas have the opposite problem and the easier version of it. A garage or store room in a community like ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " can hold a crate of glass for weeks at no cost, because heat does nothing to it. Glass is the one stream a Dubai summer cannot degrade, which is why it suits staging in a way damp paper never does.",
+      ],
+    },
+
+    { kind: "h2", text: "Broken Glass Changes the Job" },
+    {
+      kind: "p",
+      spans: [
+        "Broken bottles and jars keep their recycling route, but they stop being a sorting question and become a handling one. Loose shards cut through a bag, and the person who gets cut is whoever lifts it next.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/glass-recycling-dubai-broken-shards.webp",
+      alt: "Scattered shards and splinters of clear broken glass lying across dark fabric",
+      caption: "Loose shards need a rigid, sealed container before they move anywhere, whatever their recycling route afterwards.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Put shards in a rigid box or a thick jar, never straight into a bag.",
+        "Seal and label the container so nobody opens it by hand.",
+        "Lift the last splinters with a damp cloth rather than a brush, then bin the cloth.",
+        "Say so at booking if a load contains broken glass, so the crew brings gloves and a hard-sided bin.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A shattered mirror or window pane is a different item again. It is neither container glass nor a box job, and it travels as a wrapped, rigid piece alongside the rest of a ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " load.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing Glass for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Empty and rinse each bottle and jar, then let it drain so no liquid sits in the bottom.",
+        "Take off metal lids, plastic pumps and sprayers, and put them with the metal or plastic streams.",
+        "Leave paper labels on, since they burn off in processing and are not worth soaking away.",
+        "Keep the glass whole where you can, because whole bottles handle better than a box of pieces.",
+        "Group clear, green and amber into separate containers if you have the space for it.",
+        "Load into rigid boxes or crates rather than carrier bags, keeping each one light enough to lift one-handed.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Rinsing matters less for glass than it does for plastic, since glass holds no odour and takes no stain. A jar with sauce still in it will draw insects in a store room within days, though, so the rinse is about your own cupboard as much as the recycler's batch.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking a Glass Collection in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "Tell us the number of boxes rather than the number of bottles, along with your building and floor, since weight and access decide how a glass job is crewed. Our ",
+        { text: "recycling services", href: "/blog/recycling-services-dubai" },
+        " guide covers what a fully sorted collection includes, and glass rides in its own container on the vehicle from the moment it is loaded.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cafés and offices around ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " produce enough jars and bottles to justify a repeating slot, while most households book once a crate has filled up. The sorting rules are identical either way, and only the frequency changes.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Only container glass, meaning bottles and food jars, has a recycling route, and it recycles endlessly with no loss of strength.",
+    "Drinking glasses, ovenware, mirrors, window panes, bulbs and ceramics melt differently and downgrade a whole load if mixed in.",
+    "Colour cannot be removed in processing, so clear, green and amber are melted as separate streams.",
+    "Glass is heavy rather than bulky, which makes rigid boxes and small loads the safe way to move it out of a tower.",
+    "Broken bottles still recycle, but they have to travel in a sealed rigid container and be flagged at booking.",
+  ],
+  faqs: [
+    {
+      q: "Which glass can be recycled in Dubai?",
+      a: "Container glass: drink bottles, food jars, condiment bottles and cosmetic bottles, rinsed with lids removed. Other household glass, including drinking glasses, ovenware, mirrors and window panes, is made to different formulas and is handled separately.",
+    },
+    {
+      q: "Why can't drinking glasses go in with bottles?",
+      a: "Drinking glasses are treated for durability and melt at a higher temperature than bottle glass, so they leave unmelted lumps in a batch. One tumbler is enough to downgrade an otherwise clean load.",
+    },
+    {
+      q: "Do glass jar lids need to be removed?",
+      a: "Yes. Metal lids belong with the metal stream and plastic pumps or sprayers with the plastics, since neither melts alongside the glass. The jar itself goes in as it is once the lid is off.",
+    },
+    {
+      q: "Should paper labels be soaked off glass jars?",
+      a: "No, labels can stay on. They burn off during processing, so scrubbing them is effort that changes nothing about whether the jar is accepted.",
+    },
+    {
+      q: "Can broken glass still be recycled?",
+      a: "Broken bottles and jars keep their recycling route, but they have to travel in a rigid sealed container rather than a bag, and the collection needs telling in advance so the crew arrives prepared.",
+    },
+    {
+      q: "Does glass need sorting by colour before collection?",
+      a: "It helps but is not required. Clear, green and amber are melted separately because colour cannot be removed, so keeping three small boxes instead of one saves a sorting step later on.",
+    },
+    {
+      q: "What happens to a mirror or a broken window pane?",
+      a: "Neither is container glass. A mirror carries a metal backing that cannot be separated, and panes are usually toughened or laminated, so both leave as wrapped bulky items with a general removal rather than in a glass load.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Glass rewards a small amount of sorting more than almost any other material, because the reward never runs out: the same glass can come back as a bottle indefinitely. The work is deciding what counts as glass in the first place, and the answer is narrower than most people expect.",
+    ],
+    [
+      "Once a crate has filled, our ",
+      { text: "waste removal", href: "/services/waste-removal-dubai" },
+      " team collects it alongside paper, plastic and metal, each kept in its own container on the vehicle.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection of a Glass Load",
+    paragraphs: [
+      [
+        "From a villa store room crate to a repeating slot for a café or an office pantry, we collect bottles and jars kept in their own sorted stream.",
+      ],
+      [
+        "WhatsApp Us a photo of what you have, Call Now to set up a repeating slot, or Book a Pickup for a one-off collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "plastic-recycling-dubai",
+    "paper-recycling-dubai",
+    "recycling-services-dubai",
+    "waste-segregation-at-home-dubai",
+  ],
+};
+
+export const textileRecyclingDubai: BlogPost = {
+  slug: "textile-recycling-dubai",
+  title: "Textile Recycling in Dubai: Where Worn-Out Fabric Goes",
+  excerpt:
+    "Donation takes the clothes someone else would wear. Textile recycling takes everything else, and the two are not the same stream. Here is which fabric has a recovery route in Dubai and how to prepare a load.",
+  seoTitle: "Textile Recycling Dubai | Where Worn-Out Fabric Ends Up",
+  seoDescription:
+    "Textile recycling in Dubai: how it differs from donation, which fabrics have a recovery route, why storage ruins them here, and how to prepare a load.",
+  featuredImage: "/blog/textile-recycling-dubai-featured.webp",
+  featuredImageAlt:
+    "Large heap of mixed discarded clothing in many colours filling the whole frame",
+  category: "Guides",
+  tags: [
+    "textile recycling Dubai",
+    "clothes recycling Dubai",
+    "fabric recycling Dubai",
+    "old clothing disposal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-22",
+  updatedAt: "2026-08-22",
+  intro:
+    "Every wardrobe clear-out splits into two piles, and only one of them is a donation. The shirts someone else would happily wear go one way; the stretched, stained, bobbled and holed half goes another, and most people bin it because they assume nothing else is possible. This guide covers what textile recycling takes, which fabrics have a genuine recovery route, and why a Dubai store room turns wearable clothing into recycling faster than you would think.",
+  quickAnswer:
+    "Textile recycling in Dubai handles fabric that is too worn to be worn again: it is shredded back to fibre for insulation, padding and industrial cloth. Donation is a separate stream for items still in wearable condition. Both need textiles clean and dry, since damp or mildewed fabric is refused by each of them.",
+  body: [
+    { kind: "h2", text: "Donation and Textile Recycling Are Two Different Streams" },
+    {
+      kind: "p",
+      spans: [
+        "Donation and recycling get talked about as one act of goodwill, but they take opposite inputs. A charity wants an item a person will choose to wear, which means condition, completeness and current-enough style. Textile recycling wants the fibre, and does not care whether anyone would be seen in it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Sorting into the right pile first is what stops both from failing. A bag of holed t-shirts handed to a charity costs them staff time to reject, and a bag of good winter coats sent for shredding destroys value that someone would have paid for. Our guide to ",
+        { text: "arranging charity donation around a clearance", href: "/blog/house-clearance-charity-donation-dubai" },
+        " covers the donation half in full; this article picks up everything that pile leaves behind.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Wearable, clean, complete and in style: donation.",
+        "Worn thin, bobbled, stretched, faded or holed: textile recycling.",
+        "Stained, damp or smelling of mildew: refused by both, and general waste.",
+        "Used bedding, pillows and mattress protectors: recycling almost always, on hygiene grounds.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/textile-recycling-dubai-folded-stack.webp",
+      alt: "Stack of folded knitwear in brown and cream resting on a teal cotton item with a frayed edge",
+      caption: "The frayed edge at the bottom of this stack is the whole distinction: everything above it donates, that one piece recycles.",
+    },
+
+    { kind: "h2", text: "What Happens to Fabric Nobody Will Wear Again" },
+    {
+      kind: "p",
+      spans: [
+        "Worn-out textiles are not melted the way glass or metal is. They are sorted by fibre and colour, then pulled apart mechanically until the cloth is back to loose fibre, which is spun or bonded into something new that never has to look like clothing.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/textile-recycling-dubai-fabric-offcuts.webp",
+      alt: "Dense mass of shredded fabric offcuts in red, white, teal and black jumbled together",
+      caption: "Shredded back to fibre, a garment loses its identity entirely, which is why condition and style stop mattering at this stage.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Wiping cloth",
+          text: "Absorbent cotton and cotton blends are cut down into industrial rags, the highest-volume destination for worn clothing.",
+        },
+        {
+          label: "Insulation and padding",
+          text: "Mixed fibre is bonded into insulation batts, carpet underlay and the padding inside furniture and mattresses.",
+        },
+        {
+          label: "Respun yarn",
+          text: "Clean single-fibre wool and cotton can be pulled and respun, which is the highest-value route and the one that needs the cleanest input.",
+        },
+        {
+          label: "Stuffing and filler",
+          text: "Short, broken fibre that cannot be spun ends up as loose fill in cushions, pet bedding and packaging.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fibre type decides which of those four a garment can reach, and blends are the limiting factor. A pure cotton sheet has more routes open to it than a cotton-polyester shirt, because separating blended fibre is harder than sorting it.",
+      ],
+    },
+
+    { kind: "h2", text: "Which Textiles Have a Recovery Route" },
+    {
+      kind: "table",
+      headers: ["Textile", "Recovery route", "What to watch for"],
+      rows: [
+        [
+          "Cotton clothing and bed linen",
+          "Strong, and the easiest fibre to pull and respin",
+          "Keep it dry; cotton holds damp and mildews fast",
+        ],
+        [
+          "Denim",
+          "Strong, and often used for insulation because of its density",
+          "Metal rivets and zips are pulled at sorting, not by you",
+        ],
+        [
+          "Wool and knitwear",
+          "Strong, and the highest-value fibre in the stream",
+          "Moth damage is fine here even though it kills a donation",
+        ],
+        [
+          "Polyester and synthetic blends",
+          "Limited, mostly padding and filler rather than new cloth",
+          "The larger the blend percentage, the fewer routes stay open",
+        ],
+        [
+          "Towels and bedding",
+          "Strong as wiping cloth, weak as anything else",
+          "Almost never donated, so send them straight to recycling",
+        ],
+        [
+          "Footwear and leather goods",
+          "Limited, and handled apart from soft textiles",
+          "Bag them separately rather than mixing with clothing",
+        ],
+        [
+          "Carpets, rugs and curtains",
+          "Handled as bulky items rather than in a textile bag",
+          "Backing and lining materials make them a separate job",
+        ],
+      ],
+      caption: "Two patterns run through the table: single fibres beat blends, and anything with a hard component attached gets separated before processing.",
+    },
+
+    { kind: "h2", text: "Why Dubai Storage Turns Clothes Into Recycling" },
+    {
+      kind: "p",
+      spans: [
+        "The most common way a wearable garment becomes a recycling item here has nothing to do with wearing it. It is a bag left in a store room, a garage or a spare bathroom over a Dubai summer, where the combination of heat and humidity does in three months what years of wear would not.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa store rooms and garages in communities like ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " are the usual site of this, because the space exists and the bag is easy to forget. Apartments in ",
+        { text: "JVC", href: "/areas/jvc" },
+        " tend to have the opposite failure: no storage at all, so bags sit somewhere they will be tripped over and get thrown out whole rather than sorted.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Mildew is the line neither stream crosses. Once fabric smells, a charity will not take it and a recycler will not either, since the odour travels through everything baled with it. That is the argument for moving a clear-out pile out of the property within days rather than storing it until a plan appears.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing a Textile Load for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Sort into two bags first, wearable and worn-out, before anything else happens.",
+        "Wash and fully dry everything, including the recycling half, since dampness ruins a bale.",
+        "Pair and tie shoes together, and keep them in their own bag away from soft textiles.",
+        "Leave zips, buttons and rivets on, because they are removed mechanically at sorting.",
+        "Keep bedding and towels separate from clothing, since they take a different route.",
+        "Bag by weight you can carry, and keep bags closed so nothing picks up damp on the way down.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Washing clothes you are throwing away feels wrong the first time. It is the single step that decides whether a bale is usable, though, and a load that arrives clean and dry keeps every route in the table above open to it.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking a Textile Collection in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "Tell us the number of bags and whether shoes, bedding or curtains are in the mix, since those three change how a load is split on the vehicle. Textiles are collected alongside the other sorted streams described in our ",
+        { text: "recycling services", href: "/blog/recycling-services-dubai" },
+        " guide, kept apart from anything that could mark them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Wardrobe clear-outs cluster around lease renewals and end-of-school-year departures, so a textile load often arrives attached to a bigger job. If a wardrobe or chest of drawers is leaving as well, it goes on the same visit as a ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " item rather than a second booking.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Donation takes wearable items; textile recycling takes worn-out fabric and shreds it back to fibre for cloth, insulation and padding.",
+    "Single fibres like cotton, wool and denim have more recovery routes open than polyester blends do.",
+    "Bedding, pillows and towels are refused by charities on hygiene grounds and should go straight to recycling.",
+    "Damp or mildewed fabric is refused by both streams, which is why a Dubai summer in a store room is the fastest way to lose a bag.",
+    "Washing and drying the recycling half, not only the donation half, is what keeps a bale usable.",
+  ],
+  faqs: [
+    {
+      q: "What is the difference between donating clothes and recycling them?",
+      a: "Donation passes on items still in wearable condition to someone who will wear them. Textile recycling takes fabric too worn to be worn again and shreds it back to fibre for industrial cloth, insulation and padding.",
+    },
+    {
+      q: "Can stained or holed clothes be recycled?",
+      a: "Holed, stretched, bobbled and faded clothing is exactly what textile recycling is for, since condition stops mattering once fabric is shredded. Items that are damp or smell of mildew are the exception and are refused.",
+    },
+    {
+      q: "Do old towels and bed sheets get recycled in Dubai?",
+      a: "Yes, and they are among the better inputs. Absorbent cotton makes strong industrial wiping cloth, which is why bedding and towels should skip the donation pile and go straight into a recycling bag.",
+    },
+    {
+      q: "Do clothes need washing before they are recycled?",
+      a: "Yes, and fully dried too. A single damp garment can spoil an entire bale it is packed with, so the recycling half of a clear-out needs the same wash as the donation half.",
+    },
+    {
+      q: "Should zips and buttons be cut off before recycling clothing?",
+      a: "No. Zips, buttons, rivets and hooks are removed mechanically during sorting, so cutting them out at home saves nobody any time.",
+    },
+    {
+      q: "Can shoes go in the same bag as clothing?",
+      a: "No, keep footwear in its own bag with pairs tied together. Shoes are handled apart from soft textiles because their soles and hard components need a separate process.",
+    },
+    {
+      q: "What happens to curtains, rugs and carpets?",
+      a: "They leave as bulky items rather than in a textile bag, because their backing, lining and underlay are different materials that have to be separated first.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The useful shift is to stop treating a worn-out garment as rubbish with a guilty conscience attached. It is a raw material with three or four onward routes, and the only thing standing between it and any of them is whether it left the property clean, dry and in the right bag.",
+    ],
+    [
+      "When the wardrobe pile is ready, our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " team collects textiles alongside the other sorted streams in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup for a Textile Clear-Out",
+    paragraphs: [
+      [
+        "From a single wardrobe sort to a villa's worth of bedding and clothing ahead of a move, we collect textiles kept apart from the rest of the load.",
+      ],
+      [
+        "WhatsApp Us the bag count, Call Now to talk through a larger clear-out, or Book a Pickup for a date that suits you.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "house-clearance-charity-donation-dubai",
+    "recycling-services-dubai",
+    "bedroom-clearance-dubai",
+    "junk-recycling-donation-dubai",
+  ],
+};
+
+export const mobilePhoneRecyclingDubai: BlogPost = {
+  slug: "mobile-phone-recycling-dubai",
+  title: "Mobile Phone Recycling in Dubai: Clearing the Drawer of Old Handsets",
+  excerpt:
+    "Most Dubai homes hold three or four retired phones in a drawer. Here is what is inside them worth recovering, how to wipe and unlink one properly, and what to do with the chargers and cables around them.",
+  seoTitle: "Mobile Phone Recycling Dubai | Old Handsets and E-Waste",
+  seoDescription:
+    "Mobile phone recycling in Dubai: what a handset is made of, how to wipe and unlink it before collection, and what happens to working, cracked and dead phones.",
+  featuredImage: "/blog/mobile-phone-recycling-dubai-featured.webp",
+  featuredImageAlt:
+    "Dozens of old keypad mobile phones laid out in rows across weathered wooden boards",
+  category: "Guides",
+  tags: [
+    "mobile phone recycling Dubai",
+    "old phone disposal Dubai",
+    "smartphone recycling Dubai",
+    "phone e-waste Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-22",
+  updatedAt: "2026-08-22",
+  intro:
+    "Phones are the one thing people upgrade without ever disposing of. The old handset goes in a drawer as a spare that never gets used, and a few years later there are four of them in there with a nest of cables. This guide covers what is inside those phones worth recovering, how to wipe and unlink one so it can safely leave the building, and where working, cracked and dead handsets each end up.",
+  quickAnswer:
+    "Mobile phone recycling in Dubai recovers gold, copper, aluminium and cobalt from retired handsets, which is why phones are kept out of general waste. Before collection, factory reset each phone, sign out of its cloud account, and take out the SIM and memory card. Chargers, cables and cases go in the same load.",
+  body: [
+    { kind: "h2", text: "What Is Inside a Phone Worth Recovering" },
+    {
+      kind: "p",
+      spans: [
+        "A phone is the densest concentration of valuable material in an average home. There is more gold in a tonne of handsets than in a tonne of ore from a mine, because every board carries thin gold plating on its contacts, and none of it is diluted by rock.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/mobile-phone-recycling-dubai-opened-handset.webp",
+      alt: "Hand using a precision screwdriver on an opened phone chassis resting on a green work mat",
+      caption: "Opening a handset is a recycler's job, not a household one, and there is no need to take a phone apart before collection.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Gold, silver and palladium",
+          text: "Plated onto the board's contacts and connectors in tiny amounts that add up across volume, and the reason handsets are collected rather than tipped.",
+        },
+        {
+          label: "Copper",
+          text: "The single heaviest recoverable metal in a phone, running through the board, the coils and the wiring.",
+        },
+        {
+          label: "Aluminium and steel",
+          text: "The frame and chassis, which go into the same metal streams as any other scrap once separated from the electronics.",
+        },
+        {
+          label: "Cobalt and lithium",
+          text: "Held in the battery cell, recovered separately, and the reason a handset is never treated as ordinary waste.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "None of that recovery happens if a phone goes into a general bag. Mixed into household waste, a handset is crushed with everything around it and its materials become unrecoverable, which is the same logic set out in our ",
+        { text: "electronics disposal", href: "/blog/electronics-disposal-dubai" },
+        " guide for larger devices.",
+      ],
+    },
+
+    { kind: "h2", text: "Wipe and Unlink Before the Phone Leaves Your Hands" },
+    {
+      kind: "p",
+      spans: [
+        "A factory reset on its own is not enough on a modern handset. Phones stay tied to the cloud account they were set up with, so a reset device can still be locked to you, and the photos, messages and saved logins may sit in a backup rather than on the phone itself.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Back up anything you still want, then check the backup opens before going further.",
+        "Sign out of the phone's cloud account in settings, which is the step that unlinks the device from you.",
+        "Turn off any find-my-device or activation lock feature, since it will otherwise stay enabled after a reset.",
+        "Run a full factory reset from the settings menu rather than deleting files by hand.",
+        "Take out the SIM card and any memory card, and destroy or keep them rather than sending them on.",
+        "Remove the case and screen protector, which are plastic and not part of the electronics stream.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This is the household version of a question businesses handle formally. An office clearing dozens of devices at once needs the audit trail and destruction certificates covered in our guide to ",
+        { text: "data destruction for office electronics", href: "/blog/data-destruction-office-electronics-dubai" },
+        ", where the risk sits with the company rather than one person.",
+      ],
+    },
+
+    { kind: "h2", text: "Working, Cracked or Dead Decides the Route" },
+    {
+      kind: "p",
+      spans: [
+        "Not every retired phone should be recycled. Condition splits the drawer into three groups, and only one of them belongs in a recycling load without a second thought.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Condition", "Best route", "Why"],
+      rows: [
+        [
+          "Works, holds charge, unlocked",
+          "Resale or trade-in",
+          "A working handset a few years old still carries real resale value in Dubai's active second-hand market",
+        ],
+        [
+          "Works, battery weak",
+          "Resale at a lower price, or recycling",
+          "A tired battery is a cheap repair for a buyer but rarely worth doing yourself before selling",
+        ],
+        [
+          "Cracked screen, otherwise working",
+          "Parts recovery",
+          "The board, camera and frame stay useful even when the display does not",
+        ],
+        [
+          "Dead, will not power on",
+          "Recycling",
+          "Material recovery is the only remaining value, and it is still worth collecting for it",
+        ],
+        [
+          "Swollen or bulging back",
+          "Recycling, flagged at booking",
+          "A swelling battery is already failing and changes how the phone is carried and stored",
+        ],
+        [
+          "Locked to an account you cannot access",
+          "Recycling",
+          "It cannot be resold or reused by anyone, so only its materials are recoverable",
+        ],
+      ],
+      caption: "The dividing line is whether a working device exists inside the case, not whether the outside still looks presentable.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A swollen phone is the one condition worth mentioning when you book. The battery inside is sealed and should be left exactly where it is, following the same principle as any built-in pack in our ",
+        { text: "battery disposal", href: "/blog/battery-disposal-dubai" },
+        " guide, which covers loose household cells in full.",
+      ],
+    },
+
+    { kind: "h2", text: "The Rest of the Drawer Goes With It" },
+    {
+      kind: "p",
+      spans: [
+        "Phones are never alone in there. The accessories that accumulate around them are electronics too, and they are collected on the same visit rather than needing a separate arrangement.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/mobile-phone-recycling-dubai-charging-cables.webp",
+      alt: "Two smartphones lying on a pale surface with white charging cables plugged into their ports",
+      caption: "Chargers and cables outnumber the phones in most drawers, and copper makes them worth collecting in their own right.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Chargers, plugs and charging cables, which are mostly copper by weight.",
+        "Wired and wireless earphones, and their charging cases.",
+        "Power banks, which hold the same sealed lithium cell a phone does.",
+        "Old tablets and e-readers, which follow the same wipe-and-unlink steps.",
+        "Cases, covers and screen protectors, which are plastic rather than electronics.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cables are the item people keep longest and use least. They are worth putting in the same bag as the handsets, since a drawer's worth of them carries more recoverable copper than the phones do.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking a Phone and Small Electronics Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Small electronics rarely justify a visit on their own, so a drawer of phones usually joins a larger job. Tell us it is coming and it travels in its own container rather than loose in the load, on the same visit as anything else leaving the property.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This comes up most during a move. Households leaving apartments in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " or villas in ",
+        { text: "Motor City", href: "/areas/motor-city" },
+        " tend to find the drawer while packing, which is the right moment to deal with it. Our ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        " team handles handsets alongside the larger electronics on the same booking.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A phone holds gold, copper, aluminium, cobalt and lithium in a small package, which is why handsets are kept out of general waste.",
+    "A factory reset alone is not enough; sign out of the cloud account and disable activation lock, or the phone stays tied to you.",
+    "Working handsets are worth reselling, cracked ones go for parts recovery, and dead or account-locked ones go for material recovery.",
+    "A swollen battery should be flagged at booking and left sealed inside the phone rather than prised out.",
+    "Chargers, cables, earphones and power banks are collected in the same load and carry more copper than the phones themselves.",
+  ],
+  faqs: [
+    {
+      q: "Can old mobile phones be recycled in Dubai?",
+      a: "Yes. Retired handsets are collected as electronics rather than general waste, and their gold, copper, aluminium and battery materials are recovered separately once the phone is processed.",
+    },
+    {
+      q: "Is a factory reset enough before giving away a phone?",
+      a: "Not on its own. Sign out of the phone's cloud account and switch off any find-my-device or activation lock first, otherwise the handset stays linked to you even after a full reset.",
+    },
+    {
+      q: "What should I do with a phone that has a swollen back?",
+      a: "Leave the battery sealed inside, keep the phone out of direct sun and away from anything flammable, and say so when you book so the crew stores it appropriately in the vehicle.",
+    },
+    {
+      q: "Is a cracked phone worth anything?",
+      a: "Often yes. A cracked display does not stop the board, camera and frame being recovered as parts, so a broken-screen handset is worth more in a collection than in a bin.",
+    },
+    {
+      q: "Do phone chargers and cables get recycled too?",
+      a: "Yes, and they are worth including. Chargers and cables are mostly copper by weight, so a drawer of them often carries more recoverable metal than the handsets stored beside them.",
+    },
+    {
+      q: "Should I take the case and screen protector off first?",
+      a: "Yes. Cases, covers and screen protectors are plastic rather than electronics, so removing them keeps the handset in a clean stream.",
+    },
+    {
+      q: "What happens to the SIM card and memory card?",
+      a: "Take both out and keep or destroy them yourself. They hold your data and are not part of what gets recovered from the handset, so there is no reason to send them on.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The drawer of dead phones survives because none of them feels like rubbish and none of them feels useful either. Sorting it takes twenty minutes: reset and unlink each one, decide whether it sells or recycles, and put the cables in the same bag.",
+    ],
+    [
+      "When the rest of a room is being cleared anyway, our ",
+      { text: "junk removal", href: "/services/junk-removal-dubai" },
+      " team takes the handsets and accessories on the same visit, kept in their own container.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Old Phones and Small Electronics",
+    paragraphs: [
+      [
+        "From one drawer of retired handsets to a household's worth of cables, chargers and tablets, we collect small electronics kept apart from the general load.",
+      ],
+      [
+        "WhatsApp Us a photo of what you have, Call Now to add it to a larger clearance, or Schedule a Pickup on its own date.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Motor City", slug: "motor-city" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+  ],
+  relatedArticles: [
+    "electronics-disposal-dubai",
+    "how-to-dispose-of-electronics-legally-in-dubai",
+    "battery-disposal-dubai",
+    "data-destruction-office-electronics-dubai",
+  ],
+};
+
+
 export const blogPosts: BlogPost[] = [
   officeClearanceForSmallBusinessDubai,
   paperRecyclingDubai,
@@ -41982,4 +42847,7 @@ export const blogPosts: BlogPost[] = [
   heavyFurnitureRemovalWithoutLiftDubai,
   repairReplaceOrDisposeAppliancesDubai,
   houseClearanceVsJunkRemovalDubai,
+  glassRecyclingDubai,
+  textileRecyclingDubai,
+  mobilePhoneRecyclingDubai,
 ];

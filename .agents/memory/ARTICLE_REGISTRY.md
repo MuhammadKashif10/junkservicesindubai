@@ -1,7 +1,7 @@
 # Article Registry — Master Publication Log
 
 Permanent registry of every article published on this site. Built from a full audit of `src/lib/blogContent.ts`
-(32 published articles as of 2026-07-14; 140 as of 2026-08-20). This file is the single source of truth for **what
+(32 published articles as of 2026-07-14; 146 as of 2026-08-22). This file is the single source of truth for **what
 has been published** — `KEYWORD_ROADMAP.md` is the source of truth for **what should be published next**. The two
 must stay in sync (see [Maintenance](#maintenance)).
 
@@ -29,19 +29,19 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 143 |
-| Published Articles | 143 |
+| Total Articles | 146 |
+| Published Articles | 146 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 23.2% (116 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 23.8% (119 / 500) |
 
-**Why "Completion Percentage" isn't just 143/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 143 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **116** target
+**Why "Completion Percentage" isn't just 146/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 146 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **119** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 116/500 as the honest "roadmap
-progress" figure; use 143 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 119/500 as the honest "roadmap
+progress" figure; use 146 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -196,6 +196,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-141 | office clearance for small business | office-clearance-for-small-business-dubai | C05 | Published | 2026-08-21 | 2026-08-21 | 1,219 |
 | ART-142 | paper recycling dubai | paper-recycling-dubai | C07 | Published | 2026-08-21 | 2026-08-21 | 1,130 |
 | ART-143 | plastic recycling dubai | plastic-recycling-dubai | C07 | Published | 2026-08-21 | 2026-08-21 | 1,066 |
+| ART-144 | glass recycling dubai | glass-recycling-dubai | C07 | Published | 2026-08-22 | 2026-08-22 | 1,478 |
+| ART-145 | textile recycling dubai | textile-recycling-dubai | C07 | Published | 2026-08-22 | 2026-08-22 | 1,282 |
+| ART-146 | mobile phone recycling dubai | mobile-phone-recycling-dubai | C07 | Published | 2026-08-22 | 2026-08-22 | 1,213 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -6160,6 +6163,147 @@ visually contradict the article's own sorting guidance. `12492301` (a US recycli
 branded box) was considered for the paper article and rejected in favour of the brand-free `4592995` cardboard
 texture close-up. `38117883` (plastic sorting in Dar es Salaam, Tanzania) was excluded from consideration outright
 for its explicit non-UAE geographic tell.
+
+### ART-144 — glass-recycling-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | glass recycling dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #12, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/glass-recycling-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-22 |
+| Last Updated Date | 2026-08-22 |
+| Internal Links Added | 7 (3 services + 4 areas) + 4 `relatedArticles` + 9 in-body/`finalThoughts` links (`/blog/paper-recycling-dubai`, `/blog/recycling-services-dubai`, `/services/furniture-removal-dubai`, `/services/waste-removal-dubai` ×2, `/areas/dubai-marina`, `/areas/jlt`, `/areas/the-springs`, `/areas/business-bay`) |
+| Related Service Pages | waste-removal-dubai, garbage-removal-dubai, junk-removal-dubai |
+| Related Area Pages | dubai-marina, jlt, the-springs, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/glass-recycling-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Glass Recycling Dubai \| Bottles, Jars and What Ruins a Load (59 chars) |
+| Meta Description | Glass recycling in Dubai: why only bottles and jars have a route, which household glass ruins a load, and how to prepare and move a heavy stream safely. (152 chars) |
+| Word Count | 1,478 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #12, the next open row in cluster order after ART-142/143, and taken as the third member of the material-stream sibling set under the ART-090 `recycling-services-dubai` umbrella (same item-level-sibling pattern as ART-087/ART-088 under ART-085). Zero "glass recycling" hits as a phrase anywhere in `blogContent.ts`, `serviceContent.ts` or `areaContent.ts` before this session, confirmed by grep; glass previously appeared only inside the recurring "cardboard, paper, plastics, glass and metals" boilerplate list in general waste articles, never as a tag, title, `seoTitle` or dedicated H2. Differentiated from ART-090, which treats "plastics and glass" as one combined `groups` entry with no container-versus-non-container distinction. The article's central teaching — that drinking glasses, ovenware, mirrors, panes, bulbs and ceramics are not container glass and downgrade a whole batch — is the non-obvious fact no sibling article carries. Second differentiator is the weight-not-volume angle: glass is framed as the heavy stream against ART-142's damp/heat angle for paper and ART-143's rigid/film angle for plastic, deliberately inverting the "Dubai heat degrades it" line by noting glass is the one stream heat cannot harm, so it suits villa staging. Mirrored wardrobe doors routed to `furniture-removal-dubai` rather than a glass load, keeping the service-page boundary intact. Does **not** consume C07 #25 `aluminium can recycling dubai`, which stays open. |
+
+### ART-145 — textile-recycling-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | textile recycling dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #15, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/textile-recycling-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-22 |
+| Last Updated Date | 2026-08-22 |
+| Internal Links Added | 7 (3 services + 4 areas) + 4 `relatedArticles` + 6 in-body/`finalThoughts` links (`/blog/house-clearance-charity-donation-dubai`, `/blog/recycling-services-dubai`, `/services/furniture-removal-dubai`, `/services/junk-removal-dubai`, `/areas/arabian-ranches`, `/areas/jvc`) |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai |
+| Related Area Pages | arabian-ranches, jvc, dubai-hills-estate, jumeirah |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/textile-recycling-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Textile Recycling Dubai \| Where Worn-Out Fabric Ends Up (55 chars) |
+| Meta Description | Textile recycling in Dubai: how it differs from donation, which fabrics have a recovery route, why storage ruins them here, and how to prepare a load. (150 chars) |
+| Word Count | 1,282 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #15. Checked hard against ART-138-era donation coverage before writing: `house-clearance-charity-donation-dubai` owns the *donation* half (which charities accept what, how to book a collection round ahead of a clearance) and `bedroom-clearance-dubai` carries a single line routing used bedding to textile recycling. Neither carries "textile recycling" as a tag, title, `seoTitle` or dedicated H2, confirmed by grep — the phrase appears only four times sitewide, all as passing in-body mentions. This article is scoped to the Cluster 07 axis: not who takes wearable clothes, but what happens to fabric nobody will wear again, which is the donate-versus-recycle split codified in the roadmap's own guardrails table. Opens by linking the donation half back to the charity article rather than restating it. Dubai-specific section is the heat-plus-humidity storage failure: a bag left in a villa store room or garage over a summer mildews, and mildew is the one condition refused by both streams — a different local mechanic from ART-142's damp-paper angle. Deliberately does **not** take "shoe recycling" as a tag or heading, so C07 #26 `shoe recycling dubai` stays open as a narrower sibling row; footwear appears in one neutral table row and one preparation step only. |
+
+### ART-146 — mobile-phone-recycling-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | mobile phone recycling dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #16, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/mobile-phone-recycling-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-22 |
+| Last Updated Date | 2026-08-22 |
+| Internal Links Added | 7 (3 services + 4 areas) + 4 `relatedArticles` + 7 in-body/`finalThoughts` links (`/blog/electronics-disposal-dubai`, `/blog/data-destruction-office-electronics-dubai`, `/blog/battery-disposal-dubai`, `/services/appliance-disposal-dubai`, `/services/junk-removal-dubai`, `/areas/dubai-marina`, `/areas/motor-city`) |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, motor-city, downtown-dubai, dubai-internet-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/mobile-phone-recycling-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Mobile Phone Recycling Dubai \| Old Handsets and E-Waste (55 chars) |
+| Meta Description | Mobile phone recycling in Dubai: what a handset is made of, how to wipe and unlink it before collection, and what happens to working, cracked and dead phones. (158 chars) |
+| Word Count | 1,213 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #16, taken as an item-level child of ART-027 `electronics-disposal-dubai` on the same precedent that already produced `tv-disposal-dubai` and `computer-disposal-dubai` under it. Checked against all three adjacent articles before writing: ART-027 (umbrella) has no phone-specific H2 and mentions "mobile phone" exactly once, in an alt text; `how-to-dispose-of-electronics-legally-in-dubai` is the Cluster 10 regulation angle; `data-destruction-office-electronics-dubai` is scoped to **office** devices, corporate audit trails and destruction certificates, and gives desk handsets and conference phones one bullet each. This article is the household counterpart: the drawer of retired personal handsets, the cloud-account unlink that a factory reset alone does not achieve, and the resale-versus-parts-versus-materials decision. Links across to the office article rather than restating it. **Battery handling was deliberately kept short and deferential**: ART-088 `battery-disposal-dubai` has a dedicated H2 "Batteries That Are Still Inside Something" that already owns sealed lithium packs in phones, so the planned standalone swollen-battery H2 was dropped during drafting, folded into one table row plus one paragraph, and handed up to ART-088 by in-body link. C07 #17 `battery recycling dubai` remains blocked by ART-088 (verbatim tag "household battery recycling Dubai") and is untouched by this article. |
+
+**QA Gate Result (§42) — ART-144/145/146:** Run via `.qagate3.cjs` (a copy of `.qagate.cjs` with `SLUGS` and
+`SOURCE_IDS` repointed at this batch), plus a full `next build` and a manual read. **GATE PASS, 0 failures** on the
+final run. Notable this session:
+
+1. **First batch since 2026-08-18 to pass the §17 filler-word and structural-variety checks on the first mechanical
+   run.** Both classes of defect were pre-empted during drafting by treating the gate's own rule set as a drafting
+   constraint rather than a post-hoc check: the four required structural kinds (`ul`, `ol`, `table`, `groups`) were
+   assigned to specific sections in the outline before any prose was written, and the §17 list was applied while
+   writing rather than after. Worth repeating — the previous three batches each needed a fix pass for exactly these
+   two things.
+2. **One planned H2 was dropped during drafting for cannibalization reasons, not length.** ART-146 was outlined with
+   a standalone "A Swollen Battery Changes How the Phone Is Handled" H2. A pre-writing grep of ART-088
+   `battery-disposal-dubai` found it already carries a dedicated H2 "Batteries That Are Still Inside Something"
+   covering sealed lithium packs in phones, so the section was collapsed into one table row plus one deferential
+   paragraph linking up to ART-088. ART-146 therefore ships with 5 H2s rather than 6, still inside the 4–8 band.
+
+Mechanical results: **0 em dashes** across all three articles (limit is 1), 0 §17 filler words, 0 overused
+verbs/adjectives, 0 banned connectors, 0 banned openings or closings, 0 banned structural tics, 0 banned CTA
+phrases, 0 `municipal*` hits, and 0 `AED` figures (site convention). All `title`, `seoTitle`, `slug` and
+`seoDescription` values verified unique by the gate across all 146 articles. Every FAQ question checked for exact
+duplicates against the full sitewide FAQ set: **0 duplicates**. Every internal link verified programmatically
+against the real slug lists extracted from `site.ts` and `blogContent.ts`: **22 in-body/`finalThoughts` hrefs, 21
+related-service/area slugs and 12 `relatedArticles` slugs, all resolving**. `quickAnswer` word counts 49 / 54 / 53,
+all inside 40–60. H2 counts 6 / 6 / 5; FAQ counts 7 / 7 / 7; every body carries a `table`, a `ul`, an `ol`, a
+`groups` block and two inline `image` blocks, so no article is an all-paragraph body. `seoTitle` lengths 59 / 55 /
+55 chars (45–62 target); `seoDescription` lengths 152 / 150 / 158 chars (138–160 target). Word counts: 1,478 /
+1,282 / 1,213. Full production build (`next build`) exited 0 with all three routes present in the static output and
+the `/blog/[slug]` count at 146.
+
+**Image Sourcing Report (§40, requirement 15) — ART-144/145/146:** 8 of 9 images from **Pexels** (Pexels License,
+free for commercial use, no attribution required); 1 image from **Pixabay** (Pixabay Content License, likewise free
+for commercial use without attribution). The Pixabay fallback was used for a single slot — ART-144's broken-glass
+shards — because seven separate Pexels searches for cullet, broken glass and glass waste returned only cracked
+windscreens, shattered mirrors and drinking glasses, none of which depict container glass. Discovery method: direct
+`curl` against `pexels.com/search/<query>/` and `pixabay.com/images/search/<query>/` with a browser User-Agent,
+extracting CDN URLs from the returned markup, then downloading each candidate at `w=1400`. Every candidate ID was
+filtered against `.recorded_ids.json` (355 IDs) **before download**, which dropped 30-plus exact and same-shoot
+near-matches across the searches run this session. Every shortlisted candidate was rendered into a labelled contact
+sheet and opened with the Read tool, and the six finalists carrying the most alt-text detail were additionally
+opened at full size before their alt text was written. Conversion was local via `sharp` (crop to 16:9, resize to
+1400×788, WebP quality 82). All 9 outputs were then run through the `.imgsig.cjs` perceptual-signature check
+against all 456 pre-existing `public/blog/*.webp` files: **0 suspects**, closest match 25.7 against a threshold of
+20, so no visual near-duplicate exists anywhere on the site.
+
+**Cultural-tone note (§21), new this session:** the strongest Pexels and Pixabay results for every glass-recycling
+query were dominated by wine and beer bottles (`38726307`, `5537952`, `35285836`, Pixabay `4235568` and `239347`
+were all shortlisted and then rejected on this basis). For a UAE readership an image whose subject is a pile of
+alcohol bottles is the wrong illustration for a household recycling guide regardless of its licence, so the search
+was redirected to neutral container glass — water and juice bottles, and food jars. Worth applying as a standing
+filter to any future article touching bottles, drinks or kitchen glass.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-144 Featured | Rows of empty uncapped clear glass bottles standing upright in warm sepia light | Pexels photo `17889070` — Pexels License | `public/blog/glass-recycling-dubai-featured.webp` (78KB, 1400×788) | "Rows of empty uncapped clear glass bottles standing upright together in warm light" | `glass-recycling-dubai-featured.webp` |
+| ART-144 Inline 1 | Close-up of empty clear glass jars with open screw-thread necks, lids removed, cool desaturated tone | Pexels photo `34261339` — Pexels License | `public/blog/glass-recycling-dubai-empty-jars.webp` (90KB, 1400×788) | "Close-up of empty clear glass jars with open screw-thread necks and their lids removed" | `glass-recycling-dubai-empty-jars.webp` |
+| ART-144 Inline 2 | Scattered shards and splinters of clear broken glass on dark fabric | Pixabay photo `1818066` — Pixabay Content License | `public/blog/glass-recycling-dubai-broken-shards.webp` (169KB, 1400×788) | "Scattered shards and splinters of clear broken glass lying across dark fabric" | `glass-recycling-dubai-broken-shards.webp` |
+| ART-145 Featured | Large heap of mixed discarded clothing in many colours filling the frame | Pexels photo `38909990` — Pexels License | `public/blog/textile-recycling-dubai-featured.webp` (215KB, 1400×788) | "Large heap of mixed discarded clothing in many colours filling the whole frame" | `textile-recycling-dubai-featured.webp` |
+| ART-145 Inline 1 | Stack of folded brown and cream knitwear resting on a teal cotton item with a visibly frayed edge | Pexels photo `30569741` — Pexels License | `public/blog/textile-recycling-dubai-folded-stack.webp` (91KB, 1400×788) | "Stack of folded knitwear in brown and cream resting on a teal cotton item with a frayed edge" | `textile-recycling-dubai-folded-stack.webp` |
+| ART-145 Inline 2 | Dense mass of shredded fabric offcuts in red, white, teal and black | Pexels photo `3778061` — Pexels License | `public/blog/textile-recycling-dubai-fabric-offcuts.webp` (132KB, 1400×788) | "Dense mass of shredded fabric offcuts in red, white, teal and black jumbled together" | `textile-recycling-dubai-fabric-offcuts.webp` |
+| ART-146 Featured | Dozens of old keypad mobile phones laid out in rows on weathered wooden boards | Pexels photo `16388464` — Pexels License | `public/blog/mobile-phone-recycling-dubai-featured.webp` (223KB, 1400×788) | "Dozens of old keypad mobile phones laid out in rows across weathered wooden boards" | `mobile-phone-recycling-dubai-featured.webp` |
+| ART-146 Inline 1 | Hand using a precision screwdriver on an opened phone chassis on a green anti-static work mat | Pexels photo `6755075` — Pexels License | `public/blog/mobile-phone-recycling-dubai-opened-handset.webp` (20KB, 1400×788) | "Hand using a precision screwdriver on an opened phone chassis resting on a green work mat" | `mobile-phone-recycling-dubai-opened-handset.webp` |
+| ART-146 Inline 2 | Two smartphones on a pale surface with white charging cables plugged into their ports | Pexels photo `1028674` — Pexels License | `public/blog/mobile-phone-recycling-dubai-charging-cables.webp` (17KB, 1400×788) | "Two smartphones lying on a pale surface with white charging cables plugged into their ports" | `mobile-phone-recycling-dubai-charging-cables.webp` |
+
+**Rejected/replaced candidates this session:** beyond the alcohol-bottle rejections listed in the cultural-tone note
+above, Pexels `5355779` (a wide shot of people picking through a landfill of crushed bottles) was rejected for both
+articles it was shortlisted for: it depicts informal waste picking rather than a recycling collection, which
+misrepresents the service the article describes. Pexels `6755078` (a gold-trace circuit-board macro) was a strong
+fit for ART-146's materials section but was dropped because it sits within 3 IDs of `6755075`, already selected for
+the same article, and two frames from one shoot on a single page reads as reuse even when the subjects differ;
+`1028674` was used instead. Pixabay `239347` and `239348` (kerbside glass collections) were rejected as
+alcohol-dominant. ART-145's `textile-recycling-dubai-folded-stack.webp` needed a second crop pass: the first
+extraction at `top: 700` isolated a single brown knit and lost the stacked-layers read entirely, so it was re-cut at
+`top: 980` to bring the cream knit and the frayed teal item into frame — which is what makes the caption's
+donate-versus-recycle point land visually.
 
 ---
 

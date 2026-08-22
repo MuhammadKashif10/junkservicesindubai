@@ -10,15 +10,15 @@ const path = require("path");
 
 const DIR = path.join(__dirname, "public/blog");
 const NEW = [
-  'donate-old-office-furniture-dubai-featured.webp',
-  'donate-old-office-furniture-dubai-classroom-desks.webp',
-  'donate-old-office-furniture-dubai-stacked-chairs.webp',
-  'selling-used-office-furniture-dubai-featured.webp',
-  'selling-used-office-furniture-dubai-boardroom-chairs.webp',
-  'selling-used-office-furniture-dubai-single-chair.webp',
-  'data-destruction-office-electronics-dubai-featured.webp',
-  'data-destruction-office-electronics-dubai-printer-panel.webp',
-  'data-destruction-office-electronics-dubai-tower-servers.webp',
+  "glass-recycling-dubai-featured.webp",
+  "glass-recycling-dubai-empty-jars.webp",
+  "glass-recycling-dubai-broken-shards.webp",
+  "textile-recycling-dubai-featured.webp",
+  "textile-recycling-dubai-folded-stack.webp",
+  "textile-recycling-dubai-fabric-offcuts.webp",
+  "mobile-phone-recycling-dubai-featured.webp",
+  "mobile-phone-recycling-dubai-opened-handset.webp",
+  "mobile-phone-recycling-dubai-charging-cables.webp",
 ];
 const THRESHOLD = 20;
 

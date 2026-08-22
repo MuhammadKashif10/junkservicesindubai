@@ -3,34 +3,34 @@ const fs = require("fs");
 const path = require("path");
 
 const S =
-  "C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-adnanGMB/d0caa7c0-793d-4ffe-8648-e8d6898ee51a/scratchpad/img";
+  "C:/Users/mkash/AppData/Local/Temp/claude/D--Projects-Dubai-adnanGMB/7b814e87-66ce-4727-a812-bba1100321a0/scratchpad/final";
 const OUT = path.join(__dirname, "public/blog");
 const LIMIT = 260 * 1024;
 
 const jobs = [
-  // ART donate-old-office-furniture-dubai
-  { src: "px-6794970.jpg", crop: { left: 0, top: 120, width: 1400, height: 788 },
-    name: "donate-old-office-furniture-dubai-featured.webp" },
-  { src: "px-19037688.jpg", crop: { left: 0, top: 1000, width: 1400, height: 788 },
-    name: "donate-old-office-furniture-dubai-classroom-desks.webp" },
-  { src: "px-33686723.jpg", crop: { left: 0, top: 100, width: 1400, height: 788 },
-    name: "donate-old-office-furniture-dubai-stacked-chairs.webp" },
+  // ART-144 glass-recycling-dubai
+  { src: "g1.jpg", crop: { left: 0, top: 650, width: 1400, height: 788 },
+    name: "glass-recycling-dubai-featured.webp" },
+  { src: "g2.jpg", crop: { left: 0, top: 550, width: 1400, height: 788 },
+    name: "glass-recycling-dubai-empty-jars.webp" },
+  { src: "g3.jpg", crop: { left: 0, top: 60, width: 1280, height: 720 },
+    name: "glass-recycling-dubai-broken-shards.webp" },
 
-  // ART selling-used-office-furniture-dubai
-  { src: "px-18435547.jpg", crop: { left: 0, top: 80, width: 1400, height: 788 },
-    name: "selling-used-office-furniture-dubai-featured.webp" },
-  { src: "px-295480.jpg", crop: { left: 0, top: 80, width: 1400, height: 788 },
-    name: "selling-used-office-furniture-dubai-boardroom-chairs.webp" },
-  { src: "px-20388126.jpg", crop: { left: 0, top: 610, width: 1400, height: 788 },
-    name: "selling-used-office-furniture-dubai-single-chair.webp" },
+  // ART-145 textile-recycling-dubai
+  { src: "t1.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
+    name: "textile-recycling-dubai-featured.webp" },
+  { src: "t2.jpg", crop: { left: 0, top: 980, width: 1400, height: 788 },
+    name: "textile-recycling-dubai-folded-stack.webp" },
+  { src: "t3.jpg", crop: { left: 0, top: 500, width: 1400, height: 788 },
+    name: "textile-recycling-dubai-fabric-offcuts.webp" },
 
-  // ART data-destruction-office-electronics-dubai
-  { src: "px-32892856.jpg", crop: { left: 0, top: 80, width: 1400, height: 788 },
-    name: "data-destruction-office-electronics-dubai-featured.webp" },
-  { src: "px-17235421.jpg", crop: { left: 0, top: 80, width: 1400, height: 788 },
-    name: "data-destruction-office-electronics-dubai-printer-panel.webp" },
-  { src: "px-17489152.jpg", crop: { left: 0, top: 75, width: 1400, height: 788 },
-    name: "data-destruction-office-electronics-dubai-tower-servers.webp" },
+  // ART-146 mobile-phone-recycling-dubai
+  { src: "p1.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
+    name: "mobile-phone-recycling-dubai-featured.webp" },
+  { src: "p2.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
+    name: "mobile-phone-recycling-dubai-opened-handset.webp" },
+  { src: "p3.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
+    name: "mobile-phone-recycling-dubai-charging-cables.webp" },
 ];
 
 (async () => {

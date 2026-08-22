@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 143 |
-| Remaining (Not Published) | 384 |
-| Completion percentage | 27.1% |
+| Published | 146 |
+| Remaining (Not Published) | 381 |
+| Completion percentage | 27.7% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 384 remain after the 2026-08-21 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~117 (84 flipped to Published — see [Sync log](#sync-log); the 2026-08-21 batch flipped zero Transactional/Commercial rows, all three were Informational) |
-| Informational + Comparison remaining | 267 |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 381 remain after the 2026-08-22 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~117 (84 flipped to Published — see [Sync log](#sync-log); the 2026-08-21 and 2026-08-22 batches each flipped zero Transactional/Commercial rows, all six were Informational) |
+| Informational + Comparison remaining | 264 |
 
-Completion % = Published ÷ (Published + Remaining) = 143 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-21.
+Completion % = Published ÷ (Published + Remaining) = 146 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-22.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (110/500 = 22.0%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 26.0% is "how much of everything we've
-ever identified is live," the registry's 22.0% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (119/500 = 23.8%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 27.7% is "how much of everything we've
+ever identified is live," the registry's 23.8% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -1921,6 +1921,71 @@ newest entry at the end (entries run oldest first, matching the order they were 
     `glass recycling dubai`, the next open row after this batch. Clusters 08, 09 and 10 remain open at Priority 3
     (Informational rows only) if a future session prefers a different cluster.
 
+- **2026-08-22** — Published ART-144 `glass-recycling-dubai` (**C07 #12**, Priority 3), ART-145
+  `textile-recycling-dubai` (**C07 #15**, Priority 3) and ART-146 `mobile-phone-recycling-dubai` (**C07 #16**,
+  Priority 3). All three flipped `Not Published` → `Published`. Summary updated: Published 143→146, Remaining
+  384→381, Completion 27.1%→27.7%; the registry's roadmap-progress figure moves 116→119 of 500 (23.2%→23.8%).
+  - Selection order: the previous entry flagged Cluster 07 continuing in row order from #12, and #12 was taken
+    exactly as flagged. **Three rows between #12 and #16 were checked in the same session and found blocked**, and
+    have been annotated in the cluster table rather than left as clean rows for a future session to rediscover:
+    - **C07 #13 `metal recycling dubai`** — blocked by the live `scrap-metal-removal-dubai`, which carries "metal
+      recycling Dubai" as a **verbatim tag**, has "Metal Collection & Recycling" in its `seoTitle`, and has a
+      dedicated H2 "Where Dubai Scrap Metal Actually Goes". Same title-tag-plus-dedicated-H2 block that closed
+      C05 #42 on 2026-08-21. **Suppression candidate**, expansion candidate for that article.
+    - **C07 #14 `cardboard recycling dubai`** — blocked by ART-142 `paper-recycling-dubai`, published only the day
+      before. The 2026-08-21 entry recorded that ART-142 "does not consume" this row; a direct re-read of the
+      shipped article shows otherwise. ART-142 carries "cardboard recycling Dubai" as a **verbatim tag**, its
+      `quickAnswer` and CTA heading both read "paper and cardboard", it has a dedicated inline image and caption
+      about baled cardboard, an FAQ on food-stained cardboard, and a flattening step in its preparation `ol`.
+      That is past the materially-deeper-coverage bar by some distance. **Suppression candidate.** Process note:
+      the previous session's "stays open" call was made from the outline rather than from the shipped text — when
+      a sibling row is declared still-open in a sync entry, re-verify it against the actual article before writing.
+    - **C07 #17 `battery recycling dubai`** — blocked by ART-088 `battery-disposal-dubai`, which carries
+      "household battery recycling Dubai" as a **verbatim tag**. Consistent with the existing ART-085/087/088
+      guardrail row. **Suppression candidate.**
+  - **ART-144 was checked hard against ART-090** `recycling-services-dubai` and its two new siblings before
+    writing. ART-090 gives "plastics and glass" one combined `groups` entry with no container-versus-non-container
+    distinction, and zero "glass recycling" hits exist as a phrase anywhere in `blogContent.ts`,
+    `serviceContent.ts` or `areaContent.ts`. Glass previously appeared only inside the recurring "cardboard, paper,
+    plastics, glass and metals" boilerplate list in general waste articles. The article is organised around the
+    fact that drinking glasses, ovenware, mirrors, panes, bulbs and ceramics are **not** container glass and
+    downgrade a whole batch, which no existing page states. Its Dubai mechanic is weight-not-volume (a glass bag is
+    the one recycling stream that cannot go down a stairwell when a tower's service lift is out), deliberately
+    inverting ART-142's heat angle by noting glass is the one stream a Dubai summer cannot degrade.
+  - **ART-145 was checked hard against `house-clearance-charity-donation-dubai` and `bedroom-clearance-dubai`.**
+    The first owns the donation half (which charities take what, booking a collection round ahead of a clearance);
+    the second routes used bedding to textile recycling in a single line. "Textile recycling" appears four times
+    sitewide, all as passing in-body mentions, never as a tag, title, `seoTitle` or H2. ART-145 sits on the
+    donate-versus-recycle axis already codified in the guardrails table and hands the donation half back by in-body
+    link in its opening section. It deliberately does **not** take "shoe recycling" as a tag or heading, so
+    **C07 #26 `shoe recycling dubai` stays open** as a narrower sibling row — footwear appears in one neutral table
+    row and one preparation step only. (Per the ART-142/#14 lesson above, that call was made from the drafted text,
+    not the outline.)
+  - **ART-146 was checked against three adjacent articles.** ART-027 `electronics-disposal-dubai` is the umbrella
+    and has no phone-specific H2, mentioning "mobile phone" exactly once in an alt text; it already has item-level
+    children in `tv-disposal-dubai` and `computer-disposal-dubai`, which is the precedent ART-146 follows.
+    `how-to-dispose-of-electronics-legally-in-dubai` is the Cluster 10 regulation angle. Most importantly,
+    `data-destruction-office-electronics-dubai` is scoped to **office** devices and corporate audit trails, giving
+    desk handsets and conference phones one bullet each; ART-146 is the household counterpart, owning the drawer of
+    retired personal handsets and the cloud-account unlink that a factory reset alone does not achieve. A planned
+    standalone swollen-battery H2 was **dropped during drafting** once ART-088's H2 "Batteries That Are Still
+    Inside Something" was found to already own sealed lithium packs in phones; it was folded into one table row
+    plus one deferential paragraph linking up to ART-088.
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run and passed with **0 failures on the first mechanical run**, the
+    first batch since 2026-08-18 to need no fix pass for §17 filler words or structural variety (both were treated
+    as drafting constraints rather than post-hoc checks). Build green, 0 em dashes, 0 banned words, 0 banned CTA
+    phrases, all links/images/metadata verified unique; all 9 new images additionally cleared a perceptual-signature
+    check against all 456 pre-existing blog images with 0 suspects. See `ARTICLE_REGISTRY.md` ART-144/145/146 notes
+    for the full QA gate and image sourcing report, including a new standing **cultural-tone filter**: glass and
+    drinks-related image searches skew heavily to wine and beer bottles, which are the wrong illustration for a UAE
+    readership regardless of licence.
+  - **Next up**: Cluster 07 continues in row order from **#18 `composting at home in dubai`**, the next open row
+    after this batch (#17 is now blocked). Note that #33 `food waste composting dubai` is a close sibling of #18 and
+    should be checked against whatever #18 ships as. #19 `recycling bins for apartments dubai` should also be
+    checked against ART-097 `waste-segregation-at-home-dubai`, whose H2 "Where the Bins Physically Go" already
+    consumed #41. Clusters 08, 09 and 10 remain open at Priority 3 (Informational rows only) if a future session
+    prefers a different cluster.
+
 ---
 
 ## Cannibalization guardrails
@@ -2003,6 +2068,13 @@ newest entry at the end (entries run oldest first, matching the order they were 
 | how to plan an office clearance (ART-096) | office clearance for small business (ART-141) | Both live and split by *business scale*. A assumes four internal departments (facilities, IT, HR, finance) and an eight-week runway counted back from the handback date. B is the opposite case: one person covering all four roles on a runway of days rather than months, opening with that exact contrast and linking up to A rather than restating its timeline mechanics (added 2026-08-21). |
 | office clearance dubai (ART-057) | landlord requirements for vacating an office (C05 #42) | ART-057 carries "vacating an office Dubai" as a verbatim tag and a dedicated H2 "What the Landlord Expects Back" with its own what-stays/what-goes `table`. Suppression candidate pointing at `/blog/office-clearance-dubai` (checked 2026-08-21). |
 | recycling services dubai (ART-090) | paper recycling dubai (ART-142) / plastic recycling dubai (ART-143) | All three live. A owns the **booked-collection** level: the four material streams as one `groups` block, covering what a sorted pickup includes and how to book it. B and C are item-level deep dives one tier below A, each scoped to a single material's own mechanics, paper's heat/humidity/contamination rules and plastic's rigid-versus-soft-film split, that A does not attempt for either material. Same umbrella-and-children shape as `hazardous household waste disposal dubai` (ART-085) and its paint/battery children. B and C also cross-link to each other as siblings rather than duplicating content (added 2026-08-21). |
+| recycling services dubai (ART-090) | glass recycling dubai (ART-144) | Both live, and the third material-level child under A after ART-142 and ART-143. A gives "plastics and glass" one combined `groups` entry; B owns the container-versus-non-container distinction (drinking glasses, ovenware, mirrors, panes, bulbs and ceramics are not container glass) and the weight-not-volume access problem, neither of which A attempts. B links up to A rather than restating its booking mechanics (added 2026-08-22). |
+| paper recycling dubai (ART-142) | cardboard recycling dubai (C07 #14) | A carries "cardboard recycling Dubai" as a verbatim tag, reads "paper and cardboard" in both its `quickAnswer` and CTA heading, and devotes an inline image, a caption, an FAQ and a preparation step to cardboard specifically. B = **blocked**; expansion candidate for A, not a new article. This reverses the 2026-08-21 note that B stayed open, which was written from A's outline rather than its shipped text (corrected 2026-08-22). |
+| scrap metal removal dubai (live) | metal recycling dubai (C07 #13) | A carries "metal recycling Dubai" as a verbatim tag, "Metal Collection & Recycling" in its `seoTitle`, and a dedicated H2 "Where Dubai Scrap Metal Actually Goes". B = **blocked**; expansion candidate for A (found 2026-08-22). |
+| house clearance charity donation dubai (ART-138-era) | textile recycling dubai (ART-145) | Both live and split on the Cluster 06/07 axis. A is the donation logistics: which charities accept what, and booking a collection round before the clearance date. B is what happens to fabric nobody will wear again, including the fibre routes and the mildew line that both streams refuse. B hands the donation half back to A by in-body link in its opening section (added 2026-08-22). |
+| electronics disposal dubai (ART-027) | mobile phone recycling dubai (ART-146) | Both live, umbrella and item-level child, the same shape as A's existing children `tv-disposal-dubai` and `computer-disposal-dubai`. A has no phone-specific H2 and mentions "mobile phone" once, in an alt text. B owns the household drawer of retired handsets, the materials inside one, and the cloud-account unlink (added 2026-08-22). |
+| data destruction for office electronics (ART-140-era) | mobile phone recycling dubai (ART-146) | Both live and split by *actor and device class*. A is a business clearing dozens of office devices, with audit trails and destruction certificates, giving desk handsets and conference phones one bullet each. B is one person clearing personal handsets, where the blocking step is signing out of the cloud account rather than certifying destruction. B links across to A for the business case (added 2026-08-22). |
+| battery disposal dubai (ART-088) | mobile phone recycling dubai (ART-146) | Both live. A owns loose household cells and already has a dedicated H2 "Batteries That Are Still Inside Something" covering sealed lithium packs in phones. B therefore carries **no** battery H2: a planned one was dropped during drafting and folded into a single table row plus one paragraph linking up to A. C07 #17 `battery recycling dubai` stays blocked by A's verbatim tag (added 2026-08-22). |
 
 ## Brand-policy keywords that remain skipped
 
@@ -2477,12 +2549,12 @@ feeds link equity upward into Clusters 01, 02 and 06.
 | 9 | e waste recycling dubai | Informational | High | 2 | Not Published (**checked and skipped 2026-08-04** — the same block that closed C03 #4 and #19. ART-027 `electronics-disposal-dubai` carries both "e-waste disposal Dubai" and "electronic waste recycling Dubai" as verbatim tags, has "Recycling" in its `seoTitle`, and has a dedicated H2 "Where Your Old Electronics Go: Recycling and Recovery". Expansion candidate for ART-027) |
 | 10 | paper recycling dubai | Informational | Medium | 3 | Published (shipped 2026-08-21 as ART-142 `paper-recycling-dubai`. Checked against ART-090 `recycling-services-dubai`, whose `groups` block gives paper and card one combined entry at the level of what a booked collection covers. This article is scoped to a different question, what happens to paper specifically and how to prepare it, including a Dubai heat/humidity section ART-090 does not attempt. Zero "paper recycling" hits as a tag, title, `seoTitle` or dedicated H2 anywhere before this session, confirmed by grep. Does not consume C07 #14 "cardboard recycling dubai", which stays open as a narrower sibling row) |
 | 11 | plastic recycling dubai | Informational | Medium | 3 | Published (shipped 2026-08-21 as ART-143 `plastic-recycling-dubai`, paired with ART-142 in the same batch on the ART-087/ART-088 item-level-sibling precedent. Organised around the rigid-versus-soft-film split, which ART-090 does not attempt since it treats "plastics and glass" as one combined entry. States that Dubai restricted single-use plastic shopping bags in 2024 as its one specific local-policy fact, phrased without naming any authority, per the §21 no-fines/no-authority-name rule. Zero "plastic recycling" hits as a tag, title, `seoTitle` or dedicated H2 anywhere before this session, confirmed by grep) |
-| 12 | glass recycling dubai | Informational | Medium | 3 | Not Published |
-| 13 | metal recycling dubai | Informational | Medium | 3 | Not Published |
-| 14 | cardboard recycling dubai | Informational | Medium | 3 | Not Published |
-| 15 | textile recycling dubai | Informational | Medium | 3 | Not Published |
-| 16 | mobile phone recycling dubai | Informational | Medium | 3 | Not Published |
-| 17 | battery recycling dubai | Informational | Medium | 3 | Not Published |
+| 12 | glass recycling dubai | Informational | Medium | 3 | Published (shipped 2026-08-22 as ART-144 `glass-recycling-dubai`, the third material-stream sibling after ART-142 and ART-143. Zero "glass recycling" hits as a phrase anywhere in `blogContent.ts`, `serviceContent.ts` or `areaContent.ts` before this session, confirmed by grep; glass appeared only inside the recurring "cardboard, paper, plastics, glass and metals" boilerplate list. Differentiated from ART-090, which gives "plastics and glass" one combined `groups` entry. Organised around the container-versus-non-container distinction: drinking glasses, ovenware, mirrors, panes, bulbs and ceramics all downgrade a batch. Dubai mechanic is weight-not-volume and tower service-lift access, deliberately inverting ART-142's heat angle. Does not consume C07 #25 "aluminium can recycling dubai", which stays open) |
+| 13 | metal recycling dubai | Informational | Medium | 3 | Not Published (**checked and skipped 2026-08-22** — blocked by the live `scrap-metal-removal-dubai`, which carries "metal recycling Dubai" as a verbatim tag, has "Metal Collection & Recycling" in its `seoTitle`, and has a dedicated H2 "Where Dubai Scrap Metal Actually Goes". Same title-tag-plus-dedicated-H2 block that closed C05 #42. **Suppression candidate**, expansion candidate for that article) |
+| 14 | cardboard recycling dubai | Informational | Medium | 3 | Not Published (**checked and skipped 2026-08-22, reversing the 2026-08-21 "stays open" call** — ART-142 `paper-recycling-dubai` carries "cardboard recycling Dubai" as a verbatim tag, its `quickAnswer` and CTA heading both read "paper and cardboard", and it has a dedicated inline image and caption about baled cardboard, an FAQ on food-stained cardboard, and a flattening step in its preparation `ol`. The earlier call was made from the outline rather than the shipped text. **Suppression candidate**, expansion candidate for ART-142) |
+| 15 | textile recycling dubai | Informational | Medium | 3 | Published (shipped 2026-08-22 as ART-145 `textile-recycling-dubai`. Checked against `house-clearance-charity-donation-dubai`, which owns the donation half, and `bedroom-clearance-dubai`, which routes used bedding to textile recycling in a single line. "Textile recycling" appears four times sitewide, all passing in-body mentions, never as a tag, title, `seoTitle` or H2. Sits on the donate-versus-recycle axis already in the guardrails table and hands the donation half back by in-body link. Dubai mechanic is heat-plus-humidity storage failure: a bag left over a summer mildews, and mildew is refused by both streams. Does not consume C07 #26 "shoe recycling dubai", which stays open — footwear appears in one neutral table row and one preparation step only, verified against the drafted text) |
+| 16 | mobile phone recycling dubai | Informational | Medium | 3 | Published (shipped 2026-08-22 as ART-146 `mobile-phone-recycling-dubai`, an item-level child of ART-027 `electronics-disposal-dubai` on the same precedent as `tv-disposal-dubai` and `computer-disposal-dubai`. ART-027 has no phone-specific H2 and mentions "mobile phone" once, in an alt text. Distinct from `data-destruction-office-electronics-dubai`, which is scoped to office devices and corporate audit trails; ART-146 is the household drawer and the cloud-account unlink a factory reset alone does not achieve. A planned swollen-battery H2 was dropped during drafting once ART-088 was found to own sealed lithium packs in phones, and folded into one table row linking up to it) |
+| 17 | battery recycling dubai | Informational | Medium | 3 | Not Published (**checked and skipped 2026-08-22** — ART-088 `battery-disposal-dubai` carries "household battery recycling Dubai" as a verbatim tag, consistent with the existing ART-085/087/088 guardrail row. **Suppression candidate**, expansion candidate for ART-088) |
 | 18 | composting at home in dubai | Informational | Medium | 3 | Not Published |
 | 19 | recycling bins for apartments dubai | Informational | Medium | 3 | Not Published |
 | 20 | recycling rewards programs uae | Informational | Medium | 3 | Not Published |
