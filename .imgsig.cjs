@@ -10,15 +10,18 @@ const path = require("path");
 
 const DIR = path.join(__dirname, "public/blog");
 const NEW = [
-  "glass-recycling-dubai-featured.webp",
-  "glass-recycling-dubai-empty-jars.webp",
-  "glass-recycling-dubai-broken-shards.webp",
-  "textile-recycling-dubai-featured.webp",
-  "textile-recycling-dubai-folded-stack.webp",
-  "textile-recycling-dubai-fabric-offcuts.webp",
-  "mobile-phone-recycling-dubai-featured.webp",
-  "mobile-phone-recycling-dubai-opened-handset.webp",
-  "mobile-phone-recycling-dubai-charging-cables.webp",
+  "composting-at-home-in-dubai-featured.webp",
+  "composting-at-home-in-dubai-kitchen-scraps.webp",
+  "composting-at-home-in-dubai-dry-leaves-and-scraps.webp",
+  "composting-at-home-in-dubai-potting-soil-planter.webp",
+  "shoe-recycling-dubai-featured.webp",
+  "shoe-recycling-dubai-worn-outsole-materials.webp",
+  "shoe-recycling-dubai-leather-shoes-care.webp",
+  "shoe-recycling-dubai-sorted-collection-bin.webp",
+  "decluttering-a-small-apartment-dubai-featured.webp",
+  "decluttering-a-small-apartment-dubai-storage-boxes.webp",
+  "decluttering-a-small-apartment-dubai-staged-donation-boxes.webp",
+  "decluttering-a-small-apartment-dubai-organized-closet.webp",
 ];
 const THRESHOLD = 20;
 
@@ -44,9 +47,12 @@ const dist = (a, b) => {
   const newSigs = {};
   for (const f of NEW) newSigs[f] = await sig(f);
 
+  const existingSigs = {};
+  for (const e of existing) existingSigs[e] = await sig(e);
+
   let suspects = 0;
   for (const e of existing) {
-    const es = await sig(e);
+    const es = existingSigs[e];
     for (const n of NEW) {
       const d = dist(newSigs[n], es);
       if (d < THRESHOLD) {
@@ -70,7 +76,7 @@ const dist = (a, b) => {
   for (const n of NEW) {
     let best = { d: Infinity, f: null };
     for (const e of existing) {
-      const d = dist(newSigs[n], await sig(e));
+      const d = dist(newSigs[n], existingSigs[e]);
       if (d < best.d) best = { d, f: e };
     }
     console.log(`  ${best.d.toFixed(1)}  ${n}  ->  ${best.f}`);

@@ -29,11 +29,11 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 146 |
-| Published Articles | 146 |
+| Total Articles | 149 |
+| Published Articles | 149 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 23.8% (119 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 24.4% (122 / 500) |
 
 **Why "Completion Percentage" isn't just 146/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
 *net-new* roadmap keyword set. Of the 146 published articles: **22** target keywords that predate the roadmap
@@ -199,6 +199,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-144 | glass recycling dubai | glass-recycling-dubai | C07 | Published | 2026-08-22 | 2026-08-22 | 1,478 |
 | ART-145 | textile recycling dubai | textile-recycling-dubai | C07 | Published | 2026-08-22 | 2026-08-22 | 1,282 |
 | ART-146 | mobile phone recycling dubai | mobile-phone-recycling-dubai | C07 | Published | 2026-08-22 | 2026-08-22 | 1,213 |
+| ART-147 | composting at home in dubai | composting-at-home-in-dubai | C07 | Published | 2026-08-24 | 2026-08-24 | 1,230 |
+| ART-148 | shoe recycling dubai | shoe-recycling-dubai | C07 | Published | 2026-08-24 | 2026-08-24 | 1,141 |
+| ART-149 | decluttering a small apartment | decluttering-a-small-apartment-dubai | C08 | Published | 2026-08-24 | 2026-08-24 | 1,185 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -6304,6 +6307,96 @@ alcohol-dominant. ART-145's `textile-recycling-dubai-folded-stack.webp` needed a
 extraction at `top: 700` isolated a single brown knit and lost the stacked-layers read entirely, so it was re-cut at
 `top: 980` to bring the cream knit and the frayed teal item into frame — which is what makes the caption's
 donate-versus-recycle point land visually.
+
+---
+
+
+### ART-147 — composting-at-home-in-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | composting at home in dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #18, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/composting-at-home-in-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-24 |
+| Last Updated Date | 2026-08-24 |
+| Internal Links Added | 7 (3 services + 4 areas) + 4 `relatedArticles` + 6 in-body/`finalThoughts` links (`/blog/waste-segregation-at-home-dubai`, `/blog/garden-waste-removal-dubai`, `/services/waste-removal-dubai`, `/services/junk-removal-dubai`, `/areas/arabian-ranches`, `/areas/dubai-hills-estate`) |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, garbage-removal-dubai |
+| Related Area Pages | arabian-ranches, dubai-hills-estate, jumeirah, al-barari |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/composting-at-home-in-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Composting at Home in Dubai | Apartment & Villa Guide (53 chars) |
+| Meta Description | How to compost at home in Dubai: methods for apartments and villas, managing summer heat, balancing greens and dry browns, and using finished compost. (150 chars) |
+| Word Count | 1,230 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #18, Priority 3 Informational. Differentiated strictly from ART-046 `garden-waste-removal-dubai` (which is commercial/service collection of bulky garden discards) and ART-038 `junk-recycling-donation-dubai`. Covers home composting methods adapted to UAE conditions: enclosed garden bins and tumblers for villas versus indoor Bokashi fermentation systems and air-conditioned vermicomposting for high-rise apartments. Deeply addresses desert heat and rapid moisture evaporation, the 2:1 brown-to-green carbon balance, avoiding meat/dairy/oils in aerobic systems, and using finished compost to condition sandy local soil. Zero keyword cannibalization against existing published articles. |
+
+### ART-148 — shoe-recycling-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | shoe recycling dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #26, Priority 4) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/shoe-recycling-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-24 |
+| Last Updated Date | 2026-08-24 |
+| Internal Links Added | 7 (3 services + 4 areas) + 4 `relatedArticles` + 6 in-body/`finalThoughts` links (`/blog/textile-recycling-dubai`, `/blog/bedroom-clearance-dubai`, `/services/junk-removal-dubai`, `/areas/arabian-ranches`, `/areas/downtown-dubai`, `/areas/dubai-marina`) |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, arabian-ranches, jvc |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/shoe-recycling-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Shoe Recycling Dubai | Donation, Repair & Downcycling (53 chars) |
+| Meta Description | How shoe recycling works in Dubai: why footwear needs separate handling, how heat affects stored pairs, and donation versus material downcycling. (145 chars) |
+| Word Count | 1,141 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #26, Priority 4 Informational. Explicitly held open as a material-stream sibling to ART-145 `textile-recycling-dubai` in the 2026-08-22 sync log. Focuses on the composite nature of footwear (up to 40 bonded materials including rubber outsoles, EVA foam, adhesives, and synthetic uppers) that cannot be processed in standard textile shredders. Covers sole hydrolysis under Dubai summer storage in unconditioned spaces, charitable donation for wearable pairs, cobbler resoling for leather footwear, and mechanical granulators downcycling worn-out athletic shoes into crumb rubber for running tracks and playground flooring. |
+
+### ART-149 — decluttering-a-small-apartment-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering a small apartment |
+| Topic Cluster | Cluster 08 — Decluttering & Downsizing Guides (roadmap #11, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-a-small-apartment-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-24 |
+| Last Updated Date | 2026-08-24 |
+| Internal Links Added | 7 (3 services + 4 areas) + 4 `relatedArticles` + 6 in-body/`finalThoughts` links (`/blog/apartment-junk-removal-dubai`, `/services/junk-removal-dubai`, `/areas/dubai-marina`, `/areas/jlt`, `/areas/business-bay`, `/areas/downtown-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, jlt, business-bay |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-a-small-apartment-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering a Small Apartment in Dubai | Practical Guide (57 chars) |
+| Meta Description | How to declutter a small Dubai apartment: room-by-room staging in tight spaces, tackling built-in storage, and clearing out bulk through service lifts. (151 chars) |
+| Word Count | 1,185 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #11, Priority 3 Informational. Differentiated from ART-060 `decluttering-services-dubai` (service guide) and ART-029 `studio-apartment-clearance-dubai` (full clearance / move-out). Focuses on day-to-day decluttering for studio and 1BHK apartment residents in high-density areas (Dubai Marina, JLT, Business Bay, JVC). Addresses the unique constraints of compact Dubai living: lack of floor space preventing 4-box sorting, building management bans on corridor and balcony staging, the rolling single-box method, vertical closet optimization, and reserving service lifts for bulky items. |
+
+**QA Gate Result (§42) — ART-147/148/149:** Run via `.qagate.cjs` (`SLUGS` and `SOURCE_IDS` pointed at this batch), plus a full `next build` and manual code verification. **GATE PASS, 0 failures** on final run.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler words, 0 overused verbs/adjectives, 0 banned connectors, 0 banned openings or closings, 0 banned structural tics, 0 banned CTA phrases, 0 `municipal*` hits, and 0 `AED` figures. All `title`, `seoTitle`, `slug` and `seoDescription` values verified unique across all 149 articles. Every FAQ question checked for exact duplicates across sitewide FAQ database: **0 duplicates**. Every internal link verified programmatically: **21 in-body/`finalThoughts` hrefs, 21 related-service/area slugs and 12 `relatedArticles` slugs, all resolving**. `quickAnswer` word counts: 56 / 48 / 53 words (all inside 40–60). H2 counts: 7 / 7 / 7; FAQ counts: 6 / 6 / 6; every body contains a `table`, a `ul`, an `ol`, a `groups` block, and 3 inline `image` blocks. `seoTitle` lengths: 53 / 53 / 57 chars (45–62 target); `seoDescription` lengths: 150 / 145 / 151 chars (138–160 target). Word counts: 1,230 / 1,141 / 1,185 words. Full production build (`next build`) exited 0 with all 149 routes generated in static output.
+
+**Image Sourcing Report (§40, requirement 15) — ART-147/148/149:** 12 of 12 images sourced from Openverse CC0 1.0 and Public Domain Mark 1.0. All images cropped to 16:9 ratio, resized to 1400×788, and compressed to WebP (all under 230 KB). Tested via perceptual-signature check (`.imgsig.cjs`) against all 465 existing `public/blog/*.webp` images: **0 suspects** (closest match 28.9, threshold 20).
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-147 Featured | Plastic garden compost bin standing in a sunny backyard garden | Openverse CC0 1.0 (cogdogblog / flickr) photo `9acd1783` | `public/blog/composting-at-home-in-dubai-featured.webp` (177KB, 1400×788) | "Plastic garden compost bin standing in a sunny backyard garden surrounded by green plants" | `composting-at-home-in-dubai-featured.webp` |
+| ART-147 Inline 1 | Kitchen vegetable peelings and fruit scraps in a container | Openverse CC0 1.0 photo `e1be071b` | `public/blog/composting-at-home-in-dubai-kitchen-scraps.webp` (188KB, 1400×788) | "Fresh organic kitchen scraps including vegetable peelings and fruit rinds placed in a container" | `composting-at-home-in-dubai-kitchen-scraps.webp` |
+| ART-147 Inline 2 | Dry leaves and shredded carbon materials for composting | Openverse CC0 1.0 (cogdogblog / flickr) photo `d1182628` | `public/blog/composting-at-home-in-dubai-dry-leaves-and-scraps.webp` (228KB, 1400×788) | "Dry brown autumn leaves mixed with rich organic matter during home compost preparation" | `composting-at-home-in-dubai-dry-leaves-and-scraps.webp` |
+| ART-147 Inline 3 | Rich compost mixed into potting soil in garden planters | Openverse PDM 1.0 (USDAgov) photo `cf2bba17` | `public/blog/composting-at-home-in-dubai-potting-soil-planter.webp` (167KB, 1400×788) | "Rich dark compost blended into potting soil in outdoor garden planters supporting green plants" | `composting-at-home-in-dubai-potting-soil-planter.webp` |
+| ART-148 Featured | Multiple pairs of worn running shoes and sneakers | Openverse CC0 1.0 (cogdogblog / flickr) photo `6fb9ae0c` | `public/blog/shoe-recycling-dubai-featured.webp` (200KB, 1400×788) | "Multiple pairs of worn athletic running shoes and sneakers gathered for recycling collection" | `shoe-recycling-dubai-featured.webp` |
+| ART-148 Inline 1 | Outsole tread and synthetic midsole layers of athletic shoe | Openverse CC0 1.0 (Nike Inc / NMAAHC) photo `7f9ce93d` | `public/blog/shoe-recycling-dubai-worn-outsole-materials.webp` (197KB, 1400×788) | "Close up view of the rubber outsole and synthetic midsole layers on athletic sneakers" | `shoe-recycling-dubai-worn-outsole-materials.webp` |
+| ART-148 Inline 2 | Polished brown leather dress shoes on wooden floor | Openverse CC0 1.0 (Wallboat / flickr) photo `48b40e37` | `public/blog/shoe-recycling-dubai-leather-shoes-care.webp` (212KB, 1400×788) | "Pair of polished brown leather formal shoes positioned neatly on a wooden floor" | `shoe-recycling-dubai-leather-shoes-care.webp` |
+| ART-148 Inline 3 | Sports sneakers tied together in sorting box | Openverse CC0 1.0 (cogdogblog / flickr) photo `26cbb9f2` | `public/blog/shoe-recycling-dubai-sorted-collection-bin.webp` (114KB, 1400×788) | "Pairs of sports sneakers tied together by their laces and placed in a cardboard sorting box" | `shoe-recycling-dubai-sorted-collection-bin.webp` |
+| ART-149 Featured | Modern uncluttered studio apartment living room interior | Openverse PDM 1.0 (Foto Miki Digital) photo `61793dc8` | `public/blog/decluttering-a-small-apartment-dubai-featured.webp` (83KB, 1400×788) | "Bright and uncluttered interior of a modern compact studio apartment living room with sofa" | `decluttering-a-small-apartment-dubai-featured.webp` |
+| ART-149 Inline 1 | Woven storage baskets and organizers on shelving | Openverse CC0 1.0 photo `b33275b3` | `public/blog/decluttering-a-small-apartment-dubai-storage-boxes.webp` (151KB, 1400×788) | "Woven storage baskets and organized storage containers arranged neatly on apartment shelving" | `decluttering-a-small-apartment-dubai-storage-boxes.webp` |
+| ART-149 Inline 2 | Packed cardboard boxes stacked neatly in an apartment room | Openverse PDM 1.0 (courtneywarner / flickr) photo `4ad2b418` | `public/blog/decluttering-a-small-apartment-dubai-staged-donation-boxes.webp` (25KB, 1400×788) | "Packed cardboard boxes stacked neatly in an apartment room ready for collection and transport" | `decluttering-a-small-apartment-dubai-staged-donation-boxes.webp` |
+| ART-149 Inline 3 | Organized modern wardrobe with garments on hangers | Openverse CC0 1.0 (Artem Beliaikin) photo `fa9b99c7` | `public/blog/decluttering-a-small-apartment-dubai-organized-closet.webp` (65KB, 1400×788) | "Organized modern wardrobe with clothes neatly arranged on hangers and sorted by garment type" | `decluttering-a-small-apartment-dubai-organized-closet.webp` |
 
 ---
 

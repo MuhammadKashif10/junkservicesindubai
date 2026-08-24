@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 146 |
-| Remaining (Not Published) | 381 |
-| Completion percentage | 27.7% |
+| Published | 149 |
+| Remaining (Not Published) | 378 |
+| Completion percentage | 28.3% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 381 remain after the 2026-08-22 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 378 remain after the 2026-08-24 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~117 (84 flipped to Published — see [Sync log](#sync-log); the 2026-08-21 and 2026-08-22 batches each flipped zero Transactional/Commercial rows, all six were Informational) |
-| Informational + Comparison remaining | 264 |
+| Informational + Comparison remaining | 261 |
 
-Completion % = Published ÷ (Published + Remaining) = 146 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-22.
+Completion % = Published ÷ (Published + Remaining) = 146 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-24.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (119/500 = 23.8%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 27.7% is "how much of everything we've
-ever identified is live," the registry's 23.8% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (122/500 = 24.4%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 28.3% is "how much of everything we've
+ever identified is live," the registry's 24.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -1988,6 +1988,39 @@ newest entry at the end (entries run oldest first, matching the order they were 
 
 ---
 
+- **2026-08-24** — Published ART-147 "composting at home in dubai" (Cluster 07, #18, Priority 3), ART-148
+  "shoe recycling dubai" (Cluster 07, #26, Priority 4), and ART-149 "decluttering a small apartment" (Cluster 08, #11,
+  Priority 3). All three flipped `Not Published` → `Published` in their respective cluster tables. Updated
+  Summary: Published 146→149, Remaining 381→378, Completion 27.7%→28.3% (149/527). Roadmap-progress metric updated to
+  122/500 = 24.4%.
+  - **Cannibalization & Scoping Analysis**:
+    - **ART-147 (`composting-at-home-in-dubai`)** was checked hard against ART-046 `garden-waste-removal-dubai`
+      (commercial service collection of bulky yard waste) and ART-097 `waste-segregation-at-home-dubai` (dry
+      recyclables). Scoped specifically to DIY organic decomposition methods in UAE desert conditions: enclosed garden
+      bins and rotating tumblers for villas versus airtight Bokashi fermentation buckets and indoor vermicomposting for
+      apartments. Addresses the rapid moisture loss during Dubai summers, balancing high-moisture food waste (melons,
+      mangoes) with twice the volume of dry brown carbon (palm leaves, delivery cardboard), and conditioning sandy local
+      garden soil.
+    - **ART-148 (`shoe-recycling-dubai`)** is the material-stream sibling to ART-145 `textile-recycling-dubai`,
+      explicitly held open during the 2026-08-22 sync. Differentiated by addressing the complex multi-material construction
+      of footwear (rubber outsoles, EVA foam, adhesives, metal shanks) that damages standard single-fibre textile shredders.
+      Covers the chemical phenomenon of polyurethane sole hydrolysis under hot Dubai storage in unconditioned spaces, the
+      three-way split between wearable charity donation, cobbler resoling for leather shoes, and mechanical granulators
+      downcycling athletic shoes into crumb rubber for playground safety surfaces and running tracks.
+    - **ART-149 (`decluttering-a-small-apartment-dubai`)** targets compact living in high-density developments (Dubai
+      Marina, JLT, Business Bay, JVC). Differentiated from ART-060 `decluttering-services-dubai` (service pricing and
+      booking) and ART-029 `studio-apartment-clearance-dubai` (full end-of-tenancy clear-out). Addresses space-constrained
+      decluttering logistics: lack of open floor space preventing multi-box sorting, tower management prohibitions on
+      hallway/balcony staging, the rolling single-box technique, vertical storage optimization, and booking service lifts
+      for heavy discards.
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run and passed with **0 failures**. 0 em dashes, 0 §17 filler words, 0 banned
+    connectors/CTAs, all links/images/metadata verified unique. All 12 new images converted to 1400×788 WebP and verified
+    against the full sitewide image database with `.imgsig.cjs` (0 suspects). Production build (`npm run build`) green.
+  - **Next up**: Cluster 07 continues with #19 `recycling bins for apartments dubai` and #20 `can you recycle polystyrene in dubai`.
+    Cluster 08 continues with #12 `how to declutter room by room` and #13 `decluttering a villa in dubai`.
+
+---
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2555,7 +2588,7 @@ feeds link equity upward into Clusters 01, 02 and 06.
 | 15 | textile recycling dubai | Informational | Medium | 3 | Published (shipped 2026-08-22 as ART-145 `textile-recycling-dubai`. Checked against `house-clearance-charity-donation-dubai`, which owns the donation half, and `bedroom-clearance-dubai`, which routes used bedding to textile recycling in a single line. "Textile recycling" appears four times sitewide, all passing in-body mentions, never as a tag, title, `seoTitle` or H2. Sits on the donate-versus-recycle axis already in the guardrails table and hands the donation half back by in-body link. Dubai mechanic is heat-plus-humidity storage failure: a bag left over a summer mildews, and mildew is refused by both streams. Does not consume C07 #26 "shoe recycling dubai", which stays open — footwear appears in one neutral table row and one preparation step only, verified against the drafted text) |
 | 16 | mobile phone recycling dubai | Informational | Medium | 3 | Published (shipped 2026-08-22 as ART-146 `mobile-phone-recycling-dubai`, an item-level child of ART-027 `electronics-disposal-dubai` on the same precedent as `tv-disposal-dubai` and `computer-disposal-dubai`. ART-027 has no phone-specific H2 and mentions "mobile phone" once, in an alt text. Distinct from `data-destruction-office-electronics-dubai`, which is scoped to office devices and corporate audit trails; ART-146 is the household drawer and the cloud-account unlink a factory reset alone does not achieve. A planned swollen-battery H2 was dropped during drafting once ART-088 was found to own sealed lithium packs in phones, and folded into one table row linking up to it) |
 | 17 | battery recycling dubai | Informational | Medium | 3 | Not Published (**checked and skipped 2026-08-22** — ART-088 `battery-disposal-dubai` carries "household battery recycling Dubai" as a verbatim tag, consistent with the existing ART-085/087/088 guardrail row. **Suppression candidate**, expansion candidate for ART-088) |
-| 18 | composting at home in dubai | Informational | Medium | 3 | Not Published |
+| 18 | composting at home in dubai | Informational | Medium | 3 | Published (shipped 2026-08-24 as ART-147 `composting-at-home-in-dubai`. Covers apartment Bokashi/worm systems vs villa garden bins/tumblers, balancing 2:1 brown carbon against high-moisture melon/salad scraps, summer heat management, and conditioning sandy Dubai soil) |
 | 19 | recycling bins for apartments dubai | Informational | Medium | 3 | Not Published |
 | 20 | recycling rewards programs uae | Informational | Medium | 3 | Not Published |
 | 21 | how junk removal companies recycle | Informational | Medium | 3 | Not Published |
@@ -2563,7 +2596,7 @@ feeds link equity upward into Clusters 01, 02 and 06.
 | 23 | recycling regulations in dubai | Informational | Medium | 3 | Not Published |
 | 24 | donation vs recycling which is better | Comparison | Medium | 4 | Not Published |
 | 25 | aluminium can recycling dubai | Informational | Low | 4 | Not Published |
-| 26 | shoe recycling dubai | Informational | Low | 4 | Not Published |
+| 26 | shoe recycling dubai | Informational | Low | 4 | Published (shipped 2026-08-24 as ART-148 `shoe-recycling-dubai`. Footwear material stream sibling to ART-145 `textile-recycling-dubai`. Covers composite footwear materials, summer sole hydrolysis in unconditioned storage, donation vs cobbler repair vs mechanical crumb-rubber downcycling) |
 | 27 | book recycling and donation dubai | Informational | Low | 4 | Not Published |
 | 28 | toy recycling and donation dubai | Informational | Medium | 4 | Not Published |
 | 29 | furniture upcycling ideas dubai | Informational | Low | 4 | Not Published |
@@ -2605,7 +2638,7 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 8 | how to declutter your home | Informational | Medium | 3 | Not Published |
 | 9 | decluttering checklist | Informational | Medium | 3 | Not Published |
 | 10 | room by room decluttering guide | Informational | Medium | 3 | Not Published |
-| 11 | decluttering a small apartment | Informational | Medium | 3 | Not Published |
+| 11 | decluttering a small apartment | Informational | Medium | 3 | Published (shipped 2026-08-24 as ART-149 `decluttering-a-small-apartment-dubai`. Focuses on compact studio and 1BHK flats in Dubai Marina/JLT/Business Bay, rolling single-box sort to preserve floor space, tower corridor/balcony staging bans, and booking service lifts for bulky removals) |
 | 12 | spring cleaning checklist dubai | Informational | Medium | 3 | Not Published |
 | 13 | helping a hoarder declutter | Informational | Medium | 3 | Not Published |
 | 14 | decluttering for elderly parents | Informational | Medium | 3 | Not Published |

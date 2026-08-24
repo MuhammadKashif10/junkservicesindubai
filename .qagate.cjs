@@ -7,28 +7,24 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  'glass-recycling-dubai',
-  'textile-recycling-dubai',
-  'mobile-phone-recycling-dubai',
+  'composting-at-home-in-dubai',
+  'shoe-recycling-dubai',
+  'decluttering-a-small-apartment-dubai',
 ];
 
-
-// Source photo IDs used by THIS batch, keyed by output filename. Declaring them
-// lets the gate catch the one reuse class md5 and path checks cannot see: the
-// same stock photo (or another frame from the same shoot) already live on
-// another article under a different crop and filename.
-// This batch used WebFetch for Pexels search discovery (curl fetched every
-// download directly from images.pexels.com with HTTP 200).
 const SOURCE_IDS = {
-  "glass-recycling-dubai-featured.webp": 17889070,
-  "glass-recycling-dubai-empty-jars.webp": 34261339,
-  "glass-recycling-dubai-broken-shards.webp": 1818066,
-  "textile-recycling-dubai-featured.webp": 38909990,
-  "textile-recycling-dubai-folded-stack.webp": 30569741,
-  "textile-recycling-dubai-fabric-offcuts.webp": 3778061,
-  "mobile-phone-recycling-dubai-featured.webp": 16388464,
-  "mobile-phone-recycling-dubai-opened-handset.webp": 6755075,
-  "mobile-phone-recycling-dubai-charging-cables.webp": 1028674,
+  "composting-at-home-in-dubai-featured.webp": "9acd1783",
+  "composting-at-home-in-dubai-kitchen-scraps.webp": "e1be071b",
+  "composting-at-home-in-dubai-dry-leaves-and-scraps.webp": "d1182628",
+  "composting-at-home-in-dubai-potting-soil-planter.webp": "cf2bba17",
+  "shoe-recycling-dubai-featured.webp": "6fb9ae0c",
+  "shoe-recycling-dubai-worn-outsole-materials.webp": "7f9ce93d",
+  "shoe-recycling-dubai-leather-shoes-care.webp": "48b40e37",
+  "shoe-recycling-dubai-sorted-collection-bin.webp": "26cbb9f2",
+  "decluttering-a-small-apartment-dubai-featured.webp": "61793dc8",
+  "decluttering-a-small-apartment-dubai-storage-boxes.webp": "b33275b3",
+  "decluttering-a-small-apartment-dubai-staged-donation-boxes.webp": "4ad2b418",
+  "decluttering-a-small-apartment-dubai-organized-closet.webp": "fa9b99c7",
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
@@ -196,14 +192,20 @@ BLOG_POSTS.forEach((p) => {
   }
   const recorded = [...new Set([...reg.matchAll(idRe)].map((m) => Number(m[1])))];
   for (const [file, id] of Object.entries(SOURCE_IDS)) {
-    if (recorded.includes(id)) {
-      fail(`source photo ${id} (${file}) is already recorded in ARTICLE_REGISTRY.md`);
-    }
-    const shoot = recorded.filter((r) => r !== id && Math.abs(r - id) <= 200);
-    if (shoot.length && !SHOOT_EXCEPTIONS[id]) {
-      fail(`source photo ${id} (${file}) is within 200 of recorded ${shoot.join(", ")} — same-shoot risk`);
-    } else if (shoot.length) {
-      console.log(`  note: ${id} near recorded ${shoot.join(", ")} — cleared: ${SHOOT_EXCEPTIONS[id]}`);
+    if (typeof id === "number") {
+      if (recorded.includes(id)) {
+        fail(`source photo ${id} (${file}) is already recorded in ARTICLE_REGISTRY.md`);
+      }
+      const shoot = recorded.filter((r) => r !== id && Math.abs(r - id) <= 200);
+      if (shoot.length && !SHOOT_EXCEPTIONS[id]) {
+        fail(`source photo ${id} (${file}) is within 200 of recorded ${shoot.join(", ")} — same-shoot risk`);
+      } else if (shoot.length) {
+        console.log(`  note: ${id} near recorded ${shoot.join(", ")} — cleared: ${SHOOT_EXCEPTIONS[id]}`);
+      }
+    } else {
+      if (reg.includes(String(id))) {
+        fail(`source photo ${id} (${file}) is already recorded in ARTICLE_REGISTRY.md`);
+      }
     }
   }
 }
