@@ -29,11 +29,11 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 149 |
-| Published Articles | 149 |
+| Total Articles | 152 |
+| Published Articles | 152 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 24.4% (122 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 25.0% (125 / 500) |
 
 **Why "Completion Percentage" isn't just 146/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
 *net-new* roadmap keyword set. Of the 146 published articles: **22** target keywords that predate the roadmap
@@ -202,6 +202,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-147 | composting at home in dubai | composting-at-home-in-dubai | C07 | Published | 2026-08-24 | 2026-08-24 | 1,230 |
 | ART-148 | shoe recycling dubai | shoe-recycling-dubai | C07 | Published | 2026-08-24 | 2026-08-24 | 1,141 |
 | ART-149 | decluttering a small apartment | decluttering-a-small-apartment-dubai | C08 | Published | 2026-08-24 | 2026-08-24 | 1,185 |
+| ART-150 | how to declutter your home | how-to-declutter-your-home-dubai | C08 | Published | 2026-08-25 | 2026-08-25 | 954 |
+| ART-151 | room by room decluttering guide | room-by-room-decluttering-guide-dubai | C08 | Published | 2026-08-25 | 2026-08-25 | 917 |
+| ART-152 | spring cleaning checklist dubai | spring-cleaning-checklist-dubai | C08 | Published | 2026-08-25 | 2026-08-25 | 935 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -6397,6 +6400,93 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-149 Inline 1 | Woven storage baskets and organizers on shelving | Openverse CC0 1.0 photo `b33275b3` | `public/blog/decluttering-a-small-apartment-dubai-storage-boxes.webp` (151KB, 1400×788) | "Woven storage baskets and organized storage containers arranged neatly on apartment shelving" | `decluttering-a-small-apartment-dubai-storage-boxes.webp` |
 | ART-149 Inline 2 | Packed cardboard boxes stacked neatly in an apartment room | Openverse PDM 1.0 (courtneywarner / flickr) photo `4ad2b418` | `public/blog/decluttering-a-small-apartment-dubai-staged-donation-boxes.webp` (25KB, 1400×788) | "Packed cardboard boxes stacked neatly in an apartment room ready for collection and transport" | `decluttering-a-small-apartment-dubai-staged-donation-boxes.webp` |
 | ART-149 Inline 3 | Organized modern wardrobe with garments on hangers | Openverse CC0 1.0 (Artem Beliaikin) photo `fa9b99c7` | `public/blog/decluttering-a-small-apartment-dubai-organized-closet.webp` (65KB, 1400×788) | "Organized modern wardrobe with clothes neatly arranged on hangers and sorted by garment type" | `decluttering-a-small-apartment-dubai-organized-closet.webp` |
+
+### ART-150 — how-to-declutter-your-home-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how to declutter your home |
+| Topic Cluster | Cluster 08 — Decluttering & Downsizing Guides (roadmap #8, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/how-to-declutter-your-home-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-25 |
+| Last Updated Date | 2026-08-25 |
+| Internal Links Added | 7 (4 services + 4 areas) + 4 `relatedArticles` + 3 in-body/`finalThoughts` links (`/services/junk-removal-dubai`, `/blog/decluttering-services-dubai`, `/services/furniture-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, jvc, arabian-ranches |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-to-declutter-your-home-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How to Declutter Your Home in Dubai \| Complete Action Plan (58 chars) |
+| Meta Description | How to declutter your home in Dubai: practical sorting rules, managing expatriate accumulation, building momentum, and organizing discard removal. (146 chars) |
+| Word Count | 954 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #8, Priority 3 Informational. Differentiated from ART-149 `decluttering-a-small-apartment-dubai` (compact flat focus) and ART-060 `decluttering-services-dubai` (service overview). This article covers the complete home decluttering process for any Dubai residence: the three-box sorting system (Keep/Donate/Discard), overcoming decision fatigue and emotional attachment, the 90-day utility test, managing bulky furniture and large household discards, and staging belongings for scheduled collection. |
+
+### ART-151 — room-by-room-decluttering-guide-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | room by room decluttering guide |
+| Topic Cluster | Cluster 08 — Decluttering & Downsizing Guides (roadmap #10, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/room-by-room-decluttering-guide-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-25 |
+| Last Updated Date | 2026-08-25 |
+| Internal Links Added | 7 (4 services + 4 areas) + 4 `relatedArticles` + 2 in-body/`finalThoughts` links (`/blog/decluttering-a-small-apartment-dubai`, `/services/house-clearance-dubai`) |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | dubai-marina, palm-jumeirah, jvc, business-bay |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/room-by-room-decluttering-guide-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Room-by-Room Decluttering Guide Dubai \| The Optimal Order (57 chars) |
+| Meta Description | The proven room-by-room sequence for decluttering Dubai homes: starting in quick-win zones, clearing main rooms, and clearing out dense storage areas. (150 chars) |
+| Word Count | 917 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #10, Priority 3 Informational. Differentiated from ART-150 `how-to-declutter-your-home-dubai` (sorting methodology focus) by providing a zone-sequenced approach: Zone 1 (entryways and bathrooms for momentum), Zone 2 (master bedrooms and built-in wardrobes), Zone 3 (kitchens, pantries, and dining areas), Zone 4 (living rooms and family spaces), and Zone 5 (high-density storage: storerooms, balconies, and garages). |
+
+### ART-152 — spring-cleaning-checklist-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | spring cleaning checklist dubai |
+| Topic Cluster | Cluster 08 — Decluttering & Downsizing Guides (roadmap #12, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/spring-cleaning-checklist-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-25 |
+| Last Updated Date | 2026-08-25 |
+| Internal Links Added | 7 (4 services + 4 areas) + 4 `relatedArticles` + 2 in-body/`finalThoughts` links (`/blog/room-by-room-decluttering-guide-dubai`, `/services/junk-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, jvc, the-springs |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/spring-cleaning-checklist-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Spring Cleaning Checklist Dubai \| Seasonal Home Reset Guide (59 chars) |
+| Meta Description | A seasonal spring cleaning and decluttering checklist for Dubai homes: clearing fine dust, servicing AC vents, outdoor patio care, and wardrobe resets. (151 chars) |
+| Word Count | 935 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #12, Priority 3 Informational. Differentiated from ART-150 and ART-151 by the seasonal timing angle: preparing Dubai homes before extreme summer heat. Covers four phases: deep dusting and AC vent preparation, balcony/patio/outdoor furniture reset, wardrobe and seasonal linen transition, and kitchen/bathroom appliance purge. Unique to this piece is the March-April timing guidance specific to UAE climate patterns and shamal dust season. |
+
+**QA Gate Result (§42) — ART-150/151/152:** Run via `.qagate.cjs` (`SLUGS` and `SOURCE_IDS` pointed at this batch), plus a full `next build` and manual code verification. **GATE PASS, 0 failures** on final run.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler words, 0 overused verbs/adjectives, 0 banned connectors, 0 banned openings or closings, 0 banned structural tics, 0 banned CTA phrases, 0 `municipal*` hits, and 0 `AED` figures. All `title`, `seoTitle`, `slug` and `seoDescription` values verified unique across all 152 articles. Every FAQ question checked for exact duplicates across sitewide FAQ database: **0 duplicates**. Every internal link verified programmatically: all related-service/area slugs and `relatedArticles` slugs resolving. `quickAnswer` word counts: 49 / 48 / 49 words (all inside 40–60). H2 counts: 5 / 6 / 6; FAQ counts: 6 / 6 / 6; every body contains a `table`, a `ul`, an `ol`, a `groups` block, a `quote` block, and 3 inline `image` blocks. `seoTitle` lengths: 58 / 57 / 59 chars (45–62 target); `seoDescription` lengths: 146 / 150 / 151 chars (138–160 target). Word counts: 954 / 917 / 935 words. Full production build (`next build`) exited 0 with all 152 routes generated in static output.
+
+**Image Sourcing Report (§40, requirement 15) — ART-150/151/152:** 12 of 12 images generated via AI image generation tool (16:9 aspect ratio). All images cropped to 1400×788 and compressed to WebP quality 80 (all under 160 KB). Tested via perceptual-signature check (`.imgsig.cjs`) against all 477 existing `public/blog/*.webp` images: **0 suspects** (closest match 37.9, threshold 20).
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-150 Featured | Woman sorting household items into labeled storage boxes in bright apartment | AI-generated image `299efaa7` | `public/blog/how-to-declutter-your-home-dubai-featured.webp` (110KB, 1400×788) | "Woman sitting on rug sorting household items into labeled storage boxes in a bright modern Dubai apartment" | `how-to-declutter-your-home-dubai-featured.webp` |
+| ART-150 Inline 1 | Three labeled fabric sorting bins (Keep/Donate/Discard) on wooden flooring | AI-generated image `49be0e10` | `public/blog/how-to-declutter-your-home-dubai-sorting-boxes.webp` (80KB, 1400×788) | "Three neatly labeled fabric sorting bins marked Keep, Donate, and Discard placed on wooden flooring inside an apartment" | `how-to-declutter-your-home-dubai-sorting-boxes.webp` |
+| ART-150 Inline 2 | Minimalist living room with tidy shelves and cream sectional | AI-generated image `2537f18c` | `public/blog/how-to-declutter-your-home-dubai-living-room-tidy.webp` (85KB, 1400×788) | "Modern minimalist living room in Dubai with tidy wooden shelves and comfortable cream sectional couch" | `how-to-declutter-your-home-dubai-living-room-tidy.webp` |
+| ART-150 Inline 3 | Labeled cardboard boxes stacked beside entryway for collection | AI-generated image `64157ec7` | `public/blog/how-to-declutter-your-home-dubai-donation-staging.webp` (64KB, 1400×788) | "Neatly packed and labeled cardboard boxes stacked beside entryway for scheduled donation and collection" | `how-to-declutter-your-home-dubai-donation-staging.webp` |
+| ART-151 Featured | Bright sunlit hallway opening into clean bedroom and living spaces | AI-generated image `aa3cb49e` | `public/blog/room-by-room-decluttering-guide-dubai-featured.webp` (85KB, 1400×788) | "Bright sunlit interior hallway in a home opening into clean and tidy bedroom and living spaces" | `room-by-room-decluttering-guide-dubai-featured.webp` |
+| ART-151 Inline 1 | Serene master bedroom with organized walk-in closet | AI-generated image `7524e688` | `public/blog/room-by-room-decluttering-guide-dubai-organized-bedroom.webp` (87KB, 1400×788) | "Serene master bedroom in a modern home with organized walk-in closet and clean wooden furnishings" | `room-by-room-decluttering-guide-dubai-organized-bedroom.webp` |
+| ART-151 Inline 2 | Modern kitchen with cleared quartz countertops and pantry jars | AI-generated image `e1b94f78` | `public/blog/room-by-room-decluttering-guide-dubai-kitchen-counter-clear.webp` (83KB, 1400×788) | "Spotless modern kitchen interior with cleared white quartz countertops and neatly organized glass pantry jars" | `room-by-room-decluttering-guide-dubai-kitchen-counter-clear.webp` |
+| ART-151 Inline 3 | Organized utility room with metal shelving and labeled bins | AI-generated image `8ef8669d` | `public/blog/room-by-room-decluttering-guide-dubai-storeroom-shelves.webp` (95KB, 1400×788) | "Organized home storage and utility room with heavy-duty metal shelving holding clear labeled storage bins" | `room-by-room-decluttering-guide-dubai-storeroom-shelves.webp` |
+| ART-152 Featured | Sunlit apartment living room during seasonal spring cleaning | AI-generated image `3fd92b72` | `public/blog/spring-cleaning-checklist-dubai-featured.webp` (112KB, 1400×788) | "Sunlit modern apartment living room during seasonal cleaning with microfiber cloths on wooden table" | `spring-cleaning-checklist-dubai-featured.webp` |
+| ART-152 Inline 1 | Person dusting ceiling AC linear slot vents with microfiber wand | AI-generated image `3467aaa0` | `public/blog/spring-cleaning-checklist-dubai-dusting-ac-vents.webp` (55KB, 1400×788) | "Close-up shot of a person using a blue microfiber wand to dust ceiling air conditioning linear slot vents" | `spring-cleaning-checklist-dubai-dusting-ac-vents.webp` |
+| ART-152 Inline 2 | Sunny Dubai balcony with clean wicker chairs and potted plants | AI-generated image `28d70fc2` | `public/blog/spring-cleaning-checklist-dubai-balcony-patio-furniture.webp` (157KB, 1400×788) | "Sunny Dubai apartment balcony with clean outdoor wicker chairs and green potted plants overlooking cityscape" | `spring-cleaning-checklist-dubai-balcony-patio-furniture.webp` |
+| ART-152 Inline 3 | Organized walk-in closet with seasonal storage containers and garment bags | AI-generated image `f7f9d4f4` | `public/blog/spring-cleaning-checklist-dubai-wardrobe-seasonal-swap.webp` (117KB, 1400×788) | "Organized walk-in closet with seasonal clothing stored in neat fabric containers and hanging garment bags" | `spring-cleaning-checklist-dubai-wardrobe-seasonal-swap.webp` |
 
 ---
 

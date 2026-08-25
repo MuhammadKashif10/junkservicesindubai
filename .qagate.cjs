@@ -7,24 +7,24 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  'composting-at-home-in-dubai',
-  'shoe-recycling-dubai',
-  'decluttering-a-small-apartment-dubai',
+  'how-to-declutter-your-home-dubai',
+  'room-by-room-decluttering-guide-dubai',
+  'spring-cleaning-checklist-dubai',
 ];
 
 const SOURCE_IDS = {
-  "composting-at-home-in-dubai-featured.webp": "9acd1783",
-  "composting-at-home-in-dubai-kitchen-scraps.webp": "e1be071b",
-  "composting-at-home-in-dubai-dry-leaves-and-scraps.webp": "d1182628",
-  "composting-at-home-in-dubai-potting-soil-planter.webp": "cf2bba17",
-  "shoe-recycling-dubai-featured.webp": "6fb9ae0c",
-  "shoe-recycling-dubai-worn-outsole-materials.webp": "7f9ce93d",
-  "shoe-recycling-dubai-leather-shoes-care.webp": "48b40e37",
-  "shoe-recycling-dubai-sorted-collection-bin.webp": "26cbb9f2",
-  "decluttering-a-small-apartment-dubai-featured.webp": "61793dc8",
-  "decluttering-a-small-apartment-dubai-storage-boxes.webp": "b33275b3",
-  "decluttering-a-small-apartment-dubai-staged-donation-boxes.webp": "4ad2b418",
-  "decluttering-a-small-apartment-dubai-organized-closet.webp": "fa9b99c7",
+  "how-to-declutter-your-home-dubai-featured.webp": "299efaa7",
+  "how-to-declutter-your-home-dubai-sorting-boxes.webp": "49be0e10",
+  "how-to-declutter-your-home-dubai-living-room-tidy.webp": "2537f18c",
+  "how-to-declutter-your-home-dubai-donation-staging.webp": "64157ec7",
+  "room-by-room-decluttering-guide-dubai-featured.webp": "aa3cb49e",
+  "room-by-room-decluttering-guide-dubai-organized-bedroom.webp": "7524e688",
+  "room-by-room-decluttering-guide-dubai-kitchen-counter-clear.webp": "e1b94f78",
+  "room-by-room-decluttering-guide-dubai-storeroom-shelves.webp": "8ef8669d",
+  "spring-cleaning-checklist-dubai-featured.webp": "3fd92b72",
+  "spring-cleaning-checklist-dubai-dusting-ac-vents.webp": "3467aaa0",
+  "spring-cleaning-checklist-dubai-balcony-patio-furniture.webp": "28d70fc2",
+  "spring-cleaning-checklist-dubai-wardrobe-seasonal-swap.webp": "f7f9d4f4",
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
