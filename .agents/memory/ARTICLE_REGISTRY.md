@@ -29,19 +29,19 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 152 |
-| Published Articles | 152 |
+| Total Articles | 155 |
+| Published Articles | 155 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 25.0% (125 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 25.6% (128 / 500) |
 
-**Why "Completion Percentage" isn't just 146/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 146 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **119** target
+**Why "Completion Percentage" isn't just 155/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 155 published articles: **22** target keywords that predate the roadmap
+entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **128** target
 keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
 [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 119/500 as the honest "roadmap
-progress" figure; use 146 as the "total live articles on the site" figure. Don't conflate the two.
+were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 128/500 as the honest "roadmap
+progress" figure; use 155 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -205,6 +205,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-150 | how to declutter your home | how-to-declutter-your-home-dubai | C08 | Published | 2026-08-25 | 2026-08-25 | 954 |
 | ART-151 | room by room decluttering guide | room-by-room-decluttering-guide-dubai | C08 | Published | 2026-08-25 | 2026-08-25 | 917 |
 | ART-152 | spring cleaning checklist dubai | spring-cleaning-checklist-dubai | C08 | Published | 2026-08-25 | 2026-08-25 | 935 |
+| ART-153 | decluttering for elderly parents | decluttering-for-elderly-parents-dubai | C08 | Published | 2026-08-26 | 2026-08-26 | 1,162 |
+| ART-154 | selling decluttered items in dubai | selling-decluttered-items-dubai | C08 | Published | 2026-08-26 | 2026-08-26 | 866 |
+| ART-155 | donating decluttered items in dubai | donating-decluttered-items-dubai | C08 | Published | 2026-08-26 | 2026-08-26 | 778 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -6487,6 +6490,112 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-152 Inline 1 | Person dusting ceiling AC linear slot vents with microfiber wand | AI-generated image `3467aaa0` | `public/blog/spring-cleaning-checklist-dubai-dusting-ac-vents.webp` (55KB, 1400×788) | "Close-up shot of a person using a blue microfiber wand to dust ceiling air conditioning linear slot vents" | `spring-cleaning-checklist-dubai-dusting-ac-vents.webp` |
 | ART-152 Inline 2 | Sunny Dubai balcony with clean wicker chairs and potted plants | AI-generated image `28d70fc2` | `public/blog/spring-cleaning-checklist-dubai-balcony-patio-furniture.webp` (157KB, 1400×788) | "Sunny Dubai apartment balcony with clean outdoor wicker chairs and green potted plants overlooking cityscape" | `spring-cleaning-checklist-dubai-balcony-patio-furniture.webp` |
 | ART-152 Inline 3 | Organized walk-in closet with seasonal storage containers and garment bags | AI-generated image `f7f9d4f4` | `public/blog/spring-cleaning-checklist-dubai-wardrobe-seasonal-swap.webp` (117KB, 1400×788) | "Organized walk-in closet with seasonal clothing stored in neat fabric containers and hanging garment bags" | `spring-cleaning-checklist-dubai-wardrobe-seasonal-swap.webp` |
+
+### ART-153 — decluttering-for-elderly-parents-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering for elderly parents |
+| Topic Cluster | Cluster 08 — Decluttering & Downsizing Guides (roadmap #14, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-for-elderly-parents-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-26 |
+| Last Updated Date | 2026-08-26 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 3 in-body/`finalThoughts` links (`/services/junk-removal-dubai`, `/services/house-clearance-dubai`, `/blog/downsizing-house-clearance-dubai`) |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | arabian-ranches, emirates-hills, dubai-marina, jumeirah |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-for-elderly-parents-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering for Elderly Parents in Dubai \| Family Guide (56 chars) |
+| Meta Description | How to help an elderly parent declutter their Dubai home: starting the conversation, prioritizing safety, sorting sentimental items, and arranging removal. (155 chars) |
+| Word Count | 1,162 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #14, Priority 3 Informational. No sibling article covers the adult-child/aging-parent relational angle: ART-116 `hoarder-house-clearance-dubai` is a severe-case service page, ART-093/ART-080 cover downsizing/move-out logistics without the family-dynamics framing. Organised around pace and consent: starting the conversation without it reading as an intervention, prioritising fall-safety over sentiment, sorting in short multi-visit sessions, and handling family history across expat siblings scattered abroad before booking a crew. |
+
+### ART-154 — selling-decluttered-items-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | selling decluttered items in dubai |
+| Topic Cluster | Cluster 08 — Decluttering & Downsizing Guides (roadmap #17, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/selling-decluttered-items-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-26 |
+| Last Updated Date | 2026-08-26 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 3 in-body/`finalThoughts` links (`/services/furniture-removal-dubai`, `/services/appliance-disposal-dubai`, `/blog/donating-decluttered-items-dubai`) |
+| Related Service Pages | furniture-removal-dubai, appliance-disposal-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, jlt |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/selling-decluttered-items-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Selling Decluttered Items in Dubai \| What Sells Fastest (55 chars) |
+| Meta Description | How to sell decluttered items in Dubai: what sells fastest, where to list it, pricing to move stock, and when to switch to donation or removal. (143 chars) |
+| Word Count | 866 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #17, Priority 3 Informational. Distinct from ART-098 `selling-everything-before-leaving-dubai` (relocation deadline framing) and the office-specific ART-135/ART-136 pairs: this covers the routine, non-deadline-driven declutter sale — what resells at all, Dubai-specific marketplace channels, a resale-window/pricing table by item type, and the point at which relisting stops being worth it. FAQ question on "what sells fastest" reworded during QA to avoid near-duplicate phrasing with ART-098's FAQ of the same shape. |
+
+### ART-155 — donating-decluttered-items-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | donating decluttered items in dubai |
+| Topic Cluster | Cluster 08 — Decluttering & Downsizing Guides (roadmap #18, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/donating-decluttered-items-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-26 |
+| Last Updated Date | 2026-08-26 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 3 in-body/`finalThoughts` links (`/services/furniture-removal-dubai`, `/services/junk-removal-dubai`, `/blog/junk-recycling-donation-dubai`) |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai, appliance-disposal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, arabian-ranches, jvc |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/donating-decluttered-items-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Donating Decluttered Items in Dubai \| A Practical Guide (55 chars) |
+| Meta Description | How to donate decluttered items in Dubai: what charities accept, drop-off versus pickup, preparing items so they're taken, and what happens to what's left over. (160 chars) |
+| Word Count | 778 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #18, Priority 3 Informational. Checked against ART-127 `house-clearance-charity-donation-dubai` (scoped to the fixed-deadline house-clearance scenario) and ART-060/ART-038's single-paragraph donation mentions; none carry a dedicated drop-off-vs-pickup breakdown, acceptance-by-category table, or furniture-specific preparation guidance. One FAQ reworded during QA ("Will a charity collect furniture from my home?") into a direct differentiator against ART-127 rather than restating its scheduling question. |
+
+**QA Gate Result (§42) — ART-153/154/155:** Ran `npx tsc --noEmit` (surfaced and fixed a pre-existing, unrelated
+type error: stray `primaryButton`/`secondaryButton` fields left on ART-150/151/152's `cta` objects from the prior
+session, not part of the `CTAContent` type — removed), then a full `next build`. **GATE PASS, 0 failures** on final
+run, all 155 routes generated in static output.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler words after two rounds of
+grep-and-fix (an initial pass caught "obviously", "very", "clearly" and 13 instances of "actually" used as a
+structural tic in titles/H2s/seoTitles — all rewritten), 0 banned connectors, 0 banned openings/closings, 0 banned
+structural tics, 0 banned CTA phrases. All `slug`, `seoTitle` and `seoDescription` values verified unique by grep
+across all 155 articles. Two FAQ questions reworded during QA for near-duplicate phrasing against sibling articles
+in the same cluster (ART-098, ART-127 — see each article's Notes above); no exact duplicates remain sitewide. Every
+internal link verified by grep against `SERVICES`, `AREAS` and `BLOG_POSTS` slugs: all resolve. `quickAnswer` word
+counts: 58 / 57 / 54 words (all inside the 40–60 target; ART-154's was trimmed from 62 during QA). H2 counts:
+6 / 6 / 6; FAQ counts: 7 / 6 / 6; every body contains a `groups` block, a `ul` or `ol`, and 2–3 inline `image` blocks;
+ART-154 additionally contains a `table`, ART-153 a `quote` block. `seoTitle` lengths: 56 / 55 / 55 chars;
+`seoDescription` lengths: 155 / 143 / 160 chars (all inside the 140–160 target after one description was trimmed
+from 166 chars during QA). Word counts: 1,162 / 866 / 778 (below the sitewide average but consistent with these
+narrower, fully-answered sub-topics, matching the C08 #8/#10/#12 sibling batch's 917–954 range).
+
+**Image Sourcing Report (§40, requirement 15) — ART-153/154/155:** 9 of 9 images sourced live from Openverse
+(`api.openverse.org`), all CC0 1.0 from StockSnap.io, downloaded via the StockSnap CDN and confirmed genuinely
+depicting their captioned scene by direct visual review before selection (several initial candidates — a romantic
+senior-couple embrace, a Bible-holding hands photo, a Christmas gift-wrapping flat-lay, a hospital/cane photo — were
+rejected at this review step as inaccurate or off-tone rather than used). Resized to 1400px-constrained width
+(source images capped at 960px by the CDN, so final width is 960px — slightly under the usual 1200–1600px target,
+noted as a known shortfall) and converted to WebP (quality 82) via the project's own `sharp` dependency. All 9
+filenames and Openverse source IDs checked by grep against every other article in `blogContent.ts`: **0 reuse**.
+
+| Image | Selected | Source | Local Path | Alt Text | Filename |
+|---|---|---|---|---|---|
+| ART-153 Featured | Senior man and woman sitting together on a sofa at home, smiling | Openverse CC0 1.0 (StockSnap.io) photo `2897b401` | `public/blog/decluttering-for-elderly-parents-dubai-featured.webp` (62KB, 960×640) | "Senior man and woman sitting together on a sofa at home, smiling" | `decluttering-for-elderly-parents-dubai-featured.webp` |
+| ART-153 Inline 1 | Fitted wardrobe with jackets on hangers above a keepsake box and rows of shoes | Openverse CC0 1.0 (StockSnap.io) photo `121668a1` | `public/blog/decluttering-for-elderly-parents-dubai-wardrobe.webp` (47KB, 960×1280) | "Fitted wardrobe with jackets on hangers above a small wooden keepsake box and rows of shoes" | `decluttering-for-elderly-parents-dubai-wardrobe.webp` |
+| ART-153 Inline 2 | Tidy, uncluttered living room with a sofa and armchair beside a clear walkway | Openverse CC0 1.0 (StockSnap.io) photo `7f3cecda` | `public/blog/decluttering-for-elderly-parents-dubai-tidy-living-room.webp` (83KB, 960×640) | "Tidy, uncluttered living room with a sofa and armchair beside a clear open walkway" | `decluttering-for-elderly-parents-dubai-tidy-living-room.webp` |
+| ART-154 Featured | Hands typing on a laptop keyboard at a home desk, blank browser window open | Openverse CC0 1.0 (StockSnap.io) photo `b589f609` | `public/blog/selling-decluttered-items-dubai-featured.webp` (37KB, 960×640) | "Person typing on a laptop keyboard at a home desk with a blank browser window open" | `selling-decluttered-items-dubai-featured.webp` |
+| ART-154 Inline 1 | Man taping and preparing a small cardboard parcel on a table | Openverse CC0 1.0 (StockSnap.io) photo `6d8c6f90` | `public/blog/selling-decluttered-items-dubai-packaging-box.webp` (48KB, 960×641) | "Person taping and preparing a small cardboard box on a table for handoff" | `selling-decluttered-items-dubai-packaging-box.webp` |
+| ART-154 Inline 2 | Small upholstered loveseat with patterned cushions staged by a bright window | Openverse CC0 1.0 (StockSnap.io) photo `273a0d7e` | `public/blog/selling-decluttered-items-dubai-staged-furniture.webp` (80KB, 960×640) | "Small upholstered loveseat with two patterned cushions staged in front of a bright window" | `selling-decluttered-items-dubai-staged-furniture.webp` |
+| ART-155 Featured | Open wardrobe shelves with folded clothes and garments on hangers | Openverse CC0 1.0 (StockSnap.io) photo `659574ef` | `public/blog/donating-decluttered-items-dubai-featured.webp` (108KB, 960×637) | "Open wardrobe shelves filled with folded clothes and garments on hangers ready for sorting" | `donating-decluttered-items-dubai-featured.webp` |
+| ART-155 Inline 1 | Row of books stacked upright on a wooden home bookshelf | Openverse CC0 1.0 (StockSnap.io) photo `862c99d6` | `public/blog/donating-decluttered-items-dubai-bookshelf.webp` (45KB, 960×640) | "Row of books stacked upright on a wooden home bookshelf" | `donating-decluttered-items-dubai-bookshelf.webp` |
+| ART-155 Inline 2 | Small blue upholstered loveseat with patterned cushions in a bright living room | Openverse CC0 1.0 (StockSnap.io) photo `52eceae4` | `public/blog/donating-decluttered-items-dubai-furniture.webp` (31KB, 960×540) | "Small blue upholstered loveseat with patterned cushions in a bright living room" | `donating-decluttered-items-dubai-furniture.webp` |
 
 ---
 

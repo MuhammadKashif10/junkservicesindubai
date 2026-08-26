@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 149 |
-| Remaining (Not Published) | 378 |
-| Completion percentage | 28.3% |
+| Published | 155 |
+| Remaining (Not Published) | 372 |
+| Completion percentage | 29.4% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 378 remain after the 2026-08-24 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~117 (84 flipped to Published — see [Sync log](#sync-log); the 2026-08-21 and 2026-08-22 batches each flipped zero Transactional/Commercial rows, all six were Informational) |
-| Informational + Comparison remaining | 261 |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 372 remain after the 2026-08-26 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~117 (unchanged this session — all 6 rows flipped were Informational) |
+| Informational + Comparison remaining | 255 |
 
-Completion % = Published ÷ (Published + Remaining) = 146 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-24.
+Completion % = Published ÷ (Published + Remaining) = 155 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-26.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2021,6 +2021,36 @@ newest entry at the end (entries run oldest first, matching the order they were 
 
 ---
 
+- **2026-08-26** — Retroactive sync gap found and closed: 2026-08-25 published ART-150 "how to declutter your home"
+  (C08 #8), ART-151 "room by room decluttering guide" (C08 #10) and ART-152 "spring cleaning checklist dubai"
+  (C08 #12), all confirmed live in `blogContent.ts` and already registered in `ARTICLE_REGISTRY.md`, but this file
+  was never updated that day — a repeat of the exact failure mode this file's own Instructions warn against. Found
+  by cross-checking candidate C08 Priority-3 rows against `blogContent.ts` slugs before writing today's batch, not
+  by reading the sync log (which showed no entry for that date). All three flipped `Not Published` → `Published`
+  here today.
+- **2026-08-26** — Published ART-153 "decluttering for elderly parents" (Cluster 08, #14, Priority 3), ART-154
+  "selling decluttered items in dubai" (Cluster 08, #17, Priority 3), and ART-155 "donating decluttered items in
+  dubai" (Cluster 08, #18, Priority 3) — the next three genuinely open Cluster 08 rows after #9, #13, #15 and #16
+  were checked and found blocked or thin (see each row's annotation above) and Cluster 07's remaining Priority-3
+  rows (#19–#23) were surveyed and found either already covered by ART-097/ART-038 or requiring unverifiable
+  third-party facility/program specifics under the standing §21/§38 rule, so left for a future session with a
+  narrower, verifiable angle rather than written today. All three flipped `Not Published` → `Published`. Two FAQ
+  questions were reworded during QA to remove near-duplicate phrasing found against ART-098 and ART-127 (see
+  `ARTICLE_REGISTRY.md` ART-154/155 notes). QA also caught and fixed a pre-existing, unrelated build-breaking type
+  error left over from the 2026-08-25 batch (stray `primaryButton`/`secondaryButton` fields on three `cta` objects,
+  not part of the `CTAContent` type) — `npm run build` had not actually been run clean after that session, only
+  piped through `tail`, which silently discarded the real exit code. Full `ARTICLE_STANDARDS.md` §42 QA gate run
+  and passed with 0 failures on the final run; production build (`npm run build`, run standalone this time, exit
+  code checked directly) green with all 155 blog routes generated. Updated Summary: Published 149→155, Remaining
+  378→372, Completion 28.3%→29.4% (155/527). Roadmap-progress metric (`ARTICLE_REGISTRY.md`) updated to 128/500 =
+  25.6%.
+  - **Next up**: Cluster 08 Priority 3 is now down to #9, #13, #15 and #16, all annotated above as blocked or thin —
+    the cluster's next genuinely open work is Priority 4 (rows #19 onward). Cluster 07's #19–#23 remain the
+    earliest-in-cluster-order open rows in the whole file if a future session can resolve their verifiability
+    concerns (see each row's annotation) or gets explicit owner sign-off to proceed without full verification.
+
+---
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2633,19 +2663,19 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 3 | home organization services dubai | Transactional | High | 2 | Not Published (**checked and skipped 2026-08-02** — a synonym of #2 and blocked on the same two grounds: covered by ART-060 and outside what this business provides) |
 | 4 | decluttering cost dubai | Commercial | Medium | 2 | Published (shipped 2026-08-02 as ART-091 `decluttering-cost-dubai`, completing the per-cluster pricing-child pattern. ART-060 was re-checked and carries **no pricing section at all**, so there is no price-intent overlap. Keeps #2/#3 clean by stating explicitly that the deciding half is the reader's own time or an organiser's hourly rate) |
 | 5 | declutter before moving dubai | Informational | Medium | 2 | Not Published (**checked and skipped 2026-08-04** — a two-parent block of the kind that closed C09 #15. ART-080 `downsizing-house-clearance-dubai` carries "moving to a smaller home Dubai" as a tag and two H2s doing this row's job ("A Practical Way to Decide What Comes With You", "Timing the Clearance Around Your Move"); ART-075 `relocation-clearance-dubai` carries "moving house Dubai" as a tag and owns the sequencing against the movers. Expansion candidate for ART-080) |
-| 6 | decluttering and junk removal together | Comparison | Medium | 3 | Not Published |
+| 6 | decluttering and junk removal together | Comparison | Medium | 3 | Not Published (**checked and blocked 2026-08-26** — ART-060 `decluttering-services-dubai`'s `title` is literally "Decluttering Services in Dubai: **Sorting, Removal** and Who Does What", with a dedicated H2 "Sorting and Removal Are Two Different Jobs" and the verbatim tag "declutter and removal Dubai". Title-level block. **Suppression candidate** pointing at ART-060) |
 | 7 | renting storage vs disposing items dubai | Comparison | Medium | 3 | Published (ART-140 `renting-storage-vs-disposing-dubai`, 2026-08-20 — split from ART-102 `storage-unit-clean-out-dubai` by decision stage: this article is upstream, whether to rent at all; ART-102 is downstream, emptying a unit already given up) |
-| 8 | how to declutter your home | Informational | Medium | 3 | Not Published |
-| 9 | decluttering checklist | Informational | Medium | 3 | Not Published |
-| 10 | room by room decluttering guide | Informational | Medium | 3 | Not Published |
+| 8 | how to declutter your home | Informational | Medium | 3 | Published (shipped 2026-08-25 as ART-150 `how-to-declutter-your-home-dubai`. Flipped during the 2026-08-26 sync — this file had drifted a day behind `ARTICLE_REGISTRY.md`) |
+| 9 | decluttering checklist | Informational | Medium | 3 | Not Published (**checked and skipped 2026-08-26** — three live siblings already cover this shape from different angles: ART-150 `how-to-declutter-your-home-dubai` (action-plan/sorting system), ART-151 `room-by-room-decluttering-guide-dubai` (zone sequence), and ART-152 `spring-cleaning-checklist-dubai` (seasonal checklist format). A fourth near-identical process guide would fragment rather than add. Expansion candidate for ART-150; do not write without a genuinely new angle) |
+| 10 | room by room decluttering guide | Informational | Medium | 3 | Published (shipped 2026-08-25 as ART-151 `room-by-room-decluttering-guide-dubai`. Flipped during the 2026-08-26 sync) |
 | 11 | decluttering a small apartment | Informational | Medium | 3 | Published (shipped 2026-08-24 as ART-149 `decluttering-a-small-apartment-dubai`. Focuses on compact studio and 1BHK flats in Dubai Marina/JLT/Business Bay, rolling single-box sort to preserve floor space, tower corridor/balcony staging bans, and booking service lifts for bulky removals) |
-| 12 | spring cleaning checklist dubai | Informational | Medium | 3 | Not Published |
-| 13 | helping a hoarder declutter | Informational | Medium | 3 | Not Published |
-| 14 | decluttering for elderly parents | Informational | Medium | 3 | Not Published |
-| 15 | downsizing tips for retirees dubai | Informational | Medium | 3 | Not Published |
-| 16 | what to do with items after decluttering | Informational | Medium | 3 | Not Published |
-| 17 | selling decluttered items in dubai | Informational | Medium | 3 | Not Published |
-| 18 | donating decluttered items in dubai | Informational | Medium | 3 | Not Published |
+| 12 | spring cleaning checklist dubai | Informational | Medium | 3 | Published (shipped 2026-08-25 as ART-152 `spring-cleaning-checklist-dubai`. Flipped during the 2026-08-26 sync) |
+| 13 | helping a hoarder declutter | Informational | Medium | 3 | Not Published (**checked and skipped 2026-08-26** — ART-116 `hoarder-house-clearance-dubai` carries the verbatim tag "hoarding cleanup Dubai" and dedicated H2s "Why This Job Is Handled Differently" and "Working With Family, Not Just the Resident", covering phasing, family involvement and discretion in depth. A "declutter" framing of the same real-world scenario would restate most of it. Expansion candidate for ART-116; do not write without a genuinely distinct angle) |
+| 14 | decluttering for elderly parents | Informational | Medium | 3 | Published (shipped 2026-08-26 as ART-153 `decluttering-for-elderly-parents-dubai`. No sibling covered the adult-child/aging-parent relational angle — ART-116 is a severe-hoarding service page, ART-080/ART-093 cover downsizing/move-out logistics without it. Organised around consent and pace: starting the conversation, fall-safety before sentiment, short multi-visit sessions, and family history across expat siblings abroad) |
+| 15 | downsizing tips for retirees dubai | Informational | Medium | 3 | Not Published (**checked and skipped 2026-08-26** — ART-080 `downsizing-house-clearance-dubai` already uses a senior-focused framing (featured image caption "Two senior women packing cardboard boxes together") and carries the tags "downsizing house clearance Dubai" and "right sizing move Dubai" with a full "what to keep" decision framework. A retiree-specific variant would overlap heavily. Expansion candidate for ART-080) |
+| 16 | what to do with items after decluttering | Informational | Medium | 3 | Not Published (**checked and skipped 2026-08-26** — two-parent coverage: ART-150 `how-to-declutter-your-home-dubai` carries the FAQ "How do I decide between donating, selling, or discarding an item?" and ART-060 `decluttering-services-dubai` has a dedicated H2 "What Happens to What You Let Go" with a four-stream `groups` block (Donation/Resale/Recycling/Disposal). This row's two natural children, #17 and #18, were taken instead as the genuinely open, deeper-coverage angles. Expansion candidate for ART-150) |
+| 17 | selling decluttered items in dubai | Informational | Medium | 3 | Published (shipped 2026-08-26 as ART-154 `selling-decluttered-items-dubai`. Distinct from ART-098 `selling-everything-before-leaving-dubai` (relocation-deadline framing) and the C05 office-furniture selling pair: covers the routine, non-deadline declutter sale — what resells, Dubai marketplace channels, a resale-window/pricing table by item type, and when to stop relisting) |
+| 18 | donating decluttered items in dubai | Informational | Medium | 3 | Published (shipped 2026-08-26 as ART-155 `donating-decluttered-items-dubai`. Checked against ART-127 `house-clearance-charity-donation-dubai` (fixed-deadline house-clearance scenario) and ART-060/ART-038's single-paragraph donation mentions; none carry a drop-off-vs-pickup breakdown, acceptance-by-category table, or furniture-specific donation prep. Does not consume #16, which stays open for the broader donate/sell/discard decision framework) |
 | 19 | storage solutions vs decluttering | Comparison | Medium | 4 | Not Published |
 | 20 | decluttering a bedroom | Informational | Low | 4 | Not Published |
 | 21 | decluttering a kitchen | Informational | Low | 4 | Not Published |
