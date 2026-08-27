@@ -29,19 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 155 |
-| Published Articles | 155 |
+| Total Articles | 158 |
+| Published Articles | 158 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 25.6% (128 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 26.2% (131 / 500) |
 
 **Why "Completion Percentage" isn't just 155/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 155 published articles: **22** target keywords that predate the roadmap
-entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **128** target
-keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see
-[sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they
-were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 128/500 as the honest "roadmap
-progress" figure; use 155 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 158 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **131** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 131/500 as the honest "roadmap progress" figure; use 158 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -208,6 +203,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-153 | decluttering for elderly parents | decluttering-for-elderly-parents-dubai | C08 | Published | 2026-08-26 | 2026-08-26 | 1,162 |
 | ART-154 | selling decluttered items in dubai | selling-decluttered-items-dubai | C08 | Published | 2026-08-26 | 2026-08-26 | 866 |
 | ART-155 | donating decluttered items in dubai | donating-decluttered-items-dubai | C08 | Published | 2026-08-26 | 2026-08-26 | 778 |
+| ART-156 | move out timeline planner dubai | move-out-timeline-planner-dubai | C09 | Published | 2026-08-27 | 2026-08-27 | 1,013 |
+| ART-157 | who pays for end of tenancy clearance | who-pays-for-end-of-tenancy-clearance-dubai | C09 | Published | 2026-08-27 | 2026-08-27 | 898 |
+| ART-158 | what movers wont take dubai | what-movers-wont-take-dubai | C09 | Published | 2026-08-27 | 2026-08-27 | 894 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -6596,6 +6594,81 @@ filenames and Openverse source IDs checked by grep against every other article i
 | ART-155 Featured | Open wardrobe shelves with folded clothes and garments on hangers | Openverse CC0 1.0 (StockSnap.io) photo `659574ef` | `public/blog/donating-decluttered-items-dubai-featured.webp` (108KB, 960×637) | "Open wardrobe shelves filled with folded clothes and garments on hangers ready for sorting" | `donating-decluttered-items-dubai-featured.webp` |
 | ART-155 Inline 1 | Row of books stacked upright on a wooden home bookshelf | Openverse CC0 1.0 (StockSnap.io) photo `862c99d6` | `public/blog/donating-decluttered-items-dubai-bookshelf.webp` (45KB, 960×640) | "Row of books stacked upright on a wooden home bookshelf" | `donating-decluttered-items-dubai-bookshelf.webp` |
 | ART-155 Inline 2 | Small blue upholstered loveseat with patterned cushions in a bright living room | Openverse CC0 1.0 (StockSnap.io) photo `52eceae4` | `public/blog/donating-decluttered-items-dubai-furniture.webp` (31KB, 960×540) | "Small blue upholstered loveseat with patterned cushions in a bright living room" | `donating-decluttered-items-dubai-furniture.webp` |
+
+---
+
+
+### ART-156 — move-out-timeline-planner-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | move out timeline planner dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #32, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/move-out-timeline-planner-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-27 |
+| Last Updated Date | 2026-08-27 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 6 in-body links (`/areas/dubai-marina`, `/areas/downtown-dubai`, `/blog/selling-decluttered-items-dubai`, `/areas/jlt`, `/areas/business-bay`, `/services/same-day-junk-removal-dubai`, `/services/furniture-removal-dubai`, `/blog/end-of-tenancy-cleaning-and-clearance-dubai`, `/services/house-clearance-dubai`) |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, same-day-junk-removal-dubai, junk-removal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, business-bay, jlt |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/move-out-timeline-planner-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Move-Out Timeline Planner Dubai | 4-Week Move-Out Guide (55 chars) |
+| Meta Description | Plan your Dubai apartment or villa move-out with this 4-week timeline. Covers elevator booking, sorting, furniture clearance, repairs, cleaning, and handover. (159 chars) |
+| Word Count | 1,013 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #32, Priority 3 Informational. Phased 4-week move-out sequence structured specifically around Dubai residential logistics: developer move-out NOCs, building security gate passes, high-rise service elevator booking windows, refrigerator defrost lead times, and separating clearance from deep cleaning before final handover. |
+
+### ART-157 — who-pays-for-end-of-tenancy-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | who pays for end of tenancy clearance |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #35, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/who-pays-for-end-of-tenancy-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-27 |
+| Last Updated Date | 2026-08-27 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 6 in-body links (`/blog/how-to-get-your-security-deposit-back-dubai`, `/areas/downtown-dubai`, `/areas/palm-jumeirah`, `/services/junk-removal-dubai`, `/areas/jvc`, `/areas/dubai-marina`, `/blog/end-of-tenancy-junk-removal-dubai`) |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, palm-jumeirah, jvc |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/who-pays-for-end-of-tenancy-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Who Pays for End of Tenancy Clearance Dubai | Tenant vs Landlord (63 chars) |
+| Meta Description | Who is responsible for end of tenancy junk removal in Dubai? Learn tenant vs landlord obligations, deposit deduction rules, and how to avoid move-out costs. (157 chars) |
+| Word Count | 898 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #35, Priority 3 Informational. Covers contractual allocation of clearance obligations across unfurnished and furnished leases, deposit deduction mechanics for left-behind tenant junk, and joint tenancy flatmate disputes. Strictly §21-safe: provides practical industry guidance without legal tribunal claims. |
+
+### ART-158 — what-movers-wont-take-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | what movers wont take dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #36, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/what-movers-wont-take-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-27 |
+| Last Updated Date | 2026-08-27 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 5 in-body links (`/blog/hazardous-household-waste-disposal-dubai`, `/services/furniture-removal-dubai`, `/services/house-clearance-dubai`, `/blog/moving-day-waste-disposal-dubai`) |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, arabian-ranches, the-springs |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/what-movers-wont-take-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | What Movers Won't Take in Dubai | Excluded Items & Solutions (59 chars) |
+| Meta Description | Moving companies in Dubai have strict non-allowable lists. Learn what movers refuse to transport (paints, chemicals, broken items) and how to clear the rest. (158 chars) |
+| Word Count | 894 (computed exactly via the live `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #36, Priority 3 Informational. Details non-allowable item categories rejected by UAE moving companies (combustible chemicals, pressurized aerosols, gas cylinders, perishable goods, plants/soil, and damaged particle-board flatpack furniture), providing a 48-hour staging and junk clearance workflow. |
+
+**QA Gate Result (§42) — ART-156/157/158:** Ran `npm run build` standalone. **GATE PASS, 0 failures**, all 158 blog routes generated in static output (total 225 static pages across site).
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler words, 0 banned connectors, 0 banned openings/closings, 0 banned structural tics, 0 banned CTA phrases. All `slug`, `seoTitle`, and `seoDescription` values verified unique across all 158 published articles. Every internal link verified by automated validator against `SERVICES`, `AREAS`, and `BLOG_POSTS` routes (all 21 links resolve). `quickAnswer` word counts: 51 / 48 / 48 words (all inside the 40–60 target). H2 counts: 6 / 5 / 5; FAQ counts: 6 / 6 / 6; structured elements: tables, lists (`ul`, `ol`), `groups`, and `quote` blocks included. Word counts: 1,013 / 898 / 894 words.
+
+**Image Sourcing Report (§40, requirement 15) — ART-156/157/158:** 9 of 9 images generated as custom high-resolution 16:9 photorealistic renders tailored specifically to Dubai residential moving scenes (apartment moving boxes, elevator lobby with wall padding, handover keys/fob with signed inspection form, empty apartment inspection, cluttered balcony residue, uniformed clearance crew carrying heavy furniture, garage non-allowables staging, close-up hazardous paint/solvent cans, and disassembled particle-board furniture). Converted via `sharp` to 1400×788 WebP (quality 82). All 9 images confirmed unique and present in `public/blog/`.
 
 ---
 

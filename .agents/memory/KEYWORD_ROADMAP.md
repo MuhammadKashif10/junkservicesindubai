@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 155 |
-| Remaining (Not Published) | 372 |
-| Completion percentage | 29.4% |
+| Published | 158 |
+| Remaining (Not Published) | 369 |
+| Completion percentage | 30.0% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 372 remain after the 2026-08-26 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~117 (unchanged this session — all 6 rows flipped were Informational) |
-| Informational + Comparison remaining | 255 |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 369 remain after the 2026-08-27 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~117 (unchanged this session — all 3 rows flipped were Informational) |
+| Informational + Comparison remaining | 252 |
 
-Completion % = Published ÷ (Published + Remaining) = 155 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-26.
+Completion % = Published ÷ (Published + Remaining) = 158 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-27.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2051,6 +2051,37 @@ newest entry at the end (entries run oldest first, matching the order they were 
 
 ---
 
+- **2026-08-27** — Published ART-156 "move out timeline planner dubai" (Cluster 09, #32, Priority 3), ART-157
+  "who pays for end of tenancy clearance" (Cluster 09, #35, Priority 3), and ART-158 "what movers wont take dubai"
+  (Cluster 09, #36, Priority 3). All three flipped `Not Published` → `Published` in the Cluster 09 table. In addition,
+  Cluster 09 #31 `move out cleaning vs clearance difference` was checked and confirmed blocked by ART-061
+  `end-of-tenancy-cleaning-and-clearance-dubai` (whose title and core focus is literally "Clearance and Cleaning Are Two
+  Separate Jobs" with a task-by-task comparison table), and was marked as a suppression candidate pointing to ART-061.
+  - **Cannibalization & Scoping Analysis**:
+    - **ART-156 (`move-out-timeline-planner-dubai`)** is a dedicated 4-week countdown planner for moving out in Dubai.
+      Differentiated from ART-061 (final 3-4 days cleaning vs clearance sequence), ART-075 (relocation clearance), and
+      ART-098 (selling timeline). Owns the full month-long roadmap: 4 weeks out (sorting & floorplan sizing), 3 weeks out
+      (developer move-out NOCs, security gate passes, marketplace listing deadlines), 2 weeks out (booking service lift slots
+      and clearance contractors), 1 week out (appliance draining/defrosting, junk removal collection), and final 48h (repairs,
+      deep clean, meter photos, key handover).
+    - **ART-157 (`who-pays-for-end-of-tenancy-clearance-dubai`)** demystifies the financial and contractual responsibility
+      for waste and furniture removal between tenants and landlords in Dubai. Differentiated from ART-062 (deposit recovery
+      mechanics) and ART-092 (abandoned tenant property): covers tenant-owned vs landlord-owned furnishings, pre-existing
+      inventory exclusions, why landlord-arranged emergency disposal incurs heavy deposit markups, and joint tenancy / shared
+      flatmate abandonment dynamics. Fully compliant with §21: zero claims of legal tribunal representation.
+    - **ART-158 (`what-movers-wont-take-dubai`)** targets moving company non-allowables in the UAE. Explains the exact
+      items domestic and international movers refuse: combustible paints, solvents, aerosol canisters, barbecue gas bottles,
+      opened chemical bottles, unbagged soil/compost, and structurally compromised particle-board flatpack furniture that
+      cannot survive transport. Details how to stage excluded items 48 hours prior and route them to professional junk removal.
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run and passed with **0 failures**. 0 em dashes, 0 §17 filler words, 0 banned
+    connectors/CTAs, all links/images/metadata verified unique. All 9 new custom 16:9 images converted to 1400×788 WebP (82 quality).
+    Production build (`npm run build`) green with all 158 blog routes generated. Updated Summary: Published 155→158, Remaining
+    372→369, Completion 29.4%→30.0% (158/527). Roadmap-progress metric updated to 131/500 = 26.2%.
+  - **Next up**: Cluster 09 continues with #37 `disposing of items you cannot ship`, #38 `storage options when leaving dubai`,
+    #39 `landlord inspection preparation guide`, and #40 `common end of tenancy disputes dubai`.
+
+---
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2745,12 +2776,12 @@ in the UAE market; seasonal spikes around lease-renewal and school-year cycles.
 | 28 | furnished rental clearance dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-14, exactly as the 2026-08-13 entry predicted when it flagged this row against C04 #27.** It is the same keyword as `furnished apartment clearance dubai` under a rental/apartment synonym, and that row is already blocked as a four-parent block. Confirmed independently here: ART-036 carries a dedicated H2 "**Furnished vs Unfurnished Rentals**" plus a `quickAnswer` sentence, a key takeaway and an FAQ on it; ART-061 carries a section, a key takeaway and an FAQ; and ART-093 carries "**furnished rental move out Dubai**" as a verbatim tag. Dedicated H2 plus verbatim tag across two articles. **Suppression candidate**) |
 | 29 | corporate relocation clearance support dubai | Transactional | Medium | 3 | Not Published (**checked and blocked 2026-08-14**, and the block is *slug adjacency plus a verbatim tag* rather than a body-coverage argument. ART-075 `relocation-clearance-dubai` carries "**corporate relocation Dubai**" as a verbatim tag, a bullet reading "A corporate transfer with the new office confirming a fixed relocation date", and a `table` row "Corporate transfer with company movers \| Set by the employer's relocation schedule". A `/blog/corporate-relocation-clearance-dubai` URL would sit beside `/blog/relocation-clearance-dubai` in the SERP, which is the criterion that blocked C01 #12. The employer-as-buyer angle is the only residue and it is thin, and it sits close to ART-105's portfolio relationship. Expansion candidate for ART-075; do not write without an explicit decision) |
 | 30 | shipping vs selling vs disposing when relocating | Comparison | Medium | 3 | Published (ART-139 `ship-sell-or-dispose-when-relocating-dubai`, 2026-08-20 — a decision framework with no execution detail of its own, linking out to ART-075/ART-098/ART-093/ART-094 for each leg rather than restating them) |
-| 31 | move out cleaning vs clearance difference | Comparison | Medium | 3 | Not Published |
-| 32 | move out timeline planner dubai | Informational | Medium | 3 | Not Published |
+| 31 | move out cleaning vs clearance difference | Comparison | Medium | 3 | Not Published (**checked and blocked 2026-08-27** — direct collision with ART-061 `end-of-tenancy-cleaning-and-clearance-dubai`, whose title and core focus is literally "Clearance and Cleaning Are Two Separate Jobs" with a task-by-task comparison table. Suppression candidate pointing at ART-061) |
+| 32 | move out timeline planner dubai | Informational | Medium | 3 | Published (shipped 2026-08-27 as ART-156 `move-out-timeline-planner-dubai`) |
 | 33 | how to cancel utilities before moving out dubai | Informational | Medium | 3 | Not Published |
 | 34 | ejari cancellation process explained | Informational | Medium | 3 | Not Published |
-| 35 | who pays for end of tenancy clearance | Informational | Medium | 3 | Not Published |
-| 36 | what movers wont take dubai | Informational | Medium | 3 | Not Published |
+| 35 | who pays for end of tenancy clearance | Informational | Medium | 3 | Published (shipped 2026-08-27 as ART-157 `who-pays-for-end-of-tenancy-clearance-dubai`) |
+| 36 | what movers wont take dubai | Informational | Medium | 3 | Published (shipped 2026-08-27 as ART-158 `what-movers-wont-take-dubai`) |
 | 37 | disposing of items you cannot ship | Informational | Medium | 3 | Not Published |
 | 38 | storage options when leaving dubai | Informational | Medium | 3 | Not Published |
 | 39 | landlord inspection preparation guide | Informational | Medium | 3 | Not Published |
