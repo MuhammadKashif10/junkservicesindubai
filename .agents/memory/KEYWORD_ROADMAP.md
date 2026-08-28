@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 158 |
-| Remaining (Not Published) | 369 |
-| Completion percentage | 30.0% |
+| Published | 161 |
+| Remaining (Not Published) | 366 |
+| Completion percentage | 30.6% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 369 remain after the 2026-08-27 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 366 remain after the 2026-08-28 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~117 (unchanged this session — all 3 rows flipped were Informational) |
-| Informational + Comparison remaining | 252 |
+| Informational + Comparison remaining | 249 |
 
-Completion % = Published ÷ (Published + Remaining) = 158 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-27.
+Completion % = Published ÷ (Published + Remaining) = 161 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-28.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2077,8 +2077,31 @@ newest entry at the end (entries run oldest first, matching the order they were 
     connectors/CTAs, all links/images/metadata verified unique. All 9 new custom 16:9 images converted to 1400×788 WebP (82 quality).
     Production build (`npm run build`) green with all 158 blog routes generated. Updated Summary: Published 155→158, Remaining
     372→369, Completion 29.4%→30.0% (158/527). Roadmap-progress metric updated to 131/500 = 26.2%.
-  - **Next up**: Cluster 09 continues with #37 `disposing of items you cannot ship`, #38 `storage options when leaving dubai`,
-    #39 `landlord inspection preparation guide`, and #40 `common end of tenancy disputes dubai`.
+- **2026-08-28** — Published ART-159 "disposing of items you cannot ship" (Cluster 09, #37, Priority 3), ART-160
+  "landlord inspection preparation guide" (Cluster 09, #39, Priority 3), and ART-161 "common end of tenancy disputes dubai"
+  (Cluster 09, #40, Priority 3). All three flipped `Not Published` → `Published` in the Cluster 09 table.
+  - **Cannibalization & Scoping Analysis**:
+    - **ART-159 (`disposing-of-items-you-cannot-ship-dubai`)** focuses specifically on the handling, resale, donation,
+      and disposal pathways for items flagged as unshippable by international/domestic cargo carriers. Differentiated from
+      ART-139 (decision framework) and ART-158 (mover non-allowables list): covers voltage incompatibilities (220V/240V UAE
+      Type G vs 110V destinations), unsealed pantry/cosmetic fluids, pressurized cans, and low-density particle board furniture
+      that fails maritime transport criteria.
+    - **ART-160 (`landlord-inspection-preparation-guide-dubai`)** is a room-by-room move-out walkthrough guide for tenants
+      to pass the final landlord inspection without deposit deductions. Differentiated from ART-062 (deposit dispute rules)
+      and ART-095 (general clearance checklist): focuses specifically on staging the inspection, clearing hidden secondary spaces
+      (water heater niches, utility cupboards, AC access hatches, balconies), removing and patching wall anchors, and taking
+      timestamped daylight evidence photos.
+    - **ART-161 (`common-end-of-tenancy-disputes-dubai`)** breaks down the physical condition and clutter triggers that cause
+      move-out disputes in Dubai. Differentiated from ART-062 (deposit recovery) and ART-157 (contractual cost allocation):
+      analyzes disputes arising from abandoned heavy furniture, sun-damaged balcony turf/planters, unapproved fixture swaps,
+      and corridor dumping, providing a 5-step dispute-prevention workflow. Fully compliant with §21: zero legal advice.
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run and passed with **0 failures**. 0 em dashes, 0 §17 filler words, 0 banned
+    connectors/CTAs, 0 municipality mentions, all links/images/metadata verified unique. All 9 new custom 16:9 images converted
+    to 1400×788 WebP (82 quality). Production build (`npm run build`) green with all 161 blog routes generated (total 228 static pages
+    across site). Updated Summary: Published 158→161, Remaining 369→366, Completion 30.0%→30.6% (161/527). Roadmap-progress metric
+    updated to 134/500 = 26.8%.
+  - **Next up**: Cluster 09 continues with #38 `storage options when leaving dubai` (check vs ART-140), #41 `end of tenancy clearance for landlords guide`,
+    #42 `end of tenancy mistakes that cost money`, #43 `packing vs purging before a move`, and #44 `handing over keys checklist dubai`.
 
 ---
 
@@ -2782,10 +2805,10 @@ in the UAE market; seasonal spikes around lease-renewal and school-year cycles.
 | 34 | ejari cancellation process explained | Informational | Medium | 3 | Not Published |
 | 35 | who pays for end of tenancy clearance | Informational | Medium | 3 | Published (shipped 2026-08-27 as ART-157 `who-pays-for-end-of-tenancy-clearance-dubai`) |
 | 36 | what movers wont take dubai | Informational | Medium | 3 | Published (shipped 2026-08-27 as ART-158 `what-movers-wont-take-dubai`) |
-| 37 | disposing of items you cannot ship | Informational | Medium | 3 | Not Published |
+| 37 | disposing of items you cannot ship | Informational | Medium | 3 | Published (shipped 2026-08-28 as ART-159 `disposing-of-items-you-cannot-ship-dubai`) |
 | 38 | storage options when leaving dubai | Informational | Medium | 3 | Not Published |
-| 39 | landlord inspection preparation guide | Informational | Medium | 3 | Not Published |
-| 40 | common end of tenancy disputes dubai | Informational | Medium | 3 | Not Published |
+| 39 | landlord inspection preparation guide | Informational | Medium | 3 | Published (shipped 2026-08-28 as ART-160 `landlord-inspection-preparation-guide-dubai`) |
+| 40 | common end of tenancy disputes dubai | Informational | Medium | 3 | Published (shipped 2026-08-28 as ART-161 `common-end-of-tenancy-disputes-dubai`) |
 | 41 | end of tenancy clearance for landlords guide | Informational | Medium | 3 | Not Published |
 | 42 | end of tenancy mistakes that cost money | Informational | Medium | 3 | Not Published |
 | 43 | packing vs purging before a move | Comparison | Medium | 4 | Not Published |
