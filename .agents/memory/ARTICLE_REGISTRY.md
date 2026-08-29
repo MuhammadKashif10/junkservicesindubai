@@ -1,7 +1,7 @@
 # Article Registry — Master Publication Log
 
 Permanent registry of every article published on this site. Built from a full audit of `src/lib/blogContent.ts`
-(32 published articles as of 2026-07-14; 146 as of 2026-08-22). This file is the single source of truth for **what
+(32 published articles as of 2026-07-14; 164 as of 2026-08-29). This file is the single source of truth for **what
 has been published** — `KEYWORD_ROADMAP.md` is the source of truth for **what should be published next**. The two
 must stay in sync (see [Maintenance](#maintenance)).
 
@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 161 |
-| Published Articles | 161 |
+| Total Articles | 164 |
+| Published Articles | 164 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 26.8% (134 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 27.4% (137 / 500) |
 
-**Why "Completion Percentage" isn't just 155/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 161 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **134** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 134/500 as the honest "roadmap progress" figure; use 161 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 164/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 164 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **137** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 137/500 as the honest "roadmap progress" figure; use 164 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -209,6 +209,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-159 | disposing of items you cannot ship | disposing-of-items-you-cannot-ship-dubai | C09 | Published | 2026-08-28 | 2026-08-28 | 1,161 |
 | ART-160 | landlord inspection preparation guide | landlord-inspection-preparation-guide-dubai | C09 | Published | 2026-08-28 | 2026-08-28 | 1,182 |
 | ART-161 | common end of tenancy disputes dubai | common-end-of-tenancy-disputes-dubai | C09 | Published | 2026-08-28 | 2026-08-28 | 1,229 |
+| ART-162 | recycling bins for apartments dubai | recycling-bins-for-apartments-dubai | C07 | Published | 2026-08-29 | 2026-08-29 | 1,621 |
+| ART-163 | storage options when leaving dubai | storage-options-when-leaving-dubai | C09 | Published | 2026-08-29 | 2026-08-29 | 1,662 |
+| ART-164 | how to dispose of tyres legally in dubai | how-to-dispose-of-tyres-legally-in-dubai | C10 | Published | 2026-08-29 | 2026-08-29 | 1,676 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -6744,6 +6747,91 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler words, 0 banned connectors, 0 banned openings/closings, 0 banned structural tics, 0 banned CTA phrases, 0 municipality mentions. All `slug`, `seoTitle`, and `seoDescription` values verified unique across all 161 published articles. Every internal link verified against `SERVICES`, `AREAS`, and `BLOG_POSTS` routes. `quickAnswer` word counts: 49 / 52 / 49 words (all inside the 40–60 target). H2 counts: 5 / 5 / 5; FAQ counts: 7 / 7 / 7; structured elements: tables, lists (`ul`, `ol`), `groups` blocks included. Word counts: 1,161 / 1,182 / 1,229 words.
 
 **Image Sourcing Report (§40, requirement 15) — ART-159/160/161:** 9 of 9 images generated as custom high-resolution 16:9 photorealistic renders tailored specifically to Dubai residential moving scenes (apartment moving boxes and unshippable electronics/liquids staging, close-up non-shippable items on counter, labeled donation/recycling bins in apartment, spotless empty luxury apartment ready for inspection, emptied built-in utility closet and water heater cupboard, tenant taking smartphone daylight condition photos, keys and access fob beside signed handover checklist, pristine cleared high-rise balcony overlooking marina, and smoothly patched white wall). Converted via `sharp` to 1400×788 WebP (quality 82). All 9 images confirmed unique and present in `public/blog/`.
+
+
+### ART-162 — recycling-bins-for-apartments-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | recycling bins for apartments dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #19, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/recycling-bins-for-apartments-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-29 |
+| Last Updated Date | 2026-08-29 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 6 in-body links (`/blog/waste-segregation-at-home-dubai`, `/blog/paper-recycling-dubai`, `/blog/glass-recycling-dubai`, `/blog/recycling-services-dubai`, `/blog/apartment-junk-removal-dubai`, `/services/waste-removal-dubai`) |
+| Related Service Pages | waste-removal-dubai, garbage-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jlt, business-bay, the-greens |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/recycling-bins-for-apartments-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Recycling Bins for Apartments Dubai \| Building Setups (53 chars) |
+| Meta Description | Which recycling bins Dubai apartment buildings provide, how bin room and chute setups differ, and what to do when your tower offers no recycling route. (150 chars) |
+| Word Count | 1,621 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #19, Priority 3 Informational. Owns the **building** layer that ART-097 `waste-segregation-at-home-dubai` explicitly hands off ("Building management is the accurate source for your address"), organised around the three setups a Dubai tower actually runs: segregated bin room, community recycling point, or chute only. Its organising mechanic, which no live article states, is that **there is no recycling chute** — so every recyclable travels down by hand or in the service lift, which is what decides container count, flattening discipline and shared-bin contamination. Deliberately does not consume C07 #41 `how to set up a home recycling station`, which remains suppressed against ART-097's in-home H2. Zero "recycling bins for apartments" hits sitewide before this session, confirmed by grep. §21-safe: no authority, app, fine or law named. |
+
+### ART-163 — storage-options-when-leaving-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | storage options when leaving dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #38, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/storage-options-when-leaving-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-29 |
+| Last Updated Date | 2026-08-29 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 4 in-body links (`/blog/renting-storage-vs-disposing-dubai`, `/blog/selling-everything-before-leaving-dubai`, `/blog/ship-sell-or-dispose-when-relocating-dubai`, `/services/house-clearance-dubai`) |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jlt, downtown-dubai, arabian-ranches |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/storage-options-when-leaving-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Storage Options When Leaving Dubai \| Compare the Routes (55 chars) |
+| Meta Description | Compare short-term, long-term, shipping agent and informal storage when leaving Dubai, including summer heat risk, sizing, paying from abroad and the residue. (157 chars) |
+| Word Count | 1,662 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #38, Priority 3 Informational, checked against ART-140 as the 2026-08-28 entry required. ART-140 `renting-storage-vs-disposing-dubai` is a decision framework and returns **0 hits** for "leaving", "abroad", "relocat" or "repatriat" across its whole body; this article owns the departure variable it never introduces. Four routes compared in a table (short-term self storage, long-term paid from abroad, shipping agent warehousing, leaving items with someone here), each with its own failure mode. Distinct from ART-149 `storage-unit-clean-out-dubai` (clearing a unit you already hold) and ART-139 (the ship/sell/dispose split, which links here for the storage leg). Dubai mechanic is the handover-to-flight gap plus what a non-climate-controlled unit does to upholstery, glued furniture, sealed batteries and documents over a summer. §21-safe: the payment and lapsed-contract sections are stated as facility contract terms, with no legal or regulatory position asserted. |
+
+### ART-164 — how-to-dispose-of-tyres-legally-in-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how to dispose of tyres legally in dubai |
+| Topic Cluster | Cluster 10 — Dubai Disposal Guides & Regulations (roadmap #20, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/how-to-dispose-of-tyres-legally-in-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-29 |
+| Last Updated Date | 2026-08-29 |
+| Internal Links Added | 8 (4 services + 4 areas) + 4 `relatedArticles` + 4 in-body links (`/blog/dubai-waste-disposal-rules`, `/blog/scrap-metal-removal-dubai`, `/blog/hazardous-household-waste-disposal-dubai`, `/services/junk-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, garbage-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | motor-city, sports-city, arabian-ranches, dubai-investment-park |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-to-dispose-of-tyres-legally-in-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How to Dispose of Tyres Legally in Dubai \| Correct Routes (57 chars) |
+| Meta Description | Old tyres cannot go in a Dubai bin or chute. Learn the three legitimate disposal routes, how to prepare tyres for collection, and where the rubber ends up. (154 chars) |
+| Word Count | 1,676 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C10 #20, Priority 3 Informational. The second C10 "legally" keyword written on the **ART-099 precedent**: no fine, fee, authority, app or law is named anywhere, and the reason tyres sit outside household collection is given operationally (they do not break down, they resurface under load, they burn badly, they hold standing water) rather than by citing a rule. Genuinely open before this session — "tyre" returned **0 H2s, 0 tags, 0 titles and 0 slugs** sitewide, appearing only in two incidental prose lines listing tyres among items excluded from bins, so the article is consistent with existing copy rather than contradicting it. Three routes given (back to the fitting workshop, rubber/scrap recycler, declared item on a booked collection), plus what happens downstream (part-worn resale, retreading, crumb rubber, steel wire recovery, energy recovery). Scoped strictly to household tyres; carries no construction, renovation or demolition framing per the `CLAUDE.md` boundary. |
+
+**QA Gate Result (§42) — ART-162/163/164:** Ran `npm run build` standalone. **GATE PASS, 0 failures**, all 164 blog routes generated in static output (228 prerendered routes across the site, verified against `.next/prerender-manifest.json`), with `/blog/recycling-bins-for-apartments-dubai`, `/blog/storage-options-when-leaving-dubai` and `/blog/how-to-dispose-of-tyres-legally-in-dubai` all present in the build manifest.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler intensifiers, 0 §17 overused verbs/adjectives, 0 banned connectors, 0 banned openings/closings, 0 banned structural tics, 0 banned CTA phrases, 0 authority/fine/law/municipality mentions, 0 construction-scope terms. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values verified unique across all 164 published articles by sitewide `sort | uniq -d`, which returned empty for every field. Every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (164) by script: **ALL LINKS VALID**, 0 broken. `quickAnswer` word counts: 56 / 54 / 58 (all inside the 40–60 target). H2 counts: 6 / 6 / 6; FAQ counts: 7 / 7 / 7; inline images: 2 / 2 / 2; structural elements per article: 1 `table`, 1 `groups`, and 3–4 `ul`/`ol` blocks alongside 11 `p` blocks, so no article is prose-only. Word counts: 1,621 / 1,662 / 1,676, all inside the §11 1,200–2,200 band. `publishedAt` is 2026-08-29 on all three, the real authoring date of this session (§35). `authorId` is `editorial-team` on all three, a valid entry in `AUTHORS`.
+
+**Image Sourcing Report (§40, requirement 15) — ART-162/163/164:** 9 of 9 images sourced fresh from **Pexels** under the **Pexels License** (commercial use permitted, no attribution required), downloaded to disk and converted locally via `sharp` (libvips 8.17.3) to **1400×788 WebP at quality 82**. Every source photo ID was checked against the 169 Pexels IDs already recorded in this registry before download; two initial picks were discarded during review — one for visible foreign-language bin signage (Portuguese) and one because photo `38573375` is already in use by ART-140 — and replaced. All 9 files confirmed present in `public/blog/` and confirmed unique sitewide by `sort | uniq -d` over every `src: "/blog/..."` value in `blogContent.ts`.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-162 Featured | Transparent recycling container with a green recycling symbol and a red GLASS label | Pexels photo `6591423` — Pexels License | `public/blog/recycling-bins-for-apartments-dubai-featured.webp` (39KB, 1400×788) | "Transparent recycling container labelled GLASS with a green recycling symbol, holding empty glass items on a tiled floor" | `recycling-bins-for-apartments-dubai-featured.webp` |
+| ART-162 Inline 1 | Two small wheelie bins standing at a building waste point | Pexels photo `18396802` — Pexels License | `public/blog/recycling-bins-for-apartments-dubai-building-bins.webp` (36KB, 1400×788) | "Green and white wheelie bins with red reflective stripes standing side by side against a plain rendered wall in bright sunlight" | `recycling-bins-for-apartments-dubai-building-bins.webp` |
+| ART-162 Inline 2 | Bulk collection sack of empty clear PET drinks bottles | Pexels photo `28312253` — Pexels License | `public/blog/recycling-bins-for-apartments-dubai-bottles.webp` (106KB, 1400×788) | "Large mesh collection sack filled with empty clear plastic drinks bottles resting against a brick wall" | `recycling-bins-for-apartments-dubai-bottles.webp` |
+| ART-163 Featured | Row of coloured roller shutter doors along a self-storage building | Pexels photo `32011828` — Pexels License | `public/blog/storage-options-when-leaving-dubai-featured.webp` (60KB, 1400×788) | "Long row of blue, red, green and yellow roller shutter doors along a self-storage building under a clear sky" | `storage-options-when-leaving-dubai-featured.webp` |
+| ART-163 Inline 1 | Sealed brown cardboard moving boxes stacked on a floor | Pexels photo `4246110` — Pexels License | `public/blog/storage-options-when-leaving-dubai-packed-boxes.webp` (42KB, 1400×788) | "Three sealed brown cardboard moving boxes taped shut and stacked on a floor beside a white dust sheet" | `storage-options-when-leaving-dubai-packed-boxes.webp` |
+| ART-163 Inline 2 | Steel shipping containers standing at an outdoor storage yard | Pexels photo `18609057` — Pexels License | `public/blog/storage-options-when-leaving-dubai-shipping-container.webp` (152KB, 1400×788) | "Grey steel shipping container with an orange container behind it standing on grass at an outdoor storage yard" | `storage-options-when-leaving-dubai-shipping-container.webp` |
+| ART-164 Featured | Close-up of used tyres stacked upright with worn tread visible | Pexels photo `38448743` — Pexels License | `public/blog/how-to-dispose-of-tyres-legally-in-dubai-featured.webp` (86KB, 1400×788) | "Close-up of dozens of used tyres stacked upright with worn tread patterns facing the camera" | `how-to-dispose-of-tyres-legally-in-dubai-featured.webp` |
+| ART-164 Inline 1 | Blue metal skips heaped with discarded car tyres | Pexels photo `3283430` — Pexels License | `public/blog/how-to-dispose-of-tyres-legally-in-dubai-collection-skip.webp` (87KB, 1400×788) | "Two blue metal skips heaped with discarded car tyres standing outdoors beside a white wall" | `how-to-dispose-of-tyres-legally-in-dubai-collection-skip.webp` |
+| ART-164 Inline 2 | Mechanic handling a used car tyre beside a tyre changing machine | Pexels photo `6870311` — Pexels License | `public/blog/how-to-dispose-of-tyres-legally-in-dubai-workshop.webp` (76KB, 1400×788) | "Mechanic in blue coveralls holding a used car tyre upright beside a tyre changing machine in a workshop" | `how-to-dispose-of-tyres-legally-in-dubai-workshop.webp` |
 
 ---
 

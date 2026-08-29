@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 161 |
-| Remaining (Not Published) | 366 |
-| Completion percentage | 30.6% |
+| Published | 164 |
+| Remaining (Not Published) | 363 |
+| Completion percentage | 31.1% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 366 remain after the 2026-08-28 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 363 remain after the 2026-08-29 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~117 (unchanged this session — all 3 rows flipped were Informational) |
-| Informational + Comparison remaining | 249 |
+| Informational + Comparison remaining | 246 |
 
-Completion % = Published ÷ (Published + Remaining) = 161 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-28.
+Completion % = Published ÷ (Published + Remaining) = 164 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-29.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (122/500 = 24.4%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 28.3% is "how much of everything we've
-ever identified is live," the registry's 24.4% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (137/500 = 27.4%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 31.1% is "how much of everything we've
+ever identified is live," the registry's 27.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2102,6 +2102,59 @@ newest entry at the end (entries run oldest first, matching the order they were 
     updated to 134/500 = 26.8%.
   - **Next up**: Cluster 09 continues with #38 `storage options when leaving dubai` (check vs ART-140), #41 `end of tenancy clearance for landlords guide`,
     #42 `end of tenancy mistakes that cost money`, #43 `packing vs purging before a move`, and #44 `handing over keys checklist dubai`.
+- **2026-08-29** — Published ART-162 "recycling bins for apartments dubai" (Cluster 07, #19, Priority 3), ART-163
+  "storage options when leaving dubai" (Cluster 09, #38, Priority 3) and ART-164 "how to dispose of tyres legally in
+  dubai" (Cluster 10, #20, Priority 3). All three flipped `Not Published` → `Published` in their cluster tables.
+  Selection followed the documented order in the Instructions at the top of this file rather than the previous entry's
+  "Next up" note: **zero unannotated Priority-1 or Priority-2 rows remain anywhere in the file** (confirmed by a
+  full-table scan), so the queue is entirely in Priority 3, and within Priority 3 cluster order runs C01→C10. That put
+  Cluster 07 ahead of Cluster 09, which the previous entry's note had skipped over. **Correcting that ordering is the
+  process finding of this session**: a "Next up" note records where the previous batch stopped, not where the selection
+  rule points, and the rule wins.
+  - **Cannibalization & Scoping Analysis**:
+    - **ART-162 (`recycling-bins-for-apartments-dubai`)** owns what the *building* provides, which is the layer ART-097
+      `waste-segregation-at-home-dubai` explicitly hands off ("Building management is the accurate source for your
+      address"). Organised around the three setups a Dubai tower actually runs (segregated bin room / community point /
+      chute only) and the fact that **there is no recycling chute**, so every recyclable travels down by hand or in the
+      service lift. That single mechanic decides container count, flattening and contamination, and no live article
+      states it. Deliberately does **not** consume C07 #41 `how to set up a home recycling station`, which stays
+      suppressed against ART-097's in-home H2.
+    - **ART-163 (`storage-options-when-leaving-dubai`)** was checked against ART-140 exactly as the 2026-08-28 entry
+      required. ART-140 `renting-storage-vs-disposing-dubai` is a decision framework and returns **0 hits** for
+      "leaving", "abroad", "relocat" or "repatriat" across its whole body. This article owns the departure variable
+      ART-140 never introduces: the handover-to-flight gap, paying a unit from outside the country, and nobody being
+      here to open it. Distinct from ART-149 `storage-unit-clean-out-dubai` (clearing a unit you already have) and from
+      ART-139 (which routes the ship/sell/dispose split and links here for the storage leg).
+    - **ART-164 (`how-to-dispose-of-tyres-legally-in-dubai`)** is the second C10 "legally" keyword written on the
+      ART-099 precedent: **no fine, fee, authority, app or law named anywhere**, with the reason tyres sit outside
+      household collection given operationally rather than by citing a rule. Genuinely open before this session —
+      "tyre" returned **0 H2s, 0 tags, 0 titles and 0 slugs** sitewide, appearing only in two incidental prose lines
+      listing tyres among items excluded from bins, so the article is consistent with existing copy rather than
+      contradicting it. Scoped to household tyres; no construction, renovation or demolition framing.
+  - **Rows checked and closed this session (15).** C07 #20 (§38, unverifiable programme data), #21 (ART-038 owns the
+    whole H2 sequence — this resolves the row the 2026-07-15 entry left open), #22 (two-parent ART-155/ART-116 plus
+    §38), #23 (§21). C09 #33 and #34 (§21, both the same block already recorded on #24). C09 #41 (ART-092's `seoTitle`
+    carries "Landlords" plus the service page's "landlord clearouts"), #42 (near-duplicate of ART-161, shipped one day
+    earlier). C10 #12, #13, #14, #15, #16, #21, #22, #23.
+  - **Notable finding — the ART-100 "leaves #17, #18 and #19 open" note was wrong and has been reversed.** C10 #17,
+    #18 and #19 were all blocked this session against shipped H2s: ART-100 carries "The Approval That Does Matter:
+    Your Building" and "The Short Answer: No Personal Permit Is Required"; ART-064 carries "The Rules Your Building
+    Adds on Top" and "Your Building Is the Rule That Affects You Daily"; ART-041 carries "Booking the Service Lift and
+    Building Approval" plus three matching FAQs. This is the **same failure mode that reversed C07 #14 on 2026-08-22**:
+    a forward-looking "stays open" call made from an outline rather than from the shipped text. Rule going forward:
+    **a note claiming a row stays open is a hypothesis, not a decision — re-grep the shipped H2s before selecting it.**
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run and passed with **0 failures**. 0 em dashes (limit 1), 0 §17 filler
+    words, 0 banned connectors/openings/closings/structural tics, 0 banned CTA phrases, 0 authority/fine/law mentions,
+    0 construction-scope terms. All slugs, titles, `seoTitle`s, `seoDescription`s and image paths verified unique across
+    all 164 articles. Every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (164).
+    All 9 new images sourced from Pexels under the Pexels License and converted via `sharp` to 1400×788 WebP (quality
+    82). Production build (`npm run build`) green with all 164 blog routes generated. Updated Summary: Published
+    161→164, Remaining 366→363, Completion 30.6%→31.1% (164/527). Roadmap-progress metric updated to 137/500 = 27.4%.
+  - **Next up (verify before selecting, per the notable finding above)**: Cluster 09 #43 `packing vs purging before a
+    move` and #44 `handing over keys checklist dubai` (both Priority 4, check #44 against ART-160/ART-161), then
+    Cluster 10 #24 `how to dispose of garden waste in dubai` (check against the live `garden-waste-removal-dubai`
+    service page, which the guardrails table already flags), #25, #26 and #28–#33. Cluster 07's Priority-3 band is now
+    fully resolved.
 
 ---
 
@@ -2673,11 +2726,11 @@ feeds link equity upward into Clusters 01, 02 and 06.
 | 16 | mobile phone recycling dubai | Informational | Medium | 3 | Published (shipped 2026-08-22 as ART-146 `mobile-phone-recycling-dubai`, an item-level child of ART-027 `electronics-disposal-dubai` on the same precedent as `tv-disposal-dubai` and `computer-disposal-dubai`. ART-027 has no phone-specific H2 and mentions "mobile phone" once, in an alt text. Distinct from `data-destruction-office-electronics-dubai`, which is scoped to office devices and corporate audit trails; ART-146 is the household drawer and the cloud-account unlink a factory reset alone does not achieve. A planned swollen-battery H2 was dropped during drafting once ART-088 was found to own sealed lithium packs in phones, and folded into one table row linking up to it) |
 | 17 | battery recycling dubai | Informational | Medium | 3 | Not Published (**checked and skipped 2026-08-22** — ART-088 `battery-disposal-dubai` carries "household battery recycling Dubai" as a verbatim tag, consistent with the existing ART-085/087/088 guardrail row. **Suppression candidate**, expansion candidate for ART-088) |
 | 18 | composting at home in dubai | Informational | Medium | 3 | Published (shipped 2026-08-24 as ART-147 `composting-at-home-in-dubai`. Covers apartment Bokashi/worm systems vs villa garden bins/tumblers, balancing 2:1 brown carbon against high-moisture melon/salad scraps, summer heat management, and conditioning sandy Dubai soil) |
-| 19 | recycling bins for apartments dubai | Informational | Medium | 3 | Not Published |
-| 20 | recycling rewards programs uae | Informational | Medium | 3 | Not Published |
-| 21 | how junk removal companies recycle | Informational | Medium | 3 | Not Published |
-| 22 | charity shops accepting donations dubai | Informational | Medium | 3 | Not Published |
-| 23 | recycling regulations in dubai | Informational | Medium | 3 | Not Published |
+| 19 | recycling bins for apartments dubai | Informational | Medium | 3 | Published (shipped 2026-08-29 as ART-162 `recycling-bins-for-apartments-dubai`. Checked against ART-097 `waste-segregation-at-home-dubai`, whose H2 "Where the Bins Physically Go" is about the *in-home* container layout and which explicitly hands the building layer off ("Building management is the accurate source for your address"). That deliberate hand-off is the gap this row fills: what the **building** provides, split into the three setups a Dubai tower actually runs (segregated bin room / community point / chute only). Does **not** consume C07 #41 `how to set up a home recycling station`, which stays suppressed against ART-097. Zero "recycling bins for apartments" hits anywhere in the codebase before this session, confirmed by grep) |
+| 20 | recycling rewards programs uae | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — the same §38 block that closed C07 #6 `recycling centers in dubai` on 2026-08-04. The query cannot be answered without naming specific third-party reward schemes, their operators and their current redemption terms, none of which this session could verify and all of which change. Publishing the title while withholding the answer would fail §29 and §2. **Do not write without verified, sourced programme data and owner sign-off**) |
+| 21 | how junk removal companies recycle | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — direct collision with ART-038 `junk-recycling-donation-dubai`, whose `seoTitle` is "Where Does Your Junk Go? Recycling & Donation Dubai" and whose entire H2 sequence is this row's article: "What Happens After Collection" → "Stream One: Donation and Resale" → "Stream Two: Recycling" → "Stream Three: Responsible Disposal" → "Why Sorting Matters". The row was left open by the 2026-07-15 entry, which flagged it as the *closest* row to ART-038 without resolving it; resolving it now. **Suppression candidate**, expansion candidate for ART-038) |
+| 22 | charity shops accepting donations dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29 on two independent grounds.** (a) **Two-parent coverage**: ART-155 `donating-decluttered-items-dubai` carries dedicated H2s "What Charities in Dubai Accept" and "Drop-Off Versus Pickup", which is this row verbatim, and ART-116 `house-clearance-charity-donation-dubai` carries "What a Charity Will Take From a Whole Household". (b) **§38**: an honest version would have to name specific shops with their locations and acceptance policies, the same unverifiable-facility-data block as C07 #6. **Suppression candidate** pointing at ART-155) |
+| 23 | recycling regulations in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — falls under the standing §21 no-fines/no-authority rule alongside C10 #6, #15 and #16: "regulations" cannot be written honestly without naming an authority and describing its rules. The residue after scoping the regulation out is ART-064 `dubai-waste-disposal-rules`, which already owns the layered-rules framing without naming anybody. **Must not be written**) |
 | 24 | donation vs recycling which is better | Comparison | Medium | 4 | Not Published |
 | 25 | aluminium can recycling dubai | Informational | Low | 4 | Not Published |
 | 26 | shoe recycling dubai | Informational | Low | 4 | Published (shipped 2026-08-24 as ART-148 `shoe-recycling-dubai`. Footwear material stream sibling to ART-145 `textile-recycling-dubai`. Covers composite footwear materials, summer sole hydrolysis in unconditioned storage, donation vs cobbler repair vs mechanical crumb-rubber downcycling) |
@@ -2801,16 +2854,16 @@ in the UAE market; seasonal spikes around lease-renewal and school-year cycles.
 | 30 | shipping vs selling vs disposing when relocating | Comparison | Medium | 3 | Published (ART-139 `ship-sell-or-dispose-when-relocating-dubai`, 2026-08-20 — a decision framework with no execution detail of its own, linking out to ART-075/ART-098/ART-093/ART-094 for each leg rather than restating them) |
 | 31 | move out cleaning vs clearance difference | Comparison | Medium | 3 | Not Published (**checked and blocked 2026-08-27** — direct collision with ART-061 `end-of-tenancy-cleaning-and-clearance-dubai`, whose title and core focus is literally "Clearance and Cleaning Are Two Separate Jobs" with a task-by-task comparison table. Suppression candidate pointing at ART-061) |
 | 32 | move out timeline planner dubai | Informational | Medium | 3 | Published (shipped 2026-08-27 as ART-156 `move-out-timeline-planner-dubai`) |
-| 33 | how to cancel utilities before moving out dubai | Informational | Medium | 3 | Not Published |
-| 34 | ejari cancellation process explained | Informational | Medium | 3 | Not Published |
+| 33 | how to cancel utilities before moving out dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — the same §21 block already recorded on C09 #24 `dewa clearance certificate explained`, which the table marks **must not be written** because it requires naming a utility authority and describing a certificate process. Cancelling utilities is that same article under a verb. ART-094 deliberately avoided exactly this on 2026-08-03. **Must not be written**) |
+| 34 | ejari cancellation process explained | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — §21, on identical grounds to #24 and #33 above and to C10 #4/#5: the keyword names a specific government registration system and the article would have to describe its process, which cannot be verified or kept stable. "Ejari" returns **0 hits** anywhere in the codebase, a deliberate absence rather than a gap. **Must not be written**) |
 | 35 | who pays for end of tenancy clearance | Informational | Medium | 3 | Published (shipped 2026-08-27 as ART-157 `who-pays-for-end-of-tenancy-clearance-dubai`) |
 | 36 | what movers wont take dubai | Informational | Medium | 3 | Published (shipped 2026-08-27 as ART-158 `what-movers-wont-take-dubai`) |
 | 37 | disposing of items you cannot ship | Informational | Medium | 3 | Published (shipped 2026-08-28 as ART-159 `disposing-of-items-you-cannot-ship-dubai`) |
-| 38 | storage options when leaving dubai | Informational | Medium | 3 | Not Published |
+| 38 | storage options when leaving dubai | Informational | Medium | 3 | Published (shipped 2026-08-29 as ART-163 `storage-options-when-leaving-dubai`. Checked against ART-140 `renting-storage-vs-disposing-dubai` as the 2026-08-28 entry required: ART-140 is a *decision framework* ("What Storage Is For", "The Bill That Keeps Running", "When Storage Is Deferred Disposal") and returns **0 hits** for "leaving", "abroad", "relocat" or "repatriat" across its whole body. This article owns the *departure* variable ART-140 never introduces: the handover-to-flight gap, paying a unit from outside the country, and the fact that nobody is here to open it. Also distinct from ART-149 `storage-unit-clean-out-dubai`, which clears a unit you already have) |
 | 39 | landlord inspection preparation guide | Informational | Medium | 3 | Published (shipped 2026-08-28 as ART-160 `landlord-inspection-preparation-guide-dubai`) |
 | 40 | common end of tenancy disputes dubai | Informational | Medium | 3 | Published (shipped 2026-08-28 as ART-161 `common-end-of-tenancy-disputes-dubai`) |
-| 41 | end of tenancy clearance for landlords guide | Informational | Medium | 3 | Not Published |
-| 42 | end of tenancy mistakes that cost money | Informational | Medium | 3 | Not Published |
+| 41 | end of tenancy clearance for landlords guide | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — two-parent block of the shape that closed C09 #28. (a) ART-092 `abandoned-tenant-belongings-dubai` has the `seoTitle` "Abandoned Tenant Belongings Removal Dubai \| **Landlords**" and carries the turnaround angle in dedicated H2s "Clearing Without Losing the Re-Let" and "Booking the Clearance". (b) The live `/services/house-clearance-dubai` page's `seoDescription` carries "**landlord clearouts**" verbatim, which is the same collision that left C09 #11 and C04 #20 flagged. Expansion candidate for ART-092) |
+| 42 | end of tenancy mistakes that cost money | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — near-duplicate of ART-161 `common-end-of-tenancy-disputes-dubai`, shipped one day earlier on 2026-08-28. ART-161 is organised entirely around the physical triggers that cost a departing tenant money (abandoned furniture, balcony residue, unpatched wall fixings, storeroom clutter, key deficits) with a preventive solution per row. "Mistakes that cost money" is that list under a different noun, and a second URL would sit beside it in the SERP. **Suppression candidate** pointing at ART-161) |
 | 43 | packing vs purging before a move | Comparison | Medium | 4 | Not Published |
 | 44 | handing over keys checklist dubai | Informational | Medium | 4 | Not Published |
 | 45 | clearing a property with a broken lease | Informational | Low | 4 | Not Published |
@@ -2838,18 +2891,18 @@ equity for money pages; designated equity donor, should link deliberately into P
 | 9 | how to dispose of electronics legally in dubai | Informational | High | 2 | Published (shipped 2026-08-05 as ART-099 `how-to-dispose-of-electronics-legally-in-dubai`, the row the [guardrails](#cannibalization-guardrails) table has held open by design as the *regulation* half of its pair with the blocked C03 #3 `e waste pickup dubai`. ART-027 owns the service and mentions compliance only in passing; this owns the obligation and the question of who must hold the licence. §21-safe throughout: no fines, fees, authorities or law references) |
 | 10 | dubai can i leave furniture by the bin | Informational | Medium | 2 | Published |
 | 11 | dubai disposal guide for new residents | Informational | Medium | 2 | Published (shipped 2026-08-13 as ART-120 `dubai-disposal-guide-for-new-residents`, **the row this file had called its single highest-priority unwritten keyword since 2026-08-05, open through eight batches**. It needed a scoping decision rather than a grep, and the decision taken is the split proposed in the annotation below, tightened by two further boundaries found at write time. **ART-064 owns the rules; this owns the shape of the system.** Three sections a naive version would have written were deliberately not written: bin-rule lists go to ART-064, household container setup goes to ART-097, and move packaging goes to ART-089, with the article stating explicitly that **furnishing waste is not moving waste**. What survives is the organising claim that a newcomer's problem is not the rules but that the system has a different shape from the one they left, which no live article states because every live article is written for somebody who already lives here. §21 held strictly: no authority, app, regulator, fine or law anywhere, following ART-064's own precedent. Original annotation follows. **Annotated 2026-08-12; genuinely open and now the single highest-priority unwritten row in the whole file.** Not blocked — the 2026-08-05 entry recorded it as "not blocked, but not taken" and it has stayed that way through seven subsequent batches because it needs a scoping decision against ART-064 `dubai-waste-disposal-rules`, which opens by addressing new-resident confusion over layered rules. That is real two-parent overlap, not a block. **Being Priority 2, it outranks every Cluster 05 Priority-3 row and should be resolved before the queue moves further into Priority 3.** The defensible split, if it is taken: ART-064 owns *the rules*, while this row owns *the first-six-months practical sequence* — what to do with the packaging from a new fit-out, what the building takes versus what it does not, and how a furnished handover differs from an empty one) |
-| 12 | dulsco waste services explained | Informational | Medium | 3 | Not Published |
-| 13 | dubai landfill locations guide | Informational | Medium | 3 | Not Published |
-| 14 | dubai recycling centre opening hours guide | Informational | Medium | 3 | Not Published |
-| 15 | penalties for littering in dubai | Informational | Medium | 3 | Not Published |
-| 16 | dubai waste management law overview | Informational | Medium | 3 | Not Published |
-| 17 | waste hauling permit dubai | Informational | Medium | 3 | Not Published |
-| 18 | building management rules for junk removal | Informational | Medium | 3 | Not Published |
-| 19 | how to book a service lift for removals | Informational | Medium | 3 | Not Published |
-| 20 | how to dispose of tyres legally in dubai | Informational | Medium | 3 | Not Published |
-| 21 | how to dispose of paint legally in dubai | Informational | Medium | 3 | Not Published |
-| 22 | how to dispose of batteries legally in dubai | Informational | Medium | 3 | Not Published |
-| 23 | how to dispose of hazardous waste in dubai | Informational | Medium | 3 | Not Published |
+| 12 | dulsco waste services explained | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — same handling as C10 #5 `tadweer services dubai explained`: the keyword requires naming and explaining one named waste company's service catalogue, which cannot be verified or kept stable (§21/§38), and that company operates in this market, so §23's no-competitor rule applies on top. Zero hits anywhere in the codebase. **Suppression candidate**) |
+| 13 | dubai landfill locations guide | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — the C07 #6 facility-data block: the query cannot be answered without publishing specific site locations and what each accepts, none verifiable this session, and a page titled for the query that withholds the answer fails §29. **Do not write without verified, sourced facility data and owner sign-off**) |
+| 14 | dubai recycling centre opening hours guide | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — the same block as #13, and worse: opening hours are volatile as well as unverifiable, so even a correct page decays into a wrong one. §38. **Do not write**) |
+| 15 | penalties for littering in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — the standing §21 no-fines rule, unchanged since 2026-08-05 and identical to the already-annotated #6 `illegal dumping fines dubai`. **Must not be written**) |
+| 16 | dubai waste management law overview | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — §21: an honest version has to state and interpret law, which is the same reason C09 #25 `eviction clearance dubai` was blocked on 2026-08-14. **Must not be written**) |
+| 17 | waste hauling permit dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29, reversing the "deliberately leaves #17, #18 and #19 open" note recorded on ART-100.** That note was written from ART-100's intent, not from its shipped text, the same failure mode that reversed C07 #14 on 2026-08-22. ART-100 `do-you-need-a-permit-to-remove-junk-in-dubai` has the dedicated H2 "The Short Answer: No Personal Permit Is Required" and its stated value is the three-way disambiguation of "permit" **including the operator's licence**, which is this row. §21 also applies. **Suppression candidate** pointing at ART-100) |
+| 18 | building management rules for junk removal | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29 as a three-parent block**, reversing the same ART-100 "leaves #18 open" note as #17 above and for the same reason: the note predated a grep of the shipped H2s. ART-100 carries the dedicated H2 "The Approval That Does Matter: Your Building"; ART-064 `dubai-waste-disposal-rules` carries "The Rules Your Building Adds on Top" **and** "Your Building Is the Rule That Affects You Daily"; ART-041 `apartment-junk-removal-dubai` carries "Booking the Service Lift and Building Approval" plus three FAQs on building approval, lift booking and security check-in. Nothing material survives the scope-out. **Suppression candidate**) |
+| 19 | how to book a service lift for removals | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29**, same reversal as #17/#18. ART-041 `apartment-junk-removal-dubai` has the dedicated H2 "Booking the Service Lift and Building Approval" and the FAQ "Do I need to book my building's service lift myself before the crew arrives?", which is this row verbatim; ART-089 carries "Arranging Service Lift and Building Access for Bulky Discards". Dedicated H2 plus verbatim FAQ across two articles. **Suppression candidate** pointing at ART-041) |
+| 20 | how to dispose of tyres legally in dubai | Informational | Medium | 3 | Published (shipped 2026-08-29 as ART-164 `how-to-dispose-of-tyres-legally-in-dubai`, on the ART-099 precedent for writing a C10 "legally" keyword §21-safely: **no fine, fee, authority, app or law is named anywhere**, and the reason tyres sit outside household collection is given operationally (they do not break down, they resurface, they burn badly, they hold standing water) rather than by citing a rule. Genuinely open before this session: "tyre" returned **0 H2s, 0 tags, 0 titles and 0 slugs** sitewide and only two incidental prose mentions listing tyres among items excluded from bins, so the article is consistent with, rather than contradicting, existing copy. Scoped to household tyres only; carries no construction, renovation or demolition framing per the `CLAUDE.md` boundary) |
+| 21 | how to dispose of paint legally in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — blocked by the live `paint-disposal-dubai`, which carries "household paint waste Dubai" as a verbatim tag and dedicated H2s "The Paint a Dubai Home Ends Up With", "Why Leftover Paint Is Handled Apart From General Junk" and "Storing Paint Through a Dubai Summer". Title-plus-tag-plus-dedicated-H2, the same block that closed C07 #13. **Suppression candidate**) |
+| 22 | how to dispose of batteries legally in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — blocked by the live `battery-disposal-dubai`, consistent with C07 #17 `battery recycling dubai`, which was suppressed against the same article on 2026-08-22. The ART-099 "legally" split is not available here because ART-088 already covers the obligation side rather than only the service side. **Suppression candidate**, expansion candidate for ART-088) |
+| 23 | how to dispose of hazardous waste in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — blocked outright by the live `hazardous-household-waste-disposal-dubai`, whose slug carries the phrase and which has the dedicated H2 "What Counts as Hazardous Household Waste" plus a `quickAnswer` enumerating paints, solvents, aerosols, batteries, lamps, pool chemicals, fuels and oils. **Suppression candidate**) |
 | 24 | how to dispose of garden waste in dubai | Informational | Medium | 3 | Not Published |
 | 25 | what happens if you dump furniture in dubai | Informational | Medium | 3 | Not Published |
 | 26 | reporting illegal dumping in dubai | Informational | Medium | 3 | Not Published |

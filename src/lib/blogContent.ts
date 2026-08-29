@@ -46587,7 +46587,909 @@ const commonEndOfTenancyDisputesDubai: BlogPost = {
   ],
 };
 
+const recyclingBinsForApartmentsDubai: BlogPost = {
+  slug: "recycling-bins-for-apartments-dubai",
+  title: "Recycling Bins for Apartments in Dubai: What Your Building Provides",
+  excerpt:
+    "Dubai towers handle recycling in three different ways, and which one your building uses decides how much you can usefully sort at home. Here is how to read your building's setup and work with it.",
+  seoTitle: "Recycling Bins for Apartments Dubai | Building Setups",
+  seoDescription:
+    "Which recycling bins Dubai apartment buildings provide, how bin room and chute setups differ, and what to do when your tower offers no recycling route.",
+  featuredImage: "/blog/recycling-bins-for-apartments-dubai-featured.webp",
+  featuredImageAlt:
+    "Transparent recycling container labelled GLASS with a green recycling symbol, holding empty glass items on a tiled floor",
+  category: "Guides",
+  tags: [
+    "recycling bins for apartments dubai",
+    "apartment recycling dubai",
+    "building bin room recycling",
+    "tower waste segregation dubai",
+    "high-rise recycling collection",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-29",
+  intro:
+    "Most recycling advice assumes you have a set of colour-coded bins a few steps from your front door. In a Dubai apartment that is often not what you have. This guide covers what recycling provision looks like inside the city's towers, how to work out which setup yours uses, and what to do with the material your building has no route for.",
+  quickAnswer:
+    "Dubai apartment buildings provide recycling in one of three ways: separate containers in a ground-floor bin room, a shared community recycling point outside the building, or nothing beyond a single refuse chute. Check your bin room before buying containers for the kitchen, because your building's setup decides how many streams you can usefully separate at home.",
+  body: [
+    { kind: "h2", text: "The Three Setups Dubai Towers Use" },
+    {
+      kind: "p",
+      spans: [
+        "Recycling provision in Dubai apartments is set building by building rather than city-wide. Two towers on the same street can run entirely different systems, which is why a neighbour's answer is rarely the answer for your address.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Setup", "What you see", "What you can sort", "Where it falls down"],
+      rows: [
+        [
+          "Segregated bin room",
+          "Two or more labelled containers in the ground-floor or basement waste room, usually beside the service lift",
+          "Dry recyclables kept apart from general waste, sometimes with glass separated again",
+          "You carry every recyclable down yourself, since no chute feeds these containers",
+        ],
+        [
+          "Community recycling point",
+          "Shared containers at a car park edge, a podium level or a cluster serving several buildings",
+          "The streams the point is signed for, commonly paper, card, plastics and cans",
+          "It sits outside the building, so a trip needs planning rather than being part of taking the rubbish out",
+        ],
+        [
+          "Single chute only",
+          "A refuse chute hatch on each residential floor and nothing else",
+          "Nothing, unless you arrange a route yourself",
+          "Everything posted down the chute is compacted into one mixed load and cannot be separated afterwards",
+        ],
+      ],
+      caption: "The three recycling arrangements found across Dubai apartment buildings and the practical limit each one imposes.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The chute is the detail worth understanding first. It exists for daily bagged waste, and there is no recycling equivalent of it, so in every setup above the recyclable material travels down in your hands or in the service lift. That single fact shapes every other decision in this article. Our guide to ",
+        { text: "waste segregation at home", href: "/blog/waste-segregation-at-home-dubai" },
+        " covers the household routine that feeds whichever route your building offers.",
+      ],
+    },
+
+    { kind: "h2", text: "How to Find Out What Your Building Has" },
+    {
+      kind: "p",
+      spans: [
+        "Ten minutes of checking saves you from buying containers for streams your building cannot take. Do this before you rearrange a kitchen cupboard around a system with nowhere to go.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Take the service lift to the ground floor or basement and look at the waste room itself. Labels, container colours and how full each one is tell you more than any notice board.",
+        "Note whether the containers are genuinely separate or whether a single bin sits behind a recycling sign. A sign without a second container is not a recycling route.",
+        "Check the access. Some bin rooms are open to residents at any hour, others sit behind a door only the building's cleaning team uses.",
+        "Ask reception or building management which streams the collection contractor takes away. Provision and collection are two different things, and the second is what matters.",
+        "Walk the perimeter and the car park for a community recycling point serving your cluster, which is common in newer developments even where individual towers have none.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/recycling-bins-for-apartments-dubai-building-bins.webp",
+      alt: "Green and white wheelie bins with red reflective stripes standing side by side against a plain rendered wall in bright sunlight",
+      caption: "Two containers at a building waste point means two streams, whatever the signage above them promises.",
+    },
+
+    { kind: "h2", text: "Choosing Containers That Match Your Building" },
+    {
+      kind: "p",
+      spans: [
+        "The right number of containers in your apartment is the number of streams your building can receive, plus one for general waste. Any more than that and you end up tipping material back together on the way downstairs, which is the point most households give up.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Buildings with a segregated bin room",
+          text: "Two containers in the kitchen work well: general waste under the sink and dry recyclables in the tallest bin that fits. Dry material is bulky rather than heavy, so height matters more than capacity in litres.",
+        },
+        {
+          label: "Buildings with a community point only",
+          text: "Use one collection bag or crate kept out of the way and taken down on a fixed day rather than when it fills. A weekly trip becomes a habit; an unpredictable one stays a chore.",
+        },
+        {
+          label: "Buildings with a chute and nothing else",
+          text: "Keep dry recyclables in a lidded container in a store cupboard and book a sorted collection once the volume justifies a visit, rather than letting it accumulate with no end point.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Flattening is not optional in a tower. A carried load is limited by what fits in your arms and in the lift, so a box left assembled costs you a whole trip. Breaking down delivery cartons as they arrive is the one change that makes apartment recycling sustainable, and it matters far more here than in a villa where a bin stands at the gate.",
+      ],
+    },
+
+    { kind: "h2", text: "The Contamination Problem in Shared Bins" },
+    {
+      kind: "p",
+      spans: [
+        "A shared container in a residential building collects whatever a hundred households put in it. One bag of food waste is enough for a collection contractor to treat the whole container as general waste, which is why buildings that provide separate bins do not always achieve separate outcomes.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/recycling-bins-for-apartments-dubai-bottles.webp",
+      alt: "Large mesh collection sack filled with empty clear plastic drinks bottles resting against a brick wall",
+      caption: "Rinsed, dry and loose is what a shared container needs. Bagged and wet is what downgrades one.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Rinse anything that held food or drink. A residue that would be harmless in a villa bin ferments fast in a warm basement waste room.",
+        "Put recyclables in loose rather than sealed inside a black bag, which a sorting line cannot see into and treats as general waste.",
+        "Keep glass out of the paper and card container. Broken glass among fibre is one of the few contaminants nobody can pick back out.",
+        "Leave lids on plastic bottles and squash each bottle flat first, so the container holds more before it overflows into the corridor.",
+        "Never post anything you have already separated into the chute. The chute compacts, and compaction ends the sorting question.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Materials behave differently once they reach a shared container, and the preparation that protects each one is specific to it. Our guides to ",
+        { text: "paper recycling", href: "/blog/paper-recycling-dubai" },
+        " and ",
+        { text: "glass recycling in Dubai", href: "/blog/glass-recycling-dubai" },
+        " go into the stream-level detail this section only summarises.",
+      ],
+    },
+
+    { kind: "h2", text: "What to Do When Your Building Has No Recycling Bins" },
+    {
+      kind: "p",
+      spans: [
+        "A tower with a chute and no containers is common, particularly in older buildings around Dubai Marina, Business Bay and JLT where the waste room was designed before segregated collection was a consideration. Nothing about that stops you recycling, but it moves the job from a daily habit to a scheduled one.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Store the dry stream indoors or in a shaded cupboard rather than on the balcony. Between May and September the balcony is the hottest storage in the apartment, and anything unrinsed will announce itself.",
+        "Set a volume trigger instead of a calendar one. When the crate is full the trip happens, which stops a corner of the apartment turning into permanent storage.",
+        "Book a sorted collection for the accumulated material, which takes the whole lot in one visit and keeps it out of the general load.",
+        "Raise it with the owners association if your building has one. Container provision is a building-level decision, and resident requests are how most towers ended up with a bin room in the first place.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A booked ",
+        { text: "recycling collection", href: "/blog/recycling-services-dubai" },
+        " is the practical answer for a household producing more dry material than a weekly walk downstairs can move, and it is the only route that works at all when the building offers none.",
+      ],
+    },
+
+    { kind: "h2", text: "The Material No Building Bin Will Take" },
+    {
+      kind: "p",
+      spans: [
+        "Every apartment eventually produces something the bin room was not built for. A waste room is sized for daily bagged rubbish and a few crates of dry recyclables, and items outside that range need their own route however good your building's provision is.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Furniture, mattresses and anything that will not pass through a container lid, which counts as bulky waste and needs a booked collection.",
+        "Appliances and electronics, which carry components that have to be recovered rather than crushed inside a mixed load.",
+        "Batteries, paint, aerosols and cleaning chemicals, which belong on a specialist route and never in a shared container.",
+        "The volume left after a move or a full clear-out, which will fill a bin room and block it for every other resident in the building.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For anything on that list, a scheduled ",
+        { text: "waste removal collection", href: "/services/waste-removal-dubai" },
+        " takes it from the apartment door rather than leaving you to negotiate the lift and the bin room with it. Leaving bulky items beside a communal container is the one route that causes a problem with building management every time.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Recycling provision in Dubai is set by each building, so two neighbouring towers can offer completely different routes.",
+    "There is no recycling chute, which means every recyclable travels down by hand or in the service lift.",
+    "Match the number of containers in your apartment to the number of streams your building collects separately.",
+    "One bag of food waste can downgrade a whole shared container, so rinse, dry and put material in loose.",
+    "Where a building offers nothing, storing the dry stream indoors and booking a sorted collection is the workable alternative.",
+  ],
+  faqs: [
+    {
+      q: "Does my Dubai building have to provide recycling bins?",
+      a: "There is no single arrangement covering every building. Provision is decided at building or community level, which is why some towers run a fully segregated bin room and others offer nothing beyond a refuse chute.",
+    },
+    {
+      q: "Where is the recycling bin usually located in a Dubai apartment building?",
+      a: "In the ground-floor or basement waste room, almost always beside the service lift rather than on residential floors. Residential floors carry the refuse chute hatch and nothing else.",
+    },
+    {
+      q: "Can I put recyclables down the rubbish chute?",
+      a: "No. A chute compacts everything into one mixed load, so separated material posted down it stops being separated the moment it lands. Carry recyclables to the bin room instead.",
+    },
+    {
+      q: "How many recycling containers does a Dubai apartment kitchen realistically need?",
+      a: "Two in most apartments: one for general waste and one for dry recyclables. A third earns its space only if your building genuinely collects a third stream separately.",
+    },
+    {
+      q: "What should I do with cardboard from online deliveries?",
+      a: "Flatten each box as it arrives and stack the pieces behind a door or in a store cupboard. Flattened card takes a fraction of the space and turns several trips downstairs into one.",
+    },
+    {
+      q: "Does it matter if building cleaners tip the streams back together?",
+      a: "It defeats the effort, and it happens where containers are unlabelled or overflowing. Raising it with building management is worth doing, since the fix is usually clearer labelling or a more frequent collection.",
+    },
+    {
+      q: "Can Junk Services Dubai collect recycling from an apartment?",
+      a: "Yes. We collect sorted dry recyclables directly from apartments across Dubai, working around service lift hours and building access rules, and route the material to recovery instead of into a mixed load.",
+    },
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Services Dubai for Apartment Recycling?",
+    points: [
+      {
+        title: "Built for Tower Access",
+        description: "Our crews work around service lift windows, loading bays and building approval requirements as a matter of routine.",
+      },
+      {
+        title: "Sorted, Not Mixed",
+        description: "Material you have separated stays separated. We collect streams apart and route each one to its own recovery channel.",
+      },
+      {
+        title: "One Visit for the Backlog",
+        description: "Months of stored card, plastics and glass go in a single scheduled collection rather than a dozen trips downstairs.",
+      },
+    ],
+  },
+  finalThoughts: [
+    [
+      "Recycling in a Dubai apartment is less about willingness than about matching your household routine to what the building downstairs can take. Check the bin room, size your containers to the streams that are genuinely collected, and treat the chute as general waste only.",
+    ],
+    [
+      "For the material no shared container will take, from furniture to appliances, a booked collection is the route that keeps it out of the corridor. Our guide to ",
+      { text: "apartment junk removal in Dubai", href: "/blog/apartment-junk-removal-dubai" },
+      " covers how that visit is scheduled around your building.",
+    ],
+  ],
+  cta: {
+    heading: "Recycling Piling Up With Nowhere to Go?",
+    paragraphs: [
+      [
+        "If your building has no recycling route, or the backlog has outgrown the trip downstairs, WhatsApp Us to arrange collection from your apartment door anywhere in Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "The Greens", slug: "the-greens" },
+  ],
+  relatedArticles: [
+    "waste-segregation-at-home-dubai",
+    "recycling-services-dubai",
+    "dubai-waste-disposal-rules",
+    "apartment-junk-removal-dubai",
+  ],
+};
+
+const storageOptionsWhenLeavingDubai: BlogPost = {
+  slug: "storage-options-when-leaving-dubai",
+  title: "Storage Options When Leaving Dubai: Which One Fits Your Departure",
+  excerpt:
+    "Leaving the UAE turns storage into a different decision, because you will not be here to check the unit or fix a failed payment. Here are the four options and what each one is genuinely good for.",
+  seoTitle: "Storage Options When Leaving Dubai | Compare the Routes",
+  seoDescription:
+    "Compare short-term, long-term, shipping agent and informal storage when leaving Dubai, including summer heat risk, sizing, paying from abroad and the residue.",
+  featuredImage: "/blog/storage-options-when-leaving-dubai-featured.webp",
+  featuredImageAlt:
+    "Long row of blue, red, green and yellow roller shutter doors along a self-storage building under a clear sky",
+  category: "Guides",
+  tags: [
+    "storage options when leaving dubai",
+    "self storage before leaving uae",
+    "expat storage dubai",
+    "storing furniture while abroad",
+    "relocation storage dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-29",
+  intro:
+    "Storage is a different decision when you are leaving the country rather than moving across town. You will not be nearby to check the unit, meet a delivery or sort out a payment that stops going through. This guide sets out the four storage routes people use when they leave Dubai, what each one is genuinely good for, and the questions worth answering before you sign anything.",
+  quickAnswer:
+    "People leaving Dubai use four storage routes: short-term self storage covering the gap between handover and the flight, long-term self storage paid from abroad, warehousing arranged through a shipping agent, and leaving items with someone still here. Each carries a different risk once you are no longer in the country to check the unit.",
+  body: [
+    { kind: "h2", text: "The Four Options and What Each One Is For" },
+    {
+      kind: "p",
+      spans: [
+        "The four routes are not interchangeable. Picking the wrong one usually means paying long-term prices for a short-term problem, or trusting a favour to cover something that needed a contract.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Option", "Best for", "Typical duration", "Main risk"],
+      rows: [
+        [
+          "Short-term self storage",
+          "The gap between the lease ending and the flight leaving",
+          "One to six weeks",
+          "Minimum contract terms that charge for a month when you need eleven days",
+        ],
+        [
+          "Long-term self storage",
+          "A confirmed return to Dubai within a defined period",
+          "Six months upwards",
+          "Payment failing from abroad, and the running cost quietly passing what the contents are worth",
+        ],
+        [
+          "Shipping agent warehousing",
+          "Goods already committed to a container with a departure date still moving",
+          "Days to a few months",
+          "Charged as part of the shipping quote, so it is easy to lose sight of what it costs on its own",
+        ],
+        [
+          "Leaving items with someone here",
+          "A small, defined number of boxes with a named collection date",
+          "Weeks, not years",
+          "No contract, no insurance, and a friendship that pays for the storage",
+        ],
+      ],
+      caption: "The four storage routes used by residents leaving Dubai, and what each one is realistically suited to.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you have not yet decided which belongings are worth storing at all, work through that first. Our guide to ",
+        { text: "renting storage versus disposing of items", href: "/blog/renting-storage-vs-disposing-dubai" },
+        " covers the rent-now-versus-replace-later maths that decides most of these questions before a facility is even chosen.",
+      ],
+    },
+
+    { kind: "h2", text: "The Gap Between Handover and Your Flight" },
+    {
+      kind: "p",
+      spans: [
+        "This is the most common storage need and the one people plan for last. A lease ends on a fixed date, the flight is booked for a different one, and the days in between have to happen somewhere with your possessions somewhere else.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Fix the handover date first, since the landlord inspection is the immovable point everything else has to work around.",
+        "Count backwards to the day the apartment has to be empty, which is usually 48 hours before handover so repairs and cleaning happen in an empty property.",
+        "Split the contents into three: what flies with you, what ships, and what needs to sit somewhere until the shipping date.",
+        "Book the storage unit for the third pile only, and book it before the move-out week rather than during it.",
+        "Clear the remainder in the same week. Anything with no onward destination will otherwise travel to storage by default and cost you rent for the privilege.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Short gaps are where storage is genuinely the right answer. A four-week unit holding a shipment waiting on a container date is a real solution to a real timing problem, which is a different thing from a unit holding items nobody has decided about.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/storage-options-when-leaving-dubai-packed-boxes.webp",
+      alt: "Three sealed brown cardboard moving boxes taped shut and stacked on a floor beside a white dust sheet",
+      caption: "Storage sized around a decided shipment is cheap. Storage sized around an undecided pile is not.",
+    },
+
+    { kind: "h2", text: "Long-Term Storage You Pay for From Abroad" },
+    {
+      kind: "p",
+      spans: [
+        "Long-term storage works when the return is real: a defined assignment abroad, a school year, a project with an end date. It works badly when it is a way of not deciding, because the bill runs whether or not you ever come back for the contents.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Set up the payment on a card that survives your departure. A standing instruction on a local account can stop working once that account changes, and a unit whose rent stops arriving does not stay yours indefinitely.",
+        "Read what the facility does when payments lapse. Most contracts reserve the right to recover arrears from the contents after a notice period, and you want to know that term before you leave rather than after.",
+        "Give the facility a contact who is still in the country and can physically attend if a unit needs opening, inspecting or emptying.",
+        "Photograph the contents as they go in, box by box, with the box labels visible. Nobody remembers what is in unit 214 eighteen months later.",
+        "Put a review date in your calendar rather than a renewal reminder. A renewal prompts you to pay; a review prompts you to ask whether it is still worth paying.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The honest test is arithmetic. Multiply the monthly rate by the number of months until you realistically return, and compare it with what replacing the contents would cost. Furniture loses that comparison more often than people expect, particularly flat-pack pieces that will not survive being moved twice.",
+      ],
+    },
+
+    { kind: "h2", text: "Shipping Agent Warehousing and Leaving Things With Friends" },
+    {
+      kind: "p",
+      spans: [
+        "The two remaining routes are the ones people fall into without deciding to. Both work within narrow limits and cause problems outside them.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Warehousing through a shipping agent",
+          text: "Goods sit at the agent's facility between collection and the container's departure. It suits anything already committed to the shipment and priced into the quote. Ask for the storage element as a separate line, because a delayed container turns a bundled cost into an open-ended one.",
+        },
+        {
+          label: "Leaving boxes with a friend or colleague",
+          text: "Workable for a small, counted number of boxes with a named collection date and a written note of what is in them. It stops being workable at furniture scale, or when the collection date is 'sometime', which is how a favour becomes an obligation the other person cannot end.",
+        },
+        {
+          label: "Leaving items in a company or family villa",
+          text: "Common for people whose employer holds accommodation, and the same rules apply. Get the arrangement in writing with an end date, since the person who agreed to it may leave Dubai before you come back for the contents.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/storage-options-when-leaving-dubai-shipping-container.webp",
+      alt: "Grey steel shipping container with an orange container behind it standing on grass at an outdoor storage yard",
+      caption: "Warehousing tied to a shipment has a natural end date. Storage without one has to be given a date deliberately.",
+    },
+
+    { kind: "h2", text: "What a Dubai Summer Does to Stored Belongings" },
+    {
+      kind: "p",
+      spans: [
+        "Storage in Dubai is not neutral ground. A unit that is not climate controlled tracks the outside temperature through the summer, and several months of that changes what comes out compared with what went in.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Upholstery and mattresses take on moisture in the humid months and hold it, which is how a sofa comes out of storage smelling of the unit rather than of the home it left.",
+        "Glued furniture joints and veneers are the first to fail. Flat-pack pieces that were already moved once rarely survive a hot store and a second move.",
+        "Electronics with sealed batteries do not enjoy months at high ambient temperature, and a swollen cell is a hazard rather than an inconvenience.",
+        "Candles, cosmetics, cleaning products and anything else with a liquid or wax content will find its own level and take the box below with it.",
+        "Paper, photographs and documents cockle and stick together in humidity, which is a strong argument for those travelling in your luggage instead.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Climate control costs more per square metre and is worth it for a short list: upholstered furniture, anything wooden and glued, documents, and instruments. For garden furniture, tools and sealed plastic boxes, a standard unit is fine and the difference in rate is not.",
+      ],
+    },
+
+    { kind: "h2", text: "Sizing the Unit and Clearing the Rest" },
+    {
+      kind: "p",
+      spans: [
+        "Facilities quote by unit size, so the number that matters is how much you are storing. People consistently over-book, because the sizing happens while the apartment is still full and every item still feels like it is coming.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Stage everything you intend to store in one room of the apartment, physically, before you book anything.",
+        "Measure the stack rather than estimating it. A one-bedroom apartment's genuine keep-pile is usually smaller than the smallest unit people are shown first.",
+        "Dismantle what comes apart. A bed frame flat against a wall occupies a fraction of what an assembled one does, and dismantling is far easier in the apartment than in a corridor at the facility.",
+        "Book the size the stack needs, not the size that leaves room for a change of mind. The change of mind is what fills a unit you keep paying for.",
+        "Clear the remainder in a single booked collection rather than trickling it into the unit, because unsorted residue is the cheapest thing to remove and the most expensive thing to store.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That last step is the one that closes the whole exercise. Whatever does not ship, sell or store has to leave the property before handover, and a booked ",
+        { text: "house clearance", href: "/services/house-clearance-dubai" },
+        " takes it in one visit. Our guide to ",
+        { text: "selling everything before leaving Dubai", href: "/blog/selling-everything-before-leaving-dubai" },
+        " covers the timing of the resale half, which runs in parallel rather than after.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Short-term storage covering the handover-to-flight gap is the route most departures genuinely need.",
+    "Long-term storage only works against a real return date, since the running cost overtakes the contents' value surprisingly fast.",
+    "Set the payment up on a card that survives your departure and read what the facility does if payments lapse.",
+    "A non-climate-controlled unit through a Dubai summer damages upholstery, glued furniture, sealed batteries and documents.",
+    "Stage and measure the keep-pile before booking a unit, and clear the remainder in one collection rather than storing it by default.",
+  ],
+  faqs: [
+    {
+      q: "How long can I store furniture in Dubai after my lease ends?",
+      a: "For as long as you keep paying, though most facilities set a minimum term of one month. For a handover-to-flight gap, check whether the minimum term costs more than the days you need.",
+    },
+    {
+      q: "Is a climate-controlled unit worth paying for in Dubai?",
+      a: "Yes for upholstered furniture, glued or veneered wood, documents and instruments, which all degrade over a Dubai summer. Garden furniture, tools and sealed plastic boxes do not justify the higher rate.",
+    },
+    {
+      q: "What size storage unit does a one-bedroom apartment need?",
+      a: "Less than most people book, because the genuine keep-pile is far smaller than the full contents. Stage the items in one room and measure the stack before choosing a size.",
+    },
+    {
+      q: "Can I pay for a Dubai storage unit from overseas?",
+      a: "Usually yes, but set the payment up on a card that will still work after you leave rather than a local standing instruction. Confirm with the facility how they handle overseas payment before you fly.",
+    },
+    {
+      q: "What happens to a storage unit if the payments stop?",
+      a: "The facility's own contract governs it. Most reserve the right to recover the arrears from the contents after a notice period, so read that clause before you leave the country rather than after.",
+    },
+    {
+      q: "Should I store furniture or replace it when I come back?",
+      a: "Multiply the monthly rate by the months until you realistically return and compare it with replacement cost. Flat-pack furniture and anything already moved once usually loses that comparison.",
+    },
+    {
+      q: "Can Junk Services Dubai clear the items I decide not to store?",
+      a: "Yes. We clear whatever is left after the shipping, storage and resale piles are settled, in a single collection timed around your handover date, across apartments and villas throughout Dubai.",
+    },
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Services Dubai Before You Leave?",
+    points: [
+      {
+        title: "Timed Around Handover",
+        description: "We schedule the collection for the window between the apartment emptying and the landlord inspection, not whenever a slot happens to be free.",
+      },
+      {
+        title: "Whole-Property Clearance",
+        description: "Furniture, appliances and the residue of a move go in one visit, so nothing travels to a storage unit because there was nowhere else for it.",
+      },
+      {
+        title: "Sorted Before Disposal",
+        description: "Usable items are routed to donation and resale channels rather than treated as waste because you are short of time.",
+      },
+    ],
+  },
+  finalThoughts: [
+    [
+      "The storage question when you leave Dubai is a question about dates. Storage against a known return or a known shipping slot is a tool. Storage against an open-ended maybe is a monthly payment for a decision you have postponed, and the decision does not get easier from another country.",
+    ],
+    [
+      "Settle the ship, sell, store and clear piles in one sitting, and everything else follows from that. Our guide to ",
+      { text: "shipping, selling or disposing when relocating", href: "/blog/ship-sell-or-dispose-when-relocating-dubai" },
+      " sets out the framework for that split.",
+    ],
+  ],
+  cta: {
+    heading: "Clearing What Does Not Go Into Storage?",
+    paragraphs: [
+      [
+        "Once the keep-pile is decided, the rest has to be out before handover. WhatsApp Us to arrange collection timed around your move-out date anywhere in Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "renting-storage-vs-disposing-dubai",
+    "ship-sell-or-dispose-when-relocating-dubai",
+    "house-clearance-expats-leaving-uae",
+    "storage-unit-clean-out-dubai",
+  ],
+};
+
+const howToDisposeOfTyresLegallyInDubai: BlogPost = {
+  slug: "how-to-dispose-of-tyres-legally-in-dubai",
+  title: "How to Dispose of Tyres Legally in Dubai",
+  excerpt:
+    "Old tyres are not household waste and no communal bin will take them. Here are the routes that are open to a Dubai resident, and what happens to a tyre once it leaves your garage.",
+  seoTitle: "How to Dispose of Tyres Legally in Dubai | Correct Routes",
+  seoDescription:
+    "Old tyres cannot go in a Dubai bin or chute. Learn the three legitimate disposal routes, how to prepare tyres for collection, and where the rubber ends up.",
+  featuredImage: "/blog/how-to-dispose-of-tyres-legally-in-dubai-featured.webp",
+  featuredImageAlt:
+    "Close-up of dozens of used tyres stacked upright with worn tread patterns facing the camera",
+  category: "Guides",
+  tags: [
+    "how to dispose of tyres legally in dubai",
+    "tyre disposal dubai",
+    "old tyre removal dubai",
+    "rubber recycling uae",
+    "villa garage clearance dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-08-29",
+  intro:
+    "Old tyres sit in Dubai garages for years because there is no obvious place to put them. They will not go in a bin, the chute is not an option, and leaving them beside a communal container gets them moved straight back. This guide covers the routes that are genuinely open to a resident, how to prepare tyres for collection, and what happens to the rubber afterwards.",
+  quickAnswer:
+    "Old tyres are not household waste in Dubai and cannot go in a communal bin, a chute or a building bin room. The three legitimate routes are leaving them with the workshop that fits your replacements, handing them to a rubber or scrap recycler, or declaring them when booking a collection so they travel as a separate item.",
+  body: [
+    { kind: "h2", text: "Why Tyres Are Not Household Waste" },
+    {
+      kind: "p",
+      spans: [
+        "A tyre is engineered to survive heat, water, abrasion and years of load. Every property that makes it good on a car makes it difficult once it comes off, which is why it sits outside the household waste system rather than inside it.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "It does not break down. A tyre buried in a landfill is still a tyre decades later, taking up the same volume it did on the day it was dropped there.",
+        "It traps air and works its way back to the surface under load, which is why sites that accept general waste do not want them mixed into it.",
+        "It burns badly. A rubber fire is hard to put out and produces heavy smoke, so tyres are kept out of general loads that may be compacted or stored in bulk.",
+        "It holds standing water, and in a climate with year-round irrigation a stack of tyres in a garden becomes a mosquito breeding site within days of a wash-down.",
+        "It is a genuinely recoverable material, which is the reason a separate route exists at all rather than a disposal problem with no answer.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai's household collection is built around bagged general waste and separated dry recyclables. Tyres sit outside both, in the same category as paint, appliances and furniture: things a building's bins are not sized or intended for. Our guide to ",
+        { text: "Dubai's waste disposal rules", href: "/blog/dubai-waste-disposal-rules" },
+        " covers where that line falls across the rest of a household's output.",
+      ],
+    },
+
+    { kind: "h2", text: "The Three Routes an Old Tyre Can Take" },
+    {
+      kind: "p",
+      spans: [
+        "Almost every tyre a resident needs to shift goes one of three ways. Which one applies depends on where the tyre is at the moment you need it gone.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Route", "When it applies", "What you do", "What it costs you"],
+      rows: [
+        [
+          "Back to the fitting workshop",
+          "The tyre is being replaced and you are at the garage anyway",
+          "Ask the workshop to keep the old set when the new ones go on",
+          "Usually nothing, since the workshop already has a route for them",
+        ],
+        [
+          "Rubber or scrap recycler",
+          "The tyres are already off the car and sitting at home",
+          "Deliver them yourself, or arrange for them to be collected",
+          "Your time and transport, or a collection fee for the visit",
+        ],
+        [
+          "Declared item on a booked collection",
+          "The tyres are part of a garage clear-out or a wider load",
+          "Tell the crew the tyre count when you book so they travel separately",
+          "Part of the collection, priced with the rest of the load",
+        ],
+      ],
+      caption: "The three disposal routes available to a Dubai resident with old tyres, and when each one applies.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The first route is the one people miss, and it is by far the easiest. A workshop changing four tyres is already dealing with four old ones, and the moment to hand yours over is while the car is on the ramp rather than after you have driven the old set home and stacked it in the garage.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/how-to-dispose-of-tyres-legally-in-dubai-workshop.webp",
+      alt: "Mechanic in blue coveralls holding a used car tyre upright beside a tyre changing machine in a workshop",
+      caption: "The cheapest tyre disposal in Dubai happens at the moment of replacement, before the old set ever reaches your garage.",
+    },
+
+    { kind: "h2", text: "Where Household Tyres Come From" },
+    {
+      kind: "p",
+      spans: [
+        "The tyres a clearance crew finds in Dubai homes arrive by a small number of routes, and knowing which one applies tells you how many you are dealing with before you open the garage door.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "The kept spare set",
+          text: "A full set removed at replacement and kept because it looked like it had life in it. Four tyres in a villa garage, usually stacked flat in a corner and untouched since the day they were put there.",
+        },
+        {
+          label: "The sold or exported car",
+          text: "A vehicle is sold or exported and its spare wheel or an odd mismatched replacement stays behind in the garage. Usually one or two tyres, and often still on a rim.",
+        },
+        {
+          label: "Garden and play use",
+          text: "Tyres repurposed as planters, sandpit edging or a swing, which perish in the sun and hold irrigation water. These need the same route as any other tyre once they come out of the garden.",
+        },
+        {
+          label: "Trailers, quads and small equipment",
+          text: "Boat trailers, buggies and garden machinery all carry tyres that outlive the equipment, and these are frequently the ones still sitting in a store years later.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keeping a set in a villa garage on the assumption it will be reused rarely works out here. A tyre stored in Dubai heat perishes from the sidewall inward whether it is fitted or not, and a set kept for two summers in an unconditioned garage is usually past the point where a workshop would put it back on a car.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing Tyres for Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Preparation for tyres is short, and getting it right is mostly about making the load safe to lift and the tyres acceptable at the other end.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Count them and say the number when you book. Tyres travel separately from a general load, so the crew needs the count in advance rather than on arrival.",
+        "Say whether they are on rims. A tyre on a steel or alloy rim is a different item, since the metal is recovered separately and the weight roughly doubles.",
+        "Tip out any standing water and let them drain, particularly for tyres that have been in a garden or on a driveway.",
+        "Bring them to ground level and out of the garden if you can. A tyre carried through a house leaves marks that are difficult to shift.",
+        "Keep them separate from the rest of a clear-out load rather than stacking furniture on top, so the crew can load them as their own item.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/how-to-dispose-of-tyres-legally-in-dubai-collection-skip.webp",
+      alt: "Two blue metal skips heaped with discarded car tyres standing outdoors beside a white wall",
+      caption: "Tyres are collected and moved as their own stream, kept apart from mixed household loads.",
+    },
+
+    { kind: "h2", text: "What Happens to a Tyre After Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A collected tyre has a genuine recovery route, which is the reason it is worth separating rather than a rule for its own sake. Where a specific tyre goes depends mostly on how much tread is left and whether the casing is sound.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Tyres with legal tread and a sound casing are resold as part-worn, the highest-value outcome and the least common one for a set that has been sitting in a garage.",
+        "Truck and heavy vehicle casings can be retreaded, which reuses the expensive part of the tyre and replaces only the running surface.",
+        "The rest is shredded and granulated into crumb rubber, which goes into playground and sports surfaces, matting and moulded products.",
+        "Steel wire is separated magnetically during granulation and recovered as scrap metal on its own stream.",
+        "What cannot be granulated is used as a fuel in industrial processes, which recovers the energy content rather than sending the volume to landfill.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The rim, if the tyre is still on one, leaves the process early and goes to metal recovery. If you are clearing several wheels at once, our ",
+        { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" },
+        " covers how that side is handled and why it is worth separating.",
+      ],
+    },
+
+    { kind: "h2", text: "What Not to Do With an Old Tyre in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "Most of the trouble people run into with tyres comes from four habits, and all four are avoidable once you know the routes above exist.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Do not leave them beside communal bins or in a building bin room. The regular collection is not equipped for them, so they stay where you left them and become a matter for building management.",
+        "Do not put them in a mixed junk load without saying so. A load declared as furniture and boxes that arrives with six tyres in it has to be re-sorted, and that costs the visit time.",
+        "Do not burn them, in a garden, a plot or anywhere else. Rubber smoke is heavy, toxic and travels, and this is the single worst thing that can be done with a tyre.",
+        "Do not leave them stacked outdoors on a plot or a verge. Between the heat and the irrigation they collect water fast, and standing water in a Dubai summer is a mosquito problem within days.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the tyres are part of a wider garage or store clear-out, handling them inside that job is usually simplest. A booked ",
+        { text: "junk removal collection", href: "/services/junk-removal-dubai" },
+        " takes the tyres, the rims and everything else in one visit, provided the tyre count is declared when the job is scoped.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Tyres are excluded from Dubai household waste collection, so no bin, chute or bin room is a valid route for them.",
+    "The workshop fitting your replacements is the cheapest disposal point, and the moment to use it is while the car is on the ramp.",
+    "Declare the tyre count and whether they are on rims when booking a collection, since tyres travel as their own item.",
+    "A tyre stored through two Dubai summers perishes from the sidewall inward and is rarely refittable afterwards.",
+    "Collected tyres are resold, retreaded or granulated into crumb rubber, with the steel wire recovered separately.",
+  ],
+  faqs: [
+    {
+      q: "Can I leave old tyres beside the communal bins in Dubai?",
+      a: "No. Household collection does not cover tyres, so they stay where you leave them and become an issue with building or community management. Use a workshop, a recycler or a booked collection instead.",
+    },
+    {
+      q: "Will the workshop that fits my new tyres take the old set away?",
+      a: "In most cases yes, because a fitting workshop already handles the old tyres it removes every day. Ask before the work starts, since it is far easier than taking them home first.",
+    },
+    {
+      q: "Do tyres need to come off the rims before collection?",
+      a: "No, but say which ones are still on rims when you book. A wheel weighs roughly twice what a loose tyre does, and the metal is recovered on a separate stream.",
+    },
+    {
+      q: "Are old tyres worth anything in Dubai?",
+      a: "Only if the tread and casing are genuinely sound, in which case they may have part-worn resale value. A set that has sat in a hot garage for a couple of years generally has none.",
+    },
+    {
+      q: "Is it safe to keep spare tyres stored in a villa garage through summer?",
+      a: "They will not be dangerous sitting there, but they degrade. Heat perishes rubber from the sidewall inward, so a set kept two summers in an unconditioned garage is usually no longer fit to refit.",
+    },
+    {
+      q: "Can tyres go into a mixed junk load with furniture and boxes?",
+      a: "They can be collected in the same visit, but they are loaded and routed separately, so the count needs declaring when you book rather than appearing on the day.",
+    },
+    {
+      q: "Can Junk Services Dubai collect tyres from a villa or apartment?",
+      a: "Yes. We collect tyres as a declared item across Dubai, with or without rims, either on their own or as part of a garage or store clear-out.",
+    },
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Services Dubai for Tyre Removal?",
+    points: [
+      {
+        title: "Routed, Not Dumped",
+        description: "Tyres are kept apart from mixed loads and sent to rubber recovery, with rims separated for metal recycling.",
+      },
+      {
+        title: "Villa Garages and Stores",
+        description: "Our crews clear the whole space in one visit, so the tyres leave alongside everything else that has accumulated around them.",
+      },
+      {
+        title: "Scoped Before We Arrive",
+        description: "Tell us the tyre count and whether they are on rims when you book, and the right vehicle and crew turn up first time.",
+      },
+    ],
+  },
+  finalThoughts: [
+    [
+      "Tyres are one of the few household items with no bin, no chute and no kerbside route, which is exactly why they sit in garages so long. Once you know the three routes, the decision takes seconds: hand them to the workshop at replacement, take them to a recycler, or declare them on a collection.",
+    ],
+    [
+      "If they are part of a bigger clear-out, deal with them inside that job rather than separately. Our guide to ",
+      { text: "hazardous household waste disposal in Dubai", href: "/blog/hazardous-household-waste-disposal-dubai" },
+      " covers the other items in a garage that need their own route.",
+    ],
+  ],
+  cta: {
+    heading: "Old Tyres Taking Up the Garage?",
+    paragraphs: [
+      [
+        "Tyres, rims and whatever else has collected around them can go in a single visit. WhatsApp Us with the count and we will arrange collection across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Motor City", slug: "motor-city" },
+    { anchor: "Sports City", slug: "sports-city" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+  ],
+  relatedArticles: [
+    "hazardous-household-waste-disposal-dubai",
+    "dubai-waste-disposal-rules",
+    "scrap-metal-removal-dubai",
+    "junk-recycling-donation-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  recyclingBinsForApartmentsDubai,
+  storageOptionsWhenLeavingDubai,
+  howToDisposeOfTyresLegallyInDubai,
   disposingOfItemsYouCannotShipDubai,
   landlordInspectionPreparationGuideDubai,
   commonEndOfTenancyDisputesDubai,
