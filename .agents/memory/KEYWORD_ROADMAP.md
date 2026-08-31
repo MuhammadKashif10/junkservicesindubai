@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 164 |
-| Remaining (Not Published) | 363 |
-| Completion percentage | 31.1% |
+| Published | 167 |
+| Remaining (Not Published) | 360 |
+| Completion percentage | 31.7% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 363 remain after the 2026-08-29 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~117 (unchanged this session — all 3 rows flipped were Informational) |
-| Informational + Comparison remaining | 246 |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 360 remain after the 2026-08-31 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~116 (one Transactional row, C01 #37, flipped this session; C10 #30/#31 were Informational) |
+| Informational + Comparison remaining | 244 |
 
-Completion % = Published ÷ (Published + Remaining) = 164 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-29.
+Completion % = Published ÷ (Published + Remaining) = 167 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-31.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (137/500 = 27.4%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 31.1% is "how much of everything we've
-ever identified is live," the registry's 27.4% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (140/500 = 28.0%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 31.7% is "how much of everything we've
+ever identified is live," the registry's 28.0% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2155,6 +2155,65 @@ newest entry at the end (entries run oldest first, matching the order they were 
     Cluster 10 #24 `how to dispose of garden waste in dubai` (check against the live `garden-waste-removal-dubai`
     service page, which the guardrails table already flags), #25, #26 and #28–#33. Cluster 07's Priority-3 band is now
     fully resolved.
+- **2026-08-31** — Published ART-165 "dubai villa waste collection guide" (**C10 #30**, Priority 3), ART-166 "dubai
+  moving day parking permit guide" (**C10 #31**, Priority 3) and ART-167 targeting "junk removal for garden sheds and
+  outdoor stores" (**C01 #37**, Priority 4). All three flipped `Not Published` → `Published` in their cluster tables.
+  Selection followed the documented order: Priority 3 first, cluster order C01→C10, then the highest-ranked writable
+  Priority-4 row (Transactional over Informational, cluster order) once Priority 3 was exhausted.
+  - **The Priority-3 queue is now fully resolved.** C10 #24–#33 were the only unannotated Priority-3 rows left in the
+    whole file (2026-08-29 entry). Of the eight not taken this session, all are now annotated as blocked:
+    **#24** (ART-046 `garden-waste-removal-dubai` blog already owns the resident how-to across four dedicated H2s;
+    the service page carries "Green Waste"/"Garden Clearance" verbatim — the 2026-08-29 "Next up" note had already
+    flagged it), **#25** (direct collision with ART-065 `can-i-leave-furniture-by-the-bin-dubai`, whose `seoTitle`
+    is "…What Happens" and whose first H2 is "What Happens When Furniture Is Left Beside the Bins"), **#29**
+    (near-duplicate of ART-154 `selling-decluttered-items-dubai`, which carries "second hand items Dubai" and "online
+    marketplace Dubai" as verbatim tags), **#28** (ART-155 `donating-decluttered-items-dubai` plus §38 unverifiable
+    charity-location data), **#32** (four-parent overlap: ART-092/ART-105/ART-157/ART-161), and **#26 / #27 / #33**
+    (all §21: naming a reporting authority, a municipality contact, or a fee schedule). Every one has a table
+    annotation now, so a future session re-checking the band starts from the block, not a clean `Not Published`.
+  - **Cannibalization & Scoping Analysis:**
+    - **ART-165 (`dubai-villa-waste-collection-guide`)** is the villa counterpart to ART-162
+      `recycling-bins-for-apartments-dubai` (apartments). It owns what routine collection at a villa physically is
+      and does — the bins issued, plot-boundary placement, community operator vs a public-road contracted round,
+      what the kerbside round lifts and leaves, and the household's job of managing the gap to a booked collection.
+      Frequency is handed to ART-133 (linked, not restated — it already carries an H2 "Villa Communities: A Set
+      Schedule"), segregation to ART-097, emirate-wide bin rules to ART-064, green waste to ART-046. §21-safe: no
+      authority, app, fine or law; "community operator" is the only actor named.
+    - **ART-166 (`moving-day-parking-permit-dubai`)** is written on the ART-099/ART-100 "permit" precedent: the
+      article's own answer is that **no government moving permit exists**, and every approval it names is a building
+      or community document (move-out permit/NOC, gate pass, loading-bay booking, refundable common-area deposit).
+      Distinct from ART-100 `do-you-need-a-permit-to-remove-junk-in-dubai` (junk-removal permit, resident's side)
+      and ART-041 `apartment-junk-removal-dubai` (service-lift booking): it owns the moving-truck vehicle access and
+      moving-day timing topic, uncovered as a standalone before this session ("loading bay" appears 119 times
+      sitewide but always as one detail inside a broader article). §21-safe; "municipal"/"municipality" appears
+      nowhere (an early "no municipal moving permit" phrasing was changed to "government" during QA, since the
+      qagate word list bans both).
+    - **ART-167 (`garden-shed-clearance-dubai`)** is distinct from ART-069 `garage-clean-out-dubai` (the villa
+      garage): it owns the freestanding garden shed / outdoor store, a different structure with a different
+      contents profile (garden machinery, pool and irrigation kit, chemicals and fuels, bikes and beach gear, pots
+      and spent soil) and different failure modes (uninsulated shed skin in summer heat, damp, pest nesting,
+      degraded chemicals, pressurised gas bottles). The shed structure itself and any building material are
+      explicitly scoped out per the `CLAUDE.md` construction boundary; links up to ART-085 and ART-088 for items
+      that need their own route.
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run via `.qagate.cjs` and passed with **0 failures** after two fix
+    passes: (a) an `ol` block added to ART-165 and ART-166 and ART-166's parking list converted from `ul` to
+    `groups`, for the required structural variety; (b) "actually" removed from ART-166's H1 title and one image
+    caption. Final mechanical state: 0 em dashes (limit 1), 0 §17 filler words, 0 banned connectors/openings/
+    closings/tics, 0 banned CTA phrases, 0 authority/fine/law/`municipal*` mentions, construction scope-out only as
+    an explicit "we do not do this" line in ART-167. All slugs/titles/`seoTitle`s/`seoDescription`s/`featuredImage`s
+    unique across all 167 articles; every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and
+    `BLOG_POSTS` (167). All 9 images sourced fresh from **Pexels** under the Pexels License, converted via `sharp`
+    to 1400px-long-edge WebP; every source ID checked against the registry (0 exact matches, 0 within the ±200
+    same-shoot window); three initial picks discarded against the registry's own rejection notes (`36086364`
+    stencilled operator name, `20706511` foreign plates + US phone, `20706506` rival-company shirts). Production
+    build (`npm run build`) green with all 167 blog routes generated. Updated Summary: Published 164→167, Remaining
+    363→360, Completion 31.1%→31.7% (167/527). Roadmap-progress metric updated to 140/500 = 28.0%.
+  - **Next up**: the queue is now entirely in Priority 4 and below. By the documented rule (Transactional over
+    Informational, then cluster order C01→C10), the next writable rows are the Cluster 01 Priority-4 Transactional
+    band — #36 `rooftop junk removal dubai` (Low value, thin), then Cluster 02 #37–#43 (recliner, curtain/blind,
+    TV unit, mirror/glass, water-damaged, shoe-rack, all Transactional/P4) — each needs a differentiation check
+    against the relevant live item-level article before drafting. Cluster 09 #43/#44 (Comparison/Informational P4)
+    and the remaining C10 P4 rows (#34 onward) sit behind those on intent.
 
 ---
 
@@ -2404,7 +2463,7 @@ Pillar: `/junk-removal-dubai/` (**live** — expand, don't rebuild). Phase 1, Da
 | 34 | how much junk fits in a removal truck | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-07** — ART-067 `junk-removal-truck-dubai`'s `seoTitle` is "Junk Removal Truck Dubai \| Sizes, Access & **What Fits**" and it carries a dedicated H2 "**How Much Each Vehicle Holds**". Title plus dedicated H2. This also revises the 2026-07-25 note that reserved #34/#35 as open alongside #26. **Suppression candidate** pointing at `/blog/junk-removal-truck-dubai`; #35 was not reached this session and stays unchecked) |
 | 35 | junk removal volume estimate guide | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14**, the same block that closed #34 on 2026-08-07 and which that entry expected to apply here. ART-067's `seoTitle` is "Junk Removal Truck Dubai \| Sizes, Access & **What Fits**" with a dedicated H2 "How Much Each Vehicle Holds", and ART-002 owns truck-fraction estimating. **Suppression candidate** pointing at ART-067) |
 | 36 | rooftop junk removal dubai | Transactional | Low | 4 | Not Published |
-| 37 | junk removal for garden sheds and outdoor stores | Transactional | Medium | 4 | Not Published |
+| 37 | junk removal for garden sheds and outdoor stores | Transactional | Medium | 4 | Published (shipped 2026-08-31 as ART-167 `garden-shed-clearance-dubai`. Taken as the highest-ranked writable Priority-4 row (Transactional over Informational, cluster order C01→C10) once the Priority-3 band was exhausted apart from C10 #30/#31. Distinct from ART-069 `garage-clean-out-dubai` (the villa garage): this owns the freestanding garden shed / outdoor store, a different structure with a different contents profile (garden machinery, pool and irrigation kit, chemicals and fuels, bikes and beach gear, pots and spent soil) and different failure modes (uninsulated shed skin in summer heat, damp, pest nesting, degraded chemicals, pressurised gas bottles). Structure and building material explicitly scoped out per the `CLAUDE.md` construction boundary; links up to ART-085 and ART-088 for items that need their own route) |
 | 38 | what is junk removal | Informational | Low | 4 | Not Published |
 | 39 | do i need to be home for junk removal | Informational | Low | 4 | Not Published |
 | 40 | junk removal insurance and liability dubai | Informational | Medium | 4 | Not Published |
@@ -2903,16 +2962,16 @@ equity for money pages; designated equity donor, should link deliberately into P
 | 21 | how to dispose of paint legally in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — blocked by the live `paint-disposal-dubai`, which carries "household paint waste Dubai" as a verbatim tag and dedicated H2s "The Paint a Dubai Home Ends Up With", "Why Leftover Paint Is Handled Apart From General Junk" and "Storing Paint Through a Dubai Summer". Title-plus-tag-plus-dedicated-H2, the same block that closed C07 #13. **Suppression candidate**) |
 | 22 | how to dispose of batteries legally in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — blocked by the live `battery-disposal-dubai`, consistent with C07 #17 `battery recycling dubai`, which was suppressed against the same article on 2026-08-22. The ART-099 "legally" split is not available here because ART-088 already covers the obligation side rather than only the service side. **Suppression candidate**, expansion candidate for ART-088) |
 | 23 | how to dispose of hazardous waste in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — blocked outright by the live `hazardous-household-waste-disposal-dubai`, whose slug carries the phrase and which has the dedicated H2 "What Counts as Hazardous Household Waste" plus a `quickAnswer` enumerating paints, solvents, aerosols, batteries, lamps, pool chemicals, fuels and oils. **Suppression candidate**) |
-| 24 | how to dispose of garden waste in dubai | Informational | Medium | 3 | Not Published |
-| 25 | what happens if you dump furniture in dubai | Informational | Medium | 3 | Not Published |
-| 26 | reporting illegal dumping in dubai | Informational | Medium | 3 | Not Published |
-| 27 | dubai municipality contact for waste queries | Informational | Medium | 3 | Not Published |
-| 28 | dubai charity donation drop off guide | Informational | Medium | 3 | Not Published |
-| 29 | dubai second hand marketplace guide | Informational | Medium | 3 | Not Published |
-| 30 | dubai villa waste collection guide | Informational | Medium | 3 | Not Published |
-| 31 | dubai moving day parking permit guide | Informational | Medium | 3 | Not Published |
-| 32 | dubai disposal faq for landlords | Informational | Medium | 3 | Not Published |
-| 33 | dubai municipality bulky waste fees explained | Informational | Medium | 3 | Not Published |
+| 24 | how to dispose of garden waste in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-31** — the live `garden-waste-removal-dubai` blog (ART-046) already owns the resident how-to: dedicated H2s "What Counts as Garden Waste", "Why Garden Waste Needs Its Own Collection", "How a Garden Waste Collection Works" and "Villa Gardens vs Apartment Terraces", plus where it ends up. The service page of the same slug carries "Green Waste" and "Garden Clearance" verbatim in its `seoTitle`. The 2026-08-29 "Next up" note flagged this row against that page. **Suppression candidate** pointing at ART-046) |
+| 25 | what happens if you dump furniture in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-31** — direct collision with ART `can-i-leave-furniture-by-the-bin-dubai` (C10 #10), whose `seoTitle` is literally "Can I Leave Furniture by the Bin in Dubai? What Happens" and whose first H2 is "What Happens When Furniture Is Left Beside the Bins", covering the sits-there mechanic, building cameras, who pays and the offence framing. "Dump furniture" is that article under a broader verb, and a second URL would sit beside it in the SERP. **Suppression candidate** pointing at ART-065) |
+| 26 | reporting illegal dumping in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-31** — §21: an honest article has to name a reporting channel or authority and describe its process, the same block already recorded on #6, #15 and #27. **Must not be written**) |
+| 27 | dubai municipality contact for waste queries | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-31** — §21: the keyword requires naming the authority and publishing its contact details, which cannot be verified or kept stable. **Must not be written**) |
+| 28 | dubai charity donation drop off guide | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-31** — a "drop off guide" requires naming specific charities and their locations (§38 unverifiable third-party specifics), and the donation intent is already held by ART-155 `donating-decluttered-items-dubai` and ART `house-clearance-charity-donation-dubai`. **Suppression candidate** pointing at ART-155) |
+| 29 | dubai second hand marketplace guide | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-31** — near-duplicate of ART-154 `selling-decluttered-items-dubai`, which carries "second hand items Dubai" and "online marketplace Dubai" as verbatim tags and dedicated H2s "What Sells and What Doesn't", "Where to List It" and "Pricing to Move Stock". Also overlaps ART-098 `selling-everything-before-leaving-dubai`. **Suppression candidate** pointing at ART-154) |
+| 30 | dubai villa waste collection guide | Informational | Medium | 3 | Published (shipped 2026-08-31 as ART-165 `dubai-villa-waste-collection-guide`, the villa counterpart to ART-162 `recycling-bins-for-apartments-dubai`. Owns what routine collection at a villa physically is and does: the bins issued, plot-boundary placement, community operator vs a public-road contracted round, what the kerbside round lifts and leaves. Hands frequency to ART-134, segregation to ART-097, emirate-wide rules to ART-064, green waste to ART-046. §21-safe: no authority, app, fine or law named) |
+| 31 | dubai moving day parking permit guide | Informational | Medium | 3 | Published (shipped 2026-08-31 as ART-166 `moving-day-parking-permit-dubai`, on the ART-099/ART-100 "permit" precedent: the article's own answer is that **no government moving permit exists**, and every approval named is a building or community document (move-out permit/NOC, gate pass, loading-bay booking, common-area deposit). Distinct from ART-100 (junk-removal permit) and ART-041 (service-lift booking): owns the moving-truck vehicle access and moving-day timing topic, uncovered as a standalone before this session. §21-safe; the word "municipal" appears nowhere) |
+| 32 | dubai disposal faq for landlords | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-31** — heavy multi-parent overlap with ART-092 `abandoned-tenant-belongings-dubai` (`seoTitle` carries "Landlords"), ART-105 `junk-removal-for-property-managers-dubai`, ART-157 `who-pays-for-end-of-tenancy-clearance-dubai` and ART-161. A landlord disposal FAQ would restate ground those four already hold. **Expansion candidate** for ART-092/ART-105) |
+| 33 | dubai municipality bulky waste fees explained | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-31** — §21: names the authority and requires publishing a fee schedule, neither verifiable nor stable. Same block as #4, #8 and #24 above and C06 #13. **Must not be written**) |
 | 34 | dubai waste transfer stations explained | Informational | Medium | 4 | Not Published |
 | 35 | uae federal waste regulations summary | Informational | Low | 4 | Not Published |
 | 36 | waste transfer note requirements dubai | Informational | Medium | 4 | Not Published |

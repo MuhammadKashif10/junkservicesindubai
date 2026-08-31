@@ -7,24 +7,21 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  'how-to-declutter-your-home-dubai',
-  'room-by-room-decluttering-guide-dubai',
-  'spring-cleaning-checklist-dubai',
+  'dubai-villa-waste-collection-guide',
+  'moving-day-parking-permit-dubai',
+  'garden-shed-clearance-dubai',
 ];
 
 const SOURCE_IDS = {
-  "how-to-declutter-your-home-dubai-featured.webp": "299efaa7",
-  "how-to-declutter-your-home-dubai-sorting-boxes.webp": "49be0e10",
-  "how-to-declutter-your-home-dubai-living-room-tidy.webp": "2537f18c",
-  "how-to-declutter-your-home-dubai-donation-staging.webp": "64157ec7",
-  "room-by-room-decluttering-guide-dubai-featured.webp": "aa3cb49e",
-  "room-by-room-decluttering-guide-dubai-organized-bedroom.webp": "7524e688",
-  "room-by-room-decluttering-guide-dubai-kitchen-counter-clear.webp": "e1b94f78",
-  "room-by-room-decluttering-guide-dubai-storeroom-shelves.webp": "8ef8669d",
-  "spring-cleaning-checklist-dubai-featured.webp": "3fd92b72",
-  "spring-cleaning-checklist-dubai-dusting-ac-vents.webp": "3467aaa0",
-  "spring-cleaning-checklist-dubai-balcony-patio-furniture.webp": "28d70fc2",
-  "spring-cleaning-checklist-dubai-wardrobe-seasonal-swap.webp": "f7f9d4f4",
+  "dubai-villa-waste-collection-guide-featured.webp": 33215586,
+  "dubai-villa-waste-collection-guide-bins-at-boundary.webp": 14008367,
+  "dubai-villa-waste-collection-guide-collection-round.webp": 39037921,
+  "moving-day-parking-permit-dubai-featured.webp": 20121597,
+  "moving-day-parking-permit-dubai-van-on-street.webp": 11234746,
+  "moving-day-parking-permit-dubai-basement-parking.webp": 6915501,
+  "garden-shed-clearance-dubai-featured.webp": 33363961,
+  "garden-shed-clearance-dubai-tools-on-wall.webp": 3971211,
+  "garden-shed-clearance-dubai-cluttered-bench.webp": 34221762,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

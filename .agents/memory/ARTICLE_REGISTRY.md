@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 164 |
-| Published Articles | 164 |
+| Total Articles | 167 |
+| Published Articles | 167 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 27.4% (137 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 28.0% (140 / 500) |
 
 **Why "Completion Percentage" isn't just 164/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 164 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **137** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 137/500 as the honest "roadmap progress" figure; use 164 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 167 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **140** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 140/500 as the honest "roadmap progress" figure; use 167 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -212,6 +212,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-162 | recycling bins for apartments dubai | recycling-bins-for-apartments-dubai | C07 | Published | 2026-08-29 | 2026-08-29 | 1,621 |
 | ART-163 | storage options when leaving dubai | storage-options-when-leaving-dubai | C09 | Published | 2026-08-29 | 2026-08-29 | 1,662 |
 | ART-164 | how to dispose of tyres legally in dubai | how-to-dispose-of-tyres-legally-in-dubai | C10 | Published | 2026-08-29 | 2026-08-29 | 1,676 |
+| ART-165 | dubai villa waste collection guide | dubai-villa-waste-collection-guide | C10 | Published | 2026-08-31 | 2026-08-31 | 1,485 |
+| ART-166 | moving day parking permit dubai | moving-day-parking-permit-dubai | C10 | Published | 2026-08-31 | 2026-08-31 | 1,403 |
+| ART-167 | junk removal for garden sheds and outdoor stores | garden-shed-clearance-dubai | C01 | Published | 2026-08-31 | 2026-08-31 | 1,271 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -6832,6 +6835,92 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-164 Featured | Close-up of used tyres stacked upright with worn tread visible | Pexels photo `38448743` — Pexels License | `public/blog/how-to-dispose-of-tyres-legally-in-dubai-featured.webp` (86KB, 1400×788) | "Close-up of dozens of used tyres stacked upright with worn tread patterns facing the camera" | `how-to-dispose-of-tyres-legally-in-dubai-featured.webp` |
 | ART-164 Inline 1 | Blue metal skips heaped with discarded car tyres | Pexels photo `3283430` — Pexels License | `public/blog/how-to-dispose-of-tyres-legally-in-dubai-collection-skip.webp` (87KB, 1400×788) | "Two blue metal skips heaped with discarded car tyres standing outdoors beside a white wall" | `how-to-dispose-of-tyres-legally-in-dubai-collection-skip.webp` |
 | ART-164 Inline 2 | Mechanic handling a used car tyre beside a tyre changing machine | Pexels photo `6870311` — Pexels License | `public/blog/how-to-dispose-of-tyres-legally-in-dubai-workshop.webp` (76KB, 1400×788) | "Mechanic in blue coveralls holding a used car tyre upright beside a tyre changing machine in a workshop" | `how-to-dispose-of-tyres-legally-in-dubai-workshop.webp` |
+
+---
+
+### ART-165 — dubai-villa-waste-collection-guide
+| Field | Value |
+|---|---|
+| Primary Keyword | dubai villa waste collection guide |
+| Topic Cluster | Cluster 10 — Dubai Disposal Guides & Regulations (roadmap #30, Priority 3) |
+| Search Intent | Informational |
+| URL / Slug | `/blog/dubai-villa-waste-collection-guide` |
+| Status | Published |
+| Publication Date | 2026-08-31 |
+| Last Updated Date | 2026-08-31 |
+| Internal Links Added | 10 (5 services + 5 areas) + 5 `relatedArticles` + 8 in-body links (`/blog/how-often-is-waste-collected-in-dubai`, `/blog/can-i-leave-furniture-by-the-bin-dubai`, `/services/garden-waste-removal-dubai`, `/blog/garden-waste-removal-dubai`, `/blog/bulky-waste-collection-dubai`, `/blog/garage-clean-out-dubai`, `/blog/villa-junk-removal-dubai`, `/services/junk-removal-dubai`) |
+| Related Service Pages | garden-waste-removal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | arabian-ranches, the-springs, mudon, jumeirah-golf-estates, the-villa |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/dubai-villa-waste-collection-guide-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Dubai Villa Waste Collection Guide \| What to Expect (51 chars) |
+| Meta Description | A resident's guide to villa waste collection in Dubai: the bins, the schedule, what the kerbside round takes, and how garden waste and bulky items are handled. (159 chars) |
+| Word Count | 1,485 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C10 #30, Priority 3 Informational — one of only two genuinely open, unannotated Priority-3 rows left in the whole file at selection time (the other is #31, ART-166 below). Written as the **villa counterpart** to ART-162 `recycling-bins-for-apartments-dubai`, which owns the apartment side. Owns what routine collection at a villa physically is and does: the bins issued, where they stand at the plot boundary or a shared cluster point, who runs the round (community operator vs a contracted collection on a public road), what the kerbside round lifts and what it leaves, and the villa household's job of managing the gap between the bin and a booked collection. Hands off deliberately: ART-134 `how-often-is-waste-collected-in-dubai` for *frequency* (linked, not restated — it already carries an H2 "Villa Communities: A Set Schedule"), ART-097 `waste-segregation-at-home-dubai` for *home segregation setup*, ART-064 `dubai-waste-disposal-rules` for the *emirate-wide bin rules*, ART-046 `garden-waste-removal-dubai` for green waste, ART-069/ART-040 for the garage/whole-villa clear-out. §21-safe: no authority, app, fine or law named anywhere; "community operator" and "contracted collection" are the only actors, mirroring the neutral phrasing ART-134 uses. Zero "villa waste collection" hits sitewide before this session. |
+
+### ART-166 — moving-day-parking-permit-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | moving day parking permit dubai |
+| Topic Cluster | Cluster 10 — Dubai Disposal Guides & Regulations (roadmap #31, Priority 3) |
+| Search Intent | Informational (close to transactional — reader is mid-move) |
+| URL / Slug | `/blog/moving-day-parking-permit-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-31 |
+| Last Updated Date | 2026-08-31 |
+| Internal Links Added | 9 (4 services + 5 areas) + 5 `relatedArticles` + 4 in-body links (`/blog/do-you-need-a-permit-to-remove-junk-in-dubai`, `/blog/clearing-a-rented-villa-in-dubai`, `/blog/apartment-junk-removal-dubai`, `/blog/move-out-timeline-planner-dubai`) |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, jlt, arabian-ranches |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/moving-day-parking-permit-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Moving Day Parking Permit Dubai \| What You Arrange (50 chars) |
+| Meta Description | Dubai has no government moving permit. Here is the building move-out approval, vehicle parking, gate pass and timing you arrange for a removal truck. (149 chars) |
+| Word Count | 1,403 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C10 #31, Priority 3 Informational. Written on the **ART-099/ART-100 precedent** for a C10 "permit" keyword: the article's own answer is that **no government moving permit exists**, and every approval named is a building or community document (move-in/move-out permit or NOC, gate pass, loading-bay booking, refundable common-area deposit) — consistent with ART-100 `do-you-need-a-permit-to-remove-junk-in-dubai`, which already establishes that "permit" hits in the codebase are building move-out permits, never government ones. §21-safe: no fine, fee, authority, app or law; the word "municipal" appears nowhere (an early "no municipal moving permit" phrasing was changed to "no government moving permit" during QA, since the qagate word list treats `municipal`/`municipality` as banned). Distinct from ART-100 (junk-removal permit, resident's side, "no personal permit") and ART-041 `apartment-junk-removal-dubai` (service-lift booking): this owns the **moving-truck vehicle access and moving-day timing** topic, which no live article covers as a standalone — "loading bay" appears 119 times sitewide but always as one detail inside a broader article, and "moving permit" appeared once. The junk-removal business angle is the pre-move clear-out of what is not travelling to the new home. |
+
+### ART-167 — garden-shed-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal for garden sheds and outdoor stores |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #37, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/garden-shed-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-08-31 |
+| Last Updated Date | 2026-08-31 |
+| Internal Links Added | 9 (4 services + 5 areas) + 5 `relatedArticles` + 6 in-body links (`/blog/hazardous-household-waste-disposal-dubai`, `/blog/battery-disposal-dubai`, `/blog/villa-junk-removal-dubai`, `/blog/garage-clean-out-dubai`, `/services/garden-waste-removal-dubai`, `/services/junk-removal-dubai`) |
+| Related Service Pages | junk-removal-dubai, garden-waste-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | arabian-ranches, the-springs, jumeirah-golf-estates, mudon, the-villa |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/garden-shed-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Garden Shed Clearance Dubai \| Outdoor Store Clear-Outs (54 chars) |
+| Meta Description | How a garden shed or outdoor store clear-out works in Dubai: what comes out, what the heat ruins, which items need their own route, and villa access. (149 chars) |
+| Word Count | 1,271 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C01 #37, Transactional, Priority 4 — taken as the third article because the Priority-3 band is exhausted apart from #30/#31 (both taken above): every other open C10 Priority-3 row (#26, #27, #28, #32, #33) is blocked by §21 (naming a reporting authority, a municipality contact, unverifiable third-party programme/facility data or fees) or by cannibalization (#24 vs the live `garden-waste-removal-dubai` blog/service, #25 vs `can-i-leave-furniture-by-the-bin-dubai`, #29 vs `selling-decluttered-items-dubai`/`selling-everything-before-leaving-dubai`), so selection moved to the highest-ranked writable Priority-4 row by the documented rule (Transactional over Informational, then cluster order C01→C10). Distinct from ART-069 `garage-clean-out-dubai`, which owns the **villa garage**: this owns the **freestanding garden shed / outdoor store**, a different structure with a different contents profile (garden tools and machinery, pool and irrigation kit, chemicals and fuels, bikes and beach gear, pots and spent soil) and different failure modes (an uninsulated shed skin in summer heat, damp after wash-downs, pest and gecko nesting, degraded and leaking chemicals, pressurised gas bottles). Explicitly scopes **out** the structure itself and any building material per the `CLAUDE.md` construction boundary — the clear-out empties the shed; dismantling it is stated as a separate job not carried out. Links up to ART-085 `hazardous-household-waste-disposal-dubai` and ART-088 `battery-disposal-dubai` for the items that need their own route. "garden shed" and "outdoor store" appeared only incidentally sitewide before this session, no dedicated article. |
+
+**QA Gate Result (§42) — ART-165/166/167:** Full 18-point gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated for this batch) — **GATE PASS, 0 failures** — followed by a standalone `npm run build` (exit 0) with `/blog/dubai-villa-waste-collection-guide`, `/blog/moving-day-parking-permit-dubai` and `/blog/garden-shed-clearance-dubai` all present in the static output, 167 blog routes present in the static output (234 prerendered routes total across the site).
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler intensifiers (the qagate flagged "actually" x2 in ART-166 on the first run — one in the H1 `title` ("What You Actually Arrange"), one in an image caption; both reworded and the gate re-run clean), 0 §17 overused verbs/adjectives, 0 banned connectors, 0 banned openings/closings/structural tics, 0 banned CTA phrases, 0 authority/fine/law mentions, 0 `municipal`/`municipality` occurrences, 0 construction-scope terms in the two Cluster-10 articles and only the explicit "we do not do this" scope-out in ART-167. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values verified unique across all 167 published articles by the qagate's cross-article maps. Every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (167): all resolve, 0 broken. `quickAnswer` word counts: 57 / 55 / 53 (inside 40–60). H2 counts: 7 / 7 / 7; FAQ counts: 7 / 7 / 7; inline images: 2 / 2 / 2; every article carries `ul`, `ol`, `table` and `groups` blocks (two structural-variety fixes were made during the gate run: an `ol` added to ART-165 and ART-166, and the ART-166 parking list converted from `ul` to `groups`). Word counts 1,485 / 1,403 / 1,271, inside the §11 1,200–2,200 band. `publishedAt` is 2026-08-31 on all three, the real authoring date of this session (§35). `authorId` is `editorial-team`, a valid `AUTHORS` entry. FAQ questions cross-checked against every other article by the qagate — 0 duplicates within or across articles.
+
+**Image Sourcing Report (§40, requirement 15) — ART-165/166/167:** 9 of 9 images sourced fresh from **Pexels** under the **Pexels License** (commercial use permitted, no attribution required), located via Pexels search pages, downloaded to disk from the Pexels image CDN and converted locally via `sharp` (WebP, quality 82 with a quality-70 second pass on the three heaviest files), long edge 1400px. Every source photo ID was checked against every Pexels/Pixabay ID already recorded in this registry: **0 exact matches and 0 within the ±200 same-shoot window**. Three initial picks were discarded during review against the registry's own rejection notes — `36086364` (stencilled operator name and phone number visible), `20706511` (moving truck with foreign plates and a US phone number) and `20706506` (crew shirts carry a rival moving company's branding) — and the whole `7464xxx` moving-box shoot was avoided as already depleted (Notable Findings, 2026-08-14). All 9 files confirmed present in `public/blog/` and unique sitewide.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-165 Featured | Colour-coded wheelie bins lined up on a residential street kerb | Pexels photo `33215586` — Pexels License | `public/blog/dubai-villa-waste-collection-guide-featured.webp` (250KB, 1400×1050) | "Black, blue and green wheelie bins standing in a row on a quiet residential street kerb lined with trees" | `dubai-villa-waste-collection-guide-featured.webp` |
+| ART-165 Inline 1 | Two green wheelie bins at a fenced property boundary | Pexels photo `14008367` — Pexels License | `public/blog/dubai-villa-waste-collection-guide-bins-at-boundary.webp` (83KB, 1400×934) | "Two green wheelie bins numbered one and two standing beside a white picket fence outside a house" | `dubai-villa-waste-collection-guide-bins-at-boundary.webp` |
+| ART-165 Inline 2 | Waste crew loading sacks into a collection truck | Pexels photo `39037921` — Pexels License | `public/blog/dubai-villa-waste-collection-guide-collection-round.webp` (281KB, 1400×934) | "Two workers in yellow shirts lifting large waste sacks into the back of a collection truck" | `dubai-villa-waste-collection-guide-collection-round.webp` |
+| ART-166 Featured | White box truck parked on a street beside a building with a palm tree | Pexels photo `20121597` — Pexels License | `public/blog/moving-day-parking-permit-dubai-featured.webp` (101KB, 1400×934) | "White box removal truck parked on the street beside a plain white building with a palm tree overhead" | `moving-day-parking-permit-dubai-featured.webp` |
+| ART-166 Inline 1 | White delivery van parked at a residential kerb | Pexels photo `11234746` — Pexels License | `public/blog/moving-day-parking-permit-dubai-van-on-street.webp` (195KB, 1400×2069) | "White delivery van parked at the kerb on a quiet residential street with houses behind it" | `moving-day-parking-permit-dubai-van-on-street.webp` |
+| ART-166 Inline 2 | Empty concrete basement car park with marked bays | Pexels photo `6915501` — Pexels License | `public/blog/moving-day-parking-permit-dubai-basement-parking.webp` (61KB, 1400×934) | "Empty concrete basement car park with marked bays, structural columns and a lift lobby sign" | `moving-day-parking-permit-dubai-basement-parking.webp` |
+| ART-167 Featured | Open garden shed with tools against the wall and greenery around the door | Pexels photo `33363961` — Pexels License | `public/blog/garden-shed-clearance-dubai-featured.webp` (231KB, 1400×1750) | "Open rustic garden shed with rakes, spades and hand tools leaning against the timber wall and greenery around the doorway" | `garden-shed-clearance-dubai-featured.webp` |
+| ART-167 Inline 1 | Hand tools hanging in a row on a shed wall | Pexels photo `3971211` — Pexels License | `public/blog/garden-shed-clearance-dubai-tools-on-wall.webp` (188KB, 1400×1051) | "Garden hand tools and shears hanging in a row on a rustic wooden shed wall" | `garden-shed-clearance-dubai-tools-on-wall.webp` |
+| ART-167 Inline 2 | Cluttered potting bench with empty pots and a paintbrush | Pexels photo `34221762` — Pexels License | `public/blog/garden-shed-clearance-dubai-cluttered-bench.webp` (210KB, 1400×2493) | "Cluttered potting bench covered with empty clay plant pots, a hand trowel and a red-handled paintbrush" | `garden-shed-clearance-dubai-cluttered-bench.webp` |
 
 ---
 
