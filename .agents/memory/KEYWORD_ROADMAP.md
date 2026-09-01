@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 167 |
-| Remaining (Not Published) | 360 |
-| Completion percentage | 31.7% |
+| Published | 170 |
+| Remaining (Not Published) | 357 |
+| Completion percentage | 32.3% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 360 remain after the 2026-08-31 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~116 (one Transactional row, C01 #37, flipped this session; C10 #30/#31 were Informational) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 357 remain after the 2026-09-01 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~113 (three Transactional rows flipped 2026-09-01: C01 #36, C02 #38, C02 #40) |
 | Informational + Comparison remaining | 244 |
 
-Completion % = Published ÷ (Published + Remaining) = 167 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-08-31.
+Completion % = Published ÷ (Published + Remaining) = 170 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-01.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (140/500 = 28.0%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 31.7% is "how much of everything we've
-ever identified is live," the registry's 28.0% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (143/500 = 28.6%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 32.3% is "how much of everything we've
+ever identified is live," the registry's 28.6% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2214,6 +2214,49 @@ newest entry at the end (entries run oldest first, matching the order they were 
     TV unit, mirror/glass, water-damaged, shoe-rack, all Transactional/P4) — each needs a differentiation check
     against the relevant live item-level article before drafting. Cluster 09 #43/#44 (Comparison/Informational P4)
     and the remaining C10 P4 rows (#34 onward) sit behind those on intent.
+- **2026-09-01** — Published ART-168 `rooftop-junk-removal-dubai` (**C01 #36**, Transactional, Priority 4),
+  ART-169 `curtain-and-blind-disposal-dubai` (**C02 #38**, Transactional, Priority 4) and ART-170
+  `tv-unit-and-media-console-disposal-dubai` (**C02 #40**, Transactional, Priority 4). All three flipped
+  `Not Published` → `Published` in their cluster tables. Selection followed the previous entry's "Next up" note and
+  the documented order (Priority 4, Transactional over Informational, cluster order C01→C10): C01 #36 first, then
+  the C02 Priority-4 Transactional band in row order.
+  - **C02 #37 `recliner removal dubai` was checked and blocked this session**, not written. ART-022
+    `sofa-removal-dubai` carries a dedicated H3 "Recliners and Sofa Beds" with a paragraph on recliner removal
+    mechanics (hidden weight in the mechanism, securing the moving parts), the same dedicated-H3 criterion that
+    blocked C02 #24 and C03 #23/#24/#25; ART-109 `chair-disposal-dubai` compounds it since a recliner is a chair.
+    Now annotated in the cluster table as a suppression candidate pointing at `/blog/sofa-removal-dubai`. Selection
+    skipped it and took #38 next. C02 #39 was already annotated as consumed by ART-107.
+  - **Differentiation checks:** ART-168 vs ART-103 `balcony-junk-removal-dubai` / ART-050
+    `outdoor-furniture-removal-dubai` — "rooftop"/"roof terrace" was incidental-only sitewide (one ART-050 access
+    row, one FAQ, both furniture-scoped), so ART-168 owns the whole private roof-terrace clear-out, organised around
+    the terrace sitting above the last lift stop (everything down the internal stairs) and the no-lowering-over-the-
+    parapet rule, with furniture dismantling handed to ART-050. ART-169 — "curtain"/"blind" incidental-only, no
+    tag/title/slug/H2; owns the fabric-vs-hardware two-stream split and the end-of-tenancy fitting-vs-contents
+    question (handed to ART-036, no legal assertion). ART-170 vs ART-028 `tv-disposal-dubai` — ART-028 owns the
+    screen, ART-170 owns the furniture under or behind it (long particleboard carcass dismantled to clear a door,
+    floating unit unbolted with screw holes left in the wall and no wall repair, unit split into glass/metal/board).
+    All three explicitly scope out building fabric (fixed pergola/decking/roof plant/plunge pool; fixed pelmets and
+    glazing; built-in media walls) per the `CLAUDE.md` construction boundary.
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated) and passed with
+    **0 failures**. Two lighter first drafts (curtain 1,159 and TV-unit 1,036 words) were brought into the §11
+    1,200–2,200 band by adding one substantive H2 each ("Motorised, Corded and Smart Tracks"; "Corner Units and
+    Oversized Media Walls") plus operational detail, not filler. Final mechanical state: 0 em dashes (limit 1),
+    0 §17 filler words, 0 banned connectors/openings/closings/tics, 0 banned CTA phrases, 0 `municipal*`. Word
+    counts 1,267 / 1,308 / 1,288; `quickAnswer` 56 / 54 / 56 words; H2 7 / 8 / 8; FAQ 7 / 7 / 7; inline images
+    2 / 2 / 2; every article carries `ul`, `ol`, `table` and `groups`. All slugs/titles/`seoTitle`s/
+    `seoDescription`s/`featuredImage`s unique across all 170 articles; every internal link machine-verified against
+    `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (170). All 9 images sourced fresh from **Pexels** under the Pexels
+    License, converted via `sharp` to 1400px-long-edge WebP; every source ID checked against the 376 IDs recorded in
+    `ARTICLE_REGISTRY.md` (0 exact matches, 0 within the ±200 same-shoot window). Production build (`npm run build`)
+    green with all 170 blog routes generated. Updated Summary: Published 167→170, Remaining 360→357, Completion
+    31.7%→32.3% (170/527). Roadmap-progress metric updated to 143/500 = 28.6%.
+  - **Next up**: still Priority 4, Transactional-first, cluster order. C01 #36 was the last writable C01 P4
+    Transactional row (#38–#45 are Informational). In C02 the next candidates are #41 `mirror and glass furniture
+    disposal dubai` and #42 `water damaged furniture disposal dubai` (both Transactional/Medium/P4) — each needs a
+    differentiation check against ART-070 `broken-furniture-removal-dubai` and the glass-handling passages in
+    ART-108/ART-101 before drafting. #43 `shoe rack and storage unit disposal dubai` risks colliding with ART-026
+    (which lists shoe cabinets in its storage-set section) and ART-102 `storage-unit-clean-out-dubai` (the off-site
+    facility sense). C03/C05 Priority-4 Transactional rows sit alongside C02 on cluster order.
 
 ---
 
@@ -2462,7 +2505,7 @@ Pillar: `/junk-removal-dubai/` (**live** — expand, don't rebuild). Phase 1, Da
 | 33 | licensed junk removal operators dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — ART-100 carries a dedicated H2 "**Who Has to Be Licensed: The Crew, Not the Resident**", which is this row's whole answer. It also collides with C10 #17 `waste hauling permit dubai`, reserved in the guardrails table as the operator-side row, so publishing this would consume #17 as well) |
 | 34 | how much junk fits in a removal truck | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-07** — ART-067 `junk-removal-truck-dubai`'s `seoTitle` is "Junk Removal Truck Dubai \| Sizes, Access & **What Fits**" and it carries a dedicated H2 "**How Much Each Vehicle Holds**". Title plus dedicated H2. This also revises the 2026-07-25 note that reserved #34/#35 as open alongside #26. **Suppression candidate** pointing at `/blog/junk-removal-truck-dubai`; #35 was not reached this session and stays unchecked) |
 | 35 | junk removal volume estimate guide | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14**, the same block that closed #34 on 2026-08-07 and which that entry expected to apply here. ART-067's `seoTitle` is "Junk Removal Truck Dubai \| Sizes, Access & **What Fits**" with a dedicated H2 "How Much Each Vehicle Holds", and ART-002 owns truck-fraction estimating. **Suppression candidate** pointing at ART-067) |
-| 36 | rooftop junk removal dubai | Transactional | Low | 4 | Not Published |
+| 36 | rooftop junk removal dubai | Transactional | Low | 4 | Published (shipped 2026-09-01 as ART-168 `rooftop-junk-removal-dubai`, the first writable Priority-4 Transactional row in cluster order after ART-167 cleared #37. Cleared against ART-103 `balcony-junk-removal-dubai` and ART-050 `outdoor-furniture-removal-dubai` on the same reasoning ART-103 itself was cleared: "rooftop"/"roof terrace" appeared only incidentally sitewide, no tag/title/slug/H2. Scoped to a private roof-terrace clear-out of any contents, organised around the terrace sitting above the last lift stop so everything is carried down the internal stairs, plus the rule that nothing is lowered over the parapet at any height. Outdoor-furniture dismantling handed to ART-050, hazardous items to ART-085, truck capacity to ART-067, service-lift booking to ART-041. Fixed pergola/decking/parapet/roof plant/built-in plunge pool explicitly scoped out per the `CLAUDE.md` construction boundary. Does not consume #43 or the communal-roof angle) |
 | 37 | junk removal for garden sheds and outdoor stores | Transactional | Medium | 4 | Published (shipped 2026-08-31 as ART-167 `garden-shed-clearance-dubai`. Taken as the highest-ranked writable Priority-4 row (Transactional over Informational, cluster order C01→C10) once the Priority-3 band was exhausted apart from C10 #30/#31. Distinct from ART-069 `garage-clean-out-dubai` (the villa garage): this owns the freestanding garden shed / outdoor store, a different structure with a different contents profile (garden machinery, pool and irrigation kit, chemicals and fuels, bikes and beach gear, pots and spent soil) and different failure modes (uninsulated shed skin in summer heat, damp, pest nesting, degraded chemicals, pressurised gas bottles). Structure and building material explicitly scoped out per the `CLAUDE.md` construction boundary; links up to ART-085 and ART-088 for items that need their own route) |
 | 38 | what is junk removal | Informational | Low | 4 | Not Published |
 | 39 | do i need to be home for junk removal | Informational | Low | 4 | Not Published |
@@ -2519,10 +2562,10 @@ Pillar: `/furniture-removal-dubai/` (**live** — expand, don't rebuild). Phase 
 | 34 | furniture donation centers dubai guide | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** on the **C07 #6 precedent** rather than on overlap: the query cannot be answered without naming specific third-party facilities with locations and acceptance criteria, none of which this session could verify, and publishing a page titled for the query while withholding the list is the clickbait §38 forbids. ART-038 additionally carries "furniture donation Dubai" as a verbatim tag) |
 | 35 | how to sell used furniture in dubai | Informational | Medium | 3 | Not Published (**checked and passed over 2026-08-14** — ART-098 `selling-everything-before-leaving-dubai` owns the selling process with H2s "What Sells in Dubai and What Sits" and "Pricing When Time Is the Constraint", but it is scoped to a departure deadline, so a general version is arguably open. It is **also a cross-cluster duplicate of C08 #17 `selling decluttered items in dubai`**, found by reading the sibling cluster per the 2026-08-13 standing instruction. Flagged for a decision: if written it consumes C08 #17, and it must be scoped away from ART-098's deadline framing) |
 | 36 | how to recycle furniture in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14**, three-parent block. ART-006 carries the H2 "Recycling vs Donating vs Disposal: How to Choose", ART-038 owns where material ends up, and ART-090 owns the material streams. Same handling as C07 #7) |
-| 37 | recliner removal dubai | Transactional | Low | 4 | Not Published |
-| 38 | curtain and blind disposal dubai | Transactional | Low | 4 | Not Published |
+| 37 | recliner removal dubai | Transactional | Low | 4 | Not Published (**checked and blocked 2026-09-01** — ART-022 `sofa-removal-dubai` carries a **dedicated H3 "Recliners and Sofa Beds"** with its own paragraph on recliner removal mechanics ("recliners and sofa beds carry hidden weight in their mechanisms and folding frames", securing the moving parts before carrying), the same dedicated-H3 criterion that blocked C02 #24 armchair and C03 #23/#24/#25. ART-109 `chair-disposal-dubai` (live 2026-08-08, owns "chair disposal" in slug/title/`seoTitle`) compounds it, and a recliner is a chair. **Suppression candidate** pointing at `/blog/sofa-removal-dubai`) |
+| 38 | curtain and blind disposal dubai | Transactional | Low | 4 | Published (shipped 2026-09-01 as ART-169 `curtain-and-blind-disposal-dubai`, taken after #37 was blocked. "curtain"/"blind" appeared only incidentally before this session (named as one item in clearance lists across ~20 articles; "Curtains and blinds" as a one-line list item twice), no tag/title/slug/H2. Scoped around the two-stream split of fabric vs hardware: sound fabric to donation or textile recycling (handed to ART-145), metal poles and tracks to scrap (handed to ART-048), PVC/timber slats and plastic fittings to general waste. Second angle is the end-of-tenancy fitting-vs-contents question (which curtains the check-in inventory says are the landlord's), handed to ART-036, no legal assertion per §21. Fixed pelmets/window boxing and glazing work scoped out per the construction boundary. Does not consume #44) |
 | 39 | nursery furniture removal dubai | Transactional | Low | 4 | Not Published (**consumed 2026-08-07 by ART-107** `baby-furniture-disposal-dubai`, which targets #23 above. "Nursery" and "baby" are one keyword under two nouns, the same internal near-duplicate shape as C04 #4/#10 flat/apartment, and ART-107 carries "nursery furniture removal Dubai" as a **verbatim tag**. Caught at write time by checking every other row in the same cluster table before publishing, per Notable Finding #16. **Suppression candidate** pointing at `/blog/baby-furniture-disposal-dubai`) |
-| 40 | tv unit and media console disposal dubai | Transactional | Medium | 4 | Not Published |
+| 40 | tv unit and media console disposal dubai | Transactional | Medium | 4 | Published (shipped 2026-09-01 as ART-170 `tv-unit-and-media-console-disposal-dubai`, the highest Comm. Value writable Priority-4 Transactional row in C02 after #37 blocked, #38 taken and #39 already consumed by ART-107. Distinct from ART-028 `tv-disposal-dubai` (the screen): this owns the furniture the screen sits on or hangs above — media benches, entertainment cabinets, corner units, floating wall-hung consoles, glass-and-metal AV racks. "media console" 1 incidental hit, "media unit" 6 (all as the place a TV comes out of), no tag/title/slug/H2. Organised around three mechanics: a long particleboard carcass dismantled before it clears an apartment door; a floating unit unbolted from its cleat/brackets with the screw holes left in the wall (no wall repair, keeping clear of the construction boundary); the unit separated into glass, metal fixings (ART-048) and board. Built-in media walls scoped out as joinery. Pricing handed to ART-043, single item to ART-068, taller particleboard units to ART-101. Does not consume #41) |
 | 41 | mirror and glass furniture disposal dubai | Transactional | Medium | 4 | Not Published |
 | 42 | water damaged furniture disposal dubai | Transactional | Medium | 4 | Not Published |
 | 43 | shoe rack and storage unit disposal dubai | Transactional | Low | 4 | Not Published |

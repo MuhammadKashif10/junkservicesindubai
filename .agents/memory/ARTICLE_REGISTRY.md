@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 167 |
-| Published Articles | 167 |
+| Total Articles | 170 |
+| Published Articles | 170 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 28.0% (140 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 28.6% (143 / 500) |
 
-**Why "Completion Percentage" isn't just 164/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 167 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **140** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 140/500 as the honest "roadmap progress" figure; use 167 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 167/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 170 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **143** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 143/500 as the honest "roadmap progress" figure; use 170 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -215,6 +215,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-165 | dubai villa waste collection guide | dubai-villa-waste-collection-guide | C10 | Published | 2026-08-31 | 2026-08-31 | 1,485 |
 | ART-166 | moving day parking permit dubai | moving-day-parking-permit-dubai | C10 | Published | 2026-08-31 | 2026-08-31 | 1,403 |
 | ART-167 | junk removal for garden sheds and outdoor stores | garden-shed-clearance-dubai | C01 | Published | 2026-08-31 | 2026-08-31 | 1,271 |
+| ART-168 | rooftop junk removal dubai | rooftop-junk-removal-dubai | C01 | Published | 2026-09-01 | 2026-09-01 | 1,267 |
+| ART-169 | curtain and blind disposal dubai | curtain-and-blind-disposal-dubai | C02 | Published | 2026-09-01 | 2026-09-01 | 1,308 |
+| ART-170 | tv unit and media console disposal dubai | tv-unit-and-media-console-disposal-dubai | C02 | Published | 2026-09-01 | 2026-09-01 | 1,288 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -6921,6 +6924,92 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-167 Featured | Open garden shed with tools against the wall and greenery around the door | Pexels photo `33363961` — Pexels License | `public/blog/garden-shed-clearance-dubai-featured.webp` (231KB, 1400×1750) | "Open rustic garden shed with rakes, spades and hand tools leaning against the timber wall and greenery around the doorway" | `garden-shed-clearance-dubai-featured.webp` |
 | ART-167 Inline 1 | Hand tools hanging in a row on a shed wall | Pexels photo `3971211` — Pexels License | `public/blog/garden-shed-clearance-dubai-tools-on-wall.webp` (188KB, 1400×1051) | "Garden hand tools and shears hanging in a row on a rustic wooden shed wall" | `garden-shed-clearance-dubai-tools-on-wall.webp` |
 | ART-167 Inline 2 | Cluttered potting bench with empty pots and a paintbrush | Pexels photo `34221762` — Pexels License | `public/blog/garden-shed-clearance-dubai-cluttered-bench.webp` (210KB, 1400×2493) | "Cluttered potting bench covered with empty clay plant pots, a hand trowel and a red-handled paintbrush" | `garden-shed-clearance-dubai-cluttered-bench.webp` |
+
+---
+
+### ART-168 — rooftop-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | rooftop junk removal dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #36, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/rooftop-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-01 |
+| Last Updated Date | 2026-09-01 |
+| Internal Links Added | 8 in-body (`/services/junk-removal-dubai`, `/blog/junk-removal-truck-dubai`, `/blog/outdoor-furniture-removal-dubai`, `/blog/hazardous-household-waste-disposal-dubai`, `/blog/apartment-junk-removal-dubai` ×2, `/blog/balcony-junk-removal-dubai`, `/blog/villa-junk-removal-dubai`, `/services/house-clearance-dubai`) + 4 `relatedServices` + 5 `relatedAreas` + 5 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, palm-jumeirah, jbr, downtown-dubai, arabian-ranches |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/rooftop-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Rooftop Junk Removal Dubai \| Roof Terrace Clear-Outs (52 chars) |
+| Meta Description | How a rooftop junk removal works in Dubai: clearing a private roof terrace of sun-worn furniture and clutter, why it all comes down the stairs, and access. (155 chars) |
+| Word Count | 1,267 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C01 #36, Transactional, Priority 4 — the first writable Priority-4 Transactional row in cluster order after ART-167 cleared #37. Distinct from ART-103 `balcony-junk-removal-dubai` and ART-050 `outdoor-furniture-removal-dubai` on the same reasoning ART-103 was cleared against ART-050: "rooftop"/"roof terrace" appeared only incidentally sitewide (ART-048 uses "roof terrace" once as an access location; ART-050 has one access-table row "Roof terrace" and one FAQ, both scoped to outdoor furniture only) — no tag, title, slug or dedicated H2 anywhere. Scoped to a **private roof terrace / accessible rooftop clear-out of any contents**, organised around the mechanic that a roof terrace sits above the last lift stop so the whole load is carried down the internal stairs, plus the hard rule that nothing is lowered over the parapet at any height (the ART-103 "nothing over the railing" pattern, one level up). Outdoor-furniture assessment and dismantling handed to ART-050 by link; the gas bottle and chemicals to ART-085; truck capacity to ART-067; the service-lift booking to ART-041. Explicitly scopes **out** a fixed pergola bolted to the slab, decking, the parapet, roof plant and a built-in plunge pool per the `CLAUDE.md` construction boundary — stated as "building fabric and stay". Does **not** consume C01 #43 (`junk removal access and parking requirements`, Informational) or the shared-roof/communal angle. |
+
+### ART-169 — curtain-and-blind-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | curtain and blind disposal dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #38, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/curtain-and-blind-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-01 |
+| Last Updated Date | 2026-09-01 |
+| Internal Links Added | 8 in-body (`/blog/furniture-disposal-dubai`, `/blog/textile-recycling-dubai`, `/blog/scrap-metal-removal-dubai`, `/blog/pre-renovation-house-clearance-dubai`, `/blog/end-of-tenancy-junk-removal-dubai` ×2, `/blog/carpet-removal-dubai`, `/services/furniture-removal-dubai`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 5 `relatedAreas` + 5 `relatedArticles` |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, jlt, arabian-ranches |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/curtain-and-blind-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Curtain and Blind Disposal Dubai \| Rails and Tracks Too (55 chars) |
+| Meta Description | How curtain and blind disposal works in Dubai: taking down drapes, sheers, roller and venetian blinds and their rails, and what can be donated or recycled. (155 chars) |
+| Word Count | 1,308 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C02 #38, Transactional, Priority 4. **C02 #37 `recliner removal dubai` was checked and skipped this session** and is annotated in the cluster table: ART-022 `sofa-removal-dubai` carries a **dedicated H3 "Recliners and Sofa Beds"** with its own paragraph on recliner removal mechanics (hidden weight in the mechanism, securing the moving parts before carrying), the same dedicated-H3 criterion that blocked C02 #24 armchair and C03 #23/#24/#25; ART-109 `chair-disposal-dubai` compounds it. Suppression candidate pointing at `/blog/sofa-removal-dubai`. Selection therefore moved to #38. "curtain"/"blind" appeared only incidentally before this session (curtains named as one item in clearance lists across ~20 articles; "Curtains and blinds" as a one-line list item twice) — no tag, title, slug or dedicated H2/H3, the ART-103 / ART-108 incidental-mention profile. Scoped around the **two-stream split** (fabric vs hardware): sound fabric to donation or textile recycling (handed to ART-145), metal poles and tracks to scrap (handed to ART-048), PVC/timber slats and plastic fittings to general waste with no kerbside route. Second angle is the **end-of-tenancy fitting-vs-contents question** — which curtains the check-in inventory says are the landlord's — handed to ART-036 by link, with no legal assertion per §21. Explicitly scopes **out** a pelmet or window boxing built as fixed joinery, and any glazing work, per the `CLAUDE.md` construction boundary. Does **not** consume C02 #44 (`how to disassemble furniture before disposal`) or any recycling-cluster row. |
+
+### ART-170 — tv-unit-and-media-console-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | tv unit and media console disposal dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #40, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/tv-unit-and-media-console-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-01 |
+| Last Updated Date | 2026-09-01 |
+| Internal Links Added | 8 in-body (`/blog/tv-disposal-dubai`, `/blog/scrap-metal-removal-dubai`, `/blog/furniture-removal-cost-dubai` ×2, `/blog/single-item-junk-removal-dubai`, `/blog/bookshelf-removal-dubai`, `/services/furniture-removal-dubai`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 5 `relatedAreas` + 5 `relatedArticles` |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jvc, downtown-dubai, jlt |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/tv-unit-and-media-console-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | TV Unit and Media Console Disposal Dubai \| Wall or Floor (56 chars) |
+| Meta Description | How TV unit and media console disposal works in Dubai: clearing the stand under the television, unbolting wall-hung units, and what happens to the board. (153 chars) |
+| Word Count | 1,288 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C02 #40, Transactional, Priority 4. C02 #39 `nursery furniture removal dubai` was already annotated as consumed by ART-107 (verbatim tag). Distinct from ART-028 `tv-disposal-dubai`, which owns the **screen**: this owns the **furniture the screen sits on or hangs above** — low media benches, tall entertainment cabinets, corner units, floating wall-hung consoles, glass-and-metal AV racks. "media console" returned 1 incidental hit and "media unit" 6 (all as the place a TV comes out of, in ART-028 and a few staging lists); no tag, title, slug or dedicated H2. Organised around three mechanics competitors skip: (1) a long particleboard carcass (1.6–2.4 m) is dense, hand-hold-free and non-collapsible, so it is dismantled before it clears an apartment door; (2) a floating unit is unbolted from a French cleat or brackets and **the screw holes stay in the wall — filling/repainting is a decorating job the crew does not do and no wall repair is part of a disposal** (keeps it clear of the `CLAUDE.md` construction boundary); (3) the unit is separated into glass (recycled), metal fixings (scrap, handed to ART-048) and board (no onward route). Built-in media walls and fitted niches explicitly scoped out as joinery. Pricing handed to ART-043 by link; a stand on its own to ART-068; the same particleboard problem in a taller unit to ART-101. Does **not** consume C02 #41 (`mirror and glass furniture disposal`). |
+
+**QA Gate Result (§42) — ART-168/169/170:** Full 18-point gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated for this batch) — **GATE PASS, 0 failures** — followed by a standalone `npm run build` (exit 0) with `/blog/rooftop-junk-removal-dubai`, `/blog/curtain-and-blind-disposal-dubai` and `/blog/tv-unit-and-media-console-disposal-dubai` all present in the static output, 170 blog routes generated.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler intensifiers, 0 §17 overused verbs/adjectives, 0 banned connectors, 0 banned openings/closings/structural tics, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences. Two lighter first drafts (curtain 1,159 and TV-unit 1,036 words) were brought into the §11 1,200–2,200 band by adding one substantive H2 each — "Motorised, Corded and Smart Tracks" on ART-169 and "Corner Units and Oversized Media Walls" on ART-170 — plus operational detail in two ART-170 paragraphs, not filler. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values verified unique across all 170 published articles by the qagate's cross-article maps. Every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (170): all resolve, 0 broken. `quickAnswer` word counts: 56 / 54 / 56 (inside 40–60). H2 counts: 7 / 8 / 8; FAQ counts: 7 / 7 / 7; inline images: 2 / 2 / 2; every article carries `ul`, `ol`, `table` and `groups` blocks. Word counts 1,267 / 1,308 / 1,288. `publishedAt` is 2026-09-01 on all three, the real authoring date of this session (§35). `authorId` is `editorial-team`, a valid `AUTHORS` entry. FAQ questions cross-checked against every other article by the qagate — 0 duplicates within or across articles.
+
+**Image Sourcing Report (§40, requirement 15) — ART-168/169/170:** 9 of 9 images sourced fresh from **Pexels** under the **Pexels License** (commercial use permitted, no attribution required), located via Pexels search pages, downloaded from the Pexels image CDN and converted locally via `sharp` (WebP, quality 82), long edge 1400px. Every source photo ID was checked against every Pexels/Pixabay ID already recorded in this registry (376 IDs): **0 exact matches and 0 within the ±200 same-shoot window**. All 9 files confirmed present in `public/blog/` and unique sitewide. Each image was opened at full size and its alt text written to match what is literally visible.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-168 Featured | Sunlit rooftop terrace with wicker sofas and cream cushions beside a low parapet | Pexels photo `11888487` — Pexels License | `public/blog/rooftop-junk-removal-dubai-featured.webp` (136KB, 1400×934) | "Sunlit rooftop terrace with brown wicker sofas and cream cushions beside a low white parapet wall and a timber slatted screen" | `rooftop-junk-removal-dubai-featured.webp` |
+| ART-168 Inline 1 | Row of dark rattan sun loungers on a high roof terrace with towers behind | Pexels photo `31458356` — Pexels License | `public/blog/rooftop-junk-removal-dubai-terrace-view.webp` (227KB, 1400×934) | "Row of dark rattan sun loungers on a high roof terrace with a low perimeter wall and city towers rising behind" | `rooftop-junk-removal-dubai-terrace-view.webp` |
+| ART-168 Inline 2 | Wide bare concrete staircase between metal handrails inside a building | Pexels photo `13750059` — Pexels License | `public/blog/rooftop-junk-removal-dubai-internal-stairs.webp` (93KB, 1400×934) | "Wide bare concrete staircase between metal handrails leading up toward a glazed roof inside a building" | `rooftop-junk-removal-dubai-internal-stairs.webp` |
+| ART-169 Featured | Person at a tall window holding a sheer white curtain aside | Pexels photo `8090433` — Pexels License | `public/blog/curtain-and-blind-disposal-dubai-featured.webp` (69KB, 1400×934) | "Person standing at a tall window holding a sheer white curtain aside, with a heavier drape and a fringed lamp in the foreground" | `curtain-and-blind-disposal-dubai-featured.webp` |
+| ART-169 Inline 1 | Close-up of aluminium venetian blind slats with a pull cord, backlit and dusty | Pexels photo `3915040` — Pexels License | `public/blog/curtain-and-blind-disposal-dubai-metal-blinds.webp` (91KB, 933×1400) | "Close-up of horizontal aluminium venetian blind slats with a pull cord, backlit by sunlight and showing a film of dust" | `curtain-and-blind-disposal-dubai-metal-blinds.webp` |
+| ART-169 Inline 2 | Close-up of folded lengths of olive linen fabric stacked in a pile | Pexels photo `11733651` — Pexels License | `public/blog/curtain-and-blind-disposal-dubai-folded-fabric.webp` (139KB, 1400×934) | "Close-up of many folded lengths of olive linen fabric stacked in a neat pile ready for sorting" | `curtain-and-blind-disposal-dubai-folded-fabric.webp` |
+| ART-170 Featured | Low solid-wood media sideboard with drawers, cupboard doors and bar handles | Pexels photo `11643074` — Pexels License | `public/blog/tv-unit-and-media-console-disposal-dubai-featured.webp` (123KB, 1400×932) | "Low solid-wood media sideboard with three drawers, two cupboard doors and bar handles standing against a white wall on a wood floor" | `tv-unit-and-media-console-disposal-dubai-featured.webp` |
+| ART-170 Inline 1 | Wall-mounted flat-screen TV above a low live-edge wooden bench with a soundbar | Pexels photo `6020432` — Pexels License | `public/blog/tv-unit-and-media-console-disposal-dubai-wall-mounted.webp` (30KB, 1400×934) | "Large wall-mounted flat-screen television above a low live-edge wooden bench holding a soundbar and two vases" | `tv-unit-and-media-console-disposal-dubai-wall-mounted.webp` |
+| ART-170 Inline 2 | Short red-handled screwdriver on the corner joint of a wooden panel unit | Pexels photo `8478350` — Pexels License | `public/blog/tv-unit-and-media-console-disposal-dubai-dismantling.webp` (52KB, 1400×876) | "Short red-handled screwdriver resting on the corner joint of a wooden panel unit beside a partly removed screw" | `tv-unit-and-media-console-disposal-dubai-dismantling.webp` |
 
 ---
 

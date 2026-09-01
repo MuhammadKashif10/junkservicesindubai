@@ -48419,7 +48419,967 @@ const gardenShedClearanceDubai: BlogPost = {
   ],
 };
 
+const rooftopJunkRemovalDubai: BlogPost = {
+  slug: "rooftop-junk-removal-dubai",
+  title: "Rooftop Junk Removal in Dubai",
+  excerpt:
+    "A roof terrace is hard to clear because it sits above the last lift stop and the sun has worked on everything up there. Here is what comes off, why it travels down the stairs, and how access is arranged.",
+  seoTitle: "Rooftop Junk Removal Dubai | Roof Terrace Clear-Outs",
+  seoDescription:
+    "How a rooftop junk removal works in Dubai: clearing a private roof terrace of sun-worn furniture and clutter, why it all comes down the stairs, and access.",
+  featuredImage: "/blog/rooftop-junk-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Sunlit rooftop terrace with brown wicker sofas and cream cushions beside a low white parapet wall and a timber slatted screen",
+  category: "Guides",
+  tags: [
+    "rooftop junk removal dubai",
+    "roof terrace clearance dubai",
+    "roof terrace furniture removal dubai",
+    "penthouse terrace clear out dubai",
+    "rooftop rubbish removal dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-09-01",
+  intro:
+    "A roof terrace is one of the hardest spaces in a Dubai home to clear, because it sits above the point most lifts stop and everything on it has taken a year-round battering from the sun. This guide covers what a rooftop junk removal takes away, why the load comes down the internal stairs rather than over the edge, and how access is arranged at a penthouse, a villa or a townhouse.",
+  quickAnswer:
+    "A rooftop junk removal in Dubai clears the contents of a private roof terrace or accessible rooftop: sun-worn outdoor furniture, planters, gym and play equipment, a barbecue and stored overflow. Because the terrace sits above the last lift stop, the crew carries everything down the internal stairs. Nothing is lowered over the parapet at any height.",
+  body: [
+    { kind: "h2", text: "What a Rooftop Clear-Out Covers" },
+    {
+      kind: "p",
+      spans: [
+        "A rooftop clear-out removes the loose contents of the terrace, not the structure under them. Loungers, a dining set, shade sails and freestanding gazebos, planters, gym kit and anything stored up there all come off. A fixed pergola bolted to the roof slab, the decking boards, the parapet itself and the water tanks and plant behind a screen are building fabric and stay in place.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The job is usually booked alongside the home below it, so our ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " treats the roof and the floors under it as one visit rather than two.",
+      ],
+    },
+
+    { kind: "h2", text: "What Ends Up on a Dubai Roof Terrace" },
+    {
+      kind: "p",
+      spans: [
+        "The mix is consistent from one tower or villa community to the next, and it tells you what the job involves before anyone goes up.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Outdoor furniture and shade",
+          text: "Loungers, a dining set, a corner sofa with cushions, parasols and a freestanding gazebo or shade-sail frame.",
+        },
+        {
+          label: "Planters and greenery",
+          text: "Large pots, dead or overgrown plants, bags of soil gone solid, a drip-irrigation timer and coils of hose.",
+        },
+        {
+          label: "Gym and play equipment",
+          text: "A treadmill or spin bike carried up for the view, a punch bag, a small trampoline, a kids' playhouse or slide.",
+        },
+        {
+          label: "Entertaining kit",
+          text: "A gas barbecue and its bottle, a pizza oven, a bar cart, a cool box and stacks of folding chairs.",
+        },
+        {
+          label: "Storage overflow",
+          text: "Boxes and suitcases pushed into a roof store or a lidded deck box, plus whatever migrated up over the years and stayed.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/rooftop-junk-removal-dubai-terrace-view.webp",
+      alt: "Row of dark rattan sun loungers on a high roof terrace with a low perimeter wall and city towers rising behind",
+      caption:
+        "A roof terrace sits above the floor the lift serves, so the position of the stair at the top decides how the job runs.",
+    },
+
+    { kind: "h2", text: "What the Sun Does to Everything Up There" },
+    {
+      kind: "p",
+      spans: [
+        "A roof terrace gets more direct sun and heat than any balcony, with no shade for most of the day and salt in the air near the coast.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Synthetic rattan and plastic weave go brittle and crack the moment a piece is lifted.",
+        "Cushion foam breaks down and the covers rot from the inside, so a set that looks whole falls apart in handling.",
+        "Powder-coated frames last longest, but coastal salt pits the fixings until bolts shear instead of undoing.",
+        "Timber furniture dries, splits and drops its screws, and parasol and lounger mechanisms seize with blown dust.",
+        "Pots crack through on the daily heat-and-cool cycle, and soil sacks set into blocks that have to be broken to move.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Because of this, most of what comes off a roof is past donation, and sorting on the day is quick since the sun has already made the call.",
+      ],
+    },
+
+    { kind: "h2", text: "Why It All Comes Down the Stairs" },
+    {
+      kind: "p",
+      spans: [
+        "Nothing is lowered over the parapet on a rope, a strap or a hoist, at any floor level. Wind loading and the drop make it unsafe, and building rules do not allow it. Every item travels back through the home and down.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Property type", "Route off the roof", "What sets the pace"],
+      rows: [
+        [
+          "Penthouse roof terrace",
+          "Internal stair down to the flat, then the service lift",
+          "The service-lift booking and the stair width at the top",
+        ],
+        [
+          "Villa roof terrace",
+          "Internal stair, or an external stair down to the garden",
+          "Turns and headroom on the stair; a tight spiral means small sections",
+        ],
+        [
+          "Townhouse terrace",
+          "Through the top-floor room and down the house stairs",
+          "Protecting the internal route on the way through",
+        ],
+        [
+          "Shared building roof",
+          "Only with building management present",
+          "Whether residents are permitted up there at all",
+        ],
+      ],
+      caption:
+        "The route down, not the weight of the items, is what sets crew size on a rooftop job.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Loungers, gazebo frames and large planters are broken down on the terrace first. Our guide to ",
+        { text: "what fits in a junk removal truck", href: "/blog/junk-removal-truck-dubai" },
+        " covers the sizes once the load reaches the vehicle.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/rooftop-junk-removal-dubai-internal-stairs.webp",
+      alt: "Wide bare concrete staircase between metal handrails leading up toward a glazed roof inside a building",
+      caption:
+        "The last leg is always on foot. A rooftop load is carried down the internal stair to the floor the lift reaches.",
+    },
+
+    { kind: "h2", text: "How the Clear-Out Runs" },
+    {
+      kind: "ol",
+      items: [
+        "Send photos of the terrace and the route down: the stair at the top, any doorways, and where the vehicle can stop.",
+        "Mark what is going. On a roof this step is fast, because the climate has usually decided for you.",
+        "Set aside the barbecue bottle, any pool or plant chemicals and loose batteries so the crew bags them separately.",
+        "The crew breaks down loungers, gazebo frames and oversized planters on the terrace before carrying anything.",
+        "Everything comes down the internal stairs, the route is swept, and sound items are kept back for donation.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "outdoor furniture removal in Dubai", href: "/blog/outdoor-furniture-removal-dubai" },
+        " covers how a crew judges and dismantles weathered sets, and ",
+        { text: "hazardous household waste disposal", href: "/blog/hazardous-household-waste-disposal-dubai" },
+        " covers the gas bottle and chemicals.",
+      ],
+    },
+
+    { kind: "h2", text: "Access and Building Rules" },
+    {
+      kind: "p",
+      spans: [
+        "The top-floor flat or room is the gateway to the roof. The service lift is booked to that top floor, and the final leg is stairs.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Book the service lift with building management for the same window as the crew, since the roof leg adds time.",
+        "In a gated community, leave a security pass or notice at the gate so the vehicle is expected.",
+        "Lay floor protection through the flat or house, as roof grit tracks in on every trip down.",
+        "Confirm the crew is allowed roof access; some towers keep the roof locked to residents entirely.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "apartment junk removal in Dubai", href: "/blog/apartment-junk-removal-dubai" },
+        " covers how the service-lift booking is arranged with building management.",
+      ],
+    },
+
+    { kind: "h2", text: "When the Roof Is Part of a Bigger Job" },
+    {
+      kind: "p",
+      spans: [
+        "A roof terrace rarely clears on its own. It usually goes with the apartment, the penthouse or the whole villa, so one booked visit with the right crew covers the roof and the floors below.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "balcony junk removal in Dubai", href: "/blog/balcony-junk-removal-dubai" },
+        " covers the same route back through the living space, ",
+        { text: "villa junk removal", href: "/blog/villa-junk-removal-dubai" },
+        " covers a whole-plot clearance, and our ",
+        { text: "house and villa clearance service", href: "/services/house-clearance-dubai" },
+        " handles the full job in one go.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A rooftop clear-out removes the contents of the terrace; a fixed pergola, decking and roof plant are building fabric and stay.",
+    "Sun and coastal salt ruin most rooftop furniture, so a large share comes off past donation.",
+    "Nothing is lowered over the parapet: the load travels back through the home and down the internal stairs.",
+    "The service lift is booked to the top floor, with the last leg on foot, so the roof adds time to the job.",
+    "The roof is best cleared in the same visit as the apartment or villa below it.",
+  ],
+  faqs: [
+    {
+      q: "What does a rooftop junk removal in Dubai include?",
+      a: "It clears the loose contents of a private roof terrace or accessible rooftop: outdoor furniture, cushions, planters and soil, gym and play equipment, a barbecue, and anything stored up there. The crew sorts, dismantles the bulky pieces and carries it all down. Fixed structures and roof plant are left in place.",
+    },
+    {
+      q: "Do you lower rooftop items over the edge with a rope or crane?",
+      a: "No. Nothing is lowered over the parapet at any height. Wind, the drop and building rules make it unsafe, so every item travels back inside and down the stairs or service lift. Bulky pieces are broken down on the terrace first.",
+    },
+    {
+      q: "Can you clear a roof terrace with no lift going up to it?",
+      a: "Yes. Most roof terraces sit above the last lift stop, so the crew works from the top floor and carries the load down the internal stair. A tight or spiral stair means items are dismantled into smaller sections before they come down.",
+    },
+    {
+      q: "What happens to sun-damaged outdoor furniture from the roof?",
+      a: "Frames that are still sound are recycled as metal, and any set in usable condition is set aside for donation. Cracked rattan, rotted cushions and perished plastic have no reuse route and go as general waste. Tell the crew if a piece is newer than it looks.",
+    },
+    {
+      q: "Can you remove a rooftop gazebo or shade structure?",
+      a: "A freestanding gazebo, parasol or shade-sail frame is dismantled and taken. A pergola bolted to the roof slab or built as part of the terrace counts as building fabric and sits outside what a clear-out covers.",
+    },
+    {
+      q: "Can you take a hot tub or plunge pool off a roof terrace?",
+      a: "A portable or inflatable hot tub is drained and removed. A built-in plunge pool, its pump housing and any fixed plumbing are part of the structure and are not something a junk removal crew takes out.",
+    },
+    {
+      q: "Can the roof terrace be cleared the same day as the apartment below?",
+      a: "Yes, and it usually is. The roof and the flat share the same access and service-lift booking, so one visit with the right crew size covers both rather than two separate trips.",
+    },
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Services Dubai for Roof Terrace Clear-Outs",
+    points: [
+      {
+        title: "The Route Down Planned First",
+        description:
+          "We check the stair at the top, the doorways and the service-lift booking before the day, so the load moves in one flow.",
+      },
+      {
+        title: "Nothing Goes Over the Edge",
+        description:
+          "Every item is carried back through the home and down. No ropes, no hoists, no lowering over the parapet at any height.",
+      },
+      {
+        title: "Donation Where It Counts",
+        description:
+          "Sound frames and any usable set are held back for donation before weathered pieces are recycled or disposed of.",
+      },
+    ],
+  },
+  finalThoughts: [
+    [
+      "A roof terrace clears faster than its position suggests, because the climate has already sorted most of it: what comes off is rarely worth saving. The planning that matters is the route down, since the load has to pass back through the home either way.",
+    ],
+    [
+      "If the terrace is one part of a move or a full clear-out, book it with the rest. Our guide to ",
+      { text: "clearing an apartment in Dubai", href: "/blog/apartment-junk-removal-dubai" },
+      " covers how the service-lift booking ties the whole job together.",
+    ],
+  ],
+  cta: {
+    heading: "Roof Terrace Full of Sun-Worn Furniture?",
+    paragraphs: [
+      [
+        "Loungers, planters, a barbecue and everything else can come off in one visit, carried down the stairs and sorted for donation or recycling. WhatsApp Us photos of the terrace and the route down, and we will arrange collection across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "JBR", slug: "jbr" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "balcony-junk-removal-dubai",
+    "outdoor-furniture-removal-dubai",
+    "apartment-junk-removal-dubai",
+    "villa-junk-removal-dubai",
+    "junk-removal-truck-dubai",
+  ],
+};
+
+const curtainAndBlindDisposalDubai: BlogPost = {
+  slug: "curtain-and-blind-disposal-dubai",
+  title: "Curtain and Blind Disposal in Dubai",
+  excerpt:
+    "Curtains and blinds come down during a refresh or a move-out and rarely go back up. Here is what disposal covers, how fabric and hardware split, and how to tell which fittings are yours to take.",
+  seoTitle: "Curtain and Blind Disposal Dubai | Rails and Tracks Too",
+  seoDescription:
+    "How curtain and blind disposal works in Dubai: taking down drapes, sheers, roller and venetian blinds and their rails, and what can be donated or recycled.",
+  featuredImage: "/blog/curtain-and-blind-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Person standing at a tall window holding a sheer white curtain aside, with a heavier drape and a fringed lamp in the foreground",
+  category: "Guides",
+  tags: [
+    "curtain and blind disposal dubai",
+    "curtain removal dubai",
+    "blind disposal dubai",
+    "curtain rail removal dubai",
+    "old curtains recycling dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-09-01",
+  intro:
+    "Curtains and blinds are the last thing to come down when a room is redecorated or a lease ends, and they rarely go back up. This guide covers what a curtain and blind disposal removes, how the fabric and the hardware take different routes, and how to work out which fittings are yours to take when you hand a Dubai rental back.",
+  quickAnswer:
+    "Curtain and blind disposal in Dubai removes window coverings and their fittings: curtains, sheers and blackout linings, roller, roman, venetian and vertical blinds, plus the rails, tracks and poles behind them. The crew takes everything down, splits fabric from hardware, and sends sound fabric to donation or textile recycling and the rest to disposal.",
+  body: [
+    { kind: "h2", text: "What Curtain and Blind Disposal Covers" },
+    {
+      kind: "p",
+      spans: [
+        "The job covers everything at the window that is not the glass or the wall: curtains, sheers, linings, every kind of blind, and the rails, tracks, poles, brackets and finials behind them. A pelmet or window boxing built as fixed joinery stays, as does anything screwed in as part of the original fit-out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fabric and hardware are handled as two separate streams, which is what keeps the job tidy. It slots into a wider ",
+        { text: "furniture disposal", href: "/blog/furniture-disposal-dubai" },
+        " or room clear-out without adding much time.",
+      ],
+    },
+
+    { kind: "h2", text: "The Two Streams: Fabric and Hardware" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Curtains and drapes",
+          text: "Lined and unlined panels, eyelet and pinch-pleat headings. Heavy, dusty, and bulkier folded than they look on the rail.",
+        },
+        {
+          label: "Sheers and voiles",
+          text: "Light net curtains that yellow and thin in the sun. Rarely reusable once they have hung against a Dubai window for a season or two.",
+        },
+        {
+          label: "Blackout linings",
+          text: "Coated fabric that stiffens and flakes with heat. Bonded to the panel or hung separately, with no textile-recycling route once the coating breaks down.",
+        },
+        {
+          label: "Roller and roman blinds",
+          text: "Fabric on a tube or corded battens, with a metal or plastic headrail that unclips from wall or ceiling brackets.",
+        },
+        {
+          label: "Venetian and vertical blinds",
+          text: "Aluminium, PVC or timber slats on a headrail. The slats warp and the cords go brittle on the sun side first.",
+        },
+        {
+          label: "Rails, tracks and poles",
+          text: "Metal poles and curtain tracks, plastic gliders and finials, plus corded or wand-operated track sets.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/curtain-and-blind-disposal-dubai-metal-blinds.webp",
+      alt: "Close-up of horizontal aluminium venetian blind slats with a pull cord, backlit by sunlight and showing a film of dust",
+      caption:
+        "A venetian blind fails on the sun side first: the slats bow and the headrail goes brittle enough to snap on removal.",
+    },
+
+    { kind: "h2", text: "What Dubai Sun Does to Window Coverings" },
+    {
+      kind: "ul",
+      items: [
+        "South and west-facing panels fade and rot along the leading edge while the rest of the curtain still looks fine.",
+        "PVC venetian slats bow and go wavy, and the headrail on the sunny side becomes brittle enough to crack on removal.",
+        "Cords and chains stiffen, fray and jam, so a blind that will not raise is usually at the end of its life.",
+        "Blackout coatings craze and shed a fine dust every time the curtain moves.",
+        "Metal poles and brackets are unaffected, which is why the hardware often outlasts several sets of fabric.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Because the fabric fails unevenly, a lot of what comes down is past donation even when part of the panel still looks sound.",
+      ],
+    },
+
+    { kind: "h2", text: "Motorised, Corded and Smart Tracks" },
+    {
+      kind: "p",
+      spans: [
+        "Newer Dubai apartments tend to come with motorised or wand-operated tracks rather than corded ones, in part because a looped cord near a window is a child-safety risk. That changes how the track comes out.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A motorised track has a drive motor at one end, a low-voltage cable and a plug-in transformer or a hard-wired spur. The crew unclips the track and takes the motor and transformer for electrical recycling.",
+        "A hard-wired unit is isolated at the switch first, and the wiring stays in the wall as part of the fit-out.",
+        "A smart track paired to a home hub still comes out as hardware. Unpair it from the app first so a new resident is not locked out of the channel.",
+        "Corded tracks and roman-blind cord cleats screw into the frame or wall, and those screw holes are treated like any other fixing hole.",
+      ],
+    },
+
+    { kind: "h2", text: "What Can Be Donated or Recycled" },
+    {
+      kind: "table",
+      headers: ["Item", "Condition it needs", "Where it goes"],
+      rows: [
+        [
+          "Curtain panels and drapes",
+          "Clean, no rot or heavy fading, full set",
+          "Donation for reuse, or textile recycling if worn",
+        ],
+        [
+          "Sheers and voiles",
+          "Rarely pass, usually thinned or yellowed",
+          "Textile recycling or general waste",
+        ],
+        [
+          "Fabric blinds",
+          "Mechanism working, fabric unmarked",
+          "Donation if a standard size, otherwise disposal",
+        ],
+        [
+          "Metal poles and tracks",
+          "Any condition",
+          "Scrap metal recycling",
+        ],
+        [
+          "PVC and timber slats, plastic fittings",
+          "Any condition",
+          "General waste; no kerbside recycling route",
+        ],
+      ],
+      caption:
+        "Fabric and hardware leave a curtain and blind disposal on different routes.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "textile recycling in Dubai", href: "/blog/textile-recycling-dubai" },
+        " covers how fabric is sorted, and ",
+        { text: "scrap metal removal", href: "/blog/scrap-metal-removal-dubai" },
+        " covers the poles and tracks.",
+      ],
+    },
+
+    { kind: "h2", text: "Taking Them Down Before the Crew Arrives" },
+    {
+      kind: "ol",
+      items: [
+        "Unhook curtains from the gliders or slide them off the pole, and fold them into a bag rather than leaving them draped.",
+        "Lower every blind fully, then unclip the headrail from its brackets. Keep the fixings with the blind if you want to reuse it.",
+        "Coil the cords and tape them so nothing tangles in transit.",
+        "Leave the brackets and the pole up if you are unsure whether they are yours; the crew can take them once that is settled.",
+        "Stack fabric in one pile and hardware in another so the two streams are ready to load.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the room is being redecorated, this ties into a wider job. Our guide to ",
+        { text: "pre-renovation house clearance in Dubai", href: "/blog/pre-renovation-house-clearance-dubai" },
+        " covers how the soft furnishings come out ahead of the trades.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/curtain-and-blind-disposal-dubai-folded-fabric.webp",
+      alt: "Close-up of many folded lengths of olive linen fabric stacked in a neat pile ready for sorting",
+      caption:
+        "Curtain fabric is folded and bagged, then sorted: clean full sets for donation, worn panels for textile recycling.",
+    },
+
+    { kind: "h2", text: "End of Tenancy: Whose Curtains Are They?" },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai rental the answer is on the check-in inventory. Curtains and blinds fitted by the landlord are listed there and must be left, usually cleaned, unless the report says otherwise. Anything you added is yours to take or dispose of.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Check the inventory and any move-in photos before you remove a single panel.",
+        "Curtains you installed yourself, and the tracks for them, come down and go with you or into the clear-out.",
+        "Landlord curtains that are stained or sun-rotted are often raised at the final inspection, and a curtain-cleaning charge is common.",
+        "If in doubt, photograph everything in place before it comes down.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "end of tenancy junk removal in Dubai", href: "/blog/end-of-tenancy-junk-removal-dubai" },
+        " covers how the handback clear-out is sequenced around the inspection.",
+      ],
+    },
+
+    { kind: "h2", text: "When It Is Part of a Room or Whole-Home Clear-Out" },
+    {
+      kind: "p",
+      spans: [
+        "Curtains and blinds rarely go on their own. They come down with the carpet, the light fittings and the furniture during a refresh or a move-out, so one visit covers the lot.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "carpet and rug disposal in Dubai", href: "/blog/carpet-removal-dubai" },
+        " covers the floor covering that usually goes at the same time, and our ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        " and ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " clear the rest in one booking.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Curtain and blind disposal covers the fabric and the hardware: panels, linings, every kind of blind, and the rails, tracks and poles.",
+    "Fabric and hardware take different routes; sound fabric is donated or textile-recycled, metal poles go for scrap, PVC slats go as general waste.",
+    "Dubai sun rots and warps window coverings unevenly, so a set can be past reuse while part of it still looks fine.",
+    "In a rental, the check-in inventory decides which curtains and blinds are yours to remove.",
+    "It is usually done alongside carpet, lighting and furniture in a single room or whole-home clear-out.",
+  ],
+  faqs: [
+    {
+      q: "What does curtain and blind disposal in Dubai include?",
+      a: "It removes curtains, sheers and linings, roller, roman, venetian and vertical blinds, and the rails, tracks, poles and brackets behind them. The crew takes everything down, separates fabric from hardware, and routes each to donation, recycling or disposal.",
+    },
+    {
+      q: "Do you take the curtains and blinds down, or do I need to?",
+      a: "The crew can take them down as part of the collection. Doing the light unhooking yourself beforehand speeds the visit, but it is not required, and any blind screwed to a wall or ceiling is unclipped by the crew on the day.",
+    },
+    {
+      q: "Can old curtains be donated or recycled?",
+      a: "Clean, unfaded full sets are offered for reuse. Panels that are worn, sun-rotted or incomplete go to textile recycling where the fabric type allows, and coated blackout linings that have started to flake are handled as general waste.",
+    },
+    {
+      q: "Do you remove curtain rails, tracks and poles as well?",
+      a: "Yes. Metal poles and tracks come down and go for scrap metal recycling. Plastic tracks, gliders and finials have no recycling route and go as general waste. Tell the crew if you want the brackets left in the wall.",
+    },
+    {
+      q: "Can you take a motorised or smart curtain track?",
+      a: "Yes. A motorised track is unclipped like any other, and the drive unit and transformer are separated for electrical recycling rather than going in with the general load. Point it out when you book so the crew brings the right tools.",
+    },
+    {
+      q: "Should I take the landlord's curtains when I move out of a Dubai rental?",
+      a: "No. Curtains and blinds listed on your check-in inventory belong to the property and stay, usually cleaned. Only the coverings and tracks you added yourself are yours to remove or dispose of.",
+    },
+    {
+      q: "What happens to plastic venetian and vertical blinds?",
+      a: "PVC and timber slats and plastic headrails have no kerbside recycling route in Dubai, so they are handled as general waste. Only the metal parts, where a blind has them, are separated for scrap.",
+    },
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Services Dubai for Curtain and Blind Disposal",
+    points: [
+      {
+        title: "Fabric and Hardware Split on Site",
+        description:
+          "Panels and linings are bagged for donation or textile recycling, and metal poles and tracks are set aside for scrap.",
+      },
+      {
+        title: "Taken Down for You",
+        description:
+          "Curtains, blinds and headrails are unhooked and unclipped by the crew, so you do not have to touch a ladder.",
+      },
+      {
+        title: "One Visit With the Room",
+        description:
+          "Booked alongside carpet, lighting and furniture during a refresh or a move-out, not as a separate trip.",
+      },
+    ],
+  },
+  finalThoughts: [
+    [
+      "Window coverings are a small job that is easy to leave to the last minute, then awkward because the fabric and the fittings need splitting and half of it is dusty. Deciding early what is yours to take, and what the inventory says stays, removes most of the friction.",
+    ],
+    [
+      "If the curtains are coming down as part of a bigger change, fold them into that booking. Our guide to ",
+      { text: "end of tenancy junk removal in Dubai", href: "/blog/end-of-tenancy-junk-removal-dubai" },
+      " covers how the handback clear-out is timed.",
+    ],
+  ],
+  cta: {
+    heading: "Curtains and Blinds Coming Down?",
+    paragraphs: [
+      [
+        "Panels, linings, every kind of blind and the tracks behind them can go in one visit, with the fabric and metal sorted for recycling. WhatsApp Us photos of the windows and we will arrange collection across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "textile-recycling-dubai",
+    "end-of-tenancy-junk-removal-dubai",
+    "how-to-dispose-of-old-furniture-in-dubai",
+    "carpet-removal-dubai",
+    "pre-renovation-house-clearance-dubai",
+  ],
+};
+
+const tvUnitAndMediaConsoleDisposalDubai: BlogPost = {
+  slug: "tv-unit-and-media-console-disposal-dubai",
+  title: "TV Unit and Media Console Disposal in Dubai",
+  excerpt:
+    "The screen leaves easily; the unit it sat on is the problem. Here is what disposal covers, why a long particleboard cabinet is hard to carry whole, and how a wall-hung unit comes off cleanly.",
+  seoTitle: "TV Unit and Media Console Disposal Dubai | Wall or Floor",
+  seoDescription:
+    "How TV unit and media console disposal works in Dubai: clearing the stand under the television, unbolting wall-hung units, and what happens to the board.",
+  featuredImage: "/blog/tv-unit-and-media-console-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Low solid-wood media sideboard with three drawers, two cupboard doors and bar handles standing against a white wall on a wood floor",
+  category: "Guides",
+  tags: [
+    "tv unit and media console disposal dubai",
+    "tv stand removal dubai",
+    "media unit disposal dubai",
+    "entertainment unit removal dubai",
+    "wall mounted tv unit removal dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-09-01",
+  intro:
+    "When a television is replaced or a living room is cleared, the screen usually leaves easily and the unit it sat on becomes the problem. This guide covers what a TV unit and media console disposal removes, why a low cabinet that two people slid into place can be hard to carry out whole, and how a wall-hung unit comes off without turning into a repair job.",
+  quickAnswer:
+    "TV unit and media console disposal in Dubai removes the stand or cabinet the television sits on: low media benches, tall entertainment cabinets, floating wall-hung units and glass AV racks. The crew clears the shelves, unbolts wall-fixed units, dismantles anything too long to carry whole, and separates glass and metal fittings from the board for disposal.",
+  body: [
+    { kind: "h2", text: "What Counts as a TV Unit or Media Console" },
+    {
+      kind: "p",
+      spans: [
+        "This is the furniture, not the television. Low media benches, tall entertainment cabinets, corner units, floating wall-hung consoles and open glass-and-metal AV racks all count. The screen itself follows a separate route, covered in our guide to ",
+        { text: "TV disposal in Dubai", href: "/blog/tv-disposal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Built-in joinery is not furniture. A fitted media wall, or a niche with shelves formed as part of the room, stays with the property. Only free-standing or wall-hung units come out. If you are not sure which yours is, a free-standing unit can be pulled away from the wall and rocks slightly when you push it; a built-in one is fixed to the wall or floor along its whole length and lines up flush with the plaster.",
+      ],
+    },
+
+    { kind: "h2", text: "Why the Unit Is Heavier and Bulkier Than It Looks" },
+    {
+      kind: "p",
+      spans: [
+        "Most media units are long, low and made of thick MDF or particleboard with a veneer or foil wrap. The material is dense, the span is often 1.6 to 2.4 metres, and the carcass does not fold or collapse.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A two-metre unit will not turn on an apartment landing or fit a passenger lift, so it is carried down the stairs or taken apart first.",
+        "Particleboard is heavy for its size and offers no hand-holds, so it is a two-person lift even when half-empty.",
+        "The back panel is thin hardboard that flexes and cracks, which makes carrying the unit by its frame risky.",
+        "In a room that has been without air conditioning, the board swells at the joints and the unit weakens where it matters most.",
+      ],
+    },
+
+    { kind: "h2", text: "Types and How Each Comes Out" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Low media bench",
+          text: "Long and shallow. Drawers and doors come off, then the top board if the run is too wide for the exit.",
+        },
+        {
+          label: "Tall entertainment cabinet",
+          text: "Top-heavy with glass doors. Doors and shelves out first, then the carcass, often carried on its side.",
+        },
+        {
+          label: "Floating wall-hung unit",
+          text: "Bolted to the wall on a rail or bracket. Emptied, unbolted, then lifted clear by two people.",
+        },
+        {
+          label: "Glass and metal AV rack",
+          text: "Toughened glass shelves on metal legs. Each shelf is wrapped and carried separately.",
+        },
+        {
+          label: "Flat-pack veneer unit",
+          text: "Held by cam locks that only bite once. It rarely survives a second dismantle, so it comes apart for disposal, not reuse.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/tv-unit-and-media-console-disposal-dubai-wall-mounted.webp",
+      alt: "Large wall-mounted flat-screen television above a low live-edge wooden bench holding a soundbar and two vases",
+      caption:
+        "When the screen is on the wall, the console beneath it still has to be emptied, unfixed and carried out on its own.",
+    },
+
+    { kind: "h2", text: "Corner Units and Oversized Media Walls" },
+    {
+      kind: "p",
+      spans: [
+        "Two shapes need more planning than a straight bench. A corner unit has an angled or boxed back that does not fold flat, so it is dismantled into its panels rather than carried as one wedge. An oversized media wall, the kind that runs three metres or more with a bridging section over a doorway, is built in modules and comes apart the way it went up.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A corner unit's back panels are cut on an angle and often glued as well as screwed, so the carcass comes apart in pieces rather than lifting away whole.",
+        "Bridging and tower sections of a wall system are separate carcasses bolted together, and each one is emptied and unbolted in turn.",
+        "Lighting strips and plug sockets built into a wall system are disconnected at the plug, not cut, and the wiring behind a hard-wired strip stays put.",
+        "Glass and mirror panels in a display section are removed and wrapped before any carcass is moved.",
+      ],
+    },
+
+    { kind: "h2", text: "Wall-Hung Units: Unbolting and What Is Left Behind" },
+    {
+      kind: "p",
+      spans: [
+        "A floating console hangs on a French cleat or a pair of heavy brackets screwed into the wall. The crew empties it, lifts it off the cleat or unbolts the brackets, and takes the unit and its fixings.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The wall plugs and screw holes stay in the wall. Filling and repainting is a decorating job the crew does not carry out, and no wall repair is part of a disposal. If the handover needs the wall made good, arrange that separately.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/tv-unit-and-media-console-disposal-dubai-dismantling.webp",
+      alt: "Short red-handled screwdriver resting on the corner joint of a wooden panel unit beside a partly removed screw",
+      caption:
+        "Cam locks and screws come out to break a long unit into panels small enough to clear an apartment door.",
+    },
+
+    { kind: "h2", text: "What Comes Out First" },
+    {
+      kind: "ol",
+      items: [
+        "Unplug and remove the media kit: the box, console, sound bar, router and speakers.",
+        "Coil and bag the cables so nothing is dragged loose on the way out.",
+        "Take out DVDs, games, books and the clutter that collects on the shelves.",
+        "Lift out glass shelves and doors and wrap them before anything else moves.",
+        "Remove drawers and detachable feet so the carcass is as light and short as it will go.",
+      ],
+    },
+
+    { kind: "h2", text: "What Happens to the Unit" },
+    {
+      kind: "table",
+      headers: ["Material", "Recoverable", "Route"],
+      rows: [
+        [
+          "MDF and particleboard carcass",
+          "Little to no scrap value",
+          "General waste; the board is not recycled kerbside",
+        ],
+        [
+          "Solid timber unit",
+          "Yes, if sound",
+          "Resale or donation before disposal",
+        ],
+        [
+          "Glass shelves and doors",
+          "Yes",
+          "Separated and sent for glass recycling",
+        ],
+        [
+          "Metal legs, brackets and fixings",
+          "Yes",
+          "Scrap metal recycling",
+        ],
+        [
+          "Working unit in good order",
+          "Whole item",
+          "Offered for donation or resale first",
+        ],
+      ],
+      caption:
+        "A media unit is separated into glass, metal and board, and only the board has no onward route.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "scrap metal removal in Dubai", href: "/blog/scrap-metal-removal-dubai" },
+        " covers the legs and brackets, and ",
+        { text: "furniture removal cost in Dubai", href: "/blog/furniture-removal-cost-dubai" },
+        " covers how a single piece is priced.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking It With the TV or a Room Clear-Out" },
+    {
+      kind: "p",
+      spans: [
+        "The unit usually leaves with the television, the old sofa or a full living-room refresh. One visit with a two-person crew covers the screen, the stand and whatever else is going, which is cheaper and quicker than booking a single-item collection for each piece a week apart. Send a photo of the wall it stands against and a rough length, and the crew arrives with wrap, tools and enough hands.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "single item junk removal in Dubai", href: "/blog/single-item-junk-removal-dubai" },
+        " covers a stand on its own, ",
+        { text: "bookshelf removal", href: "/blog/bookshelf-removal-dubai" },
+        " covers the same particleboard problem in a taller unit, and our ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        " and ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " handle the whole room in one booking.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "TV unit and media console disposal removes the free-standing or wall-hung furniture the television sits on, not the screen itself.",
+    "A long particleboard unit is dense, has no hand-holds and will not turn on a landing, so it is often dismantled before it leaves.",
+    "A floating unit is unbolted from its cleat or brackets; the screw holes stay in the wall and filling them is a separate decorating job.",
+    "Glass shelves and metal legs are separated for recycling; the board carcass has little scrap value and goes as general waste.",
+    "It is usually booked alongside the TV, the sofa or a full living-room clear-out.",
+  ],
+  faqs: [
+    {
+      q: "What does TV unit and media console disposal in Dubai include?",
+      a: "It removes the stand or cabinet the television sits on, whether free-standing or wall-hung. The crew clears the shelves, takes out glass and drawers, unbolts wall-fixed units, dismantles anything too long to carry, and separates glass and metal from the board.",
+    },
+    {
+      q: "Do you take the television as well as the unit?",
+      a: "Yes, if you want both gone. The screen follows an electronics route and the unit is handled as furniture, but they leave in the same visit. Say so when you book so the crew brings screen wrap.",
+    },
+    {
+      q: "Can you remove a wall-mounted floating media unit?",
+      a: "Yes. It is emptied, lifted off its cleat or unbolted from its brackets, and carried out with its fixings. Two people handle it because the unit is rigid and awkward rather than light.",
+    },
+    {
+      q: "Will there be holes in the wall after a floating unit comes off?",
+      a: "Yes. The wall plugs and screw holes remain once the brackets are out. Filling and repainting is a decorating task the crew does not do, so arrange wall repair separately if the handover needs it.",
+    },
+    {
+      q: "Can a media console be donated or resold?",
+      a: "A solid-timber or branded unit in sound condition is offered for reuse first. A flat-pack veneer unit that has already been built once rarely survives another dismantle, so it comes apart for disposal instead.",
+    },
+    {
+      q: "Do you dismantle a large media wall unit on site?",
+      a: "Yes. Doors, glass shelves and drawers come off first, then the carcass is taken apart or carried on its side. A run wider than about two metres almost always needs breaking down to clear an apartment exit.",
+    },
+    {
+      q: "What happens to a glass-shelf TV stand?",
+      a: "The toughened glass shelves are wrapped and separated for glass recycling, and the metal frame goes for scrap. Little of a glass-and-metal rack ends up as waste.",
+    },
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Services Dubai for TV Unit and Media Console Disposal",
+    points: [
+      {
+        title: "Measured Before the Day",
+        description:
+          "We take the length and the exit width from your photos, so the crew arrives knowing whether the unit is carried whole or broken down.",
+      },
+      {
+        title: "Wall-Hung Units Unbolted Cleanly",
+        description:
+          "Floating consoles are lifted off the cleat or unbolted at the brackets and taken with their fixings, with no wall repair promised or attempted.",
+      },
+      {
+        title: "Sorted Into Glass, Metal and Board",
+        description:
+          "Glass shelves and metal legs are separated for recycling, and any sound solid-wood unit is held back for donation.",
+      },
+    ],
+  },
+  finalThoughts: [
+    [
+      "The screen is the easy part of this job. The unit under it is the piece that needs a plan: how long it is, whether it comes off a wall, and how much of it has to be taken apart to reach the door.",
+    ],
+    [
+      "Most people book it with the television or the sofa it sat beside. Our guide to ",
+      { text: "what a single furniture piece costs to remove in Dubai", href: "/blog/furniture-removal-cost-dubai" },
+      " covers how one item is priced.",
+    ],
+  ],
+  cta: {
+    heading: "Old TV Unit With Nowhere to Go?",
+    paragraphs: [
+      [
+        "Whether it stands on the floor or hangs on the wall, the unit can be cleared, dismantled and sorted for recycling in one visit, with or without the television. WhatsApp Us photos and measurements and we will arrange collection across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "tv-disposal-dubai",
+    "furniture-removal-cost-dubai",
+    "single-item-junk-removal-dubai",
+    "bookshelf-removal-dubai",
+    "coffee-table-removal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  rooftopJunkRemovalDubai,
+  curtainAndBlindDisposalDubai,
+  tvUnitAndMediaConsoleDisposalDubai,
   dubaiVillaWasteCollectionGuide,
   movingDayParkingPermitDubai,
   gardenShedClearanceDubai,

@@ -7,21 +7,21 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  'dubai-villa-waste-collection-guide',
-  'moving-day-parking-permit-dubai',
-  'garden-shed-clearance-dubai',
+  'rooftop-junk-removal-dubai',
+  'curtain-and-blind-disposal-dubai',
+  'tv-unit-and-media-console-disposal-dubai',
 ];
 
 const SOURCE_IDS = {
-  "dubai-villa-waste-collection-guide-featured.webp": 33215586,
-  "dubai-villa-waste-collection-guide-bins-at-boundary.webp": 14008367,
-  "dubai-villa-waste-collection-guide-collection-round.webp": 39037921,
-  "moving-day-parking-permit-dubai-featured.webp": 20121597,
-  "moving-day-parking-permit-dubai-van-on-street.webp": 11234746,
-  "moving-day-parking-permit-dubai-basement-parking.webp": 6915501,
-  "garden-shed-clearance-dubai-featured.webp": 33363961,
-  "garden-shed-clearance-dubai-tools-on-wall.webp": 3971211,
-  "garden-shed-clearance-dubai-cluttered-bench.webp": 34221762,
+  "rooftop-junk-removal-dubai-featured.webp": 11888487,
+  "rooftop-junk-removal-dubai-terrace-view.webp": 31458356,
+  "rooftop-junk-removal-dubai-internal-stairs.webp": 13750059,
+  "curtain-and-blind-disposal-dubai-featured.webp": 8090433,
+  "curtain-and-blind-disposal-dubai-metal-blinds.webp": 3915040,
+  "curtain-and-blind-disposal-dubai-folded-fabric.webp": 11733651,
+  "tv-unit-and-media-console-disposal-dubai-featured.webp": 11643074,
+  "tv-unit-and-media-console-disposal-dubai-wall-mounted.webp": 6020432,
+  "tv-unit-and-media-console-disposal-dubai-dismantling.webp": 8478350,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
