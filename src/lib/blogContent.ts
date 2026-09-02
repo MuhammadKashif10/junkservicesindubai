@@ -49376,7 +49376,1011 @@ const tvUnitAndMediaConsoleDisposalDubai: BlogPost = {
   ],
 };
 
+const mirrorAndGlassFurnitureDisposalDubai: BlogPost = {
+  slug: "mirror-and-glass-furniture-disposal-dubai",
+  title: "Mirror and Glass Furniture Disposal in Dubai",
+  excerpt:
+    "A mirror is the last thing off the wall and the hardest thing to bin. Here is what mirror and glass furniture disposal covers in Dubai, why mirror glass is not bottle glass, and how a tall pane leaves a building in one piece.",
+  seoTitle: "Mirror and Glass Furniture Disposal Dubai | Safe Removal",
+  seoDescription:
+    "How mirror and glass furniture disposal works in Dubai: taking down a tall wall mirror, clearing glass cabinets and shelving, and where the glass ends up.",
+  featuredImage: "/blog/mirror-and-glass-furniture-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Bright living room with a mirror-topped coffee table reflecting a row of ornaments, cream tufted seating and a mirror-backed display recess along the wall",
+  category: "Guides",
+  tags: [
+    "mirror and glass furniture disposal dubai",
+    "mirror removal dubai",
+    "glass cabinet disposal dubai",
+    "glass shelving removal dubai",
+    "mirrored furniture removal dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-09-02",
+  intro:
+    "A mirror is one of the last things to come off the wall when a home is cleared, and one of the few items nobody wants to carry down a stairwell. This guide covers what mirror and glass furniture disposal removes in Dubai, why a mirror cannot go out with your bottles and jars, and how a tall pane comes out of an apartment without anyone getting hurt.",
+  quickAnswer:
+    "Mirror and glass furniture disposal in Dubai removes wall mirrors, leaning mirrors, mirrored furniture, glass display cabinets and glass shelving units. The crew tapes and wraps each pane, unfixes wall-hung mirrors, and separates the glass from its frame and fittings. Mirror glass is not container glass, so it follows a different route from bottles and jars.",
+  body: [
+    { kind: "h2", text: "What Counts as Mirror and Glass Furniture" },
+    {
+      kind: "p",
+      spans: [
+        "This covers pieces where the glass is the item rather than a detail on it. Wall-hung and leaning mirrors, dressing-table and console mirrors, mirrored chests and sideboards, glass display cabinets, glass shelving units and glass-topped console tables all belong here.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A few glass pieces have their own guide, because the furniture rather than the glass sets the job. A glass ",
+        { text: "dining table", href: "/blog/dining-table-removal-dubai" },
+        " is priced and handled as a table, a ",
+        { text: "glass-topped coffee table", href: "/blog/coffee-table-removal-dubai" },
+        " as a coffee table, a glass ",
+        { text: "desk top", href: "/blog/office-desk-removal-dubai" },
+        " as office furniture, and mirrored sliding doors as part of the ",
+        { text: "wardrobe", href: "/blog/wardrobe-removal-dubai" },
+        " they belong to.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fixed glazing is not furniture and stays with the property. Shower screens, window panes, balcony balustrades and mirror walls bonded across a bedroom or gym wall are part of the building, and removing them is a fit-out job rather than a collection.",
+      ],
+    },
+
+    { kind: "h2", text: "Why a Mirror Is Not Recyclable Glass" },
+    {
+      kind: "p",
+      spans: [
+        "Mirror glass is kept out of the bottle and jar stream because of what is bonded to the back of it. A mirror is a sheet of float glass with a thin silver or aluminium coating and one or two layers of protective paint behind that, and none of it separates cleanly at a glass plant.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Container glass is sorted by colour and remelted, and a mirror's metallic backing and paint spoil the batch it lands in.",
+        "Toughened glass from a cabinet door or shelf behaves differently again in a furnace, so it is set aside rather than mixed in.",
+        "Laminated glass holds a plastic interlayer between two panes and counts as a mixed material rather than glass.",
+        "The frame, the backing board and the hanging fittings come away first, so each material can follow the route that suits it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If what you have is a crate of empties rather than furniture, our guide to ",
+        { text: "glass recycling in Dubai", href: "/blog/glass-recycling-dubai" },
+        " covers which glass has a route and which does not.",
+      ],
+    },
+
+    { kind: "h2", text: "The Pieces We Collect and How Each Comes Out" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Tall wall-hung mirror",
+          text: "Hangs on a cleat, D-rings or metal clips. Taped across the face, wrapped, then lifted off by two people and carried on its edge.",
+        },
+        {
+          label: "Leaning floor mirror",
+          text: "Light-looking and heavy in practice, with a high centre of gravity. It is blanket-wrapped and strapped before it is moved at all.",
+        },
+        {
+          label: "Mirrored chest or sideboard",
+          text: "Mirror panels are glued to a board carcass. The panels stay where they are and get wrapped in place rather than prised off.",
+        },
+        {
+          label: "Glass display cabinet",
+          text: "Shelves and glazed doors come out first and travel separately, then the empty frame carries out as one light shell.",
+        },
+        {
+          label: "Glass shelving unit",
+          text: "Each shelf lifts off its brackets, gets wrapped and is stacked flat with card between the panes so nothing rubs.",
+        },
+        {
+          label: "Dressing table with a fixed mirror",
+          text: "The mirror unbolts from its uprights, so the table and the pane leave the room as two separate items.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/mirror-and-glass-furniture-disposal-dubai-wall-mirror.webp",
+      alt: "Round gold-framed wall mirror hanging on a deep blue wall above a velvet bench, with a white round side table and a vase of red roses in front",
+      caption:
+        "A round mirror on a cleat lifts straight up off the wall. The hard part is the carry, not the fixing.",
+    },
+
+    { kind: "h2", text: "Taking a Tall Mirror Down Without Damage" },
+    {
+      kind: "ol",
+      items: [
+        "Clear the floor under the mirror and lay a blanket where the pane will be set down.",
+        "Run tape across the face in a criss-cross, so an existing hairline crack cannot open into loose shards mid-lift.",
+        "Identify the fixing first: a French cleat lifts straight up, metal clips unscrew, and glue-fixed mirrors do not release cleanly.",
+        "Lift with two people supporting the bottom edge rather than hanging off the frame, which is the part most likely to give.",
+        "Wrap the face and both long edges, then carry the pane upright and on edge, never flat.",
+        "Stand it against a wall at the other end rather than laying it on the floor where somebody can tread on it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai tower this is where the building's rules start to matter. Anything taller than about a metre and a half needs the service lift rather than the passenger lift, and most buildings want that slot booked with security a day or two ahead. A wrapped pane travels in the lift standing on edge with the reflective face turned inward, so a stray trolley or a door edge meets padding rather than glass.",
+      ],
+    },
+
+    { kind: "h2", text: "Glued Mirrors and Bathroom Mirrors" },
+    {
+      kind: "p",
+      spans: [
+        "A mirror fixed to plaster with mirror adhesive rarely survives its own removal. The bond is stronger than the glass, so the pane usually comes away in sheets rather than whole, and the adhesive pads stay stuck to the wall behind it. The crew takes the glass away as sharp waste; filling and repainting what is left is a decorating task and no part of a collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bathroom mirrors have a second problem. Years of steam and Dubai humidity creep in at the cut edges and lift the silver backing, leaving the black spotting you see around the border of an older mirror. Once that has started the pane has no resale or donation value, whatever the frame around it is worth.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/mirror-and-glass-furniture-disposal-dubai-gilt-frame.webp",
+      alt: "Close-up of an ornate carved gilt mirror frame with the bevelled edge of the glass visible, resting face up on a bare wooden floor",
+      caption:
+        "Frame and pane are two different materials on two different routes, so they are separated before either one is loaded.",
+    },
+
+    { kind: "h2", text: "Cracked, Chipped and Already Broken Pieces" },
+    {
+      kind: "p",
+      spans: [
+        "Damaged glass is still collected, and it is handled as sharp waste from the moment the crew walks in. What changes is the preparation, not whether the job can be done.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Say at booking that a pane is cracked, so the crew arrives with cut-resistant gloves and a rigid container rather than blankets alone.",
+        "Tape a cracked face before anyone touches it, which holds the pieces in position while it is wrapped.",
+        "Sweep loose shards into a rigid box rather than a bin bag, since a bag tears the moment it is lifted.",
+        "Leave a shattered cabinet door in the carcass if it is still holding, because the frame is doing the containing for you.",
+        "Keep pets and children out of the room until the floor has been swept and checked.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the glass is one part of a piece that has failed altogether, our guide to ",
+        { text: "broken furniture removal in Dubai", href: "/blog/broken-furniture-removal-dubai" },
+        " covers what happens when an item is past saving rather than just past its best.",
+      ],
+    },
+
+    { kind: "h2", text: "Where Each Part Ends Up" },
+    {
+      kind: "table",
+      headers: ["Part", "Route", "Why"],
+      rows: [
+        [
+          "Mirror pane",
+          "Flat-glass handling, kept out of container recycling",
+          "The silver backing and paint contaminate a bottle melt",
+        ],
+        [
+          "Toughened cabinet glass and shelves",
+          "Separated from container glass",
+          "Different composition and melting behaviour",
+        ],
+        [
+          "Timber or gilt frame",
+          "Reuse if sound, otherwise general waste",
+          "Composite gilt and resin finishes have no scrap value",
+        ],
+        [
+          "Metal frame, brackets and clips",
+          "Scrap metal recycling",
+          "Steel, brass and aluminium all have a buyer",
+        ],
+        [
+          "Sound mirror or cabinet in good order",
+          "Donation or resale before disposal",
+          "Edge condition and backing decide whether it is reusable",
+        ],
+      ],
+      caption:
+        "A mirror is three materials pretending to be one item, which is why it is taken apart before anything is loaded.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The metalwork side of that table is covered in more detail in our guide to ",
+        { text: "scrap metal removal in Dubai", href: "/blog/scrap-metal-removal-dubai" },
+        ", and ",
+        { text: "what a single furniture piece costs to remove", href: "/blog/furniture-removal-cost-dubai" },
+        " explains how one item is priced against a full load.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking a Mirror or Glass Furniture Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Three details settle the whole job before anyone arrives: the height of the tallest pane, how it is fixed, and which floor it is on. Send a photo taken square to the mirror and a rough measurement, and the crew knows whether this is a two-person carry, whether the service lift is needed, and how much wrap to bring.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Mirrors rarely leave on their own. They tend to come out during a handover or a room refresh alongside the furniture they were bought to match, which is why a single visit works out cheaper than separate trips. A lone pane fits the pattern in our guide to ",
+        { text: "single item junk removal in Dubai", href: "/blog/single-item-junk-removal-dubai" },
+        ", while our ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        " and ",
+        { text: "house and villa clearance", href: "/services/house-clearance-dubai" },
+        " cover the whole room or the whole property in one booking.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Mirror and glass furniture disposal covers mirrors, mirrored furniture, glass cabinets and glass shelving, not fixed glazing like shower screens or window panes.",
+    "Mirror glass never goes in with bottles and jars, because the silver backing and paint contaminate a container-glass melt.",
+    "A tall pane is taped, wrapped and carried upright on its edge by two people, usually through the service lift.",
+    "A mirror glued to the wall almost always breaks during removal, and the adhesive pads and any wall repair are not part of a collection.",
+    "Frames, brackets and metal fittings are separated for scrap, and a sound mirror or cabinet is offered for reuse first.",
+  ],
+  faqs: [
+    {
+      q: "Can I put an old mirror out with the glass recycling?",
+      a: "No. Mirror glass carries a metallic backing and a paint layer that contaminate a container-glass melt, so it is kept out of the bottle and jar stream and handled as flat glass instead.",
+    },
+    {
+      q: "How do you get a full-length mirror out of an apartment?",
+      a: "It is taped across the face, wrapped on the face and both edges, then carried upright on its edge by two people. Anything over about a metre and a half goes through the service lift, which usually needs a slot booked with building security.",
+    },
+    {
+      q: "Will a mirror stuck to the wall come off in one piece?",
+      a: "Rarely. Mirror adhesive bonds harder than the glass itself, so a glued pane normally releases in sheets and the adhesive pads stay on the plaster. The glass is taken away as sharp waste, and making the wall good afterwards is a separate decorating job.",
+    },
+    {
+      q: "Do you take a glass display cabinet with the shelves still in it?",
+      a: "The shelves and glazed doors come out first and travel wrapped and separate, then the empty frame is carried as one light shell. Leaving the glass in place is what cracks it on a corner or a lift door.",
+    },
+    {
+      q: "Is a mirror with black spots around the edge worth donating?",
+      a: "No. That spotting is the silver backing lifting where moisture has crept in at the cut edge, and it spreads rather than stops. The frame may still be worth reusing, but the pane itself goes for disposal.",
+    },
+    {
+      q: "What if the glass is already cracked or shattered?",
+      a: "It is still collected, treated as sharp waste from the start. Mention it when you book so the crew brings cut-resistant gloves and a rigid container, and sweep loose shards into a box rather than a bin bag.",
+    },
+    {
+      q: "Can you clear mirrored furniture as well as loose mirrors?",
+      a: "Yes. Mirrored chests, sideboards and console tables have their panels glued to a board carcass, so the panels are wrapped in place and the piece leaves whole or in sections rather than being stripped down first.",
+    },
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Services Dubai for Mirror and Glass Furniture Disposal",
+    points: [
+      {
+        title: "Taped and Wrapped Before Anything Moves",
+        description:
+          "Every pane is taped across the face and wrapped on both edges before it leaves the wall, so a hidden crack stays a crack rather than becoming a floor full of shards.",
+      },
+      {
+        title: "Sized From Your Photo",
+        description:
+          "We take the height, the fixing type and the floor from what you send, so the crew arrives knowing whether this is a stairwell carry or a service-lift booking.",
+      },
+      {
+        title: "Glass, Frame and Fittings Sorted Separately",
+        description:
+          "Panes are kept out of the container-glass stream, metal frames and brackets go for scrap, and anything sound enough to reuse is held back for donation.",
+      },
+    ],
+  },
+  finalThoughts: [
+    [
+      "Mirrors get left until last because they look impossible to deal with, and the reason is real: the pane is heavy, the edges are sharp, and there is no bin anywhere that will take it. None of that makes it a difficult collection, as long as somebody measures it and wraps it properly before it moves.",
+    ],
+    [
+      "Most of these pieces come out during a handover or a room refresh rather than on their own. If yours is one item among several, our guide to ",
+      { text: "what a single furniture piece costs to remove in Dubai", href: "/blog/furniture-removal-cost-dubai" },
+      " explains how that changes the price.",
+    ],
+  ],
+  cta: {
+    heading: "Mirror Off the Wall and Nowhere to Put It?",
+    paragraphs: [
+      [
+        "Tall mirrors, mirrored chests, glass cabinets and glass shelving are wrapped, carried out on edge and sorted for the right stream, whether one piece or a full room. WhatsApp Us a photo and the height, and we will arrange collection across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "glass-recycling-dubai",
+    "wardrobe-removal-dubai",
+    "broken-furniture-removal-dubai",
+    "dining-table-removal-dubai",
+    "furniture-removal-cost-dubai",
+  ],
+};
+
+const waterDispenserDisposalDubai: BlogPost = {
+  slug: "water-dispenser-disposal-dubai",
+  title: "Water Dispenser Disposal in Dubai",
+  excerpt:
+    "The cooler in the corner is a refrigeration appliance, not a plastic box, and the bottle on top usually belongs to somebody else. Here is how water dispenser disposal works in Dubai and what to settle before the crew arrives.",
+  seoTitle: "Water Dispenser Disposal Dubai | Coolers and Bottles",
+  seoDescription:
+    "How water dispenser disposal works in Dubai: draining the tanks, returning supplier bottles, leased coolers, and why a dispenser is handled as an appliance.",
+  featuredImage: "/blog/water-dispenser-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Silver floor-standing hot and cold water dispenser with a floral fabric bottle cover on top, twin taps over a drip tray and a vent grille on the side panel",
+  category: "Guides",
+  tags: [
+    "water dispenser disposal dubai",
+    "water cooler removal dubai",
+    "office water dispenser disposal dubai",
+    "old water cooler pickup dubai",
+    "water dispenser recycling dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-09-02",
+  intro:
+    "The water cooler is the appliance nobody thinks about until the office moves or the tenancy ends, and then it turns out to be heavier, wetter and more complicated than it looks. This guide covers what water dispenser disposal removes in Dubai, why the bottle on top is usually not yours to throw away, and what to drain before a crew arrives.",
+  quickAnswer:
+    "Water dispenser disposal in Dubai removes floor-standing and countertop coolers, bottle-fed units and mains-plumbed dispensers. A dispenser is handled as an electrical appliance rather than plastic waste, because it holds a compressor, a heating tank and refrigerant. Supplier-owned bottles and leased units go back to the water company instead of on the truck.",
+  body: [
+    { kind: "h2", text: "What Water Dispenser Disposal Covers" },
+    {
+      kind: "p",
+      spans: [
+        "This is the machine, not the water contract. Floor-standing hot and cold coolers, countertop units, bottle-fed dispensers, mains-plumbed point-of-use models and the small under-counter chillers behind an office pantry all come out the same way.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "What comes out with it is the empties, the bottle stand and the drip trays. What does not is anything built into the plumbing itself: a filter housing tapped into the mains under a sink is disconnected and taken, but the pipework it was spliced into stays where it is and belongs to the property.",
+      ],
+    },
+
+    { kind: "h2", text: "Bottle-Fed, Plumbed and Countertop Units" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Floor-standing bottle-fed cooler",
+          text: "The common one in Dubai homes and offices. Around 12 to 18 kilograms empty, top-heavy once a bottle is on, and a two-person lift on stairs.",
+        },
+        {
+          label: "Countertop cooler",
+          text: "Smaller and easier to carry, but the same compressor and heating tank inside. It is still e-waste rather than a plastic appliance.",
+        },
+        {
+          label: "Mains-plumbed point-of-use unit",
+          text: "Fed from the water supply through a filter rather than a bottle. It has to be isolated at the valve and disconnected before it can be moved.",
+        },
+        {
+          label: "Under-counter chiller",
+          text: "Sits in a pantry cupboard feeding a tap above. Awkward to reach and often screwed to the carcass it stands in.",
+        },
+        {
+          label: "Cooler with an ice or sparkling function",
+          text: "Carries extra refrigeration and a gas cylinder on some models. The cylinder is separated and never travels attached.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "The Bottles Are Usually Not Yours" },
+    {
+      kind: "p",
+      spans: [
+        "This catches out more people leaving Dubai than any other part of the job. Most bottled-water arrangements here run on returnable polycarbonate bottles held against a deposit, and the empties stay the property of the water supplier throughout. They go back to the supplier on a final collection, not out with the dispenser.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Count the empties before you book anything, because the deposit is usually refunded per bottle returned.",
+        "Ask the supplier for a final pickup date, which often needs a few days' notice at the end of a month.",
+        "Keep the caps and the bottle stand together, since some suppliers count the stand as theirs too.",
+        "A bottle you own outright, from a discontinued supplier or a one-off purchase, is rigid polycarbonate and goes for plastics handling rather than in a bin.",
+        "Never cut a returnable bottle down for storage or a plant pot before checking, since a damaged bottle forfeits the deposit.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/water-dispenser-disposal-dubai-returnable-bottles.webp",
+      alt: "Two blue polycarbonate water bottles with pale blue screw caps standing upright side by side in a green wire trolley basket",
+      caption:
+        "Returnable bottles carry a deposit and belong to the supplier. They go back on a final collection rather than out with the cooler.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where a bottle genuinely is yours to dispose of, our guide to ",
+        { text: "plastic recycling in Dubai", href: "/blog/plastic-recycling-dubai" },
+        " covers which plastics have a route and which do not.",
+      ],
+    },
+
+    { kind: "h2", text: "Draining and Wiping Down Before Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Unplug the dispenser and leave it off for at least a few hours, so the hot tank is no longer at temperature.",
+        "Lift the bottle off and set it aside with the other empties for the supplier.",
+        "Run both taps into a jug until they stop, which empties the cold reservoir and most of the hot tank.",
+        "Open the drain plug at the back, usually a small capped spigot low on the rear panel, and let the rest out into a bowl.",
+        "Empty the drip tray, wipe the cabinet down and leave the taps open so nothing sits inside on the journey.",
+        "Coil the cord and tape it to the back panel rather than leaving it trailing across a floor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Draining matters more here than it sounds. A cooler that has run through a Dubai summer in a hallway with no air conditioning can hold several litres between its two tanks, and that water finds the nearest carpet the moment the unit is tipped onto a trolley. Two tanks left full also add real weight to a stair carry.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/water-dispenser-disposal-dubai-draining-down.webp",
+      alt: "Clear water pouring from a plastic bottle into a cut-glass tumbler on a dark surface with warm light glowing behind the glass",
+      caption:
+        "Both taps are run off into a jug until they stop, then the rear drain plug takes out what the taps cannot reach.",
+    },
+
+    { kind: "h2", text: "Why It Is an Appliance, Not a Plastic Box" },
+    {
+      kind: "p",
+      spans: [
+        "A water dispenser looks like moulded plastic and is handled like a fridge. Behind the panel sits a small sealed compressor, a refrigerant circuit, a stainless cold reservoir, a heating element and a control board, and each of those has a recovery route that a general waste bin does not offer.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Part", "Route", "Note"],
+      rows: [
+        [
+          "Compressor and refrigerant circuit",
+          "Appliance recycling, gas recovered first",
+          "The same handling a fridge gets, on a smaller scale",
+        ],
+        [
+          "Stainless tanks and heating element",
+          "Scrap metal recycling",
+          "Stainless steel and copper both hold value",
+        ],
+        [
+          "Control board, thermostat and cabling",
+          "Electrical recycling",
+          "Small circuit boards carry recoverable metals",
+        ],
+        [
+          "Plastic cabinet and drip tray",
+          "Plastics handling where the grade allows",
+          "Mixed and painted mouldings often cannot be recycled",
+        ],
+        [
+          "Working unit in sound condition",
+          "Donation or resale before disposal",
+          "Age and whether it still chills decide it",
+        ],
+      ],
+      caption:
+        "A dispenser is a refrigeration appliance in a plastic shell, which is why it is separated rather than binned whole.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The wider version of this is covered in our guides to ",
+        { text: "appliance removal in Dubai", href: "/blog/appliance-removal-dubai" },
+        " and ",
+        { text: "electronics disposal", href: "/blog/electronics-disposal-dubai" },
+        ", and the metal side of the table in ",
+        { text: "scrap metal removal", href: "/blog/scrap-metal-removal-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Leased and Supplier-Owned Coolers" },
+    {
+      kind: "p",
+      spans: [
+        "Plenty of dispensers in Dubai offices were never bought at all. Water suppliers routinely place a cooler on free loan against a standing bottle order, which means the machine goes back to them rather than out with the clearance, and taking it away by mistake turns into a replacement charge on the final invoice.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Check the invoice folder or the supplier portal before the clearance date, not on the day.",
+        "Look for a supplier asset sticker or serial plate on the rear panel, which is the usual marker of a loaned unit.",
+        "Give the supplier a collection slot that lands before the office handover, since they rarely come at short notice.",
+        "Where a unit is genuinely owned, confirm it in writing so nobody has to guess during the clear-out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This sits alongside the other rented kit that catches out an office move. Our guide to ",
+        { text: "planning an office clearance in Dubai", href: "/blog/how-to-plan-an-office-clearance-dubai" },
+        " covers how leased assets are separated from the load, and ",
+        { text: "office clearance for a small business", href: "/blog/office-clearance-for-small-business-dubai" },
+        " covers the same problem at a smaller scale.",
+      ],
+    },
+
+    { kind: "h2", text: "Booking the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A single cooler is a small job, so it is worth putting it with everything else that is going. A dispenser on its own means a truck making a trip for one item, while the same visit can clear the pantry fridge, the microwave and the rest of the small electricals in one go.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tell us whether the unit is bottle-fed or plumbed in, which floor it is on, and whether the empties are going back to a supplier. If it is one item in a move-out, our guide to ",
+        { text: "appliance disposal on move-out day", href: "/blog/move-out-appliance-disposal-dubai" },
+        " covers the sequence, and our ",
+        { text: "appliance disposal service", href: "/services/appliance-disposal-dubai" },
+        " and ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " handle the rest of the room in the same booking.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A water dispenser is a refrigeration appliance with a compressor, a heating tank and a control board, so it is handled as e-waste rather than plastic.",
+    "Returnable polycarbonate bottles carry a deposit and belong to the water supplier, so they go back on a final collection rather than out with the unit.",
+    "Many office coolers are on free loan against a bottle order, and removing one by mistake becomes a replacement charge.",
+    "Both taps are run off and the rear drain plug opened before collection, since two full tanks are heavy and leak onto whatever is below.",
+    "A plumbed-in unit is isolated at the valve and disconnected; the pipework it was spliced into stays with the property.",
+  ],
+  faqs: [
+    {
+      q: "Can a water dispenser go out with general waste?",
+      a: "No. It holds a compressor, refrigerant, a heating element and a control board, which makes it an electrical appliance for disposal purposes. It is collected and separated for appliance and electrical recycling instead.",
+    },
+    {
+      q: "What happens to the big blue bottles when I get rid of the cooler?",
+      a: "Almost all of them belong to your water supplier and carry a refundable deposit, so they go back on a final supplier collection. Only a bottle you genuinely own is handled as rigid plastic for recycling.",
+    },
+    {
+      q: "Do I need to empty the water dispenser before you collect it?",
+      a: "Yes, and it takes a few minutes. Unplug it for a few hours, run both taps into a jug, then open the small drain plug on the rear panel. A full unit leaks onto the floor as soon as it is tipped onto a trolley.",
+    },
+    {
+      q: "How do I know if my office cooler is rented rather than owned?",
+      a: "Check the invoice folder or supplier portal, and look for an asset sticker or serial plate on the back panel. Suppliers commonly place a cooler on free loan against a standing bottle order, and a loaned unit goes back to them.",
+    },
+    {
+      q: "Can you remove a dispenser that is plumbed into the water supply?",
+      a: "Yes. The supply is isolated at the valve and the unit disconnected before it moves. The pipework and any tee fitting that was cut into the mains stay with the property rather than coming out with the machine.",
+    },
+    {
+      q: "Is an old water cooler worth donating instead?",
+      a: "Only if it still chills reliably and the tanks are clean. A unit that has stopped cooling, smells stale or has scale through the cold reservoir is not something a charity will place, so it goes for recycling.",
+    },
+    {
+      q: "Will you take the bottle stand and the drip trays as well?",
+      a: "Yes, along with the cord and any spare taps or filters that came with it. Check first whether your supplier counts the stand as theirs, since some include it with the loaned equipment.",
+    },
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Services Dubai for Water Dispenser Disposal",
+    points: [
+      {
+        title: "Handled as an Appliance",
+        description:
+          "Coolers go to appliance and electrical recycling with the compressor, tanks and board separated, rather than being dropped in with general plastic.",
+      },
+      {
+        title: "Drained Before It Moves",
+        description:
+          "We check both tanks and the drip tray before anything is lifted, so nothing empties itself across a hallway carpet on the way out.",
+      },
+      {
+        title: "Supplier Kit Left Alone",
+        description:
+          "Loaned coolers and returnable bottles are flagged and left for your water supplier, so nothing you do not own ends up on our truck.",
+      },
+    ],
+  },
+  finalThoughts: [
+    [
+      "The cooler is a five-minute job with two things to settle first: whether the machine is yours to give away, and whether the bottles are. Get those answered before the clearance date and the collection itself is the easy part.",
+    ],
+    [
+      "It rarely leaves alone. Most dispensers go out alongside the pantry fridge and the rest of the small electricals, which our guide to ",
+      { text: "appliance removal in Dubai", href: "/blog/appliance-removal-dubai" },
+      " covers end to end.",
+    ],
+  ],
+  cta: {
+    heading: "Old Cooler Taking Up the Corner?",
+    paragraphs: [
+      [
+        "Bottle-fed or plumbed in, home or office, the dispenser can be drained, disconnected and taken for appliance recycling in one visit alongside whatever else is going. WhatsApp Us a photo and your floor, and we will arrange collection across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "appliance-removal-dubai",
+    "move-out-appliance-disposal-dubai",
+    "electronics-disposal-dubai",
+    "how-to-plan-an-office-clearance-dubai",
+    "microwave-disposal-dubai",
+  ],
+};
+
+const vacuumCleanerDisposalDubai: BlogPost = {
+  slug: "vacuum-cleaner-disposal-dubai",
+  title: "Vacuum Cleaner Disposal in Dubai",
+  excerpt:
+    "A dead vacuum is the appliance people try hardest to put in a bin, and the battery inside a cordless one is the reason they should not. Here is how vacuum cleaner disposal works in Dubai, by type.",
+  seoTitle: "Vacuum Cleaner Disposal Dubai | Corded, Cordless, Robot",
+  seoDescription:
+    "How vacuum cleaner disposal works in Dubai: why a cordless battery changes the handling, what is recovered from the motor, and when repair beats replacement.",
+  featuredImage: "/blog/vacuum-cleaner-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Red and grey canister vacuum cleaner with a clear water filtration drum, corrugated hose and a metal wand with a wide floor brush resting on beige carpet",
+  category: "Guides",
+  tags: [
+    "vacuum cleaner disposal dubai",
+    "vacuum cleaner removal dubai",
+    "cordless vacuum disposal dubai",
+    "robot vacuum disposal dubai",
+    "old hoover disposal dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-09-02",
+  intro:
+    "A vacuum cleaner is the appliance most likely to end up in a rubbish chute, and a cordless one is the appliance least suited to being there. This guide covers what vacuum cleaner disposal removes in Dubai, why the battery inside a stick or robot model changes the whole job, and what is worth recovering from a machine that has stopped pulling.",
+  quickAnswer:
+    "Vacuum cleaner disposal in Dubai removes corded canister and upright vacuums, cordless stick models, robot vacuums and wet-and-dry shop vacuums. Every type is handled as electrical waste rather than general rubbish. Cordless and robot models carry a lithium battery, which is separated before the body goes for recycling because a damaged cell is a fire risk.",
+  body: [
+    { kind: "h2", text: "What Vacuum Cleaner Disposal Covers" },
+    {
+      kind: "p",
+      spans: [
+        "Every household and light commercial machine belongs here: corded canister and upright vacuums, bagged and bagless models, cordless stick vacuums, handheld units, robot vacuums, wet-and-dry shop vacuums and the carpet washers that sit alongside them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "It also covers the accessories that nobody knows what to do with, which is often more volume than the machine itself. Spare hoses, wands, brush heads, docking stations, charging bases, unopened bags and the shelf of filters bought for a model that has since died all leave in the same collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A ducted central vacuum system in a villa is a different matter. The wall inlets, the pipework in the risers and the canister mounted in a store room are part of the building rather than a portable appliance, and taking those out is a fit-out job rather than a collection.",
+      ],
+    },
+
+    { kind: "h2", text: "The Battery Decides How It Is Handled" },
+    {
+      kind: "p",
+      spans: [
+        "A corded vacuum is a motor in a plastic shell. A cordless or robot vacuum is a motor, a control board and a lithium-ion pack, and the pack is the part that dictates the handling. Lithium cells that are punctured, crushed or overheated can vent and ignite, which is exactly what a compactor or a chute does to them.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A cordless stick vacuum's pack is removable on most models, either clipping off the handle or held by two screws behind a cover.",
+        "A robot vacuum's battery sits under a plate on the base, usually behind four screws, and lifts out on a small connector.",
+        "A pack that has swollen enough to bulge the casing is treated as damaged and is not stacked or stored with other batteries.",
+        "Never pull a battery out with pliers or cut its wiring, because shorting the terminals is the failure mode that starts a fire.",
+        "If the pack will not come out without force, leave it in the machine and tell the crew so the whole unit travels as battery-containing waste.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Once the pack is out it follows the cell route rather than the appliance route, which our guide to ",
+        { text: "battery disposal in Dubai", href: "/blog/battery-disposal-dubai" },
+        " covers in full, including how terminals are taped before anything is transported.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/vacuum-cleaner-disposal-dubai-robot-vacuum.webp",
+      alt: "White circular robot vacuum cleaner with a raised laser sensor turret and a recessed control button, sitting on a thick beige carpet",
+      caption:
+        "A robot vacuum is a small computer on wheels. The battery under the base plate comes out before the body goes for electrical recycling.",
+    },
+
+    { kind: "h2", text: "Types and What Each One Is Made Of" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Corded canister vacuum",
+          text: "A copper-wound motor, a steel chassis and a plastic body. The heaviest metal content of any household type and the simplest to strip.",
+        },
+        {
+          label: "Upright vacuum",
+          text: "Motor in the base, a long plastic body and a rotating brush bar. The bar and its belt are usually the parts that failed.",
+        },
+        {
+          label: "Cordless stick vacuum",
+          text: "A small high-speed motor, a control board and a lithium pack. The pack is separated first and the rest goes as electrical waste.",
+        },
+        {
+          label: "Robot vacuum",
+          text: "Battery, drive motors, sensors and a mapping board. Effectively a small computer, and handled through the electronics route.",
+        },
+        {
+          label: "Wet-and-dry shop vacuum",
+          text: "A larger drum, often stainless or heavy plastic. The drum is emptied and dried out before collection so nothing sloshes in transit.",
+        },
+        {
+          label: "Carpet washer or steam cleaner",
+          text: "Adds two tanks and a pump. Both tanks are drained and left open, since standing water grows a smell within days in this climate.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Preparing a Vacuum for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Empty the bin or take out the bag, and bin the dust separately rather than letting it travel loose in the machine.",
+        "Take out the filters, which are usually the dirtiest part and are not recoverable once they are clogged.",
+        "Cut nothing, but do coil the cord around the machine and tape the plug so it cannot catch on a door frame.",
+        "Remove the battery on a cordless or robot model if it lifts out without force, and tape its terminals.",
+        "Gather the wands, hoses and heads into one bag so the parts arrive with the body they belong to.",
+        "Wipe out a wet-and-dry drum and leave the lid off, so it is dry rather than damp when it is loaded.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dust deserves a word of its own in Dubai. Fine airborne sand gets into everything here, and a machine used in a villa near open ground can clog a filter in weeks rather than months. That dust is also why so many vacuums are retired early: the motor has not failed, the airway has, and nobody has changed a filter since the machine was bought.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/vacuum-cleaner-disposal-dubai-motor-housing.webp",
+      alt: "Close-up of a red canister vacuum cleaner's control panel and cord rewind buttons with a dust-clogged floor brush and hose resting on top of it",
+      caption:
+        "Filters and brush bars clog long before motors fail, which is why a dead-sounding vacuum is worth checking before it is written off.",
+    },
+
+    { kind: "h2", text: "Repair, Resale or Disposal" },
+    {
+      kind: "p",
+      spans: [
+        "Work out which of the three you are dealing with before you book anything, because two of them are not a disposal at all. A vacuum with no suction and a full filter is a ten-minute fix. A vacuum with a burnt-smelling motor is finished.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Loss of suction with a normal motor sound is almost always a blocked hose, a full bin or a filter that has never been washed.",
+        "A burning or hot-plastic smell means the motor is drawing badly and the machine is at the end of its life.",
+        "A cordless that runs for two minutes on a full charge has a worn pack, and a replacement pack is often cheaper than the machine.",
+        "A branded corded model under about five years old with a working motor still has resale value in Dubai's second-hand market.",
+        "A robot vacuum whose sensors have failed is rarely economic to repair, since the board and the sensor array are most of its cost.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guides to ",
+        { text: "repairing, replacing or disposing of an appliance", href: "/blog/repair-replace-or-dispose-appliances-dubai" },
+        " and ",
+        { text: "where to sell broken appliances in Dubai", href: "/blog/where-to-sell-broken-appliances-in-dubai" },
+        " cover the decision in more depth, and ",
+        { text: "donating working appliances", href: "/blog/donating-working-appliances-in-dubai" },
+        " covers the route for one that still runs.",
+      ],
+    },
+
+    { kind: "h2", text: "What Is Recovered From a Vacuum" },
+    {
+      kind: "table",
+      headers: ["Part", "Route", "Note"],
+      rows: [
+        [
+          "Motor windings and armature",
+          "Scrap metal recycling",
+          "Copper and steel, the main value in a corded machine",
+        ],
+        [
+          "Chassis, wands and telescopic tubes",
+          "Scrap metal recycling",
+          "Aluminium and steel separate cleanly from the body",
+        ],
+        [
+          "Lithium battery pack",
+          "Battery collection, separated first",
+          "Never left in a machine going to a compactor",
+        ],
+        [
+          "Control board, sensors and cabling",
+          "Electrical recycling",
+          "Robot and cordless models carry the most of this",
+        ],
+        [
+          "Plastic body, hoses and heads",
+          "Plastics handling where the grade allows",
+          "Mixed and reinforced mouldings often have no route",
+        ],
+        [
+          "Used bags, filters and collected dust",
+          "General waste",
+          "Nothing in a clogged filter is recoverable",
+        ],
+      ],
+      caption:
+        "A corded vacuum is mostly metal by value; a cordless one is mostly board and battery. The two are stripped differently.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The metal side of that is covered in our guide to ",
+        { text: "scrap metal removal in Dubai", href: "/blog/scrap-metal-removal-dubai" },
+        ", and the board and cabling in ",
+        { text: "electronics disposal", href: "/blog/electronics-disposal-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Booking It With the Rest of the Cupboard" },
+    {
+      kind: "p",
+      spans: [
+        "A vacuum on its own is a small item for a truck to travel for, and it almost never is on its own. The store cupboard it comes out of usually holds a dead kettle, a broken fan, a box of chargers and a steam mop nobody has used in two years, and all of that leaves in the same visit for the same trip.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tell us the type, whether a battery is fixed or removable, and which floor it is on. Our guide to ",
+        { text: "appliance removal in Dubai", href: "/blog/appliance-removal-dubai" },
+        " covers the larger machines in the same clear-out, and our ",
+        { text: "appliance disposal service", href: "/services/appliance-disposal-dubai" },
+        " and ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " handle the whole cupboard in one booking.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Every vacuum type is electrical waste rather than general rubbish, whether it is a corded canister or a robot.",
+    "The lithium pack in a cordless or robot vacuum is separated before disposal, because a crushed cell in a chute or compactor is a fire risk.",
+    "A swollen or seized battery is left in the machine rather than forced out, and the whole unit travels as battery-containing waste.",
+    "Loss of suction is usually a blocked airway or a clogged filter, not a dead motor, so check before writing the machine off.",
+    "A corded vacuum's value is copper and steel in the motor; a cordless one's is the board and the battery.",
+  ],
+  faqs: [
+    {
+      q: "Can an old vacuum cleaner go in a household bin?",
+      a: "No. A vacuum is an electrical appliance and is collected for electrical recycling, where the motor metals and any circuit board are recovered. A cordless or robot model additionally holds a lithium battery that must not go near a compactor.",
+    },
+    {
+      q: "Do I need to take the battery out of a cordless vacuum first?",
+      a: "Only if it releases without force. Most stick packs clip off the handle or sit behind two screws, and taping the terminals afterwards is enough. If it is glued, seized or swollen, leave it in place and say so when you book.",
+    },
+    {
+      q: "What happens to a robot vacuum when it is collected?",
+      a: "The battery comes out from under the base plate first, then the body follows the electronics route because of its mapping board, sensors and drive motors. The dock and charging base go with it in the same collection.",
+    },
+    {
+      q: "My vacuum stopped picking up. Does that mean it is finished?",
+      a: "Usually not. Loss of suction with a normal-sounding motor points to a blocked hose, a full bin or a filter that has never been washed. A burning smell or a change in motor pitch is the sign that the machine itself has gone.",
+    },
+    {
+      q: "Will you take the hoses, filters and old bags as well?",
+      a: "Yes. Spare wands, hoses, brush heads, docking stations, unopened bags and leftover filters all leave in the same collection, which is often more bulk than the machine itself.",
+    },
+    {
+      q: "Can a wet-and-dry vacuum be collected with water still in the drum?",
+      a: "Drain and wipe it out first, then leave the lid off so it dries. A full drum is heavy, it sloshes on a stair carry, and standing water in this climate starts to smell within a few days.",
+    },
+    {
+      q: "Is a working vacuum worth donating rather than disposing of?",
+      a: "Yes, if it runs properly and comes with its head and hose. A branded corded model under about five years old also sells reasonably well second-hand here, so it is worth listing before booking a collection.",
+    },
+  ],
+  whyChooseUs: {
+    heading: "Why Choose Junk Services Dubai for Vacuum Cleaner Disposal",
+    points: [
+      {
+        title: "Batteries Taken Out Separately",
+        description:
+          "Lithium packs in cordless and robot models are removed and routed to battery collection rather than travelling inside a machine headed for a compactor.",
+      },
+      {
+        title: "Accessories Go Too",
+        description:
+          "Hoses, wands, heads, docks, spare filters and unopened bags leave with the machine, so the cupboard is empty rather than half-cleared.",
+      },
+      {
+        title: "Stripped for What Can Be Recovered",
+        description:
+          "Motor copper, steel chassis and aluminium tubes go for scrap, boards and cabling for electrical recycling, and a machine that still runs is offered for reuse first.",
+      },
+    ],
+  },
+  finalThoughts: [
+    [
+      "Most vacuums are thrown out with life left in them, killed by a clogged filter and the dust this city produces rather than a failed motor. Ten minutes with the airway open answers that question before you spend anything.",
+    ],
+    [
+      "When it genuinely is finished, the machine is worth more stripped than binned, and the battery is the one part that has to come out first. Our guide to ",
+      { text: "battery disposal in Dubai", href: "/blog/battery-disposal-dubai" },
+      " covers what happens to it next.",
+    ],
+  ],
+  cta: {
+    heading: "Dead Vacuum Living in the Store Cupboard?",
+    paragraphs: [
+      [
+        "Corded, cordless, robot or wet-and-dry, we collect the machine, its accessories and the rest of the cupboard in one visit, with any lithium pack separated for the right route. WhatsApp Us a photo and your floor, and we will arrange collection across Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Motor City", slug: "motor-city" },
+    { anchor: "The Springs", slug: "the-springs" },
+  ],
+  relatedArticles: [
+    "battery-disposal-dubai",
+    "electronics-disposal-dubai",
+    "appliance-removal-dubai",
+    "repair-replace-or-dispose-appliances-dubai",
+    "where-to-sell-broken-appliances-in-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  mirrorAndGlassFurnitureDisposalDubai,
+  waterDispenserDisposalDubai,
+  vacuumCleanerDisposalDubai,
   rooftopJunkRemovalDubai,
   curtainAndBlindDisposalDubai,
   tvUnitAndMediaConsoleDisposalDubai,

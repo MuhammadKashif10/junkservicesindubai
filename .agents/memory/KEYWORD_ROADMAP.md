@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 170 |
-| Remaining (Not Published) | 357 |
-| Completion percentage | 32.3% |
+| Published | 173 |
+| Remaining (Not Published) | 354 |
+| Completion percentage | 32.8% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 357 remain after the 2026-09-01 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~113 (three Transactional rows flipped 2026-09-01: C01 #36, C02 #38, C02 #40) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 354 remain after the 2026-09-02 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~110 (three Transactional rows flipped 2026-09-02: C02 #41, C03 #39, C03 #40) |
 | Informational + Comparison remaining | 244 |
 
-Completion % = Published ÷ (Published + Remaining) = 170 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-01.
+Completion % = Published ÷ (Published + Remaining) = 173 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-02.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (143/500 = 28.6%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 32.3% is "how much of everything we've
-ever identified is live," the registry's 28.6% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (146/500 = 29.2%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 32.8% is "how much of everything we've
+ever identified is live," the registry's 29.2% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2258,6 +2258,76 @@ newest entry at the end (entries run oldest first, matching the order they were 
     (which lists shoe cabinets in its storage-set section) and ART-102 `storage-unit-clean-out-dubai` (the off-site
     facility sense). C03/C05 Priority-4 Transactional rows sit alongside C02 on cluster order.
 
+- **2026-09-02** — Published ART-171 `mirror-and-glass-furniture-disposal-dubai` (**C02 #41**, Transactional,
+  Priority 4), ART-172 `water-dispenser-disposal-dubai` (**C03 #39**, Transactional, Priority 4) and ART-173
+  `vacuum-cleaner-disposal-dubai` (**C03 #40**, Transactional, Priority 4). All three flipped `Not Published` →
+  `Published` in their cluster tables. Selection followed the previous entry's "Next up" note and the documented
+  order (Priority 4, Transactional over Informational, cluster order C01→C10). Re-confirmed before selecting that
+  the P4 band is still the live one: all 17 remaining P1, all 66 P2 and all 119 P3 `Not Published` rows carry a
+  skip/block annotation, and 110 P4 rows remain bare.
+  - **Two C02 rows were checked and blocked this session**, not written, which is what pushed selection into C03:
+    - **#42 `water damaged furniture disposal dubai`** — ART-070 `broken-furniture-removal-dubai` carries
+      **"water damaged furniture Dubai" as a verbatim tag**, the same criterion that blocked C02 #39 and C02 #3.
+      It compounds three deep: ART-070 also has a dedicated FAQ "My furniture was damaged by a water leak. Is that
+      treated differently?", a second FAQ on mould, and an H2 "What Breaks Furniture in Dubai" covering damp as a
+      cause. Now a suppression candidate pointing at `/blog/broken-furniture-removal-dubai`.
+    - **#43 `shoe rack and storage unit disposal dubai`** — confirms the risk the 2026-09-01 entry flagged.
+      ART-102 `storage-unit-clean-out-dubai` owns "storage unit ... Dubai" in its **slug, `title` and `seoTitle`
+      simultaneously**, which is the C02 #7 desk criterion. The shoe-rack half is separately weak (6 incidental
+      hits, plus ART-143 `shoe-recycling-dubai` on footwear). Now a suppression candidate pointing at
+      `/blog/storage-unit-clean-out-dubai`.
+  - **A standing block was re-examined and found not to apply to C03 #39/#40.** ART-009's dedicated H3 "Small
+    Appliances and Electronics Recycling" blocked C03 #25 `small appliance disposal dubai` on 2026-08-10, and the
+    question was whether it also blocks item-level appliance rows underneath it. It does not: that H3 owns the
+    *class term*, and the umbrella-and-children precedent already recorded for ART-085/087/088 — plus ART-111
+    `microwave-disposal-dubai`, published under the same H3 on the same day #25 was blocked — governs. A
+    floor-standing water cooler and a vacuum are neither of them countertop kitchen gadgets. Recording this so the
+    next session does not re-litigate it: **the umbrella term is blocked, item-level children under it are not.**
+  - **Differentiation checks:** ART-171 vs the existing item-level glass coverage — ART-030 has a dedicated H3
+    "Glass Dining Tables", ART-101 carries the tag "glass table disposal Dubai", and ART-031 covers glass desk
+    tops, so ART-171 deliberately does **not** re-cover glass tabletops and hands each to its owning article by
+    in-body link. It owns what nothing covered: the mirror as an object ("wall mirror" and "dressing table" both
+    returned 0 hits sitewide) and glass-bodied furniture, organised around mirror glass not being container glass
+    because of its silver backing. ART-172 — "water dispenser" incidental-only (4 hits, all as leased office kit);
+    owns the cooler-as-refrigeration-appliance framing and the Dubai returnable-bottle deposit, which is the
+    strongest local fact in the batch. ART-173 — "vacuum cleaner" 1 incidental hit sitewide; owns the battery
+    deciding the handling, with the lithium pack routed to ART-088. All three scope out building fabric (bonded
+    mirror walls and fixed glazing; plumbed-in pipework; ducted central vacuum systems) per the `CLAUDE.md`
+    construction boundary, and none names an authority, app, fine or law (§21).
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated) and passed with
+    **0 failures** after one fix cycle: four occurrences of the §17 filler word "actually" were caught on the first
+    run and rewritten, then the whole gate was re-run from the top per §42's re-run rule. Final mechanical state:
+    0 em dashes (limit 1), 0 §17 filler words, 0 banned connectors/openings/closings/tics, 0 banned CTA phrases,
+    0 `municipal*`, 0 AED figures. Word counts 1,649 / 1,448 / 1,540, all inside the §11 band on first draft with
+    no padding pass needed; `quickAnswer` 56 / 53 / 56 words; H2 8 / 7 / 7; FAQ 7 / 7 / 7; inline images 2 / 2 / 2;
+    every article carries `ul`, `ol`, `table` and `groups`. All slugs/titles/`seoTitle`s/`seoDescription`s/
+    `featuredImage`s unique across all 173 articles; every internal link machine-verified against `SERVICES` (9),
+    `AREAS` (43) and `BLOG_POSTS` (173). Production build (`npm run build`) green with all 173 blog routes
+    generated.
+  - **Image sourcing changed source this session and the pipeline needs this noted.** Pexels, used from ART-144
+    onward, now serves a Cloudflare interstitial to `curl` on both its old and new search URL forms, so
+    `.pxfetch.sh` and `.pxlsearch.sh` return zero results and are unusable as they stand. Unsplash is challenged
+    the same way and `commons.wikimedia.org` does not resolve from this environment (a `.wmfetch.cjs` was written
+    and left in place for when it does). Openverse still works but returned only clipart and museum objects for
+    these topics. **Pixabay still returns to `curl`, so a new `.pbfetch.sh` was written** as a direct mirror of
+    `.pxfetch.sh` (search, extract CDN URLs, filter candidates against `.recorded_ids.json` at ±200, download) and
+    is the working fetcher going forward. `.recorded_ids.json` was regenerated from `ARTICLE_REGISTRY.md` first and
+    grew 364 → **428** IDs. All 9 images sourced from Pixabay under the Pixabay Content License, converted via
+    `sharp` to WebP at 1280px long edge; every source ID checked against all 428 recorded (0 exact matches, 0
+    within the ±200 same-shoot window). Three candidates were rejected on review for being illustrations or 3-D
+    renders rather than photographs.
+  - Updated Summary: Published 170→173, Remaining 357→354, Completion 32.3%→32.8% (173/527). Roadmap-progress
+    metric updated to 146/500 = 29.2%.
+  - **Next up**: still Priority 4, Transactional-first, cluster order. **C02's P4 Transactional band is now closed**
+    (#41 published, #37/#42/#43 blocked, #38/#39/#40 gone), so C02 has only Informational P4 rows (#44–#49) left.
+    In C03 the next candidates are **#41 `game console and gaming pc disposal dubai`** (Medium) and **#42 `air
+    fryer and kitchen gadget disposal dubai`** (Low). Both need a check before drafting: #41 against ART-032
+    `computer-disposal-dubai`, since a gaming PC is a computer and ART-032 owns the data-on-the-drive angle, so any
+    version written should own the console side and the GPU/resale side rather than re-covering data wiping; #42
+    against ART-111 `microwave-disposal-dubai` and ART-009's small-appliance H3, where the umbrella-and-children
+    rule above applies but the countertop-gadget overlap is much closer than it was for #39/#40. After C03, the
+    C04 #42 `penthouse clearance dubai` and C05 #43/#44 P4 Transactional rows sit next on cluster order.
+
 ---
 
 ## Cannibalization guardrails
@@ -2566,9 +2636,9 @@ Pillar: `/furniture-removal-dubai/` (**live** — expand, don't rebuild). Phase 
 | 38 | curtain and blind disposal dubai | Transactional | Low | 4 | Published (shipped 2026-09-01 as ART-169 `curtain-and-blind-disposal-dubai`, taken after #37 was blocked. "curtain"/"blind" appeared only incidentally before this session (named as one item in clearance lists across ~20 articles; "Curtains and blinds" as a one-line list item twice), no tag/title/slug/H2. Scoped around the two-stream split of fabric vs hardware: sound fabric to donation or textile recycling (handed to ART-145), metal poles and tracks to scrap (handed to ART-048), PVC/timber slats and plastic fittings to general waste. Second angle is the end-of-tenancy fitting-vs-contents question (which curtains the check-in inventory says are the landlord's), handed to ART-036, no legal assertion per §21. Fixed pelmets/window boxing and glazing work scoped out per the construction boundary. Does not consume #44) |
 | 39 | nursery furniture removal dubai | Transactional | Low | 4 | Not Published (**consumed 2026-08-07 by ART-107** `baby-furniture-disposal-dubai`, which targets #23 above. "Nursery" and "baby" are one keyword under two nouns, the same internal near-duplicate shape as C04 #4/#10 flat/apartment, and ART-107 carries "nursery furniture removal Dubai" as a **verbatim tag**. Caught at write time by checking every other row in the same cluster table before publishing, per Notable Finding #16. **Suppression candidate** pointing at `/blog/baby-furniture-disposal-dubai`) |
 | 40 | tv unit and media console disposal dubai | Transactional | Medium | 4 | Published (shipped 2026-09-01 as ART-170 `tv-unit-and-media-console-disposal-dubai`, the highest Comm. Value writable Priority-4 Transactional row in C02 after #37 blocked, #38 taken and #39 already consumed by ART-107. Distinct from ART-028 `tv-disposal-dubai` (the screen): this owns the furniture the screen sits on or hangs above — media benches, entertainment cabinets, corner units, floating wall-hung consoles, glass-and-metal AV racks. "media console" 1 incidental hit, "media unit" 6 (all as the place a TV comes out of), no tag/title/slug/H2. Organised around three mechanics: a long particleboard carcass dismantled before it clears an apartment door; a floating unit unbolted from its cleat/brackets with the screw holes left in the wall (no wall repair, keeping clear of the construction boundary); the unit separated into glass, metal fixings (ART-048) and board. Built-in media walls scoped out as joinery. Pricing handed to ART-043, single item to ART-068, taller particleboard units to ART-101. Does not consume #41) |
-| 41 | mirror and glass furniture disposal dubai | Transactional | Medium | 4 | Not Published |
-| 42 | water damaged furniture disposal dubai | Transactional | Medium | 4 | Not Published |
-| 43 | shoe rack and storage unit disposal dubai | Transactional | Low | 4 | Not Published |
+| 41 | mirror and glass furniture disposal dubai | Transactional | Medium | 4 | Published (shipped 2026-09-02 as ART-171 `mirror-and-glass-furniture-disposal-dubai`, the next writable C02 P4 Transactional row after #37 blocked, #38/#40 published and #39 consumed. Checked against the item-level glass coverage that already exists: ART-030 `dining-table-removal-dubai` (dedicated H3 "Glass Dining Tables"), ART-101 `coffee-table-removal-dubai` (tag "glass table disposal Dubai") and ART-031 `office-desk-removal-dubai` (glass desk tops). Those are not re-covered; each is handed off by in-body link. ART-171 owns the uncovered half instead: the **mirror as an object** ("wall mirror" and "dressing table" both returned 0 hits sitewide before this session) and glass-bodied furniture (display cabinets, glass shelving, mirrored chests). Core original claim is that mirror glass is not container glass, because the silver backing and paint contaminate a bottle melt. Fixed glazing and bonded mirror walls scoped out per the `CLAUDE.md` construction boundary; ART-026 keeps its "Sliding-Door and Mirrored Wardrobes" H3) |
+| 42 | water damaged furniture disposal dubai | Transactional | Medium | 4 | Not Published (**checked and blocked 2026-09-02** — ART-070 `broken-furniture-removal-dubai` carries **"water damaged furniture Dubai" as a verbatim tag**, the same criterion that blocked C02 #39 (ART-107) and C02 #3 (ART-025). It compounds: ART-070 also carries a dedicated FAQ "My furniture was damaged by a water leak. Is that treated differently?", a second FAQ "What happens to a sofa with mould on it?", and an H2 "What Breaks Furniture in Dubai" that covers damp and water damage as a cause. **Suppression candidate** pointing at `/blog/broken-furniture-removal-dubai`) |
+| 43 | shoe rack and storage unit disposal dubai | Transactional | Low | 4 | Not Published (**checked and blocked 2026-09-02**, confirming the risk flagged in the 2026-09-01 sync entry. ART-102 `storage-unit-clean-out-dubai` owns the string "storage unit ... Dubai" in its **slug, `title` and `seoTitle`** simultaneously, which is the C02 #7 desk criterion: a `/blog/shoe-rack-and-storage-unit-disposal-dubai` URL would sit beside it in the SERP for "storage unit dubai". The shoe-rack half is separately weak — "shoe rack" returned 6 hits and "shoe cabinet" 1, all incidental list mentions, with ART-026 listing shoe cabinets in its storage-set section and ART-143 `shoe-recycling-dubai` owning the footwear angle. **Suppression candidate** pointing at `/blog/storage-unit-clean-out-dubai`) |
 | 44 | how to disassemble furniture before disposal | Informational | Medium | 4 | Not Published |
 | 45 | furniture removal for elderly residents | Informational | Low | 4 | Not Published |
 | 46 | how to move furniture out of a high rise | Informational | Low | 4 | Not Published |
@@ -2621,8 +2691,8 @@ before publishing, see [Future Service Pages](#future-service-pages)). Phase 2, 
 | 36 | data wiping before disposing electronics | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — the same block that closed C05 #20 `secure it asset disposal dubai` on 2026-08-04. ART-032 `computer-disposal-dubai` carries a dedicated H2 on the data risk, an eight-step preparation `ol` covering wiping and asset tags, and two FAQs on data destruction, with 35 "wipe" hits sitewide. **Suppression candidate**) |
 | 37 | appliance disposal fees explained | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-14** — ART-051 `appliance-removal-cost-dubai`'s `seoTitle` is "Appliance Removal Cost Dubai: What Sets the Price", which is this row. **Suppression candidate**) |
 | 38 | where to sell broken appliances in dubai | Informational | Medium | 3 | Published (shipped 2026-08-15 as ART-128 `where-to-sell-broken-appliances-in-dubai`. Differentiated from ART-051 (prices removal, not resale) and ART-048 `scrap-metal-removal-dubai` (owns the metal-recovery destination in full; this article links up to it rather than restating). Carries no removal-pricing content of its own) |
-| 39 | water dispenser disposal dubai | Transactional | Low | 4 | Not Published |
-| 40 | vacuum cleaner disposal dubai | Transactional | Low | 4 | Not Published |
+| 39 | water dispenser disposal dubai | Transactional | Low | 4 | Published (shipped 2026-09-02 as ART-172 `water-dispenser-disposal-dubai`, the first writable C03 P4 Transactional row, taken once the C02 P4 Transactional band closed. "water dispenser" was incidental-only before this session: 4 hits, all inside office-clearance articles naming it in a list as leased kit, with no slug, title, `seoTitle`, tag or heading. Not blocked by ART-009s umbrella H3 "Small Appliances and Electronics Recycling" (which owns the C03 #25 class term) on the umbrella-and-children precedent of ART-085/087/088 and ART-111. Owns three things: a cooler is a refrigeration appliance in a plastic shell (compressor, refrigerant, heating tank, board) rather than plastic waste; Dubais returnable-bottle deposit arrangement means the empties belong to the water supplier and go back rather than out; and many office coolers are on free loan against a bottle order. Plumbed-in pipework scoped out per the construction boundary. Does not consume #42) |
+| 40 | vacuum cleaner disposal dubai | Transactional | Low | 4 | Published (shipped 2026-09-02 as ART-173 `vacuum-cleaner-disposal-dubai`, taken in row order after #39. "vacuum cleaner" returned exactly 1 incidental hit sitewide before this session (a list item in ART-158); the other 17 "vacuum" hits were the verb. Same umbrella reasoning as #39 against ART-009s small-appliance H3 — floor care is not a countertop kitchen appliance. Organised around the battery deciding the handling: a corded canister is motor copper and steel, while a cordless stick or robot vacuum carries a lithium pack that is separated first and routed to ART-088 `battery-disposal-dubai`. Also owns the swollen-pack rule, the wet-and-dry drum, and the repair-vs-disposal triage. Ducted central vacuum systems scoped out as building fabric. Does not consume #41 `game console and gaming pc disposal dubai` or #42 `air fryer and kitchen gadget disposal dubai`) |
 | 41 | game console and gaming pc disposal dubai | Transactional | Medium | 4 | Not Published |
 | 42 | air fryer and kitchen gadget disposal dubai | Transactional | Low | 4 | Not Published |
 | 43 | appliance recycling process explained | Informational | Medium | 4 | Not Published |

@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 170 |
-| Published Articles | 170 |
+| Total Articles | 173 |
+| Published Articles | 173 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 28.6% (143 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 29.2% (146 / 500) |
 
-**Why "Completion Percentage" isn't just 167/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 170 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **143** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 143/500 as the honest "roadmap progress" figure; use 170 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 173/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 173 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **146** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 146/500 as the honest "roadmap progress" figure; use 173 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -218,6 +218,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-168 | rooftop junk removal dubai | rooftop-junk-removal-dubai | C01 | Published | 2026-09-01 | 2026-09-01 | 1,267 |
 | ART-169 | curtain and blind disposal dubai | curtain-and-blind-disposal-dubai | C02 | Published | 2026-09-01 | 2026-09-01 | 1,308 |
 | ART-170 | tv unit and media console disposal dubai | tv-unit-and-media-console-disposal-dubai | C02 | Published | 2026-09-01 | 2026-09-01 | 1,288 |
+| ART-171 | mirror and glass furniture disposal dubai | mirror-and-glass-furniture-disposal-dubai | C02 | Published | 2026-09-02 | 2026-09-02 | 1,649 |
+| ART-172 | water dispenser disposal dubai | water-dispenser-disposal-dubai | C03 | Published | 2026-09-02 | 2026-09-02 | 1,448 |
+| ART-173 | vacuum cleaner disposal dubai | vacuum-cleaner-disposal-dubai | C03 | Published | 2026-09-02 | 2026-09-02 | 1,540 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -7010,6 +7013,91 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-170 Featured | Low solid-wood media sideboard with drawers, cupboard doors and bar handles | Pexels photo `11643074` — Pexels License | `public/blog/tv-unit-and-media-console-disposal-dubai-featured.webp` (123KB, 1400×932) | "Low solid-wood media sideboard with three drawers, two cupboard doors and bar handles standing against a white wall on a wood floor" | `tv-unit-and-media-console-disposal-dubai-featured.webp` |
 | ART-170 Inline 1 | Wall-mounted flat-screen TV above a low live-edge wooden bench with a soundbar | Pexels photo `6020432` — Pexels License | `public/blog/tv-unit-and-media-console-disposal-dubai-wall-mounted.webp` (30KB, 1400×934) | "Large wall-mounted flat-screen television above a low live-edge wooden bench holding a soundbar and two vases" | `tv-unit-and-media-console-disposal-dubai-wall-mounted.webp` |
 | ART-170 Inline 2 | Short red-handled screwdriver on the corner joint of a wooden panel unit | Pexels photo `8478350` — Pexels License | `public/blog/tv-unit-and-media-console-disposal-dubai-dismantling.webp` (52KB, 1400×876) | "Short red-handled screwdriver resting on the corner joint of a wooden panel unit beside a partly removed screw" | `tv-unit-and-media-console-disposal-dubai-dismantling.webp` |
+
+
+### ART-171 — mirror-and-glass-furniture-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | mirror and glass furniture disposal dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #41, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/mirror-and-glass-furniture-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-02 |
+| Last Updated Date | 2026-09-02 |
+| Internal Links Added | 12 in-body (`/blog/dining-table-removal-dubai`, `/blog/coffee-table-removal-dubai`, `/blog/office-desk-removal-dubai`, `/blog/wardrobe-removal-dubai`, `/blog/glass-recycling-dubai`, `/blog/broken-furniture-removal-dubai`, `/blog/scrap-metal-removal-dubai`, `/blog/furniture-removal-cost-dubai` ×2, `/blog/single-item-junk-removal-dubai`, `/services/furniture-removal-dubai`, `/services/house-clearance-dubai`) + 4 `relatedServices` + 5 `relatedAreas` + 5 `relatedArticles` |
+| Related Service Pages | furniture-removal-dubai, house-clearance-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, palm-jumeirah, jumeirah, downtown-dubai, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/mirror-and-glass-furniture-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Mirror and Glass Furniture Disposal Dubai \| Safe Removal (56 chars) |
+| Meta Description | How mirror and glass furniture disposal works in Dubai: taking down a tall wall mirror, clearing glass cabinets and shelving, and where the glass ends up. (154 chars) |
+| Word Count | 1,649 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C02 #41, Transactional, Priority 4 — the next writable row after #37 (blocked 2026-09-01), #38/#40 (published 2026-09-01) and #39 (consumed by ART-107). **Differentiation:** the glass half of this keyword is already covered *item by item* — ART-030 `dining-table-removal-dubai` carries a dedicated H3 "Glass Dining Tables", ART-101 `coffee-table-removal-dubai` carries the tag "glass table disposal Dubai" plus an inline glass-top image, and ART-031 `office-desk-removal-dubai` covers glass desk tops. This article therefore does **not** re-cover glass tabletops: each is handed to its owning article by in-body link in the opening section. What it owns is the ground nothing covered — the **mirror as an object** ("wall mirror" and "dressing table" returned 0 hits sitewide before this session; "mirror" appeared 58 times, all incidental) and **glass-bodied furniture** (display cabinets, glass shelving units, mirrored chests and sideboards). Organised around three mechanics competitors skip: (1) **a mirror is not container glass** — the silver/aluminium backing and paint layer contaminate a bottle melt, which ART-144 `glass-recycling-dubai` states in a single FAQ but never operationalises for furniture; (2) a glue-fixed mirror does not release whole, the adhesive pads stay on the plaster, and **no wall repair is part of a disposal** (same construction-boundary handling as ART-170); (3) a mirror is three materials pretending to be one item (pane, backing, frame), so it is separated before loading. Also owns desilvering (edge spotting from humidity) as the reason a bathroom mirror has no donation route. Fixed glazing — shower screens, window panes, balustrades, bonded mirror walls — explicitly scoped out as building fabric per the `CLAUDE.md` construction boundary. The mirrored-wardrobe boundary is respected: ART-026 keeps its dedicated H3 "Sliding-Door and Mirrored Wardrobes" and is linked to rather than restated. |
+
+### ART-172 — water-dispenser-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | water dispenser disposal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #39, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/water-dispenser-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-02 |
+| Last Updated Date | 2026-09-02 |
+| Internal Links Added | 10 in-body (`/blog/plastic-recycling-dubai`, `/blog/appliance-removal-dubai` ×2, `/blog/electronics-disposal-dubai`, `/blog/scrap-metal-removal-dubai`, `/blog/how-to-plan-an-office-clearance-dubai`, `/blog/office-clearance-for-small-business-dubai`, `/blog/move-out-appliance-disposal-dubai`, `/services/appliance-disposal-dubai`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 5 `relatedAreas` + 5 `relatedArticles` |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, jlt, dubai-internet-city, jvc |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/water-dispenser-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Water Dispenser Disposal Dubai \| Coolers and Bottles (52 chars) |
+| Meta Description | How water dispenser disposal works in Dubai: draining the tanks, returning supplier bottles, leased coolers, and why a dispenser is handled as an appliance. (156 chars) |
+| Word Count | 1,448 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C03 #39, Transactional, Priority 4 — the first writable P4 Transactional row in C03, taken once C02's P4 Transactional band was exhausted by ART-171 plus the #42/#43 blocks recorded this session. **Differentiation:** "water dispenser" returned 4 incidental hits sitewide before this session, all inside office-clearance articles naming it in one list as a *leased* item that goes back to a supplier; no slug, title, `seoTitle`, tag, H2 or H3 anywhere. Not blocked by ART-009's umbrella H3 "Small Appliances and Electronics Recycling" (which owns the C03 #25 *class term* and blocked that row): a floor-standing cooler is not a countertop kitchen gadget, and the umbrella-and-children precedent set by ART-085/087/088 and by ART-111 `microwave-disposal-dubai` (published under that same H3) governs. Organised around three things a generic disposal page misses: (1) **it is a refrigeration appliance in a plastic shell** — compressor, refrigerant circuit, stainless cold reservoir, heating element and control board, so it goes as e-waste rather than plastic; (2) **the bottles are usually not yours** — Dubai's bottled-water arrangements run on returnable polycarbonate bottles against a refundable deposit, so the empties go back to the supplier rather than out with the unit, the most Dubai-specific fact in the piece; (3) **many office coolers are on free loan** against a standing bottle order, so removing one by mistake becomes a replacement charge. Two tanks holding several litres, and draining them before a stair carry, is the operational detail. Plumbed-in units: the machine is isolated at the valve and taken, but the pipework it was spliced into stays with the property (construction boundary). §21-safe: no authority, app, fine, law or utility-clearance process is named anywhere; "supplier" and "building" are the only actors. |
+
+### ART-173 — vacuum-cleaner-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | vacuum cleaner disposal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #40, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/vacuum-cleaner-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-02 |
+| Last Updated Date | 2026-09-02 |
+| Internal Links Added | 10 in-body (`/blog/battery-disposal-dubai` ×2, `/blog/repair-replace-or-dispose-appliances-dubai`, `/blog/where-to-sell-broken-appliances-in-dubai`, `/blog/donating-working-appliances-in-dubai`, `/blog/scrap-metal-removal-dubai`, `/blog/electronics-disposal-dubai`, `/blog/appliance-removal-dubai`, `/services/appliance-disposal-dubai`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 5 `relatedAreas` + 5 `relatedArticles` |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | jvc, arabian-ranches, dubai-hills-estate, motor-city, the-springs |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/vacuum-cleaner-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Vacuum Cleaner Disposal Dubai \| Corded, Cordless, Robot (55 chars) |
+| Meta Description | How vacuum cleaner disposal works in Dubai: why a cordless battery changes the handling, what is recovered from the motor, and when repair beats replacement. (157 chars) |
+| Word Count | 1,540 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C03 #40, Transactional, Priority 4, taken in row order after #39. **Differentiation:** "vacuum cleaner" returned exactly 1 incidental hit sitewide before this session (one list item in ART-158 `disposing-of-items-you-cannot-ship-dubai`); the other 17 hits on "vacuum" were the verb ("vacuum the cupboards"). No slug, title, `seoTitle`, tag, H2 or H3. Same umbrella reasoning as ART-172 against ART-009's small-appliance H3 — a vacuum is floor care rather than a kitchen countertop appliance, and it is an item-level child under that umbrella. Organised around the one thing that separates this topic from every other appliance: **the battery decides the handling**. A corded canister is a copper-wound motor in a plastic shell and is mostly scrap value; a cordless stick or robot vacuum carries a lithium pack whose failure mode is exactly what a chute or a compactor does to it, so the pack is separated first and routed to ART-088 `battery-disposal-dubai` by link. Also owns: the swollen-pack rule (leave it in, do not force it, the whole unit travels as battery-containing waste), the wet-and-dry drum drained and left open, and the repair-vs-disposal triage (loss of suction with a normal motor sound is an airway or filter problem, not a dead motor). Dubai specificity is the fine airborne sand that clogs filters in weeks rather than months and retires machines early with working motors — written as a climate and dust fact, with no framing of the business as handling construction debris. **Ducted central vacuum systems in villas are explicitly scoped out** as building fabric per the `CLAUDE.md` construction boundary. Does not consume C03 #41 (`game console and gaming pc disposal dubai`) or #42 (`air fryer and kitchen gadget disposal dubai`). |
+
+**QA Gate Result (§42) — ART-171/172/173:** Full 18-point gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated for this batch) — **GATE PASS, 0 failures** — followed by a standalone `npm run build` (exit 0) with `/blog/mirror-and-glass-furniture-disposal-dubai`, `/blog/water-dispenser-disposal-dubai` and `/blog/vacuum-cleaner-disposal-dubai` all present in the static output, 173 blog routes generated.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler intensifiers, 0 §17 overused verbs/adjectives, 0 banned connectors, 0 banned openings/closings/structural tics, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences, 0 AED figures. One fix cycle was needed: four occurrences of the §17 filler word "actually" (one in ART-171, two in ART-172, one in an ART-173 FAQ question) were caught by the gate on its first run and rewritten, after which the entire gate was re-run from the top per §42's re-run rule. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values verified unique across all 173 published articles by the qagate's cross-article maps. Every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (173): all resolve, 0 broken. `quickAnswer` word counts: 56 / 53 / 56 (inside 40–60). H2 counts: 8 / 7 / 7; FAQ counts: 7 / 7 / 7; inline images: 2 / 2 / 2; every article carries `ul`, `ol`, `table` and `groups` blocks. Word counts 1,649 / 1,448 / 1,540, all inside the §11 1,200–2,200 band on first draft with no padding pass needed. `publishedAt` is 2026-09-02 on all three, the real authoring date of this session (§35). `authorId` is `editorial-team`, a valid `AUTHORS` entry. FAQ questions cross-checked against every other article by the qagate — 0 duplicates within or across articles.
+
+**Image Sourcing Report (§40, requirement 15) — ART-171/172/173:** 9 of 9 images sourced from **Pixabay** under the **Pixabay Content License** (commercial use permitted, no attribution required), downloaded from the Pixabay CDN at 1280px and converted locally via `sharp` (WebP, quality 78–84). **Source change this session, recorded for future runs:** Pexels — the source used from ART-144 onward — now serves a Cloudflare interstitial ("Just a moment...") to `curl` on both `/search/<q>/` and `/search/?q=<q>`, so `.pxfetch.sh` and `.pxlsearch.sh` return zero results and are currently unusable. Unsplash's search page is challenged the same way, and `commons.wikimedia.org` does not resolve from this environment (a `.wmfetch.cjs` was written and is left in place for when it does). Openverse (`.ovfetch.cjs`) still works but returned only clipart and museum objects for these topics. Pixabay's search page still returns to `curl`, so a new **`.pbfetch.sh`** was written — it mirrors `.pxfetch.sh` exactly (search, extract CDN URLs, filter every candidate ID against `.recorded_ids.json` at ±200, download) and is the working fetcher going forward. `.recorded_ids.json` was regenerated from this file first and grew from 364 to **428** recorded IDs. Every source photo ID was checked against all 428: **0 exact matches and 0 within the ±200 same-shoot window**. All 9 files are confirmed present in `public/blog/` and unique sitewide by the qagate. Each image was opened at full size before its alt text was written, and three candidates were rejected during review for being illustrations or 3-D renders rather than photographs (`dispenser-2294553`, `water-cooler-981167`, `interior-8458579`).
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-171 Featured | Living room with a mirror-topped coffee table and a mirror-backed display recess | Pixabay photo `1622401` — Pixabay Content License | `public/blog/mirror-and-glass-furniture-disposal-dubai-featured.webp` (138KB, 1280×854) | "Bright living room with a mirror-topped coffee table reflecting a row of ornaments, cream tufted seating and a mirror-backed display recess along the wall" | `mirror-and-glass-furniture-disposal-dubai-featured.webp` |
+| ART-171 Inline 1 | Round gold-framed wall mirror on a deep blue wall above a velvet bench | Pixabay photo `9265386` — Pixabay Content License | `public/blog/mirror-and-glass-furniture-disposal-dubai-wall-mirror.webp` (137KB, 853×1280) | "Round gold-framed wall mirror hanging on a deep blue wall above a velvet bench, with a white round side table and a vase of red roses in front" | `mirror-and-glass-furniture-disposal-dubai-wall-mirror.webp` |
+| ART-171 Inline 2 | Close-up of an ornate gilt mirror frame with the bevelled glass edge showing | Pixabay photo `4052203` — Pixabay Content License | `public/blog/mirror-and-glass-furniture-disposal-dubai-gilt-frame.webp` (137KB, 1079×1280) | "Close-up of an ornate carved gilt mirror frame with the bevelled edge of the glass visible, resting face up on a bare wooden floor" | `mirror-and-glass-furniture-disposal-dubai-gilt-frame.webp` |
+| ART-172 Featured | Silver floor-standing hot and cold water dispenser with a fabric bottle cover | Pixabay photo `5860732` — Pixabay Content License | `public/blog/water-dispenser-disposal-dubai-featured.webp` (46KB, 1280×1280) | "Silver floor-standing hot and cold water dispenser with a floral fabric bottle cover on top, twin taps over a drip tray and a vent grille on the side panel" | `water-dispenser-disposal-dubai-featured.webp` |
+| ART-172 Inline 1 | Two blue polycarbonate water bottles standing in a wire trolley basket | Pixabay photo `787382` — Pixabay Content License | `public/blog/water-dispenser-disposal-dubai-returnable-bottles.webp` (230KB, 1280×960) | "Two blue polycarbonate water bottles with pale blue screw caps standing upright side by side in a green wire trolley basket" | `water-dispenser-disposal-dubai-returnable-bottles.webp` |
+| ART-172 Inline 2 | Water pouring from a plastic bottle into a cut-glass tumbler | Pixabay photo `2105211` — Pixabay Content License | `public/blog/water-dispenser-disposal-dubai-draining-down.webp` (81KB, 853×1280) | "Clear water pouring from a plastic bottle into a cut-glass tumbler on a dark surface with warm light glowing behind the glass" | `water-dispenser-disposal-dubai-draining-down.webp` |
+| ART-173 Featured | Red and grey canister vacuum with a water filtration drum, hose and floor brush | Pixabay photo `657719` — Pixabay Content License | `public/blog/vacuum-cleaner-disposal-dubai-featured.webp` (221KB, 1280×853) | "Red and grey canister vacuum cleaner with a clear water filtration drum, corrugated hose and a metal wand with a wide floor brush resting on beige carpet" | `vacuum-cleaner-disposal-dubai-featured.webp` |
+| ART-173 Inline 1 | White circular robot vacuum with a raised sensor turret on thick carpet | Pixabay photo `5073580` — Pixabay Content License | `public/blog/vacuum-cleaner-disposal-dubai-robot-vacuum.webp` (94KB, 1280×711) | "White circular robot vacuum cleaner with a raised laser sensor turret and a recessed control button, sitting on a thick beige carpet" | `vacuum-cleaner-disposal-dubai-robot-vacuum.webp` |
+| ART-173 Inline 2 | Red canister vacuum control panel with a dust-clogged floor brush on top | Pixabay photo `381090` — Pixabay Content License | `public/blog/vacuum-cleaner-disposal-dubai-motor-housing.webp` (73KB, 1280×853) | "Close-up of a red canister vacuum cleaner's control panel and cord rewind buttons with a dust-clogged floor brush and hose resting on top of it" | `vacuum-cleaner-disposal-dubai-motor-housing.webp` |
 
 ---
 

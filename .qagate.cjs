@@ -7,21 +7,21 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  'rooftop-junk-removal-dubai',
-  'curtain-and-blind-disposal-dubai',
-  'tv-unit-and-media-console-disposal-dubai',
+  "mirror-and-glass-furniture-disposal-dubai",
+  "water-dispenser-disposal-dubai",
+  "vacuum-cleaner-disposal-dubai",
 ];
 
 const SOURCE_IDS = {
-  "rooftop-junk-removal-dubai-featured.webp": 11888487,
-  "rooftop-junk-removal-dubai-terrace-view.webp": 31458356,
-  "rooftop-junk-removal-dubai-internal-stairs.webp": 13750059,
-  "curtain-and-blind-disposal-dubai-featured.webp": 8090433,
-  "curtain-and-blind-disposal-dubai-metal-blinds.webp": 3915040,
-  "curtain-and-blind-disposal-dubai-folded-fabric.webp": 11733651,
-  "tv-unit-and-media-console-disposal-dubai-featured.webp": 11643074,
-  "tv-unit-and-media-console-disposal-dubai-wall-mounted.webp": 6020432,
-  "tv-unit-and-media-console-disposal-dubai-dismantling.webp": 8478350,
+  "mirror-and-glass-furniture-disposal-dubai-featured.webp": 1622401,
+  "mirror-and-glass-furniture-disposal-dubai-wall-mirror.webp": 9265386,
+  "mirror-and-glass-furniture-disposal-dubai-gilt-frame.webp": 4052203,
+  "water-dispenser-disposal-dubai-featured.webp": 5860732,
+  "water-dispenser-disposal-dubai-returnable-bottles.webp": 787382,
+  "water-dispenser-disposal-dubai-draining-down.webp": 2105211,
+  "vacuum-cleaner-disposal-dubai-featured.webp": 657719,
+  "vacuum-cleaner-disposal-dubai-robot-vacuum.webp": 5073580,
+  "vacuum-cleaner-disposal-dubai-motor-housing.webp": 381090,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
