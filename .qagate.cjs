@@ -7,21 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "mirror-and-glass-furniture-disposal-dubai",
-  "water-dispenser-disposal-dubai",
-  "vacuum-cleaner-disposal-dubai",
+  "game-console-and-gaming-pc-disposal-dubai",
+  "air-fryer-and-kitchen-gadget-disposal-dubai",
+  "penthouse-clearance-dubai",
 ];
 
 const SOURCE_IDS = {
-  "mirror-and-glass-furniture-disposal-dubai-featured.webp": 1622401,
-  "mirror-and-glass-furniture-disposal-dubai-wall-mirror.webp": 9265386,
-  "mirror-and-glass-furniture-disposal-dubai-gilt-frame.webp": 4052203,
-  "water-dispenser-disposal-dubai-featured.webp": 5860732,
-  "water-dispenser-disposal-dubai-returnable-bottles.webp": 787382,
-  "water-dispenser-disposal-dubai-draining-down.webp": 2105211,
-  "vacuum-cleaner-disposal-dubai-featured.webp": 657719,
-  "vacuum-cleaner-disposal-dubai-robot-vacuum.webp": 5073580,
-  "vacuum-cleaner-disposal-dubai-motor-housing.webp": 381090,
+  "game-console-and-gaming-pc-disposal-dubai-featured.webp": 6603120,
+  "game-console-and-gaming-pc-disposal-dubai-motherboard-components.webp": 4418212,
+  "air-fryer-and-kitchen-gadget-disposal-dubai-featured.webp": 1940174,
+  "air-fryer-and-kitchen-gadget-disposal-dubai-countertop-blender.webp": 6082552,
+  "penthouse-clearance-dubai-featured.webp": 2685521,
+  "penthouse-clearance-dubai-luxury-interior.webp": 5502970,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
@@ -309,7 +306,8 @@ for (const slug of SLUGS) {
   });
   if (h2s < 4 || h2s > 8) fail(`H2 count ${h2s} outside 4-8`);
   const inlineImgs = kinds.filter((k) => k === "image").length;
-  if (inlineImgs < 2 || inlineImgs > 3) fail(`inline images ${inlineImgs} outside 2-3`);
+  // ARTICLE_STANDARDS.md §27: exactly 2 images per article — 1 featured + 1 inline.
+  if (inlineImgs !== 1) fail(`inline images ${inlineImgs}, expected exactly 1`);
 
   // AED convention
   if (/\bAED\b/.test(text)) fail("contains AED figure (site convention: none)");

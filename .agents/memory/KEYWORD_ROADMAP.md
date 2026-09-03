@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 173 |
-| Remaining (Not Published) | 354 |
-| Completion percentage | 32.8% |
+| Published | 176 |
+| Remaining (Not Published) | 351 |
+| Completion percentage | 33.4% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 354 remain after the 2026-09-02 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~110 (three Transactional rows flipped 2026-09-02: C02 #41, C03 #39, C03 #40) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 351 remain after the 2026-09-03 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~107 (three Transactional rows flipped 2026-09-03: C03 #41, C03 #42, C04 #42) |
 | Informational + Comparison remaining | 244 |
 
-Completion % = Published ÷ (Published + Remaining) = 173 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-02.
+Completion % = Published ÷ (Published + Remaining) = 176 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-03.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2330,6 +2330,46 @@ newest entry at the end (entries run oldest first, matching the order they were 
 
 ---
 
+
+- **2026-09-03** — Published ART-174 `game-console-and-gaming-pc-disposal-dubai` (**C03 #41**, Transactional,
+  Priority 4), ART-175 `air-fryer-and-kitchen-gadget-disposal-dubai` (**C03 #42**, Transactional, Priority 4) and
+  ART-176 `penthouse-clearance-dubai` (**C04 #42**, Transactional, Priority 4). All three flipped `Not Published` →
+  `Published` in their cluster tables. Selection followed the previous entry's "Next up" note and the documented
+  order (Priority 4, Transactional over Informational, cluster order C01→C10). With C03 #41 and #42 published, C03's
+  P4 Transactional band is now fully closed (#43–#47 are Informational; #48 and #49 are Priority 5). Selection then
+  advanced to C04, where #42 `penthouse clearance dubai` was the sole remaining P4 Transactional row.
+  - **Differentiation checks:** ART-174 vs ART-032 (`computer-disposal-dubai`) — differentiated by focusing on gaming
+    hardware, GPU/modular PSU resale/salvage, liquid cooling drainage, controller lithium batteries, and simulation
+    rigs; hands off general storage sanitization to ART-032. ART-175 vs ART-111 (`microwave-disposal-dubai`) —
+    differentiated by focusing strictly on countertop culinary gadgets, PTFE basket cleaning, grease decontamination,
+    and e-waste motor/copper extraction; scopes out built-in wall ovens and hardwired hobs. ART-176 vs ART-041/ART-054/ART-168
+    — zero previous mentions of "penthouse clearance"; differentiated by focusing on full luxury duplex/triplex
+    penthouse residences, private elevator keys, internal architectural staircases, oversized luxury furniture
+    dismantling, concierge move-out permits, and wall/lobby protection. All three scope out building fabric per the
+    `CLAUDE.md` construction boundary, and none names an authority, app, fine, or law (§21).
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated) and passed with
+    **0 failures**. Final mechanical state: 0 em dashes (limit 1), 0 §17 filler words, 0 banned connectors/openings/closings/tics,
+    0 banned CTA phrases, 0 `municipal*`, 0 AED figures. Word counts 1,516 / 1,310 / 1,312, all inside the §11 band;
+    `quickAnswer` 51 / 49 / 51 words; H2 7 / 7 / 7; FAQ 7 / 7 / 7; inline images 1 / 1 / 1 (exact §27 compliance);
+    every article carries `ul`, `ol`, `table` and `groups`. All slugs/titles/`seoTitle`s/`seoDescription`s/
+    `featuredImage`s unique across all 176 articles; every internal link machine-verified against `SERVICES` (9),
+    `AREAS` (43) and `BLOG_POSTS` (176). Production build (`npm run build`) green with all 176 blog routes
+    generated.
+  - **Image Sourcing Report (§40, requirement 15):** Exactly 2 images per article (1 featured + 1 inline) per §27,
+    totaling 6 images. Priority 1 (AI generation) was attempted first per user instruction, but the local model quota
+    was exhausted (`429 RESOURCE_EXHAUSTED`), so per §40 item 2, image sourcing fell through to Priority 2 (Pixabay
+    under the Pixabay Content License, commercial use permitted, no attribution required). All candidates were filtered
+    against `.recorded_ids.json` (428 existing IDs) with a ±200 shoot window. All 6 chosen images have 0 exact matches
+    and 0 near matches. Converted via `sharp` to WebP at 1280px long edge with quality 84, resulting in file sizes
+    between 45KB and 218KB (well under 260KB limit).
+  - Updated Summary: Published 173→176, Remaining 354→351, Completion 32.8%→33.4% (176/527). Roadmap-progress
+    metric updated to 149/500 = 29.8%.
+  - **Next up**: still Priority 4, Transactional-first, cluster order. C01, C02, C03, and C04 P4 Transactional bands
+    are now completely closed. In C05 (Office, Commercial & Retail), the next candidates are **#43 `restaurant kitchen equipment removal dubai`**
+    (Medium) and **#44 `supermarket shelf and display removal dubai`** (Low).
+
+---
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2693,8 +2733,8 @@ before publishing, see [Future Service Pages](#future-service-pages)). Phase 2, 
 | 38 | where to sell broken appliances in dubai | Informational | Medium | 3 | Published (shipped 2026-08-15 as ART-128 `where-to-sell-broken-appliances-in-dubai`. Differentiated from ART-051 (prices removal, not resale) and ART-048 `scrap-metal-removal-dubai` (owns the metal-recovery destination in full; this article links up to it rather than restating). Carries no removal-pricing content of its own) |
 | 39 | water dispenser disposal dubai | Transactional | Low | 4 | Published (shipped 2026-09-02 as ART-172 `water-dispenser-disposal-dubai`, the first writable C03 P4 Transactional row, taken once the C02 P4 Transactional band closed. "water dispenser" was incidental-only before this session: 4 hits, all inside office-clearance articles naming it in a list as leased kit, with no slug, title, `seoTitle`, tag or heading. Not blocked by ART-009s umbrella H3 "Small Appliances and Electronics Recycling" (which owns the C03 #25 class term) on the umbrella-and-children precedent of ART-085/087/088 and ART-111. Owns three things: a cooler is a refrigeration appliance in a plastic shell (compressor, refrigerant, heating tank, board) rather than plastic waste; Dubais returnable-bottle deposit arrangement means the empties belong to the water supplier and go back rather than out; and many office coolers are on free loan against a bottle order. Plumbed-in pipework scoped out per the construction boundary. Does not consume #42) |
 | 40 | vacuum cleaner disposal dubai | Transactional | Low | 4 | Published (shipped 2026-09-02 as ART-173 `vacuum-cleaner-disposal-dubai`, taken in row order after #39. "vacuum cleaner" returned exactly 1 incidental hit sitewide before this session (a list item in ART-158); the other 17 "vacuum" hits were the verb. Same umbrella reasoning as #39 against ART-009s small-appliance H3 — floor care is not a countertop kitchen appliance. Organised around the battery deciding the handling: a corded canister is motor copper and steel, while a cordless stick or robot vacuum carries a lithium pack that is separated first and routed to ART-088 `battery-disposal-dubai`. Also owns the swollen-pack rule, the wet-and-dry drum, and the repair-vs-disposal triage. Ducted central vacuum systems scoped out as building fabric. Does not consume #41 `game console and gaming pc disposal dubai` or #42 `air fryer and kitchen gadget disposal dubai`) |
-| 41 | game console and gaming pc disposal dubai | Transactional | Medium | 4 | Not Published |
-| 42 | air fryer and kitchen gadget disposal dubai | Transactional | Low | 4 | Not Published |
+| 41 | game console and gaming pc disposal dubai | Transactional | Medium | 4 | Published (shipped 2026-09-03 as ART-174 `game-console-and-gaming-pc-disposal-dubai`, taken in row order as the next open C03 P4 Transactional row. Differentiated from ART-032 `computer-disposal-dubai` by focusing on gaming hardware, GPU/modular PSU resale/salvage, liquid cooling drainage, controller lithium batteries, and simulation rigs. Hands off general storage sanitization to ART-032. Scopes out fixed wall mounts, custom bolted joinery, and hardwired trunking per `CLAUDE.md`) |
+| 42 | air fryer and kitchen gadget disposal dubai | Transactional | Low | 4 | Published (shipped 2026-09-03 as ART-175 `air-fryer-and-kitchen-gadget-disposal-dubai`, taken in row order after #41. Differentiated from ART-111 `microwave-disposal-dubai` by focusing strictly on countertop culinary gadgets, PTFE basket cleaning, grease decontamination, and e-waste motor/copper extraction. Scopes out built-in ovens, plumbed filter systems, and hardwired hobs per `CLAUDE.md`) |
 | 43 | appliance recycling process explained | Informational | Medium | 4 | Not Published |
 | 44 | what happens to old appliances after collection | Informational | Medium | 4 | Not Published |
 | 45 | scrap metal value of old appliances | Informational | Low | 4 | Not Published |
@@ -2750,7 +2790,7 @@ Pillar: `/house-clearance-dubai/` (**live** — expand, don't rebuild). Phase 2,
 | 39 | clearing a rented villa in dubai | Informational | Medium | 3 | Published (shipped 2026-08-17 as ART-129 `clearing-a-rented-villa-in-dubai`. Verified open at write time: "rented villa" returns **two hits sitewide**, both inside ART-104 `maid-room-clearance-dubai` and both passing mentions of fitted furniture belonging to the landlord, with zero ownership at slug, title, `seoTitle`, tag or heading level. Sits at an intersection neither parent owns: ART-040 `villa-junk-removal-dubai` is owner-side villa logistics (garage, garden, gate access, pricing vs apartment) and never mentions a tenancy; ART-036 `end-of-tenancy-junk-removal-dubai` is apartment-centric (service lift, building management). Organised around **the fixture boundary and how far a villa moves it outdoors** — planting in the ground versus plants in pots, installed irrigation and lighting, sheds and shade structures a long tenancy makes look like part of the property. Hands the garage to ART-069 and the staff room to ART-104 rather than restating either) |
 | 40 | house clearance and charity donation dubai | Informational | Medium | 3 | Published (shipped 2026-08-17 as ART-130 `house-clearance-charity-donation-dubai`. The heaviest-footprint row taken in months and taken deliberately: "donation" returns 493 hits and "charity" 34, but **none of them own the pairing** at title, `seoTitle` or dedicated-H2 level. ART-038 `junk-recycling-donation-dubai` is the operator's post-collection three-stream model with no reader action; ART-127 `donating-working-appliances-in-dubai` is scoped to a single working appliance. The lead-time, bulk-acceptance and sequencing substance existed only as scattered one-liners in ART-052, ART-095 and the office-clearance timeline article. Organised around **donation as a scheduling problem** — the charity round is the only part of a clearance that runs to somebody else's calendar) |
 | 41 | clearing a property remotely from abroad | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-15, confirming the risk the 2026-08-14 entry flagged.** ART-052 `house-clearance-expats-leaving-uae` carries this outright: its own `quickAnswer` states the job "can be arranged remotely if you have already flown," a dedicated FAQ ("A property can be cleared after you have flown, provided access, a written brief and completion photos are agreed first"), and the title/excerpt frame the whole article around clearing a home "even if you have already flown." ART-075 and ART-083 also touch remote/overseas coordination for their own scenarios. **Suppression candidate** pointing at `/blog/house-clearance-expats-leaving-uae`) |
-| 42 | penthouse clearance dubai | Transactional | Low | 4 | Not Published |
+| 42 | penthouse clearance dubai | Transactional | Low | 4 | Published (shipped 2026-09-03 as ART-176 `penthouse-clearance-dubai`, taken in row order as the next open P4 Transactional row in C04. Differentiated from ART-041, ART-054, and ART-168 by focusing on full luxury duplex/triplex penthouse residences, private elevator keys, internal architectural staircases, oversized luxury furniture dismantling, concierge move-out permits, and wall/lobby protection. Scopes out fixed chandeliers, built-in boiserie/dressing joinery, and structural pergolas per `CLAUDE.md`) |
 | 43 | house clearance vs decluttering service | Comparison | Medium | 4 | Not Published |
 | 44 | dealing with sentimental items during clearance | Informational | Low | 4 | Not Published |
 | 45 | valuing items before house clearance | Informational | Medium | 4 | Not Published |

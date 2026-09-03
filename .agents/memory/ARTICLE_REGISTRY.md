@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 173 |
-| Published Articles | 173 |
+| Total Articles | 176 |
+| Published Articles | 176 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 29.2% (146 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 29.8% (149 / 500) |
 
 **Why "Completion Percentage" isn't just 173/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 173 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **146** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 146/500 as the honest "roadmap progress" figure; use 173 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 176 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **149** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 146/500 as the honest "roadmap progress" figure; use 173 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -221,6 +221,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-171 | mirror and glass furniture disposal dubai | mirror-and-glass-furniture-disposal-dubai | C02 | Published | 2026-09-02 | 2026-09-02 | 1,649 |
 | ART-172 | water dispenser disposal dubai | water-dispenser-disposal-dubai | C03 | Published | 2026-09-02 | 2026-09-02 | 1,448 |
 | ART-173 | vacuum cleaner disposal dubai | vacuum-cleaner-disposal-dubai | C03 | Published | 2026-09-02 | 2026-09-02 | 1,540 |
+| ART-174 | game console and gaming pc disposal dubai | game-console-and-gaming-pc-disposal-dubai | C03 | Published | 2026-09-03 | 2026-09-03 | 1,516 |
+| ART-175 | air fryer and kitchen gadget disposal dubai | air-fryer-and-kitchen-gadget-disposal-dubai | C03 | Published | 2026-09-03 | 2026-09-03 | 1,310 |
+| ART-176 | penthouse clearance dubai | penthouse-clearance-dubai | C04 | Published | 2026-09-03 | 2026-09-03 | 1,312 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -255,7 +258,7 @@ this build).
 | Meta Description | Your complete 2026 guide to junk removal in Dubai: how it works, what it costs, where your junk goes, and how to choose a reliable, insured same-day crew. |
 | Word Count | ~2,225 (approx.) |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
-| Notes | 2026-07-14: code fixed to reference `/blog/junk-removal-dubai-complete-guide-featured.webp` (removed the shared `hero.jpg` import from `blogContent.ts`, verified `npm run build` still passes) — but the actual WebP file does not yet exist in `public/blog/`, so the image will 404 in production until one is created and added. Same for 2–3 inline images if this article doesn't have any yet. Treat as an open to-do, not fully resolved. |
+| Notes | 2026-07-14: code fixed to reference `/blog/junk-removal-dubai-complete-guide-featured.webp` (removed the shared `hero.jpg` import from `blogContent.ts`, verified `npm run build` still passes) — but the actual WebP file does not yet exist in `public/blog/`, so the image will 404 in production until one is created and added. Same for the single inline image (`ARTICLE_STANDARDS.md` §27 — exactly 2 images per article: 1 featured + 1 inline) if this article doesn't have one yet. Treat as an open to-do, not fully resolved. |
 
 ### ART-002 — junk-removal-cost-dubai
 | Field | Value |
@@ -7098,6 +7101,87 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-173 Featured | Red and grey canister vacuum with a water filtration drum, hose and floor brush | Pixabay photo `657719` — Pixabay Content License | `public/blog/vacuum-cleaner-disposal-dubai-featured.webp` (221KB, 1280×853) | "Red and grey canister vacuum cleaner with a clear water filtration drum, corrugated hose and a metal wand with a wide floor brush resting on beige carpet" | `vacuum-cleaner-disposal-dubai-featured.webp` |
 | ART-173 Inline 1 | White circular robot vacuum with a raised sensor turret on thick carpet | Pixabay photo `5073580` — Pixabay Content License | `public/blog/vacuum-cleaner-disposal-dubai-robot-vacuum.webp` (94KB, 1280×711) | "White circular robot vacuum cleaner with a raised laser sensor turret and a recessed control button, sitting on a thick beige carpet" | `vacuum-cleaner-disposal-dubai-robot-vacuum.webp` |
 | ART-173 Inline 2 | Red canister vacuum control panel with a dust-clogged floor brush on top | Pixabay photo `381090` — Pixabay Content License | `public/blog/vacuum-cleaner-disposal-dubai-motor-housing.webp` (73KB, 1280×853) | "Close-up of a red canister vacuum cleaner's control panel and cord rewind buttons with a dust-clogged floor brush and hose resting on top of it" | `vacuum-cleaner-disposal-dubai-motor-housing.webp` |
+
+### ART-174 — game-console-and-gaming-pc-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | game console and gaming pc disposal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #41, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/game-console-and-gaming-pc-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-03 |
+| Last Updated Date | 2026-09-03 |
+| Internal Links Added | 10 in-body (`/blog/electronics-disposal-dubai`, `/blog/office-desk-removal-dubai`, `/blog/where-to-sell-broken-appliances-in-dubai`, `/blog/computer-disposal-dubai`, `/blog/battery-disposal-dubai`, `/services/appliance-disposal-dubai`, `/areas/dubai-marina`, `/areas/jvc`, `/areas/business-bay`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 5 `relatedAreas` + 5 `relatedArticles` |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, business-bay, jvc, jlt |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/game-console-and-gaming-pc-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Game Console and Gaming PC Disposal Dubai \| Rig Pickup (54 chars) |
+| Meta Description | Professional game console and gaming PC disposal in Dubai. Insured collection for PlayStation, Xbox, custom liquid-cooled towers and gaming gear. (145 chars) |
+| Word Count | 1,516 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C03 #41, Transactional, Priority 4. Taken in row order after #40 (ART-173). **Differentiation:** Checked against entire codebase: only 2 incidental list mentions of "game console" previously in ART-027. Differentiated from ART-032 (`computer-disposal-dubai`) by focusing on gaming hardware, GPU/modular PSU resale/salvage, liquid cooling drainage, controller lithium batteries, and simulation rigs. Hands off general storage sanitization to ART-032. Scopes out fixed wall mounts, custom bolted joinery, and hardwired trunking per `CLAUDE.md`. |
+
+### ART-175 — air-fryer-and-kitchen-gadget-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | air fryer and kitchen gadget disposal dubai |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #42, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/air-fryer-and-kitchen-gadget-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-03 |
+| Last Updated Date | 2026-09-03 |
+| Internal Links Added | 9 in-body (`/blog/microwave-disposal-dubai`, `/blog/waste-segregation-at-home-dubai`, `/blog/appliance-removal-for-kitchen-renovation-dubai`, `/blog/appliance-removal-cost-dubai`, `/blog/water-dispenser-disposal-dubai`, `/blog/donating-working-appliances-in-dubai`, `/areas/palm-jumeirah`, `/areas/downtown-dubai`, `/services/appliance-disposal-dubai`) + 4 `relatedServices` + 5 `relatedAreas` + 5 `relatedArticles` |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, house-clearance-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, jvc, palm-jumeirah, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/air-fryer-and-kitchen-gadget-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Air Fryer & Kitchen Gadget Disposal Dubai \| Appliance Pickup (60 chars) |
+| Meta Description | Responsible air fryer and small kitchen gadget disposal in Dubai. Insured collection for blenders, coffee machines, toasters, and culinary electronics. (151 chars) |
+| Word Count | 1,310 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C03 #42, Transactional, Priority 4. Taken in row order after #41. **Differentiation:** 6 incidental list hits across site. Differentiated from ART-111 (`microwave-disposal-dubai`) by focusing strictly on countertop culinary gadgets, PTFE basket cleaning, grease decontamination, and e-waste motor/copper extraction. Scopes out built-in ovens, plumbed filter systems, and hardwired hobs per `CLAUDE.md`. |
+
+### ART-176 — penthouse-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | penthouse clearance dubai |
+| Topic Cluster | Cluster 04 — Specialized & Bulk Removal (roadmap #42, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/penthouse-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-03 |
+| Last Updated Date | 2026-09-03 |
+| Internal Links Added | 10 in-body (`/blog/rooftop-junk-removal-dubai`, `/blog/heavy-furniture-removal-without-lift-dubai`, `/blog/apartment-junk-removal-dubai`, `/blog/clearing-a-rented-villa-in-dubai`, `/areas/difc`, `/areas/palm-jumeirah`, `/blog/full-house-clearance-dubai`, `/areas/jbr`, `/areas/dubai-marina`, `/services/house-clearance-dubai`) + 4 `relatedServices` + 5 `relatedAreas` + 5 `relatedArticles` |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | downtown-dubai, palm-jumeirah, dubai-marina, difc, jbr |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/penthouse-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Penthouse Clearance Dubai \| Luxury High-Rise Clearouts (54 chars) |
+| Meta Description | Full penthouse clearance in Dubai. Professional removal of oversized luxury furniture, duplex stairs handling, VIP lift booking, and tower handover. (148 chars) |
+| Word Count | 1,312 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C04 #42, Transactional, Priority 4. Taken in row order as next open P4 Transactional row in C04. **Differentiation:** Zero previous mentions of "penthouse clearance" in blogContent. Differentiated from ART-041 (standard apartments), ART-054 (villas), and ART-168 (rooftop terrace only) by focusing on full luxury duplex/triplex penthouse residences, private elevator keys, internal architectural staircases, oversized luxury furniture dismantling, concierge move-out permits, and wall/lobby protection. Scopes out fixed chandeliers, built-in boiserie/dressing joinery, and structural pergolas per `CLAUDE.md`. |
+
+**QA Gate Result (§42) — ART-174/175/176:** Full 18-point gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated for this batch) — **GATE PASS, 0 failures** — followed by a standalone `npm run build` (exit 0) with all 176 static routes generated.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler intensifiers, 0 §17 overused verbs/adjectives, 0 banned connectors, 0 banned openings/closings/structural tics, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences, 0 AED figures. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values verified unique across all 176 published articles by the qagate's cross-article maps. Every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (176): all resolve, 0 broken. `quickAnswer` word counts: 51 / 49 / 51 (inside 40–60). H2 counts: 7 / 7 / 7; FAQ counts: 7 / 7 / 7; inline images: 1 / 1 / 1 (matching §27 standard); every article carries `ul`, `ol`, `table` and `groups` blocks. Word counts: 1,516 / 1,310 / 1,312, all safely inside the §11 1,200–2,200 band. `publishedAt` is 2026-09-03 on all three, the real authoring date of this session (§35). `authorId` is `editorial-team`, a valid `AUTHORS` entry. FAQ questions cross-checked against every other article by the qagate — 0 duplicates within or across articles.
+
+**Image Sourcing Report (§40, requirement 15) — ART-174/175/176:** Exactly 2 images per article (1 featured + 1 inline) per §27, totaling 6 images. Priority 1 (AI generation) was attempted first per user instruction, but the local model quota was exhausted (`429 RESOURCE_EXHAUSTED`), so per §40 item 2, image sourcing fell through to Priority 2 (Pixabay under the Pixabay Content License, commercial use permitted, no attribution required). All candidates were filtered against `.recorded_ids.json` (428 existing IDs) with a ±200 shoot window. All 6 chosen images have 0 exact matches and 0 near matches. Converted via `sharp` to WebP at 1280px long edge with quality 84, resulting in file sizes between 45KB and 218KB (well under 260KB limit).
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-174 Featured | Two wireless video game controllers on dark desk with blue ambient light | Pixabay photo `6603120` — Pixabay Content License | `public/blog/game-console-and-gaming-pc-disposal-dubai-featured.webp` (45KB, 1280×851) | "Two wireless video game controllers resting on a dark reflective desk with illuminated blue ambient lighting" | `game-console-and-gaming-pc-disposal-dubai-featured.webp` |
+| ART-174 Inline | Computer motherboard showing processor socket and RAM slots | Pixabay photo `4418212` — Pixabay Content License | `public/blog/game-console-and-gaming-pc-disposal-dubai-motherboard-components.webp` (218KB, 1280×853) | "Computer motherboard showing empty central processor socket, aluminum heatsink fins, and dual-channel RAM memory slots" | `game-console-and-gaming-pc-disposal-dubai-motherboard-components.webp` |
+| ART-175 Featured | Kitchen with countertop appliances including toaster oven and coffee maker | Pixabay photo `1940174` — Pixabay Content License | `public/blog/air-fryer-and-kitchen-gadget-disposal-dubai-featured.webp` (121KB, 1280×853) | "Spacious kitchen with granite countertop island, cabinetry, and countertop small electrical appliances including toaster oven and coffee maker" | `air-fryer-and-kitchen-gadget-disposal-dubai-featured.webp` |
+| ART-175 Inline | Electric countertop blender with measuring jug on kitchen counter | Pixabay photo `6082552` — Pixabay Content License | `public/blog/air-fryer-and-kitchen-gadget-disposal-dubai-countertop-blender.webp` (197KB, 1280×1280) | "Electric countertop kitchen blender with clear measuring jug standing on a clean kitchen prep surface" | `air-fryer-and-kitchen-gadget-disposal-dubai-countertop-blender.webp` |
+| ART-176 Featured | Luxury duplex penthouse living room with open architectural staircase | Pixabay photo `2685521` — Pixabay Content License | `public/blog/penthouse-clearance-dubai-featured.webp` (107KB, 1280×720) | "Luxury duplex penthouse living room featuring an open architectural staircase, lounge armchairs, coffee table, and large bright windows" | `penthouse-clearance-dubai-featured.webp` |
+| ART-176 Inline | Luxury furnished penthouse lounge interior with sofa and coffee table | Pixabay photo `5502970` — Pixabay Content License | `public/blog/penthouse-clearance-dubai-luxury-interior.webp` (114KB, 1280×640) | "High-end apartment penthouse interior with large tufted grey sofa, triangular wooden coffee table, decorative chandelier, and floor lamp" | `penthouse-clearance-dubai-luxury-interior.webp` |
 
 ---
 

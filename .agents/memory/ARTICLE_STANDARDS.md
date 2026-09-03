@@ -309,13 +309,13 @@ Full reference detail lives in `.agents/skills/seo-audit/references/ai-writing-d
 
 ## 27. Image Placement Recommendations
 
-Governs *where* images go within an article. See §40 for *sourcing, technical processing, and reporting*.
+Governs *how many* images an article uses and *where* they go. See §40 for *sourcing, technical processing, and reporting*.
 
+- **Exactly 2 images per article: 1 featured image + 1 relevant image inside the article body.** This is a hard count, not a range — never ship an article with more than 2 images, and never with fewer.
 - The featured image must visually represent the article's actual topic — unique per article, never the shared homepage hero (per `CLAUDE.md`).
-- Place 2–3 inline `image` blocks where a visual genuinely supports the surrounding text — never at mechanical fixed intervals.
-- Don't stack two image blocks back to back without body text between them.
+- Place the single inline `image` block where a visual genuinely supports the surrounding text — the section it illustrates — never at a mechanical fixed position. Pick the one section that most benefits from a visual.
 - Add a `caption` whenever the image needs context beyond the surrounding paragraph.
-- Follow the existing storage convention (`public/blog/<slug>-<description>.webp`) for any new inline image path.
+- Follow the existing storage convention (`public/blog/<slug>-<description>.webp`) for the inline image path.
 
 ---
 
@@ -425,6 +425,7 @@ Governs *wording* of alt text. See §40 for the full image sourcing/processing/r
 - Duplicate or near-duplicate content from another article, page, or external source.
 - Clickbait titles, metadata, or headings that overpromise relative to the body.
 - Reusing a featured image across articles, or reusing the homepage hero as a featured image.
+- Using more or fewer than 2 images in an article — the count is fixed at 1 featured + 1 inline (§27).
 - Broken or invented internal links to nonexistent slugs.
 - A future-dated or guessed `publishedAt`/`updatedAt`.
 - Overuse of em dashes and any AI-tell word/phrase/structure from §17.
@@ -449,7 +450,7 @@ Governs *wording* of alt text. See §40 for the full image sourcing/processing/r
 - [ ] 5–8 FAQs, each a genuinely distinct question.
 - [ ] All internal links point to real slugs with natural anchor text.
 - [ ] `relatedServices`/`relatedAreas` populated with 3–5 relevant entries each.
-- [ ] Featured image is unique; 2–3 inline images placed where they genuinely help.
+- [ ] Exactly 2 images: a unique featured image plus 1 inline image placed where it genuinely helps (§27).
 - [ ] Every image has specific, non-generic alt text.
 - [ ] Every image was actually sourced, downloaded, and saved to `public/blog/` per §40 — not just referenced by path.
 - [ ] CTA copy is limited to the approved phrase set, no banned quote/estimate phrasing.
@@ -466,14 +467,22 @@ section governs *sourcing, technical processing, and reporting*; §27 governs *p
 wording* specifically. Read all three together. This is a permanent, standing instruction — apply it to every future
 article, not just whichever one prompted this section to be written.
 
-1. MUST determine exactly which images an article needs (typically 1 featured + 2–3 inline, per §27) before or
-   during drafting, based on what the article's sections actually call for — never bolt images on afterward as an
-   afterthought.
-2. MUST source every image from a genuinely copyright-safe, commercially usable origin — public domain, CC0, or a
-   stock library whose license explicitly permits commercial use without further clearance (e.g. Unsplash, Pexels,
-   Pixabay, or Wikimedia Commons content under a compatible license). Never use an image pulled from a generic image
-   search without confirming its actual license.
-3. MUST download the selected image and save it into `public/blog/` under its final filename before the article is
+1. MUST use **exactly 2 images per article — 1 featured image + 1 relevant image within the article body** (§27) —
+   and MUST decide, before or during drafting, what those two images show, based on what the article's sections
+   actually call for. Never bolt images on afterward as an afterthought, and never exceed 2 images.
+2. MUST source both images by following this priority order, in order — only fall through to the next tier when the
+   one above genuinely cannot deliver a suitable image, and record in the completion report (requirement 15) which
+   tier each image came from and, when tier 1 was skipped, why:
+   - **Priority 1 — generate it.** If an image-generation tool is available in the session, generate a unique,
+     relevant image for the article. A generated image is preferred because it is guaranteed unique, can depict the
+     article's specific scene exactly, and sidesteps the reuse/collision checks stock photos require.
+   - **Priority 2 — source it.** If image generation is unavailable in the session, or cannot produce a suitable,
+     accurate, on-topic image, fall back to the established Pexels/stock sourcing workflow: a genuinely
+     copyright-safe, commercially usable origin — public domain, CC0, or a stock library whose license explicitly
+     permits commercial use without further clearance (e.g. Pexels, Unsplash, Pixabay, or Wikimedia Commons content
+     under a compatible license). Never use an image pulled from a generic image search without confirming its actual
+     license.
+3. MUST save every image — generated or sourced — into `public/blog/` under its final filename before the article is
    considered complete — a code reference to a file that doesn't exist yet is a shipped defect, not a placeholder.
 4. MUST NOT reuse the shared homepage hero asset (`src/assets/hero.jpg`) as an article's featured image, per
    `CLAUDE.md` — this is a hard rule, not a default (see §38), and applies regardless of how convenient reusing it
@@ -508,9 +517,10 @@ article, not just whichever one prompted this section to be written.
     filenames (8), descriptive alt text (9), reasonable file size (7), a caption where it adds context (§27), and
     genuine relevance to the surrounding content (6) — image SEO is a direct extension of the article's own SEO, not
     a separate afterthought.
-15. MUST report, immediately after completing an article, for every image used:
+15. MUST report, immediately after completing an article, for each of the 2 images used:
     - Images selected (a one-line description of what each one shows)
-    - Image source (origin/license)
+    - Which priority tier it came from (generated, or sourced) and, when generation was skipped, why
+    - Image source (the generation tool used, or the stock origin/license)
     - Local file path (`public/blog/...`)
     - Alt text used
     - Filename
@@ -528,10 +538,10 @@ article, not just whichever one prompted this section to be written.
 - [ ] No forbidden content, phrasing, or CTA language (§38) remains anywhere.
 - [ ] Word count reflects genuine topic depth (via the auto-derived `wordCount`, never hand-forced).
 - [ ] Every internal link resolves to a real route; no external link to a competitor.
-- [ ] Featured/inline images follow naming conventions, aren't reused from another article, and the image files
-      genuinely exist in `public/blog/` (§40) — not just referenced by path.
-- [ ] Image completion report (§40, requirement 15) has been given: source/license, local path, alt text, and
-      filename for every image used.
+- [ ] The article uses exactly 2 images (1 featured + 1 inline, §27); both follow naming conventions, aren't reused
+      from another article, and the image files genuinely exist in `public/blog/` (§40) — not just referenced by path.
+- [ ] Image completion report (§40, requirement 15) has been given: priority tier used, source/license, local path,
+      alt text, and filename for both images.
 - [ ] The article, read start to finish, fully and standalone answers the reader's original question.
 - [ ] The article would still be worth publishing with zero SEO benefit — it's genuinely useful on its own merits.
 
@@ -558,8 +568,10 @@ Run and record, in order:
    if it was untracked), and its Summary counts include it.
 5. **Internal links valid.** Every `href` in `relatedServices`, `relatedAreas`, and in-body link spans resolves to a
    real, existing slug in `SERVICES`, `AREAS`, or `BLOG_POSTS` — confirm by grep, never by assumption (§22).
-6. **Images unique.** Grep every new image's source identifier and local filename against the rest of
-   `blogContent.ts`; zero reuse anywhere on the site, per §40 requirements 5 and 10.
+6. **Image count and uniqueness.** The article carries exactly 2 images — 1 `featuredImage` + exactly 1 inline
+   `image` block (§27, §40 requirement 1); count them, don't assume. Then grep every new image's source identifier
+   and local filename against the rest of `blogContent.ts`; zero reuse anywhere on the site, per §40 requirements 5
+   and 10.
 7. **Alt text present.** `featuredImageAlt` and every inline `image.alt` is non-empty, specific, and matches §28 (not
    generic, not keyword-stuffed, describes what's literally visible).
 8. **Meta Title unique.** `seoTitle` doesn't duplicate any other article's `seoTitle` (or `title`, where `seoTitle`
