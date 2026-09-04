@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 176 |
-| Remaining (Not Published) | 351 |
-| Completion percentage | 33.4% |
+| Published | 179 |
+| Remaining (Not Published) | 348 |
+| Completion percentage | 34.0% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 351 remain after the 2026-09-03 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~107 (three Transactional rows flipped 2026-09-03: C03 #41, C03 #42, C04 #42) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 348 remain after the 2026-09-04 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~104 (three Transactional rows flipped 2026-09-04: C05 #43, C05 #44, C06 #33) |
 | Informational + Comparison remaining | 244 |
 
-Completion % = Published ÷ (Published + Remaining) = 176 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-03.
+Completion % = Published ÷ (Published + Remaining) = 179 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-04.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2370,6 +2370,49 @@ newest entry at the end (entries run oldest first, matching the order they were 
 
 ---
 
+
+- **2026-09-04** — Published ART-177 `co-working-space-clearance-dubai` (**C05 #43**, Transactional,
+  Priority 4), ART-178 `office-kitchen-and-pantry-clearance-dubai` (**C05 #44**, Transactional, Priority 4) and
+  ART-179 `light-bulb-disposal-dubai` (**C06 #33**, Transactional, Priority 4). All three flipped `Not Published` →
+  `Published` in their cluster tables. Selection followed the documented order (Priority 4, Transactional over
+  Informational, cluster order C01→C10). With C05 #43 and #44 published, C05's P4 Transactional band is now fully
+  closed (#45–#49 are Informational; #50 is Priority 5). Selection then advanced to C06, where #33 `light bulb disposal dubai`
+  was the first open P4 Transactional row (#34–#36 remain in C06).
+  - **Differentiation checks:** ART-177 vs ART-057/096/141 — differentiated by focusing on flexible workspace operators,
+    enterprise tenant departures within active shared facilities, hot-desk pods, soundproof phone booths, communal
+    breakout furniture, lockers, and shared office infrastructure without disrupting co-tenants. ART-178 vs ART-175/172
+    — differentiated by focusing on commercial-grade breakroom hospitality gear, multi-door beverage chillers,
+    commercial espresso machines, microwave banks, barstools, corporate property handback specifications (capping
+    isolated plumbing and electrical supplies), and commercial building loading dock rules. ART-179 vs ART-144/085 —
+    differentiated from general glass recycling and hazardous waste by explaining why bulbs cannot be melted with
+    container glass (different melting temperatures and chemical phosphor coatings), safe handling of mercury-containing
+    fluorescent tubes and CFLs to prevent indoor vapor hazards, LED driver electronic recycling, and drop-off vs bulk
+    commercial collection logistics. All three scope out building fabric per the `CLAUDE.md` construction boundary,
+    and none names an authority, app, fine, or law (§21).
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated) and passed with
+    **0 failures**. Final mechanical state: 0 em dashes (limit 1), 0 §17 filler words, 0 banned connectors/openings/closings/tics,
+    0 banned CTA phrases, 0 `municipal*`, 0 AED figures. Word counts 1,317 / 1,337 / 1,406, all inside the §11 band;
+    `quickAnswer` 48 / 49 / 51 words; H2 7 / 7 / 7; FAQ 7 / 7 / 7; inline images 1 / 1 / 1 (exact §27 compliance);
+    every article carries `ul`, `ol`, `table` and `groups`. All slugs/titles/`seoTitle`s/`seoDescription`s/
+    `featuredImage`s unique across all 179 articles; every internal link machine-verified against `SERVICES` (9),
+    `AREAS` (43) and `BLOG_POSTS` (179). Production build (`npm run build`) green with all 179 blog routes
+    generated.
+  - **Image Sourcing Report (§40, requirement 15):** Exactly 2 images per article (1 featured + 1 inline) per §27,
+    totaling 6 images. Priority 1 (AI generation) was attempted initially per user instruction, but returned
+    `429 RESOURCE_EXHAUSTED` (quota reset delay ~2h50m). User explicitly granted permission ("option b") to fall back
+    to Priority 2 (Pixabay under the Pixabay Content License, commercial use permitted, no attribution required). All
+    candidates were filtered against `.recorded_ids.json` (434 existing IDs) with a ±200 shoot window. All 6 chosen
+    images have 0 exact matches and 0 near matches. Converted via `sharp` to WebP at 1280px long edge with quality 84,
+    resulting in file sizes between 23KB and 134KB (well under 260KB limit).
+  - Updated Summary: Published 176→179, Remaining 351→348, Completion 33.4%→34.0% (179/527). Roadmap-progress
+    metric updated to 152/500 = 30.4%.
+  - **Next up**: still Priority 4, Transactional-first, cluster order. In C06 (Waste Removal & Waste Disposal), the next
+    candidates are **#34 `oil disposal dubai household`** (Low), **#35 `medical sharps disposal dubai home`** (Low),
+    and **#36 `bin cleaning services dubai`** (Medium). Note: each requires a strict feasibility/boundary check
+    before drafting (#35 is hazardous/medical waste, and #36 is cleaning rather than removal).
+
+---
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2848,8 +2891,8 @@ Phase 2, Days 101–125.
 | 40 | data destruction for office electronics | Informational | Medium | 3 | Published (shipped 2026-08-19 as ART-137 `data-destruction-office-electronics-dubai`, the third row in the 2026-08-18 entry's own "next up" queue. Checked before writing: "data destruction" returns 9 sitewide hits and every one is a single sentence or FAQ stating that certified destruction is a **specialist service booked separately**; no tag, title, `seoTitle`, slug or H2 anywhere carries the phrase. ART-027 `electronics-disposal-dubai` has the awareness H2 "Why Safe, Data-Secure Disposal Matters" and ART-032 `computer-disposal-dubai` has "Where Your Old Computer Goes: Resale, Donation, Data Security and Recycling" — both are *why it matters*, neither is *what to do*, which is this article's job. Written entirely on the customer's side of that boundary and repeats the site's existing position verbatim rather than contradicting it: the crew collects and can record what left, the destruction certificate comes from a specialist. Named no standard, regulation or authority, per §21) |
 | 41 | office clearance for small business | Informational | Medium | 3 | Published (shipped 2026-08-21 as ART-141 `office-clearance-for-small-business-dubai`. Checked hard against ART-096 `how-to-plan-an-office-clearance-dubai` before writing: ART-096 is written for a business large enough to split the job across four departments on an eight-week timeline, while this article is scoped to the opposite case, one person covering all four roles on a runway of days. Zero "small business" hits framed as an office-clearance angle anywhere before this session, confirmed by grep) |
 | 42 | landlord requirements for vacating an office | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-21** — ART-057 `office-clearance-dubai`'s tag list carries "vacating an office Dubai" verbatim, and it has a dedicated H2 "What the Landlord Expects Back" with a full what-stays/what-goes `table` and a paragraph on digging out the original condition report. Title-tag-plus-dedicated-H2. **Suppression candidate** pointing at `/blog/office-clearance-dubai`) |
-| 43 | co working space clearance dubai | Transactional | Low | 4 | Not Published |
-| 44 | office kitchen and pantry clearance dubai | Transactional | Low | 4 | Not Published |
+| 43 | co working space clearance dubai | Transactional | Low | 4 | Published (shipped 2026-09-04 as ART-177 `co-working-space-clearance-dubai`, taken in row order as the next open C05 P4 Transactional row. Differentiated from corporate office clearance ART-057, ART-096, ART-141 by focusing on shared workspace operators, hot-desk pods, soundproof phone booths, communal breakout furniture, lockers, and shared office infrastructure without disrupting co-tenants. Scopes out fixed architectural partitions, underfloor busbars, and central building HVAC per `CLAUDE.md`) |
+| 44 | office kitchen and pantry clearance dubai | Transactional | Low | 4 | Published (shipped 2026-09-04 as ART-178 `office-kitchen-and-pantry-clearance-dubai`, taken in row order after #43. Differentiated from residential small appliance disposal ART-175 and water dispensers ART-172 by focusing on commercial-grade breakroom hospitality gear, multi-door beverage chillers, commercial espresso machines, microwave banks, barstools, corporate property handback specifications, and commercial building loading dock rules. Scopes out fixed countertops, building plumbing risers, and hardwired sub-boards per `CLAUDE.md`) |
 | 45 | office decluttering for productivity | Informational | Low | 4 | Not Published |
 | 46 | minimising downtime during office clearance | Informational | Medium | 4 | Not Published |
 | 47 | office clearance waste transfer documentation | Informational | Medium | 4 | Not Published |
@@ -2895,7 +2938,7 @@ publishing, see [Future Service Pages](#future-service-pages)). Phase 3, Days 12
 | 30 | how waste collection works in dubai | Informational | Medium | 3 | Not Published (**checked and deferred 2026-08-18** — a stricter reading than a clean pass. ART-011 `waste-collection-dubai` and ART-013 `garbage-collection-dubai` both carry a dedicated H2 "What Is Waste/Garbage Collection in Dubai?" plus H2s on scheduled vs one-off and daily/on-demand collection, but that is this **business's own service**, not the municipal/community system a resident does not book. ART-132 (this session, C06 #32) covers the resident-facing cadence instead and does not compete with either page. Flagged for a decision rather than taken unilaterally) |
 | 31 | colour coded bins in dubai explained | Informational | Medium | 3 | Not Published (**skipped 2026-08-18 on accuracy grounds, not an overlap block** — no dedicated coverage exists (only incidental alt-text mentions), but confirming specific current bin-colour conventions without inventing or overstating regulatory detail was judged too fabrication-prone for this session per `ARTICLE_STANDARDS.md` §21. Leave open for a session that can verify current colour-coding practice first) |
 | 32 | how often is waste collected in dubai | Informational | Medium | 3 | Published (shipped 2026-08-18 as ART-134 `how-often-is-waste-collected-in-dubai`. Verified open: no dedicated coverage of routine collection **frequency/cadence** anywhere sitewide. ART-120 `dubai-disposal-guide-for-new-residents` states there is no scheduled kerbside day for **bulky** items, a different question from routine general-waste cadence, which this article answers instead. Organised around **property type**, apartment chute (daily) versus villa community (a set schedule, two to three times a week) versus who sets each, with no invented citywide schedule or named authority, honouring the 2026-07-24 no-"municipality" instruction throughout) |
-| 33 | light bulb disposal dubai | Transactional | Low | 4 | Not Published |
+| 33 | light bulb disposal dubai | Transactional | Low | 4 | Published (shipped 2026-09-04 as ART-179 `light-bulb-disposal-dubai`, taken in row order as the next open P4 Transactional row in C06. Differentiated from general glass recycling ART-144 and hazardous waste ART-085 by explaining why bulbs cannot be melted with container glass, safe handling of mercury-containing fluorescent tubes and CFLs to prevent indoor vapor hazards, LED driver electronic recycling, and drop-off vs bulk commercial collection logistics. Scopes out live high-voltage wiring, PCB transformer oil, and structural luminaire grids per `CLAUDE.md`) |
 | 34 | oil disposal dubai household | Transactional | Low | 4 | Not Published |
 | 35 | medical sharps disposal dubai home | Transactional | Low | 4 | Not Published |
 | 36 | bin cleaning services dubai | Transactional | Medium | 4 | Not Published |

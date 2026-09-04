@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 176 |
-| Published Articles | 176 |
+| Total Articles | 179 |
+| Published Articles | 179 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 29.8% (149 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 30.4% (152 / 500) |
 
 **Why "Completion Percentage" isn't just 173/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 176 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **149** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 146/500 as the honest "roadmap progress" figure; use 173 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 179 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **152** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 152/500 as the honest "roadmap progress" figure; use 179 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -224,6 +224,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-174 | game console and gaming pc disposal dubai | game-console-and-gaming-pc-disposal-dubai | C03 | Published | 2026-09-03 | 2026-09-03 | 1,516 |
 | ART-175 | air fryer and kitchen gadget disposal dubai | air-fryer-and-kitchen-gadget-disposal-dubai | C03 | Published | 2026-09-03 | 2026-09-03 | 1,310 |
 | ART-176 | penthouse clearance dubai | penthouse-clearance-dubai | C04 | Published | 2026-09-03 | 2026-09-03 | 1,312 |
+| ART-177 | co working space clearance dubai | co-working-space-clearance-dubai | C05 | Published | 2026-09-04 | 2026-09-04 | 1,317 |
+| ART-178 | office kitchen and pantry clearance dubai | office-kitchen-and-pantry-clearance-dubai | C05 | Published | 2026-09-04 | 2026-09-04 | 1,337 |
+| ART-179 | light bulb disposal dubai | light-bulb-disposal-dubai | C06 | Published | 2026-09-04 | 2026-09-04 | 1,406 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -7182,6 +7185,90 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-175 Inline | Electric countertop blender with measuring jug on kitchen counter | Pixabay photo `6082552` — Pixabay Content License | `public/blog/air-fryer-and-kitchen-gadget-disposal-dubai-countertop-blender.webp` (197KB, 1280×1280) | "Electric countertop kitchen blender with clear measuring jug standing on a clean kitchen prep surface" | `air-fryer-and-kitchen-gadget-disposal-dubai-countertop-blender.webp` |
 | ART-176 Featured | Luxury duplex penthouse living room with open architectural staircase | Pixabay photo `2685521` — Pixabay Content License | `public/blog/penthouse-clearance-dubai-featured.webp` (107KB, 1280×720) | "Luxury duplex penthouse living room featuring an open architectural staircase, lounge armchairs, coffee table, and large bright windows" | `penthouse-clearance-dubai-featured.webp` |
 | ART-176 Inline | Luxury furnished penthouse lounge interior with sofa and coffee table | Pixabay photo `5502970` — Pixabay Content License | `public/blog/penthouse-clearance-dubai-luxury-interior.webp` (114KB, 1280×640) | "High-end apartment penthouse interior with large tufted grey sofa, triangular wooden coffee table, decorative chandelier, and floor lamp" | `penthouse-clearance-dubai-luxury-interior.webp` |
+
+---
+
+
+### ART-177 — co-working-space-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | co working space clearance dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #43, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/co-working-space-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-04 |
+| Last Updated Date | 2026-09-04 |
+| Internal Links Added | 10 in-body (`/areas/difc`, `/areas/business-bay`, `/areas/dubai-media-city`, `/services/commercial-junk-removal-dubai`, `/services/furniture-removal-dubai`, `/areas/jlt`, `/blog/sustainable-office-furniture-disposal-dubai`, `/blog/donate-old-office-furniture-dubai`, `/blog/office-clearance-for-small-business-dubai`, `/blog/commercial-vs-residential-junk-removal-dubai`) + 4 `relatedServices` + 5 `relatedAreas` + 5 `relatedArticles` |
+| Related Service Pages | commercial-junk-removal-dubai, furniture-removal-dubai, office-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | difc, business-bay, downtown-dubai, jlt, dubai-media-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/co-working-space-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Co-Working Space Clearance Dubai | Shared Office Removal (56 chars) |
+| Meta Description | Professional co-working space clearance in Dubai. Clearing shared desks, phone booths, modular meeting pods, and lockers across DIFC and Business Bay. (152 chars) |
+| Word Count | 1,317 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C05 #43, Transactional, Priority 4. Taken in row order as the next open C05 P4 Transactional row. **Differentiation:** 0 hits for "coworking", 1 incidental label for "co-working" sitewide prior to this session. Differentiated from corporate office clearance (ART-057, ART-096, ART-141) by focusing on shared workspace operators, hot-desk pods, soundproof phone booths, communal breakout furniture, lockers, and shared office infrastructure without disrupting co-tenants. |
+
+### ART-178 — office-kitchen-and-pantry-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office kitchen and pantry clearance dubai |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #44, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/office-kitchen-and-pantry-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-04 |
+| Last Updated Date | 2026-09-04 |
+| Internal Links Added | 10 in-body (`/areas/difc`, `/areas/business-bay`, `/areas/dubai-internet-city`, `/services/commercial-junk-removal-dubai`, `/services/office-clearance-dubai`, `/services/appliance-disposal-dubai`, `/blog/air-fryer-and-kitchen-gadget-disposal-dubai`, `/blog/microwave-disposal-dubai`, `/blog/water-dispenser-disposal-dubai`, `/blog/appliance-removal-cost-dubai`) + 4 `relatedServices` + 5 `relatedAreas` + 5 `relatedArticles` |
+| Related Service Pages | commercial-junk-removal-dubai, appliance-disposal-dubai, office-clearance-dubai, junk-removal-dubai |
+| Related Area Pages | difc, business-bay, downtown-dubai, dubai-internet-city, jlt |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/office-kitchen-and-pantry-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Office Kitchen & Pantry Clearance Dubai | Breakroom Removal (59 chars) |
+| Meta Description | Professional office kitchen and pantry clearance in Dubai. Commercial collection for beverage coolers, espresso machines, microwave banks, and barstools. (154 chars) |
+| Word Count | 1,337 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C05 #44, Transactional, Priority 4. Taken in row order after #43. **Differentiation:** 1 incidental hit in ART-175 prior to this session. Differentiated from residential small appliance disposal (ART-175) and water dispensers (ART-172) by focusing on commercial-grade breakroom hospitality gear (multi-door beverage chillers, commercial espresso machines, microwave banks, barstools), corporate property handback specifications (capping isolated plumbing and electrical supplies), and commercial building loading dock rules. |
+
+### ART-179 — light-bulb-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | light bulb disposal dubai |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #33, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/light-bulb-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-04 |
+| Last Updated Date | 2026-09-04 |
+| Internal Links Added | 10 in-body (`/areas/dubai-marina`, `/areas/al-quoz`, `/services/waste-removal-dubai`, `/services/commercial-junk-removal-dubai`, `/areas/business-bay`, `/blog/hazardous-household-waste-disposal-dubai`, `/blog/glass-recycling-dubai`, `/blog/electronics-disposal-dubai`, `/blog/battery-disposal-dubai`, `/blog/waste-segregation-at-home-dubai`) + 4 `relatedServices` + 5 `relatedAreas` + 5 `relatedArticles` |
+| Related Service Pages | waste-removal-dubai, commercial-junk-removal-dubai, appliance-disposal-dubai, junk-removal-dubai |
+| Related Area Pages | al-quoz, business-bay, dubai-marina, jvc, al-barsha |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/light-bulb-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Light Bulb Disposal Dubai | Safe Fluorescent & LED Recycling (60 chars) |
+| Meta Description | Proper light bulb disposal in Dubai. Safe handling for fluorescent tubes, CFL spirals, LED fixtures, and commercial lighting across homes and businesses. (154 chars) |
+| Word Count | 1,406 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C06 #33, Transactional, Priority 4. Taken in row order as the next open P4 Transactional row in C06. **Differentiation:** 5 incidental list mentions across the site under non-container glass. Differentiated from general glass recycling (ART-144) and hazardous waste (ART-085) by explaining why bulbs cannot be melted with container glass, safe handling of mercury-containing fluorescent tubes and CFLs to prevent indoor vapor hazards, LED driver electronic recycling, and drop-off vs bulk commercial collection logistics. |
+
+**QA Gate Result (§42) — ART-177/178/179:** Full 18-point gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated for this batch) — **GATE PASS, 0 failures** — followed by a standalone `npm run build` (exit 0) with all 179 static routes generated.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler intensifiers, 0 §17 overused verbs/adjectives, 0 banned connectors, 0 banned openings/closings/structural tics, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences, 0 AED figures. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values verified unique across all 179 published articles by the qagate's cross-article maps. Every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (179): all resolve, 0 broken. `quickAnswer` word counts: 48 / 49 / 51 (inside 40–60). H2 counts: 7 / 7 / 7; FAQ counts: 7 / 7 / 7; inline images: 1 / 1 / 1 (matching §27 standard); every article carries `ul`, `ol`, `table` and `groups` blocks. Word counts: 1,317 / 1,337 / 1,406, all safely inside the §11 1,200–2,200 band. `publishedAt` is 2026-09-04 on all three, the real authoring date of this session (§35). `authorId` is `editorial-team`, a valid `AUTHORS` entry. FAQ questions cross-checked against every other article by the qagate — 0 duplicates within or across articles.
+
+**Image Sourcing Report (§40, requirement 15) — ART-177/178/179:** Exactly 2 images per article (1 featured + 1 inline) per §27, totaling 6 images. Priority 1 (AI generation) was attempted initially per user instruction, but returned `429 RESOURCE_EXHAUSTED` (quota reset delay ~2h50m). User explicitly granted permission ("option b") to use the established Priority 2 stock sourcing workflow (Pixabay under the Pixabay Content License, commercial use permitted, no attribution required). All candidates were filtered against `.recorded_ids.json` (434 existing IDs) with a ±200 shoot window. All 6 chosen images have 0 exact matches and 0 near matches. Converted via `sharp` to WebP at 1280px long edge with quality 84, resulting in file sizes between 23KB and 134KB (well under 260KB limit).
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-177 Featured | Modern open-plan co-working office space with modular desks | Pixabay photo `5842784` — Pixabay Content License | `public/blog/co-working-space-clearance-dubai-featured.webp` (109KB, 1280×853) | "Modern open-plan co-working office space with modular desks, pedestal cabinets, and desktop computers" | `co-working-space-clearance-dubai-featured.webp` |
+| ART-177 Inline | Glass-walled meeting room with conference chairs | Pixabay photo `4019730` — Pixabay Content License | `public/blog/co-working-space-clearance-dubai-meeting-pods.webp` (26KB, 1280×853) | "Glass-walled meeting room inside a commercial office with white conference chairs around a meeting table" | `co-working-space-clearance-dubai-meeting-pods.webp` |
+| ART-178 Featured | Corporate cafeteria and pantry breakroom with bar counter and seating | Pixabay photo `4428015` — Pixabay Content License | `public/blog/office-kitchen-and-pantry-clearance-dubai-featured.webp` (134KB, 1280×800) | "Corporate office cafeteria and pantry breakroom with bar counter, modern high stools, lounge armchairs, and beverage fridges" | `office-kitchen-and-pantry-clearance-dubai-featured.webp` |
+| ART-178 Inline | Commercial espresso machine pouring coffee in a cafe station | Pixabay photo `3759024` — Pixabay Content License | `public/blog/office-kitchen-and-pantry-clearance-dubai-appliances.webp` (61KB, 1024×1280) | "Commercial espresso coffee machine pouring espresso into a white cup in a corporate cafe station" | `office-kitchen-and-pantry-clearance-dubai-appliances.webp` |
+| ART-179 Featured | Energy-saving LED light bulb with clear dome on wood | Pixabay photo `1640351` — Pixabay Content License | `public/blog/light-bulb-disposal-dubai-featured.webp` (125KB, 1280×839) | "Modern energy-saving LED light bulb with clear glass dome and screw fitting resting on a polished wooden surface" | `light-bulb-disposal-dubai-featured.webp` |
+| ART-179 Inline | Spiral compact fluorescent bulb on dark background | Pixabay photo `1157950` — Pixabay Content License | `public/blog/light-bulb-disposal-dubai-fluorescent-tubes.webp` (23KB, 1280×851) | "Spiral compact fluorescent light bulb showing white phosphor-coated coiled glass tubing against a dark background" | `light-bulb-disposal-dubai-fluorescent-tubes.webp` |
 
 ---
 
