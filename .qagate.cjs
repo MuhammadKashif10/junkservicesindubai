@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "co-working-space-clearance-dubai",
-  "office-kitchen-and-pantry-clearance-dubai",
-  "light-bulb-disposal-dubai",
+  "oil-disposal-dubai-household",
+  "sewing-machine-and-hobby-equipment-disposal-dubai",
+  "solar-panel-and-inverter-disposal-dubai",
 ];
 
 const SOURCE_IDS = {
-  "co-working-space-clearance-dubai-featured.webp": 5842784,
-  "co-working-space-clearance-dubai-meeting-pods.webp": 4019730,
-  "office-kitchen-and-pantry-clearance-dubai-featured.webp": 4428015,
-  "office-kitchen-and-pantry-clearance-dubai-appliances.webp": 3759024,
-  "light-bulb-disposal-dubai-featured.webp": 1640351,
-  "light-bulb-disposal-dubai-fluorescent-tubes.webp": 1157950,
+  "oil-disposal-dubai-household-featured.webp": "ai-gen-art180-feat",
+  "oil-disposal-dubai-household-containers.webp": "ai-gen-art180-inln",
+  "sewing-machine-and-hobby-equipment-disposal-dubai-featured.webp": "ai-gen-art181-feat",
+  "sewing-machine-and-hobby-equipment-disposal-dubai-vintage.webp": "ai-gen-art181-inln",
+  "solar-panel-and-inverter-disposal-dubai-featured.webp": 2939560,
+  "solar-panel-and-inverter-disposal-dubai-inverter-unit.webp": 7958643,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 179 |
-| Published Articles | 179 |
+| Total Articles | 182 |
+| Published Articles | 182 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 30.4% (152 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 31.0% (155 / 500) |
 
 **Why "Completion Percentage" isn't just 173/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 179 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **152** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 152/500 as the honest "roadmap progress" figure; use 179 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 182 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **155** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 155/500 as the honest "roadmap progress" figure; use 182 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -227,6 +227,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-177 | co working space clearance dubai | co-working-space-clearance-dubai | C05 | Published | 2026-09-04 | 2026-09-04 | 1,317 |
 | ART-178 | office kitchen and pantry clearance dubai | office-kitchen-and-pantry-clearance-dubai | C05 | Published | 2026-09-04 | 2026-09-04 | 1,337 |
 | ART-179 | light bulb disposal dubai | light-bulb-disposal-dubai | C06 | Published | 2026-09-04 | 2026-09-04 | 1,406 |
+| ART-180 | oil disposal dubai household | oil-disposal-dubai-household | C06 | Published | 2026-09-05 | 2026-09-05 | 1,328 |
+| ART-181 | sewing machine and hobby equipment disposal dubai | sewing-machine-and-hobby-equipment-disposal-dubai | C03 | Published | 2026-09-05 | 2026-09-05 | 1,332 |
+| ART-182 | solar panel and inverter disposal dubai | solar-panel-and-inverter-disposal-dubai | C03 | Published | 2026-09-05 | 2026-09-05 | 1,318 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -7269,6 +7272,97 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-178 Inline | Commercial espresso machine pouring coffee in a cafe station | Pixabay photo `3759024` — Pixabay Content License | `public/blog/office-kitchen-and-pantry-clearance-dubai-appliances.webp` (61KB, 1024×1280) | "Commercial espresso coffee machine pouring espresso into a white cup in a corporate cafe station" | `office-kitchen-and-pantry-clearance-dubai-appliances.webp` |
 | ART-179 Featured | Energy-saving LED light bulb with clear dome on wood | Pixabay photo `1640351` — Pixabay Content License | `public/blog/light-bulb-disposal-dubai-featured.webp` (125KB, 1280×839) | "Modern energy-saving LED light bulb with clear glass dome and screw fitting resting on a polished wooden surface" | `light-bulb-disposal-dubai-featured.webp` |
 | ART-179 Inline | Spiral compact fluorescent bulb on dark background | Pixabay photo `1157950` — Pixabay Content License | `public/blog/light-bulb-disposal-dubai-fluorescent-tubes.webp` (23KB, 1280×851) | "Spiral compact fluorescent light bulb showing white phosphor-coated coiled glass tubing against a dark background" | `light-bulb-disposal-dubai-fluorescent-tubes.webp` |
+
+### ART-180 — oil-disposal-dubai-household
+| Field | Value |
+|---|---|
+| Primary Keyword | oil disposal dubai household |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #34, Priority 4) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/oil-disposal-dubai-household` |
+| Status | Published |
+| Publication Date | 2026-09-05 |
+| Last Updated Date | 2026-09-05 |
+| Internal Links Added | 5 in-body (`/areas/jvc`, `/areas/arabian-ranches`, `/services/waste-removal-dubai`, `/services/junk-removal-dubai`, `/services/same-day-junk-removal-dubai`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | arabian-ranches, jvc, dubai-hills-estate |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/oil-disposal-dubai-household-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Oil Disposal Dubai Household: Cooking & Motor Oil Guide (55 chars) |
+| Meta Description | Safe, compliant household oil disposal in Dubai. How to collect cooking grease and motor fluids, avoid drainage fines, and book ethical collection. (147 chars) |
+| Word Count | 1,328 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C06 #34, Transactional, Priority 4. Taken in row order after #33. **Differentiation:** Resolves the household oil disposal query. Differentiated from hazardous chemical waste (ART-085) and paint disposal (ART-086) by strictly addressing domestic cooking fats vs automotive motor oils, fatberg prevention in high-rise and villa plumbing, cooling and solidification steps, and commercial transesterification into biofuel. |
+
+### ART-181 — sewing-machine-and-hobby-equipment-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | sewing machine and hobby equipment disposal dubai |
+| Topic Cluster | Cluster 03 — Appliance Removal & E-Waste (roadmap #48, Priority 5) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/sewing-machine-and-hobby-equipment-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-05 |
+| Last Updated Date | 2026-09-05 |
+| Internal Links Added | 5 in-body (`/areas/dubai-marina`, `/areas/downtown-dubai`, `/services/junk-removal-dubai`, `/services/house-clearance-dubai`, `/areas/jlt`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai |
+| Related Area Pages | dubai-marina, jlt, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/sewing-machine-and-hobby-equipment-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Sewing Machine & Hobby Equipment Disposal Dubai Guide (53 chars) |
+| Meta Description | Responsible sewing machine and hobby equipment disposal in Dubai. Clear heavy craft gear, rotary cutters, 3D printers, and art materials compliantly. (149 chars) |
+| Word Count | 1,332 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C03 #48, Transactional, Priority 5. Taken in row order as the next open Transactional row across all clusters. **Differentiation:** Differentiated from gym equipment (ART-018), electronic gadgets (ART-174, ART-175), and general furniture clearance by focusing on heavy cast-iron mechanical sewing frames, digital craft equipment (3D printers, laser engravers, kilns), needle and rotary cutter sharps containment, and resin/chemical craft consumables. |
+
+### ART-182 — solar-panel-and-inverter-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | solar panel and inverter disposal dubai |
+| Topic Cluster | Cluster 03 — Appliance Removal & E-Waste (roadmap #49, Priority 5) |
+| Search Intent | Transactional |
+| URL / Slug | `/blog/solar-panel-and-inverter-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-05 |
+| Last Updated Date | 2026-09-05 |
+| Internal Links Added | 4 in-body (`/areas/dubai-hills-estate`, `/services/appliance-disposal-dubai`, `/services/waste-removal-dubai`, `/areas/palm-jumeirah`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | appliance-disposal-dubai, waste-removal-dubai, junk-removal-dubai |
+| Related Area Pages | dubai-hills-estate, palm-jumeirah, arabian-ranches |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/solar-panel-and-inverter-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Solar Panel & Inverter Disposal Dubai: PV Module Recycling (58 chars) |
+| Meta Description | Compliant solar panel and inverter disposal in Dubai. Decommission residential PV modules, power inverters, and racking safely with licensed recyclers. (151 chars) |
+| Word Count | 1,318 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C03 #49, Transactional, Priority 5. Final remaining bare Transactional row across the entire 527-keyword roadmap. **Differentiation:** Differentiated from rooftop clearance (ART-168), water heaters (ART-075), and general electronics (ART-014) by focusing on photovoltaic module glass/silicon delamination, solar inverter power electronics recovery, electrical isolation safety protocols (preventing daytime DC shock and arc flash), and aluminum mounting rail balance-of-system recycling. |
+
+**QA Gate Result (§42) — ART-180/181/182:** Full 18-point gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated for this batch) — **GATE PASS, 0 failures** — followed by a standalone `npm run build` (exit 0) with all 182 static routes generated.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler intensifiers, 0 §17 overused verbs/adjectives, 0 banned connectors, 0 banned openings/closings/structural tics, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences, 0 AED figures. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values verified unique across all 182 published articles by the qagate's cross-article maps. Every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (182): all resolve, 0 broken. `quickAnswer` word counts: 50 / 50 / 48 (inside 40–60). H2 counts: 7 / 7 / 7; FAQ counts: 7 / 7 / 7; inline images: 1 / 1 / 1 (matching §27 standard); every article carries `ul`, `ol`, `table` and `groups` blocks. Word counts: 1,328 / 1,332 / 1,318, all safely inside the §11 1,200–2,200 band. `publishedAt` is 2026-09-05 on all three, the real authoring date of this session (§35). `authorId` is `editorial-team`, a valid `AUTHORS` entry. FAQ questions cross-checked against every other article by the qagate — 0 duplicates within or across articles.
+
+**Image Sourcing Report (§40, requirement 15) — ART-180/181/182:** Exactly 2 images per article (1 featured + 1 inline) per §27, totaling 6 images.
+- **ART-180 (Oil Disposal):** Featured and inline images generated directly using native AI image generation (`generate_image`) per user directive:
+  - Featured: Dubai villa kitchen counter with sealed cooking oil containers (`oil-disposal-dubai-household-featured.webp`, 88KB, 1280px, source ID: `ai-gen-art180-feat`).
+  - Inline: Garage storage shelf with labeled oil containers and drip tray (`oil-disposal-dubai-household-containers.webp`, 81KB, 1280px, source ID: `ai-gen-art180-inln`).
+- **ART-181 (Sewing Machine & Hobby Equipment):** Featured and inline images generated directly using native AI image generation (`generate_image`) per user directive:
+  - Featured: Computerized sewing machine and craft table overlooking Dubai cityscape (`sewing-machine-and-hobby-equipment-disposal-dubai-featured.webp`, 104KB, 1280px, source ID: `ai-gen-art181-feat`).
+  - Inline: Vintage cast-iron mechanical treadle sewing machine (`sewing-machine-and-hobby-equipment-disposal-dubai-vintage.webp`, 127KB, 1280px, source ID: `ai-gen-art181-inln`).
+- **ART-182 (Solar Panel & Inverter):** Sourced under §40 Priority 2 fallback (Pixabay under Pixabay Content License, commercial use permitted, no attribution required) after AI generation model hit a 94-hour capacity quota exhaustion limit (`429 Too Many Requests: quota will reset after 94h47m7s`):
+  - Featured: Residential villa rooftop with photovoltaic panels, Pixabay photo `2939560` (`solar-panel-and-inverter-disposal-dubai-featured.webp`, 103KB, 1280px).
+  - Inline: Solar inverter and aluminum mounting rack, Pixabay photo `7958643` (`solar-panel-and-inverter-disposal-dubai-inverter-unit.webp`, 75KB, 1280px).
+Both Pixabay photo IDs were filtered against `.recorded_ids.json` (440 existing IDs) with a ±200 shoot window. Both have 0 exact matches and 0 near matches, and were recorded in `.recorded_ids.json` (total now 442 IDs).
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-180 Featured | Dubai villa kitchen counter with sealed cooking oil containers | AI Generated (Imagen) | `public/blog/oil-disposal-dubai-household-featured.webp` (88KB, 1280px) | "Dubai villa kitchen counter with sealed cooking oil containers prepared for household oil disposal and collection" | `oil-disposal-dubai-household-featured.webp` |
+| ART-180 Inline | Dedicated plastic containers of spent motor oil and kitchen grease | AI Generated (Imagen) | `public/blog/oil-disposal-dubai-household-containers.webp` (81KB, 1280px) | "Dedicated plastic containers of spent motor oil and kitchen grease organized for compliant Dubai collection" | `oil-disposal-dubai-household-containers.webp` |
+| ART-181 Featured | Computerized sewing machine on craft work table in Dubai apartment | AI Generated (Imagen) | `public/blog/sewing-machine-and-hobby-equipment-disposal-dubai-featured.webp` (104KB, 1280px) | "Modern computerized sewing machine and crafting supplies set on a work table prepared for room clearance in Dubai" | `sewing-machine-and-hobby-equipment-disposal-dubai-featured.webp` |
+| ART-181 Inline | Vintage mechanical sewing machine with cast-iron treadle base | AI Generated (Imagen) | `public/blog/sewing-machine-and-hobby-equipment-disposal-dubai-vintage.webp` (127KB, 1280px) | "Vintage mechanical sewing machine with cast-iron treadle base evaluated for metal scrap recycling in Dubai" | `sewing-machine-and-hobby-equipment-disposal-dubai-vintage.webp` |
+| ART-182 Featured | Rooftop photovoltaic solar panels on residential Dubai villa | Pixabay photo `2939560` — Pixabay Content License | `public/blog/solar-panel-and-inverter-disposal-dubai-featured.webp` (103KB, 1280px) | "Rooftop photovoltaic solar panels on residential Dubai villa undergoing decommissioning and replacement" | `solar-panel-and-inverter-disposal-dubai-featured.webp` |
+| ART-182 Inline | Rooftop solar panel aluminum mounting racks and inverter unit | Pixabay photo `7958643` — Pixabay Content License | `public/blog/solar-panel-and-inverter-disposal-dubai-inverter-unit.webp` (75KB, 1280px) | "Rooftop solar panel aluminum mounting racks and electrical inverter units prepared for e-waste recycling in Dubai" | `solar-panel-and-inverter-disposal-dubai-inverter-unit.webp` |
 
 ---
 

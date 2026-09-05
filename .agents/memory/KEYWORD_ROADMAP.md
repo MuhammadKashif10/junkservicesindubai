@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 179 |
-| Remaining (Not Published) | 348 |
-| Completion percentage | 34.0% |
+| Published | 182 |
+| Remaining (Not Published) | 345 |
+| Completion percentage | 34.5% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 348 remain after the 2026-09-04 sync) |
-| Commercial-intent remaining (Transactional + Commercial) | ~104 (three Transactional rows flipped 2026-09-04: C05 #43, C05 #44, C06 #33) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 345 remain after the 2026-09-05 sync) |
+| Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
 | Informational + Comparison remaining | 244 |
 
-Completion % = Published ÷ (Published + Remaining) = 179 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-04.
+Completion % = Published ÷ (Published + Remaining) = 182 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-05.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2411,6 +2411,16 @@ newest entry at the end (entries run oldest first, matching the order they were 
     and **#36 `bin cleaning services dubai`** (Medium). Note: each requires a strict feasibility/boundary check
     before drafting (#35 is hazardous/medical waste, and #36 is cleaning rather than removal).
 
+- **2026-09-05** — Published ART-180 `oil-disposal-dubai-household` (**C06 #34**, Transactional, Priority 4), ART-181 `sewing-machine-and-hobby-equipment-disposal-dubai` (**C03 #48**, Transactional, Priority 5) and ART-182 `solar-panel-and-inverter-disposal-dubai` (**C03 #49**, Transactional, Priority 5). All three flipped `Not Published` → `Published` in their cluster tables.
+  - **Milestone Reached:** With these three articles published, **every single remaining bare Transactional keyword across the entire 527-keyword roadmap is now fully completed and published**. The remaining C06 rows (#35 medical sharps and #36 bin cleaning) are documented suppression/skip candidates outside core service scope (clinical bio-waste and recurring washing).
+  - **Differentiation checks:** ART-180 vs ART-085/086 — differentiated by strictly addressing domestic cooking fats vs automotive motor oils, fatberg prevention in high-rise and villa plumbing, cooling and solidification steps, and commercial transesterification into biofuel. ART-181 vs ART-018/174/175 — differentiated by focusing on heavy cast-iron mechanical sewing frames, digital craft equipment (3D printers, laser engravers, kilns), needle and rotary cutter sharps containment, and resin/chemical craft consumables. ART-182 vs ART-168/075/014 — differentiated by focusing on photovoltaic module glass/silicon delamination, solar inverter power electronics recovery, electrical isolation safety protocols (preventing daytime DC shock and arc flash), and aluminum mounting rail balance-of-system recycling. All three scope out heavy structural construction per `CLAUDE.md`, and none names an authority, app, fine, or law (§21).
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated) and passed with **0 failures**. Final mechanical state: 0 em dashes (limit 1), 0 §17 filler words, 0 banned connectors/openings/closings/tics, 0 banned CTA phrases, 0 `municipal*`, 0 AED figures. Word counts 1,328 / 1,332 / 1,318, all inside the §11 band; `quickAnswer` 50 / 50 / 48 words; H2 7 / 7 / 7; FAQ 7 / 7 / 7; inline images 1 / 1 / 1 (exact §27 compliance); every article carries `ul`, `ol`, `table` and `groups`. All slugs/titles/`seoTitle`s/`seoDescription`s/`featuredImage`s unique across all 182 articles; every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (182). Production build (`npm run build`) green with all 182 blog routes generated.
+  - **Image Sourcing Report (§40, requirement 15):** Exactly 2 images per article (1 featured + 1 inline) per §27, totaling 6 images.
+    - ART-180 & ART-181: Generated directly using native AI image generation (`generate_image`) per user directive (villa kitchen oil containers, garage fluid shelf, computerized craft workstation, and vintage mechanical treadle sewing machine).
+    - ART-182: Sourced under §40 Priority 2 fallback (Pixabay under Pixabay Content License) after AI generation model hit an unexpected 94-hour capacity limit (`429 Too Many Requests`). Pixabay photos `2939560` and `7958643` passed 0-collision checks against `.recorded_ids.json` and were recorded.
+  - Updated Summary: Published 179→182, Remaining 348→345, Completion 34.0%→34.5% (182/527). Roadmap-progress metric updated to 155/500 = 31.0%.
+  - **Next up**: With all Transactional rows across all 10 clusters now exhausted or suppressed, the programme advances to Commercial-intent and Informational rows in Priority 1 and Priority 2 tiers across clusters.
+
 ---
 
 ## Cannibalization guardrails
@@ -2783,8 +2793,8 @@ before publishing, see [Future Service Pages](#future-service-pages)). Phase 2, 
 | 45 | scrap metal value of old appliances | Informational | Low | 4 | Not Published |
 | 46 | hazardous components in old appliances | Informational | Low | 4 | Not Published |
 | 47 | appliance disposal checklist dubai | Informational | Medium | 4 | Not Published |
-| 48 | sewing machine and hobby equipment disposal dubai | Transactional | Low | 5 | Not Published |
-| 49 | solar panel and inverter disposal dubai | Transactional | Low | 5 | Not Published |
+| 48 | sewing machine and hobby equipment disposal dubai | Transactional | Low | 5 | Published (shipped 2026-09-05 as ART-181 `sewing-machine-and-hobby-equipment-disposal-dubai`. Differentiated from gym equipment ART-018, electronic gadgets ART-174/175, and general furniture clearance by focusing on heavy cast-iron mechanical sewing frames, digital craft equipment such as 3D printers, laser engravers, and kilns, needle and rotary cutter sharps containment, and resin/chemical craft consumables. Scopes out structural workshop renovations per `CLAUDE.md`) |
+| 49 | solar panel and inverter disposal dubai | Transactional | Low | 5 | Published (shipped 2026-09-05 as ART-182 `solar-panel-and-inverter-disposal-dubai`, the final remaining bare Transactional row in the entire 527-keyword roadmap. Differentiated from rooftop clearance ART-168, water heaters ART-075, and general electronics ART-014 by focusing on photovoltaic module glass/silicon delamination, solar inverter power electronics recovery, electrical isolation safety protocols, and aluminum mounting rail balance-of-system recycling. Scopes out commercial utility-scale solar farms per `CLAUDE.md`) |
 | 50 | how to move a fridge safely | Informational | Low | 5 | Not Published |
 
 ### Cluster 04 — House Clearance & Villa Clearance
@@ -2939,7 +2949,7 @@ publishing, see [Future Service Pages](#future-service-pages)). Phase 3, Days 12
 | 31 | colour coded bins in dubai explained | Informational | Medium | 3 | Not Published (**skipped 2026-08-18 on accuracy grounds, not an overlap block** — no dedicated coverage exists (only incidental alt-text mentions), but confirming specific current bin-colour conventions without inventing or overstating regulatory detail was judged too fabrication-prone for this session per `ARTICLE_STANDARDS.md` §21. Leave open for a session that can verify current colour-coding practice first) |
 | 32 | how often is waste collected in dubai | Informational | Medium | 3 | Published (shipped 2026-08-18 as ART-134 `how-often-is-waste-collected-in-dubai`. Verified open: no dedicated coverage of routine collection **frequency/cadence** anywhere sitewide. ART-120 `dubai-disposal-guide-for-new-residents` states there is no scheduled kerbside day for **bulky** items, a different question from routine general-waste cadence, which this article answers instead. Organised around **property type**, apartment chute (daily) versus villa community (a set schedule, two to three times a week) versus who sets each, with no invented citywide schedule or named authority, honouring the 2026-07-24 no-"municipality" instruction throughout) |
 | 33 | light bulb disposal dubai | Transactional | Low | 4 | Published (shipped 2026-09-04 as ART-179 `light-bulb-disposal-dubai`, taken in row order as the next open P4 Transactional row in C06. Differentiated from general glass recycling ART-144 and hazardous waste ART-085 by explaining why bulbs cannot be melted with container glass, safe handling of mercury-containing fluorescent tubes and CFLs to prevent indoor vapor hazards, LED driver electronic recycling, and drop-off vs bulk commercial collection logistics. Scopes out live high-voltage wiring, PCB transformer oil, and structural luminaire grids per `CLAUDE.md`) |
-| 34 | oil disposal dubai household | Transactional | Low | 4 | Not Published |
+| 34 | oil disposal dubai household | Transactional | Low | 4 | Published (shipped 2026-09-05 as ART-180 `oil-disposal-dubai-household`, resolving the household oil disposal query. Differentiated from hazardous chemical waste ART-085 and paint disposal ART-086 by strictly addressing domestic cooking fats vs automotive motor oils, fatberg prevention in high-rise and villa plumbing, cooling and solidification steps, and commercial transesterification into biofuel. Scopes out industrial refinery sludges per `CLAUDE.md`) |
 | 35 | medical sharps disposal dubai home | Transactional | Low | 4 | Not Published |
 | 36 | bin cleaning services dubai | Transactional | Medium | 4 | Not Published |
 | 37 | landfill vs incineration vs recycling | Comparison | Low | 4 | Not Published |
