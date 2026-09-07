@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 182 |
-| Published Articles | 182 |
+| Total Articles | 185 |
+| Published Articles | 185 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 31.0% (155 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 31.6% (158 / 500) |
 
-**Why "Completion Percentage" isn't just 173/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 182 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **155** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 155/500 as the honest "roadmap progress" figure; use 182 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 185/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 185 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **158** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 158/500 as the honest "roadmap progress" figure; use 185 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -230,6 +230,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-180 | oil disposal dubai household | oil-disposal-dubai-household | C06 | Published | 2026-09-05 | 2026-09-05 | 1,328 |
 | ART-181 | sewing machine and hobby equipment disposal dubai | sewing-machine-and-hobby-equipment-disposal-dubai | C03 | Published | 2026-09-05 | 2026-09-05 | 1,332 |
 | ART-182 | solar panel and inverter disposal dubai | solar-panel-and-inverter-disposal-dubai | C03 | Published | 2026-09-05 | 2026-09-05 | 1,318 |
+| ART-183 | what is junk removal | what-is-junk-removal | C01 | Published | 2026-09-07 | 2026-09-07 | 1,372 |
+| ART-184 | do i need to be home for junk removal | do-i-need-to-be-home-for-junk-removal-dubai | C01 | Published | 2026-09-07 | 2026-09-07 | 1,375 |
+| ART-185 | junk removal insurance and liability dubai | junk-removal-insurance-and-liability-dubai | C01 | Published | 2026-09-07 | 2026-09-07 | 1,499 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -7365,6 +7368,87 @@ Both Pixabay photo IDs were filtered against `.recorded_ids.json` (440 existing 
 | ART-182 Inline | Rooftop solar panel aluminum mounting racks and inverter unit | Pixabay photo `7958643` — Pixabay Content License | `public/blog/solar-panel-and-inverter-disposal-dubai-inverter-unit.webp` (75KB, 1280px) | "Rooftop solar panel aluminum mounting racks and electrical inverter units prepared for e-waste recycling in Dubai" | `solar-panel-and-inverter-disposal-dubai-inverter-unit.webp` |
 
 ---
+
+### ART-183 — what-is-junk-removal
+| Field | Value |
+|---|---|
+| Primary Keyword | what is junk removal |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #38, Priority 4) |
+| Search Intent | Informational (definitional) |
+| URL / Slug | `/blog/what-is-junk-removal` |
+| Status | Published |
+| Publication Date | 2026-09-07 |
+| Last Updated Date | 2026-09-07 |
+| Internal Links Added | 6 in-body (`/services/furniture-removal-dubai`, `/services/appliance-disposal-dubai`, `/services/waste-removal-dubai`, `/areas/dubai-marina`, `/areas/jvc`, `/areas/business-bay`) + 1 in `finalThoughts` (`/services/house-clearance-dubai`) + 5 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, house-clearance-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, arabian-ranches |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/what-is-junk-removal-featured.webp` — see Image Sourcing Report below |
+| Meta Title | What Is Junk Removal? How the Service Works in Dubai (52 chars) |
+| Meta Description | Junk removal explained: what counts as junk, what crews refuse, how a collection runs from booking to disposal, and how it differs from movers and skip hire. (157 chars) |
+| Word Count | 1,372 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C01 #38, Informational, Priority 4. Taken as the first open Priority 4 row in cluster order after the roadmap's own milestone note recorded that every bare Transactional row is complete and that C06 #35 (medical sharps) and #36 (bin cleaning) are documented suppression/skip candidates outside core service scope. **Differentiation:** deliberately definitional, not a Dubai buyer's guide. ART-001 `junk-removal-dubai-complete-guide` owns the transactional head term and the cost/booking/area journey; this article answers the non-geo query "what is junk removal" by defining the service, listing what qualifies by size rather than condition, stating the refusal list, walking the seven-step job sequence, and setting the service against movers, cleaners and skip hire in a table. Pricing depth is left to ART-002, urgency to ART-004, the skip comparison to ART-084 and the DIY comparison to ART-106; none of those keywords is taken as a title, H2 or metadata field here. **Scope discipline:** construction and renovation debris appears only in the refusal list, never as work this business performs (`CLAUDE.md`). **§21 discipline:** no authority, fine, permit, law or app is named anywhere; building requirements are described as building management practice ("most Dubai towers want the collection logged with management"), not as regulation. Deliberately does NOT consume C01 #39, #42, #43 or #44, which remain open. |
+
+### ART-184 — do-i-need-to-be-home-for-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | do i need to be home for junk removal |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #39, Priority 4) |
+| Search Intent | Informational (yes/no decision) |
+| URL / Slug | `/blog/do-i-need-to-be-home-for-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-07 |
+| Last Updated Date | 2026-09-07 |
+| Internal Links Added | 3 in-body (`/areas/dubai-marina`, `/areas/jlt`, `/areas/arabian-ranches`) + 1 in `finalThoughts` (`/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai, furniture-removal-dubai |
+| Related Area Pages | dubai-marina, jlt, business-bay, arabian-ranches |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/do-i-need-to-be-home-for-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Do I Need to Be Home for Junk Removal in Dubai? (47 chars) |
+| Meta Description | You do not have to be there, but somebody must authorise access. How unattended junk removal collections are arranged in Dubai towers, villas and offices. (154 chars) |
+| Word Count | 1,375 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C01 #39, Informational, Priority 4, taken in row order. **Verified unclaimed before drafting:** "do i need to be home" existed in `blogContent.ts` only as three single FAQ answers on ART-001, ART-006 and ART-034; no article or page held the topic in a title, slug, `seoTitle` or heading. **Differentiation:** scoped strictly to attendance and authorisation, not to logistics generally. ART-105 `junk-removal-for-property-managers-dubai` owns the agent/landlord workflow; this article answers the resident's own question and expands it into the unattended-collection setup, third-party key holders, tower security authorisation, gated-community vehicle registration, remote payment against completion photos, and the printed note left on the counter. **Deliberately leaves C01 #43 "junk removal access and parking requirements" open** — loading bays, parking and vehicle access are mentioned only as one line item on the leave-behind note, never as a section, heading or metadata field. **§21 discipline:** building approval is described as building management practice, never as a public permit or legal requirement; no authority, fine or law is named. |
+
+### ART-185 — junk-removal-insurance-and-liability-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal insurance and liability dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #40, Priority 4) |
+| Search Intent | Informational (pre-purchase due diligence) |
+| URL / Slug | `/blog/junk-removal-insurance-and-liability-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-07 |
+| Last Updated Date | 2026-09-07 |
+| Internal Links Added | 3 in-body (`/areas/downtown-dubai`, `/areas/jlt`, `/services/waste-removal-dubai`) + 1 in `finalThoughts` (`/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, jlt, palm-jumeirah |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/junk-removal-insurance-and-liability-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Junk Removal Insurance and Liability in Dubai Explained (55 chars) |
+| Meta Description | What insured junk removal covers in Dubai, why buildings ask crews for documents, where damage happens during a clearance, and what to check before booking. (156 chars) |
+| Word Count | 1,499 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C01 #40, Informational, Priority 4, taken in row order. **Verified unclaimed before drafting:** "insured" and "insurance" appeared in `blogContent.ts` only as trust adjectives inside CTA and body copy; no article held liability, damage or contractor documentation as its topic. **Differentiation:** separates the three things "insured" can mean (property, crew, the items themselves), then covers building-management document requirements, the seven physical pinch points where clearance damage occurs, a pre-work checklist, the same-day damage-reporting sequence, a table of five gaps no cover closes, and duty of care over the load after it leaves including office data destruction. Pricing stays with ART-002; the without-lift stair scenario stays with ART-137; the property-manager workflow stays with ART-105. **§19 discipline:** written as practitioner knowledge with no fabricated claim, client story or statistic; policy specifics, cover limits and AED figures are deliberately absent because they vary by operator. **§21 discipline:** no authority, insurer, regulation, fine or law is named anywhere. Building requirements are consistently framed as "building management typically wants" rather than as legal obligation, and the article states plainly that requirements vary building to building. |
+
+**QA Gate Result (§42) — ART-183/184/185:** Full 18-point gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated for this batch) — **GATE PASS, 0 failures** — followed by a standalone `npm run build` (exit 0) with all 185 static blog routes generated.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler intensifiers, 0 §17 overused verbs/adjectives, 0 banned connectors, 0 banned openings/closings/structural tics, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values verified unique across all 185 published articles by the qagate's cross-article maps. Every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (185): all resolve, 0 broken. `quickAnswer` word counts: 55 / 54 / 52 (inside 40–60). H2 counts: 7 / 7 / 7; FAQ counts: 6 / 6 / 6 (inside the §24 5–8 band); inline images 1 / 1 / 1 (§27). Every article carries `ul`, `ol`, `table` and `groups` blocks. Word counts: 1,372 / 1,375 / 1,499, all inside the §11 1,200–2,200 band. `publishedAt` is 2026-09-07 on all three, the real authoring date of this session (§35). `authorId` is `editorial-team`, a valid `AUTHORS` entry. FAQ questions cross-checked against every other article by the qagate — 0 duplicates within or across articles. Source photo IDs checked against every ID recorded in this file with a ±200 same-shoot window: 0 exact matches, 0 near matches.
+
+**Image Sourcing Report (§40, requirement 15) — ART-183/184/185:** Exactly 2 images per article (1 featured + 1 inline) per §27, six images total. **Priority tier used: Priority 2 (sourced), not Priority 1 (generated)** — no image-generation tool was available in this session, so the §40 fallback to the licensed-stock workflow applied to all six. Pexels was the origin for every image (Pexels License: free for commercial use, no attribution required, no further clearance). Pixabay and Wikimedia Commons search were both unreachable from this session (Cloudflare challenge and DNS failure respectively), and the Openverse CC0/PDM pool produced nothing on-topic at usable quality. Every source photo ID was checked against `.recorded_ids.json` and `ARTICLE_REGISTRY.md` before download, then all six WebP outputs were run through `.imgsig.cjs` against the 570 existing `public/blog` images: **closest match 44.0, threshold 20, 0 suspects**. Processing: downloaded at `w=1400` from `images.pexels.com`, converted to WebP locally with `sharp` at q84, long edge 1400px, all under the 260KB budget.
+
+| Article | Image shows | Tier / source / license | Local path (size, dimensions) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-183 Featured | A man carrying a wooden cabinet on his shoulder along the pavement outside an apartment building | Priority 2 (sourced) — Pexels photo `35465128`, Pexels License | `public/blog/what-is-junk-removal-featured.webp` (215KB, 1400×990) | "Man carrying a wooden cabinet on his shoulder along the pavement outside a residential apartment building" | `what-is-junk-removal-featured.webp` |
+| ART-183 Inline | A worn beige two-seater sofa dumped against a stained concrete wall | Priority 2 (sourced) — Pexels photo `28983909`, Pexels License | `public/blog/what-is-junk-removal-abandoned-sofa.webp` (173KB, 1400×933) | "Worn beige two-seater sofa with a torn back cushion abandoned against a stained concrete wall on a dusty street" | `what-is-junk-removal-abandoned-sofa.webp` |
+| ART-184 Featured | One person dropping a set of house keys into another person's open palm | Priority 2 (sourced) — Pexels photo `7642000`, Pexels License | `public/blog/do-i-need-to-be-home-for-junk-removal-dubai-featured.webp` (35KB, 1400×933) | "Close-up of one person dropping a set of house keys into another person's open palm against a grey wall" | `do-i-need-to-be-home-for-junk-removal-dubai-featured.webp` |
+| ART-184 Inline | A modern apartment corridor with a wood-panelled front door numbered 11 | Priority 2 (sourced) — Pexels photo `39338441`, Pexels License | `public/blog/do-i-need-to-be-home-for-junk-removal-dubai-apartment-corridor.webp` (41KB, 1400×935) | "Modern apartment corridor with pale tiled flooring, white walls and a wood-panelled front door marked with the number 11" | `do-i-need-to-be-home-for-junk-removal-dubai-apartment-corridor.webp` |
+| ART-185 Featured | A gloved worker reading paperwork on a clipboard beside the open rear doors of a white van | Priority 2 (sourced) — Pexels photo `6407539`, Pexels License | `public/blog/junk-removal-insurance-and-liability-dubai-featured.webp` (82KB, 1400×935) | "Worker in a yellow bodywarmer and black gloves reading paperwork on a clipboard beside the open rear doors of a white van" | `junk-removal-insurance-and-liability-dubai-featured.webp` |
+| ART-185 Inline | A stainless steel lift car with open doors set into a backlit onyx stone wall | Priority 2 (sourced) — Pexels photo `7722159`, Pexels License | `public/blog/junk-removal-insurance-and-liability-dubai-service-lift.webp` (159KB, 934×1400) | "Stainless steel lift car with open doors set into a backlit onyx stone wall in a residential building lobby" | `junk-removal-insurance-and-liability-dubai-service-lift.webp` |
 
 ## Notable Findings
 

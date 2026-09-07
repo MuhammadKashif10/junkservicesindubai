@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "oil-disposal-dubai-household",
-  "sewing-machine-and-hobby-equipment-disposal-dubai",
-  "solar-panel-and-inverter-disposal-dubai",
+  "what-is-junk-removal",
+  "do-i-need-to-be-home-for-junk-removal-dubai",
+  "junk-removal-insurance-and-liability-dubai",
 ];
 
 const SOURCE_IDS = {
-  "oil-disposal-dubai-household-featured.webp": "ai-gen-art180-feat",
-  "oil-disposal-dubai-household-containers.webp": "ai-gen-art180-inln",
-  "sewing-machine-and-hobby-equipment-disposal-dubai-featured.webp": "ai-gen-art181-feat",
-  "sewing-machine-and-hobby-equipment-disposal-dubai-vintage.webp": "ai-gen-art181-inln",
-  "solar-panel-and-inverter-disposal-dubai-featured.webp": 2939560,
-  "solar-panel-and-inverter-disposal-dubai-inverter-unit.webp": 7958643,
+  "what-is-junk-removal-featured.webp": 35465128,
+  "what-is-junk-removal-abandoned-sofa.webp": 28983909,
+  "do-i-need-to-be-home-for-junk-removal-dubai-featured.webp": 7642000,
+  "do-i-need-to-be-home-for-junk-removal-dubai-apartment-corridor.webp": 39338441,
+  "junk-removal-insurance-and-liability-dubai-featured.webp": 6407539,
+  "junk-removal-insurance-and-liability-dubai-service-lift.webp": 7722159,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

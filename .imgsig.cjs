@@ -10,18 +10,12 @@ const path = require("path");
 
 const DIR = path.join(__dirname, "public/blog");
 const NEW = [
-  "composting-at-home-in-dubai-featured.webp",
-  "composting-at-home-in-dubai-kitchen-scraps.webp",
-  "composting-at-home-in-dubai-dry-leaves-and-scraps.webp",
-  "composting-at-home-in-dubai-potting-soil-planter.webp",
-  "shoe-recycling-dubai-featured.webp",
-  "shoe-recycling-dubai-worn-outsole-materials.webp",
-  "shoe-recycling-dubai-leather-shoes-care.webp",
-  "shoe-recycling-dubai-sorted-collection-bin.webp",
-  "decluttering-a-small-apartment-dubai-featured.webp",
-  "decluttering-a-small-apartment-dubai-storage-boxes.webp",
-  "decluttering-a-small-apartment-dubai-staged-donation-boxes.webp",
-  "decluttering-a-small-apartment-dubai-organized-closet.webp",
+  "what-is-junk-removal-featured.webp",
+  "what-is-junk-removal-abandoned-sofa.webp",
+  "do-i-need-to-be-home-for-junk-removal-dubai-featured.webp",
+  "do-i-need-to-be-home-for-junk-removal-dubai-apartment-corridor.webp",
+  "junk-removal-insurance-and-liability-dubai-featured.webp",
+  "junk-removal-insurance-and-liability-dubai-service-lift.webp",
 ];
 const THRESHOLD = 20;
 
