@@ -233,9 +233,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-183 | what is junk removal | what-is-junk-removal | C01 | Published | 2026-09-07 | 2026-09-07 | 1,372 |
 | ART-184 | do i need to be home for junk removal | do-i-need-to-be-home-for-junk-removal-dubai | C01 | Published | 2026-09-07 | 2026-09-07 | 1,375 |
 | ART-185 | junk removal insurance and liability dubai | junk-removal-insurance-and-liability-dubai | C01 | Published | 2026-09-07 | 2026-09-07 | 1,499 |
-| ART-186 | is junk removal worth the money | is-junk-removal-worth-the-money-dubai | C01 | Published | 2026-09-07 | 2026-09-07 | 1,462 |
-| ART-187 | how long does junk removal take | how-long-does-junk-removal-take-dubai | C01 | Published | 2026-09-07 | 2026-09-07 | 1,264 |
-| ART-188 | junk removal access and parking requirements | junk-removal-access-and-parking-dubai | C01 | Published | 2026-09-07 | 2026-09-07 | 1,509 |
+| ART-186 | is junk removal worth the money | is-junk-removal-worth-the-money-dubai | C01 | Published | 2026-09-08 | 2026-09-08 | 1,462 |
+| ART-187 | how long does junk removal take | how-long-does-junk-removal-take-dubai | C01 | Published | 2026-09-08 | 2026-09-08 | 1,264 |
+| ART-188 | junk removal access and parking requirements | junk-removal-access-and-parking-dubai | C01 | Published | 2026-09-08 | 2026-09-08 | 1,509 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -7461,8 +7461,8 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | Search Intent | Informational (value / decision-stage) |
 | URL / Slug | `/blog/is-junk-removal-worth-the-money-dubai` |
 | Status | Published |
-| Publication Date | 2026-09-07 |
-| Last Updated Date | 2026-09-07 |
+| Publication Date | 2026-09-08 |
+| Last Updated Date | 2026-09-08 |
 | Internal Links Added | 5 in-body (`/areas/dubai-marina`, `/areas/jumeirah`, `/blog/cheap-junk-removal-dubai`, `/blog/junk-removal-cost-dubai`, `/services/junk-removal-dubai`) + 1 in `finalThoughts` (`/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
 | Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, appliance-disposal-dubai |
 | Related Area Pages | dubai-marina, jvc, arabian-ranches, business-bay |
@@ -7483,8 +7483,8 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | Search Intent | Informational (duration / planning) |
 | URL / Slug | `/blog/how-long-does-junk-removal-take-dubai` |
 | Status | Published |
-| Publication Date | 2026-09-07 |
-| Last Updated Date | 2026-09-07 |
+| Publication Date | 2026-09-08 |
+| Last Updated Date | 2026-09-08 |
 | Internal Links Added | 2 in-body (`/services/same-day-junk-removal-dubai`, `/blog/moving-day-parking-permit-dubai`) + 1 in `finalThoughts` (`/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
 | Related Service Pages | junk-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai |
 | Related Area Pages | downtown-dubai, jlt, dubai-hills-estate, the-greens |
@@ -7505,8 +7505,8 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | Search Intent | Informational (pre-booking preparation) |
 | URL / Slug | `/blog/junk-removal-access-and-parking-dubai` |
 | Status | Published |
-| Publication Date | 2026-09-07 |
-| Last Updated Date | 2026-09-07 |
+| Publication Date | 2026-09-08 |
+| Last Updated Date | 2026-09-08 |
 | Internal Links Added | 6 in-body (`/areas/business-bay`, `/areas/jlt`, `/areas/arabian-ranches`, `/areas/dubai-hills-estate`, `/blog/moving-day-parking-permit-dubai`, `/services/furniture-removal-dubai`) + 1 in `finalThoughts` (`/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
 | Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, sofa-removal-dubai |
 | Related Area Pages | business-bay, jlt, arabian-ranches, dubai-hills-estate |
