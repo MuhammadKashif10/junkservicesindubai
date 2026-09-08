@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 185 |
-| Published Articles | 185 |
+| Total Articles | 188 |
+| Published Articles | 188 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 31.6% (158 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 32.2% (161 / 500) |
 
-**Why "Completion Percentage" isn't just 185/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 185 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **158** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 158/500 as the honest "roadmap progress" figure; use 185 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 188/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 188 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **161** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 161/500 as the honest "roadmap progress" figure; use 188 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -233,6 +233,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-183 | what is junk removal | what-is-junk-removal | C01 | Published | 2026-09-07 | 2026-09-07 | 1,372 |
 | ART-184 | do i need to be home for junk removal | do-i-need-to-be-home-for-junk-removal-dubai | C01 | Published | 2026-09-07 | 2026-09-07 | 1,375 |
 | ART-185 | junk removal insurance and liability dubai | junk-removal-insurance-and-liability-dubai | C01 | Published | 2026-09-07 | 2026-09-07 | 1,499 |
+| ART-186 | is junk removal worth the money | is-junk-removal-worth-the-money-dubai | C01 | Published | 2026-09-07 | 2026-09-07 | 1,462 |
+| ART-187 | how long does junk removal take | how-long-does-junk-removal-take-dubai | C01 | Published | 2026-09-07 | 2026-09-07 | 1,264 |
+| ART-188 | junk removal access and parking requirements | junk-removal-access-and-parking-dubai | C01 | Published | 2026-09-07 | 2026-09-07 | 1,509 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -7449,6 +7452,87 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-184 Inline | A modern apartment corridor with a wood-panelled front door numbered 11 | Priority 2 (sourced) — Pexels photo `39338441`, Pexels License | `public/blog/do-i-need-to-be-home-for-junk-removal-dubai-apartment-corridor.webp` (41KB, 1400×935) | "Modern apartment corridor with pale tiled flooring, white walls and a wood-panelled front door marked with the number 11" | `do-i-need-to-be-home-for-junk-removal-dubai-apartment-corridor.webp` |
 | ART-185 Featured | A gloved worker reading paperwork on a clipboard beside the open rear doors of a white van | Priority 2 (sourced) — Pexels photo `6407539`, Pexels License | `public/blog/junk-removal-insurance-and-liability-dubai-featured.webp` (82KB, 1400×935) | "Worker in a yellow bodywarmer and black gloves reading paperwork on a clipboard beside the open rear doors of a white van" | `junk-removal-insurance-and-liability-dubai-featured.webp` |
 | ART-185 Inline | A stainless steel lift car with open doors set into a backlit onyx stone wall | Priority 2 (sourced) — Pexels photo `7722159`, Pexels License | `public/blog/junk-removal-insurance-and-liability-dubai-service-lift.webp` (159KB, 934×1400) | "Stainless steel lift car with open doors set into a backlit onyx stone wall in a residential building lobby" | `junk-removal-insurance-and-liability-dubai-service-lift.webp` |
+
+### ART-186 — is-junk-removal-worth-the-money-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | is junk removal worth the money |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #41, Priority 4) |
+| Search Intent | Informational (value / decision-stage) |
+| URL / Slug | `/blog/is-junk-removal-worth-the-money-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-07 |
+| Last Updated Date | 2026-09-07 |
+| Internal Links Added | 5 in-body (`/areas/dubai-marina`, `/areas/jumeirah`, `/blog/cheap-junk-removal-dubai`, `/blog/junk-removal-cost-dubai`, `/services/junk-removal-dubai`) + 1 in `finalThoughts` (`/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, appliance-disposal-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, business-bay |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/is-junk-removal-worth-the-money-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Is Junk Removal Worth the Money in Dubai? Honest Answer (55 chars) |
+| Meta Description | What a junk removal fee in Dubai covers, what doing it yourself costs in time and risk, the four jobs worth paying for, and the ones better handled alone. (154 chars) |
+| Word Count | 1,462 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C01 #41, Informational, Priority 4, taken in row order. **Verified unclaimed before drafting:** no article held "worth it" / value-judgement as its topic; the phrase appeared only inside incidental body sentences. **Differentiation:** ART-002 owns how a price is built, ART-033 owns the cheap-versus-cheapest risk, and ART-106 `diy-junk-removal-vs-professional-dubai` owns what each *route* operationally requires. ART-186 answers the value question instead: what the fee buys line by line (labour, vehicle, access handling, dismantling, disposal route, your hours), what the self-managed route costs in time and risk, the five jobs where the fee is the cheaper option, the four cases where it is not worth paying at all, six questions that expose value rather than price, and a break-even table by job size. It links up to ART-002 and ART-033 rather than restating either. **§38 discipline:** no AED figures anywhere, consistent with the site convention; the article argues value structurally rather than numerically. **§21 discipline:** no authority, fine, permit or law named; building requirements framed as management practice. |
+
+### ART-187 — how-long-does-junk-removal-take-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how long does junk removal take |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #42, Priority 4) |
+| Search Intent | Informational (duration / planning) |
+| URL / Slug | `/blog/how-long-does-junk-removal-take-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-07 |
+| Last Updated Date | 2026-09-07 |
+| Internal Links Added | 2 in-body (`/services/same-day-junk-removal-dubai`, `/blog/moving-day-parking-permit-dubai`) + 1 in `finalThoughts` (`/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai |
+| Related Area Pages | downtown-dubai, jlt, dubai-hills-estate, the-greens |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-long-does-junk-removal-take-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How Long Does Junk Removal Take? Dubai Job Timings (50 chars) |
+| Meta Description | How long a junk removal visit takes in Dubai by job size, what the crew does in order, and the lift, parking and dismantling factors that stretch the clock. (156 chars) |
+| Word Count | 1,264 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C01 #42, Informational, Priority 4, taken in row order. **Verified unclaimed before drafting:** no article held on-site duration as its topic; timing sentences existed only inside FAQ answers elsewhere. **Differentiation vs ART-004 `same-day-junk-removal-dubai`:** the article separates the two clocks explicitly and keeps *booking speed* with ART-004, which it links to. ART-187 owns *job time*: a six-row timing table by job size, the seven-step order a crew works in, the six things that stretch a Dubai job (lift waiting, no lift, carry distance, corridor turns, unmentioned items, summer heat), the preparation that shortens it, how building windows govern the schedule, and the four causes of a second visit. Access requirements are named only where they affect duration; the access deep dive is ART-188, and the building-paperwork angle stays with ART-166. **§21 discipline:** no authority, permit or law named; building hours framed as management practice that varies building to building. |
+
+### ART-188 — junk-removal-access-and-parking-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal access and parking requirements |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #43, Priority 4) |
+| Search Intent | Informational (pre-booking preparation) |
+| URL / Slug | `/blog/junk-removal-access-and-parking-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-07 |
+| Last Updated Date | 2026-09-07 |
+| Internal Links Added | 6 in-body (`/areas/business-bay`, `/areas/jlt`, `/areas/arabian-ranches`, `/areas/dubai-hills-estate`, `/blog/moving-day-parking-permit-dubai`, `/services/furniture-removal-dubai`) + 1 in `finalThoughts` (`/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, sofa-removal-dubai |
+| Related Area Pages | business-bay, jlt, arabian-ranches, dubai-hills-estate |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/junk-removal-access-and-parking-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Junk Removal Access and Parking Requirements in Dubai (53 chars) |
+| Meta Description | The access facts a Dubai junk removal crew needs: doorway and lift dimensions, carry distance, loading bays, height limits and villa gate rules explained. (154 chars) |
+| Word Count | 1,509 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C01 #43, Informational, Priority 4 — the row ART-184 deliberately left open (see the 2026-09-07 sync-log entry). **Differentiation vs ART-166 `moving-day-parking-permit-dubai`:** ART-166 owns the paperwork question ("is there a moving permit?") and the building move-out approval, gate pass and permitted-hours answer; ART-188 owns the *physical route* and links across to ART-166 twice rather than restating it. Its subject is the access facts a crew needs before quoting: the seven-item booking checklist, a six-step method for measuring the route backwards from the vehicle, the five lift types and what each means, carry distance and basement height limits as cost drivers, villa gate constraints, a six-row table of access shortfalls with the standard fix for each, and the fifteen minutes of route clearing to do beforehand. Stair-carry technique stays with ART-123; attendance and authorisation stay with ART-184. **§21 discipline:** no authority, permit, fine or law named; loading-bay and gate rules are framed as building or community practice that varies site to site. |
+
+**QA Gate Result (§42) — ART-186/187/188:** Full 18-point gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated for this batch) — **GATE PASS, 0 failures** — followed by a standalone `npm run build` (exit 0) with all 188 static blog routes generated, the three new ones included by name in the build output.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler intensifiers, 0 §17 overused verbs/adjectives, 0 banned connectors, 0 banned openings/closings/structural tics, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences, 0 AED figures. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values verified unique across all 188 published articles by the qagate's cross-article maps. Every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (188): all resolve, 0 broken. `quickAnswer` word counts: 59 / 51 / 55 (inside 40–60). H2 counts: 7 / 7 / 7; FAQ counts: 6 / 7 / 7 (inside the §24 5–8 band); inline images 1 / 1 / 1 (§27). Every article carries `ul`, `ol`, `table` and `groups` blocks. Word counts: 1,462 / 1,264 / 1,509, all inside the §11 1,200–2,200 band. `publishedAt` is 2026-09-07 on all three, the real authoring date of this session (§35). `authorId` is `editorial-team`, a valid `AUTHORS` entry. FAQ questions cross-checked against every other article by the qagate — 0 duplicates within or across articles. Source photo IDs checked against every ID recorded in this file with a ±200 same-shoot window: 0 exact matches, 0 near matches.
+
+**Image Sourcing Report (§40, requirement 15) — ART-186/187/188:** Exactly 2 images per article (1 featured + 1 inline) per §27, six images total. **Priority tier used: Priority 2 (sourced), not Priority 1 (generated)** — no image-generation tool was available in this session, so the §40 fallback to the licensed-stock workflow applied to all six. Pexels was the origin for every image (Pexels License: free for commercial use, no attribution required, no further clearance); `www.pexels.com` search pages returned 403 to `curl` but were reachable via WebFetch, and `images.pexels.com` served the originals directly. Every candidate ID was screened against the 440 IDs recorded in this file with a ±200 same-shoot window before download, then all six WebP outputs were run through `.imgsig.cjs` against the 576 existing `public/blog` images: **closest match 28.7, threshold 20, 0 suspects**. Processing: downloaded at `w=1400` from `images.pexels.com`, converted to WebP locally with `sharp` (0.34.5) at q72–q84, long edge 1400px, 40KB–199KB. **Three candidates were rejected on visual review before selection:** Pexels `11802122` (a tipper being loaded with brick rubble and window frames — construction debris, outside the `CLAUDE.md` scope boundary), `20706506` (movers wearing another moving company's branded uniforms), and `11776763` (a bric-a-brac shop frontage rather than items awaiting collection).
+
+| Article | Image shows | Tier / source / license | Local path (size, dimensions) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-186 Featured | A small van packed with sacks, cardboard and black bags, more boxes stacked on its roof and a sack trolley on the pavement | Priority 2 (sourced) — Pexels photo `24827749`, Pexels License | `public/blog/is-junk-removal-worth-the-money-dubai-featured.webp` (159KB, 788×1400) | "Small white van packed with sacks, flattened cardboard and black bags, more boxes stacked on its roof and a sack trolley standing on the pavement beside it" | `is-junk-removal-worth-the-money-dubai-featured.webp` |
+| ART-186 Inline | A person carrying two long plastic-wrapped rolls on one shoulder up a flight of wet stone steps | Priority 2 (sourced) — Pexels photo `17959546`, Pexels License | `public/blog/is-junk-removal-worth-the-money-dubai-carrying-by-hand.webp` (97KB, 933×1400) | "Person in a dark green jacket carrying two long plastic-wrapped rolls balanced across one shoulder while walking up wet stone steps" | `is-junk-removal-worth-the-money-dubai-carrying-by-hand.webp` |
+| ART-187 Featured | An emptied living room with hardwood flooring and daylight through a bank of windows | Priority 2 (sourced) — Pexels photo `35493917`, Pexels License | `public/blog/how-long-does-junk-removal-take-dubai-featured.webp` (134KB, 1400×1050) | "Emptied living room with dark hardwood flooring, pale grey walls, recessed ceiling lights and daylight coming through a bank of windows" | `how-long-does-junk-removal-take-dubai-featured.webp` |
+| ART-187 Inline | A narrow apartment hallway with a slatted wood wall panel and a flush grey door at the end | Priority 2 (sourced) — Pexels photo `6588570`, Pexels License | `public/blog/how-long-does-junk-removal-take-dubai-narrow-hallway.webp` (40KB, 934×1400) | "Narrow apartment hallway with a slatted wood wall panel on one side, a flush grey door at the end and pale timber flooring" | `how-long-does-junk-removal-take-dubai-narrow-hallway.webp` |
+| ART-188 Featured | A white panel van parked tight against the kerb on a narrow paved residential street, with a second van further down | Priority 2 (sourced) — Pexels photo `12821568`, Pexels License | `public/blog/junk-removal-access-and-parking-dubai-featured.webp` (165KB, 933×1400) | "White panel van parked tight against the kerb on a narrow paved residential street, with a second van waiting further down between the buildings" | `junk-removal-access-and-parking-dubai-featured.webp` |
+| ART-188 Inline | A covered car park entrance with an overhead clearance height sign, raised barrier arms and painted floor arrows | Priority 2 (sourced) — Pexels photo `34034749`, Pexels License | `public/blog/junk-removal-access-and-parking-dubai-height-clearance.webp` (194KB, 1050×1400) | "Covered car park entrance with a yellow overhead clearance height sign, raised barrier arms and yellow arrows painted on the brick ramp" | `junk-removal-access-and-parking-dubai-height-clearance.webp` |
 
 ## Notable Findings
 

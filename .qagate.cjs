@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "what-is-junk-removal",
-  "do-i-need-to-be-home-for-junk-removal-dubai",
-  "junk-removal-insurance-and-liability-dubai",
+  "is-junk-removal-worth-the-money-dubai",
+  "how-long-does-junk-removal-take-dubai",
+  "junk-removal-access-and-parking-dubai",
 ];
 
 const SOURCE_IDS = {
-  "what-is-junk-removal-featured.webp": 35465128,
-  "what-is-junk-removal-abandoned-sofa.webp": 28983909,
-  "do-i-need-to-be-home-for-junk-removal-dubai-featured.webp": 7642000,
-  "do-i-need-to-be-home-for-junk-removal-dubai-apartment-corridor.webp": 39338441,
-  "junk-removal-insurance-and-liability-dubai-featured.webp": 6407539,
-  "junk-removal-insurance-and-liability-dubai-service-lift.webp": 7722159,
+  "is-junk-removal-worth-the-money-dubai-featured.webp": 24827749,
+  "is-junk-removal-worth-the-money-dubai-carrying-by-hand.webp": 17959546,
+  "how-long-does-junk-removal-take-dubai-featured.webp": 35493917,
+  "how-long-does-junk-removal-take-dubai-narrow-hallway.webp": 6588570,
+  "junk-removal-access-and-parking-dubai-featured.webp": 12821568,
+  "junk-removal-access-and-parking-dubai-height-clearance.webp": 34034749,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

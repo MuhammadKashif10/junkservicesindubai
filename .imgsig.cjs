@@ -10,12 +10,12 @@ const path = require("path");
 
 const DIR = path.join(__dirname, "public/blog");
 const NEW = [
-  "what-is-junk-removal-featured.webp",
-  "what-is-junk-removal-abandoned-sofa.webp",
-  "do-i-need-to-be-home-for-junk-removal-dubai-featured.webp",
-  "do-i-need-to-be-home-for-junk-removal-dubai-apartment-corridor.webp",
-  "junk-removal-insurance-and-liability-dubai-featured.webp",
-  "junk-removal-insurance-and-liability-dubai-service-lift.webp",
+  "is-junk-removal-worth-the-money-dubai-featured.webp",
+  "is-junk-removal-worth-the-money-dubai-carrying-by-hand.webp",
+  "how-long-does-junk-removal-take-dubai-featured.webp",
+  "how-long-does-junk-removal-take-dubai-narrow-hallway.webp",
+  "junk-removal-access-and-parking-dubai-featured.webp",
+  "junk-removal-access-and-parking-dubai-height-clearance.webp",
 ];
 const THRESHOLD = 20;
 
