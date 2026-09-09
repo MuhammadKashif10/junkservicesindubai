@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 188 |
-| Published Articles | 188 |
+| Total Articles | 191 |
+| Published Articles | 191 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 32.2% (161 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 32.8% (164 / 500) |
 
-**Why "Completion Percentage" isn't just 188/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 188 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **161** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 161/500 as the honest "roadmap progress" figure; use 188 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 191/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 191 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **164** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 164/500 as the honest "roadmap progress" figure; use 191 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -236,6 +236,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-186 | is junk removal worth the money | is-junk-removal-worth-the-money-dubai | C01 | Published | 2026-09-08 | 2026-09-08 | 1,462 |
 | ART-187 | how long does junk removal take | how-long-does-junk-removal-take-dubai | C01 | Published | 2026-09-08 | 2026-09-08 | 1,264 |
 | ART-188 | junk removal access and parking requirements | junk-removal-access-and-parking-dubai | C01 | Published | 2026-09-08 | 2026-09-08 | 1,509 |
+| ART-189 | how to disassemble furniture before disposal | how-to-disassemble-furniture-before-disposal-dubai | C02 | Published | 2026-09-09 | 2026-09-09 | 1,671 |
+| ART-190 | antique furniture disposal and valuation dubai | antique-furniture-disposal-and-valuation-dubai | C02 | Published | 2026-09-09 | 2026-09-09 | 1,654 |
+| ART-191 | hazardous components in old appliances | hazardous-components-in-old-appliances-dubai | C03 | Published | 2026-09-09 | 2026-09-09 | 1,463 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -7533,6 +7536,88 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-187 Inline | A narrow apartment hallway with a slatted wood wall panel and a flush grey door at the end | Priority 2 (sourced) — Pexels photo `6588570`, Pexels License | `public/blog/how-long-does-junk-removal-take-dubai-narrow-hallway.webp` (40KB, 934×1400) | "Narrow apartment hallway with a slatted wood wall panel on one side, a flush grey door at the end and pale timber flooring" | `how-long-does-junk-removal-take-dubai-narrow-hallway.webp` |
 | ART-188 Featured | A white panel van parked tight against the kerb on a narrow paved residential street, with a second van further down | Priority 2 (sourced) — Pexels photo `12821568`, Pexels License | `public/blog/junk-removal-access-and-parking-dubai-featured.webp` (165KB, 933×1400) | "White panel van parked tight against the kerb on a narrow paved residential street, with a second van waiting further down between the buildings" | `junk-removal-access-and-parking-dubai-featured.webp` |
 | ART-188 Inline | A covered car park entrance with an overhead clearance height sign, raised barrier arms and painted floor arrows | Priority 2 (sourced) — Pexels photo `34034749`, Pexels License | `public/blog/junk-removal-access-and-parking-dubai-height-clearance.webp` (194KB, 1050×1400) | "Covered car park entrance with a yellow overhead clearance height sign, raised barrier arms and yellow arrows painted on the brick ramp" | `junk-removal-access-and-parking-dubai-height-clearance.webp` |
+
+### ART-189 — how-to-disassemble-furniture-before-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how to disassemble furniture before disposal |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #44, Priority 4) |
+| Search Intent | Informational (pre-collection preparation) |
+| URL / Slug | `/blog/how-to-disassemble-furniture-before-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-09 |
+| Last Updated Date | 2026-09-09 |
+| Internal Links Added | 4 in-body (`/blog/junk-removal-access-and-parking-dubai`, `/blog/selling-decluttered-items-dubai`, `/services/furniture-removal-dubai`, `/blog/furniture-removal-cost-dubai`) + 1 in `finalThoughts` (`/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai, sofa-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay, arabian-ranches |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-to-disassemble-furniture-before-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How to Disassemble Furniture Before Disposal in Dubai (53 chars) |
+| Meta Description | Which furniture to take apart before disposal in Dubai and which to leave whole: the tools it needs, the order to work in, and how to keep the fixings. (151 chars) |
+| Word Count | 1,671 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C02 #44, Informational, Priority 4. **Verified unclaimed before drafting:** "disassembl" returned 44 hits and "dismantl" 415, but every one was the mechanic described *inside* an item article, never the topic. No slug, `title`, `seoTitle` or tag anywhere on the site carries disassembly or dismantling, and the five existing headings that mention it are item-scoped ("Dismantling Heavy Machines" on gym equipment, "Which Units Survive Dismantling and Which Do Not" on bookshelves, "Dismantling Time" on office clearance cost, "Whether It Needs Dismantling" on furniture cost, "Who Dismantles, Loads and Carries It Out"). ART-189 owns the reader-side how-to: the route measurement that decides whether to dismantle at all, an eight-row decision table by piece type, the tool set, a nine-step working order, five construction types and which survive being taken apart, the Dubai apartment constraints (no garage, stone floors, quiet hours, no working in common areas, summer balcony heat, the booked lift window), fixings discipline, and five cases for leaving a piece assembled. Cost stays with ART-043, stair carries with ART-123, access measurement with ART-188. **Consciously does not consume C02 #27 `flat pack furniture disposal dubai`** (flagged in the roadmap as multi-parent restatement): flat-pack appears only as one row of the decision table and one line of the construction groups, with no tag, heading or metadata claim on it. |
+
+### ART-190 — antique-furniture-disposal-and-valuation-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | antique furniture disposal and valuation dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #49, Priority 4) |
+| Search Intent | Informational (decision guide with commercial follow-on) |
+| URL / Slug | `/blog/antique-furniture-disposal-and-valuation-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-09 |
+| Last Updated Date | 2026-09-09 |
+| Internal Links Added | 4 in-body (`/blog/selling-everything-before-leaving-dubai`, `/blog/how-to-disassemble-furniture-before-disposal-dubai`, `/blog/junk-recycling-donation-dubai`, `/blog/old-furniture-removal-dubai`) + 1 in `finalThoughts` (`/services/furniture-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | furniture-removal-dubai, house-clearance-dubai, junk-removal-dubai, sofa-removal-dubai |
+| Related Area Pages | jumeirah, umm-suqeim, palm-jumeirah, emirates-hills |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/antique-furniture-disposal-and-valuation-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Antique Furniture Disposal & Valuation in Dubai (47 chars) |
+| Meta Description | How to tell an antique from a reproduction before you clear it, what a valuation needs from you, what Dubai's climate does to old timber, and the routes out. (157 chars) |
+| Word Count | 1,654 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C02 #49, Informational, Priority 4, the cleanest open row in the cluster. **Verified unclaimed before drafting:** "antique" returned 2 hits sitewide and "valuation" 2, none of them a heading, tag, slug or metadata field. The article owns three things no other page holds: the physical checks that separate a genuine antique from the reproduction furniture that is common in Dubai homes (a six-row table plus a five-step inspection), what the local humidity-to-conditioned-air swing does to old timber and finishes, and the evidence a valuer needs captured *before* the piece is moved or cleaned. The strongest original claim is the warning that cleaning back an original surface or replacing original hardware usually destroys more value than it adds. Routes out are handed off rather than restated: selling to ART-098 and ART-154, donation to ART-038, general furniture disposal to ART-018. **Cross-cluster note:** it partially overlaps C04 #45 `valuing items before house clearance`, which stays open and is scoped differently (process-level valuation of a whole property's contents, not the antique/vintage item class). Any future session writing C04 #45 must scope away from ART-190's item-level checks. **§21 discipline:** no dealer, auction house, appraiser or price figure is named anywhere. |
+
+### ART-191 — hazardous-components-in-old-appliances-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | hazardous components in old appliances |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Disposal (roadmap #46, Priority 4) |
+| Search Intent | Informational (safety and handling) |
+| URL / Slug | `/blog/hazardous-components-in-old-appliances-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-09 |
+| Last Updated Date | 2026-09-09 |
+| Internal Links Added | 4 in-body (`/blog/air-conditioner-removal-dubai`, `/blog/battery-disposal-dubai`, `/blog/hazardous-household-waste-disposal-dubai`, `/services/appliance-disposal-dubai`) + 1 in `finalThoughts` (`/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jlt, dubai-hills-estate, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/hazardous-components-in-old-appliances-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Hazardous Components in Old Appliances in Dubai (47 chars) |
+| Meta Description | Refrigerant, capacitors, mercury switches and lithium cells make an old appliance e-waste, not scrap. What is inside each type and how to hand one over safely. (159 chars) |
+| Word Count | 1,463 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C03 #46, Informational, Priority 4, taken after #43/#44/#45 were all checked and blocked (see the sync-log entry). **Differentiation vs ART-085 `hazardous-household-waste-disposal-dubai`:** ART-085 owns hazardous household *products* (chemicals, paint, solvents, batteries as loose items) and this article owns what is sealed *inside an appliance*, linking across to ART-085 once rather than restating it. Organised by component rather than by appliance: refrigerant and compressor oil in every cooling circuit, the microwave high-voltage capacitor and the smaller motor-run capacitors, the components older machines carry that newer ones do not (mercury switches, oil-filled parts, boards, insulation foam, lamp components), and lithium cells in cordless and smart appliances. Carries a seven-row component table and a six-step handover order. Refrigerant handling for wall units is handed to ART-044, loose cells to ART-088, fridge-specific collection to ART-023. **§21 discipline:** no authority, regulation, fine or standard is named; recovery and e-waste routing are described as processing practice, not as legal requirement. |
+
+**QA Gate Result (§42) — ART-189/190/191:** Full 18-point gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated for this batch) — **GATE PASS, 0 failures** — followed by `npm run build` (exit 0) with all 191 static blog routes generated and the three new slugs present by name in the build output.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler intensifiers, 0 overused verbs/adjectives, 0 banned connectors, 0 banned openings/closings/structural tics, 0 banned CTA phrases, 0 AED figures. The first gate run failed on 10 items and every one was fixed before the pass: "actually" x3, "simply" x4, "clearly" x1 and "very" x1 across ART-190 and ART-191 (including both article headings that carried them), a 166-character `seoDescription` on ART-191, a missing `table` block in ART-190 (added as the six-row age-versus-reproduction comparison) and a missing `ol` block in ART-191 (the handover sequence, previously written as a `ul`). All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values verified unique across all 191 published articles. Every internal link machine-verified against `SERVICES`, `AREAS` and `BLOG_POSTS`: all resolve, 0 broken. `quickAnswer` word counts: 59 / 59 / 58 (inside 40–60). H2 counts: 8 / 7 / 7; FAQ counts: 7 / 7 / 7; inline images 1 / 1 / 1 (§27). Every article carries `ul`, `ol`, `table` and `groups` blocks. Word counts: 1,671 / 1,654 / 1,463, inside the §11 band. `publishedAt` is 2026-09-09 on all three, **set explicitly by the user's instruction for this batch** rather than defaulting to the session date of 2026-09-08 (§35 note: this is a deliberate, user-specified publication date, recorded here so a future session does not read it as drift). `authorId` is `editorial-team`.
+
+**Image Sourcing Report (§40, requirement 15) — ART-189/190/191:** Exactly 2 images per article (1 featured + 1 inline), six total. **Priority tier used: Priority 2 (sourced), not Priority 1 (generated)** — no image-generation tool was available in this session, so the §40 fallback applied to all six. Pexels was the origin for every image (Pexels License: free for commercial use, no attribution required). **Environment note for the next session on this machine (WSL, `/mnt/d`):** `www.pexels.com`, `pixabay.com` and `api.openverse.org` all returned Cloudflare "Just a moment..." challenges or errors to `curl`, and `commons.wikimedia.org`'s API timed out entirely, so `.pxlsearch.sh`, `.pbfetch.sh` and `.ovfetch.cjs` all returned zero results. **WebFetch against a Pexels search-results URL worked and returned a full list of photo IDs with titles**, which is faster than the `WebSearch`-per-photo method in finding #19 and is the recommended first move when the scripts come back empty. `images.pexels.com` itself was never blocked. Every candidate ID was screened through `.idcheck.cjs` against the recorded IDs with a ±200 same-shoot window before download (five candidates were dropped as EXACT- or NEAR-BLOCKED, including the two best furniture-assembly shots), and all six finals were reviewed as full-size crops on a contact sheet before conversion. Processing: downloaded at `w=1400`, cropped to an explicit 1400×788 band with `sharp` `extract` (per finding #18, so the 16:9 crop is chosen here rather than by CSS), WebP at q58–q82, 70KB–251KB.
+
+| Article | Image shows | Tier / source / license | Local path (size, dimensions) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-189 Featured | Two yellow-handled screwdrivers on a dark wooden floor with loose screws, washers and a hex key scattered around them | Priority 2 (sourced) — Pexels photo `5583089`, Pexels License | `public/blog/how-to-disassemble-furniture-before-disposal-dubai-featured.webp` (251KB, 1400×788) | "Two yellow-handled screwdrivers lying on a dark wooden floor beside scattered wood screws, washers and a hex key" | `how-to-disassemble-furniture-before-disposal-dubai-featured.webp` |
+| ART-189 Inline | A stack of curved timber panels resting on a polished table top beside a part-built side table in a workshop | Priority 2 (sourced) — Pexels photo `37145331`, Pexels License | `public/blog/how-to-disassemble-furniture-before-disposal-dubai-stacked-panels.webp` (70KB, 1400×788) | "Stack of curved timber panels resting on a polished wooden table top beside a part-built side table in a workshop" | `how-to-disassemble-furniture-before-disposal-dubai-stacked-panels.webp` |
+| ART-190 Featured | A warm-lit antique wooden chest of drawers with brass keyhole plates and a carved cornice, standing beside a bright window | Priority 2 (sourced) — Pexels photo `23384609`, Pexels License | `public/blog/antique-furniture-disposal-and-valuation-dubai-featured.webp` (74KB, 1400×788) | "Warm-toned antique wooden chest of drawers with brass keyhole plates and a carved cornice standing beside a bright window" | `antique-furniture-disposal-and-valuation-dubai-featured.webp` |
+| ART-190 Inline | A close-up of an ornate cast brass drop handle on the front of an aged polished wooden drawer | Priority 2 (sourced) — Pexels photo `19052812`, Pexels License | `public/blog/antique-furniture-disposal-and-valuation-dubai-drawer-handle.webp` (70KB, 1400×788) | "Close-up of an ornate cast brass drop handle mounted on the front of an aged polished wooden drawer" | `antique-furniture-disposal-and-valuation-dubai-drawer-handle.webp` |
+| ART-191 Featured | A discarded white enamel appliance casing tipped on its side among broken timber against a weathered wooden wall | Priority 2 (sourced) — Pexels photo `30405805`, Pexels License | `public/blog/hazardous-components-in-old-appliances-dubai-featured.webp` (107KB, 1400×788) | "Discarded white enamel appliance casing tipped on its side among broken timber against a weathered wooden wall" | `hazardous-components-in-old-appliances-dubai-featured.webp` |
+| ART-191 Inline | A stack of old microwave ovens and countertop cookers with dusty glass doors piled against a plank wall | Priority 2 (sourced) — Pexels photo `32831269`, Pexels License | `public/blog/hazardous-components-in-old-appliances-dubai-stacked-microwaves.webp` (240KB, 1400×788) | "Stack of old microwave ovens and countertop cookers with dusty glass doors piled against a wooden plank wall" | `hazardous-components-in-old-appliances-dubai-stacked-microwaves.webp` |
+
 
 ## Notable Findings
 

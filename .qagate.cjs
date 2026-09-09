@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "is-junk-removal-worth-the-money-dubai",
-  "how-long-does-junk-removal-take-dubai",
-  "junk-removal-access-and-parking-dubai",
+  "how-to-disassemble-furniture-before-disposal-dubai",
+  "antique-furniture-disposal-and-valuation-dubai",
+  "hazardous-components-in-old-appliances-dubai",
 ];
 
 const SOURCE_IDS = {
-  "is-junk-removal-worth-the-money-dubai-featured.webp": 24827749,
-  "is-junk-removal-worth-the-money-dubai-carrying-by-hand.webp": 17959546,
-  "how-long-does-junk-removal-take-dubai-featured.webp": 35493917,
-  "how-long-does-junk-removal-take-dubai-narrow-hallway.webp": 6588570,
-  "junk-removal-access-and-parking-dubai-featured.webp": 12821568,
-  "junk-removal-access-and-parking-dubai-height-clearance.webp": 34034749,
+  "how-to-disassemble-furniture-before-disposal-dubai-featured.webp": 5583089,
+  "how-to-disassemble-furniture-before-disposal-dubai-stacked-panels.webp": 37145331,
+  "antique-furniture-disposal-and-valuation-dubai-featured.webp": 23384609,
+  "antique-furniture-disposal-and-valuation-dubai-drawer-handle.webp": 19052812,
+  "hazardous-components-in-old-appliances-dubai-featured.webp": 30405805,
+  "hazardous-components-in-old-appliances-dubai-stacked-microwaves.webp": 32831269,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

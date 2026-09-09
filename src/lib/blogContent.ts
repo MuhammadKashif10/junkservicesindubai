@@ -55507,7 +55507,930 @@ export const junkRemovalAccessAndParkingDubai: BlogPost = {
   ],
 };
 
+
+export const howToDisassembleFurnitureBeforeDisposalDubai: BlogPost = {
+  slug: "how-to-disassemble-furniture-before-disposal-dubai",
+  title: "How to Disassemble Furniture Before Disposal in Dubai",
+  excerpt:
+    "Taking a piece apart before collection either saves a second visit or wastes an hour. Which furniture is worth dismantling yourself, the order to work in, and what to leave exactly as it is.",
+  seoTitle: "How to Disassemble Furniture Before Disposal in Dubai",
+  seoDescription:
+    "Which furniture to take apart before disposal in Dubai and which to leave whole: the tools it needs, the order to work in, and how to keep the fixings.",
+  featuredImage: "/blog/how-to-disassemble-furniture-before-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Two yellow-handled screwdrivers lying on a dark wooden floor beside scattered wood screws, washers and a hex key",
+  category: "Guides",
+  tags: [
+    "disassemble furniture Dubai",
+    "dismantling furniture before disposal",
+    "furniture disposal preparation Dubai",
+    "furniture removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-09-09",
+  intro:
+    "Dismantling a piece of furniture before it leaves is sometimes the only way it gets out of the room, and sometimes an hour spent for nothing. This guide covers which pieces are worth taking apart yourself in a Dubai home, the small tool set that handles almost all of them, the order to work in so a carcass does not collapse halfway, and the pieces that should stay exactly as they are.",
+  quickAnswer:
+    "Take furniture apart before disposal only when it will not otherwise clear the room door, the corridor turn or the lift. Remove drawers and glass first, work top down, and keep every fixing in one labelled bag per piece. Leave anything you plan to donate or sell fully assembled, because a dismantled unit without its fittings has no value.",
+  body: [
+    { kind: "h2", text: "Start With the Route, Not the Screwdriver" },
+    {
+      kind: "p",
+      spans: [
+        "A piece only needs taking apart if it will not travel whole. Measure the item at its widest and deepest, then measure the room doorway, the turn at the end of the corridor and the lift car opening. If it clears all three, dismantling adds an hour and gains nothing.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai tower the tight point is rarely the front door of the flat. It is usually the turn out of the corridor into the lift lobby, or the depth of the lift car itself. In a two-storey villa it is the half-landing on the staircase. The ",
+        {
+          text: "access and parking guide",
+          href: "/blog/junk-removal-access-and-parking-dubai",
+        },
+        " covers how to measure that route properly before anyone starts undoing bolts.",
+      ],
+    },
+    { kind: "h2", text: "Which Pieces Are Worth Taking Apart" },
+    {
+      kind: "p",
+      spans: [
+        "Furniture falls into three groups: pieces that come apart quickly and gain real space, pieces where nothing useful detaches, and pieces that come apart once and never go back together.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Piece", "Take it apart?", "Why"],
+      rows: [
+        [
+          "Wardrobe wider than a doorway",
+          "Yes",
+          "It was built in the room and will not turn in a corridor",
+        ],
+        [
+          "Bed frame with a slatted base",
+          "Yes",
+          "Four bolted parts and a stack of slats in about fifteen minutes",
+        ],
+        [
+          "Corner or modular sofa",
+          "Usually",
+          "It arrived as sections, so separating them beats forcing a whole unit",
+        ],
+        ["Fixed-frame three-seat sofa", "No", "The frame is one unit and only the feet unscrew"],
+        [
+          "Glass-top dining table",
+          "Top off, base whole",
+          "The glass travels flat and padded; the base usually fits as it is",
+        ],
+        [
+          "Particleboard chest or bookcase",
+          "Only if it must",
+          "The fittings grip the board once, so the panels rarely sit square again",
+        ],
+        ["Bench-frame office desk", "Yes", "Steel legs and beams come off with one hex key"],
+        [
+          "Upholstered armchair",
+          "No",
+          "Nothing detaches except the feet, and the frame is stapled",
+        ],
+      ],
+      caption:
+        "The quick decision for the eight pieces that come up most often in a Dubai clear-out.",
+    },
+    { kind: "h2", text: "The Tools That Cover Almost Every Piece" },
+    {
+      kind: "ul",
+      items: [
+        "A hex key set, which fits most bed frames, desks and flat-pack fittings.",
+        "One Phillips and one flat screwdriver, both full size rather than a precision set.",
+        "An adjustable spanner or a small socket set for bolted timber and steel.",
+        "Pliers, for the bolt that turns with the nut and for pulling staples.",
+        "A utility knife for fabric backing, cable ties and taped joints.",
+        "A rubber mallet, which separates a dowelled joint that a hammer would split.",
+        "A torch, because the fixings holding a wardrobe together sit inside the carcass.",
+        "Freezer bags and a marker for the fittings, plus cardboard or a blanket to work on.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A cordless driver is quicker on steel bolts and dangerous on old particleboard, where it strips a thread before you hear it happen. Anything turning into board is worth doing by hand.",
+      ],
+    },
+    { kind: "h2", text: "The Order to Work In" },
+    {
+      kind: "ol",
+      items: [
+        "Empty every drawer and shelf, including the bottom drawer nobody has opened in a year.",
+        "Slide the drawers out and lift the loose shelves clear, then stand them flat against a wall.",
+        "Lift off any glass, mirror or stone top next, and lay it flat on cardboard rather than leaning it.",
+        "Unhook the doors at their hinges while the carcass is still square and holding its shape.",
+        "Release anything fixing the piece to the wall, such as an anti-tip bracket or a hanging cleat.",
+        "Lower a tall unit onto its back on a blanket before touching a structural fixing.",
+        "Undo the visible fixings from the top down, keeping one hand on the panel you are freeing.",
+        "Take the thin back panel off last, because that panel is what keeps a cabinet square while you work.",
+        "Stack the panels flat, largest at the bottom, clear of the route the crew will walk.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The back panel is the step people get wrong. It looks like the least important part of a wardrobe and it is the part doing the bracing, so removing it early leaves you holding a unit that wants to fold sideways.",
+      ],
+    },
+    { kind: "h2", text: "What Comes Apart Cleanly, and What Does Not" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Bolted timber",
+          text: "Beds, bench desks and older wardrobes are bolted through solid timber. They come apart and go back together as many times as you like, which is why these are the pieces worth dismantling for a move or a donation.",
+        },
+        {
+          label: "Cam fittings and dowels",
+          text: "The cam lock used in most flat-pack furniture bites into the board once. Expect a chest to come apart in ten minutes and never sit properly square again.",
+        },
+        {
+          label: "Welded steel",
+          text: "Bed bases, shelving and rack frames have nothing to undo. They travel as they are, and go out through the metal stream rather than as furniture.",
+        },
+        {
+          label: "Upholstered frames",
+          text: "A sofa or armchair is fabric stapled over a timber frame. Past unscrewing the feet, taking one apart is demolition that leaves you with foam, staples and a worse problem than you started with.",
+        },
+        {
+          label: "Glass and stone",
+          text: "Table tops, mirrored doors and glass shelves detach easily and break just as easily. Two people, gloves, carried flat, never balanced on edge.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/how-to-disassemble-furniture-before-disposal-dubai-stacked-panels.webp",
+      alt: "Stack of curved timber panels resting on a polished wooden table top beside a part-built side table in a workshop",
+      caption:
+        "Panels stacked flat take a fraction of the floor space an assembled unit does, which is the whole point of dismantling before a collection.",
+    },
+    { kind: "h2", text: "Doing It Inside a Dubai Apartment" },
+    {
+      kind: "p",
+      spans: [
+        "Almost nobody here has a garage or a workshop to do this in, so the work happens in the room the furniture already stands in. That shapes how it is done.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Put cardboard or a blanket under the work. Floors here are usually tile, marble or polished stone, and a dropped bolt chips them.",
+        "Keep the noisy part to daytime hours. Managed buildings set quiet periods and a mallet carries straight through a party wall.",
+        "Do not work in the corridor, the lift lobby or the stairwell. Most buildings treat common areas as off limits and security will stop it.",
+        "Leave the balcony out of it in summer. Metal fittings left in direct sun get too hot to hold and adhesives soften.",
+        "Bag the dust as you go. Old board and foam shed more than people expect, and there is nowhere outdoors to sweep it.",
+        "Finish before the lift slot opens. A booked service lift window is for carrying, not for dismantling.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the building requires the collection to be logged and the lift reserved, the piece needs to be in parts before that window starts. Losing the slot to a wardrobe still standing in the bedroom is the most common way a one-visit job becomes two.",
+      ],
+    },
+    { kind: "h2", text: "Keep the Fixings Together, or Do Not Keep Them" },
+    {
+      kind: "p",
+      spans: [
+        "The ten minutes after a piece comes apart decide whether it is still a donation, a resale or just a stack of board.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "One bag per piece of furniture, never one bag for the whole house.",
+        "Tape the bag to the inside face of the largest panel, where it cannot snag on a doorway.",
+        "Photograph the piece assembled before you start, then photograph each joint as it opens.",
+        "Keep the assembly leaflet if you still have it, and write the model name on the bag if you do not.",
+        "Count the parts against your photograph before anything leaves the room.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For a piece going out for disposal none of this matters. For a piece going to a charity, a buyer or into storage, that bag is most of what the piece is worth. The same applies to ",
+        {
+          text: "items you are selling on rather than clearing",
+          href: "/blog/selling-decluttered-items-dubai",
+        },
+        ", where a missing set of bolts is what turns a sale into a collection.",
+      ],
+    },
+    { kind: "h2", text: "When to Leave It Assembled" },
+    {
+      kind: "ul",
+      items: [
+        "It is being donated or sold. A charity or a buyer wants something usable, and most collections will not take a piece in parts.",
+        "It is old, veneered or joinery-built. Pieces built with glued joints rather than fittings are damaged by being forced apart.",
+        "It already clears the narrowest point on the route out.",
+        "It is glass-heavy and you are working alone.",
+        "A crew is coming anyway and carries the tools for it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dismantling is part of the job on a booked collection. Our ",
+        { text: "furniture removal Dubai", href: "/services/furniture-removal-dubai" },
+        " crews take pieces apart in the room as a matter of course, and the time it takes is one of the things that shapes the ",
+        { text: "price of the collection", href: "/blog/furniture-removal-cost-dubai" },
+        " rather than an extra line on it.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Dismantle only when the piece will not clear the narrowest point on the route out.",
+    "Bolted timber comes apart and goes back together; cam-fitted board does not.",
+    "Take glass and mirror off first and carry them flat, never on edge.",
+    "One labelled bag of fittings per piece is what keeps a donation or a sale viable.",
+    "Common areas are off limits for the work in most Dubai buildings, so it happens in the room.",
+  ],
+  faqs: [
+    {
+      q: "Do I have to take furniture apart before a junk removal collection?",
+      a: "No. Crews dismantle on site as part of a booked collection and carry the tools for it. Taking a piece apart yourself is worth doing only when you want the room clear beforehand, or when the piece has to travel in a lift with a short booked window.",
+    },
+    {
+      q: "Will a flat-pack wardrobe go back together after it is dismantled?",
+      a: "Rarely with its original strength. The cam fittings used in particleboard furniture cut their own seat in the board and grip properly once, so a rebuilt unit tends to rack and sag. Treat a flat-pack piece as a one-way job unless it is bolted through solid timber.",
+    },
+    {
+      q: "What tools do I need to take most furniture apart?",
+      a: "A hex key set, a Phillips and a flat screwdriver, an adjustable spanner and a pair of pliers handle the large majority of household furniture. Add a rubber mallet for dowelled joints and a torch for the fixings hidden inside a carcass.",
+    },
+    {
+      q: "How do I take a bed apart on my own?",
+      a: "Strip the mattress and slats off first, then unbolt the side rails from the headboard and footboard while the frame is still standing. Bag the bolts, stand the panels flat against a wall, and leave the headboard whole because it is usually one piece.",
+    },
+    {
+      q: "Can I dismantle furniture in the corridor or the stairwell?",
+      a: "Usually not. Most Dubai buildings treat corridors, lobbies and stairwells as common areas where contractors and residents are not allowed to work or stage items, and building security will stop it. Do the work inside the property and carry the parts out.",
+    },
+    {
+      q: "Does dismantling furniture make the collection cheaper?",
+      a: "Sometimes, indirectly. It can shorten the time a crew spends on site, which is one of the factors in a flat price, but it does not change how much space the pieces take in the vehicle. Volume and access still drive the number.",
+    },
+    {
+      q: "What should I do with the screws and brackets afterwards?",
+      a: "Bag them per piece, label the bag with the item name, and tape it to the inside of the largest panel. If the furniture is going for disposal rather than reuse, the fittings can go with the load as mixed metal.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Dismantling is a means to an end, not a step every clear-out needs. The measurement of the route decides it: a piece that fits should travel whole, and a piece that does not should come apart in the room, in the right order, with its fittings kept together.",
+    ],
+    [
+      "Where a piece is heavy, awkward or built into the space it stands in, the safer answer is to leave it to the crew that is already coming. A ",
+      { text: "junk removal Dubai", href: "/services/junk-removal-dubai" },
+      " team arrives with the tools, the protection for the floor and enough hands to carry a panel down a stairwell without anybody getting hurt.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup and Let the Crew Take It Apart",
+    paragraphs: [
+      [
+        "Send us a photo of the piece and the room it stands in, and we will confirm what needs dismantling before we arrive. Our crews bring the tools, protect the floor and the walls, and carry every part out in one visit. Call us or message on WhatsApp to book a pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "furniture removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "junk removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "house and villa clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "sofa removal Dubai", slug: "sofa-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina apartment collections", slug: "dubai-marina" },
+    { anchor: "JVC furniture pickups", slug: "jvc" },
+    { anchor: "Business Bay tower clearances", slug: "business-bay" },
+    { anchor: "Arabian Ranches villa clearances", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "heavy-furniture-removal-without-lift-dubai",
+    "furniture-removal-cost-dubai",
+    "junk-removal-access-and-parking-dubai",
+  ],
+};
+
+export const antiqueFurnitureDisposalAndValuationDubai: BlogPost = {
+  slug: "antique-furniture-disposal-and-valuation-dubai",
+  title: "Antique Furniture in Dubai: Valuing It Before You Clear It",
+  excerpt:
+    "An old piece is either worth appraising or worth clearing, and the difference shows in the joints, the screws and the underside. How to check before anything leaves the room.",
+  seoTitle: "Antique Furniture Disposal & Valuation in Dubai",
+  seoDescription:
+    "How to tell an antique from a reproduction before you clear it, what a valuation needs from you, what Dubai's climate does to old timber, and the routes out.",
+  featuredImage: "/blog/antique-furniture-disposal-and-valuation-dubai-featured.webp",
+  featuredImageAlt:
+    "Warm-toned antique wooden chest of drawers with brass keyhole plates and a carved cornice standing beside a bright window",
+  category: "Guides",
+  tags: [
+    "antique furniture disposal Dubai",
+    "antique furniture valuation Dubai",
+    "vintage furniture Dubai",
+    "old furniture removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-09-09",
+  intro:
+    "An inherited sideboard, a carved chest bought years ago in a souk, a dressing table that came with a shipping container from another posting: at some point somebody has to decide whether it is worth something or just in the way. This guide covers the checks that separate a genuine antique from a reproduction, what a valuation needs from you, what Dubai's climate has already done to old timber, and the routes out once the decision is made.",
+  quickAnswer:
+    "Before disposing of antique furniture in Dubai, check the drawer joints, the screws and the unfinished underside for real signs of age, then get an opinion on value from photographs while the piece is still standing where it is. Genuinely old pieces go to dealers, auction or consignment; reproductions and badly damaged pieces are cleared like any other furniture.",
+  body: [
+    { kind: "h2", text: "Is It Antique, or Just Old?" },
+    {
+      kind: "p",
+      spans: [
+        "In the trade, antique usually means roughly a hundred years old or more, and vintage covers anything younger that has acquired some collectability. Neither word means valuable on its own. Value comes from condition, maker, rarity and whether anyone currently collects that type of furniture.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Most of the furniture in Dubai homes that reads as antique is a reproduction. Heavily carved dark wood pieces, colonial-style sideboards and painted chests are made in large numbers for the regional market and were sold new to their first owner. That does not make them bad furniture. It does mean the piece is likely to be worth what someone will pay for it as second-hand furniture rather than as an antique.",
+      ],
+    },
+    { kind: "h2", text: "Five Checks You Can Do in Ten Minutes" },
+    {
+      kind: "ol",
+      items: [
+        "Pull a drawer right out and look at the joints where the side meets the front. Hand-cut dovetails are slightly uneven and few in number; machine-cut ones are identical and evenly spaced.",
+        "Look at the parts nobody was meant to see. An older piece is usually unfinished inside and underneath, and that raw timber ages to a different colour from the polished front.",
+        "Check a screw. Older screws have off-centre slots, blunt tips and irregular threads; a uniform Phillips or Pozidriv head is modern.",
+        "Look at the saw marks on the back panel or the drawer bottoms. Straight parallel marks and circular arcs come from different eras of cutting.",
+        "Check whether you are looking at solid timber or veneer over board, which shows at the edges and around any chip.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "None of these is proof by itself. Together they are enough to sort a piece worth photographing for a dealer from one to put on the next collection, which is the only decision you need to make today.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["What you are looking at", "Points to genuine age", "Points to a reproduction"],
+      rows: [
+        [
+          "Drawer joints",
+          "Few dovetails, slightly uneven, cut by hand",
+          "Many identical dovetails, evenly spaced",
+        ],
+        [
+          "Underside and back",
+          "Raw timber, unfinished, aged to its own colour",
+          "Sanded and finished all over in one tone",
+        ],
+        [
+          "Screws",
+          "Off-centre slots, blunt tips, irregular threads",
+          "Uniform Phillips or Pozidriv heads throughout",
+        ],
+        [
+          "Surface",
+          "Solid timber with wear where hands have rested",
+          "Veneer over board, with little genuine wear",
+        ],
+        [
+          "Hardware",
+          "Cast handles worn at the pull, old fixings",
+          "Light modern castings, identical across the piece",
+        ],
+        [
+          "Shape",
+          "Panels moved slightly out of square over time",
+          "Everything square, tight and even",
+        ],
+      ],
+      caption:
+        "No single row settles the question. Three or four rows pointing the same way usually do.",
+    },
+    {
+      kind: "image",
+      src: "/blog/antique-furniture-disposal-and-valuation-dubai-drawer-handle.webp",
+      alt: "Close-up of an ornate cast brass drop handle mounted on the front of an aged polished wooden drawer",
+      caption:
+        "Original hardware is part of what is being valued. Replacing tired handles before a sale usually costs more than it gains.",
+    },
+    { kind: "h2", text: "What Dubai's Climate Has Already Done to It" },
+    {
+      kind: "p",
+      spans: [
+        "Old timber moves with moisture, and a home here swings between humid outdoor air and dry conditioned indoor air all year. Several things follow from that, and a valuer will look for all of them.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Loose joints, because old glues dry out and open in a permanently air-conditioned room.",
+        "Lifting or bubbling veneer, most often on the side facing a window or sitting under an air-conditioning outlet.",
+        "A white bloom or haze on a polished surface, which comes from moisture in the finish rather than from damage to the timber.",
+        "Bleaching and colour loss on whichever face has taken years of direct sun.",
+        "Signs of insect activity in a piece that has been stored in an unconditioned store room or garage.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "None of these automatically writes a piece off. Restorers price surface problems differently from structural ones, and a loose joint on a good piece is a repair rather than a reason to clear it.",
+      ],
+    },
+    { kind: "h2", text: "Getting a Value Before the Piece Moves" },
+    {
+      kind: "p",
+      spans: [
+        "A valuation is built from evidence, and all of that evidence is easiest to capture while the piece is still standing where it has always stood. Gather it before you start moving anything.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Photographs of the whole piece from the front and each side, in daylight rather than under a ceiling spot.",
+        "Close photographs of the drawer joints, the hardware, the underside and the back.",
+        "Any label, stamp, maker's mark, paper sticker or serial number, photographed as it is.",
+        "Full measurements, since size affects both value and who can physically take it.",
+        "What you know about where it came from and when, however vague.",
+        "An honest note of every repair, replacement handle and area of damage.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not clean it back, re-polish it or replace the handles first. Stripping an original surface or swapping original hardware for new is the most common way people reduce the value of a piece in the week before they try to sell it. Dealers, auction specialists and restorers will nearly always give an opinion from photographs before seeing anything in person, which is enough to decide whether the piece leaves as a sale or as a collection.",
+      ],
+    },
+    { kind: "h2", text: "The Routes Out, by What the Piece Is Worth" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Specialist dealer",
+          text: "The fastest route for a genuine piece. A dealer buys outright at trade price and usually arranges collection, so you trade some value for certainty and speed.",
+        },
+        {
+          label: "Auction or consignment",
+          text: "The highest ceiling and the slowest. Expect a commission, a wait for the right sale, and no guarantee the piece meets its estimate.",
+        },
+        {
+          label: "Private sale",
+          text: "Listing it yourself reaches the most buyers for mid-value pieces. Budget your own time for messages, viewings and a buyer who needs to arrange transport for something heavy.",
+        },
+        {
+          label: "Restoration first",
+          text: "Worth it only when the repair cost sits well below what the repair adds. Get that quoted before committing, not after the piece is in a workshop.",
+        },
+        {
+          label: "Charity donation",
+          text: "The right home for a sound, presentable piece with no collector market. It has to be clean, structurally sound and something a charity can realistically move.",
+        },
+        {
+          label: "Collection and disposal",
+          text: "For reproductions in poor condition, water or insect damaged pieces, and anything nobody is buying. Timber, metal fittings and glass are separated after collection.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Departing residents run out of time long before they run out of options, which is why the valuation question belongs at the start of a move rather than in the final week. The same sequencing applies to ",
+        {
+          text: "everything else being sold before a departure",
+          href: "/blog/selling-everything-before-leaving-dubai",
+        },
+        ", and pieces that find no buyer still need somewhere to go.",
+      ],
+    },
+    { kind: "h2", text: "Moving an Old Piece Without Damaging It" },
+    {
+      kind: "p",
+      spans: [
+        "Old furniture fails in predictable places when it is moved, and almost all of it is avoidable.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Empty it and carry the drawers separately. An old carcass was never designed to be lifted with its contents inside.",
+        "Lift from the solid base of the carcass, never by a top, an apron, a handle or a leg.",
+        "Tie doors closed with soft cotton tape or padding rather than adhesive tape, which lifts a fragile old finish when it comes off.",
+        "Wrap in blankets, not directly in plastic sheeting, because plastic traps humidity against the surface in a hot vehicle.",
+        "Take mirrors off dressing tables and wardrobes before the piece moves, and carry the glass flat.",
+        "Do not force a joinery-built piece apart to make it fit through a door. Pieces built with glued joints are damaged by it, unlike modern bolted furniture.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Where a piece genuinely will not clear the route, the ",
+        {
+          text: "guide to dismantling furniture before disposal",
+          href: "/blog/how-to-disassemble-furniture-before-disposal-dubai",
+        },
+        " covers which construction types survive it. Antiques are firmly on the list that does not.",
+      ],
+    },
+    { kind: "h2", text: "When It Is Just Old Furniture" },
+    {
+      kind: "p",
+      spans: [
+        "Plenty of large, dark, carved furniture has no market at all. Tastes moved on, the pieces are heavy, and the cost of moving one across the city is more than anybody will pay for it. Being honest about that early saves weeks of waiting for a buyer who is not coming.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "At that point it is a collection like any other. Sound pieces are set aside for ",
+        { text: "donation and reuse", href: "/blog/junk-recycling-donation-dubai" },
+        ", and pieces that are past use are separated into timber, metal fittings and glass. Our ",
+        {
+          text: "old furniture removal",
+          href: "/blog/old-furniture-removal-dubai",
+        },
+        " crews handle both outcomes in the same visit, which matters when a villa holds a mix of the two.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Antique means roughly a century old; value comes from condition, maker and demand, not age alone.",
+    "The drawer joints, the screws and the unfinished underside tell you more than the carving on the front.",
+    "Capture photographs, measurements and any maker's mark before the piece is moved or cleaned.",
+    "Cleaning back an original surface or swapping original handles usually costs more value than it adds.",
+    "Reproductions in poor condition are a collection, not a valuation, and are cleared like any other furniture.",
+  ],
+  faqs: [
+    {
+      q: "How can I tell if my furniture is a genuine antique or a reproduction?",
+      a: "Look at the parts that were never meant to be seen. Uneven hand-cut dovetails, unfinished timber inside and underneath, irregular old screws and inconsistent saw marks point to genuine age, while identical machine-cut joints and uniform modern screws point to a reproduction.",
+    },
+    {
+      q: "Should I restore an old piece before selling it in Dubai?",
+      a: "Usually not without advice. Stripping or re-polishing an original surface and replacing original hardware often removes more value than the improved appearance adds, so get an opinion on the piece as it stands before any work is done to it.",
+    },
+    {
+      q: "Where can I get antique furniture valued in Dubai?",
+      a: "Antique dealers, auction houses and furniture restorers all give opinions on value, and most will do a first assessment from photographs. Send clear daylight photographs of the whole piece, the drawer joints, the hardware and any maker's mark, along with the measurements.",
+    },
+    {
+      q: "Does Dubai's humidity damage antique furniture?",
+      a: "It changes it over time. The swing between humid outdoor air and dry conditioned indoor air opens old glued joints, lifts veneer and can leave a white bloom on a polished surface. These are usually restorable surface problems rather than structural failure.",
+    },
+    {
+      q: "Will a charity take an antique piece of furniture?",
+      a: "Charities accept furniture that is clean, structurally sound and practical to move, whatever its age. A heavy carved sideboard is often declined because it is difficult to transport and hard to place, so ask before arranging anything.",
+    },
+    {
+      q: "What happens to an old piece that has no resale value?",
+      a: "It is collected like any other furniture and separated afterwards, with timber, metal fittings and glass going to different streams. Sound pieces are set aside for donation or reuse first rather than being broken down.",
+    },
+    {
+      q: "Can antique furniture be taken apart to get it out of an apartment?",
+      a: "It should not be. Older pieces are built with glued and jointed construction rather than bolts, so forcing one apart causes damage that costs more than the access problem it solves. Doors, drawers and mirrors come off, and the carcass travels whole.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The decision on an old piece is usually made in the first ten minutes, by somebody kneeling down with a torch looking at a drawer. Either the evidence of real age is there and it is worth an opinion from a specialist, or it is not and the piece can be cleared with everything else.",
+    ],
+    [
+      "What matters is doing the looking before the lifting. Once a piece has been cleaned back, re-handled or forced through a doorway, whatever value it held is already gone. When the answer is that it is ordinary furniture, an ",
+      { text: "old furniture removal", href: "/services/furniture-removal-dubai" },
+      " booking clears it without any of the drama.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for the Pieces That Are Not Selling",
+    paragraphs: [
+      [
+        "Once the valuable pieces are placed, we clear the rest. Send photographs of what is left and we will confirm a flat price and a slot, including careful handling for older items being carried down from an apartment. Call us or message on WhatsApp to arrange collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "furniture removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "house and villa clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "junk removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "sofa removal Dubai", slug: "sofa-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Jumeirah villa clearances", slug: "jumeirah" },
+    { anchor: "Umm Suqeim collections", slug: "umm-suqeim" },
+    { anchor: "Palm Jumeirah furniture pickups", slug: "palm-jumeirah" },
+    { anchor: "Emirates Hills clearances", slug: "emirates-hills" },
+  ],
+  relatedArticles: [
+    "selling-decluttered-items-dubai",
+    "donating-decluttered-items-dubai",
+    "how-to-dispose-of-old-furniture-in-dubai",
+  ],
+};
+
+export const hazardousComponentsInOldAppliancesDubai: BlogPost = {
+  slug: "hazardous-components-in-old-appliances-dubai",
+  title: "Hazardous Components in Old Appliances: What Is Inside One",
+  excerpt:
+    "An old appliance is mostly steel with a few genuinely dangerous parts buried in it. What those parts are, which machines carry them, and why stripping one at home goes wrong.",
+  seoTitle: "Hazardous Components in Old Appliances in Dubai",
+  seoDescription:
+    "Refrigerant, capacitors, mercury switches and lithium cells make an old appliance e-waste, not scrap. What is inside each type and how to hand one over safely.",
+  featuredImage: "/blog/hazardous-components-in-old-appliances-dubai-featured.webp",
+  featuredImageAlt:
+    "Discarded white enamel appliance casing tipped on its side among broken timber against a weathered wooden wall",
+  category: "Guides",
+  tags: [
+    "hazardous appliance components",
+    "old appliance disposal Dubai",
+    "refrigerant recovery Dubai",
+    "appliance safety Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-09-09",
+  intro:
+    "A dead fridge or a retired microwave looks like a steel box on wheels, and most of it is exactly that. The reason neither can be treated as scrap metal is the small proportion that is not: sealed gas, stored electrical charge, and in older machines a few components that later designs removed. This guide covers what is inside each type of appliance, which parts matter, and what that means when you hand one over.",
+  quickAnswer:
+    "Old appliances carry refrigerant and compressor oil in anything that cools, capacitors that hold a charge long after the plug is out, mercury switches in some older units, blowing agents trapped in insulation foam, and lithium cells in cordless and smart models. Those components are why an appliance is processed as electrical waste rather than as scrap metal.",
+  body: [
+    { kind: "h2", text: "Why an Appliance Is Not Just a Metal Box" },
+    {
+      kind: "p",
+      spans: [
+        "By weight, a washing machine or a fridge is overwhelmingly steel, aluminium, copper and plastic, all of which are straightforwardly recyclable. The handling rules exist for the remaining few percent, and that small fraction decides the route the whole machine takes.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The practical consequence for a household is simple. An appliance goes out whole, to somebody equipped to open it, rather than being taken apart at home for the copper inside it.",
+      ],
+    },
+    { kind: "h2", text: "Refrigerant and Compressor Oil" },
+    {
+      kind: "p",
+      spans: [
+        "Anything that cools has a sealed refrigerant circuit: fridges, freezers, wine coolers, water dispensers, ice makers, air conditioners, dehumidifiers and heat-pump tumble dryers. The gas sits under pressure in copper and aluminium pipework, and the compressor at the bottom holds oil that has been circulating with it for years.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cutting, crushing or dropping that circuit releases both at once. This is why a cooling appliance is degassed by someone with recovery equipment before the shell goes anywhere near a shredder, and why a crew will not accept a fridge that has already had its pipework cut. The same applies to a wall unit taken off a bracket during an ",
+        {
+          text: "air conditioner removal",
+          href: "/blog/air-conditioner-removal-dubai",
+        },
+        ", where the disconnection is a separate job from the collection.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Never cut, saw or pull the pipework at the back or underneath a cooling appliance.",
+        "Keep the unit upright in transit and while it waits, so oil stays in the compressor.",
+        "Do not remove the compressor for scrap value; it is the part that holds the oil.",
+        "Say so when booking if a unit has already been damaged or has visible oil around the base.",
+      ],
+    },
+    { kind: "h2", text: "Capacitors: Charge That Outlives the Plug" },
+    {
+      kind: "p",
+      spans: [
+        "A capacitor stores electrical energy, and it does not stop storing it when the appliance is unplugged. The high-voltage capacitor inside a microwave is the example worth knowing: it can hold a dangerous charge with the machine switched off, unplugged and cold, which is why opening a microwave casing at home is one of the few genuinely serious risks in a household clear-out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Smaller motor-run capacitors sit in washing machines, tumble dryers, air conditioners, pool pumps and extractor fans. They hold far less energy than a microwave's, and they are still not something to open a casing for. In older equipment they are also oil-filled, which is a second reason they are removed by hand at a processing facility rather than crushed with the shell.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/hazardous-components-in-old-appliances-dubai-stacked-microwaves.webp",
+      alt: "Stack of old microwave ovens and countertop cookers with dusty glass doors piled against a wooden plank wall",
+      caption:
+        "Microwaves are the appliance people are most tempted to open and the one that most deserves being left sealed.",
+    },
+    { kind: "h2", text: "What Older Machines Carry That New Ones Do Not" },
+    {
+      kind: "p",
+      spans: [
+        "Age is the strongest single predictor of what is inside an appliance. The older the machine, the more likely it contains a component that later designs replaced.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Mercury switches",
+          text: "Used as tilt and level switches in some older freezers, thermostats and appliance door mechanisms. The mercury sits in a sealed glass ampoule that has to be separated by hand rather than shredded.",
+        },
+        {
+          label: "Oil-filled components",
+          text: "Older capacitors and transformers were built around insulating oils that are handled as hazardous rather than tipped out with a wash-down.",
+        },
+        {
+          label: "Circuit boards",
+          text: "Almost every appliance built in the last thirty years has at least one board, carrying lead solder and a mix of recoverable metals. Boards are separated and routed to electrical waste processing.",
+        },
+        {
+          label: "Insulation foam",
+          text: "The foam sandwiched inside a fridge or freezer wall holds the agent used to blow it. That is one of the reasons the cabinet is processed in an enclosed facility rather than broken up in the open.",
+        },
+        {
+          label: "Lamp and display components",
+          text: "Older oven, fridge and extractor lighting, and the backlights in appliance displays, are separated from the metal along with the boards.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Batteries Inside Modern Appliances" },
+    {
+      kind: "p",
+      spans: [
+        "The newer failure mode is the opposite of the old one. Cordless vacuums, robot vacuums and mops, cordless garden tools, smart speakers, appliance control panels with backup cells and a growing list of kitchen gadgets all carry a lithium pack that has to come out before anything else happens to the machine.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A crushed or punctured lithium cell is a fire risk in a truck, a store room or a processing line, which is why a swollen pack is treated as a hazard in its own right. If a battery in an appliance has swollen, leaked or been damaged, say so at the point of booking and keep the item somewhere cool and clear of anything flammable until it is collected. The routes for the cells themselves are covered in the ",
+        { text: "battery disposal guide", href: "/blog/battery-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "What Is Inside What" },
+    {
+      kind: "table",
+      headers: ["Component", "Found in", "Why it matters", "What happens to it"],
+      rows: [
+        [
+          "Refrigerant and compressor oil",
+          "Fridges, freezers, air conditioners, water coolers, dehumidifiers",
+          "Under pressure and released if the circuit is cut",
+          "Recovered before the cabinet is processed",
+        ],
+        [
+          "High-voltage capacitor",
+          "Microwaves",
+          "Holds a dangerous charge after unplugging",
+          "Discharged by trained handlers, never at home",
+        ],
+        [
+          "Motor-run capacitor",
+          "Washers, dryers, air conditioners, pumps, fans",
+          "Stored charge, and oil-filled in older units",
+          "Removed by hand at the processing stage",
+        ],
+        [
+          "Mercury switch",
+          "Some older freezers and thermostats",
+          "Toxic if the glass ampoule is broken",
+          "Separated manually before shredding",
+        ],
+        [
+          "Lithium cells",
+          "Cordless and robot vacuums, smart panels, gadgets",
+          "Fire risk if crushed, punctured or already swollen",
+          "Removed first and sent to battery recycling",
+        ],
+        [
+          "Insulation foam",
+          "Fridges and freezers",
+          "Holds the agent used to blow the foam",
+          "Handled in an enclosed facility, not broken up outdoors",
+        ],
+        [
+          "Circuit boards",
+          "Almost every powered appliance",
+          "Lead solder alongside recoverable metals",
+          "Routed to electrical waste processing",
+        ],
+      ],
+      caption:
+        "Seven components and where they turn up. Only the last two are present in nearly everything.",
+    },
+    { kind: "h2", text: "What This Means When You Hand One Over" },
+    {
+      kind: "p",
+      spans: [
+        "One rule covers most of it: hand the appliance over whole. Stripping one for the copper inside releases the parts that make it hazardous and lowers what the machine is worth at a processing facility at the same time. Past that, the preparation runs in a short order.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Unplug it at the wall and leave the cable attached rather than cutting it off.",
+        "Empty it, wipe it out and let it dry, particularly a fridge that has been off for days in the heat.",
+        "Stand it upright, and keep it upright from the moment it is moved until it is loaded.",
+        "Take the door off a fridge or freezer, or tape it shut, if it will stand anywhere children can reach it.",
+        "Move it into shade rather than direct summer sun while it waits for collection.",
+        "Tell the crew at the booking stage about anything leaking, swollen or already damaged, rather than on the day.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Household chemicals are a separate question from the appliance itself, and the two often turn up in the same store room. Cleaning products, solvents and similar items follow the route in the ",
+        {
+          text: "hazardous household waste guide",
+          href: "/blog/hazardous-household-waste-disposal-dubai",
+        },
+        " rather than travelling inside an appliance being collected.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For the collection itself, our ",
+        { text: "appliance disposal Dubai", href: "/services/appliance-disposal-dubai" },
+        " crews take the unit as it stands and route it whole, which is the only handling most households ever need to think about.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Anything that cools carries pressurised refrigerant and compressor oil in a sealed circuit.",
+    "A microwave capacitor can hold a dangerous charge long after the appliance is unplugged.",
+    "Older machines are the ones most likely to contain mercury switches and oil-filled components.",
+    "Cordless and smart appliances carry lithium cells that must be removed before processing.",
+    "Hand appliances over whole; stripping one at home releases exactly what makes it hazardous.",
+  ],
+  faqs: [
+    {
+      q: "Why can't an old fridge be treated as scrap metal?",
+      a: "Because of the sealed refrigerant circuit, the oil in the compressor and the blowing agent held in the insulation foam. All three have to be dealt with before the cabinet is shredded, so a fridge goes to an appliance route rather than straight to a metal yard.",
+    },
+    {
+      q: "Is it dangerous to open a microwave that is unplugged?",
+      a: "Yes. The high-voltage capacitor inside can hold a dangerous charge with the appliance switched off, unplugged and cold. There is no safe reason for a household to open a microwave casing, whatever the age or condition of the unit.",
+    },
+    {
+      q: "Can I remove the copper from an old appliance before disposal?",
+      a: "No. Cutting into a cooling appliance releases refrigerant and compressor oil, and opening a casing exposes stored charge in the capacitors. Removing parts also lowers what the machine is worth at a processing facility, so there is nothing to gain.",
+    },
+    {
+      q: "Do old air conditioners contain the same hazards as fridges?",
+      a: "Largely yes. A split or window unit has the same pressurised refrigerant circuit, compressor oil and capacitors, which is why disconnection is done by a technician and collection is a separate step from the disconnection itself.",
+    },
+    {
+      q: "What should I do with an appliance that has a swollen battery?",
+      a: "Keep it somewhere cool, away from anything flammable, and do not attempt to remove or charge the pack. Mention the swollen battery when booking the collection so the item is handled separately from the rest of the load.",
+    },
+    {
+      q: "Does a broken appliance need different handling from a working one?",
+      a: "For collection, no. What changes is the destination: a working appliance may be reused, while a broken one goes for processing. Damage to a cooling circuit is the exception, because a cut or leaking pipe needs to be flagged before the unit is moved.",
+    },
+    {
+      q: "Is it safe to leave an old fridge on a balcony until collection day?",
+      a: "It is better kept indoors or in shade. Direct summer sun heats the cabinet and its sealed circuit unnecessarily, and a fridge left where children can reach it should have the door removed or taped shut regardless of where it is standing.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Almost everything inside an old appliance is ordinary material with an ordinary recycling route. The exceptions are few, specific and concentrated in the parts a household has no reason to reach: a sealed gas circuit, a charged capacitor, a hand-sized battery pack and a circuit board.",
+    ],
+    [
+      "Knowing which machine carries which of those is enough. The handling itself belongs to whoever opens the casing, and for a household the safe version of this job is short: keep it whole, keep it upright, and say what is wrong with it when booking a ",
+      { text: "junk removal Dubai", href: "/services/junk-removal-dubai" },
+      " collection.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for an Old Appliance",
+    paragraphs: [
+      [
+        "Send a photo of the appliance and tell us where it stands, and we will confirm a flat price and a collection slot. Fridges, freezers, washers, microwaves and cordless machines are all collected whole and routed for proper processing. Call us or message on WhatsApp to book a pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "appliance disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "junk removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "waste removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "same-day junk removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina appliance pickups", slug: "dubai-marina" },
+    { anchor: "JLT collections", slug: "jlt" },
+    { anchor: "Dubai Hills Estate villa collections", slug: "dubai-hills-estate" },
+    { anchor: "Business Bay pickups", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "refrigerator-removal-dubai",
+    "battery-disposal-dubai",
+    "hazardous-household-waste-disposal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  howToDisassembleFurnitureBeforeDisposalDubai,
+  antiqueFurnitureDisposalAndValuationDubai,
+  hazardousComponentsInOldAppliancesDubai,
   isJunkRemovalWorthTheMoneyDubai,
   howLongDoesJunkRemovalTakeDubai,
   junkRemovalAccessAndParkingDubai,
