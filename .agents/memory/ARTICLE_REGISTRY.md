@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 191 |
-| Published Articles | 191 |
+| Total Articles | 194 |
+| Published Articles | 194 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 32.8% (164 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 33.4% (167 / 500) |
 
-**Why "Completion Percentage" isn't just 191/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 191 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **164** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 164/500 as the honest "roadmap progress" figure; use 191 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 194/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 194 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **167** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 167/500 as the honest "roadmap progress" figure; use 194 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -239,6 +239,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-189 | how to disassemble furniture before disposal | how-to-disassemble-furniture-before-disposal-dubai | C02 | Published | 2026-09-09 | 2026-09-09 | 1,671 |
 | ART-190 | antique furniture disposal and valuation dubai | antique-furniture-disposal-and-valuation-dubai | C02 | Published | 2026-09-09 | 2026-09-09 | 1,654 |
 | ART-191 | hazardous components in old appliances | hazardous-components-in-old-appliances-dubai | C03 | Published | 2026-09-09 | 2026-09-09 | 1,463 |
+| ART-192 | valuing items before house clearance | valuing-items-before-house-clearance-dubai | C04 | Published | 2026-09-10 | 2026-09-10 | 1,539 |
+| ART-193 | house clearance mistakes to avoid | house-clearance-mistakes-to-avoid-dubai | C04 | Published | 2026-09-10 | 2026-09-10 | 1,492 |
+| ART-194 | office decluttering for productivity | office-decluttering-for-productivity-dubai | C05 | Published | 2026-09-10 | 2026-09-10 | 1,467 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -7617,6 +7620,85 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-190 Inline | A close-up of an ornate cast brass drop handle on the front of an aged polished wooden drawer | Priority 2 (sourced) — Pexels photo `19052812`, Pexels License | `public/blog/antique-furniture-disposal-and-valuation-dubai-drawer-handle.webp` (70KB, 1400×788) | "Close-up of an ornate cast brass drop handle mounted on the front of an aged polished wooden drawer" | `antique-furniture-disposal-and-valuation-dubai-drawer-handle.webp` |
 | ART-191 Featured | A discarded white enamel appliance casing tipped on its side among broken timber against a weathered wooden wall | Priority 2 (sourced) — Pexels photo `30405805`, Pexels License | `public/blog/hazardous-components-in-old-appliances-dubai-featured.webp` (107KB, 1400×788) | "Discarded white enamel appliance casing tipped on its side among broken timber against a weathered wooden wall" | `hazardous-components-in-old-appliances-dubai-featured.webp` |
 | ART-191 Inline | A stack of old microwave ovens and countertop cookers with dusty glass doors piled against a plank wall | Priority 2 (sourced) — Pexels photo `32831269`, Pexels License | `public/blog/hazardous-components-in-old-appliances-dubai-stacked-microwaves.webp` (240KB, 1400×788) | "Stack of old microwave ovens and countertop cookers with dusty glass doors piled against a wooden plank wall" | `hazardous-components-in-old-appliances-dubai-stacked-microwaves.webp` |
+
+### ART-192 — valuing-items-before-house-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | valuing items before house clearance |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #45, Priority 4) |
+| Search Intent | Informational (whole-property triage and decision planning) |
+| URL / Slug | `/blog/valuing-items-before-house-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-10 |
+| Last Updated Date | 2026-09-10 |
+| Internal Links Added | 4 in-body (`/blog/antique-furniture-disposal-and-valuation-dubai`, `/blog/selling-everything-before-leaving-dubai`, `/blog/house-clearance-checklist-dubai`, `/services/house-clearance-dubai`) + 1 in `finalThoughts` (`/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai |
+| Related Area Pages | jumeirah, palm-jumeirah, dubai-marina, emirates-hills |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/valuing-items-before-house-clearance-dubai-featured.webp` — see Image Generation Report below |
+| Meta Title | Valuing Items Before House Clearance in Dubai (45 chars) |
+| Meta Description | Learn which belongings to value before a Dubai house clearance, what evidence to photograph, when to call a specialist, and how to set a sale deadline. (151 chars) |
+| Word Count | 1,539 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C04 #45, Informational, Priority 4. **Differentiated from ART-190** `antique-furniture-disposal-and-valuation-dubai`, which owns maker, joinery, hardware, age and antique condition checks for one furniture item. ART-192 owns the property-level process: a category triage across jewellery, art, furniture, electronics, appliances and documents; a three-pass sequence while contents remain in context; an evidence-capture checklist; the threshold for specialist input; Dubai storage-condition effects; and the sale or appraisal cut-off that protects handover. No valuer, dealer, marketplace price or claimed item value is named. **Selection audit:** C03 #47 and C04 #43/#44 were checked and blocked before this row, with the reasoning recorded in `KEYWORD_ROADMAP.md`. |
+
+### ART-193 — house-clearance-mistakes-to-avoid-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | house clearance mistakes to avoid |
+| Topic Cluster | Cluster 04 — House Clearance & Villa Clearance (roadmap #49, Priority 4) |
+| Search Intent | Informational (failure prevention and recovery) |
+| URL / Slug | `/blog/house-clearance-mistakes-to-avoid-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-10 |
+| Last Updated Date | 2026-09-10 |
+| Internal Links Added | 6 in-body (`/blog/house-clearance-checklist-dubai`, `/blog/valuing-items-before-house-clearance-dubai`, `/blog/junk-removal-access-and-parking-dubai`, `/areas/arabian-ranches`, `/areas/dubai-marina`, `/services/house-clearance-dubai`) + 1 in `finalThoughts` (`/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, dubai-hills-estate |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/house-clearance-mistakes-to-avoid-dubai-featured.webp` — see Image Generation Report below |
+| Meta Title | House Clearance Mistakes to Avoid in Dubai \| 7 Errors (53 chars) |
+| Meta Description | Avoid the house clearance errors that cause lost belongings, blocked access, missed deadlines and return visits in Dubai apartments and villas. (143 chars) |
+| Word Count | 1,492 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C04 #49, Informational, Priority 4. **Verified open at intent level:** no slug, title, `seoTitle`, tag or dedicated H2 owned general house-clearance failure modes. **Differentiated from ART-095** `house-clearance-checklist-dubai`, which is a forward timeline from two weeks out to the opening walkthrough. ART-193 is organised around what fails and how to recover: unresolved scope, belongings left in storage furniture, hidden rooms, blocked access, unconfirmed buyers or donations, mixed destination streams and a skipped closing sweep. Its seven-row table maps each mistake to consequence and fix, and the closing section explains how to pause or re-scope a job already going wrong. C04 #46/#47/#48 were checked and blocked before this row, with each decision recorded in the roadmap. |
+
+### ART-194 — office-decluttering-for-productivity-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office decluttering for productivity |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #45, Priority 4) |
+| Search Intent | Informational (working-office organisation and removal) |
+| URL / Slug | `/blog/office-decluttering-for-productivity-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-10 |
+| Last Updated Date | 2026-09-10 |
+| Internal Links Added | 4 in-body (`/blog/office-clearance-for-small-business-dubai`, `/blog/data-destruction-office-electronics-dubai`, `/blog/sustainable-office-furniture-disposal-dubai`, `/blog/office-clearance-dubai`) + 3 area links (`/areas/business-bay`, `/areas/jlt`, `/areas/difc`) + 1 in `finalThoughts` (`/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, jlt, difc, dubai-internet-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/office-decluttering-for-productivity-dubai-featured.webp` — see Image Generation Report below |
+| Meta Title | Office Decluttering for Productivity in Dubai (45 chars) |
+| Meta Description | Declutter a Dubai office without disrupting work. Sort active equipment, paper, cables, stores and shared areas, then plan one responsible collection. (150 chars) |
+| Word Count | 1,467 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C05 #45, Informational, Priority 4. **Verified open:** no existing slug, title, `seoTitle`, tag or dedicated heading owned office decluttering as a working-floor productivity task. **Differentiated from ART-057** `office-clearance-dubai` and ART-096 `how-to-plan-an-office-clearance-dubai` by keeping the business open, active workstations connected and the unit outside handback scope. The article owns ownership-first sorting, five working zones, data and leased-asset separation, low-disruption staging, one collection inside a building access window and controls that prevent a new overflow zone. Fixed office fabric and data destruction remain outside the collection scope. |
+
+**Image Generation Report (§40, requirement 15) — ART-192/193/194:** Exactly 2 images per article (1 featured + 1 inline), six total. **Priority tier used: Priority 1 (generated)** for all six, using the built-in OpenAI image-generation tool. No stock source or third-party license was required. Each prompt specified a photorealistic 16:9 editorial scene, no readable text, no logos, no trademarks, no watermark and no construction debris. All outputs were visually reviewed, resized to 1400×788 and converted to WebP with `sharp` at quality 82.
+
+| Article | Image shows | Tier / source | Local path (size, dimensions) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-192 Featured | A person photographs mixed household value candidates on a dining table in a partly packed Dubai apartment | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/valuing-items-before-house-clearance-dubai-featured.webp` (103KB, 1400×788) | "Person photographing a camera, framed print, wristwatch, jewellery box and ceramic ornament on a dining table in a partly packed apartment" | `valuing-items-before-house-clearance-dubai-featured.webp` |
+| ART-192 Inline | A person records item details beside a camera, print, watch, ceramic figure, keys and folder | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/valuing-items-before-house-clearance-dubai-documentation.webp` (114KB, 1400×788) | "Person recording household item details on a plain clipboard beside a camera, framed print, watch, ceramic figure, keys and document folder" | `valuing-items-before-house-clearance-dubai-documentation.webp` |
+| ART-193 Featured | Unlabelled boxes, bags and loose contents block the route through a partly packed apartment | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/house-clearance-mistakes-to-avoid-dubai-featured.webp` (117KB, 1400×788) | "Unlabelled boxes, loose clothing, rolled rugs, furniture and black bags blocking the route through a partly packed apartment living room" | `house-clearance-mistakes-to-avoid-dubai-featured.webp` |
+| ART-193 Inline | An almost empty bedroom still has overlooked personal items on a high wardrobe shelf | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/house-clearance-mistakes-to-avoid-dubai-final-sweep.webp` (56KB, 1400×788) | "Nearly empty apartment bedroom with open wardrobe doors and overlooked keys, charger, small case and closed booklet on a high shelf" | `house-clearance-mistakes-to-avoid-dubai-final-sweep.webp` |
+| ART-194 Featured | Three coworkers sort papers, cables and desk supplies at active workstations | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/office-decluttering-for-productivity-dubai-featured.webp` (89KB, 1400×788) | "Three coworkers sorting office papers, coiled cables and desk supplies into plain containers at active workstations beside a Dubai skyline" | `office-decluttering-for-productivity-dubai-featured.webp` |
+| ART-194 Inline | A clean active workstation stands beside separated paper, cables, electronics and reusable supplies | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/office-decluttering-for-productivity-dubai-sorted-workstation.webp` (121KB, 1400×788) | "Clean office workstation beside plain containers holding sorted paper, bundled cables, small electronics and reusable desk supplies" | `office-decluttering-for-productivity-dubai-sorted-workstation.webp` |
+
+**QA Gate Result (§42) — ART-192/193/194:** Final automated content gate passed with **0 failures** across all three articles. ART-192: 1,539 words, 7 H2s, 7 FAQs, 50-word quick answer, 1 inline image, 45-character SEO title, 151-character meta description and 0 em dashes. ART-193: 1,492 words, 8 H2s, 7 FAQs, 54-word quick answer, 1 inline image, 53-character SEO title, 143-character meta description and 0 em dashes. ART-194: 1,467 words, 7 H2s, 7 FAQs, 53-word quick answer, 1 inline image, 45-character SEO title, 150-character meta description and 0 em dashes. The perceptual image-signature scan compared the six new files against 588 existing WebP assets and returned **0 suspects**; closest-match distances were 42.3–53.0 against a suspect threshold below 20. `npm run build` completed successfully, including type validation and static generation of all 261 pages.
 
 
 ## Notable Findings

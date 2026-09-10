@@ -10,21 +10,18 @@ const path = require("path");
 
 const DIR = path.join(__dirname, "public/blog");
 const NEW = [
-  "is-junk-removal-worth-the-money-dubai-featured.webp",
-  "is-junk-removal-worth-the-money-dubai-carrying-by-hand.webp",
-  "how-long-does-junk-removal-take-dubai-featured.webp",
-  "how-long-does-junk-removal-take-dubai-narrow-hallway.webp",
-  "junk-removal-access-and-parking-dubai-featured.webp",
-  "junk-removal-access-and-parking-dubai-height-clearance.webp",
+  "valuing-items-before-house-clearance-dubai-featured.webp",
+  "valuing-items-before-house-clearance-dubai-documentation.webp",
+  "house-clearance-mistakes-to-avoid-dubai-featured.webp",
+  "house-clearance-mistakes-to-avoid-dubai-final-sweep.webp",
+  "office-decluttering-for-productivity-dubai-featured.webp",
+  "office-decluttering-for-productivity-dubai-sorted-workstation.webp",
 ];
 const THRESHOLD = 20;
 
-const sig = async (f) =>
-  [...(await sharp(path.join(DIR, f))
-    .greyscale()
-    .resize(16, 16, { fit: "fill" })
-    .raw()
-    .toBuffer())];
+const sig = async (f) => [
+  ...(await sharp(path.join(DIR, f)).greyscale().resize(16, 16, { fit: "fill" }).raw().toBuffer()),
+];
 
 // RMS difference over the 256 cells. Scale-free, so it survives re-cropping.
 const dist = (a, b) => {
@@ -75,5 +72,7 @@ const dist = (a, b) => {
     }
     console.log(`  ${best.d.toFixed(1)}  ${n}  ->  ${best.f}`);
   }
-  console.log(`\n${suspects === 0 ? "SIGNATURE PASS — 0 suspects" : `${suspects} suspect(s) need visual comparison`}`);
+  console.log(
+    `\n${suspects === 0 ? "SIGNATURE PASS — 0 suspects" : `${suspects} suspect(s) need visual comparison`}`,
+  );
 })();

@@ -7,26 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "how-to-disassemble-furniture-before-disposal-dubai",
-  "antique-furniture-disposal-and-valuation-dubai",
-  "hazardous-components-in-old-appliances-dubai",
+  "valuing-items-before-house-clearance-dubai",
+  "house-clearance-mistakes-to-avoid-dubai",
+  "office-decluttering-for-productivity-dubai",
 ];
 
-const SOURCE_IDS = {
-  "how-to-disassemble-furniture-before-disposal-dubai-featured.webp": 5583089,
-  "how-to-disassemble-furniture-before-disposal-dubai-stacked-panels.webp": 37145331,
-  "antique-furniture-disposal-and-valuation-dubai-featured.webp": 23384609,
-  "antique-furniture-disposal-and-valuation-dubai-drawer-handle.webp": 19052812,
-  "hazardous-components-in-old-appliances-dubai-featured.webp": 30405805,
-  "hazardous-components-in-old-appliances-dubai-stacked-microwaves.webp": 32831269,
-};
+const SOURCE_IDS = {};
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
 // often belong to unrelated uploads. A near-match must be opened at full size
 // and compared against the live image before it is cleared here, with the
 // reason recorded. Exact-ID matches are never allowed an exception.
-const SHOOT_EXCEPTIONS = {
-};
+const SHOOT_EXCEPTIONS = {};
 
 function loadContent() {
   const src = fs.readFileSync("./src/lib/blogContent.ts", "utf8");
@@ -41,19 +33,13 @@ function loadContent() {
 }
 
 const posts = loadContent();
-const BLOG_POSTS = [...posts].sort(
-  (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt),
-);
+const BLOG_POSTS = [...posts].sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
 
 const siteSrc = fs.readFileSync("./src/lib/site.ts", "utf8");
 const blogSrc = fs.readFileSync("./src/lib/blog.ts", "utf8");
-const servicesBlock = siteSrc.slice(
-  siteSrc.indexOf("SERVICES"),
-  siteSrc.indexOf("AREAS"),
-);
+const servicesBlock = siteSrc.slice(siteSrc.indexOf("SERVICES"), siteSrc.indexOf("AREAS"));
 const areasBlock = siteSrc.slice(siteSrc.indexOf("export const AREAS"));
-const grabSlugs = (s) =>
-  new Set([...s.matchAll(/slug:\s*"([a-z0-9-]+)"/g)].map((m) => m[1]));
+const grabSlugs = (s) => new Set([...s.matchAll(/slug:\s*"([a-z0-9-]+)"/g)].map((m) => m[1]));
 const serviceSlugs = grabSlugs(servicesBlock);
 const areaSlugs = grabSlugs(areasBlock);
 const postSlugs = new Set(BLOG_POSTS.map((p) => p.slug));
@@ -70,8 +56,7 @@ function wordCount(post) {
     if (b.kind === "h2" || b.kind === "h3" || b.kind === "quote") parts.push(b.text);
     else if (b.kind === "p") parts.push(inlineText(b.spans));
     else if (b.kind === "ul" || b.kind === "ol") parts.push(b.items.join(" "));
-    else if (b.kind === "groups")
-      parts.push(b.items.map((g) => `${g.label} ${g.text}`).join(" "));
+    else if (b.kind === "groups") parts.push(b.items.map((g) => `${g.label} ${g.text}`).join(" "));
     else if (b.kind === "image") parts.push(b.caption ?? "");
     else if (b.kind === "table")
       parts.push([...b.headers, ...b.rows.flat(), b.caption ?? ""].join(" "));
@@ -82,17 +67,66 @@ function wordCount(post) {
 }
 
 const BANNED_WORDS = [
-  "delve","leverage","utilize","facilitate","foster","bolster","underscore","unveil",
-  "streamline","robust","comprehensive","pivotal","seamless","cutting-edge","groundbreaking",
-  "transformative","multifaceted","holistic","furthermore","moreover","notwithstanding",
-  "that being said","at its core","to put it simply","it is worth noting that","in the realm of",
-  "in conclusion","to sum up","in the final analysis","all things considered","at the end of the day",
-  "absolutely","actually","basically","certainly","clearly","definitely","essentially","extremely",
-  "incredibly","obviously","quite","really","significantly","simply","truly","ultimately",
-  "undoubtedly","very","municipal","municipality",
+  "delve",
+  "leverage",
+  "utilize",
+  "facilitate",
+  "foster",
+  "bolster",
+  "underscore",
+  "unveil",
+  "streamline",
+  "robust",
+  "comprehensive",
+  "pivotal",
+  "seamless",
+  "cutting-edge",
+  "groundbreaking",
+  "transformative",
+  "multifaceted",
+  "holistic",
+  "furthermore",
+  "moreover",
+  "notwithstanding",
+  "that being said",
+  "at its core",
+  "to put it simply",
+  "it is worth noting that",
+  "in the realm of",
+  "in conclusion",
+  "to sum up",
+  "in the final analysis",
+  "all things considered",
+  "at the end of the day",
+  "absolutely",
+  "actually",
+  "basically",
+  "certainly",
+  "clearly",
+  "definitely",
+  "essentially",
+  "extremely",
+  "incredibly",
+  "obviously",
+  "quite",
+  "really",
+  "significantly",
+  "simply",
+  "truly",
+  "ultimately",
+  "undoubtedly",
+  "very",
+  "municipal",
+  "municipality",
 ];
 const BANNED_CTA = [
-  "free quote","get quote","get a quote","free estimate","request a quote","request an estimate","quote request",
+  "free quote",
+  "get quote",
+  "get a quote",
+  "free estimate",
+  "request a quote",
+  "request an estimate",
+  "quote request",
 ];
 
 function inlineText(spans) {
@@ -112,8 +146,15 @@ function collectLinks(post) {
   return hrefs;
 }
 function fullText(post) {
-  const parts = [post.title, post.excerpt, post.seoTitle ?? "", post.seoDescription ?? "",
-    post.intro, post.quickAnswer ?? "", post.featuredImageAlt];
+  const parts = [
+    post.title,
+    post.excerpt,
+    post.seoTitle ?? "",
+    post.seoDescription ?? "",
+    post.intro,
+    post.quickAnswer ?? "",
+    post.featuredImageAlt,
+  ];
   post.body.forEach((b) => {
     if (b.kind === "p") parts.push(inlineText(b.spans));
     else if (b.kind === "h2" || b.kind === "h3" || b.kind === "quote") parts.push(b.text);
@@ -134,7 +175,10 @@ function fullText(post) {
 }
 
 let failures = 0;
-const fail = (m) => { failures++; console.log(`  FAIL: ${m}`); };
+const fail = (m) => {
+  failures++;
+  console.log(`  FAIL: ${m}`);
+};
 
 // Cross-article uniqueness of metadata
 const metaTitles = new Map();
@@ -151,7 +195,9 @@ const imageUse = new Map();
 BLOG_POSTS.forEach((p) => {
   const add = (src) => imageUse.set(src, (imageUse.get(src) ?? []).concat(p.slug));
   if (typeof p.featuredImage === "string") add(p.featuredImage);
-  p.body.forEach((b) => { if (b.kind === "image" && typeof b.src === "string") add(b.src); });
+  p.body.forEach((b) => {
+    if (b.kind === "image" && typeof b.src === "string") add(b.src);
+  });
 });
 
 // All FAQ questions on OTHER articles, for cross-article duplicate detection
@@ -192,9 +238,13 @@ BLOG_POSTS.forEach((p) => {
       }
       const shoot = recorded.filter((r) => r !== id && Math.abs(r - id) <= 200);
       if (shoot.length && !SHOOT_EXCEPTIONS[id]) {
-        fail(`source photo ${id} (${file}) is within 200 of recorded ${shoot.join(", ")} — same-shoot risk`);
+        fail(
+          `source photo ${id} (${file}) is within 200 of recorded ${shoot.join(", ")} — same-shoot risk`,
+        );
       } else if (shoot.length) {
-        console.log(`  note: ${id} near recorded ${shoot.join(", ")} — cleared: ${SHOOT_EXCEPTIONS[id]}`);
+        console.log(
+          `  note: ${id} near recorded ${shoot.join(", ")} — cleared: ${SHOOT_EXCEPTIONS[id]}`,
+        );
       }
     } else {
       if (reg.includes(String(id))) {
@@ -209,7 +259,10 @@ console.log(`Total posts: ${BLOG_POSTS.length}\n`);
 for (const slug of SLUGS) {
   const post = BLOG_POSTS.find((p) => p.slug === slug);
   console.log(`── ${slug}`);
-  if (!post) { fail("post not found"); continue; }
+  if (!post) {
+    fail("post not found");
+    continue;
+  }
 
   const text = fullText(post);
 
@@ -219,8 +272,12 @@ for (const slug of SLUGS) {
     const m = /^\/(services|areas|blog)\/([a-z0-9-]+)$/.exec(h);
     if (!m) return fail(`in-body href not a clean internal path: ${h}`);
     const [, kind, s] = m;
-    const ok = kind === "services" ? serviceSlugs.has(s)
-      : kind === "areas" ? areaSlugs.has(s) : postSlugs.has(s);
+    const ok =
+      kind === "services"
+        ? serviceSlugs.has(s)
+        : kind === "areas"
+          ? areaSlugs.has(s)
+          : postSlugs.has(s);
     if (!ok) fail(`in-body href does not resolve: ${h}`);
   });
   (post.relatedServices ?? []).forEach((r) => {
@@ -238,9 +295,12 @@ for (const slug of SLUGS) {
     fail(`relatedAreas count ${(post.relatedAreas ?? []).length} outside 3-5`);
 
   // 6/7. images unique + alt text present
-  const imgs = [typeof post.featuredImage === "string" ? post.featuredImage : null,
-    ...post.body.filter((b) => b.kind === "image").map((b) => (typeof b.src === "string" ? b.src : null))]
-    .filter(Boolean);
+  const imgs = [
+    typeof post.featuredImage === "string" ? post.featuredImage : null,
+    ...post.body
+      .filter((b) => b.kind === "image")
+      .map((b) => (typeof b.src === "string" ? b.src : null)),
+  ].filter(Boolean);
   imgs.forEach((src) => {
     const users = imageUse.get(src) ?? [];
     if (users.length > 1) fail(`image reused across articles: ${src} -> ${users.join(", ")}`);
@@ -249,19 +309,22 @@ for (const slug of SLUGS) {
   });
   if (!post.featuredImageAlt || post.featuredImageAlt.length < 25)
     fail("featuredImageAlt missing or too short");
-  post.body.filter((b) => b.kind === "image").forEach((b) => {
-    if (!b.alt || b.alt.length < 25) fail(`inline image alt missing or too short: ${b.src}`);
-  });
+  post.body
+    .filter((b) => b.kind === "image")
+    .forEach((b) => {
+      if (!b.alt || b.alt.length < 25) fail(`inline image alt missing or too short: ${b.src}`);
+    });
 
   // 8/9. metadata uniqueness + length
-  const st = (post.seoTitle ?? post.title);
-  const sd = (post.seoDescription ?? post.excerpt);
+  const st = post.seoTitle ?? post.title;
+  const sd = post.seoDescription ?? post.excerpt;
   if ((metaTitles.get(st.trim().toLowerCase()) ?? []).length > 1)
     fail(`seoTitle duplicated: ${metaTitles.get(st.trim().toLowerCase()).join(", ")}`);
   if ((metaDescs.get(sd.trim().toLowerCase()) ?? []).length > 1)
     fail(`seoDescription duplicated: ${metaDescs.get(sd.trim().toLowerCase()).join(", ")}`);
   if (st.length < 45 || st.length > 62) fail(`seoTitle length ${st.length} outside 45-62`);
-  if (sd.length < 138 || sd.length > 160) fail(`seoDescription length ${sd.length} outside 138-160`);
+  if (sd.length < 138 || sd.length > 160)
+    fail(`seoDescription length ${sd.length} outside 138-160`);
 
   // 10. FAQ uniqueness within + across
   const faqs = post.faqs ?? [];
@@ -272,17 +335,21 @@ for (const slug of SLUGS) {
     const k = f.q.trim().toLowerCase();
     if (seen.has(k)) fail(`duplicate FAQ within article: ${f.q}`);
     seen.add(k);
-    if (otherFaqs.has(k)) fail(`FAQ duplicates another article (${otherFaqs.get(k).join(", ")}): ${f.q}`);
+    if (otherFaqs.has(k))
+      fail(`FAQ duplicates another article (${otherFaqs.get(k).join(", ")}): ${f.q}`);
   });
 
   // 11. schema fields
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(post.publishedAt)) fail(`publishedAt not ISO: ${post.publishedAt}`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(post.publishedAt))
+    fail(`publishedAt not ISO: ${post.publishedAt}`);
   if (post.updatedAt && !/^\d{4}-\d{2}-\d{2}$/.test(post.updatedAt)) fail("updatedAt not ISO");
   if (!authorIds.has(post.authorId)) fail(`authorId invalid: ${post.authorId}`);
 
   // 12. banned CTA
   const lower = text.toLowerCase();
-  BANNED_CTA.forEach((b) => { if (lower.includes(b)) fail(`banned CTA phrase: "${b}"`); });
+  BANNED_CTA.forEach((b) => {
+    if (lower.includes(b)) fail(`banned CTA phrase: "${b}"`);
+  });
 
   // 13. banned words + em dashes
   BANNED_WORDS.forEach((w) => {
@@ -314,10 +381,12 @@ for (const slug of SLUGS) {
 
   console.log(
     `  words ${wordCount(post)} | H2 ${h2s} | FAQ ${faqs.length} | qa ${qaWords}w | ` +
-    `imgs ${inlineImgs} inline | title ${st.length}ch | desc ${sd.length}ch | em-dash ${emDashes} | ` +
-    `links ${hrefs.length} in-body`,
+      `imgs ${inlineImgs} inline | title ${st.length}ch | desc ${sd.length}ch | em-dash ${emDashes} | ` +
+      `links ${hrefs.length} in-body`,
   );
 }
 
-console.log(`\n${failures === 0 ? "GATE PASS — 0 failures" : `GATE FAIL — ${failures} failure(s)`}`);
+console.log(
+  `\n${failures === 0 ? "GATE PASS — 0 failures" : `GATE FAIL — ${failures} failure(s)`}`,
+);
 process.exit(failures === 0 ? 0 : 1);

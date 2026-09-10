@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 191 |
-| Remaining (Not Published) | 336 |
-| Completion percentage | 36.2% |
+| Published | 194 |
+| Remaining (Not Published) | 333 |
+| Completion percentage | 36.8% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 345 remain after the 2026-09-05 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 333 remain after the 2026-09-10 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 235 |
+| Informational + Comparison remaining | 232 |
 
-Completion % = Published ÷ (Published + Remaining) = 191 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-09.
+Completion % = Published ÷ (Published + Remaining) = 194 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-10.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (164/500 = 32.8%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 36.2% is "how much of everything we've
-ever identified is live," the registry's 32.8% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (167/500 = 33.4%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 36.8% is "how much of everything we've
+ever identified is live," the registry's 33.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2445,6 +2445,31 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - Updated Summary: Published 188→191, Remaining 339→336, Completion 35.7%→36.2%. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 161→164 of 500 (32.2%→32.8%).
   - **Next up**: Priority 4, cluster order, Informational. C01, C02 and C03 Priority-4 rows are now either published or blocked down to C03 #47 `appliance disposal checklist dubai`, which should be checked against ART-095 and ART-036 (the same checklist parents that blocked C02 #48) before drafting. If it blocks, C03 #50 is Priority 5, so selection moves to Cluster 04 starting at #43 `house clearance vs decluttering service` (check against ART-060 `decluttering-services-dubai`, whose `seoTitle` reads "Sorting vs Removal", and ART-125 `house-clearance-vs-junk-removal-dubai`).
 
+- **2026-09-10** — Published ART-192 `valuing-items-before-house-clearance-dubai` (**C04 #45**), ART-193
+  `house-clearance-mistakes-to-avoid-dubai` (**C04 #49**) and ART-194
+  `office-decluttering-for-productivity-dubai` (**C05 #45**), all dated 2026-09-10 by explicit user instruction.
+  All three flipped `Not Published` → `Published` in their cluster tables.
+  - **Seven rows checked and blocked before the three publishable topics were selected:** C03 #47 is already the
+    combination of ART-009's step-by-step removal process and mistakes section plus ART-019's preparation checklist.
+    C04 #43 is a two-parent restatement of ART-060's organiser-versus-removal split and ART-125's
+    clearance-versus-collection comparison. C04 #44 is owned by dedicated sentimental-item sections in ART-076 and
+    ART-153. C04 #46 is blocked at title, slug and `seoTitle` level by ART-153. C04 #47 is owned by ART-060's H2
+    "What Happens to What You Let Go" and ART-038's destination-stream article. C04 #48 is blocked by ART-100 and
+    ART-166, which own public-permit and building-access approval respectively. Each decision is recorded on its row.
+  - **Differentiation:** ART-192 owns whole-property triage, evidence capture and the deadline for specialist advice;
+    ART-190 keeps antique-specific construction and age checks. ART-193 owns failure modes and recovery actions,
+    while ART-095 remains the forward preparation checklist. ART-194 covers a business that stays open, preserving
+    active workstations while surplus leaves; full office handback remains with ART-057 and planning a complete
+    clearance remains with ART-096.
+  - Updated Summary: Published 191→194, Remaining 336→333, Completion 36.2%→36.8%. Roadmap-progress metric in
+    `ARTICLE_REGISTRY.md`: 164→167 of 500 (32.8%→33.4%).
+  - **QA:** Final content gate passed with 0 failures. Six generated WebP images passed the perceptual comparison
+    against 588 existing blog images with 0 suspects. The production build completed successfully with all 261
+    pages generated.
+  - **Next up**: Priority 4, cluster order. C05 #46 `minimising downtime during office clearance` should be checked
+    against ART-005's dedicated zero-downtime section, ART-058 and ART-141 before drafting. If blocked, continue to
+    C05 #47 and evaluate its documentation intent against ART-137 and the site's no-unverified-regulation rule.
+
 
 ---
 
@@ -2817,7 +2842,7 @@ before publishing, see [Future Service Pages](#future-service-pages)). Phase 2, 
 | 44 | what happens to old appliances after collection | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-09** — ART-009 `appliance-removal-dubai` carries the H2 "What Happens to Your Old Appliances After Pickup", which is this keyword almost word for word. Nine other articles repeat the "What Happens to X After Collection" H2 pattern for their own item, so the intent is covered in-body sitewide with no dedicated URL available. **Expansion candidate for ART-009**) |
 | 45 | scrap metal value of old appliances | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-09** — ART-048 `scrap-metal-removal-dubai` has "**What It's Worth**" in its `title`, names appliances in its excerpt, `quickAnswer` and its "What Counts as Scrap Metal" H2, carries "appliance removal Dubai" as a tag, and holds the ferrous-versus-non-ferrous value explanation this row would need. **Suppression candidate** pointing at `/blog/scrap-metal-removal-dubai`) |
 | 46 | hazardous components in old appliances | Informational | Low | 4 | Published (shipped 2026-09-09 as ART-191 `hazardous-components-in-old-appliances-dubai`, taken after #43, #44 and #45 were each checked and blocked. Differentiated from ART-085 `hazardous-household-waste-disposal-dubai`, which owns hazardous household *products* (chemicals, paint, solvents, loose batteries): this article owns what is sealed *inside an appliance* and links across once rather than restating. Organised by component rather than by machine: refrigerant and compressor oil in every cooling circuit, the microwave high-voltage capacitor and smaller motor-run capacitors, what older machines carry that newer ones do not (mercury switches, oil-filled parts, boards, insulation foam, lamp components), and lithium cells in cordless and smart appliances. Carries a seven-row component table and a six-step handover order. Wall-unit refrigerant handed to ART-044, loose cells to ART-088, fridge collection to ART-023. No authority, regulation or fine named, per §21) |
-| 47 | appliance disposal checklist dubai | Informational | Medium | 4 | Not Published |
+| 47 | appliance disposal checklist dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-10** — ART-009 `appliance-removal-dubai` already carries the full four-step removal process plus the dedicated H2 "Common Appliance Disposal Mistakes to Avoid", while ART-019 `household-appliance-pickup-dubai` carries the preparation checklist. The two parents together leave no distinct checklist intent for a new URL. Expansion candidate for ART-009) |
 | 48 | sewing machine and hobby equipment disposal dubai | Transactional | Low | 5 | Published (shipped 2026-09-05 as ART-181 `sewing-machine-and-hobby-equipment-disposal-dubai`. Differentiated from gym equipment ART-018, electronic gadgets ART-174/175, and general furniture clearance by focusing on heavy cast-iron mechanical sewing frames, digital craft equipment such as 3D printers, laser engravers, and kilns, needle and rotary cutter sharps containment, and resin/chemical craft consumables. Scopes out structural workshop renovations per `CLAUDE.md`) |
 | 49 | solar panel and inverter disposal dubai | Transactional | Low | 5 | Published (shipped 2026-09-05 as ART-182 `solar-panel-and-inverter-disposal-dubai`, the final remaining bare Transactional row in the entire 527-keyword roadmap. Differentiated from rooftop clearance ART-168, water heaters ART-075, and general electronics ART-014 by focusing on photovoltaic module glass/silicon delamination, solar inverter power electronics recovery, electrical isolation safety protocols, and aluminum mounting rail balance-of-system recycling. Scopes out commercial utility-scale solar farms per `CLAUDE.md`) |
 | 50 | how to move a fridge safely | Informational | Low | 5 | Not Published |
@@ -2869,13 +2894,13 @@ Pillar: `/house-clearance-dubai/` (**live** — expand, don't rebuild). Phase 2,
 | 40 | house clearance and charity donation dubai | Informational | Medium | 3 | Published (shipped 2026-08-17 as ART-130 `house-clearance-charity-donation-dubai`. The heaviest-footprint row taken in months and taken deliberately: "donation" returns 493 hits and "charity" 34, but **none of them own the pairing** at title, `seoTitle` or dedicated-H2 level. ART-038 `junk-recycling-donation-dubai` is the operator's post-collection three-stream model with no reader action; ART-127 `donating-working-appliances-in-dubai` is scoped to a single working appliance. The lead-time, bulk-acceptance and sequencing substance existed only as scattered one-liners in ART-052, ART-095 and the office-clearance timeline article. Organised around **donation as a scheduling problem** — the charity round is the only part of a clearance that runs to somebody else's calendar) |
 | 41 | clearing a property remotely from abroad | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-15, confirming the risk the 2026-08-14 entry flagged.** ART-052 `house-clearance-expats-leaving-uae` carries this outright: its own `quickAnswer` states the job "can be arranged remotely if you have already flown," a dedicated FAQ ("A property can be cleared after you have flown, provided access, a written brief and completion photos are agreed first"), and the title/excerpt frame the whole article around clearing a home "even if you have already flown." ART-075 and ART-083 also touch remote/overseas coordination for their own scenarios. **Suppression candidate** pointing at `/blog/house-clearance-expats-leaving-uae`) |
 | 42 | penthouse clearance dubai | Transactional | Low | 4 | Published (shipped 2026-09-03 as ART-176 `penthouse-clearance-dubai`, taken in row order as the next open P4 Transactional row in C04. Differentiated from ART-041, ART-054, and ART-168 by focusing on full luxury duplex/triplex penthouse residences, private elevator keys, internal architectural staircases, oversized luxury furniture dismantling, concierge move-out permits, and wall/lobby protection. Scopes out fixed chandeliers, built-in boiserie/dressing joinery, and structural pergolas per `CLAUDE.md`) |
-| 43 | house clearance vs decluttering service | Comparison | Medium | 4 | Not Published |
-| 44 | dealing with sentimental items during clearance | Informational | Low | 4 | Not Published |
-| 45 | valuing items before house clearance | Informational | Medium | 4 | Not Published |
-| 46 | house clearance for elderly relatives | Informational | Medium | 4 | Not Published |
-| 47 | what happens to items after house clearance | Informational | Medium | 4 | Not Published |
-| 48 | house clearance permits in dubai | Informational | Medium | 4 | Not Published |
-| 49 | house clearance mistakes to avoid | Informational | Medium | 4 | Not Published |
+| 43 | house clearance vs decluttering service | Comparison | Medium | 4 | Not Published (**checked and blocked 2026-09-10** — ART-060 `decluttering-services-dubai` is organised around sorting versus removal and who performs each job, while ART-125 `house-clearance-vs-junk-removal-dubai` owns the whole-property-clearance comparison. Combining those two comparisons under a third URL would restate both. Expansion candidate for ART-060) |
+| 44 | dealing with sentimental items during clearance | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-10** — ART-076 `deceased-estate-clearance-dubai` carries the dedicated H2 "Handling Personal and Sentimental Items With Care", and ART-153 `decluttering-for-elderly-parents-dubai` carries "Handling Sentimental Items and Family History" plus two standalone FAQs. Dedicated-H2 block under two different clearance scenarios; expansion candidate for ART-153) |
+| 45 | valuing items before house clearance | Informational | Medium | 4 | Published (shipped 2026-09-10 as ART-192 `valuing-items-before-house-clearance-dubai`. Differentiated from ART-190's antique-item scope by covering a whole property's triage: which categories deserve checking, how to photograph evidence before cleaning or moving, when a specialist opinion is justified, Dubai storage-condition effects, and the cut-off that keeps a possible sale from delaying handover. ART-190 retains maker, joinery, hardware and antique-age checks) |
+| 46 | house clearance for elderly relatives | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-10** — ART-153 `decluttering-for-elderly-parents-dubai` owns the actor and scenario at title, slug and `seoTitle` level, including safety-first sorting, family involvement, sentimental items and removal after decisions. A clearance synonym does not create a second intent. Suppression candidate pointing at ART-153) |
+| 47 | what happens to items after house clearance | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-10** — ART-060 carries the dedicated H2 "What Happens to What You Let Go" with donation, resale, recycling and disposal groups, and ART-038 `junk-recycling-donation-dubai` owns those downstream destinations as its full article. Changing the source load from declutter to house clearance does not change the destination question. Expansion candidate for ART-038) |
+| 48 | house clearance permits in dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-10** — ART-100 `do-you-need-a-permit-to-remove-junk-in-dubai` owns the public-permit question, while ART-166 `moving-day-parking-permit-dubai` owns building or community approval, service-lift booking, loading access and permitted hours. Those two pages answer both meanings of "permit" for a house clearance. Suppression candidate) |
+| 49 | house clearance mistakes to avoid | Informational | Medium | 4 | Published (shipped 2026-09-10 as ART-193 `house-clearance-mistakes-to-avoid-dubai`. Verified open at intent level: no slug, title, `seoTitle`, tag or dedicated H2 owned house-clearance failure modes. Differentiated from ART-095, which is a forward timeline checklist, by organising around seven failures and their recovery actions: unresolved scope, personal items in storage furniture, hidden rooms, blocked access, unconfirmed buyers, mixed destination streams and a skipped closing sweep) |
 | 50 | house clearance timeline planner | Informational | Low | 5 | Not Published |
 
 ### Cluster 05 — Commercial & Office Junk Removal
@@ -2928,7 +2953,7 @@ Phase 2, Days 101–125.
 | 42 | landlord requirements for vacating an office | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-21** — ART-057 `office-clearance-dubai`'s tag list carries "vacating an office Dubai" verbatim, and it has a dedicated H2 "What the Landlord Expects Back" with a full what-stays/what-goes `table` and a paragraph on digging out the original condition report. Title-tag-plus-dedicated-H2. **Suppression candidate** pointing at `/blog/office-clearance-dubai`) |
 | 43 | co working space clearance dubai | Transactional | Low | 4 | Published (shipped 2026-09-04 as ART-177 `co-working-space-clearance-dubai`, taken in row order as the next open C05 P4 Transactional row. Differentiated from corporate office clearance ART-057, ART-096, ART-141 by focusing on shared workspace operators, hot-desk pods, soundproof phone booths, communal breakout furniture, lockers, and shared office infrastructure without disrupting co-tenants. Scopes out fixed architectural partitions, underfloor busbars, and central building HVAC per `CLAUDE.md`) |
 | 44 | office kitchen and pantry clearance dubai | Transactional | Low | 4 | Published (shipped 2026-09-04 as ART-178 `office-kitchen-and-pantry-clearance-dubai`, taken in row order after #43. Differentiated from residential small appliance disposal ART-175 and water dispensers ART-172 by focusing on commercial-grade breakroom hospitality gear, multi-door beverage chillers, commercial espresso machines, microwave banks, barstools, corporate property handback specifications, and commercial building loading dock rules. Scopes out fixed countertops, building plumbing risers, and hardwired sub-boards per `CLAUDE.md`) |
-| 45 | office decluttering for productivity | Informational | Low | 4 | Not Published |
+| 45 | office decluttering for productivity | Informational | Low | 4 | Published (shipped 2026-09-10 as ART-194 `office-decluttering-for-productivity-dubai`. Verified open: no prior slug, title, `seoTitle`, tag or dedicated heading owned office decluttering as a working-floor productivity task. Differentiated from ART-057 and ART-096 by keeping the business open and active workstations in place. Owns ownership-first sorting, five working zones, data and leased-asset separation, a low-disruption staging plan and one off-hours collection) |
 | 46 | minimising downtime during office clearance | Informational | Medium | 4 | Not Published |
 | 47 | office clearance waste transfer documentation | Informational | Medium | 4 | Not Published |
 | 48 | corporate sustainability and junk removal | Informational | Low | 4 | Not Published |
