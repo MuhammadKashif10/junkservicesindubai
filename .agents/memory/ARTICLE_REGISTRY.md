@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 194 |
-| Published Articles | 194 |
+| Total Articles | 197 |
+| Published Articles | 197 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 33.4% (167 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 34.0% (170 / 500) |
 
-**Why "Completion Percentage" isn't just 194/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 194 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **167** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 167/500 as the honest "roadmap progress" figure; use 194 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 197/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 197 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **170** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 170/500 as the honest "roadmap progress" figure; use 197 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -242,6 +242,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-192 | valuing items before house clearance | valuing-items-before-house-clearance-dubai | C04 | Published | 2026-09-10 | 2026-09-10 | 1,539 |
 | ART-193 | house clearance mistakes to avoid | house-clearance-mistakes-to-avoid-dubai | C04 | Published | 2026-09-10 | 2026-09-10 | 1,492 |
 | ART-194 | office decluttering for productivity | office-decluttering-for-productivity-dubai | C05 | Published | 2026-09-10 | 2026-09-10 | 1,467 |
+| ART-195 | corporate sustainability and junk removal | corporate-sustainability-junk-removal-dubai | C05 | Published | 2026-09-11 | 2026-09-11 | 1,362 |
+| ART-196 | office clearance mistakes to avoid | office-clearance-mistakes-to-avoid-dubai | C05 | Published | 2026-09-11 | 2026-09-11 | 1,488 |
+| ART-197 | landfill vs incineration vs recycling | landfill-vs-incineration-vs-recycling | C06 | Published | 2026-09-11 | 2026-09-11 | 1,482 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -7686,6 +7689,85 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | Word Count | 1,467 (computed via `wordCount()` scope) |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
 | Notes | Roadmap C05 #45, Informational, Priority 4. **Verified open:** no existing slug, title, `seoTitle`, tag or dedicated heading owned office decluttering as a working-floor productivity task. **Differentiated from ART-057** `office-clearance-dubai` and ART-096 `how-to-plan-an-office-clearance-dubai` by keeping the business open, active workstations connected and the unit outside handback scope. The article owns ownership-first sorting, five working zones, data and leased-asset separation, low-disruption staging, one collection inside a building access window and controls that prevent a new overflow zone. Fixed office fabric and data destruction remain outside the collection scope. |
+
+### ART-195 — corporate-sustainability-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | corporate sustainability and junk removal |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #48, Priority 4) |
+| Search Intent | Informational (corporate process and evidence) |
+| URL / Slug | `/blog/corporate-sustainability-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-11 |
+| Last Updated Date | 2026-09-11 |
+| Internal Links Added | 5 in-body (`/blog/sustainable-office-furniture-disposal-dubai`, `/blog/data-destruction-office-electronics-dubai`, `/blog/how-to-plan-an-office-clearance-dubai`, `/blog/office-decluttering-for-productivity-dubai`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | business-bay, difc, jlt, dubai-internet-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/corporate-sustainability-junk-removal-dubai-featured.webp` — see Image Generation Report below |
+| Meta Title | Corporate Sustainability and Junk Removal Dubai (47 chars) |
+| Meta Description | Plan a sustainable Dubai office clear-out with an asset inventory, reuse hierarchy, separated waste streams and evidence that supports honest reporting. (152 chars) |
+| Word Count | 1,362 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C05 #48. **Verified open at intent level:** no prior title, slug, `seoTitle`, tag or dedicated heading owned corporate sustainability as a clearance-governance task. ART-005 has one recycling/e-waste H2 inside a transactional service overview and ART-133 owns furniture materials; neither covers group-level inventory, ownership across facilities/finance/IT, destination cut-offs, evidence boundaries or reporting discipline. ART-195 owns those decisions and states that collection records do not prove every downstream result. No diversion percentage, authority, standard, regulation or guaranteed destination is invented. |
+
+### ART-196 — office-clearance-mistakes-to-avoid-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office clearance mistakes to avoid |
+| Topic Cluster | Cluster 05 — Commercial & Office Junk Removal (roadmap #49, Priority 4) |
+| Search Intent | Informational (failure diagnosis and recovery) |
+| URL / Slug | `/blog/office-clearance-mistakes-to-avoid-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-11 |
+| Last Updated Date | 2026-09-11 |
+| Internal Links Added | 4 in-body (`/blog/co-working-space-clearance-dubai`, `/blog/office-clearance-cost-dubai`, `/blog/corporate-sustainability-junk-removal-dubai`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, downtown-dubai, jlt |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/office-clearance-mistakes-to-avoid-dubai-featured.webp` — see Image Generation Report below |
+| Meta Title | Office Clearance Mistakes to Avoid in Dubai \| 7 Errors (54 chars) |
+| Meta Description | Avoid seven Dubai office-clearance errors involving ownership, data, access, load estimates and final checks, with a recovery action for each mistake. (150 chars) |
+| Word Count | 1,488 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C05 #49. **Differentiated from ART-096** `how-to-plan-an-office-clearance-dubai`: ART-096 owns a forward timeline and dependency matrix; ART-196 begins once a failure sign appears and gives a recovery action for seven active error states. It covers conflicting decision-makers, mixed owned/leased/personal items, floor-area load estimates, missing access approval, loading-day sorting, uncontrolled data devices and a skipped closing sweep. It carries no project calendar or broad handback sequence, leaving those with ART-096 and ART-057. |
+
+### ART-197 — landfill-vs-incineration-vs-recycling
+| Field | Value |
+|---|---|
+| Primary Keyword | landfill vs incineration vs recycling |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #37, Priority 4) |
+| Search Intent | Comparison (waste-treatment routes) |
+| URL / Slug | `/blog/landfill-vs-incineration-vs-recycling` |
+| Status | Published |
+| Publication Date | 2026-09-11 |
+| Last Updated Date | 2026-09-11 |
+| Internal Links Added | 3 in-body (`/blog/waste-segregation-at-home-dubai`, `/services/waste-removal-dubai`, `/blog/junk-recycling-donation-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, garbage-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/landfill-vs-incineration-vs-recycling-featured.webp` — see Image Generation Report below |
+| Meta Title | Landfill vs Incineration vs Recycling Explained (47 chars) |
+| Meta Description | Compare landfill, waste-to-energy incineration and recycling by inputs, outputs, limits and the practical sorting decisions Dubai households can control. (153 chars) |
+| Word Count | 1,482 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C06 #37. **Verified open:** no existing title, slug, `seoTitle`, tag or dedicated heading compared all three routes. ART-038 owns the item-level journey after collection; ART-197 instead compares each treatment method's acceptable inputs, useful outputs, residual issues and limits, then places all three below prevention and reuse in the waste hierarchy. It explicitly avoids claiming that every Dubai load follows one citywide route and names no local facility, authority, target or regulation. |
+
+**Image Generation Report (§40, requirement 15) — ART-195/196/197:** Exactly 2 images per article (1 featured + 1 inline), six total. **Priority tier used: Priority 1 (generated)** for all six with the built-in OpenAI image-generation tool. Each prompt used the `photorealistic-natural` mode, a 16:9 editorial composition and constraints against readable text, logos, trademarks, watermarks and construction or demolition debris. All outputs were visually reviewed, resized to 1400×788 and converted to WebP with `sharp` at quality 82.
+
+| Article | Image shows | Tier / source | Local path (size, dimensions) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-195 Featured | Two office managers review a tablet beside grouped reusable chairs, electronics, paper and cables | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/corporate-sustainability-junk-removal-dubai-featured.webp` (115KB, 1400×788) | "Two office managers reviewing a tablet beside grouped chairs, electronics, paper and cables in a Dubai workplace" | `corporate-sustainability-junk-removal-dubai-featured.webp` |
+| ART-195 Inline | Reusable chairs, electronics, flattened cardboard, cables and metal frames are staged in separate groups | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/corporate-sustainability-junk-removal-dubai-sorted-assets.webp` (135KB, 1400×788) | "Rows of reusable office chairs beside grouped electronics, flattened cardboard, bundled cables and separated metal desk frames" | `corporate-sustainability-junk-removal-dubai-sorted-assets.webp` |
+| ART-196 Featured | A partly cleared office contains loose cables, open drawers, cartons and an unresolved printer | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/office-clearance-mistakes-to-avoid-dubai-featured.webp` (130KB, 1400×788) | "Partly cleared Dubai office with loose cables, open desk drawers, unlabelled cartons and a printer left in the removal route" | `office-clearance-mistakes-to-avoid-dubai-featured.webp` |
+| ART-196 Inline | An office manager finds a charger, access card and wallet during the final walkthrough | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/office-clearance-mistakes-to-avoid-dubai-final-walkthrough.webp` (144KB, 1400×788) | "Office manager inspecting an open low cabinet containing a charger, access card and document wallet in an otherwise empty Dubai office" | `office-clearance-mistakes-to-avoid-dubai-final-walkthrough.webp` |
+| ART-197 Featured | An engineered landfill, waste-to-energy plant and recycling facility appear as neighbouring treatment routes | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/landfill-vs-incineration-vs-recycling-featured.webp` (226KB, 1400×788) | "Elevated view of an engineered landfill, a waste-to-energy plant and a recycling facility arranged as three neighbouring waste routes" | `landfill-vs-incineration-vs-recycling-featured.webp` |
+| ART-197 Inline | Separate bays hold cardboard, plastics, aluminium, steel and a smaller residual stream | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/landfill-vs-incineration-vs-recycling-sorted-materials.webp` (233KB, 1400×788) | "Separate bays holding flattened cardboard, clear plastic containers, aluminium cans, steel pieces and a smaller mixed residual stream" | `landfill-vs-incineration-vs-recycling-sorted-materials.webp` |
+
+**QA Gate Result (§42) — ART-195/196/197:** The first automated pass found one content issue, ART-196's 43-character `seoTitle`, plus the expected missing-registry-block failure before these records existed. The title was expanded, all registry and roadmap records were completed, and the full gate was rerun. **Final result: GATE PASS, 0 failures.** ART-195: 1,362 words, 7 H2s, 7 FAQs, 53-word quick answer, 1 inline image, 47-character SEO title, 152-character meta description and 0 em dashes. ART-196: 1,488 words, 8 H2s, 7 FAQs, 52-word quick answer, 1 inline image, 54-character SEO title, 150-character meta description and 0 em dashes. ART-197: 1,482 words, 7 H2s, 7 FAQs, 56-word quick answer, 1 inline image, 47-character SEO title, 153-character meta description and 0 em dashes. Every internal link, related slug, metadata field, FAQ and schema field passed the automated checks. The perceptual signature scan compared all six new images against 594 existing WebP assets and returned **0 suspects**, with closest-match distances of 34.1–51.4 against the suspect threshold below 20. `npm run build` completed successfully, including type validation and static generation of all 264 pages; all three new routes appeared in the SSG output.
 
 **Image Generation Report (§40, requirement 15) — ART-192/193/194:** Exactly 2 images per article (1 featured + 1 inline), six total. **Priority tier used: Priority 1 (generated)** for all six, using the built-in OpenAI image-generation tool. No stock source or third-party license was required. Each prompt specified a photorealistic 16:9 editorial scene, no readable text, no logos, no trademarks, no watermark and no construction debris. All outputs were visually reviewed, resized to 1400×788 and converted to WebP with `sharp` at quality 82.
 

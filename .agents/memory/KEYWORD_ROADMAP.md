@@ -33,19 +33,19 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 194 |
-| Remaining (Not Published) | 333 |
-| Completion percentage | 36.8% |
+| Published | 197 |
+| Remaining (Not Published) | 330 |
+| Completion percentage | 37.4% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 333 remain after the 2026-09-10 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 330 remain after the 2026-09-11 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 232 |
+| Informational + Comparison remaining | 229 |
 
-Completion % = Published ÷ (Published + Remaining) = 194 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-10.
+Completion % = Published ÷ (Published + Remaining) = 197 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-11.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (167/500 = 33.4%) that counts only articles inside that original 500-keyword
+tracks a stricter "roadmap progress" metric (170/500 = 34.0%) that counts only articles inside that original 500-keyword
 set. Both numbers are correct; they answer different questions — this file's 36.8% is "how much of everything we've
 ever identified is live," the registry's 33.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
@@ -2470,6 +2470,29 @@ newest entry at the end (entries run oldest first, matching the order they were 
     against ART-005's dedicated zero-downtime section, ART-058 and ART-141 before drafting. If blocked, continue to
     C05 #47 and evaluate its documentation intent against ART-137 and the site's no-unverified-regulation rule.
 
+- **2026-09-11** — Published ART-195 `corporate-sustainability-junk-removal-dubai` (**C05 #48**), ART-196
+  `office-clearance-mistakes-to-avoid-dubai` (**C05 #49**) and ART-197
+  `landfill-vs-incineration-vs-recycling` (**C06 #37**), all dated 2026-09-11 by explicit user instruction.
+  - **Four rows checked and blocked before or between the publishable topics:** C05 #46 is already owned by ART-005's
+    after-hours H2 and zero-downtime proof point, ART-194's dedicated downtime H2 and ART-141's staying-open section.
+    C05 #47 is answered verbatim by ART-005's documentation FAQ and bounded by ART-137's collection-record H2; its
+    remaining legal-transfer-note interpretation would require claims barred by §21. C06 #35 is specialist clinical
+    sharps handling outside a general junk load, and C06 #36 is a recurring bin-washing service the business does
+    not provide. C05 #50 remains untouched because it is Priority 5, so selection moved to Cluster 06's Priority-4
+    band after C05 #49.
+  - **Differentiation:** ART-195 owns the corporate governance layer around a clearance rather than ART-005's
+    transactional service or ART-133's furniture materials. ART-196 owns failure recognition and recovery actions
+    rather than ART-096's forward timeline. ART-197 compares treatment inputs, outputs and residues, while ART-038
+    keeps the item-level journey after collection.
+  - Updated Summary: Published 194→197, Remaining 333→330, Completion 36.8%→37.4%. Roadmap-progress metric in
+    `ARTICLE_REGISTRY.md`: 167→170 of 500 (33.4%→34.0%).
+  - **QA:** Final content gate passed with 0 failures. Six generated WebP images passed the perceptual comparison
+    against 594 existing blog images with 0 suspects. The production build completed successfully with all 264
+    pages generated and all three new routes present in the SSG output.
+  - **Next up**: Priority 4, cluster order. C06 #38 `what is bulky waste` should be re-checked against ART-042's
+    exact title-level and H2 ownership before moving to C06 #39 `where does dubai waste go`, which should be checked
+    against ART-038. Continue through the remaining C06 Priority-4 Informational rows until the next distinct topic.
+
 
 ---
 
@@ -2954,10 +2977,10 @@ Phase 2, Days 101–125.
 | 43 | co working space clearance dubai | Transactional | Low | 4 | Published (shipped 2026-09-04 as ART-177 `co-working-space-clearance-dubai`, taken in row order as the next open C05 P4 Transactional row. Differentiated from corporate office clearance ART-057, ART-096, ART-141 by focusing on shared workspace operators, hot-desk pods, soundproof phone booths, communal breakout furniture, lockers, and shared office infrastructure without disrupting co-tenants. Scopes out fixed architectural partitions, underfloor busbars, and central building HVAC per `CLAUDE.md`) |
 | 44 | office kitchen and pantry clearance dubai | Transactional | Low | 4 | Published (shipped 2026-09-04 as ART-178 `office-kitchen-and-pantry-clearance-dubai`, taken in row order after #43. Differentiated from residential small appliance disposal ART-175 and water dispensers ART-172 by focusing on commercial-grade breakroom hospitality gear, multi-door beverage chillers, commercial espresso machines, microwave banks, barstools, corporate property handback specifications, and commercial building loading dock rules. Scopes out fixed countertops, building plumbing risers, and hardwired sub-boards per `CLAUDE.md`) |
 | 45 | office decluttering for productivity | Informational | Low | 4 | Published (shipped 2026-09-10 as ART-194 `office-decluttering-for-productivity-dubai`. Verified open: no prior slug, title, `seoTitle`, tag or dedicated heading owned office decluttering as a working-floor productivity task. Differentiated from ART-057 and ART-096 by keeping the business open and active workstations in place. Owns ownership-first sorting, five working zones, data and leased-asset separation, a low-disruption staging plan and one off-hours collection) |
-| 46 | minimising downtime during office clearance | Informational | Medium | 4 | Not Published |
-| 47 | office clearance waste transfer documentation | Informational | Medium | 4 | Not Published |
-| 48 | corporate sustainability and junk removal | Informational | Low | 4 | Not Published |
-| 49 | office clearance mistakes to avoid | Informational | Medium | 4 | Not Published |
+| 46 | minimising downtime during office clearance | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-11** — ART-005 `office-junk-removal-dubai` carries the dedicated H2 "After-Hours and Weekend Collection", a `whyChooseUs` point promising zero downtime and an FAQ on outside-hours clearance. ART-194 adds the dedicated H2 "Schedule the Work Without Creating Downtime", while ART-141 owns the small-business staying-open case. Three intent-bearing parents leave no distinct URL. Expansion candidate for ART-005) |
+| 47 | office clearance waste transfer documentation | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-11** — ART-005 answers "Do you provide documentation for our office clearance?" verbatim and describes collection/recycling records, while ART-137's H2 "What a Collection Record Does and Does Not Prove" separates that record from a specialist destruction certificate. The remaining interpretation would require unverified legal or authority-specific transfer-note claims barred by §21. Expansion candidate for ART-005 or ART-137, not a new URL) |
+| 48 | corporate sustainability and junk removal | Informational | Low | 4 | Published (shipped 2026-09-11 as ART-195 `corporate-sustainability-junk-removal-dubai`. Differentiated from ART-005's service overview and ART-133's furniture-material focus by owning the corporate decision framework: group-level asset inventory, ownership across facilities/finance/IT, a deadline-safe destination hierarchy, evidence boundaries and reporting without unsupported diversion claims) |
+| 49 | office clearance mistakes to avoid | Informational | Medium | 4 | Published (shipped 2026-09-11 as ART-196 `office-clearance-mistakes-to-avoid-dubai`. Differentiated from ART-096's forward planning timeline by diagnosing seven active failure states and giving a recovery action for each: conflicting owners, mixed ownership, floor-area estimates, missing access, loading-day sorting, uncontrolled IT and no closing sweep) |
 | 50 | office clearance project timeline | Informational | Low | 5 | Not Published |
 
 ### Cluster 06 — Waste Removal & Waste Disposal
@@ -3000,9 +3023,9 @@ publishing, see [Future Service Pages](#future-service-pages)). Phase 3, Days 12
 | 32 | how often is waste collected in dubai | Informational | Medium | 3 | Published (shipped 2026-08-18 as ART-134 `how-often-is-waste-collected-in-dubai`. Verified open: no dedicated coverage of routine collection **frequency/cadence** anywhere sitewide. ART-120 `dubai-disposal-guide-for-new-residents` states there is no scheduled kerbside day for **bulky** items, a different question from routine general-waste cadence, which this article answers instead. Organised around **property type**, apartment chute (daily) versus villa community (a set schedule, two to three times a week) versus who sets each, with no invented citywide schedule or named authority, honouring the 2026-07-24 no-"municipality" instruction throughout) |
 | 33 | light bulb disposal dubai | Transactional | Low | 4 | Published (shipped 2026-09-04 as ART-179 `light-bulb-disposal-dubai`, taken in row order as the next open P4 Transactional row in C06. Differentiated from general glass recycling ART-144 and hazardous waste ART-085 by explaining why bulbs cannot be melted with container glass, safe handling of mercury-containing fluorescent tubes and CFLs to prevent indoor vapor hazards, LED driver electronic recycling, and drop-off vs bulk commercial collection logistics. Scopes out live high-voltage wiring, PCB transformer oil, and structural luminaire grids per `CLAUDE.md`) |
 | 34 | oil disposal dubai household | Transactional | Low | 4 | Published (shipped 2026-09-05 as ART-180 `oil-disposal-dubai-household`, resolving the household oil disposal query. Differentiated from hazardous chemical waste ART-085 and paint disposal ART-086 by strictly addressing domestic cooking fats vs automotive motor oils, fatberg prevention in high-rise and villa plumbing, cooling and solidification steps, and commercial transesterification into biofuel. Scopes out industrial refinery sludges per `CLAUDE.md`) |
-| 35 | medical sharps disposal dubai home | Transactional | Low | 4 | Not Published |
-| 36 | bin cleaning services dubai | Transactional | Medium | 4 | Not Published |
-| 37 | landfill vs incineration vs recycling | Comparison | Low | 4 | Not Published |
+| 35 | medical sharps disposal dubai home | Transactional | Low | 4 | Not Published (**checked and blocked 2026-09-11 on business scope and safety** — ART-119 states that sharps leave through the clinic's clinical-waste contractor before any furniture collection, and ART-085 keeps hazardous household items outside a general junk load. A home-sharps guide would require current health-provider or authority instructions the site cannot verify under §21. Must not be written as a general junk-removal service page) |
+| 36 | bin cleaning services dubai | Transactional | Medium | 4 | Not Published (**checked and blocked 2026-09-11 on service scope** — this business provides removal and collection, not recurring washing, sanitising or pest-treatment of bins. The roadmap's 2026-09-05 milestone already records this as an outside-core-service skip candidate. Publishing transactional copy would advertise a service the business does not offer) |
+| 37 | landfill vs incineration vs recycling | Comparison | Low | 4 | Published (shipped 2026-09-11 as ART-197 `landfill-vs-incineration-vs-recycling`. Verified open: no title, slug, `seoTitle`, tag or dedicated heading compared the three routes. Differentiated from ART-038's after-collection destination journey by comparing inputs, outputs, residues and limits of each treatment method, then placing all three below prevention and reuse in the waste hierarchy. Makes no claim that every Dubai load follows one fixed route) |
 | 38 | what is bulky waste | Informational | Low | 4 | Not Published |
 | 39 | where does dubai waste go | Informational | Low | 4 | Not Published |
 | 40 | how to reduce household waste | Informational | Low | 4 | Not Published |
