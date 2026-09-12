@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 197 |
-| Published Articles | 197 |
+| Total Articles | 200 |
+| Published Articles | 200 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 34.0% (170 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 34.6% (173 / 500) |
 
 **Why "Completion Percentage" isn't just 197/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 197 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **170** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 170/500 as the honest "roadmap progress" figure; use 197 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 200 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **173** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 173/500 as the honest "roadmap progress" figure; use 200 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -245,6 +245,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-195 | corporate sustainability and junk removal | corporate-sustainability-junk-removal-dubai | C05 | Published | 2026-09-11 | 2026-09-11 | 1,362 |
 | ART-196 | office clearance mistakes to avoid | office-clearance-mistakes-to-avoid-dubai | C05 | Published | 2026-09-11 | 2026-09-11 | 1,488 |
 | ART-197 | landfill vs incineration vs recycling | landfill-vs-incineration-vs-recycling | C06 | Published | 2026-09-11 | 2026-09-11 | 1,482 |
+| ART-198 | what is bulky waste | what-is-bulky-waste | C06 | Published | 2026-09-12 | 2026-09-12 | 1,338 |
+| ART-199 | how to reduce household waste | how-to-reduce-household-waste-dubai | C06 | Published | 2026-09-12 | 2026-09-12 | 1,325 |
+| ART-200 | hazardous waste identification at home | hazardous-waste-identification-at-home-dubai | C06 | Published | 2026-09-12 | 2026-09-12 | 1,300 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -7781,7 +7784,97 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-194 Inline | A clean active workstation stands beside separated paper, cables, electronics and reusable supplies | Priority 1 (generated) — built-in OpenAI image generation | `public/blog/office-decluttering-for-productivity-dubai-sorted-workstation.webp` (121KB, 1400×788) | "Clean office workstation beside plain containers holding sorted paper, bundled cables, small electronics and reusable desk supplies" | `office-decluttering-for-productivity-dubai-sorted-workstation.webp` |
 
 **QA Gate Result (§42) — ART-192/193/194:** Final automated content gate passed with **0 failures** across all three articles. ART-192: 1,539 words, 7 H2s, 7 FAQs, 50-word quick answer, 1 inline image, 45-character SEO title, 151-character meta description and 0 em dashes. ART-193: 1,492 words, 8 H2s, 7 FAQs, 54-word quick answer, 1 inline image, 53-character SEO title, 143-character meta description and 0 em dashes. ART-194: 1,467 words, 7 H2s, 7 FAQs, 53-word quick answer, 1 inline image, 45-character SEO title, 150-character meta description and 0 em dashes. The perceptual image-signature scan compared the six new files against 588 existing WebP assets and returned **0 suspects**; closest-match distances were 42.3–53.0 against a suspect threshold below 20. `npm run build` completed successfully, including type validation and static generation of all 261 pages.
+### ART-198 — what-is-bulky-waste
+| Field | Value |
+|---|---|
+| Primary Keyword | what is bulky waste |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #38, Priority 4) |
+| Search Intent | Informational (definitional) |
+| URL / Slug | `/blog/what-is-bulky-waste` |
+| Status | Published |
+| Publication Date | 2026-09-12 |
+| Last Updated Date | 2026-09-12 |
+| Internal Links Added | 5 in-body (`/areas/dubai-marina`, `/services/furniture-removal-dubai`, `/areas/arabian-ranches`, `/areas/jvc`, `/services/house-clearance-dubai`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, arabian-ranches, jvc |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/what-is-bulky-waste-featured.webp` — see Image Sourcing Report below |
+| Meta Title | What Is Bulky Waste? Identification, Categories & Disposal (58 chars) |
+| Meta Description | What is bulky waste: definitions, weight and size criteria, rejected items, civic limitations, and how to dispose of oversized household items in Dubai. (154 chars) |
+| Word Count | 1,338 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C06 #38, Informational, Priority 4. Taken as the first open Priority 4 row in cluster order following the completion of C06 #37. **Differentiation:** Deliberately definitional rather than transactional. Differentiated from ART-042 (`bulky-waste-collection-dubai`, which owns the transactional Dubai booking process) by focusing on the physical parameters of bulky waste (items >15kg or >100cm), why standard vertical chutes and rear-loading compaction trucks reject them, major domestic categories (soft furnishings, white goods, case goods, leisure equipment), strictly excluded categories (masonry rubble, industrial machinery, vehicle parts), and private staging rules across Dubai villa and apartment communities. Scopes out construction demolition per `CLAUDE.md`. |
 
+### ART-199 — how-to-reduce-household-waste-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how to reduce household waste |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #40, Priority 4) |
+| Search Intent | Informational (how-to) |
+| URL / Slug | `/blog/how-to-reduce-household-waste-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-12 |
+| Last Updated Date | 2026-09-12 |
+| Internal Links Added | 4 in-body (`/areas/dubai-hills-estate`, `/services/junk-removal-dubai`, `/services/waste-removal-dubai`, `/services/house-clearance-dubai`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-hills-estate, dubai-marina, jvc |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-to-reduce-household-waste-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How to Reduce Household Waste in Dubai: 8 Practical Steps (58 chars) |
+| Meta Description | Actionable guide on how to reduce household waste in Dubai. Practical habits for packaging, grocery audits, food waste, smart buying, and domestic sorting. (154 chars) |
+| Word Count | 1,325 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C06 #40, Informational, Priority 4. C06 #39 was evaluated and confirmed as an expansion candidate for ART-038 rather than a new competing URL. **Differentiation:** Differentiated from ART-097 (`waste-segregation-at-home-dubai`, which covers physical bin layout and sorting rules) by focusing upstream on domestic waste prevention, weekly household bin audits, eliminating single-use plastic water bottles via home reverse-osmosis filtration, zero-waste pantry storage, grocery packaging avoidance, meal planning, and reusable swaps. |
+
+### ART-200 — hazardous-waste-identification-at-home-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | hazardous waste identification at home |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #41, Priority 4) |
+| Search Intent | Informational (educational/guide) |
+| URL / Slug | `/blog/hazardous-waste-identification-at-home-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-12 |
+| Last Updated Date | 2026-09-12 |
+| Internal Links Added | 5 in-body (`/areas/arabian-ranches`, `/areas/downtown-dubai`, `/services/waste-removal-dubai`, `/services/junk-removal-dubai`, `/services/house-clearance-dubai`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | arabian-ranches, downtown-dubai, dubai-marina |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/hazardous-waste-identification-at-home-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Hazardous Waste Identification at Home: Safe Dubai Guide (56 chars) |
+| Meta Description | How to identify household hazardous waste in Dubai homes. Check product labels, hazard symbols, toxic garage chemicals, batteries, and safe disposal steps. (156 chars) |
+| Word Count | 1,300 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C06 #41, Informational, Priority 4. **Differentiation:** Differentiated from ART-085 (`hazardous-household-waste-disposal-dubai`, which addresses collection booking and licensed transport) by serving as a diagnostic home identification guide: reading GHS diamond pictograms, distinguishing flammable/corrosive/toxic/reactive classes, room-by-room audit locations (kitchen, garage, laundry, office), detecting swollen lithium batteries, dangerous domestic chemical mixing pairs (bleach with ammonia/vinegar), and safe secondary containment before collection. |
+
+**QA Gate Result (§42) — ART-198/199/200:** Full 18-point gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated for this batch) — **GATE PASS, 0 failures** — followed by a standalone `npm run build` (exit 0) with all 200 static routes generated.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler intensifiers, 0 §17 overused verbs/adjectives, 0 banned connectors, 0 banned openings/closings/structural tics, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences, 0 AED figures. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values verified unique across all 200 published articles by the qagate's cross-article maps. Every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (200): all resolve, 0 broken. `quickAnswer` word counts: 48 / 47 / 43 (inside 40–60). H2 counts: 7 / 7 / 7; FAQ counts: 7 / 7 / 7; inline images: 1 / 1 / 1 (matching §27 standard); every article carries `ul`, `ol`, `table` and `groups` blocks. Word counts: 1,338 / 1,325 / 1,300, all safely inside the §11 1,200–2,200 band. `publishedAt` is 2026-09-12 on all three, set per explicit user instruction. `authorId` is `editorial-team`, a valid `AUTHORS` entry. FAQ questions cross-checked against every other article by the qagate — 0 duplicates within or across articles.
+
+**Image Sourcing Report (§40, requirement 15) — ART-198/199/200:** Exactly 2 images per article (1 featured + 1 inline) per §27, totaling 6 images. All six images were generated directly via native AI image generation (`generate_image`) per user instruction, converted locally to WebP with `sharp` at 1280px width, quality 84, and verified under 260KB.
+- **ART-198 (What Is Bulky Waste):**
+  - Featured: Oversized household furniture staged inside a residential villa garage (`what-is-bulky-waste-featured.webp`, 97KB, 1280px, source ID: `ai-gen-art198-feat`).
+  - Inline: Side-by-side scale comparison of standard wheelie bin next to oversized sofa and mattress (`what-is-bulky-waste-comparison.webp`, 149KB, 1280px, source ID: `ai-gen-art198-inln`).
+- **ART-199 (Reduce Household Waste):**
+  - Featured: Modern sunlit pantry organized with reusable glass jars and produce cloth bags (`how-to-reduce-household-waste-dubai-featured.webp`, 129KB, 1280px, source ID: `ai-gen-art199-feat`).
+  - Inline: Home waste audit setup with labeled containers for peelings, cartons, and plastic (`how-to-reduce-household-waste-dubai-audit.webp`, 109KB, 1280px, source ID: `ai-gen-art199-inln`).
+- **ART-200 (Hazardous Waste Identification):**
+  - Featured: Domestic utility room shelf with labeled cleaning products and hazard pictograms (`hazardous-waste-identification-at-home-dubai-featured.webp`, 89KB, 1280px, source ID: `ai-gen-art200-feat`).
+  - Inline: Close-up inspection of chemical hazard warning labels with blue protective gloves (`hazardous-waste-identification-at-home-dubai-labels.webp`, 85KB, 1280px, source ID: `ai-gen-art200-inln`).
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-198 Featured | Oversized household furniture staged inside a villa garage | AI Generated (Imagen) | `public/blog/what-is-bulky-waste-featured.webp` (97KB, 1280px) | "Oversized household furniture and appliances neatly staged inside a residential villa garage awaiting bulky waste collection in Dubai" | `what-is-bulky-waste-featured.webp` |
+| ART-198 Inline | Scale comparison of standard wheelie bin next to oversized sofa and mattress | AI Generated (Imagen) | `public/blog/what-is-bulky-waste-comparison.webp` (149KB, 1280px) | "Side by side visual scale comparison in a Dubai driveway showing a standard green wheelie bin next to an oversized sofa and mattress" | `what-is-bulky-waste-comparison.webp` |
+| ART-199 Featured | Sunlit Dubai pantry organized with reusable glass jars and produce bags | AI Generated (Imagen) | `public/blog/how-to-reduce-household-waste-dubai-featured.webp` (129KB, 1280px) | "Modern sunlit Dubai villa kitchen pantry organized with reusable glass jars, produce cloth bags, and zero-waste storage containers" | `how-to-reduce-household-waste-dubai-featured.webp` |
+| ART-199 Inline | Kitchen countertop waste audit setup with labeled containers | AI Generated (Imagen) | `public/blog/how-to-reduce-household-waste-dubai-audit.webp` (109KB, 1280px) | "A tidy kitchen countertop setup during a household waste audit showing labeled containers for clean organic peelings, dry paper, and minimal plastic" | `how-to-reduce-household-waste-dubai-audit.webp` |
+| ART-200 Featured | Domestic utility shelf storing maintenance chemicals with warning labels | AI Generated (Imagen) | `public/blog/hazardous-waste-identification-at-home-dubai-featured.webp` (89KB, 1280px) | "Domestic utility room cabinet shelf in a Dubai villa neatly storing household maintenance chemicals with clear hazard warning symbol labels" | `hazardous-waste-identification-at-home-dubai-featured.webp` |
+| ART-200 Inline | Close-up inspection of hazard warning labels with blue protective gloves | AI Generated (Imagen) | `public/blog/hazardous-waste-identification-at-home-dubai-labels.webp` (85KB, 1280px) | "Close up photograph of hands wearing blue protective gloves holding and inspecting chemical hazard warning labels on a plastic container" | `hazardous-waste-identification-at-home-dubai-labels.webp` |
+
+---
 
 ## Notable Findings
 

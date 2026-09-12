@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 197 |
-| Remaining (Not Published) | 330 |
-| Completion percentage | 37.4% |
+| Published | 200 |
+| Remaining (Not Published) | 327 |
+| Completion percentage | 38.0% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 330 remain after the 2026-09-11 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 327 remain after the 2026-09-12 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
 | Informational + Comparison remaining | 229 |
 
-Completion % = Published ÷ (Published + Remaining) = 197 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-11.
+Completion % = Published ÷ (Published + Remaining) = 200 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-12.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2494,6 +2494,15 @@ newest entry at the end (entries run oldest first, matching the order they were 
     against ART-038. Continue through the remaining C06 Priority-4 Informational rows until the next distinct topic.
 
 
+- **2026-09-12** — Published ART-198 `what-is-bulky-waste` (**C06 #38**, Informational, Priority 4), ART-199 `how-to-reduce-household-waste-dubai` (**C06 #40**, Informational, Priority 4), and ART-200 `hazardous-waste-identification-at-home-dubai` (**C06 #41**, Informational, Priority 4), all dated 2026-09-12 per user instruction.
+  - **Milestone Reached:** Publication of ART-200 marks the 200th live article milestone for the domain.
+  - **Topic selection & Cannibalization checks:** Following cluster order in Priority 4, C06 #38 was confirmed open as a pure definitional query distinct from the transactional booking focus of ART-042. C06 #39 `where does dubai waste go` was evaluated and confirmed as an expansion candidate for ART-038 (`Where Does Your Junk Go? Inside Dubai's Recycling and Donation Network`) to avoid a direct title and intent duplicate. Selection advanced to C06 #40 and #41, which were both verified open with zero cannibalization across live pages.
+  - **Differentiation:** ART-198 defines physical bulky waste thresholds (>15kg or >100cm), why chutes and compactors reject them, domestic white goods/furniture streams, and staging etiquette. ART-199 addresses upstream domestic waste reduction, 7-day bin audits, eliminating plastic water bottles via home RO filtration, and durable reusable swaps. ART-200 provides a diagnostic guide on reading GHS diamond pictograms, auditing home chemical storage, detecting degraded lithium batteries, and avoiding hazardous domestic chemical mixtures (e.g. bleach with ammonia/vinegar).
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated) and passed with **0 failures**. Final mechanical state: 0 em dashes (limit 1), 0 §17 filler words, 0 banned connectors/openings/closings/tics, 0 banned CTA phrases, 0 `municipal*`, 0 AED figures. Word counts 1,338 / 1,325 / 1,300, all inside the §11 band; `quickAnswer` 48 / 47 / 43 words; H2 7 / 7 / 7; FAQ 7 / 7 / 7; inline images 1 / 1 / 1 (exact §27 compliance); every article carries `ul`, `ol`, `table` and `groups`. All slugs/titles/`seoTitle`s/`seoDescription`s/`featuredImage`s unique across all 200 articles; every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (200). Production build (`npm run build`) green with all 200 blog routes generated.
+  - **Image Sourcing Report (§40, requirement 15):** Exactly 2 images per article (1 featured + 1 inline) per §27, totaling 6 images. All six images were generated directly via native AI image generation (`generate_image`) per user instruction, converted locally to WebP with `sharp` at 1280px width, quality 84, and verified under 260KB.
+  - Updated Summary: Published 197→200, Remaining 330→327, Completion 37.4%→38.0% (200/527). Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 170→173 of 500 (34.0%→34.6%).
+  - **Next up**: Continue in Priority 4, cluster order. In Cluster 06, remaining Priority 4 Informational rows include #42 `ramadan and eid waste disposal tips`, #43 `waste disposal mistakes households make`, and #44 `what to do if waste is not collected`.
+
 ---
 
 ## Cannibalization guardrails
@@ -3026,10 +3035,10 @@ publishing, see [Future Service Pages](#future-service-pages)). Phase 3, Days 12
 | 35 | medical sharps disposal dubai home | Transactional | Low | 4 | Not Published (**checked and blocked 2026-09-11 on business scope and safety** — ART-119 states that sharps leave through the clinic's clinical-waste contractor before any furniture collection, and ART-085 keeps hazardous household items outside a general junk load. A home-sharps guide would require current health-provider or authority instructions the site cannot verify under §21. Must not be written as a general junk-removal service page) |
 | 36 | bin cleaning services dubai | Transactional | Medium | 4 | Not Published (**checked and blocked 2026-09-11 on service scope** — this business provides removal and collection, not recurring washing, sanitising or pest-treatment of bins. The roadmap's 2026-09-05 milestone already records this as an outside-core-service skip candidate. Publishing transactional copy would advertise a service the business does not offer) |
 | 37 | landfill vs incineration vs recycling | Comparison | Low | 4 | Published (shipped 2026-09-11 as ART-197 `landfill-vs-incineration-vs-recycling`. Verified open: no title, slug, `seoTitle`, tag or dedicated heading compared the three routes. Differentiated from ART-038's after-collection destination journey by comparing inputs, outputs, residues and limits of each treatment method, then placing all three below prevention and reuse in the waste hierarchy. Makes no claim that every Dubai load follows one fixed route) |
-| 38 | what is bulky waste | Informational | Low | 4 | Not Published |
-| 39 | where does dubai waste go | Informational | Low | 4 | Not Published |
-| 40 | how to reduce household waste | Informational | Low | 4 | Not Published |
-| 41 | hazardous waste identification at home | Informational | Medium | 4 | Not Published |
+| 38 | what is bulky waste | Informational | Low | 4 | Published (shipped 2026-09-12 as ART-198 `what-is-bulky-waste`. Definitional and diagnostic guide explaining physical thresholds of bulky waste (>15kg or >100cm), why compaction trucks and vertical chutes reject oversized goods, primary domestic categories, non-bulky hazardous exclusions, and staging etiquette across Dubai villa and apartment communities) |
+| 39 | where does dubai waste go | Informational | Low | 4 | Not Published (checked 2026-09-12 — direct collision with ART-038 `junk-recycling-donation-dubai`, whose title is literally 'Where Does Your Junk Go?'. Confirmed as an expansion candidate for ART-038 rather than a competing second URL per cannibalization guardrails) |
+| 40 | how to reduce household waste | Informational | Low | 4 | Published (shipped 2026-09-12 as ART-199 `how-to-reduce-household-waste-dubai`. Upstream waste prevention guide covering 7-day domestic bin audits, eliminating single-use plastic water bottles via home reverse-osmosis filtration, zero-waste pantry bulk shopping, loose produce habits, meal planning to stop food rot, and durable household alternatives) |
+| 41 | hazardous waste identification at home | Informational | Medium | 4 | Published (shipped 2026-09-12 as ART-200 `hazardous-waste-identification-at-home-dubai`. Domestic diagnostic guide explaining the four hazard classes—flammable, corrosive, toxic, reactive—reading GHS diamond pictograms and signal words, room-by-room storage audits, detecting degraded/swollen lithium batteries, dangerous chemical mixing pairs, and safe secondary containment before collection) |
 | 42 | ramadan and eid waste disposal tips | Informational | Low | 4 | Not Published |
 | 43 | waste disposal mistakes households make | Informational | Medium | 4 | Not Published |
 | 44 | what to do if waste is not collected | Informational | Medium | 4 | Not Published |

@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "corporate-sustainability-junk-removal-dubai",
-  "office-clearance-mistakes-to-avoid-dubai",
-  "landfill-vs-incineration-vs-recycling",
+  "what-is-bulky-waste",
+  "how-to-reduce-household-waste-dubai",
+  "hazardous-waste-identification-at-home-dubai",
 ];
 
 const SOURCE_IDS = {};
