@@ -33,6 +33,19 @@ export const GOOGLE_REVIEWS: GoogleReview[] = [
   { id: "andreask-keeler", name: "Andreask Keeler", rating: 5, text: "Fast. Smooth. Reliable. 3 things you want when booking any service. They responded to my initial inquiry within minutes and at my house the next day. Work was done thoroughly and they communicated the whole way." },
   { id: "juan-castano", name: "Juan Castano", rating: 5, text: "Great and quick service. Highly recommended." },
   { id: "alex-martin", name: "Alex Martin", rating: 5, text: "Excellent Job" },
+  { id: "joe-sleiman", name: "Joe Sleiman", rating: 5, text: "Excellent job clean fast and professional" },
+  { id: "lauren-tunio", name: "Lauren Tunio", rating: 5, text: "Great service, fast collection - very happy 😃 Thank you!" },
+  { id: "elya-achibaeva", name: "Эля Ачибаева", rating: 5, text: "Very fast, clean and organised. Good job 👏 Definitely recommend 👌" },
+  { id: "sergii-anufriienko", name: "Sergii Anufriienko", rating: 5, text: "Good price, in time." },
+  { id: "rami-hanna", name: "Rami Hanna", rating: 5, text: "Excellent junk removal service in Dubai. I called them on short notice and they arrived the same day, cleared everything quickly, and left the place clean. Special thanks to Adnan and Muhammad, both were professional, polite, and hardworking. Fair pricing and no hidden charges. Highly recommended for house clearance, furniture removal, and general waste collection in Dubai. 5 stars." },
+  { id: "sanjay-menon", name: "Sanjay Menon", rating: 5, text: "Wanted to remove my mattress. They came on Same day, as per committed timelines. Managed everything themselves. Now I know whom to be in touch for removing such heavy weight items. Thanks guys" },
+  { id: "nicole", name: "Nicole", rating: 5, text: "Efficient communication via WhatsApp. Video provided as part of service. Just be sure to provide images of what you want removed." },
+  { id: "jalal-careem", name: "Jalal Careem", rating: 5, text: "Good and prompt service, initial price a bit high but are able to agree something which is fair." },
+  { id: "valentina-karstedt", name: "Valentina Karstedt", rating: 5, text: "Great service. They came very quickly and took everything. Definitely recommended 👍🏻" },
+  { id: "ryan-page", name: "Ryan Page", rating: 5, text: "Quick, easy and great service!" },
+  { id: "michelle-rouhana", name: "Michelle Rouhana", rating: 5, text: "Fast and clean 👌" },
+  { id: "alessio", name: "Alessio", rating: 5, text: "Very good company, and cheap prices" },
+  { id: "semih-ayvaci", name: "Semih Ayvaci", rating: 5, text: "I found them online, first one. They came within a day to remove my build in closet. Done fairly quickly and neatly reasonable priced." },
 ];
 
 export const GOOGLE_REVIEW_COUNT = GOOGLE_REVIEWS.length;
