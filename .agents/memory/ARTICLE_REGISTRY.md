@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 200 |
-| Published Articles | 200 |
+| Total Articles | 203 |
+| Published Articles | 203 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 34.6% (173 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 35.2% (176 / 500) |
 
 **Why "Completion Percentage" isn't just 197/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 200 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **173** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 173/500 as the honest "roadmap progress" figure; use 200 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 203 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **176** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 176/500 as the honest "roadmap progress" figure; use 203 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -248,6 +248,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-198 | what is bulky waste | what-is-bulky-waste | C06 | Published | 2026-09-12 | 2026-09-12 | 1,338 |
 | ART-199 | how to reduce household waste | how-to-reduce-household-waste-dubai | C06 | Published | 2026-09-12 | 2026-09-12 | 1,325 |
 | ART-200 | hazardous waste identification at home | hazardous-waste-identification-at-home-dubai | C06 | Published | 2026-09-12 | 2026-09-12 | 1,300 |
+| ART-201 | ramadan and eid waste disposal tips | ramadan-and-eid-waste-disposal-tips | C06 | Published | 2026-09-14 | 2026-09-14 | 1,405 |
+| ART-202 | waste disposal mistakes households make | waste-disposal-mistakes-households-make-dubai | C06 | Published | 2026-09-14 | 2026-09-14 | 1,338 |
+| ART-203 | what to do if waste is not collected | what-to-do-if-waste-is-not-collected-dubai | C06 | Published | 2026-09-14 | 2026-09-14 | 1,307 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -7873,6 +7876,98 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-199 Inline | Kitchen countertop waste audit setup with labeled containers | AI Generated (Imagen) | `public/blog/how-to-reduce-household-waste-dubai-audit.webp` (109KB, 1280px) | "A tidy kitchen countertop setup during a household waste audit showing labeled containers for clean organic peelings, dry paper, and minimal plastic" | `how-to-reduce-household-waste-dubai-audit.webp` |
 | ART-200 Featured | Domestic utility shelf storing maintenance chemicals with warning labels | AI Generated (Imagen) | `public/blog/hazardous-waste-identification-at-home-dubai-featured.webp` (89KB, 1280px) | "Domestic utility room cabinet shelf in a Dubai villa neatly storing household maintenance chemicals with clear hazard warning symbol labels" | `hazardous-waste-identification-at-home-dubai-featured.webp` |
 | ART-200 Inline | Close-up inspection of hazard warning labels with blue protective gloves | AI Generated (Imagen) | `public/blog/hazardous-waste-identification-at-home-dubai-labels.webp` (85KB, 1280px) | "Close up photograph of hands wearing blue protective gloves holding and inspecting chemical hazard warning labels on a plastic container" | `hazardous-waste-identification-at-home-dubai-labels.webp` |
+
+---
+
+### ART-201 — ramadan-and-eid-waste-disposal-tips
+| Field | Value |
+|---|---|
+| Primary Keyword | ramadan and eid waste disposal tips |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #42, Priority 4) |
+| Search Intent | Informational (seasonal guide) |
+| URL / Slug | `/blog/ramadan-and-eid-waste-disposal-tips` |
+| Status | Published |
+| Publication Date | 2026-09-14 |
+| Last Updated Date | 2026-09-14 |
+| Internal Links Added | 6 in-body (`/areas/jvc`, `/areas/dubai-hills-estate`, `/areas/arabian-ranches`, `/services/furniture-removal-dubai`, `/services/same-day-junk-removal-dubai`, `/services/waste-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, junk-removal-dubai |
+| Related Area Pages | jvc, dubai-hills-estate, arabian-ranches, jumeirah-islands |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/ramadan-and-eid-waste-disposal-tips-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Ramadan & Eid Waste Disposal Tips: Managing Festive Spikes (59 chars) |
+| Meta Description | Smart Ramadan and Eid waste disposal tips for Dubai households. Manage festive food spikes, gift packaging, catering clutter, and excess bulky waste safely. (157 chars) |
+| Word Count | 1,405 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C06 #42, Informational, Priority 4. **Differentiation:** Targets short-term festive surges during Suhoor, Iftar, and Eid gatherings: organizing food rescue and donation before spoilage, cooling and solidifying deep-frying oils, managing mountains of gift wrap and e-commerce cartons, preventing bin overflow in villa communities, and scheduling post-holiday bulky furniture cleanouts. Strictly avoids named authorities, fines, or apps per §21. |
+
+### ART-202 — waste-disposal-mistakes-households-make-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | waste disposal mistakes households make |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #43, Priority 4) |
+| Search Intent | Informational (educational/guide) |
+| URL / Slug | `/blog/waste-disposal-mistakes-households-make-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-14 |
+| Last Updated Date | 2026-09-14 |
+| Internal Links Added | 7 in-body (`/areas/downtown-dubai`, `/areas/business-bay`, `/areas/dubai-marina`, `/areas/jlt`, `/services/house-clearance-dubai`, `/services/garbage-removal-dubai`, `/services/waste-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | waste-removal-dubai, garbage-removal-dubai, house-clearance-dubai, furniture-removal-dubai |
+| Related Area Pages | downtown-dubai, dubai-marina, business-bay, jlt |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/waste-disposal-mistakes-households-make-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Waste Disposal Mistakes Households Make: 9 Traps to Avoid (58 chars) |
+| Meta Description | Common waste disposal mistakes households make in Dubai. Avoid bin contamination, grease clogs, unflattened boxes, hazardous mixing, and chute blockage. (154 chars) |
+| Word Count | 1,338 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C06 #43, Informational, Priority 4. **Differentiation:** Differentiated from broad rules (ART-064) by pinpointing specific operational domestic missteps: wishcycling (putting food-stained containers or soft plastics into dry recycling), pouring warm grease down kitchen sinks, jamming oversized boxes down apartment gravity chutes, tossing rechargeable lithium batteries into regular bins, mixing volatile cleaning chemicals, and failing to secure bin lids against desert heat and pests. |
+
+### ART-203 — what-to-do-if-waste-is-not-collected-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | what to do if waste is not collected |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #44, Priority 4) |
+| Search Intent | Informational (troubleshooting/guide) |
+| URL / Slug | `/blog/what-to-do-if-waste-is-not-collected-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-14 |
+| Last Updated Date | 2026-09-14 |
+| Internal Links Added | 8 in-body (`/areas/the-springs`, `/areas/the-greens`, `/areas/palm-jumeirah`, `/areas/damac-hills`, `/services/same-day-junk-removal-dubai`, `/services/waste-removal-dubai`, `/services/furniture-removal-dubai`, `/services/garbage-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | garbage-removal-dubai, same-day-junk-removal-dubai, waste-removal-dubai, furniture-removal-dubai |
+| Related Area Pages | the-springs, the-greens, palm-jumeirah, damac-hills |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/what-to-do-if-waste-is-not-collected-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | What to Do If Waste Is Not Collected in Dubai: Home Guide (58 chars) |
+| Meta Description | What to do if waste is not collected in Dubai. Practical steps for missed bin rounds, reporting protocol, temporary storage, and emergency junk pickup. (153 chars) |
+| Word Count | 1,307 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Roadmap C06 #44, Informational, Priority 4. **Milestone:** With this article, **Priority 4 of Cluster 06 (Waste Removal & Waste Disposal) is 100% completed**. **Differentiation:** Resident-side troubleshooting when routine collection fails: diagnosing reasons a bin was bypassed (overfilled open lids, contamination, blocked driveway access, holiday schedule delays, unapproved items), temporary hygienic storage in Dubai summer heat to eliminate odors and pest attraction, reporting through property management channels, and booking on-demand private clearance when immediate removal is necessary. |
+
+**QA Gate Result (§42) — ART-201/202/203:** Full 18-point gate run via `.qagate.cjs` (SLUGS and SOURCE_IDS updated for this batch) — **GATE PASS, 0 failures** — followed by a standalone `npm run build` (exit 0) with all 203 static routes generated.
+
+Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 filler intensifiers, 0 §17 overused verbs/adjectives, 0 banned connectors, 0 banned openings/closings/structural tics, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences, 0 AED figures. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values verified unique across all 203 published articles by the qagate's cross-article maps. Every internal link machine-verified against `SERVICES` (9), `AREAS` (43) and `BLOG_POSTS` (203): all resolve, 0 broken. `quickAnswer` word counts: 44 / 43 / 46 (inside 40–60). H2 counts: 7 / 7 / 7; FAQ counts: 7 / 7 / 7; inline images: 1 / 1 / 1 (matching §27 standard); every article carries `ul`, `ol`, `table` and `groups` blocks. Word counts: 1,405 / 1,338 / 1,307, all safely inside the §11 1,200–2,200 band. `publishedAt` is 2026-09-14 on all three, set per explicit user instruction. `authorId` is `editorial-team`, a valid `AUTHORS` entry. FAQ questions cross-checked against every other article by the qagate — 0 duplicates within or across articles.
+
+**Image Sourcing Report (§40, requirement 15) — ART-201/202/203:** Exactly 2 images per article (1 featured + 1 inline) per §27, totaling 6 images. Sourced in accordance with user directive (Option B approved when image generation quota hit 429 on the final article): ART-201 and ART-202 images were generated natively via AI (`generate_image`), and ART-203 images were sourced under Pexels commercial license with verified 0-collision against `.recorded_ids.json`. Converted locally to WebP with `sharp` at 1280px width, quality 84, and verified under 260KB.
+- **ART-201 (Ramadan & Eid Waste Disposal Tips):**
+  - Featured: Festive family dining room in a Dubai home after celebration (`ramadan-and-eid-waste-disposal-tips-featured.webp`, 129KB, 1280px, source ID: `ai-gen-art201-feat`).
+  - Inline: Airtight glass food storage containers holding festive leftovers on kitchen counter (`ramadan-and-eid-waste-disposal-tips-storage.webp`, 107KB, 1280px, source ID: `ai-gen-art201-inln`).
+- **ART-202 (Waste Disposal Mistakes Households Make):**
+  - Featured: Modern kitchen refuse sorting station showing contamination next to sorted waste (`waste-disposal-mistakes-households-make-dubai-featured.webp`, 72KB, 1280px, source ID: `ai-gen-art202-feat`).
+  - Inline: Resident holding tied garbage bag in front of apartment stainless steel refuse chute door (`waste-disposal-mistakes-households-make-dubai-chute.webp`, 49KB, 1280px, source ID: `ai-gen-art202-inln`).
+- **ART-203 (What to Do If Waste Is Not Collected):**
+  - Featured: A neat row of residential wheelie bins with blue and green lids lined up outside a building along a sunny sidewalk (`what-to-do-if-waste-is-not-collected-dubai-featured.webp`, 251KB, 1280px, source ID: Pexels photo `34317815`, Pexels License).
+  - Inline: Sturdy outdoor wheeled refuse bin positioned in deep tree shade on stone pavers (`what-to-do-if-waste-is-not-collected-dubai-storage.webp`, 34KB, 1280px, source ID: Pexels photo `13453248`, Pexels License).
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-201 Featured | Festive family dining room after celebration with food containers | AI Generated (Imagen) | `public/blog/ramadan-and-eid-waste-disposal-tips-featured.webp` (129KB, 1280px) | "Festive family dining room in a Dubai home after celebration with food storage containers and compostable paper bags" | `ramadan-and-eid-waste-disposal-tips-featured.webp` |
+| ART-201 Inline | Airtight glass containers with leftovers for charity on kitchen counter | AI Generated (Imagen) | `public/blog/ramadan-and-eid-waste-disposal-tips-storage.webp` (107KB, 1280px) | "Airtight glass food storage containers on kitchen counter holding festive leftovers organized for charity redistribution" | `ramadan-and-eid-waste-disposal-tips-storage.webp` |
+| ART-202 Featured | Modern kitchen refuse sorting station with recycling contamination | AI Generated (Imagen) | `public/blog/waste-disposal-mistakes-households-make-dubai-featured.webp` (72KB, 1280px) | "Modern kitchen refuse sorting station with recycling contamination next to clean segregated household waste" | `waste-disposal-mistakes-households-make-dubai-featured.webp` |
+| ART-202 Inline | Resident holding tied garbage bag at apartment refuse chute door | AI Generated (Imagen) | `public/blog/waste-disposal-mistakes-households-make-dubai-chute.webp` (49KB, 1280px) | "Resident holding a properly tied garbage bag in front of a residential apartment stainless steel refuse chute door" | `waste-disposal-mistakes-households-make-dubai-chute.webp` |
+| ART-203 Featured | A neat row of residential wheelie bins lined up along a sidewalk | Priority 2 (sourced) — Pexels photo `34317815`, Pexels License | `public/blog/what-to-do-if-waste-is-not-collected-dubai-featured.webp` (251KB, 1280px) | "A neat row of residential wheelie bins with blue and green lids lined up outside a building along a sunny sidewalk" | `what-to-do-if-waste-is-not-collected-dubai-featured.webp` |
+| ART-203 Inline | Wheeled refuse bin in deep tree shade on stone pavers | Priority 2 (sourced) — Pexels photo `13453248`, Pexels License | `public/blog/what-to-do-if-waste-is-not-collected-dubai-storage.webp` (34KB, 1280px) | "Sturdy outdoor wheeled refuse bin positioned in deep tree shade on stone pavers to keep waste out of direct sunlight" | `what-to-do-if-waste-is-not-collected-dubai-storage.webp` |
 
 ---
 
