@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 203 |
-| Published Articles | 203 |
+| Total Articles | 209 |
+| Published Articles | 209 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 35.2% (176 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 36.4% (182 / 500) |
 
-**Why "Completion Percentage" isn't just 197/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 203 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **176** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 176/500 as the honest "roadmap progress" figure; use 203 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 209/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 209 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **182** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 182/500 as the honest "roadmap progress" figure; use 209 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -251,6 +251,12 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-201 | ramadan and eid waste disposal tips | ramadan-and-eid-waste-disposal-tips | C06 | Published | 2026-09-14 | 2026-09-14 | 1,405 |
 | ART-202 | waste disposal mistakes households make | waste-disposal-mistakes-households-make-dubai | C06 | Published | 2026-09-14 | 2026-09-14 | 1,338 |
 | ART-203 | what to do if waste is not collected | what-to-do-if-waste-is-not-collected-dubai | C06 | Published | 2026-09-14 | 2026-09-14 | 1,307 |
+| ART-204 | donation vs recycling which is better | donation-vs-recycling-which-is-better | C07 | Published | 2026-09-15 | 2026-09-15 | 1,334 |
+| ART-205 | aluminium can recycling dubai | aluminium-can-recycling-dubai | C07 | Published | 2026-09-15 | 2026-09-15 | 1,302 |
+| ART-206 | book recycling and donation dubai | book-recycling-and-donation-dubai | C07 | Published | 2026-09-15 | 2026-09-15 | 1,424 |
+| ART-207 | toy recycling and donation dubai | toy-recycling-and-donation-dubai | C07 | Published | 2026-09-15 | 2026-09-15 | 1,220 |
+| ART-208 | furniture upcycling ideas dubai | furniture-upcycling-ideas-dubai | C07 | Published | 2026-09-15 | 2026-09-15 | 1,292 |
+| ART-209 | mattress recycling process explained | mattress-recycling-process-explained | C07 | Published | 2026-09-15 | 2026-09-15 | 1,459 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -7968,6 +7974,176 @@ Mechanical results: **0 em dashes** across all three articles (limit 1), 0 §17 
 | ART-202 Inline | Resident holding tied garbage bag at apartment refuse chute door | AI Generated (Imagen) | `public/blog/waste-disposal-mistakes-households-make-dubai-chute.webp` (49KB, 1280px) | "Resident holding a properly tied garbage bag in front of a residential apartment stainless steel refuse chute door" | `waste-disposal-mistakes-households-make-dubai-chute.webp` |
 | ART-203 Featured | A neat row of residential wheelie bins lined up along a sidewalk | Priority 2 (sourced) — Pexels photo `34317815`, Pexels License | `public/blog/what-to-do-if-waste-is-not-collected-dubai-featured.webp` (251KB, 1280px) | "A neat row of residential wheelie bins with blue and green lids lined up outside a building along a sunny sidewalk" | `what-to-do-if-waste-is-not-collected-dubai-featured.webp` |
 | ART-203 Inline | Wheeled refuse bin in deep tree shade on stone pavers | Priority 2 (sourced) — Pexels photo `13453248`, Pexels License | `public/blog/what-to-do-if-waste-is-not-collected-dubai-storage.webp` (34KB, 1280px) | "Sturdy outdoor wheeled refuse bin positioned in deep tree shade on stone pavers to keep waste out of direct sunlight" | `what-to-do-if-waste-is-not-collected-dubai-storage.webp` |
+
+---
+
+### ART-204 — donation-vs-recycling-which-is-better
+| Field | Value |
+|---|---|
+| Primary Keyword | donation vs recycling which is better |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #24, Priority 4) |
+| Search Intent | Comparison (decision guide) |
+| URL / Slug | `/blog/donation-vs-recycling-which-is-better` |
+| Status | Published |
+| Publication Date | 2026-09-15 |
+| Last Updated Date | 2026-09-15 |
+| Internal Links Added | 7 in-body (`/blog/junk-recycling-donation-dubai`, `/blog/donating-decluttered-items-dubai`, `/areas/dubai-marina`, `/areas/business-bay`, `/areas/arabian-ranches`, `/services/junk-removal-dubai`, `/services/waste-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, house-clearance-dubai, furniture-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, arabian-ranches, jvc |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/donation-vs-recycling-which-is-better-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Donation vs Recycling: Which Is Better in Dubai? (48 chars) |
+| Meta Description | Compare donation vs recycling for unwanted items in Dubai. Learn how condition, demand, hygiene and material type determine the most responsible route. (151 chars) |
+| Word Count | 1,334 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #24. Checked against ART-038 `junk-recycling-donation-dubai`, which follows material streams after collection, and ART-155 `donating-decluttered-items-dubai`, which focuses on preparing accepted donations. ART-204 owns the decision itself: a five-question test covering safety, cleanliness, completeness, demand and transport, followed by a four-route hierarchy for donation, recycling, specialist handling and disposal. Dubai-specific differentiation covers heat/humidity storage, service-lift constraints and setting a decision deadline before tenancy handover. |
+
+### ART-205 — aluminium-can-recycling-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | aluminium can recycling dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #25, Priority 4) |
+| Search Intent | Informational (material-specific guide) |
+| URL / Slug | `/blog/aluminium-can-recycling-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-15 |
+| Last Updated Date | 2026-09-15 |
+| Internal Links Added | 7 in-body (`/blog/recycling-services-dubai`, `/blog/scrap-metal-removal-dubai`, `/areas/jlt`, `/areas/downtown-dubai`, `/areas/dubai-hills-estate`, `/blog/landfill-vs-incineration-vs-recycling`, `/services/waste-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | waste-removal-dubai, garbage-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | jlt, downtown-dubai, dubai-hills-estate, dubai-marina |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/aluminium-can-recycling-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Aluminium Can Recycling Dubai: A Practical Guide (48 chars) |
+| Meta Description | Learn aluminium can recycling in Dubai: how to rinse, dry, store and crush cans, why contamination matters, and what happens after collection. (142 chars) |
+| Word Count | 1,302 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #25 and an item-level sibling to ART-142 paper, ART-143 plastic and ART-144 glass. No existing title, tag or dedicated H2 owned the query. Differentiated from ART-156 `scrap-metal-removal-dubai`, which covers bulky household and commercial metal, by focusing on beverage packaging: magnet testing, residual-liquid contamination, tabs, crushing, foil trays, steel tins and aerosols. The article does not promise a named collection point or current third-party programme. |
+
+### ART-206 — book-recycling-and-donation-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | book recycling and donation dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #27, Priority 4) |
+| Search Intent | Informational (condition and destination guide) |
+| URL / Slug | `/blog/book-recycling-and-donation-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-15 |
+| Last Updated Date | 2026-09-15 |
+| Internal Links Added | 7 in-body (`/blog/bookshelf-removal-dubai`, `/blog/donating-decluttered-items-dubai`, `/blog/paper-recycling-dubai`, `/areas/dubai-marina`, `/areas/jvc`, `/areas/the-springs`, `/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, waste-removal-dubai, furniture-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, the-springs, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/book-recycling-and-donation-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Book Recycling and Donation Dubai: Sorting Guide (48 chars) |
+| Meta Description | Sort books for recycling and donation in Dubai. Learn which books are reusable, how to pack them, what damages paper, and when recycling is the better route. (157 chars) |
+| Word Count | 1,424 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #27. ART-098 `bookshelf-removal-dubai` deliberately left this row open by limiting book destinations to one groups block while owning furniture dismantling, box weight and lift removal. ART-206 owns the book-level condition test, present demand, contaminated fibre, removable non-paper parts, carton packing and donation deadlines. ART-142 provides general paper-stream context but has no book-specific title or H2. |
+
+**QA Gate Result (§42) — ART-204/205/206:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` and native-generated images excluded from source-ID checks — **GATE PASS, 0 failures** — followed by a standalone production build with all 206 article routes generated.
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 filler intensifiers, 0 banned verbs, adjectives, connectors, openings, closings or structural tics, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences and 0 AED figures. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values are unique across all 206 articles. Every internal link resolves against the site service, area and article collections. `quickAnswer` word counts: 55 / 51 / 51. H2 counts: 7 / 7 / 7; FAQ counts: 7 / 7 / 7; inline images: 1 / 1 / 1. Every article includes `ul`, `ol`, `table` and `groups` blocks. Word counts: 1,334 / 1,302 / 1,424. All `publishedAt` and `updatedAt` values are 2026-09-15 per explicit user instruction.
+
+**Image Sourcing Report (§40, requirement 15) — ART-204/205/206:** Exactly 2 images per article (1 featured + 1 inline), totaling 6 images. All six images were created with native AI image generation, converted locally to 1280×720 WebP at quality 84, kept under 150KB and compared perceptually with the existing blog library.
+
+- **ART-204 (Donation vs Recycling):** Featured image shows a Dubai apartment with a clean reuse group separated from glass, metal and card (123KB). Inline image shows hands checking a ceramic lamp beside reusable objects and recyclable materials (134KB).
+- **ART-205 (Aluminium Can Recycling):** Featured image shows a crate of clean unbranded cans beside a Dubai kitchen (89KB). Inline image shows a can being rinsed beside others drying on a rack (141KB).
+- **ART-206 (Book Recycling and Donation):** Featured image shows clean books, damaged paper and an isolated mouldy copy in distinct groups (94KB). Inline image shows a condition check beside a donation box and removed non-paper parts (115KB).
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-204 Featured | Usable household items separated from clean recyclable materials in a Dubai apartment | AI Generated (native image generation) | `public/blog/donation-vs-recycling-which-is-better-featured.webp` (123KB, 1280×720) | "Dubai apartment with a usable chair and folded clothes set apart from clean glass metal and cardboard for recycling" | `donation-vs-recycling-which-is-better-featured.webp` |
+| ART-204 Inline | Hands checking a ceramic lamp beside reuse and recycling groups | AI Generated (native image generation) | `public/blog/donation-vs-recycling-which-is-better-decision.webp` (134KB, 1280×720) | "Hands checking a ceramic lamp beside reusable household goods and a separate tray of recyclable materials" | `donation-vs-recycling-which-is-better-decision.webp` |
+| ART-205 Featured | Crate of clean aluminium cans in a Dubai apartment kitchen | AI Generated (native image generation) | `public/blog/aluminium-can-recycling-dubai-featured.webp` (89KB, 1280×720) | "Green reusable crate filled with clean unbranded aluminium cans beside a bright Dubai apartment kitchen" | `aluminium-can-recycling-dubai-featured.webp` |
+| ART-205 Inline | Aluminium can rinsed over a sink beside a drying rack | AI Generated (native image generation) | `public/blog/aluminium-can-recycling-dubai-preparation.webp` (141KB, 1280×720) | "Gloved hands rinsing an unbranded aluminium can over a kitchen sink beside clean cans drying on a rack" | `aluminium-can-recycling-dubai-preparation.webp` |
+| ART-206 Featured | Books grouped for donation, paper recovery and contaminated disposal | AI Generated (native image generation) | `public/blog/book-recycling-and-donation-dubai-featured.webp` (94KB, 1280×720) | "Dubai home study table with clean books boxed for donation damaged paper for recycling and a mouldy book isolated" | `book-recycling-and-donation-dubai-featured.webp` |
+| ART-206 Inline | Hands inspecting a book beside donation copies and removed non-paper parts | AI Generated (native image generation) | `public/blog/book-recycling-and-donation-dubai-sorting.webp` (115KB, 1280×720) | "Hands inspecting used books beside a donation box and removed plastic sleeves and metal binder parts" | `book-recycling-and-donation-dubai-sorting.webp` |
+
+---
+
+### ART-207 — toy-recycling-and-donation-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | toy recycling and donation dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #28, Priority 4) |
+| Search Intent | Informational (condition and material guide) |
+| URL / Slug | `/blog/toy-recycling-and-donation-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-15 |
+| Last Updated Date | 2026-09-15 |
+| Internal Links Added | 8 in-body (`/blog/donation-vs-recycling-which-is-better`, `/blog/battery-disposal-dubai`, `/blog/electronics-disposal-dubai`, `/areas/dubai-marina`, `/areas/jlt`, `/areas/arabian-ranches`, `/blog/donating-decluttered-items-dubai`, `/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jlt, arabian-ranches, jvc |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/toy-recycling-and-donation-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Toy Recycling and Donation Dubai: Sorting Guide (47 chars) |
+| Meta Description | Sort toys for recycling and donation in Dubai. Check safety, clean reusable toys, remove batteries and identify mixed materials before collection. (146 chars) |
+| Word Count | 1,220 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #28. Zero existing exact phrase hits across blog, service and area content before drafting. Kept distinct from ART-155 general donation preparation and ART-204's cross-category reuse decision by focusing on toy safety: loose magnets, cracked plastic, missing parts, battery compartments, washable versus electronic construction and mixed-material limitations. No claim that all plastic toys belong in packaging recycling. |
+
+### ART-208 — furniture-upcycling-ideas-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | furniture upcycling ideas dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #29, Priority 4) |
+| Search Intent | Informational (DIY ideas guide) |
+| URL / Slug | `/blog/furniture-upcycling-ideas-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-15 |
+| Last Updated Date | 2026-09-15 |
+| Internal Links Added | 5 in-body (`/blog/antique-furniture-disposal-and-valuation-dubai`, `/areas/dubai-marina`, `/areas/business-bay`, `/areas/dubai-hills-estate`, `/services/furniture-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, dubai-hills-estate, arabian-ranches |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/furniture-upcycling-ideas-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Furniture Upcycling Ideas Dubai: 7 Easy Refreshes (49 chars) |
+| Meta Description | Try seven practical furniture upcycling ideas for Dubai homes, from hardware and liners to low-odour finishes, with safety checks for heat-damaged pieces. (154 chars) |
+| Word Count | 1,292 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #29 with no title, tag or dedicated-H2 owner. Covers seven restrained ideas: deep cleaning, same-spacing handles, reversible liners/film, a small finish refresh, detachable seat fabric, loose-purpose inserts and removal of a non-structural part. It does not claim the business offers repair, restoration or construction services. Structural failure, mould, pests, unsafe wiring and child-safety furniture are explicit stop conditions. |
+
+### ART-209 — mattress-recycling-process-explained
+| Field | Value |
+|---|---|
+| Primary Keyword | mattress recycling process explained |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #30, Priority 4) |
+| Search Intent | Informational (downstream process explainer) |
+| URL / Slug | `/blog/mattress-recycling-process-explained` |
+| Status | Published |
+| Publication Date | 2026-09-15 |
+| Last Updated Date | 2026-09-15 |
+| Internal Links Added | 7 in-body (`/blog/mattress-removal-dubai`, `/blog/landfill-vs-incineration-vs-recycling`, `/areas/dubai-marina`, `/areas/jvc`, `/areas/arabian-ranches`, `/blog/mattress-pickup-dubai`, `/services/furniture-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/mattress-recycling-process-explained-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Mattress Recycling Process Explained Step by Step (49 chars) |
+| Meta Description | See the mattress recycling process step by step, from inspection and dismantling to separated steel, foam, textiles, timber and residual waste. (143 chars) |
+| Word Count | 1,459 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #30 and intentionally differentiated under the roadmap's mattress-recycling-versus-disposal guardrail. ART-008 and ART-020 own resident-side booking, lifting and access; they mention recycling only at summary level. ART-209 starts after pickup and explains intake controls, professional layer separation, material grading, downstream processors and the reasons adhesives, contamination and local receiving capacity create residue. It expressly warns residents not to cut spring units apart at home. |
+
+**QA Gate Result (§42) — ART-207/208/209:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` and native-generated images excluded from source-ID checks — **GATE PASS, 0 failures** — followed by a standalone production build with all 209 article routes generated.
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences and 0 AED figures. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values are unique across all 209 articles. Every internal link resolves. `quickAnswer` word counts: 51 / 56 / 55. H2 counts: 7 / 7 / 8; FAQ counts: 7 / 7 / 7; inline images: 1 / 1 / 1. Every article includes `ul`, `ol`, `table` and `groups`. Word counts: 1,220 / 1,292 / 1,459. All publication and update dates are 2026-09-15 per explicit user instruction.
+
+**Image Sourcing Report (§40, requirement 15) — ART-207/208/209:** Exactly 2 images per article, totaling 6 final images. All were created with built-in native AI image generation and converted locally to 1280×720 WebP at quality 84. The first ART-207 featured draft rendered unwanted labels and was rejected; the replacement contains no text. All six final files passed the perceptual comparison against the existing blog image library with 0 suspects.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-207 Featured | Complete toys, broken plastic toys and an electronic toy arranged as separate groups in a Dubai apartment | AI Generated (built-in image generation) | `public/blog/toy-recycling-and-donation-dubai-featured.webp` (150KB, 1280×720) | "Three groups of toys in a Dubai apartment with complete toys boxed for donation broken plastic toys separated and an electronic toy isolated" | `toy-recycling-and-donation-dubai-featured.webp` |
+| ART-207 Inline | Adult cleaning a toy beside complete pieces and an open battery compartment | AI Generated (built-in image generation) | `public/blog/toy-recycling-and-donation-dubai-sorting.webp` (98KB, 1280×720) | "Adult cleaning a toy truck beside complete toy pieces and an electronic toy with its battery compartment open" | `toy-recycling-and-donation-dubai-sorting.webp` |
+| ART-208 Featured | Sound wooden table shown halfway through a cosmetic finish refresh | AI Generated (built-in image generation) | `public/blog/furniture-upcycling-ideas-dubai-featured.webp` (165KB, 1280×720) | "Structurally sound wooden side table halfway through a careful finish refresh on a shaded Dubai villa patio" | `furniture-upcycling-ideas-dubai-featured.webp` |
+| ART-208 Inline | Existing drawer holes measured beside reversible refresh materials | AI Generated (built-in image generation) | `public/blog/furniture-upcycling-ideas-dubai-refresh.webp` (120KB, 1280×720) | "Adult measuring existing handle holes on a wooden drawer beside replacement pulls liner material and a sanding block" | `furniture-upcycling-ideas-dubai-refresh.webp` |
+| ART-209 Featured | Protected worker opening a mattress on an industrial dismantling station | AI Generated (built-in image generation) | `public/blog/mattress-recycling-process-explained-featured.webp` (170KB, 1280×720) | "Trained recycling worker in protective equipment opening a used mattress on an industrial dismantling station beside separated steel springs" | `mattress-recycling-process-explained-featured.webp` |
+| ART-209 Inline | Steel springs, foam, textile fibre, timber and residue separated at a recovery bay | AI Generated (built-in image generation) | `public/blog/mattress-recycling-process-explained-materials.webp` (175KB, 1280×720) | "Orderly recycling bay with mattress steel springs foam blocks bundled textile fibre timber slats and a small residue container separated" | `mattress-recycling-process-explained-materials.webp` |
 
 ---
 

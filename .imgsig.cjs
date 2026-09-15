@@ -10,12 +10,12 @@ const path = require("path");
 
 const DIR = path.join(__dirname, "public/blog");
 const NEW = [
-  "corporate-sustainability-junk-removal-dubai-featured.webp",
-  "corporate-sustainability-junk-removal-dubai-sorted-assets.webp",
-  "office-clearance-mistakes-to-avoid-dubai-featured.webp",
-  "office-clearance-mistakes-to-avoid-dubai-final-walkthrough.webp",
-  "landfill-vs-incineration-vs-recycling-featured.webp",
-  "landfill-vs-incineration-vs-recycling-sorted-materials.webp",
+  "toy-recycling-and-donation-dubai-featured.webp",
+  "toy-recycling-and-donation-dubai-sorting.webp",
+  "furniture-upcycling-ideas-dubai-featured.webp",
+  "furniture-upcycling-ideas-dubai-refresh.webp",
+  "mattress-recycling-process-explained-featured.webp",
+  "mattress-recycling-process-explained-materials.webp",
 ];
 const THRESHOLD = 20;
 

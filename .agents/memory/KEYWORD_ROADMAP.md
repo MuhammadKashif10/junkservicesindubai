@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 203 |
-| Remaining (Not Published) | 324 |
-| Completion percentage | 38.5% |
+| Published | 209 |
+| Remaining (Not Published) | 318 |
+| Completion percentage | 39.7% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 324 remain after the 2026-09-14 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 318 remain after the latest 2026-09-15 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 229 |
+| Informational + Comparison remaining | 217 |
 
-Completion % = Published ÷ (Published + Remaining) = 203 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-14.
+Completion % = Published ÷ (Published + Remaining) = 209 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-15.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (170/500 = 34.0%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 36.8% is "how much of everything we've
-ever identified is live," the registry's 33.4% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (182/500 = 36.4%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 39.7% is "how much of everything we've
+ever identified is live," the registry's 36.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2512,6 +2512,22 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - Updated Summary: Published 200→203, Remaining 327→324, Completion 38.0%→38.5% (203/527). Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 173→176 of 500 (34.6%→35.2%).
   - **Next up**: With Cluster 06 Priority 4 complete, proceed to the next open cluster in Priority 4 (Cluster 07 or next in sequence).
 
+- **2026-09-15** — Published ART-204 `donation-vs-recycling-which-is-better` (**C07 #24**, Comparison, Priority 4), ART-205 `aluminium-can-recycling-dubai` (**C07 #25**, Informational, Priority 4), and ART-206 `book-recycling-and-donation-dubai` (**C07 #27**, Informational, Priority 4), all dated 2026-09-15 per user instruction.
+  - **Topic selection & cannibalization checks:** Followed Priority 4 cluster order. C07 #24 was checked against ART-038 `junk-recycling-donation-dubai` and ART-155 `donating-decluttered-items-dubai`; neither owns the item-level decision rule between reuse and material recovery. C07 #25 had no title, tag or dedicated-H2 owner; ART-156 covers bulky scrap rather than beverage packaging. C07 #26 was already Published, so selection advanced to open row #27, which ART-098 had deliberately left for a book-specific condition and destination guide.
+  - **Differentiation:** ART-204 uses a five-question condition test and a four-route hierarchy: donate, recycle, specialist handling or disposal. ART-205 covers the magnet test, residual-liquid contamination, keeping tabs attached, optional crushing and the difference between beverage cans, steel tins, foil trays and aerosols. ART-206 separates readable donations, dry end-of-life paper and contaminated books, then covers non-paper parts, carton weight and heat/humidity storage.
+  - Full `ARTICLE_STANDARDS.md` §42 QA gate run via `.qagate.cjs` and passed with **0 failures**. Final mechanical state: 0 em dashes, 0 banned §17 words or CTA phrases, 0 `municipal*`, 0 AED figures. Word counts 1,334 / 1,302 / 1,424; `quickAnswer` 55 / 51 / 51 words; H2 7 / 7 / 7; FAQ 7 / 7 / 7; inline images 1 / 1 / 1. Every article includes `ul`, `ol`, `table` and `groups`; all internal links and metadata are valid and unique.
+  - **Image Sourcing Report (§40, requirement 15):** Exactly 2 images per article, totaling 6 images. All six were generated with native AI image generation, converted locally to 1280×720 WebP at quality 84 and checked against the existing blog image library for perceptual duplicates.
+  - Updated Summary: Published 203→206, Remaining 324→321, Completion 38.5%→39.1% (206/527). Reconciled the stale Informational + Comparison remaining count from 229 to 223 for ART-198–203, then to 220 for this batch. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 176→179 of 500 (35.2%→35.8%).
+  - **Next up**: Continue Priority 4 in Cluster 07. Re-check C07 #28 `toy recycling and donation dubai` against the item-level donation precedents, then proceed through #29 and onward where each topic has a distinct intent.
+
+- **2026-09-15 (second batch)** — Published ART-207 `toy-recycling-and-donation-dubai` (**C07 #28**, Informational, Priority 4), ART-208 `furniture-upcycling-ideas-dubai` (**C07 #29**, Informational, Priority 4), and ART-209 `mattress-recycling-process-explained` (**C07 #30**, Informational, Priority 4), all dated 2026-09-15 per user instruction.
+  - **Topic selection & cannibalization checks:** C07 #28 had no title, tag or dedicated-H2 owner and was kept item-specific against ART-155/204. C07 #29 was unclaimed across blog, service and area content; it is an informational DIY guide and does not imply that the business offers repair or restoration. C07 #30 was checked against ART-008 `mattress-removal-dubai` and ART-020 `mattress-pickup-dubai`. Those pages own the resident-side booking and removal intent. ART-209 begins after pickup and materially expands the one-paragraph recycling mention into intake, controlled dismantling, grading, downstream processing and residual limits, matching the roadmap's explicit mattress-recycling-versus-disposal guardrail.
+  - **Differentiation:** ART-207 uses a safety-first toy check, material table, battery/electronics separation and Dubai storage guidance. ART-208 presents seven cosmetic or reversible refreshes with a hard stop at structural, mould, pest and electrical problems. ART-209 explains why a mattress becomes several conditional material streams rather than another mattress and warns residents not to cut spring units apart at home.
+  - Full `ARTICLE_STANDARDS.md` §42 content gate run via `.qagate.cjs` and passed with **0 failures**. Final mechanical state: 0 em dashes, 0 banned §17 words or CTA phrases, 0 `municipal*`, 0 AED figures. Word counts 1,220 / 1,292 / 1,459; `quickAnswer` 51 / 56 / 55 words; H2 7 / 7 / 8; FAQ 7 / 7 / 7; inline images 1 / 1 / 1. Every article includes `ul`, `ol`, `table` and `groups`; all internal links and metadata are valid and unique.
+  - **Image Sourcing Report (§40, requirement 15):** Exactly 2 images per article, totaling 6 images. All six final assets were generated with native AI image generation and converted locally to 1280×720 WebP at quality 84. The first toy featured draft was rejected because it rendered unwanted labels; a clean no-text replacement was generated and used. Final assets passed the perceptual duplicate check with 0 suspects.
+  - Updated Summary: Published 206→209, Remaining 321→318, Completion 39.1%→39.7% (209/527). Informational + Comparison remaining 220→217. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 179→182 of 500 (35.8%→36.4%).
+  - **Next up**: Continue Priority 4 in Cluster 07 with C07 #31 `printer cartridge recycling dubai`, then evaluate #32 and #33 in cluster order against the existing oil-disposal and composting articles.
+
 ---
 
 ## Cannibalization guardrails
@@ -3087,13 +3103,13 @@ feeds link equity upward into Clusters 01, 02 and 06.
 | 21 | how junk removal companies recycle | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — direct collision with ART-038 `junk-recycling-donation-dubai`, whose `seoTitle` is "Where Does Your Junk Go? Recycling & Donation Dubai" and whose entire H2 sequence is this row's article: "What Happens After Collection" → "Stream One: Donation and Resale" → "Stream Two: Recycling" → "Stream Three: Responsible Disposal" → "Why Sorting Matters". The row was left open by the 2026-07-15 entry, which flagged it as the *closest* row to ART-038 without resolving it; resolving it now. **Suppression candidate**, expansion candidate for ART-038) |
 | 22 | charity shops accepting donations dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29 on two independent grounds.** (a) **Two-parent coverage**: ART-155 `donating-decluttered-items-dubai` carries dedicated H2s "What Charities in Dubai Accept" and "Drop-Off Versus Pickup", which is this row verbatim, and ART-116 `house-clearance-charity-donation-dubai` carries "What a Charity Will Take From a Whole Household". (b) **§38**: an honest version would have to name specific shops with their locations and acceptance policies, the same unverifiable-facility-data block as C07 #6. **Suppression candidate** pointing at ART-155) |
 | 23 | recycling regulations in dubai | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — falls under the standing §21 no-fines/no-authority rule alongside C10 #6, #15 and #16: "regulations" cannot be written honestly without naming an authority and describing its rules. The residue after scoping the regulation out is ART-064 `dubai-waste-disposal-rules`, which already owns the layered-rules framing without naming anybody. **Must not be written**) |
-| 24 | donation vs recycling which is better | Comparison | Medium | 4 | Not Published |
-| 25 | aluminium can recycling dubai | Informational | Low | 4 | Not Published |
+| 24 | donation vs recycling which is better | Comparison | Medium | 4 | Published (shipped 2026-09-15 as ART-204 `donation-vs-recycling-which-is-better`. Distinct from ART-038, which follows collection streams after pickup, and ART-155, which covers donation preparation. This article owns the condition-first decision between reuse, material recovery and honest disposal) |
+| 25 | aluminium can recycling dubai | Informational | Low | 4 | Published (shipped 2026-09-15 as ART-205 `aluminium-can-recycling-dubai`. Item-level material sibling to ART-142/143/144. Distinct from ART-156 scrap metal removal by focusing on domestic beverage packaging, rinsing, tabs, crushing and source separation) |
 | 26 | shoe recycling dubai | Informational | Low | 4 | Published (shipped 2026-08-24 as ART-148 `shoe-recycling-dubai`. Footwear material stream sibling to ART-145 `textile-recycling-dubai`. Covers composite footwear materials, summer sole hydrolysis in unconditioned storage, donation vs cobbler repair vs mechanical crumb-rubber downcycling) |
-| 27 | book recycling and donation dubai | Informational | Low | 4 | Not Published |
-| 28 | toy recycling and donation dubai | Informational | Medium | 4 | Not Published |
-| 29 | furniture upcycling ideas dubai | Informational | Low | 4 | Not Published |
-| 30 | mattress recycling process explained | Informational | Medium | 4 | Not Published |
+| 27 | book recycling and donation dubai | Informational | Low | 4 | Published (shipped 2026-09-15 as ART-206 `book-recycling-and-donation-dubai`. Deliberately left open by ART-098 bookshelf removal, which owns the furniture and carrying problem. This article owns book condition, demand, packing, contamination and paper recovery) |
+| 28 | toy recycling and donation dubai | Informational | Medium | 4 | Published (shipped 2026-09-15 as ART-207 `toy-recycling-and-donation-dubai`. Item-specific condition, safety and material guide distinct from the general donation preparation in ART-155 and the broader reuse-versus-recycling decision in ART-204) |
+| 29 | furniture upcycling ideas dubai | Informational | Low | 4 | Published (shipped 2026-09-15 as ART-208 `furniture-upcycling-ideas-dubai`. Covers seven low-risk cosmetic and reversible refreshes, with a hard boundary at structural, pest, mould and electrical work. Does not present upcycling as a service the business offers) |
+| 30 | mattress recycling process explained | Informational | Medium | 4 | Published (shipped 2026-09-15 as ART-209 `mattress-recycling-process-explained`. Material-process child of ART-008/020: begins after pickup and explains intake, professional dismantling, grading, downstream processors and residual limits rather than booking or resident disposal decisions) |
 | 31 | printer cartridge recycling dubai | Informational | Low | 4 | Not Published |
 | 32 | cooking oil recycling dubai | Informational | Low | 4 | Not Published |
 | 33 | food waste composting dubai | Informational | Medium | 4 | Not Published |

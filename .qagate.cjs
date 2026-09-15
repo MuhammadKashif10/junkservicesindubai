@@ -7,15 +7,12 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "ramadan-and-eid-waste-disposal-tips",
-  "waste-disposal-mistakes-households-make-dubai",
-  "what-to-do-if-waste-is-not-collected-dubai",
+  "toy-recycling-and-donation-dubai",
+  "furniture-upcycling-ideas-dubai",
+  "mattress-recycling-process-explained",
 ];
 
-const SOURCE_IDS = {
-  "public/blog/what-to-do-if-waste-is-not-collected-dubai-featured.webp": 34317815,
-  "public/blog/what-to-do-if-waste-is-not-collected-dubai-storage.webp": 13453248,
-};
+const SOURCE_IDS = {};
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
 // often belong to unrelated uploads. A near-match must be opened at full size
