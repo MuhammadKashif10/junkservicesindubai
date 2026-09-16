@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 209 |
-| Remaining (Not Published) | 318 |
-| Completion percentage | 39.7% |
+| Published | 212 |
+| Remaining (Not Published) | 315 |
+| Completion percentage | 40.2% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 318 remain after the latest 2026-09-15 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 315 remain after the latest 2026-09-16 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 217 |
+| Informational + Comparison remaining | 214 |
 
-Completion % = Published ÷ (Published + Remaining) = 209 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-15.
+Completion % = Published ÷ (Published + Remaining) = 212 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-16.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (182/500 = 36.4%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 39.7% is "how much of everything we've
-ever identified is live," the registry's 36.4% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (185/500 = 37.0%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 40.2% is "how much of everything we've
+ever identified is live," the registry's 37.0% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2528,6 +2528,14 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - Updated Summary: Published 206→209, Remaining 321→318, Completion 39.1%→39.7% (209/527). Informational + Comparison remaining 220→217. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 179→182 of 500 (35.8%→36.4%).
   - **Next up**: Continue Priority 4 in Cluster 07 with C07 #31 `printer cartridge recycling dubai`, then evaluate #32 and #33 in cluster order against the existing oil-disposal and composting articles.
 
+- **2026-09-16** — Published ART-210 `printer-cartridge-recycling-dubai` (**C07 #31**, Informational, Priority 4), ART-211 `recycling-myths-debunked-dubai` (**C07 #38**, Informational, Priority 4), and ART-212 `recycling-contamination-how-to-avoid` (**C07 #40**, Informational, Priority 4), all dated 2026-09-16.
+  - **Topic selection and cannibalization checks:** Followed the C07 Priority-4 queue from #31. Rows #32 and #33 were blocked by the existing household oil-disposal and home-composting owners. #34 and #35 were left unpublished because they require current third-party programme or official policy verification. #36 is owned by ART-199, and #37 would duplicate the arrival and departure expat guides ART-120/052. After ART-211, #39 was blocked by ART-038's downstream destination coverage, leaving #40 as the third distinct topic. Each decision is recorded on its roadmap row.
+  - **Differentiation:** ART-210 treats cartridges as sealed printing consumables and covers identification, leak containment, heat-safe storage and office routines without duplicating the broad electronics guide. ART-211 corrects seven recurring assumptions and teaches the reader to use route-specific acceptance rules. ART-212 is a full contamination-control guide across food, liquid, fibre, flexible packaging, glass and unsafe powered items, with source preparation and shared-building controls.
+  - **Images:** Exactly two images per article, six in total. All were created with built-in AI image generation, converted locally to 1280×720 WebP at quality 84 and assigned unique descriptive filenames and alt text.
+  - **QA:** Final content gate passed with 0 failures. The six images passed the perceptual comparison against 624 existing blog images with 0 suspects. The production build completed successfully with all 279 static pages generated, including all 212 blog routes.
+  - Updated Summary: Published 209→212, Remaining 318→315, Completion 39.7%→40.2% (212/527). Informational + Comparison remaining 217→214. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 182→185 of 500 (36.4%→37.0%).
+  - **Next up:** Cluster 07 Priority 4 is now exhausted through #40 after the recorded blocks. Continue with #41 `recycling at schools in dubai`, checking current institution-specific claims and overlap before drafting.
+
 ---
 
 ## Cannibalization guardrails
@@ -3110,16 +3118,16 @@ feeds link equity upward into Clusters 01, 02 and 06.
 | 28 | toy recycling and donation dubai | Informational | Medium | 4 | Published (shipped 2026-09-15 as ART-207 `toy-recycling-and-donation-dubai`. Item-specific condition, safety and material guide distinct from the general donation preparation in ART-155 and the broader reuse-versus-recycling decision in ART-204) |
 | 29 | furniture upcycling ideas dubai | Informational | Low | 4 | Published (shipped 2026-09-15 as ART-208 `furniture-upcycling-ideas-dubai`. Covers seven low-risk cosmetic and reversible refreshes, with a hard boundary at structural, pest, mould and electrical work. Does not present upcycling as a service the business offers) |
 | 30 | mattress recycling process explained | Informational | Medium | 4 | Published (shipped 2026-09-15 as ART-209 `mattress-recycling-process-explained`. Material-process child of ART-008/020: begins after pickup and explains intake, professional dismantling, grading, downstream processors and residual limits rather than booking or resident disposal decisions) |
-| 31 | printer cartridge recycling dubai | Informational | Low | 4 | Not Published |
-| 32 | cooking oil recycling dubai | Informational | Low | 4 | Not Published |
-| 33 | food waste composting dubai | Informational | Medium | 4 | Not Published |
-| 34 | community recycling programs dubai | Informational | Medium | 4 | Not Published |
-| 35 | dubai zero waste goals explained | Informational | Low | 4 | Not Published |
-| 36 | zero waste home tips dubai | Informational | Low | 4 | Not Published |
-| 37 | sustainable disposal for expats | Informational | Medium | 4 | Not Published |
-| 38 | recycling myths debunked | Informational | Low | 4 | Not Published |
-| 39 | what happens to recycled items in dubai | Informational | Medium | 4 | Not Published |
-| 40 | recycling contamination and how to avoid it | Informational | Medium | 4 | Not Published |
+| 31 | printer cartridge recycling dubai | Informational | Low | 4 | Published (shipped 2026-09-16 as ART-210 `printer-cartridge-recycling-dubai`. Owns the cartridge-specific identification, containment, heat-safe storage, reuse/remanufacturing hierarchy and office collection routine. ART-027 remains the broader electronics-disposal guide) |
+| 32 | cooking oil recycling dubai | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-16** — the live household oil-disposal article carries the exact tag `cooking oil recycling dubai` and dedicated coverage of cooking versus motor oil, kitchen-grease storage and commercial biofuel conversion. **Suppression candidate**) |
+| 33 | food waste composting dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-16** — ART-147 `composting-at-home-in-dubai` owns the home food-waste composting intent, including methods, greens/browns, heat management, daily routine and include/exclude decisions. **Suppression candidate**) |
+| 34 | community recycling programs dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-16 on verification grounds** — an honest answer requires current third-party programme names, locations and acceptance rules. Do not publish without verified current programme data and owner sign-off) |
+| 35 | dubai zero waste goals explained | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-16 on verification grounds** — the query requires current official targets and policy claims. Do not publish without authoritative current sources and owner sign-off) |
+| 36 | zero waste home tips dubai | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-16** — ART-199 `how-to-reduce-household-waste-dubai` carries the exact tag `zero waste home dubai` and owns waste audits, water bottles, groceries, food waste, reusable goods and packaging. **Suppression candidate**) |
+| 37 | sustainable disposal for expats | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-16** — ART-120 `dubai-disposal-guide-for-new-residents` owns the arrival-side expat guide and ART-052 `house-clearance-expats-leaving-uae` owns departure. A broad third page would duplicate both. **Suppression candidate**) |
+| 38 | recycling myths debunked | Informational | Low | 4 | Published (shipped 2026-09-16 as ART-211 `recycling-myths-debunked-dubai`. Corrects seven practical myths about symbols, washing, bags, glass, plastics, small items, contamination and the reduction/reuse hierarchy) |
+| 39 | what happens to recycled items in dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-16** — ART-038 `junk-recycling-donation-dubai` already owns the exact downstream destination intent through its "Where Does Your Junk Go?" framing and sorting-stream coverage. **Suppression candidate**) |
+| 40 | recycling contamination and how to avoid it | Informational | Medium | 4 | Published (shipped 2026-09-16 as ART-212 `recycling-contamination-how-to-avoid`. Full cross-stream guide to food, liquid, film, unsafe-item and glass contamination, source preparation and building controls) |
 | 41 | how to set up a home recycling station | Informational | Low | 4 | Not Published (**suppression candidate as of 2026-08-04** — consumed by ART-097 `waste-segregation-at-home-dubai`, whose H2 "Where the Bins Physically Go" is this row's article) |
 | 42 | office recycling program setup | Informational | Medium | 4 | Not Published |
 | 43 | corporate recycling partners dubai | Informational | Medium | 4 | Not Published |

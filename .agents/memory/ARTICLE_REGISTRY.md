@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 209 |
-| Published Articles | 209 |
+| Total Articles | 212 |
+| Published Articles | 212 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 36.4% (182 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 37.0% (185 / 500) |
 
-**Why "Completion Percentage" isn't just 209/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 209 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **182** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 182/500 as the honest "roadmap progress" figure; use 209 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 212/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 212 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **185** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 185/500 as the honest "roadmap progress" figure; use 212 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -257,6 +257,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-207 | toy recycling and donation dubai | toy-recycling-and-donation-dubai | C07 | Published | 2026-09-15 | 2026-09-15 | 1,220 |
 | ART-208 | furniture upcycling ideas dubai | furniture-upcycling-ideas-dubai | C07 | Published | 2026-09-15 | 2026-09-15 | 1,292 |
 | ART-209 | mattress recycling process explained | mattress-recycling-process-explained | C07 | Published | 2026-09-15 | 2026-09-15 | 1,459 |
+| ART-210 | printer cartridge recycling dubai | printer-cartridge-recycling-dubai | C07 | Published | 2026-09-16 | 2026-09-16 | 1,205 |
+| ART-211 | recycling myths debunked | recycling-myths-debunked-dubai | C07 | Published | 2026-09-16 | 2026-09-16 | 1,206 |
+| ART-212 | recycling contamination and how to avoid it | recycling-contamination-how-to-avoid | C07 | Published | 2026-09-16 | 2026-09-16 | 1,227 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -8144,6 +8147,89 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-208 Inline | Existing drawer holes measured beside reversible refresh materials | AI Generated (built-in image generation) | `public/blog/furniture-upcycling-ideas-dubai-refresh.webp` (120KB, 1280×720) | "Adult measuring existing handle holes on a wooden drawer beside replacement pulls liner material and a sanding block" | `furniture-upcycling-ideas-dubai-refresh.webp` |
 | ART-209 Featured | Protected worker opening a mattress on an industrial dismantling station | AI Generated (built-in image generation) | `public/blog/mattress-recycling-process-explained-featured.webp` (170KB, 1280×720) | "Trained recycling worker in protective equipment opening a used mattress on an industrial dismantling station beside separated steel springs" | `mattress-recycling-process-explained-featured.webp` |
 | ART-209 Inline | Steel springs, foam, textile fibre, timber and residue separated at a recovery bay | AI Generated (built-in image generation) | `public/blog/mattress-recycling-process-explained-materials.webp` (175KB, 1280×720) | "Orderly recycling bay with mattress steel springs foam blocks bundled textile fibre timber slats and a small residue container separated" | `mattress-recycling-process-explained-materials.webp` |
+
+---
+
+### ART-210 — printer-cartridge-recycling-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | printer cartridge recycling dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #31, Priority 4) |
+| Search Intent | Informational (preparation and collection guide) |
+| URL / Slug | `/blog/printer-cartridge-recycling-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-16 |
+| Last Updated Date | 2026-09-16 |
+| Internal Links Added | 7 in-body (`/blog/electronics-disposal-dubai`, `/areas/business-bay`, `/areas/difc`, `/areas/jvc`, `/blog/donation-vs-recycling-which-is-better`, `/blog/data-destruction-office-electronics-dubai`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, appliance-disposal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, jvc, dubai-internet-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/printer-cartridge-recycling-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Printer Cartridge Recycling Dubai: Ink & Toner Guide (52 chars) |
+| Meta Description | Prepare printer cartridges for recycling in Dubai. Learn how to store ink and toner safely, prevent leaks and choose the correct collection route. (146 chars) |
+| Word Count | 1,205 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #31. Kept distinct from ART-027's broad electronics guide by treating cartridges as sealed printing consumables: identifying ink, toner, drums and waste-toner bottles; preserving seals; isolating leaks; protecting units from Dubai heat; prioritising reuse or remanufacturing; and operating a controlled office collection box. Temporary retailer schemes are deliberately not named. |
+
+### ART-211 — recycling-myths-debunked-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | recycling myths debunked |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #38, Priority 4) |
+| Search Intent | Informational (myth and fact guide) |
+| URL / Slug | `/blog/recycling-myths-debunked-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-16 |
+| Last Updated Date | 2026-09-16 |
+| Internal Links Added | 9 in-body (`/blog/recycling-services-dubai`, `/blog/paper-recycling-dubai`, `/blog/aluminium-can-recycling-dubai`, `/areas/dubai-marina`, `/areas/jlt`, `/blog/glass-recycling-dubai`, `/blog/electronics-disposal-dubai`, `/blog/donation-vs-recycling-which-is-better`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | dubai-marina, jlt, business-bay, jvc |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/recycling-myths-debunked-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Recycling Myths Debunked: Dubai Sorting Guide (45 chars) |
+| Meta Description | Correct common recycling myths in Dubai. Understand symbols, rinsing, bags, glass, plastics and the checks that prevent repeated sorting mistakes. (146 chars) |
+| Word Count | 1,206 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #38. Owns seven cross-material misconceptions rather than another list of accepted items: symbol versus local acceptance, cleanliness, bagging, glass and plastic differences, small items, the effect of mistakes, and recycling's place after reduction and reuse. Route-specific building instructions remain the controlling rule. |
+
+### ART-212 — recycling-contamination-how-to-avoid
+| Field | Value |
+|---|---|
+| Primary Keyword | recycling contamination and how to avoid it |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #40, Priority 4) |
+| Search Intent | Informational (contamination prevention guide) |
+| URL / Slug | `/blog/recycling-contamination-how-to-avoid` |
+| Status | Published |
+| Publication Date | 2026-09-16 |
+| Last Updated Date | 2026-09-16 |
+| Internal Links Added | 7 in-body (`/blog/waste-segregation-at-home-dubai`, `/blog/paper-recycling-dubai`, `/blog/plastic-recycling-dubai`, `/blog/electronics-disposal-dubai`, `/areas/business-bay`, `/areas/dubai-marina`, `/services/waste-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | business-bay, dubai-marina, jlt, jvc |
+| FAQ Included | Yes (8) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/recycling-contamination-how-to-avoid-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Recycling Contamination Dubai: How to Avoid It (46 chars) |
+| Meta Description | Learn how to prevent recycling contamination in Dubai. Sort food, liquid, bags, batteries, glass, paper and packaging correctly before collection. (146 chars) |
+| Word Count | 1,227 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #40. ART-202 mentions wishcycling and several household mistakes, but ART-212 owns contamination across all major dry streams: transferable food and liquid, wet fibre, flexible film, mixed packaging, ceramics, non-container glass, batteries and electronics. It adds a six-step source routine and shared-building or office controls. |
+
+**QA Gate Result (§42) — ART-210/211/212:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` and native-generated images excluded from source-ID checks — **GATE PASS, 0 failures** — followed by a standalone production build with all 212 article routes generated.
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences and 0 AED figures. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values are unique across all 212 articles. Every internal link resolves. `quickAnswer` word counts: 56 / 51 / 49. H2 counts: 7 / 7 / 7; FAQ counts: 7 / 7 / 8; inline images: 1 / 1 / 1. Every article includes `ul`, `ol`, `table` and `groups`. Word counts: 1,205 / 1,206 / 1,227. All publication and update dates are 2026-09-16.
+
+**Image Sourcing Report (§40, requirement 15) — ART-210/211/212:** Exactly 2 images per article, totaling 6 final images. All were created with built-in native AI image generation and converted locally to 1280×720 WebP at quality 84. Each final asset was visually inspected for topic fit, unwanted text, branding and usable 16:9 composition. The six files were also checked perceptually against the existing blog library.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-210 Featured | Intact ink and toner cartridges in a reusable crate in a Dubai home office | AI Generated (built-in image generation) | `public/blog/printer-cartridge-recycling-dubai-featured.webp` (98KB, 1280×720) | "Reusable crate holding intact unbranded ink and laser toner cartridges in a bright Dubai home office" | `printer-cartridge-recycling-dubai-featured.webp` |
+| ART-210 Inline | Gloved hands safely bagging an intact ink cartridge beside toner boxes | AI Generated (built-in image generation) | `public/blog/printer-cartridge-recycling-dubai-preparation.webp` (72KB, 1280×720) | "Gloved hands placing an intact ink cartridge into a protective bag beside boxed toner units on a Dubai office desk" | `printer-cartridge-recycling-dubai-preparation.webp` |
+| ART-211 Featured | Resident checking common household materials before sorting | AI Generated (built-in image generation) | `public/blog/recycling-myths-debunked-dubai-featured.webp` (77KB, 1280×720) | "Dubai resident checking clean containers and a greasy takeaway box before sorting household recycling" | `recycling-myths-debunked-dubai-featured.webp` |
+| ART-211 Inline | Hands comparing material types and using a magnet test | AI Generated (built-in image generation) | `public/blog/recycling-myths-debunked-dubai-material-check.webp` (97KB, 1280×720) | "Hands comparing container materials and using a magnet to identify metal before recycling in a Dubai kitchen" | `recycling-myths-debunked-dubai-material-check.webp` |
+| ART-212 Featured | Clean recycling separated from common contaminants | AI Generated (built-in image generation) | `public/blog/recycling-contamination-how-to-avoid-featured.webp` (103KB, 1280×720) | "Clean recycling bin beside food-soiled packaging liquid cup black bag and battery contaminants" | `recycling-contamination-how-to-avoid-featured.webp` |
+| ART-212 Inline | Rinsed containers drying beside flattened clean cardboard | AI Generated (built-in image generation) | `public/blog/recycling-contamination-how-to-avoid-preparation.webp` (129KB, 1280×720) | "Dubai household recycling station showing rinsed containers drying beside flattened clean cardboard" | `recycling-contamination-how-to-avoid-preparation.webp` |
 
 ---
 

@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "toy-recycling-and-donation-dubai",
-  "furniture-upcycling-ideas-dubai",
-  "mattress-recycling-process-explained",
+  "printer-cartridge-recycling-dubai",
+  "recycling-myths-debunked-dubai",
+  "recycling-contamination-how-to-avoid",
 ];
 
 const SOURCE_IDS = {};
