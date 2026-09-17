@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "printer-cartridge-recycling-dubai",
-  "recycling-myths-debunked-dubai",
-  "recycling-contamination-how-to-avoid",
+  "office-recycling-program-setup-dubai",
+  "corporate-recycling-partners-dubai",
+  "storage-solutions-vs-decluttering-dubai",
 ];
 
 const SOURCE_IDS = {};

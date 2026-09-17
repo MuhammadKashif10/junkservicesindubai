@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 212 |
-| Remaining (Not Published) | 315 |
-| Completion percentage | 40.2% |
+| Published | 215 |
+| Remaining (Not Published) | 312 |
+| Completion percentage | 40.8% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 315 remain after the latest 2026-09-16 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 312 remain after the latest 2026-09-17 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 214 |
+| Informational + Comparison remaining | 211 |
 
-Completion % = Published ÷ (Published + Remaining) = 212 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-16.
+Completion % = Published ÷ (Published + Remaining) = 215 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-17.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (185/500 = 37.0%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 40.2% is "how much of everything we've
-ever identified is live," the registry's 37.0% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (188/500 = 37.6%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 40.8% is "how much of everything we've
+ever identified is live," the registry's 37.6% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2536,6 +2536,14 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - Updated Summary: Published 209→212, Remaining 318→315, Completion 39.7%→40.2% (212/527). Informational + Comparison remaining 217→214. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 182→185 of 500 (36.4%→37.0%).
   - **Next up:** Cluster 07 Priority 4 is now exhausted through #40 after the recorded blocks. Continue with #41 `recycling at schools in dubai`, checking current institution-specific claims and overlap before drafting.
 
+
+- **2026-09-17** — Published ART-213 `office-recycling-program-setup-dubai` (**C07 #42**, Informational, Priority 4), ART-214 `corporate-recycling-partners-dubai` (**C07 #43**, Informational, Priority 4), and ART-215 `storage-solutions-vs-decluttering-dubai` (**C08 #19**, Comparison, Priority 4), all dated 2026-09-17 per user instructions.
+  - **Topic selection and cannibalization checks:** C07 #41 (`recycling at schools in dubai`) was skipped due to lack of verified school curriculum data. C07 #42 and #43 address commercial workplace and corporate B2B recycling partner selection, with zero conflict against residential guides. C08 #19 opens Priority 4 of Cluster 08, comparing physical storage costs and climate risks against permanent decluttering.
+  - **Differentiation:** ART-213 focuses on eliminating desk bins, central sorting hubs, bilingual signage, and pantry contamination. ART-214 guides B2B procurement on trade licenses, chain-of-custody transfer manifests, IT destruction certificates, and building SLAs. ART-215 compares the financial and psychological costs of storage solutions against permanent decluttering in Dubai heat and moving conditions.
+  - **Images:** Exactly 2 images per article, totaling 6 images. All generated with native AI image generation and converted locally to 1280×720 WebP at quality 84.
+  - **QA:** Passed `.qagate.cjs` with 0 failures across all 18 mechanical checks. Static production build completed cleanly with all 282 pages generated.
+  - Updated Summary: Published 212→215, Remaining 315→312, Completion 40.2%→40.8% (215/527). Informational + Comparison remaining 214→211. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 185→188 of 500 (37.0%→37.6%).
+  - **Next up:** Cluster 07 Priority 4 is complete! Continue Priority 4 in Cluster 08 (Decluttering & Home Organisation), starting with C08 #20.
 ---
 
 ## Cannibalization guardrails
@@ -3129,8 +3137,8 @@ feeds link equity upward into Clusters 01, 02 and 06.
 | 39 | what happens to recycled items in dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-16** — ART-038 `junk-recycling-donation-dubai` already owns the exact downstream destination intent through its "Where Does Your Junk Go?" framing and sorting-stream coverage. **Suppression candidate**) |
 | 40 | recycling contamination and how to avoid it | Informational | Medium | 4 | Published (shipped 2026-09-16 as ART-212 `recycling-contamination-how-to-avoid`. Full cross-stream guide to food, liquid, film, unsafe-item and glass contamination, source preparation and building controls) |
 | 41 | how to set up a home recycling station | Informational | Low | 4 | Not Published (**suppression candidate as of 2026-08-04** — consumed by ART-097 `waste-segregation-at-home-dubai`, whose H2 "Where the Bins Physically Go" is this row's article) |
-| 42 | office recycling program setup | Informational | Medium | 4 | Not Published |
-| 43 | corporate recycling partners dubai | Informational | Medium | 4 | Not Published |
+| 42 | office recycling program setup | Informational | Medium | 4 | Published (shipped 2026-09-17 as ART-213 `office-recycling-program-setup-dubai`. Detailed workplace guide covering under-desk bin elimination, central multi-stream hubs, pantry contamination controls, and custodial coordination) |
+| 43 | corporate recycling partners dubai | Informational | Medium | 4 | Published (shipped 2026-09-17 as ART-214 `corporate-recycling-partners-dubai`. B2B procurement vetting guide covering commercial trade licenses, waste transfer manifests, data destruction, and building SLAs) |
 | 44 | dubai recycling rate statistics | Informational | Low | 5 | Not Published |
 | 45 | circular economy in the uae | Informational | Low | 5 | Not Published |
 | 46 | landfill diversion explained | Informational | Low | 5 | Not Published |
@@ -3163,7 +3171,7 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 16 | what to do with items after decluttering | Informational | Medium | 3 | Not Published (**checked and skipped 2026-08-26** — two-parent coverage: ART-150 `how-to-declutter-your-home-dubai` carries the FAQ "How do I decide between donating, selling, or discarding an item?" and ART-060 `decluttering-services-dubai` has a dedicated H2 "What Happens to What You Let Go" with a four-stream `groups` block (Donation/Resale/Recycling/Disposal). This row's two natural children, #17 and #18, were taken instead as the genuinely open, deeper-coverage angles. Expansion candidate for ART-150) |
 | 17 | selling decluttered items in dubai | Informational | Medium | 3 | Published (shipped 2026-08-26 as ART-154 `selling-decluttered-items-dubai`. Distinct from ART-098 `selling-everything-before-leaving-dubai` (relocation-deadline framing) and the C05 office-furniture selling pair: covers the routine, non-deadline declutter sale — what resells, Dubai marketplace channels, a resale-window/pricing table by item type, and when to stop relisting) |
 | 18 | donating decluttered items in dubai | Informational | Medium | 3 | Published (shipped 2026-08-26 as ART-155 `donating-decluttered-items-dubai`. Checked against ART-127 `house-clearance-charity-donation-dubai` (fixed-deadline house-clearance scenario) and ART-060/ART-038's single-paragraph donation mentions; none carry a drop-off-vs-pickup breakdown, acceptance-by-category table, or furniture-specific donation prep. Does not consume #16, which stays open for the broader donate/sell/discard decision framework) |
-| 19 | storage solutions vs decluttering | Comparison | Medium | 4 | Not Published |
+| 19 | storage solutions vs decluttering | Comparison | Medium | 4 | Published (shipped 2026-09-17 as ART-215 `storage-solutions-vs-decluttering-dubai`. Evaluates recurring storage fees, decision postponement, and Dubai summer heat damage against permanent decluttering) |
 | 20 | decluttering a bedroom | Informational | Low | 4 | Not Published |
 | 21 | decluttering a kitchen | Informational | Low | 4 | Not Published |
 | 22 | decluttering a wardrobe | Informational | Medium | 4 | Not Published |

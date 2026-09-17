@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 212 |
-| Published Articles | 212 |
+| Total Articles | 215 |
+| Published Articles | 215 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 37.0% (185 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 37.6% (188 / 500) |
 
 **Why "Completion Percentage" isn't just 212/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 212 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **185** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 185/500 as the honest "roadmap progress" figure; use 212 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 215 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **188** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 188/500 as the honest "roadmap progress" figure; use 215 as the "total live articles on the site" figure. Don't conflate the two.
 
 ---
 
@@ -260,6 +260,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-210 | printer cartridge recycling dubai | printer-cartridge-recycling-dubai | C07 | Published | 2026-09-16 | 2026-09-16 | 1,205 |
 | ART-211 | recycling myths debunked | recycling-myths-debunked-dubai | C07 | Published | 2026-09-16 | 2026-09-16 | 1,206 |
 | ART-212 | recycling contamination and how to avoid it | recycling-contamination-how-to-avoid | C07 | Published | 2026-09-16 | 2026-09-16 | 1,227 |
+| ART-213 | office recycling program setup | office-recycling-program-setup-dubai | C07 | Published | 2026-09-17 | 2026-09-17 | 1,478 |
+| ART-214 | corporate recycling partners dubai | corporate-recycling-partners-dubai | C07 | Published | 2026-09-17 | 2026-09-17 | 1,336 |
+| ART-215 | storage solutions vs decluttering | storage-solutions-vs-decluttering-dubai | C08 | Published | 2026-09-17 | 2026-09-17 | 1,369 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -8230,6 +8233,88 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-211 Inline | Hands comparing material types and using a magnet test | AI Generated (built-in image generation) | `public/blog/recycling-myths-debunked-dubai-material-check.webp` (97KB, 1280×720) | "Hands comparing container materials and using a magnet to identify metal before recycling in a Dubai kitchen" | `recycling-myths-debunked-dubai-material-check.webp` |
 | ART-212 Featured | Clean recycling separated from common contaminants | AI Generated (built-in image generation) | `public/blog/recycling-contamination-how-to-avoid-featured.webp` (103KB, 1280×720) | "Clean recycling bin beside food-soiled packaging liquid cup black bag and battery contaminants" | `recycling-contamination-how-to-avoid-featured.webp` |
 | ART-212 Inline | Rinsed containers drying beside flattened clean cardboard | AI Generated (built-in image generation) | `public/blog/recycling-contamination-how-to-avoid-preparation.webp` (129KB, 1280×720) | "Dubai household recycling station showing rinsed containers drying beside flattened clean cardboard" | `recycling-contamination-how-to-avoid-preparation.webp` |
+
+---
+### ART-213 — office-recycling-program-setup-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office recycling program setup |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #42, Priority 4) |
+| Search Intent | Informational (workplace recycling setup guide) |
+| URL / Slug | `/blog/office-recycling-program-setup-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-17 |
+| Last Updated Date | 2026-09-17 |
+| Internal Links Added | 6 in-body (`/areas/business-bay`, `/areas/difc`, `/areas/downtown-dubai`, `/areas/dubai-design-district`, `/services/waste-removal-dubai`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai, garbage-removal-dubai |
+| Related Area Pages | business-bay, difc, downtown-dubai, dubai-design-district |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/office-recycling-program-setup-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Office Recycling Program Setup in Dubai: Workplace Guide (59 chars) |
+| Meta Description | How to set up an office recycling program in Dubai commercial towers. Practical bin placement, staff onboarding, custodial alignment, and contamination audits. (160 chars) |
+| Word Count | 1,478 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #42. Commercial workplace recycling setup guide covering under-desk bin removal, central multi-stream hubs, pantry contamination controls, custodial alignment, and commercial clearance support. |
+
+### ART-214 — corporate-recycling-partners-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | corporate recycling partners dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #43, Priority 4) |
+| Search Intent | Informational (commercial B2B vendor vetting guide) |
+| URL / Slug | `/blog/corporate-recycling-partners-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-17 |
+| Last Updated Date | 2026-09-17 |
+| Internal Links Added | 6 in-body (`/areas/difc`, `/areas/downtown-dubai`, `/areas/business-bay`, `/areas/dubai-internet-city`, `/services/waste-removal-dubai`, `/services/furniture-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | waste-removal-dubai, furniture-removal-dubai, house-clearance-dubai, junk-removal-dubai |
+| Related Area Pages | difc, downtown-dubai, business-bay, dubai-internet-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/corporate-recycling-partners-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Corporate Recycling Partners in Dubai: Selection & Vetting (60 chars) |
+| Meta Description | How Dubai corporations select and vet licensed recycling partners. Audit chain of custody, waste diversion certificates, service SLAs, and secure destruction. (160 chars) |
+| Word Count | 1,336 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #43. B2B vendor selection and vetting guide covering commercial trade licensing, chain-of-custody transfer manifests, secure physical IT/data destruction, tower loading SLAs, and ESG diversion reporting. |
+
+### ART-215 — storage-solutions-vs-decluttering-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | storage solutions vs decluttering |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #19, Priority 4) |
+| Search Intent | Comparison (lifestyle and financial decision guide) |
+| URL / Slug | `/blog/storage-solutions-vs-decluttering-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-17 |
+| Last Updated Date | 2026-09-17 |
+| Internal Links Added | 6 in-body (`/areas/dubai-marina`, `/areas/jvc`, `/areas/the-springs`, `/areas/palm-jumeirah`, `/services/house-clearance-dubai`, `/services/furniture-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, the-springs, palm-jumeirah |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/storage-solutions-vs-decluttering-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Storage Solutions vs Decluttering: Which Is Right for You? (59 chars) |
+| Meta Description | Storage solutions vs decluttering in Dubai. Compare ongoing storage costs against permanent removal, decision fatigue, Dubai climate risks, and space freedom. (159 chars) |
+| Word Count | 1,369 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #19. Opens Priority 4 in Cluster 08. Evaluates organizing and storing items versus decisive decluttering, detailing storage unit rental costs, decision postponement fatigue, and Gulf summer climate damage to stored possessions. |
+
+**QA Gate Result (§42) — ART-213/214/215:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` and native-generated images excluded from source-ID checks — **GATE PASS, 0 failures** — followed by a standalone production build with all 215 article routes generated (282 total static pages).
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences and 0 AED figures. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values are unique across all 215 articles. Every internal link resolves. `quickAnswer` word counts: 47 / 46 / 47. H2 counts: 7 / 7 / 7; FAQ counts: 7 / 7 / 7; inline images: 1 / 1 / 1. Every article includes `ul`, `ol`, `table` and `groups`. Word counts: 1,478 / 1,336 / 1,369. All publication and update dates are 2026-09-17.
+
+**Image Sourcing Report (§40, requirement 15) — ART-213/214/215:** Exactly 2 images per article, totaling 6 final images. All were created with built-in native AI image generation and converted locally to 1280×720 WebP at quality 84. Each final asset was visually inspected for topic fit, unwanted text, branding and usable 16:9 composition. The six files were also checked perceptually against the existing blog library.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-213 Featured | Modern corporate open-plan office in Dubai with central recycling station | AI Generated (built-in image generation) | `public/blog/office-recycling-program-setup-dubai-featured.webp` (135KB, 1280×720) | "Modern corporate open-plan office in Dubai with central color-coded recycling station overlooking city skyscrapers" | `office-recycling-program-setup-dubai-featured.webp` |
+| ART-213 Inline | Organized corporate print room recycling hub with separate containers | AI Generated (built-in image generation) | `public/blog/office-recycling-program-setup-dubai-station.webp` (104KB, 1280×720) | "Organized corporate print room recycling hub with separate containers for shredded paper, clean paper, and toner cartridges" | `office-recycling-program-setup-dubai-station.webp` |
+| ART-214 Featured | Diverse corporate leadership team in a Dubai boardroom reviewing waste diversion metrics | AI Generated (built-in image generation) | `public/blog/corporate-recycling-partners-dubai-featured.webp` (110KB, 1280×720) | "Diverse corporate leadership team in a modern Dubai boardroom reviewing waste diversion metrics on a digital display" | `corporate-recycling-partners-dubai-featured.webp` |
+| ART-214 Inline | Facility compliance supervisor checking palletized recyclables against a manifest | AI Generated (built-in image generation) | `public/blog/corporate-recycling-partners-dubai-manifest.webp` (176KB, 1280×720) | "Facility compliance supervisor checking palletized commercial recyclables against a manifest at an office loading dock" | `corporate-recycling-partners-dubai-manifest.webp` |
+| ART-215 Featured | Bright modern Dubai villa living room contrasting open shelving with storage boxes | AI Generated (built-in image generation) | `public/blog/storage-solutions-vs-decluttering-dubai-featured.webp` (105KB, 1280×720) | "Bright modern Dubai villa living room contrasting decluttered open shelving with a corner stack of labeled storage boxes" | `storage-solutions-vs-decluttering-dubai-featured.webp` |
+| ART-215 Inline | Homeowner in Dubai bedroom sorting wardrobe items into Keep, Donate, and Discard boxes | AI Generated (built-in image generation) | `public/blog/storage-solutions-vs-decluttering-dubai-sorting.webp` (122KB, 1280×720) | "Homeowner in a bright Dubai bedroom sorting wardrobe items into Keep, Donate, and Discard boxes during a decluttering session" | `storage-solutions-vs-decluttering-dubai-sorting.webp` |
 
 ---
 
