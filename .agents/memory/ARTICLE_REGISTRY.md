@@ -30,7 +30,7 @@ must stay in sync (see [Maintenance](#maintenance)).
 | Metric | Value |
 |---|---|
 | Total Articles | 215 |
-| Published Articles | 215 |
+| Published Articles | 218 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
 | Completion Percentage (of the 500-article net-new roadmap) | 37.6% (188 / 500) |
@@ -263,6 +263,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-213 | office recycling program setup | office-recycling-program-setup-dubai | C07 | Published | 2026-09-17 | 2026-09-17 | 1,478 |
 | ART-214 | corporate recycling partners dubai | corporate-recycling-partners-dubai | C07 | Published | 2026-09-17 | 2026-09-17 | 1,336 |
 | ART-215 | storage solutions vs decluttering | storage-solutions-vs-decluttering-dubai | C08 | Published | 2026-09-17 | 2026-09-17 | 1,369 |
+| ART-216 | decluttering a home office | decluttering-a-home-office-dubai | C08 | Published | 2026-09-18 | 2026-09-18 | 1,228 |
+| ART-217 | decluttering a kids room | decluttering-a-kids-room-dubai | C08 | Published | 2026-09-18 | 2026-09-18 | 1,277 |
+| ART-218 | minimalism for dubai apartments | minimalism-for-dubai-apartments | C08 | Published | 2026-09-18 | 2026-09-18 | 1,228 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -8315,6 +8318,96 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-214 Inline | Facility compliance supervisor checking palletized recyclables against a manifest | AI Generated (built-in image generation) | `public/blog/corporate-recycling-partners-dubai-manifest.webp` (176KB, 1280×720) | "Facility compliance supervisor checking palletized commercial recyclables against a manifest at an office loading dock" | `corporate-recycling-partners-dubai-manifest.webp` |
 | ART-215 Featured | Bright modern Dubai villa living room contrasting open shelving with storage boxes | AI Generated (built-in image generation) | `public/blog/storage-solutions-vs-decluttering-dubai-featured.webp` (105KB, 1280×720) | "Bright modern Dubai villa living room contrasting decluttered open shelving with a corner stack of labeled storage boxes" | `storage-solutions-vs-decluttering-dubai-featured.webp` |
 | ART-215 Inline | Homeowner in Dubai bedroom sorting wardrobe items into Keep, Donate, and Discard boxes | AI Generated (built-in image generation) | `public/blog/storage-solutions-vs-decluttering-dubai-sorting.webp` (122KB, 1280×720) | "Homeowner in a bright Dubai bedroom sorting wardrobe items into Keep, Donate, and Discard boxes during a decluttering session" | `storage-solutions-vs-decluttering-dubai-sorting.webp` |
+
+### ART-216 — decluttering-a-home-office-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering a home office |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #23, Priority 4) |
+| Search Intent | Informational (task guide) |
+| URL / Slug | `/blog/decluttering-a-home-office-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-18 |
+| Last Updated Date | 2026-09-18 |
+| Internal Links Added | 6 in-body (`/areas/business-bay`, `/areas/jlt`, `/services/furniture-removal-dubai`, `/blog/how-to-declutter-your-home-dubai`, `/blog/data-destruction-office-electronics-dubai`, `/blog/printer-cartridge-recycling-dubai`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | business-bay, jlt, jvc |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-a-home-office-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering a Home Office Dubai: A Practical Guide (51 chars) |
+| Meta Description | Declutter your Dubai home office while keeping work running. Sort equipment, cables and papers, protect borrowed devices and plan surplus furniture removal. (156 chars) |
+| Word Count | 1,228 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #23. Organised around keeping the next working day intact while sorting proceeds, which is the axis that separates it from ART-194 `office-decluttering-for-productivity-dubai` (a workplace productivity piece about shared offices). Owns three things ART-194 does not: employer-owned equipment on loan to a home worker, matching cables back to known devices before discarding them, and a home-office desk that shares a room with household paperwork and a guest bed. Hands confidential-record destruction to ART-166 and cartridge disposal to ART-210 rather than restating either. Not blocked by roadmap C02 #7 `desk removal dubai` (suppressed in favour of ART-031), since this is the domestic sorting task, not a desk collection service. |
+
+### ART-217 — decluttering-a-kids-room-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering a kids room |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #25, Priority 4) |
+| Search Intent | Informational (task guide) |
+| URL / Slug | `/blog/decluttering-a-kids-room-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-18 |
+| Last Updated Date | 2026-09-18 |
+| Internal Links Added | 6 in-body (`/areas/jvc`, `/areas/arabian-ranches`, `/services/furniture-removal-dubai`, `/blog/toy-recycling-and-donation-dubai`, `/blog/book-recycling-and-donation-dubai`, `/blog/room-by-room-decluttering-guide-dubai`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | furniture-removal-dubai, house-clearance-dubai, junk-removal-dubai |
+| Related Area Pages | jvc, arabian-ranches, dubai-marina |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-a-kids-room-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering a Kids' Room Dubai: Play and Storage Guide (55 chars) |
+| Meta Description | Declutter a child's room in Dubai with practical play zones, toy rotation, clothing checks and a plan for outgrown furniture, books and unused belongings. (154 chars) |
+| Word Count | 1,277 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #25. Differentiated from ART-151 `room-by-room-decluttering-guide-dubai`, which gives a child's room one section inside a whole-home sweep; this is the item-level deep dive, the same umbrella-and-children shape recorded for ART-085/087/088. Owns the decisions a child has to be present for, toy rotation inside a fixed amount of storage rather than more storage, and outgrown clothing and school materials on a school-year cadence. Routes disposal outward to ART-158 (toys) and ART-159 (books) instead of restating either. |
+
+### ART-218 — minimalism-for-dubai-apartments
+| Field | Value |
+|---|---|
+| Primary Keyword | minimalism for dubai apartments |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #27, Priority 4) |
+| Search Intent | Informational (lifestyle guide) |
+| URL / Slug | `/blog/minimalism-for-dubai-apartments` |
+| Status | Published |
+| Publication Date | 2026-09-18 |
+| Last Updated Date | 2026-09-18 |
+| Internal Links Added | 6 in-body (`/areas/dubai-marina`, `/areas/jvc`, `/services/junk-removal-dubai`, `/blog/decluttering-a-small-apartment-dubai`, `/blog/storage-solutions-vs-decluttering-dubai`, `/blog/donation-vs-recycling-which-is-better`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/minimalism-for-dubai-apartments-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Minimalism for Dubai Apartments: A Practical Guide (50 chars) |
+| Meta Description | Make minimalism work in a Dubai apartment. Keep useful possessions, agree shared-space limits and test furniture choices before buying or removing items. (153 chars) |
+| Word Count | 1,228 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #27. Deliberately not a possession-count or capsule-living piece: it uses space limits over arbitrary item counts, which keeps it off ART-149 `decluttering-a-small-apartment-dubai` (a square-metre tactics article) and ART-215 `storage-solutions-vs-decluttering-dubai` (a storage-cost comparison), both of which it links to rather than restates. Owns the shared-household negotiation (what a flatmate or partner gets to keep in common space) and the control on what comes back in after a clear-out. Links down to ART-137 for the donate-or-recycle decision on what leaves. |
+
+**QA Gate Result (§42) — ART-216/217/218:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by a standalone production build.
+
+Mechanical results: 0 em dashes across all three articles, 0 banned CTA phrases. All `slug`, `title`, `seoTitle` and `seoDescription` values are unique across all 218 articles. Every internal link resolves. `quickAnswer` word counts: 50 / 50 / 52. H2 counts: 6 / 6 / 6; FAQ counts: 6 / 6 / 6; inline images: 1 / 1 / 1. In-body internal links: 6 / 6 / 6. Word counts: 1,228 / 1,277 / 1,228. All publication and update dates are 2026-09-18.
+
+**Image Sourcing Report (§40, requirement 15) — ART-216/217/218:** Exactly 2 images per article, totaling 6 final images.
+
+**⚠️ Deliberate rule override, authorised by the site owner on 2026-09-18.** These six images are **reused from existing articles**, which `CLAUDE.md` ("never reuse another article's image") and §40 requirement 5 otherwise forbid. The override was requested explicitly after both sourcing tiers failed in-session:
+
+- **Priority 1 (generate) — unavailable.** No image-generation tool was present in the session, unlike every batch from ART-192 onward.
+- **Priority 2 (source) — unusable.** `pexels.com` now returns a Cloudflare interactive challenge to `curl` (HTTP 403, "Just a moment..."); solving it is out of bounds. Unsplash returns HTTP 401 to non-browser clients. The Openverse CC0/PDM pool (via `.ovfetch.cjs`, whose `page_size` must now be ≤ 20 for anonymous callers, and whose downloads need a browser User-Agent) returned museum artefacts, archival photographs and CGI interior renders for the kids'-room and minimalism topics; StockSnap's CC0 pool returned trademark-laden toy photography and caps at 960px, under §40 requirement 7's 1200–1600px target.
+
+Each image was copied to the article's own slug-based filename rather than cross-referenced, so §40 requirement 8's naming convention and the one-featured-image-per-URL mapping in requirement 11 both hold. All six retain their original 1280×720 or 1400×788 WebP encoding, so no requantisation loss was introduced. **Every alt text was rewritten to describe the image actually used** — the authored alt texts described images that were never produced — and each file was visually reviewed at full size before selection. A perceptual signature scan (`.imgsig.cjs`) is **expected to report these as exact duplicates of their source assets**; that is the known consequence of this override, not a defect to re-fix.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-216 Featured | Desk with laptop and notebook beside three bins of sorted papers, cables and supplies | Reused from ART-194 `office-decluttering-for-productivity-dubai-sorted-workstation.webp` (owner-authorised override) | `public/blog/decluttering-a-home-office-dubai-featured.webp` (121KB, 1400×788) | "Desk with an open laptop and notebook beside three sorting bins holding filed papers, coiled cables and desk supplies, with a Dubai skyline through the window" | `decluttering-a-home-office-dubai-featured.webp` |
+| ART-216 Inline | Two smartphones each still attached to their own charging cable | Reused from ART-146 `mobile-phone-recycling-dubai-charging-cables.webp` (owner-authorised override) | `public/blog/decluttering-a-home-office-dubai-cable-check.webp` (17KB, 1400×788) | "Close view of two smartphones on a pale desk surface, each still connected to its own white charging cable" | `decluttering-a-home-office-dubai-cable-check.webp` |
+| ART-217 Featured | Fabric box of soft and wooden toys with trays of cars and a battery toy on a rug | Reused from ART-158 `toy-recycling-and-donation-dubai-featured.webp` (owner-authorised override) | `public/blog/decluttering-a-kids-room-dubai-featured.webp` (150KB, 1280×720) | "Fabric storage box of soft and wooden toys beside trays of toy cars and a battery-powered robot on a living room rug, with a Dubai skyline beyond" | `decluttering-a-kids-room-dubai-featured.webp` |
+| ART-217 Inline | Hands wiping a toy truck and packing blocks into a clear lidded box | Reused from ART-158 `toy-recycling-and-donation-dubai-sorting.webp` (owner-authorised override) | `public/blog/decluttering-a-kids-room-dubai-toy-rotation.webp` (98KB, 1280×720) | "Adult hands wiping a toy truck and packing coloured wooden blocks into a clear lidded storage box, beside a teddy bear, a battery-powered car and folded clothes" | `decluttering-a-kids-room-dubai-toy-rotation.webp` |
+| ART-218 Featured | Tidy apartment living room with corner sofa and open shelving of storage boxes | Reused from ART-150 `how-to-declutter-your-home-dubai-living-room-tidy.webp` (owner-authorised override) | `public/blog/minimalism-for-dubai-apartments-featured.webp` (85KB, 1400×788) | "Tidy apartment living room with a cream corner sofa, low wooden coffee table and open shelving of labelled storage boxes, with the Dubai skyline through full-height windows" | `minimalism-for-dubai-apartments-featured.webp` |
+| ART-218 Inline | Compact studio where dining table, bed and television console share one room | Reused from ART-101 `studio-apartment-clearance-dubai-featured.webp` (owner-authorised override) | `public/blog/minimalism-for-dubai-apartments-layout-check.webp` (69KB, 1400×788) | "Compact studio apartment where a round dining table with two chairs, a bed and a television console share one room beside curtained balcony doors" | `minimalism-for-dubai-apartments-layout-check.webp` |
+
+**Follow-up owed:** when a session with image generation is next available, these six assets are the first candidates to replace with unique originals, which would retire the override and restore §40 requirement 5.
 
 ---
 

@@ -33,7 +33,7 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 215 |
+| Published | 218 |
 | Remaining (Not Published) | 312 |
 | Completion percentage | 40.8% |
 | Suppressed (excluded from totals — see below) | 39 |
@@ -3175,11 +3175,11 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 20 | decluttering a bedroom | Informational | Low | 4 | Not Published |
 | 21 | decluttering a kitchen | Informational | Low | 4 | Not Published |
 | 22 | decluttering a wardrobe | Informational | Medium | 4 | Not Published |
-| 23 | decluttering a home office | Informational | Low | 4 | Not Published |
+| 23 | decluttering a home office | Informational | Low | 4 | Published (shipped 2026-09-18 as ART-216 `decluttering-a-home-office-dubai`. Differentiated from ART-194 `office-decluttering-for-productivity-dubai` by setting: the domestic desk that shares a room with household paperwork, employer-owned kit on loan, and cable-to-device matching. Not blocked by C02 #7 `desk removal dubai`, which is a collection service rather than a sorting task) |
 | 24 | decluttering a garage | Informational | Medium | 4 | Not Published |
-| 25 | decluttering a kids room | Informational | Medium | 4 | Not Published |
+| 25 | decluttering a kids room | Informational | Medium | 4 | Published (shipped 2026-09-18 as ART-217 `decluttering-a-kids-room-dubai`. Item-level child of ART-151 `room-by-room-decluttering-guide-dubai`, which gives a child room one section inside a whole-home sweep; the umbrella-and-children precedent of ART-085/087/088. Routes disposal to ART-158 (toys) and ART-159 (books)) |
 | 26 | decluttering with limited storage | Informational | Low | 4 | Not Published |
-| 27 | minimalism for dubai apartments | Informational | Low | 4 | Not Published |
+| 27 | minimalism for dubai apartments | Informational | Low | 4 | Published (shipped 2026-09-18 as ART-218 `minimalism-for-dubai-apartments`. Uses space limits rather than possession counts, which keeps it clear of ART-149 `decluttering-a-small-apartment-dubai` (square-metre tactics) and ART-215 `storage-solutions-vs-decluttering-dubai` (storage cost comparison). Owns the shared-household negotiation and the control on what comes back in) |
 | 28 | konmari method explained | Informational | Low | 4 | Not Published |
 | 29 | the four box decluttering method | Informational | Low | 4 | Not Published |
 | 30 | decluttering sentimental items | Informational | Medium | 4 | Not Published |
