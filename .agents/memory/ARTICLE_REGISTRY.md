@@ -29,14 +29,16 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 215 |
-| Published Articles | 218 |
+| Total Articles | 221 |
+| Published Articles | 221 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 37.6% (188 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 38.8% (194 / 500) |
 
-**Why "Completion Percentage" isn't just 212/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 215 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **188** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 188/500 as the honest "roadmap progress" figure; use 215 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 221/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 221 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **194** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 194/500 as the honest "roadmap progress" figure; use 221 as the "total live articles on the site" figure. Don't conflate the two.
+
+**Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
 ---
 
@@ -266,6 +268,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-216 | decluttering a home office | decluttering-a-home-office-dubai | C08 | Published | 2026-09-18 | 2026-09-18 | 1,228 |
 | ART-217 | decluttering a kids room | decluttering-a-kids-room-dubai | C08 | Published | 2026-09-18 | 2026-09-18 | 1,277 |
 | ART-218 | minimalism for dubai apartments | minimalism-for-dubai-apartments | C08 | Published | 2026-09-18 | 2026-09-18 | 1,228 |
+| ART-219 | konmari method explained | konmari-method-explained-dubai | C08 | Published | 2026-09-19 | 2026-09-19 | 1,177 |
+| ART-220 | the four box decluttering method | four-box-decluttering-method-dubai | C08 | Published | 2026-09-19 | 2026-09-19 | 1,209 |
+| ART-221 | decluttering paperwork and documents | decluttering-paperwork-and-documents-dubai | C08 | Published | 2026-09-19 | 2026-09-19 | 1,318 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -8408,6 +8413,96 @@ Each image was copied to the article's own slug-based filename rather than cross
 | ART-218 Inline | Compact studio where dining table, bed and television console share one room | Reused from ART-101 `studio-apartment-clearance-dubai-featured.webp` (owner-authorised override) | `public/blog/minimalism-for-dubai-apartments-layout-check.webp` (69KB, 1400×788) | "Compact studio apartment where a round dining table with two chairs, a bed and a television console share one room beside curtained balcony doors" | `minimalism-for-dubai-apartments-layout-check.webp` |
 
 **Follow-up owed:** when a session with image generation is next available, these six assets are the first candidates to replace with unique originals, which would retire the override and restore §40 requirement 5.
+
+---
+
+### ART-219 — konmari-method-explained-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | konmari method explained |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #28, Priority 4) |
+| Search Intent | Informational (method explainer) |
+| URL / Slug | `/blog/konmari-method-explained-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-19 |
+| Last Updated Date | 2026-09-19 |
+| Internal Links Added | 6 in-body (`/blog/room-by-room-decluttering-guide-dubai`, `/areas/business-bay`, `/blog/minimalism-for-dubai-apartments`, `/blog/donation-vs-recycling-which-is-better`, `/services/furniture-removal-dubai`, `/areas/dubai-marina`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| External References | 2, both to konmari.com (the official Marie Kondo site) — see the §23 note in the batch QA result below |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | business-bay, dubai-marina, jvc |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/konmari-method-explained-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | KonMari Method Explained: A Guide for Dubai Homes (49 chars) |
+| Meta Description | Understand the KonMari method, its category order and practical limits. Plan your Dubai home tidy, choose what stays and arrange routes for unwanted items. (155 chars) |
+| Word Count | 1,177 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #28. The first article in this registry to explain a **named third-party method**, which sets its own guardrail: what the method actually says is cited to konmari.com and kept visibly separate from the space-and-schedule adaptations suggested for Dubai homes ("The following are practical adaptations for your space, not additional KonMari rules"). States twice that it is neither a certified consultation nor a KonMari affiliation. Differentiated from ART-151 `room-by-room-decluttering-guide-dubai` on organising logic — category-first versus location-first, named as the contrast in the opening section — and from ART-218 `minimalism-for-dubai-apartments`, which owns how much to own rather than how to choose. Keeps ownership, necessary records and borrowed items outside the spark-joy test. |
+
+### ART-220 — four-box-decluttering-method-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | the four box decluttering method |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #29, Priority 4) |
+| Search Intent | Informational (method guide) |
+| URL / Slug | `/blog/four-box-decluttering-method-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-19 |
+| Last Updated Date | 2026-09-19 |
+| Internal Links Added | 6 in-body (`/blog/how-to-declutter-your-home-dubai`, `/areas/jlt`, `/areas/the-springs`, `/blog/selling-decluttered-items-dubai`, `/blog/donating-decluttered-items-dubai`, `/services/junk-removal-dubai`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai |
+| Related Area Pages | jlt, the-springs, business-bay |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/four-box-decluttering-method-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Four-Box Decluttering Method: A Dubai Home Guide (48 chars) |
+| Meta Description | Use the four-box decluttering method in your Dubai home. Separate misplaced items from surplus, finish each box and prepare agreed donations or collection. (155 chars) |
+| Word Count | 1,209 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #29. Opens by stating that the label set varies between published versions, then commits to keep here / put elsewhere / pass on / dispose, so the article is not presenting one variant as canonical. The put-elsewhere box is what separates it from ART-150 `how-to-declutter-your-home-dubai` (a three-group keep/donate/discard sweep, linked in the first section): this article owns misplaced-but-wanted items and the return round that closes them out. Second owned idea is the completion rule — finish every box before opening another area — which turns a full container into a work-in-progress limit. Sale and donation handovers are routed to ART-154 and ART-155 rather than restated; it deliberately does not carry a fifth "undecided" box. |
+
+### ART-221 — decluttering-paperwork-and-documents-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering paperwork and documents |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #31, Priority 4) |
+| Search Intent | Informational (task guide) |
+| URL / Slug | `/blog/decluttering-paperwork-and-documents-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-19 |
+| Last Updated Date | 2026-09-19 |
+| Internal Links Added | 5 in-body (`/areas/dubai-marina`, `/blog/decluttering-a-home-office-dubai`, `/areas/jvc`, `/blog/paper-recycling-dubai`, `/services/house-clearance-dubai`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, business-bay |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-paperwork-and-documents-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering Paperwork and Documents: Dubai Guide (49 chars) |
+| Meta Description | Organise household paperwork in Dubai. Separate active tasks, original documents, useful references and confidential discards before scanning or disposal. (154 chars) |
+| Word Count | 1,318 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #31. Built on one distinction the other decluttering guides do not make: a **filing** decision (where a document belongs) is a household task, a **retention** decision (whether it can go, and whether a scan can replace an original) belongs to the record's owner and the organisation relying on it. §21 held throughout — no authority, law, fine or retention period is named anywhere, and the paper-type table is explicitly captioned as organising the review rather than prescribing how long to keep anything; uncertain records are routed to the issuer, owner or a qualified adviser. Differentiated from ART-216 `decluttering-a-home-office-dubai` (the workspace, linked across) and from ART-137 `data-destruction-office-electronics-dubai`, which owns devices and storage media: this owns the four-group household paper system, scan verification and the separation of confidential discards from ordinary paper recycling, which it hands to ART-142 `paper-recycling-dubai`. |
+
+**QA Gate Result (§42) — ART-219/220/221:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by a standalone production build.
+
+Mechanical results: 0 em dashes across all three articles, 0 banned CTA phrases. All `slug`, `title`, `seoTitle` and `seoDescription` values are unique across all 221 articles. Every internal link resolves. `quickAnswer` word counts: 54 / 56 / 52. H2 counts: 6 / 6 / 6; FAQ counts: 6 / 6 / 6; inline images: 1 / 1 / 1. In-body internal links: 6 / 6 / 5. Word counts: 1,177 / 1,209 / 1,318. All publication and update dates are 2026-09-19.
+
+**Gate change this batch (§23 outbound links).** ART-219 is the first article in the registry to carry external references, and the gate's link check previously failed *any* non-internal href. It now routes `http(s)` hrefs through a new `EXTERNAL_ALLOWED` map in `.qagate.cjs`: a listed URL passes with its clearance reason recorded inline, an unlisted one fails as unvetted. Both konmari.com URLs were fetched in-session (HTTP 200) and their page text read to confirm each states what ART-219 attributes to it — the six rules and the clothes/books/papers/komono/sentimental order on the method page, and "komono items that don't particularly spark joy yet are necessary … see how they support your life" on the komono-drawer page. Neither is a competitor in this market (§23), and `ArticleContent.tsx` now renders external anchors with `target="_blank" rel="noopener noreferrer"`, which §23 requires and no prior article had needed.
+
+**Image Sourcing Report (§40, requirement 15) — ART-219/220/221:** Exactly 2 images per article, totaling 6 final images. All six were **generated in-session** (Priority 1 of the §40 pipeline) and converted locally to 1280×720 WebP, so the 2026-09-18 stock-sourcing override does not apply to this batch. Each file is byte-unique against every other image in `public/blog/` (md5 scan across the whole directory: the only duplicate pairs remaining are the six ART-216/217/218 override assets), and each was reviewed at full size against its alt text before selection. No Pexels/Pixabay IDs are recorded because nothing was sourced from a stock library.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-219 Featured | Man on a bed considering a folded shirt beside a small gathered clothing pile | AI Generated (built-in image generation) | `public/blog/konmari-method-explained-dubai-featured.webp` (69KB, 1280×720) | "Adult considering a folded shirt beside a small gathered clothing category on a bed" | `konmari-method-explained-dubai-featured.webp` |
+| ART-219 Inline | Hands placing an upright folded shirt into a drawer of vertically filed clothes | AI Generated (built-in image generation) | `public/blog/konmari-method-explained-dubai-folded-drawer.webp` (72KB, 1280×720) | "Hands placing an upright folded shirt in a dresser drawer beside other folded cotton clothes" | `konmari-method-explained-dubai-folded-drawer.webp` |
+| ART-220 Featured | Four open cartons of books, textiles, kitchenware and packaging beside a bookcase | AI Generated (built-in image generation) | `public/blog/four-box-decluttering-method-dubai-featured.webp` (98KB, 1280×720) | "Four open sorting boxes with different household objects beside a small bookcase and clear walkway" | `four-box-decluttering-method-dubai-featured.webp` |
+| ART-220 Inline | Woman carrying a basket holding a notebook and scarf toward a cupboard | AI Generated (built-in image generation) | `public/blog/four-box-decluttering-method-dubai-return-round.webp` (85KB, 1280×720) | "Adult carrying a basket with a scarf and notebook toward an indoor cupboard after sorting" | `four-box-decluttering-method-dubai-return-round.webp` |
+| ART-221 Featured | Woman filing loose papers into a wooden action tray beside closed document folders | AI Generated (built-in image generation) | `public/blog/decluttering-paperwork-and-documents-dubai-featured.webp` (77KB, 1280×720) | "Adult sorting household papers into an action tray and closed document folders on a dining table" | `decluttering-paperwork-and-documents-dubai-featured.webp` |
+| ART-221 Inline | Hands holding two sheets beside a flatbed scanner and a closed document wallet | AI Generated (built-in image generation) | `public/blog/decluttering-paperwork-and-documents-dubai-copy-check.webp` (54KB, 1280×720) | "Hands comparing papers beside a closed document wallet and desktop scanner with personal details hidden" | `decluttering-paperwork-and-documents-dubai-copy-check.webp` |
+
+No readable personal data appears in either paperwork image (both show blank or unprinted sheets), which is what the alt text's "personal details hidden" refers to.
 
 ---
 

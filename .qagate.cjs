@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "decluttering-a-home-office-dubai",
-  "decluttering-a-kids-room-dubai",
-  "minimalism-for-dubai-apartments",
+  "konmari-method-explained-dubai",
+  "four-box-decluttering-method-dubai",
+  "decluttering-paperwork-and-documents-dubai",
 ];
 
 const SOURCE_IDS = {};
@@ -19,6 +19,17 @@ const SOURCE_IDS = {};
 // and compared against the live image before it is cleared here, with the
 // reason recorded. Exact-ID matches are never allowed an exception.
 const SHOOT_EXCEPTIONS = {};
+
+// §23 external references: every outbound URL must be listed here with the reason
+// it was cleared. Both entries below were fetched this session (HTTP 200) and the
+// page text was read to confirm it states what the article attributes to it.
+// Anything not listed fails as an unvetted outbound link.
+const EXTERNAL_ALLOWED = {
+  "https://konmari.com/about-the-konmari-method/":
+    "Official KonMari site; states the six rules and the clothes/books/papers/komono/sentimental order.",
+  "https://konmari.com/organizing-a-junk-drawer-a-guide-from-marie-kondo/":
+    "Official KonMari site; states that necessary komono which do not spark joy still support your life.",
+};
 
 function loadContent() {
   const src = fs.readFileSync("./src/lib/blogContent.ts", "utf8");
@@ -266,9 +277,13 @@ for (const slug of SLUGS) {
 
   const text = fullText(post);
 
-  // 5. internal links
+  // 5. internal links + vetted external references
   const hrefs = collectLinks(post);
   hrefs.forEach((h) => {
+    if (/^https?:\/\//.test(h)) {
+      if (!EXTERNAL_ALLOWED[h]) fail(`external href not vetted in EXTERNAL_ALLOWED: ${h}`);
+      return;
+    }
     const m = /^\/(services|areas|blog)\/([a-z0-9-]+)$/.exec(h);
     if (!m) return fail(`in-body href not a clean internal path: ${h}`);
     const [, kind, s] = m;

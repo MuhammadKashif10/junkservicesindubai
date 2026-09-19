@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 218 |
-| Remaining (Not Published) | 312 |
-| Completion percentage | 40.8% |
+| Published | 221 |
+| Remaining (Not Published) | 306 |
+| Completion percentage | 41.9% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 312 remain after the latest 2026-09-17 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 306 remain after the latest 2026-09-19 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 211 |
+| Informational + Comparison remaining | 205 |
 
-Completion % = Published ÷ (Published + Remaining) = 215 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-17.
+Completion % = Published ÷ (Published + Remaining) = 221 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-19.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (188/500 = 37.6%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 40.8% is "how much of everything we've
-ever identified is live," the registry's 37.6% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (194/500 = 38.8%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 41.9% is "how much of everything we've
+ever identified is live," the registry's 38.8% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2544,6 +2544,22 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - **QA:** Passed `.qagate.cjs` with 0 failures across all 18 mechanical checks. Static production build completed cleanly with all 282 pages generated.
   - Updated Summary: Published 212→215, Remaining 315→312, Completion 40.2%→40.8% (215/527). Informational + Comparison remaining 214→211. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 185→188 of 500 (37.0%→37.6%).
   - **Next up:** Cluster 07 Priority 4 is complete! Continue Priority 4 in Cluster 08 (Decluttering & Home Organisation), starting with C08 #20.
+
+
+- **2026-09-18** *(backfilled 2026-09-19 — this batch flipped its three rows and bumped `Published` 215→218, but never wrote a sync-log entry or updated `Remaining`/`Completion`; reconstructed here from the ART-216/217/218 block in `ARTICLE_REGISTRY.md`)* — Published ART-216 `decluttering-a-home-office-dubai` (**C08 #23**, Informational, Priority 4), ART-217 `decluttering-a-kids-room-dubai` (**C08 #25**, Informational, Priority 4) and ART-218 `minimalism-for-dubai-apartments` (**C08 #27**, Informational, Priority 4), all dated 2026-09-18.
+  - **Images:** the six assets were **reused from existing articles** under an owner-authorised override, because no image-generation tool was available in that session and both stock tiers failed (Pexels behind a Cloudflare challenge, Unsplash 401, the CC0 pools unusable for domestic scenes). Full rationale and the follow-up owed are in the registry's ART-216/217/218 Image Sourcing Report.
+  - **QA:** `.qagate.cjs` gate pass, 0 failures, plus a production build.
+  - Summary at the time: Published 215→218; `Remaining`, `Completion` and the `Informational + Comparison remaining` figures were left stale and are corrected in the next entry.
+
+
+- **2026-09-19** — Published ART-219 `konmari-method-explained-dubai` (**C08 #28**, Informational, Priority 4), ART-220 `four-box-decluttering-method-dubai` (**C08 #29**, Informational, Priority 4) and ART-221 `decluttering-paperwork-and-documents-dubai` (**C08 #31**, Informational, Priority 4), all dated 2026-09-19. C08 #30 `decluttering sentimental items` was passed over for now and stays open.
+  - **Topic selection and cannibalization checks:** all three are named-method or single-category guides that no existing C08 article claims. ART-219 takes the category-first organising logic that ART-151 `room-by-room-decluttering-guide-dubai` explicitly does not use, and leaves how much to own with ART-218. ART-220 is differentiated from ART-150 `how-to-declutter-your-home-dubai` by the put-elsewhere destination and the finish-every-box completion rule; handovers route to ART-154/ART-155. ART-221 is differentiated from ART-216 (workspace) and ART-137 (devices and storage media), and hands material recovery to ART-142 `paper-recycling-dubai`.
+  - **Editorial guardrails:** ART-219 is the first article to explain a third-party branded method, so what the method says is cited to konmari.com and kept visibly separate from the Dubai adaptations, with no claim of certification or affiliation. ART-221 keeps §21 intact by naming no authority, law, fine or retention period and routing retention questions back to the record's owner or a qualified adviser.
+  - **Images:** exactly 2 per article, 6 in total, all generated in-session and converted locally to 1280×720 WebP; each is byte-unique across `public/blog/` and was reviewed at full size against its alt text.
+  - **Gate change:** `.qagate.cjs` previously failed any non-internal href. It now checks `http(s)` links against an `EXTERNAL_ALLOWED` map that records why each URL was cleared; both konmari.com pages were fetched (HTTP 200) and read in-session to confirm they state what ART-219 attributes to them. `ArticleContent.tsx` now renders external anchors with `target="_blank" rel="noopener noreferrer"` per §23.
+  - **QA:** `.qagate.cjs` gate pass, 0 failures, plus a clean production build.
+  - Updated Summary: Published 218→221, Remaining 312→306 (correcting the 2026-09-18 entry's stale figure — 221 + 306 = 527), Completion 40.8%→41.9% (221/527). Informational + Comparison remaining 211→205. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 188→194 of 500 (37.6%→38.8%).
+  - **Next up:** continue Cluster 08 Priority 4 with C08 #20 `decluttering a bedroom`, the lowest open row, or take #30 `decluttering sentimental items` if a sensitivity-aware treatment is wanted first.
 ---
 
 ## Cannibalization guardrails
@@ -3180,10 +3196,10 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 25 | decluttering a kids room | Informational | Medium | 4 | Published (shipped 2026-09-18 as ART-217 `decluttering-a-kids-room-dubai`. Item-level child of ART-151 `room-by-room-decluttering-guide-dubai`, which gives a child room one section inside a whole-home sweep; the umbrella-and-children precedent of ART-085/087/088. Routes disposal to ART-158 (toys) and ART-159 (books)) |
 | 26 | decluttering with limited storage | Informational | Low | 4 | Not Published |
 | 27 | minimalism for dubai apartments | Informational | Low | 4 | Published (shipped 2026-09-18 as ART-218 `minimalism-for-dubai-apartments`. Uses space limits rather than possession counts, which keeps it clear of ART-149 `decluttering-a-small-apartment-dubai` (square-metre tactics) and ART-215 `storage-solutions-vs-decluttering-dubai` (storage cost comparison). Owns the shared-household negotiation and the control on what comes back in) |
-| 28 | konmari method explained | Informational | Low | 4 | Not Published |
-| 29 | the four box decluttering method | Informational | Low | 4 | Not Published |
+| 28 | konmari method explained | Informational | Low | 4 | Published (shipped 2026-09-19 as ART-219 `konmari-method-explained-dubai`. Explains a named third-party method: what KonMari actually says is cited to konmari.com and kept separate from the Dubai space-and-schedule adaptations, with no claim of certification or affiliation. Contrasts category-first ordering against ART-151 `room-by-room-decluttering-guide-dubai` (location-first) and leaves how-much-to-own with ART-218 `minimalism-for-dubai-apartments`) |
+| 29 | the four box decluttering method | Informational | Low | 4 | Published (shipped 2026-09-19 as ART-220 `four-box-decluttering-method-dubai`. Commits to keep here / put elsewhere / pass on / dispose after noting the label set varies by version. The put-elsewhere box and the finish-every-box completion rule are what separate it from ART-150 `how-to-declutter-your-home-dubai`, a three-group sweep it links to; sale and donation handovers route to ART-154 and ART-155) |
 | 30 | decluttering sentimental items | Informational | Medium | 4 | Not Published |
-| 31 | decluttering paperwork and documents | Informational | Medium | 4 | Not Published |
+| 31 | decluttering paperwork and documents | Informational | Medium | 4 | Published (shipped 2026-09-19 as ART-221 `decluttering-paperwork-and-documents-dubai`. Splits the household **filing** decision from the owner's **retention** decision, so §21 holds: no authority, law, fine or retention period is named, and uncertain records go back to the issuer, owner or a qualified adviser. Owns the four-group paper system, scan verification and confidential discards; devices stay with ART-137, material recovery with ART-142) |
 | 32 | how to declutter with kids at home | Informational | Low | 4 | Not Published |
 | 33 | decluttering before ramadan | Informational | Low | 4 | Not Published |
 | 34 | decluttering for mental health | Informational | Medium | 4 | Not Published |

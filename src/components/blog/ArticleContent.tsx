@@ -3,6 +3,8 @@ import Link from "next/link";
 import { slugifyHeading, type ArticleBlock } from "@/lib/blog";
 import type { Inline } from "@/lib/site";
 
+const isExternal = (href: string) => /^https?:\/\//.test(href);
+
 function Spans({ spans }: { spans: Inline[] }) {
   return (
     <>
@@ -10,7 +12,15 @@ function Spans({ spans }: { spans: Inline[] }) {
         typeof s === "string" ? (
           s
         ) : (
-          <Link key={i} href={s.href} className="font-semibold text-primary hover:underline">
+          // External references (ARTICLE_STANDARDS §23) open in a new tab; internal
+          // links keep default navigation.
+          <Link
+            key={i}
+            href={s.href}
+            target={isExternal(s.href) ? "_blank" : undefined}
+            rel={isExternal(s.href) ? "noopener noreferrer" : undefined}
+            className="font-semibold text-primary hover:underline"
+          >
             {s.text}
           </Link>
         ),
