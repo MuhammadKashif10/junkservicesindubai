@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "konmari-method-explained-dubai",
-  "four-box-decluttering-method-dubai",
-  "decluttering-paperwork-and-documents-dubai",
+  "decluttering-a-bedroom-dubai",
+  "decluttering-a-kitchen-dubai",
+  "decluttering-a-wardrobe-dubai",
 ];
 
 const SOURCE_IDS = {};

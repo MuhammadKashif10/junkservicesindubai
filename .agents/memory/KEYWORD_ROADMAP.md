@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 221 |
-| Remaining (Not Published) | 306 |
-| Completion percentage | 41.9% |
+| Published | 224 |
+| Remaining (Not Published) | 303 |
+| Completion percentage | 42.5% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 306 remain after the latest 2026-09-19 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 303 remain after the latest 2026-09-21 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 205 |
+| Informational + Comparison remaining | 202 |
 
-Completion % = Published ÷ (Published + Remaining) = 221 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-19.
+Completion % = Published ÷ (Published + Remaining) = 224 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-21.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (194/500 = 38.8%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 41.9% is "how much of everything we've
-ever identified is live," the registry's 38.8% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (197/500 = 39.4%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 42.5% is "how much of everything we've
+ever identified is live," the registry's 39.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2560,6 +2560,15 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - **QA:** `.qagate.cjs` gate pass, 0 failures, plus a clean production build.
   - Updated Summary: Published 218→221, Remaining 312→306 (correcting the 2026-09-18 entry's stale figure — 221 + 306 = 527), Completion 40.8%→41.9% (221/527). Informational + Comparison remaining 211→205. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 188→194 of 500 (37.6%→38.8%).
   - **Next up:** continue Cluster 08 Priority 4 with C08 #20 `decluttering a bedroom`, the lowest open row, or take #30 `decluttering sentimental items` if a sensitivity-aware treatment is wanted first.
+
+- **2026-09-21** — Published ART-222 `decluttering-a-bedroom-dubai` (**C08 #20**, Informational, Priority 4), ART-223 `decluttering-a-kitchen-dubai` (**C08 #21**, Informational, Priority 4) and ART-224 `decluttering-a-wardrobe-dubai` (**C08 #22**, Informational, Priority 4), all dated 2026-09-21. These are the three lowest open rows in Cluster 08 Priority 4, exactly as the previous entry flagged. C08 #30 `decluttering sentimental items` was passed over again and stays open.
+  - **Topic selection and cannibalization checks:** all three are room- or category-level children of ART-151 `room-by-room-decluttering-guide-dubai`, which gives each of them a single zone inside a whole-home sequence. That is the umbrella-and-children shape already cleared for ART-217. ART-222 carries one genuine tag collision (ART-151 holds "bedroom decluttering Dubai" as one of five tags, the criterion that blocked C08 #2 and #6) and was taken anyway, because ART-151's title, slug, `seoTitle` and every H2 are about room *order* rather than the room; the decision is recorded in full in the registry's ART-222 Notes. ART-223 and ART-224 have no tag collision.
+  - **Sibling separation:** ART-222 versus ART-117 `bedroom-clearance-dubai` splits on end state, keeping the room in use rather than emptying it for a handover. ART-222 versus ART-224 splits on object: ART-222 excludes clothing outright and hands it to ART-224 in its opening section, and ART-224 excludes the cabinet and hands that to ART-026 `wardrobe-removal-dubai`. ART-223 leaves appliance destinations with ART-175 and ART-127 and shares nothing with the commercial ART-178.
+  - **Keywords deliberately not consumed:** ART-224 names neither the 20/20 rule (C08 #40) nor the one-in-one-out rule (C08 #41) anywhere, so both rows stay genuinely open.
+  - **Images:** exactly 2 per article, 6 in total, all **reused from existing `public/blog/` assets** under an owner override re-granted this session ("do not outsource the images, use the relevant images from existing resources"). No image-generation tool was available, so §40 Priority 1 was unavailable and Priority 2 was ruled out by the instruction. Each file was copied to the article's own slug-based filename and given alt text written against the image actually used. Full provenance table in the registry's ART-222/223/224 Image Sourcing Report; replacing these six alongside the six ART-216/217/218 assets remains the follow-up owed.
+  - **QA:** `.qagate.cjs` gate pass, 0 failures, plus a clean production build with all three routes in the output (224 blog paths).
+  - Updated Summary: Published 221→224, Remaining 306→303 (224 + 303 = 527), Completion 41.9%→42.5%. Informational + Comparison remaining 205→202. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 194→197 of 500 (38.8%→39.4%).
+  - **Next up:** Cluster 08 Priority 4 continues with #24 `decluttering a garage` (check against ART-069 `garage-clean-out-dubai` first, which may block it) or #26 `decluttering with limited storage`, then #30 `decluttering sentimental items`.
 ---
 
 ## Cannibalization guardrails
@@ -3188,9 +3197,9 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 17 | selling decluttered items in dubai | Informational | Medium | 3 | Published (shipped 2026-08-26 as ART-154 `selling-decluttered-items-dubai`. Distinct from ART-098 `selling-everything-before-leaving-dubai` (relocation-deadline framing) and the C05 office-furniture selling pair: covers the routine, non-deadline declutter sale — what resells, Dubai marketplace channels, a resale-window/pricing table by item type, and when to stop relisting) |
 | 18 | donating decluttered items in dubai | Informational | Medium | 3 | Published (shipped 2026-08-26 as ART-155 `donating-decluttered-items-dubai`. Checked against ART-127 `house-clearance-charity-donation-dubai` (fixed-deadline house-clearance scenario) and ART-060/ART-038's single-paragraph donation mentions; none carry a drop-off-vs-pickup breakdown, acceptance-by-category table, or furniture-specific donation prep. Does not consume #16, which stays open for the broader donate/sell/discard decision framework) |
 | 19 | storage solutions vs decluttering | Comparison | Medium | 4 | Published (shipped 2026-09-17 as ART-215 `storage-solutions-vs-decluttering-dubai`. Evaluates recurring storage fees, decision postponement, and Dubai summer heat damage against permanent decluttering) |
-| 20 | decluttering a bedroom | Informational | Low | 4 | Not Published |
-| 21 | decluttering a kitchen | Informational | Low | 4 | Not Published |
-| 22 | decluttering a wardrobe | Informational | Medium | 4 | Not Published |
+| 20 | decluttering a bedroom | Informational | Low | 4 | Published (shipped 2026-09-21 as ART-222 `decluttering-a-bedroom-dubai`. Taken despite ART-151 carrying "bedroom decluttering Dubai" as a tag, on the umbrella-and-children precedent of ART-217: ART-151 gives the bedroom one zone inside a room-order sweep. Split from ART-117 `bedroom-clearance-dubai` by end state, keeping the room in use rather than emptying it for handover, and clothing is handed to ART-224) |
+| 21 | decluttering a kitchen | Informational | Low | 4 | Published (shipped 2026-09-21 as ART-223 `decluttering-a-kitchen-dubai`. No tag collision with ART-151, whose kitchen coverage is one zone. Owns sorting by task, the four-group worktop appliance audit and dry goods under coastal humidity; appliance destinations route to ART-175 and ART-127) |
+| 22 | decluttering a wardrobe | Informational | Medium | 4 | Published (shipped 2026-09-21 as ART-224 `decluttering-a-wardrobe-dubai`. Split from ART-026 `wardrobe-removal-dubai` by object: that article removes the cabinet, this one is about the clothes. Owns rail capacity as the limit, the Dubai indoor/outdoor split, and the release pile sorted by condition. Does not consume #40 or #41) |
 | 23 | decluttering a home office | Informational | Low | 4 | Published (shipped 2026-09-18 as ART-216 `decluttering-a-home-office-dubai`. Differentiated from ART-194 `office-decluttering-for-productivity-dubai` by setting: the domestic desk that shares a room with household paperwork, employer-owned kit on loan, and cable-to-device matching. Not blocked by C02 #7 `desk removal dubai`, which is a collection service rather than a sorting task) |
 | 24 | decluttering a garage | Informational | Medium | 4 | Not Published |
 | 25 | decluttering a kids room | Informational | Medium | 4 | Published (shipped 2026-09-18 as ART-217 `decluttering-a-kids-room-dubai`. Item-level child of ART-151 `room-by-room-decluttering-guide-dubai`, which gives a child room one section inside a whole-home sweep; the umbrella-and-children precedent of ART-085/087/088. Routes disposal to ART-158 (toys) and ART-159 (books)) |

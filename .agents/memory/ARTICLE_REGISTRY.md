@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 221 |
-| Published Articles | 221 |
+| Total Articles | 224 |
+| Published Articles | 224 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 38.8% (194 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 39.4% (197 / 500) |
 
-**Why "Completion Percentage" isn't just 221/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 221 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **194** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 194/500 as the honest "roadmap progress" figure; use 221 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 224/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 224 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **197** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 197/500 as the honest "roadmap progress" figure; use 224 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -271,6 +271,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-219 | konmari method explained | konmari-method-explained-dubai | C08 | Published | 2026-09-19 | 2026-09-19 | 1,177 |
 | ART-220 | the four box decluttering method | four-box-decluttering-method-dubai | C08 | Published | 2026-09-19 | 2026-09-19 | 1,209 |
 | ART-221 | decluttering paperwork and documents | decluttering-paperwork-and-documents-dubai | C08 | Published | 2026-09-19 | 2026-09-19 | 1,318 |
+| ART-222 | decluttering a bedroom | decluttering-a-bedroom-dubai | C08 | Published | 2026-09-21 | 2026-09-21 | 1,589 |
+| ART-223 | decluttering a kitchen | decluttering-a-kitchen-dubai | C08 | Published | 2026-09-21 | 2026-09-21 | 1,534 |
+| ART-224 | decluttering a wardrobe | decluttering-a-wardrobe-dubai | C08 | Published | 2026-09-21 | 2026-09-21 | 1,451 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -8503,6 +8506,96 @@ Mechanical results: 0 em dashes across all three articles, 0 banned CTA phrases.
 | ART-221 Inline | Hands holding two sheets beside a flatbed scanner and a closed document wallet | AI Generated (built-in image generation) | `public/blog/decluttering-paperwork-and-documents-dubai-copy-check.webp` (54KB, 1280×720) | "Hands comparing papers beside a closed document wallet and desktop scanner with personal details hidden" | `decluttering-paperwork-and-documents-dubai-copy-check.webp` |
 
 No readable personal data appears in either paperwork image (both show blank or unprinted sheets), which is what the alt text's "personal details hidden" refers to.
+
+---
+
+### ART-222 — decluttering-a-bedroom-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering a bedroom |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #20, Priority 4) |
+| Search Intent | Informational (room-level task guide) |
+| URL / Slug | `/blog/decluttering-a-bedroom-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-21 |
+| Last Updated Date | 2026-09-21 |
+| Internal Links Added | 7 in-body (`/blog/bedroom-clearance-dubai`, `/blog/decluttering-a-wardrobe-dubai`, `/areas/jvc`, `/blog/textile-recycling-dubai`, `/blog/mattress-removal-dubai`, `/services/furniture-removal-dubai`, `/areas/arabian-ranches`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, jvc, arabian-ranches |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-a-bedroom-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering a Bedroom in Dubai: Room-Level Guide (49 chars) |
+| Meta Description | Declutter a Dubai bedroom you still sleep in: clear the collecting surfaces, fix under-bed storage, set bedding numbers and handle the bed or dresser itself. (157 chars) |
+| Word Count | 1,589 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #20. **Tag-collision check:** ART-151 `room-by-room-decluttering-guide-dubai` carries "bedroom decluttering Dubai" as one of five tags, which is the criterion that blocked C08 #2 and #6. Taken anyway on the umbrella-and-children precedent already set by ART-217 `decluttering-a-kids-room-dubai`: ART-151's bedroom coverage is one zone inside a whole-home sequence (H2 "Zone 2: Master Bedrooms and Built-In Wardrobes"), and its title, slug, `seoTitle` and every H2 are about room *order*, not the room. Differentiated from the clearance-side sibling by *end state*: ART-117 `bedroom-clearance-dubai` empties the room for a handover ("Why the Bedroom Is Cleared Last"), this article keeps the room in use and states that difference in its opening H2, linking across. Clothing is deliberately excluded and handed to ART-224 in the intro section, which is what keeps the two siblings apart. Owns the four collecting surfaces, the under-bed storage rule for a dusty, humid climate, and a per-bed bedding holding table. |
+
+### ART-223 — decluttering-a-kitchen-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering a kitchen |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #21, Priority 4) |
+| Search Intent | Informational (room-level task guide) |
+| URL / Slug | `/blog/decluttering-a-kitchen-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-21 |
+| Last Updated Date | 2026-09-21 |
+| Internal Links Added | 9 in-body (`/areas/dubai-hills-estate`, `/blog/air-fryer-and-kitchen-gadget-disposal-dubai`, `/blog/donating-working-appliances-in-dubai`, `/blog/composting-at-home-in-dubai`, `/blog/plastic-recycling-dubai`, `/blog/oil-disposal-dubai-household`, `/blog/glass-recycling-dubai`, `/blog/hazardous-household-waste-disposal-dubai`, `/services/appliance-disposal-dubai`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | jlt, dubai-hills-estate, jumeirah |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-a-kitchen-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering a Kitchen in Dubai: A Practical Guide (50 chars) |
+| Meta Description | Declutter a Dubai kitchen by task zone: audit the worktop, thin duplicate cookware, keep dry goods sealed against humidity and route what leaves correctly. (155 chars) |
+| Word Count | 1,534 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #21. No tag collision: ART-151 covers kitchens as "Zone 3: Kitchens, Pantries, and Dining Areas" inside the room-order sweep and carries no kitchen tag. Split from the disposal-side siblings by *decision versus route*: ART-175 `air-fryer-and-kitchen-gadget-disposal-dubai` and ART-127 `donating-working-appliances-in-dubai` own what happens to an appliance once it is going, and both are linked from the worktop-audit section rather than restated. ART-178 `office-kitchen-and-pantry-clearance-dubai` is commercial and shares nothing with this domestic scope. Owns the sort-by-task framing (preparing, cooking, serving, storing, washing), the four-group worktop appliance audit, and dry goods under coastal humidity and long summer absences. Kept inside the `CLAUDE.md` scope boundary: nothing about fitted-kitchen strip-outs, renovation debris or cabinetry replacement. |
+
+### ART-224 — decluttering-a-wardrobe-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering a wardrobe |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #22, Priority 4) |
+| Search Intent | Informational (task guide) |
+| URL / Slug | `/blog/decluttering-a-wardrobe-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-21 |
+| Last Updated Date | 2026-09-21 |
+| Internal Links Added | 8 in-body (`/blog/wardrobe-removal-dubai`, `/blog/decluttering-a-bedroom-dubai`, `/areas/downtown-dubai`, `/blog/textile-recycling-dubai`, `/blog/shoe-recycling-dubai`, `/blog/donating-decluttered-items-dubai`, `/blog/selling-decluttered-items-dubai`, `/services/furniture-removal-dubai`) + 3 `relatedServices` + 3 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | furniture-removal-dubai, house-clearance-dubai, junk-removal-dubai |
+| Related Area Pages | downtown-dubai, the-greens, motor-city |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-a-wardrobe-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering a Wardrobe in Dubai: A Clothes Guide (49 chars) |
+| Meta Description | Declutter a Dubai wardrobe by hanging capacity: rotate the two-season split, settle difficult garments, and route clothes, shoes and worn fabric correctly. (155 chars) |
+| Word Count | 1,451 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #22. Split from ART-026 `wardrobe-removal-dubai` by *object*: that article removes the cabinet (dismantling, carry route, donation of the furniture) and carries the suppressed "wardrobe disposal Dubai" tag; this one is about the clothes and says so in its title and first section, linking across for the furniture case. The subtitle "The Clothes, Not the Cabinet" is the differentiator and is deliberate. Split from the sibling ART-222 by scope: ART-222 excludes clothing outright and hands it here. Owns three ideas no live article carries: **capacity as the deciding limit** (rail length rather than category counts), the **Dubai indoor-versus-outdoor split** (offices, malls and cars run cold, so light layers never leave rotation), and the **release pile sorted by condition** into donation, resale and fabric recycling, which routes to ART-145, ART-148, ART-155 and ART-154 rather than restating them. Deliberately does **not** consume C08 #40 `the 20 20 rule` or #41 `one in one out rule`: neither named rule appears anywhere in the article. |
+
+**QA Gate Result (§42) — ART-222/223/224:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by a clean production build.
+
+Mechanical results: 0 em dashes across all three articles, 0 banned §17 filler words, 0 banned CTA phrases, no AED figures. All `slug`, `title`, `seoTitle` and `seoDescription` values are unique across all 224 articles, and no FAQ question duplicates one on another article. Every internal link resolves against `SERVICES`, `AREAS` and `BLOG_POSTS`. `quickAnswer` word counts: 51 / 52 / 52. H2 counts: 6 / 6 / 6; FAQ counts: 6 / 7 / 7; inline images: 1 / 1 / 1. In-body internal links: 7 / 9 / 8. Word counts: 1,589 / 1,534 / 1,451. Meta title lengths 49 / 50 / 49; meta description lengths 157 / 155 / 155. All publication and update dates are 2026-09-21.
+
+**Image Sourcing Report (§40, requirement 15) — ART-222/223/224:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** No image-generation tool was available in this session (Priority 1 unavailable), and the site owner explicitly instructed at the start of the session not to source images externally and to use relevant images already in the repository instead, which also rules out Priority 2. This is the same owner-authorised override recorded for ART-216/217/218 on 2026-09-18, re-granted for this batch.
+
+Each of the six was **copied** from an existing `public/blog/` asset to this article's own slug-based filename, so per-article URLs and the §40.8 naming convention still hold, the OG/Twitter image remains the article's own featured file (§40.11), and every alt text was rewritten from scratch against the image actually used after reviewing it at full size. A byte-level scan will report each new file as an exact duplicate of its source asset — that is expected under the override, not a defect. No Pexels/Pixabay IDs are recorded because nothing was sourced from a stock library this session.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-222 Featured | Woman kneeling at an open bedroom wardrobe, keep/donate/discard boxes on the floor, Dubai skyline beyond | Reused from ART-215 `storage-solutions-vs-decluttering-dubai-sorting.webp` (owner-authorised override) | `public/blog/decluttering-a-bedroom-dubai-featured.webp` (122KB, 1280×714) | "Woman kneeling at an open bedroom wardrobe folding clothes beside cardboard boxes labelled keep, donate and discard, with the Dubai skyline through the window" | `decluttering-a-bedroom-dubai-featured.webp` |
+| ART-222 Inline | Made bed beside an open fitted wardrobe of hung shirts, folded knitwear, baskets and shoes | Reused from ART-151 `room-by-room-decluttering-guide-dubai-organized-bedroom.webp` (owner-authorised override) | `public/blog/decluttering-a-bedroom-dubai-finished-room.webp` (87KB, 1400×788) | "Made bed with folded linen beside an open fitted wardrobe holding hung shirts, folded knitwear, baskets and a row of shoes, with a wooden bench at the foot of the bed" | `decluttering-a-bedroom-dubai-finished-room.webp` |
+| ART-223 Featured | Clear white kitchen island and open shelves of labelled glass storage jars | Reused from ART-151 `room-by-room-decluttering-guide-dubai-kitchen-counter-clear.webp` (owner-authorised override) | `public/blog/decluttering-a-kitchen-dubai-featured.webp` (83KB, 1400×788) | "Bright white kitchen with a clear stone island, induction hob and open wooden shelves holding labelled glass jars of flour, sugar, pasta and spices" | `decluttering-a-kitchen-dubai-featured.webp` |
+| ART-223 Inline | Lived-in kitchen worktop carrying four small appliances below crowded open shelves | Reused from ART-127 `donating-working-appliances-in-dubai-kitchen-appliances.webp` (owner-authorised override) | `public/blog/decluttering-a-kitchen-dubai-worktop-audit.webp` (85KB, 1400×933) | "Lived-in kitchen worktop holding a toaster, kettle, coffee machine and knife block below open shelves packed with cookbooks, jars and stacked crockery" | `decluttering-a-kitchen-dubai-worktop-audit.webp` |
+| ART-224 Featured | Walk-in wardrobe with labelled autumn/winter and spring/summer rails, cubbies and shoe shelves | Reused from ART-152 `spring-cleaning-checklist-dubai-wardrobe-seasonal-swap.webp` (owner-authorised override) | `public/blog/decluttering-a-wardrobe-dubai-featured.webp` (117KB, 1400×788) | "Walk-in wardrobe with rails labelled autumn winter and spring summer, folded knitwear in cubbies, labelled storage boxes above and shoes on low shelves" | `decluttering-a-wardrobe-dubai-featured.webp` |
+| ART-224 Inline | Open wardrobe interior: a rail of jackets, a cluster of empty hangers, wire baskets and a packed top shelf | Reused from ART-117 `bedroom-clearance-dubai-clothes-and-hangers.webp` (owner-authorised override) | `public/blog/decluttering-a-wardrobe-dubai-rail-and-shelves.webp` (142KB, 1400×788) | "Open wardrobe interior with jackets and shirts on a rail beside a cluster of empty wooden hangers, wire baskets of folded clothing and boxes stacked on the top shelf" | `decluttering-a-wardrobe-dubai-rail-and-shelves.webp` |
+
+**Follow-up owed:** these six join the six ART-216/217/218 assets as candidates to replace with unique originals in the next session that has image generation available, which would retire the override for both batches and restore §40 requirement 5.
 
 ---
 
