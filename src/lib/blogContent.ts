@@ -7235,7 +7235,9 @@ export const mattressPickupDubai: BlogPost = {
     {
       kind: "p",
       spans: [
-        "A little preparation makes collection day faster, cleaner and more accurate on price. Before the crew arrives, run through these steps:",
+        "A little preparation makes collection day faster, cleaner and more accurate on price — and if you want to think the job through end to end, this guide to ",
+        { text: "planning the whole route a mattress takes out of the building", href: "https://www.junkservicesdubai.com/blog/mattress-disposal-dubai" },
+        " covers the measuring and access checks in more depth. Before the crew arrives, run through these steps:",
       ],
     },
     {
@@ -7937,7 +7939,9 @@ export const sofaRemovalDubai: BlogPost = {
     {
       kind: "p",
       spans: [
-        "A crew does the heavy work, but a few minutes of preparation makes the pickup faster, safer and more accurate on price. Before the team arrives, run through these steps:",
+        "A crew does the heavy work, but a few minutes of preparation makes the pickup faster, safer and more accurate on price. If a replacement is already on order, it is worth ",
+        { text: "sequencing the old sofa out before the new one is delivered", href: "https://www.junkservicesdubai.com/blog/old-sofa-before-new-delivery-dubai" },
+        " so two bulky pieces never meet in the same doorway. Before the team arrives, run through these steps:",
       ],
     },
     {
@@ -13750,7 +13754,9 @@ export const apartmentJunkRemovalDubai: BlogPost = {
     {
       kind: "p",
       spans: [
-        "A villa's driveway lets a crew load directly from the front door. An apartment tower adds steps in between: a service lift with a booking window, a loading bay that other residents and deliveries share, and building management rules that vary from one tower to the next. These access factors, not the number of items, are usually what decide how a job gets scheduled.",
+        "A villa's driveway lets a crew load directly from the front door. An apartment tower adds steps in between: a service lift with a booking window, a loading bay that other residents and deliveries share, and building management rules that vary from one tower to the next. These access factors, not the number of items, are usually what decide how a job gets scheduled. With one large piece — a corner sofa, a wardrobe, a tall fridge — those steps have to line up as a single continuous route, so it is worth working out ",
+        { text: "how a bulky item actually leaves a tower", href: "https://www.junkservicesdubai.com/blog/bulky-items-tower-dubai" },
+        " before the collection is booked.",
       ],
     },
     {
