@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 224 |
-| Remaining (Not Published) | 303 |
-| Completion percentage | 42.5% |
+| Published | 227 |
+| Remaining (Not Published) | 300 |
+| Completion percentage | 43.1% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 303 remain after the latest 2026-09-21 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 300 remain after the latest 2026-09-22 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 202 |
+| Informational + Comparison remaining | 199 |
 
-Completion % = Published ÷ (Published + Remaining) = 224 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-21.
+Completion % = Published ÷ (Published + Remaining) = 227 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-22.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (197/500 = 39.4%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 42.5% is "how much of everything we've
-ever identified is live," the registry's 39.4% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (200/500 = 40.0%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 43.1% is "how much of everything we've
+ever identified is live," the registry's 40.0% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2569,6 +2569,14 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - **QA:** `.qagate.cjs` gate pass, 0 failures, plus a clean production build with all three routes in the output (224 blog paths).
   - Updated Summary: Published 221→224, Remaining 306→303 (224 + 303 = 527), Completion 41.9%→42.5%. Informational + Comparison remaining 205→202. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 194→197 of 500 (38.8%→39.4%).
   - **Next up:** Cluster 08 Priority 4 continues with #24 `decluttering a garage` (check against ART-069 `garage-clean-out-dubai` first, which may block it) or #26 `decluttering with limited storage`, then #30 `decluttering sentimental items`.
+
+- **2026-09-22** — Published ART-225 `decluttering-with-limited-storage-dubai` (**C08 #26**, Informational, Priority 4), ART-226 `decluttering-sentimental-items-dubai` (**C08 #30**, Informational, Priority 4) and ART-227 `how-to-declutter-with-kids-at-home-dubai` (**C08 #32**, Informational, Priority 4), all dated 2026-09-22.
+  - **Topic selection and cannibalization checks:** C08 #24 `decluttering a garage` was checked against ART-069 `garage-clean-out-dubai` and marked as blocked/skipped to prevent SERP cannibalization of Dubai garage sorting and clearance. Rows #26, #30, and #32 were taken as the next three genuinely open Priority 4 rows.
+  - **Differentiation:** ART-225 provides boundary-setting and zero-floor-storage rules for compact apartments without external lockers. ART-226 tackles emotional attachment and keepsake curation, separating memory from physical object and introducing the one memory box rule. ART-227 focuses on family process and behavioral management when decluttering with kids present (fifteen-minute sprints, closed toy rotation, and out-of-sight staging), differentiated from ART-217 which sorts the child's bedroom contents.
+  - **Images:** exactly 2 per article, 6 in total, all generated directly via native AI image generation and converted locally to 1280×720 WebP at quality 84 (all under 260 KB). Zero stock outsourcing.
+  - **QA:** `.qagate.cjs` gate pass with 0 failures across all 18 mechanical checks, plus clean production build with all routes generated.
+  - Updated Summary: Published 224→227, Remaining 303→300 (227 + 300 = 527), Completion 42.5%→43.1%. Informational + Comparison remaining 202→199. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 197→200 of 500 (39.4%→40.0%).
+  - **Next up:** Continue Cluster 08 Priority 4 with #33 `decluttering before ramadan`, #34 `decluttering for mental health`, #35 `hoarding vs clutter difference`, or #36 `decluttering mistakes to avoid`.
 ---
 
 ## Cannibalization guardrails
@@ -3201,15 +3209,15 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 21 | decluttering a kitchen | Informational | Low | 4 | Published (shipped 2026-09-21 as ART-223 `decluttering-a-kitchen-dubai`. No tag collision with ART-151, whose kitchen coverage is one zone. Owns sorting by task, the four-group worktop appliance audit and dry goods under coastal humidity; appliance destinations route to ART-175 and ART-127) |
 | 22 | decluttering a wardrobe | Informational | Medium | 4 | Published (shipped 2026-09-21 as ART-224 `decluttering-a-wardrobe-dubai`. Split from ART-026 `wardrobe-removal-dubai` by object: that article removes the cabinet, this one is about the clothes. Owns rail capacity as the limit, the Dubai indoor/outdoor split, and the release pile sorted by condition. Does not consume #40 or #41) |
 | 23 | decluttering a home office | Informational | Low | 4 | Published (shipped 2026-09-18 as ART-216 `decluttering-a-home-office-dubai`. Differentiated from ART-194 `office-decluttering-for-productivity-dubai` by setting: the domestic desk that shares a room with household paperwork, employer-owned kit on loan, and cable-to-device matching. Not blocked by C02 #7 `desk removal dubai`, which is a collection service rather than a sorting task) |
-| 24 | decluttering a garage | Informational | Medium | 4 | Not Published |
+| 24 | decluttering a garage | Informational | Medium | 4 | Not Published (**checked and skipped 2026-09-22** — ART-069 `garage-clean-out-dubai` already owns Dubai garage clearouts, sorting, heat damage to stored goods, and haulage. Marked as blocked/suppression candidate to avoid cannibalization) |
 | 25 | decluttering a kids room | Informational | Medium | 4 | Published (shipped 2026-09-18 as ART-217 `decluttering-a-kids-room-dubai`. Item-level child of ART-151 `room-by-room-decluttering-guide-dubai`, which gives a child room one section inside a whole-home sweep; the umbrella-and-children precedent of ART-085/087/088. Routes disposal to ART-158 (toys) and ART-159 (books)) |
-| 26 | decluttering with limited storage | Informational | Low | 4 | Not Published |
+| 26 | decluttering with limited storage | Informational | Low | 4 | Published (shipped 2026-09-22 as ART-225 `decluttering-with-limited-storage-dubai`. Guide for compact Dubai apartments without storage lockers, establishing the container principle, zero-floor-storage rule, vertical wall space, and one-in-one-out habit) |
 | 27 | minimalism for dubai apartments | Informational | Low | 4 | Published (shipped 2026-09-18 as ART-218 `minimalism-for-dubai-apartments`. Uses space limits rather than possession counts, which keeps it clear of ART-149 `decluttering-a-small-apartment-dubai` (square-metre tactics) and ART-215 `storage-solutions-vs-decluttering-dubai` (storage cost comparison). Owns the shared-household negotiation and the control on what comes back in) |
 | 28 | konmari method explained | Informational | Low | 4 | Published (shipped 2026-09-19 as ART-219 `konmari-method-explained-dubai`. Explains a named third-party method: what KonMari actually says is cited to konmari.com and kept separate from the Dubai space-and-schedule adaptations, with no claim of certification or affiliation. Contrasts category-first ordering against ART-151 `room-by-room-decluttering-guide-dubai` (location-first) and leaves how-much-to-own with ART-218 `minimalism-for-dubai-apartments`) |
 | 29 | the four box decluttering method | Informational | Low | 4 | Published (shipped 2026-09-19 as ART-220 `four-box-decluttering-method-dubai`. Commits to keep here / put elsewhere / pass on / dispose after noting the label set varies by version. The put-elsewhere box and the finish-every-box completion rule are what separate it from ART-150 `how-to-declutter-your-home-dubai`, a three-group sweep it links to; sale and donation handovers route to ART-154 and ART-155) |
-| 30 | decluttering sentimental items | Informational | Medium | 4 | Not Published |
+| 30 | decluttering sentimental items | Informational | Medium | 4 | Published (shipped 2026-09-22 as ART-226 `decluttering-sentimental-items-dubai`. Sensitivity-aware curation guide separating memory from physical object, establishing a one memory box quota, and digitizing paper keepsakes) |
 | 31 | decluttering paperwork and documents | Informational | Medium | 4 | Published (shipped 2026-09-19 as ART-221 `decluttering-paperwork-and-documents-dubai`. Splits the household **filing** decision from the owner's **retention** decision, so §21 holds: no authority, law, fine or retention period is named, and uncertain records go back to the issuer, owner or a qualified adviser. Owns the four-group paper system, scan verification and confidential discards; devices stay with ART-137, material recovery with ART-142) |
-| 32 | how to declutter with kids at home | Informational | Low | 4 | Not Published |
+| 32 | how to declutter with kids at home | Informational | Low | 4 | Published (shipped 2026-09-22 as ART-227 `how-to-declutter-with-kids-at-home-dubai`. Practical family process guide covering fifteen-minute sprints, out-of-sight staging, closed toy rotation, and age-appropriate donation lessons. Distinct from ART-217) |
 | 33 | decluttering before ramadan | Informational | Low | 4 | Not Published |
 | 34 | decluttering for mental health | Informational | Medium | 4 | Not Published |
 | 35 | hoarding vs clutter difference | Informational | Medium | 4 | Not Published |

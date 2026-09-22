@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 224 |
-| Published Articles | 224 |
+| Total Articles | 227 |
+| Published Articles | 227 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 39.4% (197 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 40.0% (200 / 500) |
 
 **Why "Completion Percentage" isn't just 224/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 224 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **197** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 197/500 as the honest "roadmap progress" figure; use 224 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 227 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **200** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 200/500 as the honest "roadmap progress" figure; use 227 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -274,6 +274,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-222 | decluttering a bedroom | decluttering-a-bedroom-dubai | C08 | Published | 2026-09-21 | 2026-09-21 | 1,589 |
 | ART-223 | decluttering a kitchen | decluttering-a-kitchen-dubai | C08 | Published | 2026-09-21 | 2026-09-21 | 1,534 |
 | ART-224 | decluttering a wardrobe | decluttering-a-wardrobe-dubai | C08 | Published | 2026-09-21 | 2026-09-21 | 1,451 |
+| ART-225 | decluttering with limited storage | decluttering-with-limited-storage-dubai | C08 | Published | 2026-09-22 | 2026-09-22 | 1,348 |
+| ART-226 | decluttering sentimental items | decluttering-sentimental-items-dubai | C08 | Published | 2026-09-22 | 2026-09-22 | 1,368 |
+| ART-227 | how to declutter with kids at home | how-to-declutter-with-kids-at-home-dubai | C08 | Published | 2026-09-22 | 2026-09-22 | 1,347 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -8596,6 +8599,88 @@ Each of the six was **copied** from an existing `public/blog/` asset to this art
 | ART-224 Inline | Open wardrobe interior: a rail of jackets, a cluster of empty hangers, wire baskets and a packed top shelf | Reused from ART-117 `bedroom-clearance-dubai-clothes-and-hangers.webp` (owner-authorised override) | `public/blog/decluttering-a-wardrobe-dubai-rail-and-shelves.webp` (142KB, 1400×788) | "Open wardrobe interior with jackets and shirts on a rail beside a cluster of empty wooden hangers, wire baskets of folded clothing and boxes stacked on the top shelf" | `decluttering-a-wardrobe-dubai-rail-and-shelves.webp` |
 
 **Follow-up owed:** these six join the six ART-216/217/218 assets as candidates to replace with unique originals in the next session that has image generation available, which would retire the override for both batches and restore §40 requirement 5.
+
+---
+### ART-225 — decluttering-with-limited-storage-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering with limited storage |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #26, Priority 4) |
+| Search Intent | Informational (apartment storage optimization guide) |
+| URL / Slug | `/blog/decluttering-with-limited-storage-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-22 |
+| Last Updated Date | 2026-09-22 |
+| Internal Links Added | 6 in-body (`/areas/dubai-marina`, `/areas/jvc`, `/areas/downtown-dubai`, `/areas/business-bay`, `/services/same-day-junk-removal-dubai`, `/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | same-day-junk-removal-dubai, house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, downtown-dubai, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-with-limited-storage-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering with Limited Storage: Dubai Apartment Guide (57 chars) |
+| Meta Description | How to declutter Dubai apartments with limited storage. Clear living spaces without external lockers, set container boundaries, and maximize vertical space. (153 chars) |
+| Word Count | 1,348 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #26. Guide for compact Dubai apartments lacking external lockers or deep storage, establishing the container principle, zero-floor-storage rules, slender vertical wall shelving, and one-in-one-out habits. |
+
+### ART-226 — decluttering-sentimental-items-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering sentimental items |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #30, Priority 4) |
+| Search Intent | Informational (sentimental keepsake curation guide) |
+| URL / Slug | `/blog/decluttering-sentimental-items-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-22 |
+| Last Updated Date | 2026-09-22 |
+| Internal Links Added | 6 in-body (`/areas/the-springs`, `/areas/palm-jumeirah`, `/areas/downtown-dubai`, `/areas/dubai-marina`, `/services/furniture-removal-dubai`, `/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | furniture-removal-dubai, house-clearance-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | the-springs, palm-jumeirah, downtown-dubai, dubai-marina |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-sentimental-items-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering Sentimental Items: Practical Curation Guide (57 chars) |
+| Meta Description | How to declutter sentimental items without guilt in Dubai. Curate family keepsakes, digitize memorabilia, overcome emotional friction, and preserve memories. (159 chars) |
+| Word Count | 1,368 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #30. Sensitivity-aware curation guide separating memories from physical objects, establishing a one memory box quota per family member, digitizing paper archives, and integrating meaningful heirlooms into daily life. |
+
+### ART-227 — how-to-declutter-with-kids-at-home-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how to declutter with kids at home |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #32, Priority 4) |
+| Search Intent | Informational (family decluttering process guide) |
+| URL / Slug | `/blog/how-to-declutter-with-kids-at-home-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-22 |
+| Last Updated Date | 2026-09-22 |
+| Internal Links Added | 6 in-body (`/areas/the-springs`, `/areas/jvc`, `/areas/dubai-marina`, `/areas/downtown-dubai`, `/services/same-day-junk-removal-dubai`, `/services/furniture-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| Related Service Pages | same-day-junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, junk-removal-dubai |
+| Related Area Pages | the-springs, jvc, dubai-marina, downtown-dubai |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-to-declutter-with-kids-at-home-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How to Declutter with Kids at Home: Practical Family Guide (58 chars) |
+| Meta Description | How to declutter your Dubai home with kids around. Time-boxing strategies, toy rotation routines, managing resistance, and age-appropriate donation lessons. (154 chars) |
+| Word Count | 1,347 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #32. Practical family process guide covering fifteen-minute decluttering sprints, out-of-sight staging, closed toy rotation routines, and age-appropriate donation lessons. Distinct from ART-217 (which covers child bedroom sorting). |
+
+**QA Gate Result (§42) — ART-225/226/227:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` and native-generated images excluded from source-ID checks — **GATE PASS, 0 failures** — followed by a standalone production build with all 227 article routes generated (294 total static pages).
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences and 0 AED figures. All `slug`, `title`, `seoTitle`, `seoDescription` and `featuredImage` values are unique across all 227 articles. Every internal link resolves. `quickAnswer` word counts: 42 / 41 / 45. H2 counts: 7 / 7 / 7; FAQ counts: 7 / 7 / 7; inline images: 1 / 1 / 1. Every article includes `ul`, `ol`, `table` and `groups`. Word counts: 1,348 / 1,368 / 1,347. All publication and update dates are 2026-09-22.
+
+**Image Sourcing Report (§40, requirement 15) — ART-225/226/227:** Exactly 2 images per article, totaling 6 final images. All were created with built-in native AI image generation and converted locally to 1280×720 WebP at quality 84 (all well under 260 KB). Each final asset was visually inspected for topic fit, unwanted text, branding and usable 16:9 composition.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-225 Featured | Modern airy Dubai high-rise studio apartment showing minimalist living space with slender vertical floating shelves | AI Generated (built-in image generation) | `public/blog/decluttering-with-limited-storage-dubai-featured.webp` (81.3KB, 1280×720) | "Modern airy Dubai high-rise studio apartment showing minimalist living space with slender vertical floating shelves and clear open floors" | `decluttering-with-limited-storage-dubai-featured.webp` |
+| ART-225 Inline | Close-up architectural view of a sleek vertical storage nook inside a modern Dubai apartment with floating wood shelves | AI Generated (built-in image generation) | `public/blog/decluttering-with-limited-storage-dubai-vertical.webp` (45.7KB, 1280×720) | "Close-up architectural view of a sleek vertical storage nook inside a modern Dubai apartment with floating wood shelves" | `decluttering-with-limited-storage-dubai-vertical.webp` |
+| ART-226 Featured | Dubai resident in a bright living room curating a small keepsake box of meaningful items with framed photographs | AI Generated (built-in image generation) | `public/blog/decluttering-sentimental-items-dubai-featured.webp` (117.1KB, 1280×720) | "Dubai resident in a bright living room curating a small keepsake box of meaningful items with framed photographs" | `decluttering-sentimental-items-dubai-featured.webp` |
+| ART-226 Inline | Flat lay photograph on a light oak table showing a curated small wooden keepsake box and a tablet displaying photo scans | AI Generated (built-in image generation) | `public/blog/decluttering-sentimental-items-dubai-keepsake.webp` (144.5KB, 1280×720) | "Flat lay photograph on a light oak table showing a curated small wooden keepsake box containing a vintage brass compass and a tablet displaying digital photo scans" | `decluttering-sentimental-items-dubai-keepsake.webp` |
+| ART-227 Featured | Parent and young child sitting together on a living room rug in a Dubai apartment playfully sorting toys into storage bins | AI Generated (built-in image generation) | `public/blog/how-to-declutter-with-kids-at-home-dubai-featured.webp` (112.0KB, 1280×720) | "Parent and young child sitting together on a living room rug in a modern Dubai apartment playfully sorting toys into storage bins" | `how-to-declutter-with-kids-at-home-dubai-featured.webp` |
+| ART-227 Inline | Close-up view of two neat open fabric storage baskets on a light wooden floor with toys and clothes | AI Generated (built-in image generation) | `public/blog/how-to-declutter-with-kids-at-home-dubai-sorting.webp` (127.4KB, 1280×720) | "Close-up view of two neat open fabric storage baskets on a light wooden floor in a clean modern room with toys and clothes" | `how-to-declutter-with-kids-at-home-dubai-sorting.webp` |
 
 ---
 
