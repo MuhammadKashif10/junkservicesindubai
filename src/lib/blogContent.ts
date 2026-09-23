@@ -56795,7 +56795,12 @@ export const howToDisassembleFurnitureBeforeDisposalDubai: BlogPost = {
     {
       kind: "p",
       spans: [
-        "Furniture falls into three groups: pieces that come apart quickly and gain real space, pieces where nothing useful detaches, and pieces that come apart once and never go back together.",
+        "Furniture falls into three groups: pieces that come apart quickly and gain real space, pieces where nothing useful detaches, and pieces that come apart once and never go back together. A tall or mirrored wardrobe is the piece that most often sits on the line between them, and there is a longer walk-through of ",
+        {
+          text: "deciding whether a wardrobe travels whole or in sections",
+          href: "https://www.junkservicesdubai.com/blog/wardrobe-removal-dubai",
+        },
+        " if that is what you are standing in front of.",
       ],
     },
     {
