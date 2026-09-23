@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 227 |
-| Remaining (Not Published) | 300 |
-| Completion percentage | 43.1% |
+| Published | 230 |
+| Remaining (Not Published) | 297 |
+| Completion percentage | 43.6% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 300 remain after the latest 2026-09-22 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 297 remain after the latest 2026-09-23 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 199 |
+| Informational + Comparison remaining | 196 |
 
-Completion % = Published ÷ (Published + Remaining) = 227 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-22.
+Completion % = Published ÷ (Published + Remaining) = 230 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-23.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (200/500 = 40.0%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 43.1% is "how much of everything we've
-ever identified is live," the registry's 40.0% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (203/500 = 40.6%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 43.6% is "how much of everything we've
+ever identified is live," the registry's 40.6% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2577,6 +2577,14 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - **QA:** `.qagate.cjs` gate pass with 0 failures across all 18 mechanical checks, plus clean production build with all routes generated.
   - Updated Summary: Published 224→227, Remaining 303→300 (227 + 300 = 527), Completion 42.5%→43.1%. Informational + Comparison remaining 202→199. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 197→200 of 500 (39.4%→40.0%).
   - **Next up:** Continue Cluster 08 Priority 4 with #33 `decluttering before ramadan`, #34 `decluttering for mental health`, #35 `hoarding vs clutter difference`, or #36 `decluttering mistakes to avoid`.
+
+- **2026-09-23** — Published ART-228 `decluttering-before-ramadan-dubai` (**C08 #33**, Informational, Priority 4), ART-229 `decluttering-for-mental-health-dubai` (**C08 #34**, Informational, Priority 4) and ART-230 `hoarding-vs-clutter-difference` (**C08 #35**, Informational, Priority 4), all dated 2026-09-23.
+  - **Topic selection and separation:** These are the next three open rows in C08 Priority 4. ART-228 owns household preparation before Ramadan and hands festive meal and packaging waste to ART-201. ART-229 owns low-pressure, function-first decluttering while stating that it is not mental-health treatment. ART-230 owns the clinical-definition boundary and support conversation, while ART-077 retains staged removal logistics after consent and decisions.
+  - **Clinical sourcing:** ART-230 links to the American Psychiatric Association and NHS for the stable definition, warning signs and treatment boundary. No article diagnoses a person, promises a mental-health outcome or presents removal as treatment.
+  - **Images:** Exactly 2 per article, totaling 6 images. All were generated in-session with built-in AI image generation and converted locally to 1280×720 WebP at quality 84. The hoarding-versus-clutter images were deliberately non-sensational and show function rather than squalor.
+  - **QA:** `.qagate.cjs` passed with 0 failures across all mechanical checks, followed by a clean production build with all 230 blog routes present among 297 static pages.
+  - Updated Summary: Published 227→230, Remaining 300→297, Completion 43.1%→43.6%. Informational + Comparison remaining 199→196. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 200→203 of 500 (40.0%→40.6%).
+  - **Next up:** Continue Cluster 08 Priority 4 with #36 `decluttering mistakes to avoid`, then #37 `decluttering for better resale value`. After those, Priority 4 continues in Cluster 09.
 ---
 
 ## Cannibalization guardrails
@@ -3218,9 +3226,9 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 30 | decluttering sentimental items | Informational | Medium | 4 | Published (shipped 2026-09-22 as ART-226 `decluttering-sentimental-items-dubai`. Sensitivity-aware curation guide separating memory from physical object, establishing a one memory box quota, and digitizing paper keepsakes) |
 | 31 | decluttering paperwork and documents | Informational | Medium | 4 | Published (shipped 2026-09-19 as ART-221 `decluttering-paperwork-and-documents-dubai`. Splits the household **filing** decision from the owner's **retention** decision, so §21 holds: no authority, law, fine or retention period is named, and uncertain records go back to the issuer, owner or a qualified adviser. Owns the four-group paper system, scan verification and confidential discards; devices stay with ART-137, material recovery with ART-142) |
 | 32 | how to declutter with kids at home | Informational | Low | 4 | Published (shipped 2026-09-22 as ART-227 `how-to-declutter-with-kids-at-home-dubai`. Practical family process guide covering fifteen-minute sprints, out-of-sight staging, closed toy rotation, and age-appropriate donation lessons. Distinct from ART-217) |
-| 33 | decluttering before ramadan | Informational | Low | 4 | Not Published |
-| 34 | decluttering for mental health | Informational | Medium | 4 | Not Published |
-| 35 | hoarding vs clutter difference | Informational | Medium | 4 | Not Published |
+| 33 | decluttering before ramadan | Informational | Low | 4 | Published (shipped 2026-09-23 as ART-228 `decluttering-before-ramadan-dubai`. Owns the pre-month household reset: hosting routes, pantry inventory before shopping, guest-supply limits and a two-week exit schedule. Links to ART-201 for meal and packaging waste rather than restating it) |
+| 34 | decluttering for mental health | Informational | Medium | 4 | Published (shipped 2026-09-23 as ART-229 `decluttering-for-mental-health-dubai`. Uses a strict clinical boundary: decluttering may restore household function but is not treatment. Owns low-emotion ten-minute zones, capacity-based tasks and stopping rules; warning signs route to ART-230) |
+| 35 | hoarding vs clutter difference | Informational | Medium | 4 | Published (shipped 2026-09-23 as ART-230 `hoarding-vs-clutter-difference`. Owns the definition and support boundary: function, distress, persistence, consent and why forced clear-outs are not treatment. Distinct from ART-077, which owns removal logistics and makes no clinical claim) |
 | 36 | decluttering mistakes to avoid | Informational | Medium | 4 | Not Published |
 | 37 | decluttering for better resale value | Informational | Medium | 4 | Not Published |
 | 38 | decluttering a bathroom | Informational | Low | 5 | Not Published |

@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "decluttering-with-limited-storage-dubai",
-  "decluttering-sentimental-items-dubai",
-  "how-to-declutter-with-kids-at-home-dubai",
+  "decluttering-before-ramadan-dubai",
+  "decluttering-for-mental-health-dubai",
+  "hoarding-vs-clutter-difference",
 ];
 
 const SOURCE_IDS = {};
@@ -29,6 +29,10 @@ const EXTERNAL_ALLOWED = {
     "Official KonMari site; states the six rules and the clothes/books/papers/komono/sentimental order.",
   "https://konmari.com/organizing-a-junk-drawer-a-guide-from-marie-kondo/":
     "Official KonMari site; states that necessary komono which do not spark joy still support your life.",
+  "https://www.psychiatry.org/patients-families/hoarding-disorder/what-is-hoarding-disorder":
+    "American Psychiatric Association patient guidance; defines hoarding disorder by difficulty discarding, distress and functional impairment.",
+  "https://www.nhs.uk/mental-health/conditions/hoarding-disorder/":
+    "NHS patient guidance; describes symptoms, help-seeking and talking therapy for hoarding disorder.",
 };
 
 function loadContent() {

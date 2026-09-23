@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 227 |
-| Published Articles | 227 |
+| Total Articles | 230 |
+| Published Articles | 230 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 40.0% (200 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 40.6% (203 / 500) |
 
 **Why "Completion Percentage" isn't just 224/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 227 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **200** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 200/500 as the honest "roadmap progress" figure; use 227 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 230 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **203** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 203/500 as the honest "roadmap progress" figure; use 230 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -277,6 +277,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-225 | decluttering with limited storage | decluttering-with-limited-storage-dubai | C08 | Published | 2026-09-22 | 2026-09-22 | 1,348 |
 | ART-226 | decluttering sentimental items | decluttering-sentimental-items-dubai | C08 | Published | 2026-09-22 | 2026-09-22 | 1,368 |
 | ART-227 | how to declutter with kids at home | how-to-declutter-with-kids-at-home-dubai | C08 | Published | 2026-09-22 | 2026-09-22 | 1,347 |
+| ART-228 | decluttering before ramadan | decluttering-before-ramadan-dubai | C08 | Published | 2026-09-23 | 2026-09-23 | 1,233 |
+| ART-229 | decluttering for mental health | decluttering-for-mental-health-dubai | C08 | Published | 2026-09-23 | 2026-09-23 | 1,236 |
+| ART-230 | hoarding vs clutter difference | hoarding-vs-clutter-difference | C08 | Published | 2026-09-23 | 2026-09-23 | 1,279 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -8681,6 +8684,92 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-226 Inline | Flat lay photograph on a light oak table showing a curated small wooden keepsake box and a tablet displaying photo scans | AI Generated (built-in image generation) | `public/blog/decluttering-sentimental-items-dubai-keepsake.webp` (144.5KB, 1280×720) | "Flat lay photograph on a light oak table showing a curated small wooden keepsake box containing a vintage brass compass and a tablet displaying digital photo scans" | `decluttering-sentimental-items-dubai-keepsake.webp` |
 | ART-227 Featured | Parent and young child sitting together on a living room rug in a Dubai apartment playfully sorting toys into storage bins | AI Generated (built-in image generation) | `public/blog/how-to-declutter-with-kids-at-home-dubai-featured.webp` (112.0KB, 1280×720) | "Parent and young child sitting together on a living room rug in a modern Dubai apartment playfully sorting toys into storage bins" | `how-to-declutter-with-kids-at-home-dubai-featured.webp` |
 | ART-227 Inline | Close-up view of two neat open fabric storage baskets on a light wooden floor with toys and clothes | AI Generated (built-in image generation) | `public/blog/how-to-declutter-with-kids-at-home-dubai-sorting.webp` (127.4KB, 1280×720) | "Close-up view of two neat open fabric storage baskets on a light wooden floor in a clean modern room with toys and clothes" | `how-to-declutter-with-kids-at-home-dubai-sorting.webp` |
+
+---
+
+### ART-228 — decluttering-before-ramadan-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering before ramadan |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #33, Priority 4) |
+| Search Intent | Informational (seasonal household preparation guide) |
+| URL / Slug | `/blog/decluttering-before-ramadan-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-23 |
+| Last Updated Date | 2026-09-23 |
+| Internal Links Added | 6 in-body (`/areas/dubai-marina`, `/areas/jumeirah`, `/blog/ramadan-and-eid-waste-disposal-tips`, `/areas/business-bay`, `/blog/donating-decluttered-items-dubai`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jumeirah, business-bay, jvc |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-before-ramadan-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering Before Ramadan: Dubai Home Reset (45 chars) |
+| Meta Description | Prepare your Dubai home before Ramadan by resetting gathering spaces, reviewing the pantry, editing guest supplies and moving unwanted items out early. (151 chars) |
+| Word Count | 1,233 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #33. Distinct from ART-201 `ramadan-and-eid-waste-disposal-tips`, which owns the downstream waste spike from meals, oil, packaging and gatherings. ART-228 owns the pre-month household reset: a two-week sequence, the hosting route, pantry inventory before shopping, guest-supply limits and the rule that outgoing items leave before the first week. It links to ART-201 rather than repeating its disposal advice. Cultural framing stays practical and neutral, with no claims about religious practice. |
+
+### ART-229 — decluttering-for-mental-health-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering for mental health |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #34, Priority 4) |
+| Search Intent | Informational (low-pressure household-function guide) |
+| URL / Slug | `/blog/decluttering-for-mental-health-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-23 |
+| Last Updated Date | 2026-09-23 |
+| Internal Links Added | 5 in-body (`/areas/jlt`, `/areas/the-springs`, `/blog/decluttering-sentimental-items-dubai`, `/services/house-clearance-dubai`, `/blog/hoarding-vs-clutter-difference`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | jlt, the-springs, dubai-marina, jvc |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-for-mental-health-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering for Mental Health: A Gentle Guide (46 chars) |
+| Meta Description | Use decluttering to reduce daily household friction with small zones, stopping rules and realistic routines, while knowing when the task needs outside support. (159 chars) |
+| Word Count | 1,236 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #34. Written with a hard clinical boundary: decluttering may restore household function but is not presented as treatment for any mental-health condition. Owns the ten-minute low-emotion zone, capacity-based task table, stopping rules and function-restored measure. Emotional possessions route to ART-226; warning signs route to ART-230; physical removal starts only after decisions are complete. No diagnosis, outcome promise or fabricated study appears. |
+
+### ART-230 — hoarding-vs-clutter-difference
+| Field | Value |
+|---|---|
+| Primary Keyword | hoarding vs clutter difference |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #35, Priority 4) |
+| Search Intent | Informational (definition and support guide) |
+| URL / Slug | `/blog/hoarding-vs-clutter-difference` |
+| Status | Published |
+| Publication Date | 2026-09-23 |
+| Last Updated Date | 2026-09-23 |
+| Internal Links Added | 2 in-body (`/blog/hoarder-house-clearance-dubai`, `/blog/how-to-declutter-your-home-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | American Psychiatric Association hoarding-disorder overview; NHS hoarding-disorder guidance |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai |
+| Related Area Pages | jumeirah, arabian-ranches, dubai-marina, mudon |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/hoarding-vs-clutter-difference-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Hoarding vs Clutter: Key Differences and Help (45 chars) |
+| Meta Description | Learn how ordinary clutter differs from hoarding disorder, which functional warning signs matter and how to help without forcing a sudden clear-out. (148 chars) |
+| Word Count | 1,279 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #35. Distinct from ART-077 `hoarder-house-clearance-dubai`, which deliberately makes no clinical claim and owns removal logistics after decisions are made. ART-230 owns the definition and support boundary: function, distress and persistence; the differences among clutter, collecting and squalor; why a photo cannot diagnose; consent; and why forced clear-outs are not treatment. Stable clinical claims were checked against and linked to the American Psychiatric Association and NHS. The service CTA applies only after the resident or authorised decision-maker agrees what leaves. |
+
+**QA Gate Result (§42) — ART-228/229/230:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` and the two clinical reference URLs recorded in `EXTERNAL_ALLOWED` — **GATE PASS, 0 failures** — followed by a clean production build. All 230 blog routes generated successfully within 297 static pages, with the three new routes listed in the build output.
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases, 0 `municipal`/`municipality` occurrences and 0 AED figures. All slugs, titles, meta titles, meta descriptions and image paths are unique across all 230 articles. Every internal and vetted external link resolves through the gate. Quick-answer word counts: 53 / 55 / 56. H2 counts: 6 / 7 / 7; FAQ counts: 6 / 6 / 7; inline images: 1 / 1 / 1. Every article includes `ul`, `ol`, `table` and `groups` blocks. Word counts: 1,233 / 1,236 / 1,279. Publication and update dates are the real authoring date, 2026-09-23.
+
+**Image Sourcing Report (§40, requirement 15) — ART-228/229/230:** Exactly 2 images per article, totaling 6 final images. All six were generated in-session with built-in native AI image generation (Priority 1) and converted locally to 1280×720 WebP at quality 84. Each was inspected at full size for literal alt-text accuracy, topic fit, unwanted text, branding and non-sensational treatment.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-228 Featured | Woman in a green headscarf folding clean clothes into a plain donation box in a warm living room | AI Generated (built-in image generation) | `public/blog/decluttering-before-ramadan-dubai-featured.webp` (104.8KB, 1280×720) | "Woman in a green headscarf folding clean clothes into a plain donation box in a warm apartment living room" | `decluttering-before-ramadan-dubai-featured.webp` |
+| ART-228 Inline | Hands reviewing an unlabelled glass jar beside an open pantry of dry goods | AI Generated (built-in image generation) | `public/blog/decluttering-before-ramadan-dubai-pantry-review.webp` (95.7KB, 1280×720) | "Hands reviewing an unlabelled glass jar beside an open pantry of dry goods in a bright apartment kitchen" | `decluttering-before-ramadan-dubai-pantry-review.webp` |
+| ART-229 Featured | Woman placing everyday objects into a wooden tray beside a small cloth bag | AI Generated (built-in image generation) | `public/blog/decluttering-for-mental-health-dubai-featured.webp` (113.1KB, 1280×720) | "Woman calmly placing everyday objects into a wooden tray beside a small cloth bag in a bright apartment living room" | `decluttering-for-mental-health-dubai-featured.webp` |
+| ART-229 Inline | Hands clearing books, a cable, glass and receipts from a bedside table | AI Generated (built-in image generation) | `public/blog/decluttering-for-mental-health-dubai-one-small-surface.webp` (108.9KB, 1280×720) | "Hands clearing books, a charging cable, drinking glass and loose receipts from a bedside table" | `decluttering-for-mental-health-dubai-one-small-surface.webp` |
+| ART-230 Featured | Household boxes, books and clothing covering a sofa while a doorway route remains open | AI Generated (built-in image generation) | `public/blog/hoarding-vs-clutter-difference-featured.webp` (129.2KB, 1280×720) | "Living room with household boxes, books and clothing covering the sofa while a narrow route to the doorway remains open" | `hoarding-vs-clutter-difference-featured.webp` |
+| ART-230 Inline | Adult sorting a modest pile of mail and clothing while the room remains usable | AI Generated (built-in image generation) | `public/blog/hoarding-vs-clutter-difference-ordinary-clutter.webp` (124.3KB, 1280×720) | "Adult sorting a modest pile of mail and clothing into a basket while the sofa and walking route remain usable" | `hoarding-vs-clutter-difference-ordinary-clutter.webp` |
 
 ---
 
