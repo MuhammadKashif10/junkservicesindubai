@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "decluttering-before-ramadan-dubai",
-  "decluttering-for-mental-health-dubai",
-  "hoarding-vs-clutter-difference",
+  "decluttering-mistakes-to-avoid-dubai",
+  "packing-vs-purging-before-a-move-dubai",
+  "clearing-a-property-with-a-broken-lease-dubai",
 ];
 
 const SOURCE_IDS = {};

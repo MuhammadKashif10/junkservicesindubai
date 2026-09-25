@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 230 |
-| Published Articles | 230 |
+| Total Articles | 233 |
+| Published Articles | 233 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 40.6% (203 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 41.2% (206 / 500) |
 
 **Why "Completion Percentage" isn't just 224/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 230 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **203** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 203/500 as the honest "roadmap progress" figure; use 230 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 233 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **206** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 206/500 as the honest "roadmap progress" figure; use 233 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -280,6 +280,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-228 | decluttering before ramadan | decluttering-before-ramadan-dubai | C08 | Published | 2026-09-23 | 2026-09-23 | 1,233 |
 | ART-229 | decluttering for mental health | decluttering-for-mental-health-dubai | C08 | Published | 2026-09-23 | 2026-09-23 | 1,236 |
 | ART-230 | hoarding vs clutter difference | hoarding-vs-clutter-difference | C08 | Published | 2026-09-23 | 2026-09-23 | 1,279 |
+| ART-231 | decluttering mistakes to avoid | decluttering-mistakes-to-avoid-dubai | C08 | Published | 2026-09-24 | 2026-09-24 | 1,509 |
+| ART-232 | packing vs purging before a move | packing-vs-purging-before-a-move-dubai | C09 | Published | 2026-09-24 | 2026-09-24 | 1,198 |
+| ART-233 | clearing a property with a broken lease | clearing-a-property-with-a-broken-lease-dubai | C09 | Published | 2026-09-24 | 2026-09-24 | 1,274 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -8770,6 +8773,96 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-229 Inline | Hands clearing books, a cable, glass and receipts from a bedside table | AI Generated (built-in image generation) | `public/blog/decluttering-for-mental-health-dubai-one-small-surface.webp` (108.9KB, 1280×720) | "Hands clearing books, a charging cable, drinking glass and loose receipts from a bedside table" | `decluttering-for-mental-health-dubai-one-small-surface.webp` |
 | ART-230 Featured | Household boxes, books and clothing covering a sofa while a doorway route remains open | AI Generated (built-in image generation) | `public/blog/hoarding-vs-clutter-difference-featured.webp` (129.2KB, 1280×720) | "Living room with household boxes, books and clothing covering the sofa while a narrow route to the doorway remains open" | `hoarding-vs-clutter-difference-featured.webp` |
 | ART-230 Inline | Adult sorting a modest pile of mail and clothing while the room remains usable | AI Generated (built-in image generation) | `public/blog/hoarding-vs-clutter-difference-ordinary-clutter.webp` (124.3KB, 1280×720) | "Adult sorting a modest pile of mail and clothing into a basket while the sofa and walking route remain usable" | `hoarding-vs-clutter-difference-ordinary-clutter.webp` |
+
+---
+
+### ART-231 — decluttering-mistakes-to-avoid-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering mistakes to avoid |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #36, Priority 4) |
+| Search Intent | Informational (error-and-fix guide) |
+| URL / Slug | `/blog/decluttering-mistakes-to-avoid-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-24 |
+| Last Updated Date | 2026-09-24 |
+| Internal Links Added | 7 in-body (`/areas/jvc`, `/blog/storage-solutions-vs-decluttering-dubai`, `/blog/decluttering-sentimental-items-dubai`, `/blog/four-box-decluttering-method-dubai`, `/blog/selling-decluttered-items-dubai`, `/services/junk-removal-dubai`, `/areas/arabian-ranches`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | jvc, arabian-ranches, dubai-marina, jlt |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-mistakes-to-avoid-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering Mistakes to Avoid in Dubai Homes (45 chars) |
+| Meta Description | Avoid the decluttering mistakes that stall Dubai homes: emptying every room at once, buying storage first, vague boxes and outgoing bags left for weeks. (152 chars) |
+| Word Count | 1,509 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #36. Distinct from ART-193 `house-clearance-mistakes-to-avoid-dubai` (removal-day logistics: crew waiting, access, final sweep) and ART-202 (bin and waste-stream errors). ART-231 owns the **sorting-phase** errors in an occupied home, grouped before / during / after the decisions: whole-house emptying, storage-first buying, sentimental-first starts, vague undated boxes, deciding for others, open-ended resale, lingering outgoing items and hazards in general bags. Adds a six-step restart sequence and rebound rules. Links out to ART-215, ART-226, ART-220 and ART-154 rather than restating them. |
+
+### ART-232 — packing-vs-purging-before-a-move-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | packing vs purging before a move |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #43, Priority 4) |
+| Search Intent | Comparison (sequence decision before a move) |
+| URL / Slug | `/blog/packing-vs-purging-before-a-move-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-24 |
+| Last Updated Date | 2026-09-24 |
+| Internal Links Added | 9 in-body (`/blog/move-out-timeline-planner-dubai`, `/blog/moving-day-waste-disposal-dubai`, `/areas/the-springs`, `/areas/dubai-marina`, `/blog/ship-sell-or-dispose-when-relocating-dubai`, `/blog/what-movers-wont-take-dubai`, `/services/furniture-removal-dubai`, `/services/house-clearance-dubai`, `/blog/relocation-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | house-clearance-dubai, furniture-removal-dubai, junk-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | the-springs, dubai-marina, dubai-hills-estate, jlt |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/packing-vs-purging-before-a-move-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Packing vs Purging Before a Move: Dubai Guide (45 chars) |
+| Meta Description | Purge or pack first before a Dubai move? See what unsorted packing costs in boxes, mover volume and lift time, and when packing first is the better call. (153 chars) |
+| Word Count | 1,198 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #43. Verified open at write time per the 2026-08-29 notable finding (re-grep shipped H2s, not outlines): no slug, title, `seoTitle`, tag or H2 carries "purge" or "packing vs" for a household move. The only "Pre-Move Purge" H2 sitewide is in ART-058, an office relocation. Distinct from ART-139 (ship/sell/dispose per item for international moves), ART-156 (four-week calendar) and ART-089 (post-move carton waste). ART-232 owns the **sequence** decision: the six-row cost comparison of pack-first vs purge-first, the pack-first exceptions with dated decide-later boxes, and local vs international purge criteria. |
+
+### ART-233 — clearing-a-property-with-a-broken-lease-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | clearing a property with a broken lease |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #45, Priority 4) |
+| Search Intent | Informational (compressed move-out guide) |
+| URL / Slug | `/blog/clearing-a-property-with-a-broken-lease-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-24 |
+| Last Updated Date | 2026-09-24 |
+| Internal Links Added | 11 in-body (`/blog/common-end-of-tenancy-disputes-dubai`, `/blog/moving-day-parking-permit-dubai`, `/areas/business-bay`, `/areas/downtown-dubai`, `/blog/abandoned-tenant-belongings-dubai`, `/blog/move-out-furniture-disposal-dubai`, `/blog/same-day-house-clearance-dubai`, `/services/same-day-junk-removal-dubai`, `/blog/house-clearance-expats-leaving-uae`, `/blog/landlord-inspection-preparation-guide-dubai`, `/blog/how-to-get-your-security-deposit-back-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | house-clearance-dubai, same-day-junk-removal-dubai, furniture-removal-dubai, junk-removal-dubai |
+| Related Area Pages | business-bay, downtown-dubai, jvc, dubai-marina |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/clearing-a-property-with-a-broken-lease-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Clearing a Property After Breaking a Lease in Dubai (51 chars) |
+| Meta Description | Leaving a Dubai rental early? Confirm exit terms in writing, separate your items from the landlord's inventory and clear the unit on a short timeline. (150 chars) |
+| Word Count | 1,274 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #45. A grep for "broken lease", "early termination", "break clause" and "breaking a lease" returned 0 hits sitewide before writing. **§21 boundary held:** no authority, registration system, penalty amount, notice period or legal right is named. The intro and the exit-terms H2 both state that termination terms come from the tenancy contract and any landlord agreement, and route disputes to qualified advice. Owns the clearance side only: written exit terms before booking, the unit-inventory vs tenant-owned split, a three-band timeline by notice length, living in the unit during re-let viewings, remote clearance after flying and a final key-handover sweep. Tenant-side counterpart to ART-092 (landlord side). |
+
+**QA Gate Result (§42) — ART-231/232/233:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by a clean production build with the three new routes in the build output. The first gate run caught two content defects before any registry work: ART-231 had no `groups` block (a Donate / Sell / Recycle / Remove group was added under "Letting Outgoing Items Linger"), and ART-232's `seoTitle` was 41 characters (lengthened to 45). The whole gate was re-run after both fixes.
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases, 0 authority/fine/law names and 0 AED figures. All slugs, titles, meta titles, meta descriptions and image paths are unique across all 233 articles. Every internal link resolves through the gate. Quick-answer word counts: 56 / 57 / 56. H2 counts: 6 / 6 / 7; FAQ counts: 6 / 6 / 6; inline images: 1 / 1 / 1. Word counts: 1,509 / 1,198 / 1,274. Publication and update dates are 2026-09-24, the date the site owner specified for this batch.
+
+**Image Sourcing Report (§40, requirement 15) — ART-231/232/233:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** No image-generation tool was available in this session (Priority 1 unavailable), and the site owner instructed at the start of the session not to source images externally and to use relevant existing images instead, which rules out Priority 2. This is the same owner-authorised override granted for ART-216/217/218 and ART-222/223/224.
+
+Each of the six was re-encoded from an existing `public/blog/` asset (via `sharp`: centre crop to 16:9, WebP quality 84) to this article's own slug-based filename. Per-article URLs and the §40.8 naming convention hold, and the OG/Twitter image is the article's own featured file (§40.11). Every crop was reviewed on a contact sheet and every alt text was rewritten against the image actually shown. None of the six source files had previously been used as an override source. Because the files were re-encoded, an md5 scan will not flag them; a visual or perceptual-hash scan will, and that is expected.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-231 Featured | Loose heap of clothes and trainers dropped on a herringbone floor | Reused from ART-091 `decluttering-cost-dubai-featured.webp` (owner-authorised override) | `public/blog/decluttering-mistakes-to-avoid-dubai-featured.webp` (64.5KB, 1280×720) | "Clothes pulled out and dropped in a loose pile on a herringbone wooden floor, with green trousers and a pair of trainers on top" | `decluttering-mistakes-to-avoid-dubai-featured.webp` |
+| ART-231 Inline | Boxes hand-labelled stuff, clothes and books | Reused from ART-091 `decluttering-cost-dubai-sorted-boxes.webp` (owner-authorised override) | `public/blog/decluttering-mistakes-to-avoid-dubai-vague-boxes.webp` (35.4KB, 1280×720) | "Three cardboard boxes marked stuff, clothes and books in handwritten marker, stacked on a wooden floor in front of a dark cupboard door" | `decluttering-mistakes-to-avoid-dubai-vague-boxes.webp` |
+| ART-232 Featured | Woman in an orange jumper packing among many cardboard boxes in a sunlit empty room | Reused from ART-075 `relocation-clearance-dubai-featured.webp` (owner-authorised override) | `public/blog/packing-vs-purging-before-a-move-dubai-featured.webp` (35.7KB, 1200×675) | "Woman in an orange jumper leaning over one of many cardboard moving boxes spread across a sunlit, otherwise empty room" | `packing-vs-purging-before-a-move-dubai-featured.webp` |
+| ART-232 Inline | Two people deciding over open cardboard boxes | Reused from ART-080 `downsizing-house-clearance-dubai-deciding-what-to-keep.webp` (owner-authorised override) | `public/blog/packing-vs-purging-before-a-move-dubai-sorting-at-the-box.webp` (44.9KB, 1200×675) | "Woman in a blue jumper and man in a brown jumper sorting through open cardboard boxes, one holding up a flat hardback item while deciding whether it stays" | `packing-vs-purging-before-a-move-dubai-sorting-at-the-box.webp` |
+| ART-233 Featured | House keys dropped into an open palm against a grey wall | Reused from ART-184 `do-i-need-to-be-home-for-junk-removal-dubai-featured.webp` (owner-authorised override) | `public/blog/clearing-a-property-with-a-broken-lease-dubai-featured.webp` (25.5KB, 1280×720) | "One person dropping a bunch of house keys into another person's open palm against a grey wall" | `clearing-a-property-with-a-broken-lease-dubai-featured.webp` |
+| ART-233 Inline | Hand signing a printed agreement with a fountain pen | Reused from ART-131 `commercial-vs-residential-junk-removal-dubai-approval-signoff.webp` (owner-authorised override) | `public/blog/clearing-a-property-with-a-broken-lease-dubai-written-terms.webp` (28.8KB, 1280×720) | "Hand signing a printed agreement with a fountain pen on a light wooden desk, with signature lines visible on the page" | `clearing-a-property-with-a-broken-lease-dubai-written-terms.webp` |
+
+**Follow-up owed:** these six join the twelve ART-216/217/218 and ART-222/223/224 assets (eighteen in total) as candidates to replace with unique originals in the next session that has image generation available.
 
 ---
 

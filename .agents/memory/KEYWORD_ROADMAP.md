@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 230 |
-| Remaining (Not Published) | 297 |
-| Completion percentage | 43.6% |
+| Published | 233 |
+| Remaining (Not Published) | 294 |
+| Completion percentage | 44.2% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 297 remain after the latest 2026-09-23 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 294 remain after the latest 2026-09-24 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 196 |
+| Informational + Comparison remaining | 193 |
 
-Completion % = Published ÷ (Published + Remaining) = 230 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-23.
+Completion % = Published ÷ (Published + Remaining) = 233 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-24.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (203/500 = 40.6%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 43.6% is "how much of everything we've
-ever identified is live," the registry's 40.6% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (206/500 = 41.2%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 44.2% is "how much of everything we've
+ever identified is live," the registry's 41.2% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2585,6 +2585,14 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - **QA:** `.qagate.cjs` passed with 0 failures across all mechanical checks, followed by a clean production build with all 230 blog routes present among 297 static pages.
   - Updated Summary: Published 227→230, Remaining 300→297, Completion 43.1%→43.6%. Informational + Comparison remaining 199→196. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 200→203 of 500 (40.0%→40.6%).
   - **Next up:** Continue Cluster 08 Priority 4 with #36 `decluttering mistakes to avoid`, then #37 `decluttering for better resale value`. After those, Priority 4 continues in Cluster 09.
+
+- **2026-09-24** — Published ART-231 `decluttering-mistakes-to-avoid-dubai` (**C08 #36**, Informational, Priority 4), ART-232 `packing-vs-purging-before-a-move-dubai` (**C09 #43**, Comparison, Priority 4) and ART-233 `clearing-a-property-with-a-broken-lease-dubai` (**C09 #45**, Informational, Priority 4), all dated 2026-09-24 as the site owner specified.
+  - **Topic selection:** C08 #36 was the next open row. C08 #37 `decluttering for better resale value` was **checked and blocked** (ART-081 verbatim tag "pre-sale decluttering Dubai"; ART-154 owns item resale), so selection moved to Cluster 09 Priority 4 as the previous entry directed. C09 #43 was verified open against shipped H2s. C09 #44 `handing over keys checklist dubai` was **checked and blocked** (ART-036 `seoTitle`, ART-161 and ART-160 H2s, ART-156 final section), so #45 took the third slot.
+  - **§21:** ART-233 names no authority, penalty, notice period or legal right, and routes termination terms to the contract and qualified advice.
+  - **Images:** Exactly 2 per article, 6 in total. No image-generation tool was available and the owner instructed that images come from existing site assets, so all six were re-encoded from existing `public/blog/` files to slug-based 16:9 WebPs with fresh alt text (owner-authorised override; eighteen override assets now outstanding).
+  - **QA:** `.qagate.cjs` passed with 0 failures after two content fixes, followed by a clean production build with all 233 blog routes present.
+  - Updated Summary: Published 230→233, Remaining 297→294, Completion 43.6%→44.2%. Informational + Comparison remaining 196→193. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 203→206 of 500 (40.6%→41.2%).
+  - **Next up:** C09 #46 `emergency relocation clearance guide` (check against ART-079 same-day house clearance and ART-052 before selecting), #47 `moving out of a shared apartment dubai` (at risk: ART-157 carries the H2 "Shared Flats and Joint Tenancy Disputes") and #48 `student move out clearance dubai`. Then Cluster 10 Priority 4.
 ---
 
 ## Cannibalization guardrails
@@ -3229,8 +3237,8 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 33 | decluttering before ramadan | Informational | Low | 4 | Published (shipped 2026-09-23 as ART-228 `decluttering-before-ramadan-dubai`. Owns the pre-month household reset: hosting routes, pantry inventory before shopping, guest-supply limits and a two-week exit schedule. Links to ART-201 for meal and packaging waste rather than restating it) |
 | 34 | decluttering for mental health | Informational | Medium | 4 | Published (shipped 2026-09-23 as ART-229 `decluttering-for-mental-health-dubai`. Uses a strict clinical boundary: decluttering may restore household function but is not treatment. Owns low-emotion ten-minute zones, capacity-based tasks and stopping rules; warning signs route to ART-230) |
 | 35 | hoarding vs clutter difference | Informational | Medium | 4 | Published (shipped 2026-09-23 as ART-230 `hoarding-vs-clutter-difference`. Owns the definition and support boundary: function, distress, persistence, consent and why forced clear-outs are not treatment. Distinct from ART-077, which owns removal logistics and makes no clinical claim) |
-| 36 | decluttering mistakes to avoid | Informational | Medium | 4 | Not Published |
-| 37 | decluttering for better resale value | Informational | Medium | 4 | Not Published |
+| 36 | decluttering mistakes to avoid | Informational | Medium | 4 | Published (shipped 2026-09-24 as ART-231 `decluttering-mistakes-to-avoid-dubai`. Owns the sorting-phase errors in an occupied home, before / during / after the decisions, plus a restart sequence for a stalled declutter. Distinct from ART-193, which owns removal-day mistakes, and ART-202, which owns bin and waste-stream mistakes) |
+| 37 | decluttering for better resale value | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-24** — both readings are owned. Property-sale reading: ART-081 `property-clearance-before-sale-dubai` carries **"pre-sale decluttering Dubai" as a verbatim tag**, the same criterion that blocked C02 #39 and C02 #42, and its quickAnswer and H2s cover the light declutter before photography and viewings. Item-resale reading: ART-154 `selling-decluttered-items-dubai` owns what sells, where and at what price. **Expansion candidate for ART-081**) |
 | 38 | decluttering a bathroom | Informational | Low | 5 | Not Published |
 | 39 | decluttering digital clutter | Informational | Low | 5 | Not Published |
 | 40 | the 20 20 rule for decluttering | Informational | Low | 5 | Not Published |
@@ -3293,9 +3301,9 @@ in the UAE market; seasonal spikes around lease-renewal and school-year cycles.
 | 40 | common end of tenancy disputes dubai | Informational | Medium | 3 | Published (shipped 2026-08-28 as ART-161 `common-end-of-tenancy-disputes-dubai`) |
 | 41 | end of tenancy clearance for landlords guide | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — two-parent block of the shape that closed C09 #28. (a) ART-092 `abandoned-tenant-belongings-dubai` has the `seoTitle` "Abandoned Tenant Belongings Removal Dubai \| **Landlords**" and carries the turnaround angle in dedicated H2s "Clearing Without Losing the Re-Let" and "Booking the Clearance". (b) The live `/services/house-clearance-dubai` page's `seoDescription` carries "**landlord clearouts**" verbatim, which is the same collision that left C09 #11 and C04 #20 flagged. Expansion candidate for ART-092) |
 | 42 | end of tenancy mistakes that cost money | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-29** — near-duplicate of ART-161 `common-end-of-tenancy-disputes-dubai`, shipped one day earlier on 2026-08-28. ART-161 is organised entirely around the physical triggers that cost a departing tenant money (abandoned furniture, balcony residue, unpatched wall fixings, storeroom clutter, key deficits) with a preventive solution per row. "Mistakes that cost money" is that list under a different noun, and a second URL would sit beside it in the SERP. **Suppression candidate** pointing at ART-161) |
-| 43 | packing vs purging before a move | Comparison | Medium | 4 | Not Published |
-| 44 | handing over keys checklist dubai | Informational | Medium | 4 | Not Published |
-| 45 | clearing a property with a broken lease | Informational | Low | 4 | Not Published |
+| 43 | packing vs purging before a move | Comparison | Medium | 4 | Published (shipped 2026-09-24 as ART-232 `packing-vs-purging-before-a-move-dubai`. Re-grepped shipped H2s first: the only "Pre-Move Purge" H2 sitewide is ART-058, an office move. Owns the pack-first vs purge-first sequence decision, its cost comparison, pack-first exceptions and local vs international purge criteria. Distinct from ART-139, ART-156 and ART-089) |
+| 44 | handing over keys checklist dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-24**, as the 2026-08-29 entry warned. ART-036 carries "Move-Out Checklist" in its `seoTitle` (the criterion that blocked C09 #8), ART-161 carries the H2 "How to Protect Yourself Before Key Handover", ART-160 carries "Step-by-Step Move-Out Inspection Countdown", and ART-156 ends on "The Final 48 Hours: Deep Cleaning and Handover". **Suppression candidate** pointing at `/blog/end-of-tenancy-junk-removal-dubai`) |
+| 45 | clearing a property with a broken lease | Informational | Low | 4 | Published (shipped 2026-09-24 as ART-233 `clearing-a-property-with-a-broken-lease-dubai`. 0 sitewide hits for broken lease / early termination / break clause before writing. Clearance side only under §21: no authority, penalty, notice period or legal right named; terms routed to the contract and qualified advice. Tenant-side counterpart to ART-092) |
 | 46 | emergency relocation clearance guide | Informational | Medium | 4 | Not Published |
 | 47 | moving out of a shared apartment dubai | Informational | Low | 4 | Not Published |
 | 48 | student move out clearance dubai | Informational | Low | 4 | Not Published |
