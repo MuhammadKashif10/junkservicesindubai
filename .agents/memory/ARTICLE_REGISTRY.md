@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 233 |
-| Published Articles | 233 |
+| Total Articles | 236 |
+| Published Articles | 236 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 41.2% (206 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 41.8% (209 / 500) |
 
 **Why "Completion Percentage" isn't just 224/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 233 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **206** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 206/500 as the honest "roadmap progress" figure; use 233 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 236 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **209** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 209/500 as the honest "roadmap progress" figure; use 236 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -283,6 +283,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-231 | decluttering mistakes to avoid | decluttering-mistakes-to-avoid-dubai | C08 | Published | 2026-09-24 | 2026-09-24 | 1,509 |
 | ART-232 | packing vs purging before a move | packing-vs-purging-before-a-move-dubai | C09 | Published | 2026-09-24 | 2026-09-24 | 1,198 |
 | ART-233 | clearing a property with a broken lease | clearing-a-property-with-a-broken-lease-dubai | C09 | Published | 2026-09-24 | 2026-09-24 | 1,274 |
+| ART-234 | moving out of a shared apartment dubai | moving-out-of-a-shared-apartment-dubai | C09 | Published | 2026-09-25 | 2026-09-25 | 1,377 |
+| ART-235 | student move out clearance dubai | student-move-out-clearance-dubai | C09 | Published | 2026-09-25 | 2026-09-25 | 1,263 |
+| ART-236 | junk removal tipping etiquette dubai | junk-removal-tipping-etiquette-dubai | C01 | Published | 2026-09-25 | 2026-09-25 | 1,237 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -8863,6 +8866,94 @@ Each of the six was re-encoded from an existing `public/blog/` asset (via `sharp
 | ART-233 Inline | Hand signing a printed agreement with a fountain pen | Reused from ART-131 `commercial-vs-residential-junk-removal-dubai-approval-signoff.webp` (owner-authorised override) | `public/blog/clearing-a-property-with-a-broken-lease-dubai-written-terms.webp` (28.8KB, 1280×720) | "Hand signing a printed agreement with a fountain pen on a light wooden desk, with signature lines visible on the page" | `clearing-a-property-with-a-broken-lease-dubai-written-terms.webp` |
 
 **Follow-up owed:** these six join the twelve ART-216/217/218 and ART-222/223/224 assets (eighteen in total) as candidates to replace with unique originals in the next session that has image generation available.
+
+### ART-234 — moving-out-of-a-shared-apartment-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | moving out of a shared apartment dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #47, Priority 4) |
+| Search Intent | Informational (partial move-out guide) |
+| URL / Slug | `/blog/moving-out-of-a-shared-apartment-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-25 |
+| Last Updated Date | 2026-09-25 |
+| Internal Links Added | 8 in-body (`/areas/jlt`, `/areas/dubai-marina`, `/blog/selling-decluttered-items-dubai`, `/blog/move-out-furniture-disposal-dubai`, `/blog/bedroom-clearance-dubai`, `/services/furniture-removal-dubai`, `/blog/end-of-tenancy-junk-removal-dubai`, `/blog/who-pays-for-end-of-tenancy-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai, appliance-disposal-dubai |
+| Related Area Pages | jlt, dubai-marina, jvc, business-bay |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/moving-out-of-a-shared-apartment-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Moving Out of a Shared Apartment in Dubai: What to Clear (56 chars) |
+| Meta Description | Leaving a shared flat in Dubai? Settle who keeps jointly bought furniture, clear only your own room and shelves, and time removal around staying flatmates. (155 chars) |
+| Word Count | 1,377 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #47. The 2026-09-24 entry flagged this row as at risk from ART-157's H2 "Shared Flats and Joint Tenancy Disputes". Checked against the shipped text: that is one section of a *who-pays* article (liability and deductions when a flatmate leaves items behind), and ART-157's title, slug, `seoTitle` and tags carry no shared-flat phrase. Taken on the ART-222 precedent (a single sub-section or tag inside a differently titled article does not block). ART-234 owns the **process** of a partial exit while the flat stays occupied: the four-way arrangement table (room renter / co-tenant / named tenant / joint exit), the yours / bought together / inherited / landlord's ownership split, buy-out vs leave vs sell-and-split vs remove for jointly bought items, a six-step room clearance and the shared spaces people forget. Payment disputes route to ART-157 by link and are not restated. §21 held: no legal right or obligation between flatmates is asserted; disputes go to qualified advice. |
+
+### ART-235 — student-move-out-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | student move out clearance dubai |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #48, Priority 4) |
+| Search Intent | Informational (end-of-year student move-out guide) |
+| URL / Slug | `/blog/student-move-out-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-25 |
+| Last Updated Date | 2026-09-25 |
+| Internal Links Added | 9 in-body (`/blog/electronics-disposal-dubai`, `/areas/jvc`, `/areas/sports-city`, `/blog/moving-out-of-a-shared-apartment-dubai`, `/blog/selling-decluttered-items-dubai`, `/blog/donating-decluttered-items-dubai`, `/blog/junk-removal-cost-dubai`, `/blog/disposing-of-items-you-cannot-ship-dubai`, `/blog/house-clearance-expats-leaving-uae`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | jvc, sports-city, jlt, dubai-marina |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/student-move-out-clearance-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Student Move-Out Clearance in Dubai: A Practical Guide (54 chars) |
+| Meta Description | Clearing a student room, shared flat or studio in Dubai at year end: what to sell, pass on or donate, and how to time collection around exams and flights. (154 chars) |
+| Word Count | 1,263 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #48. Before writing, every "student" hit sitewide was school or classroom furniture (`school-furniture-removal-dubai`, office-donation copy); no article targeted a student's own move-out. Owns the item-by-item route table for a student room (mattress, desk, mini fridge, e-waste, textbooks, textiles, e-scooter battery), the halls / shared flat / studio rules split, the May–June clash with the summer moving peak, selling to incoming students, one shared collection across several rooms, and the graduate-leaving-the-UAE case. Dubai International Academic City and Dubai Knowledge Park are named as places only; no institution's checkout policy is stated, and every accommodation rule is routed to the accommodation office. Shared-flat splitting links to ART-234; international exits link to ART-052 and ART-159 rather than restating them. |
+
+### ART-236 — junk-removal-tipping-etiquette-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal tipping etiquette dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #46, Priority 5) |
+| Search Intent | Informational (etiquette question) |
+| URL / Slug | `/blog/junk-removal-tipping-etiquette-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-25 |
+| Last Updated Date | 2026-09-25 |
+| Internal Links Added | 4 in-body (`/blog/heavy-furniture-removal-without-lift-dubai`, `/blog/hazardous-household-waste-disposal-dubai`, `/blog/cheap-junk-removal-dubai`, `/blog/junk-removal-insurance-and-liability-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, arabian-ranches, downtown-dubai, jvc |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/junk-removal-tipping-etiquette-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Junk Removal Tipping Etiquette in Dubai: Should You Tip? (56 chars) |
+| Meta Description | Do you tip a junk removal crew in Dubai? Tipping is optional. When a tip is fair, how to give it so it reaches the crew, and what it should never pay for. (154 chars) |
+| Word Count | 1,237 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #46, the first open Priority 5 row in cluster order after every remaining Priority 4 row was checked and closed this session (see the 2026-09-25 sync log entry in `KEYWORD_ROADMAP.md`). "Tipping", "gratuity" and "tip the crew" returned 0 hits sitewide (only "fly-tipping"). Consistent with the service pages' "flat, upfront price… no hidden charges" wording: the tip is framed as optional and outside the agreed price. **No money amount is stated** (site convention: no AED figures), and no company tipping policy is invented. Distinct angle: what a tip must never pay for (off-record extra items, refused hazardous items, skipped building rules, cash instead of a receipt), routing to `hazardous-household-waste-disposal-dubai` and `cheap-junk-removal-dubai`. Ramadan guidance is kept practical and neutral (a fasting crew member may decline water; something to take away for iftar). |
+
+**QA Gate Result (§42) — ART-234/235/236:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by a clean production build with the three new routes in the build output. The first gate run caught three content defects before any registry work: ART-235's `seoDescription` was 165 characters (shortened to 154), and ART-235 and ART-236 each contained one "clearly" (§17 filler; both removed). The whole gate was re-run after the fixes.
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases, 0 authority/fine/law names and 0 AED figures. All slugs, titles, meta titles, meta descriptions and image paths are unique across all 236 articles, and no FAQ question duplicates one on another article. Every internal link resolves through the gate. Quick-answer word counts: 54 / 52 / 54. H2 counts: 6 / 6 / 6; FAQ counts: 6 / 6 / 6; inline images: 1 / 1 / 1. Word counts: 1,377 / 1,263 / 1,237. Publication and update dates are 2026-09-25, the date the site owner specified for this batch.
+
+**Image Sourcing Report (§40, requirement 15) — ART-234/235/236:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** No image-generation tool was available in this session (Priority 1 unavailable), and the site owner instructed at the start of the session not to outsource images and to use relevant existing images instead ("do not outsource the images use the relevant images from existing available images"), which rules out Priority 2. This is the same owner-authorised override granted for ART-216/217/218, ART-222/223/224 and ART-231/232/233.
+
+Each of the six was re-encoded from an existing `public/blog/` asset (via `sharp`: centre crop to 16:9, WebP quality 84) to this article's own slug-based filename. Per-article URLs and the §40.8 naming convention hold, and the OG/Twitter image is the article's own featured file (§40.11). Every crop was reviewed on a contact sheet and every alt text was written against the image actually shown. None of the six source files had previously been used as an override source. Because the files were re-encoded, an md5 scan will not flag them; a visual or perceptual-hash scan will, and that is expected.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-234 Featured | Two people lifting a sheet-covered sofa across an apartment living room | Reused from `can-i-leave-furniture-by-the-bin-dubai-carrying-sofa-out.webp` (owner-authorised override) | `public/blog/moving-out-of-a-shared-apartment-dubai-featured.webp` (54.9KB, 1280×720) | "Two people bending to lift a sofa wrapped in a white dust sheet across the wooden floor of an apartment living room" | `moving-out-of-a-shared-apartment-dubai-featured.webp` |
+| ART-234 Inline | One open box of folded clothes on a windowsill beside a plant | Reused from `partial-house-clearance-dubai-sorted-box.webp` (owner-authorised override) | `public/blog/moving-out-of-a-shared-apartment-dubai-own-room-packed.webp` (27.8KB, 1200×675) | "Open cardboard box of folded clothes on a white windowsill beside a potted plant, with more boxes stacked by a grey curtain" | `moving-out-of-a-shared-apartment-dubai-own-room-packed.webp` |
+| ART-235 Featured | Young man in a red cap carrying two cardboard boxes outdoors | Reused from ART-017 `junk-removal-near-me-dubai-local-crew.webp` (owner-authorised override) | `public/blog/student-move-out-clearance-dubai-featured.webp` (41.5KB, 1200×675) | "Smiling young man in a red cap and yellow T-shirt carrying two cardboard boxes outdoors in front of trees and a fence" | `student-move-out-clearance-dubai-featured.webp` |
+| ART-235 Inline | Single desk with laptop and mesh chair by a window | Reused from `office-desk-removal-dubai-single-workstation.webp` (owner-authorised override) | `public/blog/student-move-out-clearance-dubai-study-desk.webp` (96.7KB, 1200×675) | "Wooden desk with an open laptop, a mug and a pot of pens beside a white mesh office chair in front of a window with vertical blinds" | `student-move-out-clearance-dubai-study-desk.webp` |
+| ART-236 Featured | Two uniformed crew carrying a wooden table along a corridor | Reused from ART-157 `who-pays-for-end-of-tenancy-clearance-dubai-clearance-team.webp` (owner-authorised override) | `public/blog/junk-removal-tipping-etiquette-dubai-featured.webp` (71.2KB, 1280×720) | "Two crew members in navy uniforms and work gloves carrying a dark wooden table along a marble-floored building corridor" | `junk-removal-tipping-etiquette-dubai-featured.webp` |
+| ART-236 Inline | Two workers loading boxes into the rear of a van | Reused from `diy-junk-removal-vs-professional-dubai-loading-crew.webp` (owner-authorised override) | `public/blog/junk-removal-tipping-etiquette-dubai-loading-van.webp` (68.6KB, 1280×720) | "Two workers in beanies and work gloves loading cardboard boxes into the open rear doors of a van, with wrapped bales stacked behind them" | `junk-removal-tipping-etiquette-dubai-loading-van.webp` |
+
+**Follow-up owed:** these six join the eighteen earlier override assets (twenty-four in total) as candidates to replace with unique originals in the next session that has image generation available.
 
 ---
 

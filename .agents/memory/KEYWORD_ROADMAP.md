@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 233 |
-| Remaining (Not Published) | 294 |
-| Completion percentage | 44.2% |
+| Published | 236 |
+| Remaining (Not Published) | 291 |
+| Completion percentage | 44.8% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 294 remain after the latest 2026-09-24 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 291 remain after the latest 2026-09-25 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 193 |
+| Informational + Comparison remaining | 190 |
 
-Completion % = Published ÷ (Published + Remaining) = 233 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-24.
+Completion % = Published ÷ (Published + Remaining) = 236 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-25.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2593,6 +2593,14 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - **QA:** `.qagate.cjs` passed with 0 failures after two content fixes, followed by a clean production build with all 233 blog routes present.
   - Updated Summary: Published 230→233, Remaining 297→294, Completion 43.6%→44.2%. Informational + Comparison remaining 196→193. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 203→206 of 500 (40.6%→41.2%).
   - **Next up:** C09 #46 `emergency relocation clearance guide` (check against ART-079 same-day house clearance and ART-052 before selecting), #47 `moving out of a shared apartment dubai` (at risk: ART-157 carries the H2 "Shared Flats and Joint Tenancy Disputes") and #48 `student move out clearance dubai`. Then Cluster 10 Priority 4.
+- **2026-09-25** — Published ART-234 `moving-out-of-a-shared-apartment-dubai` (**C09 #47**, Informational, Priority 4), ART-235 `student-move-out-clearance-dubai` (**C09 #48**, Informational, Priority 4) and ART-236 `junk-removal-tipping-etiquette-dubai` (**C01 #46**, Informational, Priority 5), all dated 2026-09-25 as the site owner specified.
+  - **Topic selection:** C09 #46 `emergency relocation clearance guide` was **checked and blocked** (ART-079 tag "emergency clearance Dubai", ART-052 and ART-233 H2s). #47 was taken after checking the ART-157 H2 the previous entry flagged: it is one sub-section of a who-pays article, not the article's subject. #48 had no prior coverage. That closed Cluster 09 Priority 4, so every open Cluster 10 Priority 4 row (#34–#47) was checked: **all fourteen are blocked** on the standing §21 no-authority/no-law rule, the facility-data and volatile-schedule blocks, §38 named-third-party specifics, or existing coverage (ART-154, ART-165, ART-041/166, `scrap-metal-removal-dubai`). Each row carries its reason in the Cluster 10 table. **No open Priority 4 row remains anywhere in the roadmap**, so selection moved to Priority 5 in cluster order, starting with C01 #46.
+  - **§21:** no authority, law, penalty, fee or AED figure appears in any of the three. Flatmate liability, accommodation checkout rules and tipping policy are routed to the contract, the accommodation office and the company respectively.
+  - **Images:** Exactly 2 per article, 6 in total. No image-generation tool was available and the owner instructed that images come from existing site assets, so all six were re-encoded from existing `public/blog/` files to slug-based 16:9 WebPs with fresh alt text (owner-authorised override; twenty-four override assets now outstanding).
+  - **QA:** `.qagate.cjs` passed with 0 failures after three content fixes (one long meta description, two "clearly"), followed by a clean production build with all 236 blog routes present among 303 static pages.
+  - Updated Summary: Published 233→236, Remaining 294→291, Completion 44.2%→44.8%. Informational + Comparison remaining 193→190. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 206→209 of 500 (41.2%→41.8%).
+  - **Next up:** Priority 5 in cluster order: C01 #47 `junk removal payment methods dubai` and #50 `junk removal cancellation and rescheduling policy` both describe the business's own policies, so confirm the real policy with the site owner before writing either; #48 `junk removal safety and manual handling` and #49 `seasonal demand for junk removal in dubai` can be checked without that. Then C02 #50 `protecting floors during furniture removal`.
+
 ---
 
 ## Cannibalization guardrails
@@ -2850,7 +2858,7 @@ Pillar: `/junk-removal-dubai/` (**live** — expand, don't rebuild). Phase 1, Da
 | 43 | junk removal access and parking requirements | Informational | Medium | 4 | Published (shipped 2026-09-07 as ART-188 `junk-removal-access-and-parking-dubai` — the row ART-184 deliberately left open. Differentiated from ART-166 `moving-day-parking-permit-dubai` by scope: **ART-166 owns the paperwork** (permit question, move-out approval, gate pass, permitted hours) and this article owns the **physical route**. Covers the seven-item booking checklist, measuring the route backwards from the vehicle, five lift types, carry distance and basement height limits as cost drivers, villa gate constraints, a table of six access shortfalls with the standard fix for each, and the route clearing to do beforehand. Links across to ART-166 twice rather than restating it; stair technique stays with ART-123, attendance with ART-184) |
 | 44 | what to do before the junk truck arrives | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-09** — ART-095 `house-clearance-checklist-dubai` holds this query at title level: its `title` is "House Clearance Checklist for Dubai: **What to Do Before the Crew Arrives**" and its `seoTitle` is "House Clearance Checklist Dubai \| Before the Crew Arrives", with a stage-by-stage prep structure (two weeks out, the week before, the day before, on the day). "Junk truck" and "crew" are one query under two nouns. Two further articles carry the intent as dedicated H2s ("Preparing Your Home Before the Crew Arrives", "Preparing the Property Before the Crew Arrives"). **Suppression candidate** pointing at `/blog/house-clearance-checklist-dubai`) |
 | 45 | how to verify a junk removal permit | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-09** — ART-100 `do-you-need-a-permit-to-remove-junk-in-dubai` owns the permit question in its `slug`, `title` and `seoTitle` simultaneously, carries "junk removal permit Dubai" and "licensed junk removal Dubai" as verbatim tags, and its `quickAnswer` already answers this row directly: "The licensing requirement applies to the company transporting the waste." **Suppression candidate** pointing at `/blog/do-you-need-a-permit-to-remove-junk-in-dubai`) |
-| 46 | junk removal tipping etiquette dubai | Informational | Low | 5 | Not Published |
+| 46 | junk removal tipping etiquette dubai | Informational | Low | 5 | Published (shipped 2026-09-25 as ART-236 `junk-removal-tipping-etiquette-dubai`. 0 sitewide hits for tipping/gratuity before writing. Tip framed as optional and outside the flat, upfront price the service pages state; no money amount and no invented company policy. Owns what a tip must never pay for: off-record extra items, refused hazardous items, skipped building rules) |
 | 47 | junk removal payment methods dubai | Informational | Low | 5 | Not Published |
 | 48 | junk removal safety and manual handling | Informational | Low | 5 | Not Published |
 | 49 | seasonal demand for junk removal in dubai | Informational | Low | 5 | Not Published |
@@ -3304,9 +3312,9 @@ in the UAE market; seasonal spikes around lease-renewal and school-year cycles.
 | 43 | packing vs purging before a move | Comparison | Medium | 4 | Published (shipped 2026-09-24 as ART-232 `packing-vs-purging-before-a-move-dubai`. Re-grepped shipped H2s first: the only "Pre-Move Purge" H2 sitewide is ART-058, an office move. Owns the pack-first vs purge-first sequence decision, its cost comparison, pack-first exceptions and local vs international purge criteria. Distinct from ART-139, ART-156 and ART-089) |
 | 44 | handing over keys checklist dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-24**, as the 2026-08-29 entry warned. ART-036 carries "Move-Out Checklist" in its `seoTitle` (the criterion that blocked C09 #8), ART-161 carries the H2 "How to Protect Yourself Before Key Handover", ART-160 carries "Step-by-Step Move-Out Inspection Countdown", and ART-156 ends on "The Final 48 Hours: Deep Cleaning and Handover". **Suppression candidate** pointing at `/blog/end-of-tenancy-junk-removal-dubai`) |
 | 45 | clearing a property with a broken lease | Informational | Low | 4 | Published (shipped 2026-09-24 as ART-233 `clearing-a-property-with-a-broken-lease-dubai`. 0 sitewide hits for broken lease / early termination / break clause before writing. Clearance side only under §21: no authority, penalty, notice period or legal right named; terms routed to the contract and qualified advice. Tenant-side counterpart to ART-092) |
-| 46 | emergency relocation clearance guide | Informational | Medium | 4 | Not Published |
-| 47 | moving out of a shared apartment dubai | Informational | Low | 4 | Not Published |
-| 48 | student move out clearance dubai | Informational | Low | 4 | Not Published |
+| 46 | emergency relocation clearance guide | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-25**, three-parent block as the 2026-09-24 entry anticipated. ART-079 `same-day-house-clearance-dubai` carries "emergency clearance Dubai" as a verbatim tag and an H2 "Common Reasons People Need It Today"; ART-052 owns working back from a flight and "Clearing a Home You Have Already Left"; ART-233 owns "A Clearance Timeline for a Short Notice Period" and "If You Have Already Left Dubai". Nothing left for a new URL. Suppression candidate) |
+| 47 | moving out of a shared apartment dubai | Informational | Low | 4 | Published (shipped 2026-09-25 as ART-234 `moving-out-of-a-shared-apartment-dubai`. Checked against the ART-157 H2 "Shared Flats and Joint Tenancy Disputes" flagged on 2026-09-24: one sub-section of a who-pays article, with no shared-flat phrase in its title, slug, `seoTitle` or tags, so not a block on the ART-222 precedent. Owns the partial-exit process; payment disputes link to ART-157) |
+| 48 | student move out clearance dubai | Informational | Low | 4 | Published (shipped 2026-09-25 as ART-235 `student-move-out-clearance-dubai`. Every prior "student" hit sitewide was school furniture. No institution's checkout policy stated; accommodation rules routed to the accommodation office) |
 | 49 | how much junk does an average move out create | Informational | Low | 5 | Not Published |
 | 50 | move out day junk removal schedule | Informational | Low | 5 | Not Published |
 
@@ -3350,20 +3358,20 @@ equity for money pages; designated equity donor, should link deliberately into P
 | 31 | dubai moving day parking permit guide | Informational | Medium | 3 | Published (shipped 2026-08-31 as ART-166 `moving-day-parking-permit-dubai`, on the ART-099/ART-100 "permit" precedent: the article's own answer is that **no government moving permit exists**, and every approval named is a building or community document (move-out permit/NOC, gate pass, loading-bay booking, common-area deposit). Distinct from ART-100 (junk-removal permit) and ART-041 (service-lift booking): owns the moving-truck vehicle access and moving-day timing topic, uncovered as a standalone before this session. §21-safe; the word "municipal" appears nowhere) |
 | 32 | dubai disposal faq for landlords | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-31** — heavy multi-parent overlap with ART-092 `abandoned-tenant-belongings-dubai` (`seoTitle` carries "Landlords"), ART-105 `junk-removal-for-property-managers-dubai`, ART-157 `who-pays-for-end-of-tenancy-clearance-dubai` and ART-161. A landlord disposal FAQ would restate ground those four already hold. **Expansion candidate** for ART-092/ART-105) |
 | 33 | dubai municipality bulky waste fees explained | Informational | Medium | 3 | Not Published (**checked and blocked 2026-08-31** — §21: names the authority and requires publishing a fee schedule, neither verifiable nor stable. Same block as #4, #8 and #24 above and C06 #13. **Must not be written**) |
-| 34 | dubai waste transfer stations explained | Informational | Medium | 4 | Not Published |
-| 35 | uae federal waste regulations summary | Informational | Low | 4 | Not Published |
-| 36 | waste transfer note requirements dubai | Informational | Medium | 4 | Not Published |
-| 37 | nakheel community disposal rules | Informational | Low | 4 | Not Published |
-| 38 | emaar community waste guidelines | Informational | Low | 4 | Not Published |
-| 39 | freehold community bin rules dubai | Informational | Low | 4 | Not Published |
-| 40 | free zone office waste rules dubai | Informational | Low | 4 | Not Published |
-| 41 | dubai waste collection public holidays | Informational | Low | 4 | Not Published |
-| 42 | dubai give back and reuse initiatives | Informational | Low | 4 | Not Published |
-| 43 | dubai swap and sell communities guide | Informational | Low | 4 | Not Published |
-| 44 | dubai scrap dealers explained | Informational | Medium | 4 | Not Published |
-| 45 | dubai waste to energy plant explained | Informational | Low | 4 | Not Published |
-| 46 | dubai 2030 waste strategy summary | Informational | Low | 4 | Not Published |
-| 47 | dubai lift booking rules for movers | Informational | Low | 4 | Not Published |
+| 34 | dubai waste transfer stations explained | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-25**, the C10 #13 facility-data block: an honest answer has to say where the stations are, who may use them and what each accepts, none of which is verifiable this session, and a page titled for the query that withholds it fails §29. **Do not write without verified, sourced facility data**) |
+| 35 | uae federal waste regulations summary | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, §21: summarising federal law means stating and interpreting legislation, the same reason C10 #16 was blocked. **Must not be written**) |
+| 36 | waste transfer note requirements dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-25**, §21: a documentary legal requirement that cannot be stated without naming the rule and its issuing authority. Also overlaps ART-214's chain-of-custody manifests section. **Must not be written**) |
+| 37 | nakheel community disposal rules | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, one named developer's community rules cannot be verified or kept current (§38), the same handling as C10 #12. Generic community-bin behaviour is already owned by ART-165. **Suppression candidate**) |
+| 38 | emaar community waste guidelines | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, identical to #37 for a second named developer (§38). **Suppression candidate**) |
+| 39 | freehold community bin rules dubai | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, two grounds: community-specific rules are unverifiable (§38), and the generic version is ART-165 `dubai-villa-waste-collection-guide` (community operator vs contracted round, bins issued, kerbside placement) plus ART-162 for apartments. Suppression candidate) |
+| 40 | free zone office waste rules dubai | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, §21: each free zone authority sets its own rules, and an honest article has to name and describe them. Commercial waste handling is already owned by the C05 office articles. **Must not be written**) |
+| 41 | dubai waste collection public holidays | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, the C10 #8/#14 schedule block: holiday collection timetables are volatile and unverifiable, so even a correct page decays into a wrong one (§38). **Do not write**) |
+| 42 | dubai give back and reuse initiatives | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, requires naming specific programmes and charities and describing how each works (§38), the same block as C10 #28. Donation intent is held by ART-155. Suppression candidate) |
+| 43 | dubai swap and sell communities guide | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, near-duplicate of ART-154 `selling-decluttered-items-dubai` ("Where to List It") and of the already-blocked C10 #29 `dubai second hand marketplace guide`. Suppression candidate) |
+| 44 | dubai scrap dealers explained | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-25**, blocked by the live `scrap-metal-removal-dubai`, which already explains how scrap yards grade, price and process metal and where the crew takes it. A dealer directory would also name businesses in this market (§23). Suppression candidate) |
+| 45 | dubai waste to energy plant explained | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, facility-data and §21 block: capacity, location, operator and intake figures for a named facility cannot be verified this session. **Do not write without sourced facility data**) |
+| 46 | dubai 2030 waste strategy summary | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, §21: summarising a government strategy means stating official targets and figures that cannot be verified or kept stable here. **Do not write without a verified primary source**) |
+| 47 | dubai lift booking rules for movers | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, the same block as C10 #19: ART-041 has the H2 "Booking the Service Lift and Building Approval" and ART-166 `moving-day-parking-permit-dubai` owns building move approvals. Suppression candidate) |
 | 48 | dubai green building waste requirements | Informational | Low | 5 | Not Published |
 | 49 | dubai summer waste collection changes | Informational | Low | 5 | Not Published |
 | 50 | dubai apartment bin room etiquette | Informational | Low | 5 | Not Published |
