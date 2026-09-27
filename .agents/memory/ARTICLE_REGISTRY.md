@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 236 |
-| Published Articles | 236 |
+| Total Articles | 239 |
+| Published Articles | 239 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 41.8% (209 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 42.4% (212 / 500) |
 
 **Why "Completion Percentage" isn't just 224/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 236 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **209** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 209/500 as the honest "roadmap progress" figure; use 236 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 239 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **212** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 212/500 as the honest "roadmap progress" figure; use 239 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -286,6 +286,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-234 | moving out of a shared apartment dubai | moving-out-of-a-shared-apartment-dubai | C09 | Published | 2026-09-25 | 2026-09-25 | 1,377 |
 | ART-235 | student move out clearance dubai | student-move-out-clearance-dubai | C09 | Published | 2026-09-25 | 2026-09-25 | 1,263 |
 | ART-236 | junk removal tipping etiquette dubai | junk-removal-tipping-etiquette-dubai | C01 | Published | 2026-09-25 | 2026-09-25 | 1,237 |
+| ART-237 | junk removal safety and manual handling | junk-removal-safety-and-manual-handling | C01 | Published | 2026-09-26 | 2026-09-26 | 1,384 |
+| ART-238 | seasonal demand for junk removal in dubai | seasonal-demand-for-junk-removal-dubai | C01 | Published | 2026-09-26 | 2026-09-26 | 1,201 |
+| ART-239 | protecting floors during furniture removal | protecting-floors-during-furniture-removal | C02 | Published | 2026-09-26 | 2026-09-26 | 1,282 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -8954,6 +8957,94 @@ Each of the six was re-encoded from an existing `public/blog/` asset (via `sharp
 | ART-236 Inline | Two workers loading boxes into the rear of a van | Reused from `diy-junk-removal-vs-professional-dubai-loading-crew.webp` (owner-authorised override) | `public/blog/junk-removal-tipping-etiquette-dubai-loading-van.webp` (68.6KB, 1280×720) | "Two workers in beanies and work gloves loading cardboard boxes into the open rear doors of a van, with wrapped bales stacked behind them" | `junk-removal-tipping-etiquette-dubai-loading-van.webp` |
 
 **Follow-up owed:** these six join the eighteen earlier override assets (twenty-four in total) as candidates to replace with unique originals in the next session that has image generation available.
+
+### ART-237 — junk-removal-safety-and-manual-handling
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal safety and manual handling |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #48, Priority 5) |
+| Search Intent | Informational (how-to / safety) |
+| URL / Slug | `/blog/junk-removal-safety-and-manual-handling` |
+| Status | Published |
+| Publication Date | 2026-09-26 |
+| Last Updated Date | 2026-09-26 |
+| Internal Links Added | 4 in-body (`/blog/heavy-furniture-removal-without-lift-dubai`, `/blog/protecting-floors-during-furniture-removal`, `/services/furniture-removal-dubai`, `/blog/junk-removal-insurance-and-liability-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | furniture-removal-dubai, appliance-disposal-dubai, junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | arabian-ranches, dubai-marina, jvc, the-springs |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/junk-removal-safety-and-manual-handling-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Junk Removal Safety and Manual Handling in Dubai (48 chars) |
+| Meta Description | Junk removal safety in Dubai: what to leave for the crew, how to lift and stage items yourself, heat and stair risks, and keeping children and pets clear. (154 chars) |
+| Word Count | 1,384 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #48. No article targeted safety or manual handling: "manual handling" had 1 sitewide hit, and the nearest coverage is single sections inside differently titled articles (`heavy-furniture-removal-without-lift-dubai` H2 "Working Safely on Stairs, and Working Around the Heat"; the insurance article's crew-cover sub-section; per-item "Heavy Lifting" H2s on the mattress and appliance articles). Taken on the ART-222 precedent. ART-237 owns the **resident's** side: what to leave where it stands (grouped by item type), a six-step lifting routine for what residents do move, where to stage items (not shared corridors), a Dubai risk table (summer loading, internal stairs, busy service lifts, polished stone, narrow corridors) and household safety on the day. The draft FAQ "Can I help the crew carry items to the truck?" was replaced before shipping because `junk-removal-insurance-and-liability-dubai` already carries "Can I help the crew carry heavy items to speed things up?" (§42.10 near-duplicate). §21 held: no law, working-hours rule or authority is cited; lifting guidance is general, stable practice with no medical claims or weight limits. |
+
+### ART-238 — seasonal-demand-for-junk-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | seasonal demand for junk removal in dubai |
+| Topic Cluster | Cluster 01 — Junk Removal Dubai: Core & Residential Services (roadmap #49, Priority 5) |
+| Search Intent | Informational (timing / planning) |
+| URL / Slug | `/blog/seasonal-demand-for-junk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-26 |
+| Last Updated Date | 2026-09-26 |
+| Internal Links Added | 5 in-body (`/services/garden-waste-removal-dubai`, `/blog/weekend-junk-removal-dubai`, `/blog/decluttering-before-ramadan-dubai`, `/blog/house-clearance-expats-leaving-uae`, `/blog/move-out-timeline-planner-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | house-clearance-dubai, junk-removal-dubai, same-day-junk-removal-dubai, garden-waste-removal-dubai |
+| Related Area Pages | dubai-marina, dubai-hills-estate, business-bay, arabian-ranches |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/seasonal-demand-for-junk-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Seasonal Demand for Junk Removal in Dubai: When to Book (55 chars) |
+| Meta Description | When is junk removal busiest in Dubai? How summer relocations, month-end move-outs, weekends and Ramadan shape demand, and how to book a slot around them. (154 chars) |
+| Word Count | 1,201 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #49. No title, slug or `seoTitle` sitewide targets seasonal demand or the best time of year to book; the nearest coverage is the weekend article's H2 "Summer Weekends Start Early" and the new-residents guide's "Your First Summer Changes the Timing", both single sections. Every demand claim was checked against what the site already says so nothing contradicts it: weekends and month-end busiest, weekday mornings quietest (repeated across ~15 articles), June to August the busiest relocation window (`house-clearance-expats-leaving-uae`), early-morning scheduling in summer. **No statistics, percentages or prices** are stated; the season table is framed as drivers and booking tips. Ramadan is described only as moving about eleven days earlier each year (stable calendar fact); no official working-hours rule is cited. A draft sentence claiming the garden waste service "is at its busiest" from October to April was softened to a timing suggestion, since it was an unverifiable business claim. |
+
+### ART-239 — protecting-floors-during-furniture-removal
+| Field | Value |
+|---|---|
+| Primary Keyword | protecting floors during furniture removal |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (roadmap #50, Priority 5) |
+| Search Intent | Informational (how-to) |
+| URL / Slug | `/blog/protecting-floors-during-furniture-removal` |
+| Status | Published |
+| Publication Date | 2026-09-26 |
+| Last Updated Date | 2026-09-26 |
+| Internal Links Added | 5 in-body (`/areas/jumeirah`, `/services/furniture-removal-dubai`, `/blog/heavy-furniture-removal-without-lift-dubai`, `/blog/junk-removal-insurance-and-liability-dubai`, `/blog/how-to-get-your-security-deposit-back-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | furniture-removal-dubai, sofa-removal-dubai, house-clearance-dubai, appliance-disposal-dubai |
+| Related Area Pages | jumeirah, palm-jumeirah, downtown-dubai, emirates-hills |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/protecting-floors-during-furniture-removal-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Protecting Floors During Furniture Removal in Dubai (51 chars) |
+| Meta Description | How to protect marble, tile, wood and vinyl floors during furniture removal in Dubai: materials that work, preparing the route, and checking for damage after. (158 chars) |
+| Word Count | 1,282 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C02 #50. The closest existing coverage is `junk-removal-insurance-and-liability-dubai`'s H2 "Where Damage Happens During a Collection" (a pinch-point list inside a liability article) and its checklist line on protective covering; no article's title, slug or `seoTitle` carries floor protection. Taken on the ART-222 precedent. ART-239 owns the **how**: a floor-type table (marble and stone, porcelain and ceramic tile, engineered wood and laminate, vinyl and LVP, carpet) with the typical damage and protection for each, a materials group (corrugated plastic board, hardboard, runners, blankets, felt pads and sliders, door-frame guards), a six-step route preparation list, tower vs villa differences and the post-job check. Consistent with the service pages, which already state crews protect floors, lifts and door frames and never drag a sofa. Building lobby-protection requirements are described as varying by building, never as a fixed rule. Scope held: no renovation, refinishing or flooring-removal work is offered. |
+
+**QA Gate Result (§42) — ART-237/238/239:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by a clean production build with the three new routes in the build output. The first gate run reported no content defects; its only failure was the expected "detail block not found" check, which clears once these blocks exist. One §42.10 issue was caught by hand before that run: ART-237's draft FAQ on helping the crew carry items near-duplicated an FAQ on the insurance article and was replaced.
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases, 0 authority/fine/law names and 0 AED figures. All slugs, titles, meta titles, meta descriptions and image paths are unique across all 239 articles, and no FAQ question duplicates one on another article. Every internal link resolves through the gate. Quick-answer word counts: 54 / 52 / 56. H2 counts: 6 / 6 / 6; FAQ counts: 6 / 6 / 6; inline images: 1 / 1 / 1. Word counts: 1,384 / 1,201 / 1,282. Publication and update dates are 2026-09-26, the date the site owner specified for this batch (authored in the session on 2026-09-27).
+
+**Image Sourcing Report (§40, requirement 15) — ART-237/238/239:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** No image-generation tool was available in this session (Priority 1 unavailable). The site owner was asked and chose to reuse relevant existing images again rather than source stock photos, which rules out Priority 2. This is the same owner-authorised override granted for ART-216/217/218, ART-222/223/224, ART-231/232/233 and ART-234/235/236.
+
+Each of the six was re-encoded from an existing `public/blog/` asset (via `sharp`: centre crop to 16:9, 1280×720, WebP quality 84) to this article's own slug-based filename. Per-article URLs and the §40.8 naming convention hold, and the OG/Twitter image is the article's own featured file (§40.11). Every crop was reviewed on a contact sheet and every alt text was written against the image actually shown. None of the six source files had previously been used as an override source. The contact sheet also showed that `mattress-removal-dubai-lifting.webp`, `furniture-disposal-dubai-crew-collection.webp` and `same-day-house-clearance-dubai-crew-loading.webp` are the same photograph, so none of them was used.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-237 Featured | Man in a red sweater tilting a wooden table through an apartment doorway | Reused from `end-of-tenancy-clearance-cost-dubai-carrying-table-out.webp` (owner-authorised override) | `public/blog/junk-removal-safety-and-manual-handling-featured.webp` (48.7KB, 1280×720) | "Man in a red sweater tilting a dark wooden table through an apartment doorway, with a sofa under a plastic dust sheet in the foreground" | `junk-removal-safety-and-manual-handling-featured.webp` |
+| ART-237 Inline | Fragile-marked boxes beside a two-wheeled hand truck | Reused from `office-clearance-for-small-business-dubai-boxes-on-dolly.webp` (owner-authorised override) | `public/blog/junk-removal-safety-and-manual-handling-hand-truck.webp` (25.4KB, 1280×720) | "Three cardboard boxes marked fragile standing next to a two-wheeled hand truck in front of a grey roller door" | `junk-removal-safety-and-manual-handling-hand-truck.webp` |
+| ART-238 Featured | High-rise apartment over the Downtown skyline full of labelled moving boxes | Reused from `move-out-timeline-planner-dubai-featured.webp` (owner-authorised override) | `public/blog/seasonal-demand-for-junk-removal-dubai-featured.webp` (64.3KB, 1280×720) | "High-rise apartment with floor-to-ceiling windows over the Downtown Dubai skyline, filled with labelled moving boxes and a checklist on the kitchen counter" | `seasonal-demand-for-junk-removal-dubai-featured.webp` |
+| ART-238 Inline | Man carrying stacked boxes to a white van on a residential street | Reused from `house-clearance-cost-dubai-loading-van.webp` (owner-authorised override) | `public/blog/seasonal-demand-for-junk-removal-dubai-loading-van.webp` (78.2KB, 1280×720) | "Man in a white T-shirt and cap carrying a tall stack of cardboard boxes towards the open rear doors of a white van parked on a residential street" | `seasonal-demand-for-junk-removal-dubai-loading-van.webp` |
+| ART-239 Featured | Empty living room with grey wood-effect plank flooring | Reused from `end-of-tenancy-cleaning-and-clearance-dubai-empty-living-room.webp` (owner-authorised override) | `public/blog/protecting-floors-during-furniture-removal-featured.webp` (41.6KB, 1280×720) | "Empty living room with pale walls, a ceiling fan and grey wood-effect plank flooring, opening onto a hallway and a dining area" | `protecting-floors-during-furniture-removal-featured.webp` |
+| ART-239 Inline | Two people wrapping a table in plastic on a dark tiled floor | Reused from `bed-bug-infested-furniture-disposal-dubai-wrapping.webp` (owner-authorised override) | `public/blog/protecting-floors-during-furniture-removal-wrapping-table.webp` (90.6KB, 1280×720) | "Two people in aprons wrapping a table in clear plastic sheeting on a dark marble-effect tiled floor next to a grey sofa" | `protecting-floors-during-furniture-removal-wrapping-table.webp` |
+
+**Follow-up owed:** these six join the twenty-four earlier override assets (thirty in total) as candidates to replace with unique originals in the next session that has image generation available.
 
 ---
 

@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 236 |
-| Remaining (Not Published) | 291 |
-| Completion percentage | 44.8% |
+| Published | 239 |
+| Remaining (Not Published) | 288 |
+| Completion percentage | 45.4% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 291 remain after the latest 2026-09-25 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 288 remain after the latest 2026-09-26 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 190 |
+| Informational + Comparison remaining | 187 |
 
-Completion % = Published ÷ (Published + Remaining) = 236 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-25.
+Completion % = Published ÷ (Published + Remaining) = 239 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-26.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2601,6 +2601,14 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - Updated Summary: Published 233→236, Remaining 294→291, Completion 44.2%→44.8%. Informational + Comparison remaining 193→190. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 206→209 of 500 (41.2%→41.8%).
   - **Next up:** Priority 5 in cluster order: C01 #47 `junk removal payment methods dubai` and #50 `junk removal cancellation and rescheduling policy` both describe the business's own policies, so confirm the real policy with the site owner before writing either; #48 `junk removal safety and manual handling` and #49 `seasonal demand for junk removal in dubai` can be checked without that. Then C02 #50 `protecting floors during furniture removal`.
 
+- **2026-09-26** — Published ART-237 `junk-removal-safety-and-manual-handling` (**C01 #48**, Informational, Priority 5), ART-238 `seasonal-demand-for-junk-removal-dubai` (**C01 #49**, Informational, Priority 5) and ART-239 `protecting-floors-during-furniture-removal` (**C02 #50**, Informational, Priority 5), all dated 2026-09-26 as the site owner specified (authored in the session on 2026-09-27).
+  - **Topic selection:** followed the previous entry's "Next up". C01 #47 `junk removal payment methods dubai` and #50 `junk removal cancellation and rescheduling policy` were **skipped again** because both describe the business's own policies and still need the real policy from the site owner. #48 and #49 had no title-level coverage (only single H2s inside differently titled articles, the ART-222 precedent). C02 #50 was checked against the insurance and liability article's H2 "Where Damage Happens During a Collection", which is one section of a liability article and does not block.
+  - **§21:** no authority, law, penalty, fee or AED figure appears in any of the three. No working-hours rule is cited for Ramadan or summer; building lobby-protection requirements are described as varying by building.
+  - **Images:** Exactly 2 per article, 6 in total. No image-generation tool was available, and the owner was asked and chose reuse of existing site images again, so all six were re-encoded from existing `public/blog/` files to slug-based 16:9 WebPs with fresh alt text (owner-authorised override; thirty override assets now outstanding).
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build with all 239 blog routes present.
+  - Updated Summary: Published 236→239, Remaining 291→288, Completion 44.8%→45.4%. Informational + Comparison remaining 190→187. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 209→212 of 500 (41.8%→42.4%).
+  - **Next up:** C01 #47 and #50 still need the owner's real payment and cancellation policies. Otherwise continue Priority 5 in cluster order from Cluster 03.
+
 ---
 
 ## Cannibalization guardrails
@@ -2860,8 +2868,8 @@ Pillar: `/junk-removal-dubai/` (**live** — expand, don't rebuild). Phase 1, Da
 | 45 | how to verify a junk removal permit | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-09** — ART-100 `do-you-need-a-permit-to-remove-junk-in-dubai` owns the permit question in its `slug`, `title` and `seoTitle` simultaneously, carries "junk removal permit Dubai" and "licensed junk removal Dubai" as verbatim tags, and its `quickAnswer` already answers this row directly: "The licensing requirement applies to the company transporting the waste." **Suppression candidate** pointing at `/blog/do-you-need-a-permit-to-remove-junk-in-dubai`) |
 | 46 | junk removal tipping etiquette dubai | Informational | Low | 5 | Published (shipped 2026-09-25 as ART-236 `junk-removal-tipping-etiquette-dubai`. 0 sitewide hits for tipping/gratuity before writing. Tip framed as optional and outside the flat, upfront price the service pages state; no money amount and no invented company policy. Owns what a tip must never pay for: off-record extra items, refused hazardous items, skipped building rules) |
 | 47 | junk removal payment methods dubai | Informational | Low | 5 | Not Published |
-| 48 | junk removal safety and manual handling | Informational | Low | 5 | Not Published |
-| 49 | seasonal demand for junk removal in dubai | Informational | Low | 5 | Not Published |
+| 48 | junk removal safety and manual handling | Informational | Low | 5 | Published (shipped 2026-09-26 as ART-237 `junk-removal-safety-and-manual-handling`. "Manual handling" had 1 sitewide hit; existing safety coverage is single H2s inside item and stair-carry articles. Owns the resident's side: what to leave for the crew, a lifting routine, staging, Dubai heat/stairs/lift risks, household safety on the day. No law, working-hours rule or weight limit stated) |
+| 49 | seasonal demand for junk removal in dubai | Informational | Low | 5 | Published (shipped 2026-09-26 as ART-238 `seasonal-demand-for-junk-removal-dubai`. No title/slug/`seoTitle` held the intent; the weekend and new-resident articles carry one summer H2 each. Every demand claim matches existing site copy (weekends and month-end busiest, weekday mornings quietest, June to August the relocation peak). No statistics or prices; Ramadan described only as moving about eleven days earlier each year) |
 | 50 | junk removal cancellation and rescheduling policy | Informational | Low | 5 | Not Published |
 
 ### Cluster 02 — Furniture Removal & Disposal
@@ -2918,7 +2926,7 @@ Pillar: `/furniture-removal-dubai/` (**live** — expand, don't rebuild). Phase 
 | 47 | furniture removal building permission dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-09**, same parent as C01 #45 — ART-100 `do-you-need-a-permit-to-remove-junk-in-dubai` carries "building approval for junk removal Dubai" as a verbatim tag and answers building permission directly in its `quickAnswer`, while ART-166 `moving-day-parking-permit-dubai` owns the move-out approval and permitted-hours paperwork. **Suppression candidate** pointing at `/blog/do-you-need-a-permit-to-remove-junk-in-dubai`) |
 | 48 | furniture disposal checklist dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-09**, two-parent block. ART-095 `house-clearance-checklist-dubai` owns "checklist ... Dubai" in slug, `title` and `seoTitle`, and ART-036 `end-of-tenancy-junk-removal-dubai` carries "The Move-Out Checklist" in its `title` and `seoTitle`; the furniture half is separately owned by ART-003 and ART-006. A third checklist URL would be restatement rather than a new answer. **Expansion candidate for ART-095**) |
 | 49 | antique furniture disposal and valuation dubai | Informational | Medium | 4 | Published (shipped 2026-09-09 as ART-190 `antique-furniture-disposal-and-valuation-dubai`, the cleanest open row in the cluster: "antique" returned 2 hits sitewide and "valuation" 2, none of them a heading, tag, slug or metadata field. Owns the physical checks that separate a genuine antique from the reproduction furniture common in Dubai homes (a six-row comparison table plus a five-step inspection), what the humidity-to-conditioned-air swing does to old timber and finishes, the evidence a valuer needs captured before the piece is moved, and a warning that cleaning back an original surface or replacing original hardware destroys more value than it adds. Selling handed to ART-098 and ART-154, donation to ART-038, general furniture disposal to ART-018. **Partially overlaps C04 #45** `valuing items before house clearance`, which stays open and must be scoped to process-level valuation of a whole property rather than the antique item class. No dealer, auction house or price figure named, per §21) |
-| 50 | protecting floors during furniture removal | Informational | Low | 5 | Not Published |
+| 50 | protecting floors during furniture removal | Informational | Low | 5 | Published (shipped 2026-09-26 as ART-239 `protecting-floors-during-furniture-removal`. Nearest coverage is one pinch-point H2 inside the insurance and liability article. Owns the floor-type table, protective materials, route preparation, tower vs villa differences and the post-job check. Lobby-protection rules framed as varying by building) |
 
 ### Cluster 03 — Appliance & Electronics Removal
 Pillar: `/appliance-removal-dubai/` (roadmap's target slug — current live slug is `appliance-disposal-dubai`; reconcile
