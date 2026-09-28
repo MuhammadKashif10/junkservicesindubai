@@ -33,15 +33,15 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 239 |
-| Remaining (Not Published) | 288 |
-| Completion percentage | 45.4% |
+| Published | 242 |
+| Remaining (Not Published) | 285 |
+| Completion percentage | 45.9% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 288 remain after the latest 2026-09-26 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 285 remain after the latest 2026-09-28 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
 | Informational + Comparison remaining | 187 |
 
-Completion % = Published ÷ (Published + Remaining) = 239 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-26.
+Completion % = Published ÷ (Published + Remaining) = 242 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-28.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2608,6 +2608,12 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build with all 239 blog routes present.
   - Updated Summary: Published 236→239, Remaining 291→288, Completion 44.8%→45.4%. Informational + Comparison remaining 190→187. Roadmap-progress metric in `ARTICLE_REGISTRY.md`: 209→212 of 500 (41.8%→42.4%).
   - **Next up:** C01 #47 and #50 still need the owner's real payment and cancellation policies. Otherwise continue Priority 5 in cluster order from Cluster 03.
+- **2026-09-28** — Published ART-240 `how-to-move-a-fridge-safely` (**C03 #50**), ART-241 `waste-disposal-for-large-families-dubai` (**C06 #46**) and ART-242 `waste-disposal-during-summer-dubai` (**C06 #47**), all Informational, Priority 5 and dated on the authoring date.
+  - **Selection reasoning:** Priority 5 continued in cluster order. C03 #50 was genuinely open and had been reserved by ART-053 and ART-071 for a self-move safety guide. C04 #50 was checked next and blocked by ART-095, whose entire article is already a stage-by-stage house-clearance timeline. C05 #50 was blocked by ART-096's exact `office clearance timeline Dubai` tag and backwards-planning structure. C06 #45 was then blocked by ART-203's dedicated H2 `Hygienic Temporary Storage Protocols for Desert Climates`, temporary-storage image and supporting FAQ. Selection therefore advanced to the next clean rows, C06 #46 and #47.
+  - **Distinct intent:** ART-240 owns the physical self-move from kitchen to vehicle and stops before disposal; ART-023 remains the collection service and ART-053 the disposal-route decision. ART-241 owns a recurring high-volume family system, not general garbage collection or the upstream waste-reduction guide. ART-242 owns the heat-specific daily routine, travel preparation and property-type checks; ART-203 remains missed-collection troubleshooting.
+  - **Images:** the owner explicitly instructed that images must not be outsourced and that relevant existing resources should be used. Six local `public/blog/` assets were re-encoded to 1280×720 WebP under unique article-specific filenames, exactly two per article. This is an owner-authorised override of the default unique-source requirement and adds no external image source.
+  - Updated Summary: Published 239→242, Remaining 288→285, Completion 45.4%→45.9% (242/527). Registry roadmap progress updated from 212/500 (42.4%) to 215/500 (43.0%).
+  - **Next up:** Priority 5 continues in Cluster 06 with #48 `waste disposal terminology explained`, then #49 `wheelie bin replacement dubai` (verify current responsibility and replacement process before writing), and #50 `pest risk from stored waste in dubai` (check against ART-203 and ART-242 first).
 
 ---
 
@@ -2983,7 +2989,7 @@ before publishing, see [Future Service Pages](#future-service-pages)). Phase 2, 
 | 47 | appliance disposal checklist dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-10** — ART-009 `appliance-removal-dubai` already carries the full four-step removal process plus the dedicated H2 "Common Appliance Disposal Mistakes to Avoid", while ART-019 `household-appliance-pickup-dubai` carries the preparation checklist. The two parents together leave no distinct checklist intent for a new URL. Expansion candidate for ART-009) |
 | 48 | sewing machine and hobby equipment disposal dubai | Transactional | Low | 5 | Published (shipped 2026-09-05 as ART-181 `sewing-machine-and-hobby-equipment-disposal-dubai`. Differentiated from gym equipment ART-018, electronic gadgets ART-174/175, and general furniture clearance by focusing on heavy cast-iron mechanical sewing frames, digital craft equipment such as 3D printers, laser engravers, and kilns, needle and rotary cutter sharps containment, and resin/chemical craft consumables. Scopes out structural workshop renovations per `CLAUDE.md`) |
 | 49 | solar panel and inverter disposal dubai | Transactional | Low | 5 | Published (shipped 2026-09-05 as ART-182 `solar-panel-and-inverter-disposal-dubai`, the final remaining bare Transactional row in the entire 527-keyword roadmap. Differentiated from rooftop clearance ART-168, water heaters ART-075, and general electronics ART-014 by focusing on photovoltaic module glass/silicon delamination, solar inverter power electronics recovery, electrical isolation safety protocols, and aluminum mounting rail balance-of-system recycling. Scopes out commercial utility-scale solar farms per `CLAUDE.md`) |
-| 50 | how to move a fridge safely | Informational | Low | 5 | Not Published |
+| 50 | how to move a fridge safely | Informational | Low | 5 | Published (shipped 2026-09-28 as ART-240 `how-to-move-a-fridge-safely`. Reserved as open by ART-053 and ART-071. Owns the self-move from preparation through measuring, trolley strapping, upright transport and model-specific restart; ART-023 remains the removal service and ART-053 the disposal-route decision) |
 
 ### Cluster 04 — House Clearance & Villa Clearance
 Pillar: `/house-clearance-dubai/` (**live** — expand, don't rebuild). Phase 2, Days 76–100.
@@ -3039,7 +3045,7 @@ Pillar: `/house-clearance-dubai/` (**live** — expand, don't rebuild). Phase 2,
 | 47 | what happens to items after house clearance | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-10** — ART-060 carries the dedicated H2 "What Happens to What You Let Go" with donation, resale, recycling and disposal groups, and ART-038 `junk-recycling-donation-dubai` owns those downstream destinations as its full article. Changing the source load from declutter to house clearance does not change the destination question. Expansion candidate for ART-038) |
 | 48 | house clearance permits in dubai | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-10** — ART-100 `do-you-need-a-permit-to-remove-junk-in-dubai` owns the public-permit question, while ART-166 `moving-day-parking-permit-dubai` owns building or community approval, service-lift booking, loading access and permitted hours. Those two pages answer both meanings of "permit" for a house clearance. Suppression candidate) |
 | 49 | house clearance mistakes to avoid | Informational | Medium | 4 | Published (shipped 2026-09-10 as ART-193 `house-clearance-mistakes-to-avoid-dubai`. Verified open at intent level: no slug, title, `seoTitle`, tag or dedicated H2 owned house-clearance failure modes. Differentiated from ART-095, which is a forward timeline checklist, by organising around seven failures and their recovery actions: unresolved scope, personal items in storage furniture, hidden rooms, blocked access, unconfirmed buyers, mixed destination streams and a skipped closing sweep) |
-| 50 | house clearance timeline planner | Informational | Low | 5 | Not Published |
+| 50 | house clearance timeline planner | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-28** — ART-095 `house-clearance-checklist-dubai` is already a stage-by-stage planner organised as two weeks out, the week before, the day before and clearance day. Its excerpt, quick answer, table and FAQs own the timeline intent. **Suppression candidate** pointing at ART-095) |
 
 ### Cluster 05 — Commercial & Office Junk Removal
 Pillar: `/commercial-junk-removal-dubai/` (**not yet built** — see [Future Service Pages](#future-service-pages)).
@@ -3096,7 +3102,7 @@ Phase 2, Days 101–125.
 | 47 | office clearance waste transfer documentation | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-11** — ART-005 answers "Do you provide documentation for our office clearance?" verbatim and describes collection/recycling records, while ART-137's H2 "What a Collection Record Does and Does Not Prove" separates that record from a specialist destruction certificate. The remaining interpretation would require unverified legal or authority-specific transfer-note claims barred by §21. Expansion candidate for ART-005 or ART-137, not a new URL) |
 | 48 | corporate sustainability and junk removal | Informational | Low | 4 | Published (shipped 2026-09-11 as ART-195 `corporate-sustainability-junk-removal-dubai`. Differentiated from ART-005's service overview and ART-133's furniture-material focus by owning the corporate decision framework: group-level asset inventory, ownership across facilities/finance/IT, a deadline-safe destination hierarchy, evidence boundaries and reporting without unsupported diversion claims) |
 | 49 | office clearance mistakes to avoid | Informational | Medium | 4 | Published (shipped 2026-09-11 as ART-196 `office-clearance-mistakes-to-avoid-dubai`. Differentiated from ART-096's forward planning timeline by diagnosing seven active failure states and giving a recovery action for each: conflicting owners, mixed ownership, floor-area estimates, missing access, loading-day sorting, uncontrolled IT and no closing sweep) |
-| 50 | office clearance project timeline | Informational | Low | 5 | Not Published |
+| 50 | office clearance project timeline | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-28** — ART-096 `how-to-plan-an-office-clearance-dubai` carries the exact tag `office clearance timeline Dubai`, the `seoTitle` `How to Plan an Office Clearance | Dubai Timeline`, and a backwards project plan from handback. Title, tag and structure all own this intent. **Suppression candidate** pointing at ART-096) |
 
 ### Cluster 06 — Waste Removal & Waste Disposal
 Pillar: `/waste-disposal-dubai/` (roadmap's target slug — current live slug is `waste-removal-dubai`; reconcile before
@@ -3148,9 +3154,9 @@ publishing, see [Future Service Pages](#future-service-pages)). Phase 3, Days 12
 | 42 | ramadan and eid waste disposal tips | Informational | Low | 4 | Published (shipped 2026-09-14 as ART-201 `ramadan-and-eid-waste-disposal-tips`. Seasonal waste management guide covering banquet food surplus prevention, cooling and solidifying spent deep-frying oils, flattening gift cartons, bin hygiene in desert heat, and scheduling pre-Eid bulky cleanouts) |
 | 43 | waste disposal mistakes households make | Informational | Medium | 4 | Published (shipped 2026-09-14 as ART-202 `waste-disposal-mistakes-households-make-dubai`. Domestic operational guide covering recycling wishcycling, pouring grease down sinks, forcing unflattened boxes into apartment chutes, improper disposal of lithium-ion batteries, mixing household chemicals, and leaving wheelie bin lids open in heat) |
 | 44 | what to do if waste is not collected | Informational | Medium | 4 | Published (shipped 2026-09-14 as ART-203 `what-to-do-if-waste-is-not-collected-dubai`. Resident troubleshooting guide explaining reasons bins are bypassed, hygienic temporary storage in desert heat, reporting via developer portals, and arranging on-demand private collection. Marks 100% completion of Cluster 06 Priority 4) |
-| 45 | safe storage of waste before collection | Informational | Low | 5 | Not Published |
-| 46 | waste disposal for large families | Informational | Low | 5 | Not Published |
-| 47 | waste disposal during summer in dubai | Informational | Low | 5 | Not Published |
+| 45 | safe storage of waste before collection | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-28** — ART-203 `what-to-do-if-waste-is-not-collected-dubai` carries the dedicated H2 `Hygienic Temporary Storage Protocols for Desert Climates`, a temporary-storage image, double-bagging and shade instructions, plus a standalone FAQ on holding waste through a delay. **Suppression candidate** pointing at ART-203) |
+| 46 | waste disposal for large families | Informational | Low | 5 | Published (shipped 2026-09-28 as ART-241 `waste-disposal-for-large-families-dubai`. Owns the household-volume system: a seven-day audit, wet/dry/separate-route setup, fixed family roles, apartment-villa differences, surge planning and the threshold for extra collection. General collection articles mention family overflow but do not teach this routine) |
+| 47 | waste disposal during summer in dubai | Informational | Low | 5 | Published (shipped 2026-09-28 as ART-242 `waste-disposal-during-summer-dubai`. Owns the heat-specific daily routine for food waste, outdoor bins, dry recycling, apartments, villas and pre-travel checks. Distinct from ART-203, which begins only after a collection has already been missed) |
 | 48 | waste disposal terminology explained | Informational | Low | 5 | Not Published |
 | 49 | wheelie bin replacement dubai | Informational | Low | 5 | Not Published |
 | 50 | pest risk from stored waste in dubai | Informational | Low | 5 | Not Published |

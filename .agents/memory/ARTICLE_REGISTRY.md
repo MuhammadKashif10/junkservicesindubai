@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 239 |
-| Published Articles | 239 |
+| Total Articles | 242 |
+| Published Articles | 242 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 42.4% (212 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 43.0% (215 / 500) |
 
-**Why "Completion Percentage" isn't just 224/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 239 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **212** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 212/500 as the honest "roadmap progress" figure; use 239 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+*net-new* roadmap keyword set. Of the 242 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **215** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 215/500 as the honest "roadmap progress" figure; use 242 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -289,6 +289,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-237 | junk removal safety and manual handling | junk-removal-safety-and-manual-handling | C01 | Published | 2026-09-26 | 2026-09-26 | 1,384 |
 | ART-238 | seasonal demand for junk removal in dubai | seasonal-demand-for-junk-removal-dubai | C01 | Published | 2026-09-26 | 2026-09-26 | 1,201 |
 | ART-239 | protecting floors during furniture removal | protecting-floors-during-furniture-removal | C02 | Published | 2026-09-26 | 2026-09-26 | 1,282 |
+| ART-240 | how to move a fridge safely | how-to-move-a-fridge-safely | C03 | Published | 2026-09-28 | 2026-09-28 | 1,297 |
+| ART-241 | waste disposal for large families | waste-disposal-for-large-families-dubai | C06 | Published | 2026-09-28 | 2026-09-28 | 1,184 |
+| ART-242 | waste disposal during summer in dubai | waste-disposal-during-summer-dubai | C06 | Published | 2026-09-28 | 2026-09-28 | 1,242 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -9045,6 +9048,94 @@ Each of the six was re-encoded from an existing `public/blog/` asset (via `sharp
 | ART-239 Inline | Two people wrapping a table in plastic on a dark tiled floor | Reused from `bed-bug-infested-furniture-disposal-dubai-wrapping.webp` (owner-authorised override) | `public/blog/protecting-floors-during-furniture-removal-wrapping-table.webp` (90.6KB, 1280×720) | "Two people in aprons wrapping a table in clear plastic sheeting on a dark marble-effect tiled floor next to a grey sofa" | `protecting-floors-during-furniture-removal-wrapping-table.webp` |
 
 **Follow-up owed:** these six join the twenty-four earlier override assets (thirty in total) as candidates to replace with unique originals in the next session that has image generation available.
+
+### ART-240 — how-to-move-a-fridge-safely
+| Field | Value |
+|---|---|
+| Primary Keyword | how to move a fridge safely |
+| Topic Cluster | Cluster 03 — Appliance & Electronics Removal (roadmap #50, Priority 5) |
+| Search Intent | Informational (how-to / safety) |
+| URL / Slug | `/blog/how-to-move-a-fridge-safely` |
+| Status | Published |
+| Publication Date | 2026-09-28 |
+| Last Updated Date | 2026-09-28 |
+| Internal Links Added | 5 in-body (`/services/appliance-disposal-dubai`, `/blog/protecting-floors-during-furniture-removal`, `/blog/heavy-furniture-removal-without-lift-dubai`, `/areas/dubai-marina`, `/areas/business-bay`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | appliance-disposal-dubai, junk-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, business-bay, jbr, arabian-ranches |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-to-move-a-fridge-safely-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How to Move a Fridge Safely in Dubai: Step-by-Step (50 chars) |
+| Meta Description | How to move a fridge safely in Dubai: empty and defrost it, measure the route, use an appliance trolley, keep it upright, and restart it correctly. (147 chars) |
+| Word Count | 1,297 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C03 #50, left open deliberately by ART-053 and ART-071. Differentiated by the job boundary: ART-023 is a booked refrigerator-removal service, ART-053 chooses a disposal route, and ART-240 owns a resident's physical move from preparation through measuring, trolley strapping, upright vehicle transport and model-specific restart. It gives no disposal-process or pricing section. Safety advice stays practical and non-medical: no weight limit, lifting certification or universal restart time is invented, and the manufacturer remains the source for model-specific standing time. Fixed or unfamiliar water connections are handed to a qualified person. |
+
+### ART-241 — waste-disposal-for-large-families-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | waste disposal for large families |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #46, Priority 5) |
+| Search Intent | Informational (household routine) |
+| URL / Slug | `/blog/waste-disposal-for-large-families-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-28 |
+| Last Updated Date | 2026-09-28 |
+| Internal Links Added | 8 in-body (`/blog/how-to-reduce-household-waste-dubai`, `/blog/waste-segregation-at-home-dubai`, `/areas/jvc`, `/areas/dubai-marina`, `/areas/arabian-ranches`, `/blog/event-waste-cleanup-dubai`, `/services/garbage-removal-dubai`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | garbage-removal-dubai, waste-removal-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | jvc, dubai-marina, arabian-ranches, the-springs |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/waste-disposal-for-large-families-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Waste Disposal for Large Families in Dubai: Daily Guide (55 chars) |
+| Meta Description | A waste routine for large Dubai families: control food scraps, separate dry recycling, flatten packaging, prevent overflow, and plan extra collections. (151 chars) |
+| Word Count | 1,184 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C06 #46. General garbage and rubbish articles mention the overflow of a busy or large family, but no title, slug, `seoTitle`, tag or dedicated heading teaches a family waste routine. ART-241 owns the seven-day volume audit, three-part wet/dry/separate-route system, fixed household roles, apartment-versus-villa setup, surge planning around gatherings and the threshold for private pickup. It links to ART-199 for upstream reduction and ART-097 for full segregation detail rather than repeating either. No claim is made about a universal number or colour of bins, since the correct setup varies by building and community. |
+
+### ART-242 — waste-disposal-during-summer-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | waste disposal during summer in dubai |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #47, Priority 5) |
+| Search Intent | Informational (seasonal household routine) |
+| URL / Slug | `/blog/waste-disposal-during-summer-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-28 |
+| Last Updated Date | 2026-09-28 |
+| Internal Links Added | 8 in-body (`/blog/oil-disposal-dubai-household`, `/blog/recycling-contamination-how-to-avoid`, `/areas/downtown-dubai`, `/areas/dubai-marina`, `/services/garden-waste-removal-dubai`, `/areas/the-springs`, `/blog/what-to-do-if-waste-is-not-collected-dubai`, `/services/same-day-junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | waste-removal-dubai, garbage-removal-dubai, same-day-junk-removal-dubai, garden-waste-removal-dubai |
+| Related Area Pages | downtown-dubai, dubai-marina, the-springs, jumeirah |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/waste-disposal-during-summer-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Waste Disposal During Summer in Dubai: Home Guide (49 chars) |
+| Meta Description | Manage household waste through Dubai summer: control food scraps, seal bags, keep bins shaded, separate dry recycling, clean containers, and plan travel. (153 chars) |
+| Word Count | 1,242 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C06 #47. ART-203's summer material is conditional troubleshooting after a missed round, while ART-242 begins before any failure and owns the normal hot-weather routine: daily kitchen waste, outdoor-bin care, dry-recycling residue, apartment-versus-villa checks and pre-travel clearance. The overlap is handed off by link in the final section. The article avoids invented temperatures, decomposition rates, health claims, collection schedules, authority names and community rules. Building and community arrangements are described as address-specific. |
+
+**QA Gate Result (§42) — ART-240/241/242:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by a clean production build with the three new routes in the build output. The first gate run caught three metadata-length defects: every draft `seoTitle` was below the 45-character floor. All three were expanded without changing article intent, then the full gate was re-run after registry and roadmap synchronization.
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases and 0 banned CTA phrases. All slugs, titles, meta titles, meta descriptions and image paths are unique across all 242 articles, and no FAQ question duplicates one on another article. Every internal link resolves through the gate. Quick-answer word counts: 55 / 57 / 54. H2 counts: 6 / 6 / 6; FAQ counts: 6 / 6 / 6; inline images: 1 / 1 / 1. Word counts: 1,297 / 1,184 / 1,242. Publication and update dates are the real authoring date, 2026-09-28.
+
+**Image Sourcing Report (§40, requirement 15) — ART-240/241/242:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** The site owner explicitly instructed this session not to outsource images and to use relevant images from existing available resources, which rules out external stock sourcing and authorises the same local-reuse override used for recent batches.
+
+Each image was re-encoded from an existing `public/blog/` asset to 1280×720 WebP at quality 84 under the new article's own slug-based filename. The crop shown on the site was inspected after conversion, and each alt text describes that final crop. Per-article URLs, the two-image count and the OG/Twitter featured-file rule all hold.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-240 Featured | Wide stainless-steel fridge fitted in a bright white kitchen | Reused from `how-to-dispose-of-a-fridge-in-dubai-featured.webp` (owner-authorised local-resource override) | `public/blog/how-to-move-a-fridge-safely-featured.webp` (43KB, 1280×720) | "Large stainless-steel side-by-side refrigerator fitted between white kitchen cabinets with a clear path across the wooden floor" | `how-to-move-a-fridge-safely-featured.webp` |
+| ART-240 Inline | Tall stairwell with several tight square landings | Reused from `heavy-furniture-removal-without-lift-dubai-stairwell-turn.webp` (owner-authorised local-resource override) | `public/blog/how-to-move-a-fridge-safely-stairwell-route.webp` (70KB, 1280×720) | "Tall apartment stairwell with several tight square landings, tiled steps and metal railings around a central opening" | `how-to-move-a-fridge-safely-stairwell-route.webp` |
+| ART-241 Featured | Household wheelie bin overflowing with packaging and rubbish | Reused from `garbage-collection-dubai-household-bins.webp` (owner-authorised local-resource override) | `public/blog/waste-disposal-for-large-families-dubai-featured.webp` (98KB, 1280×720) | "Black household wheelie bin overflowing with food packaging, takeaway cups, bottles and tied rubbish bags beside a home" | `waste-disposal-for-large-families-dubai-featured.webp` |
+| ART-241 Inline | Two adults sorting plastic bottles between clear tubs | Reused from `waste-segregation-at-home-dubai-sorted-streams.webp` (owner-authorised local-resource override) | `public/blog/waste-disposal-for-large-families-dubai-sorting-station.webp` (57KB, 1280×720) | "Two adults sorting empty plastic bottles between two clear household storage tubs on a wooden floor" | `waste-disposal-for-large-families-dubai-sorting-station.webp` |
+| ART-242 Featured | Green lidded bin in full sunshine near sand and water | Reused from `how-often-is-waste-collected-in-dubai-outdoor-bin.webp` (owner-authorised local-resource override) | `public/blog/waste-disposal-during-summer-dubai-featured.webp` (31KB, 1280×720) | "Bright green lidded wheelie bin standing in strong sunshine near a sandy beach and blue water" | `waste-disposal-during-summer-dubai-featured.webp` |
+| ART-242 Inline | Yellow lidded bin held in deep shade beside a tree | Reused from `what-to-do-if-waste-is-not-collected-dubai-storage.webp` (owner-authorised local-resource override) | `public/blog/waste-disposal-during-summer-dubai-shaded-bin.webp` (27KB, 1280×720) | "Yellow lidded wheelie bin standing on paving in deep shade beside a tree trunk" | `waste-disposal-during-summer-dubai-shaded-bin.webp` |
+
+**Follow-up owed:** these six local-resource overrides join the thirty earlier override assets (thirty-six in total) as candidates to replace with unique originals in a future image-generation pass.
 
 ---
 
