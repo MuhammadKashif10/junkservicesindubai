@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 242 |
-| Remaining (Not Published) | 285 |
-| Completion percentage | 45.9% |
+| Published | 245 |
+| Remaining (Not Published) | 282 |
+| Completion percentage | 46.5% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 285 remain after the latest 2026-09-28 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 282 remain after the latest 2026-09-29 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 187 |
+| Informational + Comparison remaining | 181 |
 
-Completion % = Published ÷ (Published + Remaining) = 242 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-28.
+Completion % = Published ÷ (Published + Remaining) = 245 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-29.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (206/500 = 41.2%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 44.2% is "how much of everything we've
-ever identified is live," the registry's 41.2% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (218/500 = 43.6%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 46.5% is "how much of everything we've
+ever identified is live," the registry's 43.6% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2615,6 +2615,13 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - Updated Summary: Published 239→242, Remaining 288→285, Completion 45.4%→45.9% (242/527). Registry roadmap progress updated from 212/500 (42.4%) to 215/500 (43.0%).
   - **Next up:** Priority 5 continues in Cluster 06 with #48 `waste disposal terminology explained`, then #49 `wheelie bin replacement dubai` (verify current responsibility and replacement process before writing), and #50 `pest risk from stored waste in dubai` (check against ART-203 and ART-242 first).
 
+- **2026-09-29** — Published ART-243 `waste-disposal-terminology-explained` (**C06 #48**), ART-244 `circular-economy-in-the-uae` (**C07 #45**) and ART-245 `recycling-for-kids-education-dubai` (**C07 #47**), all Informational, Priority 5 and dated on the authoring date.
+  - **Selection reasoning:** C06 #48 was the next open row. C06 #49 `wheelie bin replacement dubai` was left blocked because responsibility and replacement steps vary by building, community and provider. C06 #50 was blocked by the combined dedicated coverage in ART-203 and ART-242. C07 #44 `dubai recycling rate statistics` requires current authoritative figures and was left blocked. C07 #45 was clean and taken. C07 #46 `landfill diversion explained` was blocked by ART-197's full treatment-route and waste-hierarchy coverage. C07 #47 was then the next genuinely open row.
+  - **Distinct intent:** ART-243 defines operational terms and booking language without repeating route-specific guides. ART-244 explains circular decision-making through prevention, maintenance, whole-item reuse, refurbishment and recycling without making policy or universal-outcome claims. ART-245 teaches material literacy and a supervised recycling routine; ART-227 remains the family decision process for decluttering possessions.
+  - **Images:** the owner explicitly instructed that images must not be outsourced and that relevant existing resources should be used. Six local `public/blog/` assets were re-encoded to 1280×720 WebP under unique article-specific filenames, exactly two per article. This is an owner-authorised override of the default unique-source requirement and adds no external image source.
+  - Updated Summary: Published 242→245, Remaining 285→282, Completion 45.9%→46.5% (245/527). Registry roadmap progress updated from 215/500 (43.0%) to 218/500 (43.6%).
+  - **Next up:** Priority 5 continues in Cluster 07 with #48 `refill and reuse stores dubai` (requires verified current third-party store data), #49 `sustainability certifications for waste companies` (requires current standards verification), then #50 `measuring your household waste footprint`.
+
 ---
 
 ## Cannibalization guardrails
@@ -3157,9 +3164,9 @@ publishing, see [Future Service Pages](#future-service-pages)). Phase 3, Days 12
 | 45 | safe storage of waste before collection | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-28** — ART-203 `what-to-do-if-waste-is-not-collected-dubai` carries the dedicated H2 `Hygienic Temporary Storage Protocols for Desert Climates`, a temporary-storage image, double-bagging and shade instructions, plus a standalone FAQ on holding waste through a delay. **Suppression candidate** pointing at ART-203) |
 | 46 | waste disposal for large families | Informational | Low | 5 | Published (shipped 2026-09-28 as ART-241 `waste-disposal-for-large-families-dubai`. Owns the household-volume system: a seven-day audit, wet/dry/separate-route setup, fixed family roles, apartment-villa differences, surge planning and the threshold for extra collection. General collection articles mention family overflow but do not teach this routine) |
 | 47 | waste disposal during summer in dubai | Informational | Low | 5 | Published (shipped 2026-09-28 as ART-242 `waste-disposal-during-summer-dubai`. Owns the heat-specific daily routine for food waste, outdoor bins, dry recycling, apartments, villas and pre-travel checks. Distinct from ART-203, which begins only after a collection has already been missed) |
-| 48 | waste disposal terminology explained | Informational | Low | 5 | Not Published |
-| 49 | wheelie bin replacement dubai | Informational | Low | 5 | Not Published |
-| 50 | pest risk from stored waste in dubai | Informational | Low | 5 | Not Published |
+| 48 | waste disposal terminology explained | Informational | Low | 5 | Published (shipped 2026-09-29 as ART-243 `waste-disposal-terminology-explained`. Plain-English operational glossary covering waste/rubbish/garbage/junk, general versus bulky and separate-route items, reuse/recycling/recovery/disposal, segregation/contamination/residue, and collection/removal/clearance language) |
+| 49 | wheelie bin replacement dubai | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-29 on verification grounds** — ownership, replacement responsibility, reporting route, charges and bin specifications vary by building, community and provider. Do not publish without current verified process details for the property types claimed) |
+| 50 | pest risk from stored waste in dubai | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-29** — combined two-parent coverage: ART-203 owns hygienic temporary storage after a missed collection, including sealing, shade and pest prevention, while ART-242 owns the normal hot-weather routine and outdoor-bin care. A third page would recombine those same controls. **Suppression candidate**) |
 
 ### Cluster 07 — Recycling & Sustainable Disposal
 Pillar: `/recycling-dubai/` (**not yet built**). Phase 3, Days 151–175. Trust/E-E-A-T asset — low direct conversion,
@@ -3210,10 +3217,10 @@ feeds link equity upward into Clusters 01, 02 and 06.
 | 41 | how to set up a home recycling station | Informational | Low | 4 | Not Published (**suppression candidate as of 2026-08-04** — consumed by ART-097 `waste-segregation-at-home-dubai`, whose H2 "Where the Bins Physically Go" is this row's article) |
 | 42 | office recycling program setup | Informational | Medium | 4 | Published (shipped 2026-09-17 as ART-213 `office-recycling-program-setup-dubai`. Detailed workplace guide covering under-desk bin elimination, central multi-stream hubs, pantry contamination controls, and custodial coordination) |
 | 43 | corporate recycling partners dubai | Informational | Medium | 4 | Published (shipped 2026-09-17 as ART-214 `corporate-recycling-partners-dubai`. B2B procurement vetting guide covering commercial trade licenses, waste transfer manifests, data destruction, and building SLAs) |
-| 44 | dubai recycling rate statistics | Informational | Low | 5 | Not Published |
-| 45 | circular economy in the uae | Informational | Low | 5 | Not Published |
-| 46 | landfill diversion explained | Informational | Low | 5 | Not Published |
-| 47 | recycling for kids education dubai | Informational | Low | 5 | Not Published |
+| 44 | dubai recycling rate statistics | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-29 on verification grounds** — the query requires current authoritative figures, definitions and reporting periods. Do not publish without verified primary-source statistics and owner sign-off) |
+| 45 | circular economy in the uae | Informational | Low | 5 | Published (shipped 2026-09-29 as ART-244 `circular-economy-in-the-uae`. Practical household and small-business guide to prevention, maintenance, reuse, refurbishment, clean recycling and honest residue. Avoids volatile policy targets and does not promise universal downstream outcomes) |
+| 46 | landfill diversion explained | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-29** — ART-197 `landfill-vs-incineration-vs-recycling` already explains landfill avoidance through prevention, reuse, recycling and controlled treatment, with route inputs, outputs, residuals and a full waste-hierarchy section. **Suppression candidate**, expansion candidate for ART-197) |
+| 47 | recycling for kids education dubai | Informational | Low | 5 | Published (shipped 2026-09-29 as ART-245 `recycling-for-kids-education-dubai`. Supervised material-literacy guide with age-based roles, a one-item lesson, a safe home station and a seven-day family project. Distinct from ART-227, which owns the family process for decluttering possessions) |
 | 48 | refill and reuse stores dubai | Informational | Low | 5 | Not Published |
 | 49 | sustainability certifications for waste companies | Informational | Low | 5 | Not Published |
 | 50 | measuring your household waste footprint | Informational | Low | 5 | Not Published |

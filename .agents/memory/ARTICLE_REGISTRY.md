@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 242 |
-| Published Articles | 242 |
+| Total Articles | 245 |
+| Published Articles | 245 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 43.0% (215 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 43.6% (218 / 500) |
 
 **Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 242 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **215** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 215/500 as the honest "roadmap progress" figure; use 242 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 245 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **218** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 218/500 as the honest "roadmap progress" figure; use 245 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -292,6 +292,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-240 | how to move a fridge safely | how-to-move-a-fridge-safely | C03 | Published | 2026-09-28 | 2026-09-28 | 1,297 |
 | ART-241 | waste disposal for large families | waste-disposal-for-large-families-dubai | C06 | Published | 2026-09-28 | 2026-09-28 | 1,184 |
 | ART-242 | waste disposal during summer in dubai | waste-disposal-during-summer-dubai | C06 | Published | 2026-09-28 | 2026-09-28 | 1,242 |
+| ART-243 | waste disposal terminology explained | waste-disposal-terminology-explained | C06 | Published | 2026-09-29 | 2026-09-29 | 1,213 |
+| ART-244 | circular economy in the uae | circular-economy-in-the-uae | C07 | Published | 2026-09-29 | 2026-09-29 | 1,172 |
+| ART-245 | recycling for kids education dubai | recycling-for-kids-education-dubai | C07 | Published | 2026-09-29 | 2026-09-29 | 1,187 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -9136,6 +9139,94 @@ Each image was re-encoded from an existing `public/blog/` asset to 1280×720 Web
 | ART-242 Inline | Yellow lidded bin held in deep shade beside a tree | Reused from `what-to-do-if-waste-is-not-collected-dubai-storage.webp` (owner-authorised local-resource override) | `public/blog/waste-disposal-during-summer-dubai-shaded-bin.webp` (27KB, 1280×720) | "Yellow lidded wheelie bin standing on paving in deep shade beside a tree trunk" | `waste-disposal-during-summer-dubai-shaded-bin.webp` |
 
 **Follow-up owed:** these six local-resource overrides join the thirty earlier override assets (thirty-six in total) as candidates to replace with unique originals in a future image-generation pass.
+
+### ART-243 — waste-disposal-terminology-explained
+| Field | Value |
+|---|---|
+| Primary Keyword | waste disposal terminology explained |
+| Topic Cluster | Cluster 06 — Waste Removal & Waste Disposal (roadmap #48, Priority 5) |
+| Search Intent | Informational (definitions / practical glossary) |
+| URL / Slug | `/blog/waste-disposal-terminology-explained` |
+| Status | Published |
+| Publication Date | 2026-09-29 |
+| Last Updated Date | 2026-09-29 |
+| Internal Links Added | 1 in-body (`/blog/what-is-bulky-waste`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, garbage-removal-dubai, furniture-removal-dubai |
+| Related Area Pages | downtown-dubai, dubai-marina, jumeirah, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/waste-disposal-terminology-explained-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Waste Disposal Terminology Explained \| Dubai Guide (50 chars) |
+| Meta Description | Understand waste disposal terminology in plain English, from junk and bulky waste to segregation, recycling, recovery, contamination and collection. (148 chars) |
+| Word Count | 1,213 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C06 #48 and verified unclaimed at title, slug, `seoTitle`, tag and dedicated-heading level. The article is a working vocabulary guide rather than another disposal-route article: it separates waste/rubbish/garbage/junk, general/bulky/separate-route material, reuse/recycling/recovery/disposal, segregation/contamination/residue, and collection/removal/clearance. Route detail is handed to ART-197, ART-198 and ART-097 through related links. No colour convention, authority rule or universal destination is asserted. |
+
+### ART-244 — circular-economy-in-the-uae
+| Field | Value |
+|---|---|
+| Primary Keyword | circular economy in the uae |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #45, Priority 5) |
+| Search Intent | Informational (concept / practical application) |
+| URL / Slug | `/blog/circular-economy-in-the-uae` |
+| Status | Published |
+| Publication Date | 2026-09-29 |
+| Last Updated Date | 2026-09-29 |
+| Internal Links Added | 2 in-body (`/blog/donation-vs-recycling-which-is-better`, `/services/waste-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, furniture-removal-dubai, appliance-disposal-dubai |
+| Related Area Pages | downtown-dubai, dubai-marina, jlt, business-bay |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/circular-economy-in-the-uae-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Circular Economy in the UAE \| Practical Guide (45 chars) |
+| Meta Description | Learn how circular economy principles apply in UAE homes and businesses through prevention, repair, reuse, resale, refurbishment and cleaner recycling. (151 chars) |
+| Word Count | 1,172 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #45. Verified no prior title, slug, `seoTitle`, tag or dedicated heading owns the circular-economy concept. ART-197 compares downstream treatment routes and ART-204 chooses between donation and recycling; ART-244 begins upstream and owns the value-preservation sequence from prevention and maintenance through whole-item reuse, refurbishment, recycling and honest residue. UAE relevance comes from furnished rentals, moves, limited storage and heat-sensitive condition, not unverified policy targets, statistics or authority claims. |
+
+### ART-245 — recycling-for-kids-education-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | recycling for kids education dubai |
+| Topic Cluster | Cluster 07 — Recycling & Sustainable Disposal (roadmap #47, Priority 5) |
+| Search Intent | Informational (family education / activity guide) |
+| URL / Slug | `/blog/recycling-for-kids-education-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-29 |
+| Last Updated Date | 2026-09-29 |
+| Internal Links Added | 2 in-body (`/blog/waste-segregation-at-home-dubai`, `/blog/how-to-declutter-with-kids-at-home-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | waste-removal-dubai, junk-removal-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, arabian-ranches, the-springs |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/recycling-for-kids-education-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Recycling for Kids in Dubai \| Practical Learning Guide (54 chars) |
+| Meta Description | Teach children recycling in Dubai with safe sorting games, age-based roles, a one-item material lesson, clean-container habits and a weekly family routine. (155 chars) |
+| Word Count | 1,187 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C07 #47 and distinct from ART-227 `how-to-declutter-with-kids-at-home-dubai`: ART-227 owns the behaviour and family decision process around a child's possessions, while ART-245 owns recycling education, material identification, actual-route checking, a supervised home station and a seven-day counting project. Safety boundaries keep glass, batteries, electronics, chemicals, sharp objects, dirty waste and unknown containers adult-only. No universal bin-colour convention is claimed. |
+
+**QA Gate Result (§42) — ART-243/244/245:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by a clean production build with the three new routes in the build output. The first gate run caught six content defects plus the expected missing-registry-block notice: two banned style words, one unresolved related-service slug, one short meta title and two excess em dashes. Those defects were corrected before the final run.
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases and 0 banned CTA phrases. All slugs, titles, meta titles, meta descriptions and image paths are unique across all 245 articles, and no FAQ question duplicates one on another article. Every internal link resolves through the gate. Quick-answer word counts: 51 / 52 / 51. H2 counts: 6 / 7 / 7; FAQ counts: 7 / 7 / 7; inline images: 1 / 1 / 1. Word counts: 1,213 / 1,172 / 1,187. Publication and update dates are the real authoring date, 2026-09-29.
+
+**Image Sourcing Report (§40, requirement 15) — ART-243/244/245:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** The site owner explicitly instructed that images not be outsourced and that relevant images from existing available resources be used, authorising the same local-reuse override as the preceding batches.
+
+Each image was re-encoded from an existing `public/blog/` asset to 1280×720 WebP at quality 82 under a unique slug-based filename. Every final crop was inspected after conversion, and the alt text describes that crop. Per-article URLs, the two-image count and the OG/Twitter featured-file rule all hold.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-243 Featured | Woman comparing food peelings with plastic packaging | Reused from `dubai-waste-disposal-rules-separating-streams.webp` (owner-authorised local-resource override) | `public/blog/waste-disposal-terminology-explained-featured.webp` (45KB, 1280×720) | "Woman comparing food peelings with plastic packaging to decide which waste stream each material belongs in" | `waste-disposal-terminology-explained-featured.webp` |
+| ART-243 Inline | Household wheelie bin beside oversized sofa and mattress | Reused from `what-is-bulky-waste-comparison.webp` (owner-authorised local-resource override) | `public/blog/waste-disposal-terminology-explained-bulky-comparison.webp` (124KB, 1280×720) | "Green household wheelie bin beside an oversized sofa and upright mattress outside a Dubai villa" | `waste-disposal-terminology-explained-bulky-comparison.webp` |
+| ART-244 Featured | Dubai apartment with reusable goods and separated dry materials | Reused from `donation-vs-recycling-which-is-better-featured.webp` (owner-authorised local-resource override) | `public/blog/circular-economy-in-the-uae-featured.webp` (112KB, 1280×720) | "Dubai apartment with reusable furniture, folded clothing, cardboard, glass bottles and metal cans arranged for different next uses" | `circular-economy-in-the-uae-featured.webp` |
+| ART-244 Inline | Measuring a cabinet front for a safe furniture refresh | Reused from `furniture-upcycling-ideas-dubai-refresh.webp` (owner-authorised local-resource override) | `public/blog/circular-economy-in-the-uae-furniture-refresh.webp` (105KB, 1280×720) | "Hands measuring a wooden cabinet front beside replacement handles and simple furniture-refresh materials" | `circular-economy-in-the-uae-furniture-refresh.webp` |
+| ART-245 Featured | Parent and child sorting toys in a Dubai apartment | Reused from `how-to-declutter-with-kids-at-home-dubai-featured.webp` (owner-authorised local-resource override) | `public/blog/recycling-for-kids-education-dubai-featured.webp` (100KB, 1280×720) | "Parent and young child sorting toys together on the rug of a bright Dubai apartment living room" | `recycling-for-kids-education-dubai-featured.webp` |
+| ART-245 Inline | Clean food cans and aluminium tray for a material lesson | Reused from `waste-segregation-at-home-dubai-rinsed-containers.webp` (owner-authorised local-resource override) | `public/blog/recycling-for-kids-education-dubai-clean-containers.webp` (42KB, 1280×720) | "Clean empty steel food cans and an aluminium tray ready for a supervised children's material lesson" | `recycling-for-kids-education-dubai-clean-containers.webp` |
+
+**Follow-up owed:** these six local-resource overrides join the thirty-six earlier override assets (forty-two in total) as candidates to replace with unique originals in a future image-generation pass.
 
 ---
 
