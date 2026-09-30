@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "waste-disposal-terminology-explained",
-  "circular-economy-in-the-uae",
-  "recycling-for-kids-education-dubai",
+  "decluttering-a-bathroom-dubai",
+  "decluttering-digital-clutter-dubai",
+  "20-20-rule-for-decluttering-dubai",
 ];
 
 const SOURCE_IDS = {};

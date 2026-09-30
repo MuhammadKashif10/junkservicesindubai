@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 245 |
-| Remaining (Not Published) | 282 |
-| Completion percentage | 46.5% |
+| Published | 248 |
+| Remaining (Not Published) | 279 |
+| Completion percentage | 47.1% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 282 remain after the latest 2026-09-29 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 279 remain after the latest 2026-09-30 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 181 |
+| Informational + Comparison remaining | 178 |
 
-Completion % = Published ÷ (Published + Remaining) = 245 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-29.
+Completion % = Published ÷ (Published + Remaining) = 248 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-30.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (218/500 = 43.6%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 46.5% is "how much of everything we've
-ever identified is live," the registry's 43.6% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (221/500 = 44.2%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 47.1% is "how much of everything we've
+ever identified is live," the registry's 44.2% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2622,6 +2622,13 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - Updated Summary: Published 242→245, Remaining 285→282, Completion 45.9%→46.5% (245/527). Registry roadmap progress updated from 215/500 (43.0%) to 218/500 (43.6%).
   - **Next up:** Priority 5 continues in Cluster 07 with #48 `refill and reuse stores dubai` (requires verified current third-party store data), #49 `sustainability certifications for waste companies` (requires current standards verification), then #50 `measuring your household waste footprint`.
 
+- **2026-09-30** — Published ART-246 `decluttering-a-bathroom-dubai` (**C08 #38**), ART-247 `decluttering-digital-clutter-dubai` (**C08 #39**) and ART-248 `20-20-rule-for-decluttering-dubai` (**C08 #40**), all Informational, Priority 5 and dated on the authoring date.
+  - **Selection reasoning:** C07 #48 `refill and reuse stores dubai` and C07 #49 `sustainability certifications for waste companies` were blocked on verification grounds, matching the treatment of C07 #34, #35 and #44. C07 #50 `measuring your household waste footprint` was blocked by ART-199's dedicated domestic-waste-audit H2 and ART-241's seven-day audit. That closed Cluster 07, so selection moved to Cluster 08, where #38, #39 and #40 were the next open rows with no dedicated prior coverage. C08 #41 `one in one out rule explained` was checked in the same pass and blocked by dedicated H2s in ART-225 and ART-227.
+  - **Distinct intent:** ART-246 completes the room series (ART-216/217/222/223/224) for the bathroom and states that fixed fittings are outside a declutter. ART-247 is the only article on non-paper, non-keepsake digital material and keeps hardware disposal brief, handing it to ART-146 and ART-137. ART-248 owns the 20/20 rule and mentions one-in, one-out only in passing.
+  - **Images:** the owner explicitly instructed that images must not be outsourced and that images from existing available resources be used. Six local `public/blog/` assets, none previously used as an override source, were re-encoded to 1280×720 WebP under unique article-specific filenames, exactly two per article. This is an owner-authorised override of the default unique-source requirement and adds no external image source.
+  - Updated Summary: Published 245→248, Remaining 282→279, Completion 46.5%→47.1% (248/527). Informational + Comparison remaining 181→178. Registry roadmap progress updated from 218/500 (43.6%) to 221/500 (44.2%).
+  - **Next up:** Priority 5 continues in Cluster 08 with #42 `seasonal decluttering schedule` (check against the article carrying the tag `seasonal decluttering Dubai` and ART-151's seasonal phases first), #43 `why decluttering feels hard` (check against ART-229 and ART-231), then #44 `overcoming attachment to possessions` (check against ART-226).
+
 ---
 
 ## Cannibalization guardrails
@@ -3221,9 +3228,9 @@ feeds link equity upward into Clusters 01, 02 and 06.
 | 45 | circular economy in the uae | Informational | Low | 5 | Published (shipped 2026-09-29 as ART-244 `circular-economy-in-the-uae`. Practical household and small-business guide to prevention, maintenance, reuse, refurbishment, clean recycling and honest residue. Avoids volatile policy targets and does not promise universal downstream outcomes) |
 | 46 | landfill diversion explained | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-29** — ART-197 `landfill-vs-incineration-vs-recycling` already explains landfill avoidance through prevention, reuse, recycling and controlled treatment, with route inputs, outputs, residuals and a full waste-hierarchy section. **Suppression candidate**, expansion candidate for ART-197) |
 | 47 | recycling for kids education dubai | Informational | Low | 5 | Published (shipped 2026-09-29 as ART-245 `recycling-for-kids-education-dubai`. Supervised material-literacy guide with age-based roles, a one-item lesson, a safe home station and a seven-day family project. Distinct from ART-227, which owns the family process for decluttering possessions) |
-| 48 | refill and reuse stores dubai | Informational | Low | 5 | Not Published |
-| 49 | sustainability certifications for waste companies | Informational | Low | 5 | Not Published |
-| 50 | measuring your household waste footprint | Informational | Low | 5 | Not Published |
+| 48 | refill and reuse stores dubai | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-30 on verification grounds** — an honest answer requires current third-party store names, locations, stock and refill terms, which change often. Do not publish without verified current store data and owner sign-off) |
+| 49 | sustainability certifications for waste companies | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-30 on verification grounds** — the query needs current certification standards, UAE licensing context and which bodies issue what, and risks implying certifications this business has not confirmed. Do not publish without verified sources and owner sign-off) |
+| 50 | measuring your household waste footprint | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-30** — ART-199 `how-to-reduce-household-waste-dubai` carries the dedicated H2 `Conducting a Domestic Waste Audit: Finding What Fills Your Bins` and a seven-day audit takeaway, and ART-241 owns a seven-day family volume audit. A third page would repeat both. **Suppression candidate** pointing at ART-199) |
 
 ### Cluster 08 — Decluttering & Home Organisation
 Pillar: `/decluttering-services-dubai/` (**not yet built**). Phase 3, Days 176–200. Top-of-funnel demand capture —
@@ -3268,10 +3275,10 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 35 | hoarding vs clutter difference | Informational | Medium | 4 | Published (shipped 2026-09-23 as ART-230 `hoarding-vs-clutter-difference`. Owns the definition and support boundary: function, distress, persistence, consent and why forced clear-outs are not treatment. Distinct from ART-077, which owns removal logistics and makes no clinical claim) |
 | 36 | decluttering mistakes to avoid | Informational | Medium | 4 | Published (shipped 2026-09-24 as ART-231 `decluttering-mistakes-to-avoid-dubai`. Owns the sorting-phase errors in an occupied home, before / during / after the decisions, plus a restart sequence for a stalled declutter. Distinct from ART-193, which owns removal-day mistakes, and ART-202, which owns bin and waste-stream mistakes) |
 | 37 | decluttering for better resale value | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-24** — both readings are owned. Property-sale reading: ART-081 `property-clearance-before-sale-dubai` carries **"pre-sale decluttering Dubai" as a verbatim tag**, the same criterion that blocked C02 #39 and C02 #42, and its quickAnswer and H2s cover the light declutter before photography and viewings. Item-resale reading: ART-154 `selling-decluttered-items-dubai` owns what sells, where and at what price. **Expansion candidate for ART-081**) |
-| 38 | decluttering a bathroom | Informational | Low | 5 | Not Published |
-| 39 | decluttering digital clutter | Informational | Low | 5 | Not Published |
-| 40 | the 20 20 rule for decluttering | Informational | Low | 5 | Not Published |
-| 41 | one in one out rule explained | Informational | Low | 5 | Not Published |
+| 38 | decluttering a bathroom | Informational | Low | 5 | Published (shipped 2026-09-30 as ART-246 `decluttering-a-bathroom-dubai`. Zone-by-zone room guide owning open-jar symbols, a product condition table, heat and steam effects, under-sink chemical safety, towel holdings and separate routes for medicines, aerosols, grooming devices and blades. ART-151 carries only three bathroom bullets) |
+| 39 | decluttering digital clutter | Informational | Low | 5 | Published (shipped 2026-09-30 as ART-247 `decluttering-digital-clutter-dubai`. Backup-first guide to photos, WhatsApp media, files, email, subscriptions and account recovery numbers, ending with a short device-wipe section that hands handsets to ART-146 and drives to ART-137) |
+| 40 | the 20 20 rule for decluttering | Informational | Low | 5 | Published (shipped 2026-09-30 as ART-248 `20-20-rule-for-decluttering-dubai`. Definition, one-session procedure, a tower-versus-villa-community adjustment table, exclusion list and waste-avoidance guidance. No AED conversion given) |
+| 41 | one in one out rule explained | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-30** — ART-225 `decluttering-with-limited-storage-dubai` carries the dedicated H2 `Establishing a One-In, One-Out Household Discipline` plus a matching FAQ, and ART-227 carries the dedicated H2 `The One-In, One-Out Rule for Birthdays and Holidays`. **Suppression candidate** pointing at ART-225) |
 | 42 | seasonal decluttering schedule | Informational | Low | 5 | Not Published |
 | 43 | why decluttering feels hard | Informational | Low | 5 | Not Published |
 | 44 | overcoming attachment to possessions | Informational | Low | 5 | Not Published |

@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 245 |
-| Published Articles | 245 |
+| Total Articles | 248 |
+| Published Articles | 248 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 43.6% (218 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 44.2% (221 / 500) |
 
 **Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 245 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **218** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 218/500 as the honest "roadmap progress" figure; use 245 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 248 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **221** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 221/500 as the honest "roadmap progress" figure; use 248 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -295,6 +295,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-243 | waste disposal terminology explained | waste-disposal-terminology-explained | C06 | Published | 2026-09-29 | 2026-09-29 | 1,213 |
 | ART-244 | circular economy in the uae | circular-economy-in-the-uae | C07 | Published | 2026-09-29 | 2026-09-29 | 1,172 |
 | ART-245 | recycling for kids education dubai | recycling-for-kids-education-dubai | C07 | Published | 2026-09-29 | 2026-09-29 | 1,187 |
+| ART-246 | decluttering a bathroom | decluttering-a-bathroom-dubai | C08 | Published | 2026-09-30 | 2026-09-30 | 1,395 |
+| ART-247 | decluttering digital clutter | decluttering-digital-clutter-dubai | C08 | Published | 2026-09-30 | 2026-09-30 | 1,263 |
+| ART-248 | the 20 20 rule for decluttering | 20-20-rule-for-decluttering-dubai | C08 | Published | 2026-09-30 | 2026-09-30 | 1,229 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -9227,6 +9230,94 @@ Each image was re-encoded from an existing `public/blog/` asset to 1280×720 Web
 | ART-245 Inline | Clean food cans and aluminium tray for a material lesson | Reused from `waste-segregation-at-home-dubai-rinsed-containers.webp` (owner-authorised local-resource override) | `public/blog/recycling-for-kids-education-dubai-clean-containers.webp` (42KB, 1280×720) | "Clean empty steel food cans and an aluminium tray ready for a supervised children's material lesson" | `recycling-for-kids-education-dubai-clean-containers.webp` |
 
 **Follow-up owed:** these six local-resource overrides join the thirty-six earlier override assets (forty-two in total) as candidates to replace with unique originals in a future image-generation pass.
+
+### ART-246 — decluttering-a-bathroom-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering a bathroom |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #38, Priority 5) |
+| Search Intent | Informational (room-level how-to) |
+| URL / Slug | `/blog/decluttering-a-bathroom-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-30 |
+| Last Updated Date | 2026-09-30 |
+| Internal Links Added | 6 in-body (`/areas/jlt`, `/areas/dubai-marina`, `/blog/hazardous-household-waste-disposal-dubai`, `/blog/textile-recycling-dubai`, `/blog/battery-disposal-dubai`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, garbage-removal-dubai, house-clearance-dubai |
+| Related Area Pages | dubai-marina, jlt, downtown-dubai, arabian-ranches |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-a-bathroom-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering a Bathroom in Dubai \| Shelf-by-Shelf Guide (55 chars) |
+| Meta Description | Declutter a Dubai bathroom in one session: read product dates and open-jar symbols, clear heat-worn toiletries, sort under-sink chemicals and set towel numbers. (160 chars) |
+| Word Count | 1,395 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #38. The only prior bathroom coverage is three bullets under ART-151 `room-by-room-decluttering-guide-dubai`'s "Zone 1: Entryways and Bathrooms" H2 and a line in its seasonal phase list, which is not a dedicated treatment. Completes the room series beside ART-216 (home office), ART-217 (kids' room), ART-222 (bedroom), ART-223 (kitchen) and ART-224 (wardrobe). Owns the period-after-opening symbol, a condition table by product type, heat and steam effects in windowless tower bathrooms, under-sink chemical safety, towel holdings and the separate route for medicines, aerosols, grooming devices, blades and glass. Scope boundary stated explicitly: vanities, wall-fixed mirrors, basins and shower screens are fit-out, not declutter. No pharmacy take-back scheme is named; readers are told to ask their pharmacy. |
+
+### ART-247 — decluttering-digital-clutter-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering digital clutter |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #39, Priority 5) |
+| Search Intent | Informational (process guide) |
+| URL / Slug | `/blog/decluttering-digital-clutter-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-30 |
+| Last Updated Date | 2026-09-30 |
+| Internal Links Added | 5 in-body (`/blog/decluttering-sentimental-items-dubai`, `/blog/decluttering-paperwork-and-documents-dubai`, `/blog/mobile-phone-recycling-dubai`, `/blog/data-destruction-office-electronics-dubai`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, appliance-disposal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, dubai-internet-city, jlt, dubai-marina |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/decluttering-digital-clutter-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering Digital Clutter \| Dubai Household Guide (52 chars) |
+| Meta Description | Clear digital clutter safely: back up first, then sort photos, WhatsApp media, files, email and old accounts, and wipe old phones and drives before recycling. (158 chars) |
+| Word Count | 1,263 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #39; no prior article covers photo libraries, messaging media, inboxes, subscriptions or account recovery. ART-221 only checks scanned copies of paper, and ART-226 only digitises keepsakes. Owns the backup-first order, WhatsApp auto-download and storage-manager controls, a remove/keep/time table for files, email and subscriptions, and moving verification codes off old UAE or home-country numbers before cancelling them. The hardware section is deliberately short and hands handsets to ART-146 `mobile-phone-recycling-dubai` and drives to ART-137 `data-destruction-office-electronics-dubai`. The in-body collection link points at Junk Removal, not Appliance Disposal, because that service page is scoped to household appliances. |
+
+### ART-248 — 20-20-rule-for-decluttering-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | the 20 20 rule for decluttering |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #40, Priority 5) |
+| Search Intent | Informational (definition / method) |
+| URL / Slug | `/blog/20-20-rule-for-decluttering-dubai` |
+| Status | Published |
+| Publication Date | 2026-09-30 |
+| Last Updated Date | 2026-09-30 |
+| Internal Links Added | 5 in-body (`/blog/decluttering-a-kitchen-dubai`, `/blog/donating-decluttered-items-dubai`, `/services/junk-removal-dubai`, `/blog/four-box-decluttering-method-dubai`, `/blog/konmari-method-explained-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, jlt, arabian-ranches, dubai-south |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/20-20-rule-for-decluttering-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | The 20/20 Rule for Decluttering \| Dubai Practical Guide (55 chars) |
+| Meta Description | Learn the 20/20 rule for decluttering: when a just-in-case item can go, how to adapt the time and price limits in Dubai, and which items it should never cover. (159 chars) |
+| Word Count | 1,229 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #40; zero prior mentions of the rule anywhere on the site. Attributed to The Minimalists (Joshua Fields Millburn and Ryan Nicodemus), which is stable, widely documented knowledge; no external link was added. The dollar figure is kept as the original's and no AED conversion is given (site convention, enforced by the gate); readers set their own small local threshold. Owns the one-session procedure, a tower-versus-villa-community table for the twenty-minute test, the exclusion list (safety, medical, documents, sentimental, matching spare parts, planned use, hard-to-source) and a dated holding box. One-in, one-out is mentioned only in passing because ART-225 and ART-227 already carry dedicated H2s on it. |
+
+**QA Gate Result (§42) — ART-246/247/248:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by a clean production build with the three new routes in the build output. The first gate run reported only the expected missing-registry-block notice; no content defect was found.
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases and no AED figure. All slugs, titles, meta titles, meta descriptions and image paths are unique across all 248 articles, and no FAQ question duplicates one on another article. Every internal link resolves through the gate. Quick-answer word counts: 54 / 52 / 56. H2 counts: 7 / 7 / 7; FAQ counts: 7 / 6 / 6; inline images: 1 / 1 / 1. Word counts: 1,395 / 1,263 / 1,229. Publication and update dates are the real authoring date, 2026-09-30.
+
+**Image Sourcing Report (§40, requirement 15) — ART-246/247/248:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** The site owner explicitly instructed at the start of the session that images must not be outsourced and that images from existing available resources be used, authorising the same local-reuse override as the preceding batches. No image-generation tool was available in the session.
+
+Each image was re-encoded from an existing `public/blog/` asset (1280×720 centre crop, WebP q82, via `sharp`) under a unique slug-based filename. None of the six sources had been used as an override source before, and none is itself an override copy. Every final crop was reviewed on a contact sheet after conversion, and each alt text describes that crop. No existing asset shows a real bathroom, so the bathroom pair uses the closest honest scenes (a row of toiletry and cleaning bottles, and a caddy of cleaning products) with alt text that does not claim a bathroom setting.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-246 Featured | Row of coloured plastic toiletry and cleaning bottles on a counter | Reused from `hazardous-household-waste-disposal-dubai-featured.webp` (owner-authorised local-resource override) | `public/blog/decluttering-a-bathroom-dubai-featured.webp` (18KB, 1280×720) | "Row of brightly coloured plastic toiletry and cleaning bottles lined up along a grey counter against a pale wall" | `decluttering-a-bathroom-dubai-featured.webp` |
+| ART-246 Inline | Caddy of cleaning bottles and spray cans | Reused from `end-of-tenancy-cleaning-and-clearance-dubai-cleaning-supplies.webp` (owner-authorised local-resource override) | `public/blog/decluttering-a-bathroom-dubai-cleaning-caddy.webp` (45KB, 1280×720) | "Plastic caddy packed with pink, orange, turquoise and white cleaning bottles and spray cans" | `decluttering-a-bathroom-dubai-cleaning-caddy.webp` |
+| ART-247 Featured | Pile of old mobile phones on a wooden table | Reused from `mobile-phone-recycling-dubai-featured.webp` (owner-authorised local-resource override) | `public/blog/decluttering-digital-clutter-dubai-featured.webp` (161KB, 1280×720) | "Dozens of old mobile phones of different makes and colours spread across a worn wooden table" | `decluttering-digital-clutter-dubai-featured.webp` |
+| ART-247 Inline | Two opened hard disk drives | Reused from `data-destruction-office-electronics-dubai-featured.webp` (owner-authorised local-resource override) | `public/blog/decluttering-digital-clutter-dubai-old-hard-drives.webp` (67KB, 1280×720) | "Two opened hard disk drives on a white surface, one showing its green circuit board and connector pins" | `decluttering-digital-clutter-dubai-old-hard-drives.webp` |
+| ART-248 Featured | Garage shelving of stored just-in-case items | Reused from `garage-clean-out-dubai-stored-items.webp` (owner-authorised local-resource override) | `public/blog/20-20-rule-for-decluttering-dubai-featured.webp` (70KB, 1280×720) | "Metal shelving unit in a dim garage stacked with toolboxes, a silver carry case, lamps and assorted stored items" | `20-20-rule-for-decluttering-dubai-featured.webp` |
+| ART-248 Inline | Keep, donate and discard boxes on a wooden floor | Reused from `how-to-declutter-your-home-dubai-sorting-boxes.webp` (owner-authorised local-resource override) | `public/blog/20-20-rule-for-decluttering-dubai-sorting-boxes.webp` (59KB, 1280×720) | "Three cardboard boxes labelled keep, donate and discard on a wooden floor, each filled with sorted household items" | `20-20-rule-for-decluttering-dubai-sorting-boxes.webp` |
+
+**Follow-up owed:** these six local-resource overrides join the forty-two earlier override assets (forty-eight in total) as candidates to replace with unique originals in a future image-generation pass.
 
 ---
 
