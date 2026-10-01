@@ -33,21 +33,21 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 248 |
-| Remaining (Not Published) | 279 |
-| Completion percentage | 47.1% |
+| Published | 251 |
+| Remaining (Not Published) | 276 |
+| Completion percentage | 47.6% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 279 remain after the latest 2026-09-30 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 276 remain after the latest 2026-10-01 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 178 |
+| Informational + Comparison remaining | 175 |
 
-Completion % = Published ÷ (Published + Remaining) = 248 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-09-30.
+Completion % = Published ÷ (Published + Remaining) = 251 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-01.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (221/500 = 44.2%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 47.1% is "how much of everything we've
-ever identified is live," the registry's 44.2% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (224/500 = 44.8%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions — this file's 47.6% is "how much of everything we've
+ever identified is live," the registry's 44.8% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2629,6 +2629,13 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - Updated Summary: Published 245→248, Remaining 282→279, Completion 46.5%→47.1% (248/527). Informational + Comparison remaining 181→178. Registry roadmap progress updated from 218/500 (43.6%) to 221/500 (44.2%).
   - **Next up:** Priority 5 continues in Cluster 08 with #42 `seasonal decluttering schedule` (check against the article carrying the tag `seasonal decluttering Dubai` and ART-151's seasonal phases first), #43 `why decluttering feels hard` (check against ART-229 and ART-231), then #44 `overcoming attachment to possessions` (check against ART-226).
 
+- **2026-10-01** — Published ART-249 `why-decluttering-feels-hard` (**C08 #43**), ART-250 `how-to-declutter-fast-before-guests-dubai` (**C08 #45**) and ART-251 `15-minute-daily-decluttering-habit` (**C08 #46**), all Informational, Priority 5 and dated on the authoring date.
+  - **Selection reasoning:** C08 #42 `seasonal decluttering schedule` was blocked by ART-152's verbatim `seasonal decluttering Dubai` tag and phased seasonal structure. C08 #43 was open: ART-150 has only a short decision-fatigue H2, and ART-229/231 own capacity and procedural mistakes, not reasons. C08 #44 `overcoming attachment to possessions` is a near-synonym of #43 and was blocked to avoid same-batch self-cannibalization, with ART-226 owning keepsake attachment. C08 #45 and #46 were the next open rows.
+  - **Distinct intent:** ART-249 explains why decisions stall and gives a fix per reason. ART-250 is an urgent, guest-route-only reset that hands bigger hosting preparation to ART-228. ART-251 is daily maintenance of a sorted home, not a sorting sprint (ART-227) or an overwhelm starting point (ART-229).
+  - **Images:** the owner explicitly instructed that images must not be outsourced and that relevant images from existing available resources be used. Six local `public/blog/` assets, none previously used as an override source, were re-encoded to 1280×720 WebP under unique article-specific filenames, exactly two per article. Owner-authorised override; no external image source.
+  - Updated Summary: Published 248→251, Remaining 279→276, Completion 47.1%→47.6% (251/527). Informational + Comparison remaining 178→175. Registry roadmap progress updated from 221/500 (44.2%) to 224/500 (44.8%).
+  - **Next up:** Priority 5 continues in Cluster 08 with #47 `decluttering apps and trackers` (likely blocked on verification grounds: current third-party app names and features), #48 `how much clutter costs you` (check against ART-215 and `renting-storage-vs-disposing-dubai` first), #49 `clutter free home maintenance habits` (check against ART-251 first; likely blocked), then #50 `decluttering for a new baby`.
+
 ---
 
 ## Cannibalization guardrails
@@ -3279,11 +3286,11 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 39 | decluttering digital clutter | Informational | Low | 5 | Published (shipped 2026-09-30 as ART-247 `decluttering-digital-clutter-dubai`. Backup-first guide to photos, WhatsApp media, files, email, subscriptions and account recovery numbers, ending with a short device-wipe section that hands handsets to ART-146 and drives to ART-137) |
 | 40 | the 20 20 rule for decluttering | Informational | Low | 5 | Published (shipped 2026-09-30 as ART-248 `20-20-rule-for-decluttering-dubai`. Definition, one-session procedure, a tower-versus-villa-community adjustment table, exclusion list and waste-avoidance guidance. No AED conversion given) |
 | 41 | one in one out rule explained | Informational | Low | 5 | Not Published (**checked and blocked 2026-09-30** — ART-225 `decluttering-with-limited-storage-dubai` carries the dedicated H2 `Establishing a One-In, One-Out Household Discipline` plus a matching FAQ, and ART-227 carries the dedicated H2 `The One-In, One-Out Rule for Birthdays and Holidays`. **Suppression candidate** pointing at ART-225) |
-| 42 | seasonal decluttering schedule | Informational | Low | 5 | Not Published |
-| 43 | why decluttering feels hard | Informational | Low | 5 | Not Published |
-| 44 | overcoming attachment to possessions | Informational | Low | 5 | Not Published |
-| 45 | how to declutter fast before guests | Informational | Low | 5 | Not Published |
-| 46 | 15 minute daily decluttering habit | Informational | Low | 5 | Not Published |
+| 42 | seasonal decluttering schedule | Informational | Low | 5 | Not Published (**checked and blocked 2026-10-01** — ART-152 `spring-cleaning-checklist-dubai` carries **"seasonal decluttering Dubai" as a verbatim tag**, the same criterion that blocked C08 #37, C02 #39 and C02 #42, and is built as a phased seasonal reset. **Suppression candidate**, expansion candidate for ART-152 as a year-round calendar section) |
+| 43 | why decluttering feels hard | Informational | Low | 5 | Published (shipped 2026-10-01 as ART-249 `why-decluttering-feels-hard`. Owns the seven reasons letting go is hard, a reason-to-fix table and Dubai-specific friction, with a clinical boundary to ART-230/229. ART-150 carries only a short decision-fatigue H2) |
+| 44 | overcoming attachment to possessions | Informational | Low | 5 | Not Published (**checked and blocked 2026-10-01** — near-synonym of #43, deliberately not taken in the same batch to avoid self-cannibalization. ART-249 `why-decluttering-feels-hard` names the attachment reasons (money, ownership, givers, hoped-for self) with a fix for each, and ART-226 `decluttering-sentimental-items-dubai` owns separating the memory from the object. **Suppression candidate** pointing at ART-249) |
+| 45 | how to declutter fast before guests | Informational | Low | 5 | Published (shipped 2026-10-01 as ART-250 `how-to-declutter-fast-before-guests-dubai`. Guest-route principle, 60-minute timed table, basket sweep with a two-day sort deadline and a fifteen-minute fallback. Distinct from ART-228's two-week pre-Ramadan reset) |
+| 46 | 15 minute daily decluttering habit | Informational | Low | 5 | Published (shipped 2026-10-01 as ART-251 `15-minute-daily-decluttering-habit`. Maintenance routine: 5/7/3-minute split, seven-day zone rotation, hot spots and weekly exit bag. Distinct from ART-227's sorting sprints with children and ART-229's overwhelm starting point) |
 | 47 | decluttering apps and trackers | Informational | Low | 5 | Not Published |
 | 48 | how much clutter costs you | Informational | Low | 5 | Not Published |
 | 49 | clutter free home maintenance habits | Informational | Low | 5 | Not Published |

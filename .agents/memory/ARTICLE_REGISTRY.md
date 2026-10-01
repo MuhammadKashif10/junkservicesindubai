@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 248 |
-| Published Articles | 248 |
+| Total Articles | 251 |
+| Published Articles | 251 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 44.2% (221 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 44.8% (224 / 500) |
 
 **Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 248 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **221** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 221/500 as the honest "roadmap progress" figure; use 248 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 251 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **224** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 224/500 as the honest "roadmap progress" figure; use 251 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -298,6 +298,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-246 | decluttering a bathroom | decluttering-a-bathroom-dubai | C08 | Published | 2026-09-30 | 2026-09-30 | 1,395 |
 | ART-247 | decluttering digital clutter | decluttering-digital-clutter-dubai | C08 | Published | 2026-09-30 | 2026-09-30 | 1,263 |
 | ART-248 | the 20 20 rule for decluttering | 20-20-rule-for-decluttering-dubai | C08 | Published | 2026-09-30 | 2026-09-30 | 1,229 |
+| ART-249 | why decluttering feels hard | why-decluttering-feels-hard | C08 | Published | 2026-10-01 | 2026-10-01 | 1,264 |
+| ART-250 | how to declutter fast before guests | how-to-declutter-fast-before-guests-dubai | C08 | Published | 2026-10-01 | 2026-10-01 | 1,079 |
+| ART-251 | 15 minute daily decluttering habit | 15-minute-daily-decluttering-habit | C08 | Published | 2026-10-01 | 2026-10-01 | 1,109 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -9318,6 +9321,94 @@ Each image was re-encoded from an existing `public/blog/` asset (1280×720 centr
 | ART-248 Inline | Keep, donate and discard boxes on a wooden floor | Reused from `how-to-declutter-your-home-dubai-sorting-boxes.webp` (owner-authorised local-resource override) | `public/blog/20-20-rule-for-decluttering-dubai-sorting-boxes.webp` (59KB, 1280×720) | "Three cardboard boxes labelled keep, donate and discard on a wooden floor, each filled with sorted household items" | `20-20-rule-for-decluttering-dubai-sorting-boxes.webp` |
 
 **Follow-up owed:** these six local-resource overrides join the forty-two earlier override assets (forty-eight in total) as candidates to replace with unique originals in a future image-generation pass.
+
+### ART-249 — why-decluttering-feels-hard
+| Field | Value |
+|---|---|
+| Primary Keyword | why decluttering feels hard |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #43, Priority 5) |
+| Search Intent | Informational (explanation / problem-solving) |
+| URL / Slug | `/blog/why-decluttering-feels-hard` |
+| Status | Published |
+| Publication Date | 2026-10-01 |
+| Last Updated Date | 2026-10-01 |
+| Internal Links Added | 9 in-body (`/blog/20-20-rule-for-decluttering-dubai`, `/blog/decluttering-sentimental-items-dubai`, `/blog/storage-solutions-vs-decluttering-dubai`, `/blog/packing-vs-purging-before-a-move-dubai`, `/areas/dubai-marina`, `/areas/jvc`, `/services/junk-removal-dubai`, `/blog/hoarding-vs-clutter-difference`, `/blog/decluttering-for-mental-health-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jvc, downtown-dubai, arabian-ranches |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/why-decluttering-feels-hard-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Why Decluttering Feels Hard \| Reasons and Practical Fixes (57 chars) |
+| Meta Description | Why decluttering feels hard: decision fatigue, money already spent, gifts, just-in-case worry and aspirational items, with a practical fix for each in Dubai. (157 chars) |
+| Word Count | 1,264 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #43. The only prior coverage is ART-150 `how-to-declutter-your-home-dubai`'s short H2 `Overcoming Decision Fatigue and Emotional Attachment` (two paragraphs and a four-item list). Distinct from ART-229 (capacity and a non-clinical starting routine), ART-231 (procedural mistakes) and ART-226 (keepsakes). Owns the seven named reasons, a reason / what-it-sounds-like / what-helps table and the Dubai friction list (rental moves, shipped items, storage units, tower logistics, summer travel). Behavioural ideas (decision fatigue, valuing what you own) are stated in plain language without studies, statistics or named researchers. A clinical boundary routes severe distress to ART-230 and ART-229. Deliberately absorbs the intent of C08 #44, which is blocked. |
+
+### ART-250 — how-to-declutter-fast-before-guests-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how to declutter fast before guests |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #45, Priority 5) |
+| Search Intent | Informational (urgent how-to) |
+| URL / Slug | `/blog/how-to-declutter-fast-before-guests-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-01 |
+| Last Updated Date | 2026-10-01 |
+| Internal Links Added | 5 in-body (`/blog/decluttering-before-ramadan-dubai`, `/blog/four-box-decluttering-method-dubai`, `/services/same-day-junk-removal-dubai`, `/areas/jbr`, `/areas/arabian-ranches`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | same-day-junk-removal-dubai, junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, jbr, palm-jumeirah, arabian-ranches |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/how-to-declutter-fast-before-guests-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How to Declutter Fast Before Guests \| Dubai 60-Minute Plan (58 chars) |
+| Meta Description | Declutter fast before guests: a timed one-hour plan for the entrance, living room, guest bathroom and kitchen, a basket sweep and what to sort afterwards. (154 chars) |
+| Word Count | 1,079 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #45; no prior article covers a short-notice reset. Distinct from ART-228, which owns a two-week pre-Ramadan hosting reset, and from ART-201's `Pre-Eid House Clearing` H2, which is about removing bulky furniture days in advance. Owns the guest-route principle, a six-slot 60-minute table, a labelled basket sweep with a two-day sort deadline, a fifteen-minute fallback list and safety cautions (nothing in ovens or machines; rubbish out of the home rather than onto balconies or corridors in the heat). Word count is lower than siblings because the intent is urgent and fully answered. |
+
+### ART-251 — 15-minute-daily-decluttering-habit
+| Field | Value |
+|---|---|
+| Primary Keyword | 15 minute daily decluttering habit |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #46, Priority 5) |
+| Search Intent | Informational (routine / habit guide) |
+| URL / Slug | `/blog/15-minute-daily-decluttering-habit` |
+| Status | Published |
+| Publication Date | 2026-10-01 |
+| Last Updated Date | 2026-10-01 |
+| Internal Links Added | 6 in-body (`/blog/donating-decluttered-items-dubai`, `/blog/room-by-room-decluttering-guide-dubai`, `/blog/decluttering-for-mental-health-dubai`, `/areas/jvc`, `/areas/business-bay`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, waste-removal-dubai, garbage-removal-dubai, furniture-removal-dubai |
+| Related Area Pages | jvc, business-bay, dubai-hills-estate, town-square |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | ✅ `/blog/15-minute-daily-decluttering-habit-featured.webp` — see Image Sourcing Report below |
+| Meta Title | 15-Minute Daily Decluttering Habit \| Dubai Home Routine (55 chars) |
+| Meta Description | Build a 15-minute daily decluttering habit: a three-part routine, a seven-day zone rotation, the hot spots that refill fastest and a weekly exit bag in Dubai. (158 chars) |
+| Word Count | 1,109 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #46. Distinct from ART-227's `The Fifteen-Minute Sprint Method` (a sorting sprint with children) and ART-229's ten-minute low-emotion zone (a starting point when overwhelmed): this article owns daily maintenance of an already-sorted home. Owns the 5/7/3-minute split, a seven-day zone rotation table, five hot spots, delivery-box handling, a weekly exit bag and habit-anchoring rules, with a pointer to a one-off project when maintenance is not enough. C08 #49 `clutter free home maintenance habits` must be checked against this article before it is written. |
+
+**QA Gate Result (§42) — ART-249/250/251:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by a clean production build with the three new routes in the build output. The first gate run caught three over-length meta descriptions (163 / 161 / 165 chars) plus the expected missing-registry-block notice; a banned filler word ("simply", twice) was removed before that run. All were corrected before the final run.
+
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases and no AED figure. All slugs, titles, meta titles, meta descriptions and image paths are unique across all 251 articles, and no FAQ question duplicates one on another article. Every internal link resolves through the gate. Quick-answer word counts: 59 / 53 / 55. H2 counts: 6 / 6 / 7; FAQ counts: 6 / 6 / 6; inline images: 1 / 1 / 1. Word counts: 1,264 / 1,079 / 1,109. Publication and update dates are the real authoring date, 2026-10-01.
+
+**Image Sourcing Report (§40, requirement 15) — ART-249/250/251:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** The site owner explicitly instructed at the start of the session that images must not be outsourced and that relevant images from existing available resources be used, authorising the same local-reuse override as the preceding batches. No image-generation tool was available in the session.
+
+Each image was re-encoded from an existing `public/blog/` asset (1280×720 centre crop, WebP q82, via `sharp`) under a unique slug-based filename. None of the six sources had been used as an override source before, and none is itself an override copy. Every final crop was reviewed on a contact sheet after conversion, and each alt text describes that crop. ART-251's two images come from the same original article (ART-229) and appear to be one shoot; they are used together on one article, not split across two.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-249 Featured | Overstuffed wardrobe with the door forced ajar | Reused from `decluttering-services-dubai-overflowing-wardrobe.webp` (owner-authorised local-resource override) | `public/blog/why-decluttering-feels-hard-featured.webp` (25KB, 1280×720) | "White wardrobe door left ajar because the cupboard is overstuffed with crumpled clothes and fabric" | `why-decluttering-feels-hard-featured.webp` |
+| ART-249 Inline | Wall of stacked labelled storage tubs in a villa living room | Reused from `storage-solutions-vs-decluttering-dubai-featured.webp` (owner-authorised local-resource override) | `public/blog/why-decluttering-feels-hard-stacked-storage.webp` (87KB, 1280×720) | "Tall stack of labelled clear plastic storage tubs against the wall of a bright villa living room" | `why-decluttering-feels-hard-stacked-storage.webp` |
+| ART-250 Featured | Woman carrying a basket through an apartment living room | Reused from `four-box-decluttering-method-dubai-return-round.webp` (owner-authorised local-resource override) | `public/blog/how-to-declutter-fast-before-guests-dubai-featured.webp` (77KB, 1280×720) | "Woman carrying a wicker basket of folded clothes and a notebook through a bright apartment living room with city towers outside" | `how-to-declutter-fast-before-guests-dubai-featured.webp` |
+| ART-250 Inline | Guest-ready corner sofa with cushions and throw | Reused from `commercial-vs-residential-junk-removal-dubai-apartment-living-room.webp` (owner-authorised local-resource override) | `public/blog/how-to-declutter-fast-before-guests-dubai-guest-ready-sofa.webp` (56KB, 1280×720) | "Corner sofa with neatly arranged patterned and mustard cushions and a folded throw beside a tall window in a tower apartment" | `how-to-declutter-fast-before-guests-dubai-guest-ready-sofa.webp` |
+| ART-251 Featured | Woman sorting small items into a tray and tote on a sofa | Reused from `decluttering-for-mental-health-dubai-featured.webp` (owner-authorised local-resource override) | `public/blog/15-minute-daily-decluttering-habit-featured.webp` (99KB, 1280×720) | "Woman on a sofa sorting small items into a wooden tray and a canvas tote bag in a bright apartment with a cat asleep beside her" | `15-minute-daily-decluttering-habit-featured.webp` |
+| ART-251 Inline | Hands clearing a bedside table beside a basket | Reused from `decluttering-for-mental-health-dubai-one-small-surface.webp` (owner-authorised local-resource override) | `public/blog/15-minute-daily-decluttering-habit-side-table.webp` (98KB, 1280×720) | "Hands lifting books, a glass and a cable off a bedside table into the crook of an arm beside a woven basket and lamp" | `15-minute-daily-decluttering-habit-side-table.webp` |
+
+**Follow-up owed:** these six local-resource overrides join the forty-eight earlier override assets (fifty-four in total) as candidates to replace with unique originals in a future image-generation pass.
 
 ---
 

@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "decluttering-a-bathroom-dubai",
-  "decluttering-digital-clutter-dubai",
-  "20-20-rule-for-decluttering-dubai",
+  "why-decluttering-feels-hard",
+  "how-to-declutter-fast-before-guests-dubai",
+  "15-minute-daily-decluttering-habit",
 ];
 
 const SOURCE_IDS = {};
