@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 251 |
-| Published Articles | 251 |
+| Total Articles | 254 |
+| Published Articles | 254 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 44.8% (224 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 45.4% (227 / 500) |
 
 **Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 251 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **224** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 224/500 as the honest "roadmap progress" figure; use 251 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 254 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **227** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 227/500 as the honest "roadmap progress" figure; use 254 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -301,6 +301,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-249 | why decluttering feels hard | why-decluttering-feels-hard | C08 | Published | 2026-10-01 | 2026-10-01 | 1,264 |
 | ART-250 | how to declutter fast before guests | how-to-declutter-fast-before-guests-dubai | C08 | Published | 2026-10-01 | 2026-10-01 | 1,079 |
 | ART-251 | 15 minute daily decluttering habit | 15-minute-daily-decluttering-habit | C08 | Published | 2026-10-01 | 2026-10-01 | 1,109 |
+| ART-252 | how much clutter costs you | how-much-clutter-costs-you-dubai | C08 | Published | 2026-10-02 | 2026-10-02 | 1,124 |
+| ART-253 | decluttering for a new baby | decluttering-for-a-new-baby-dubai | C08 | Published | 2026-10-02 | 2026-10-02 | 1,064 |
+| ART-254 | how much junk does an average move out create | how-much-junk-does-an-average-move-out-create-dubai | C09 | Published | 2026-10-02 | 2026-10-02 | 1,037 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -9409,6 +9412,91 @@ Each image was re-encoded from an existing `public/blog/` asset (1280×720 centr
 | ART-251 Inline | Hands clearing a bedside table beside a basket | Reused from `decluttering-for-mental-health-dubai-one-small-surface.webp` (owner-authorised local-resource override) | `public/blog/15-minute-daily-decluttering-habit-side-table.webp` (98KB, 1280×720) | "Hands lifting books, a glass and a cable off a bedside table into the crook of an arm beside a woven basket and lamp" | `15-minute-daily-decluttering-habit-side-table.webp` |
 
 **Follow-up owed:** these six local-resource overrides join the forty-eight earlier override assets (fifty-four in total) as candidates to replace with unique originals in a future image-generation pass.
+
+### ART-252 — how-much-clutter-costs-you-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how much clutter costs you |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #48, Priority 5) |
+| Search Intent | Informational (cost / lifestyle impact guide) |
+| URL / Slug | `/blog/how-much-clutter-costs-you-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-02 |
+| Last Updated Date | 2026-10-02 |
+| Internal Links Added | 10 in-body (`/areas/downtown-dubai`, `/areas/dubai-marina`, `/areas/jvc`, `/areas/business-bay`, `/services/junk-removal-dubai`, `/blog/15-minute-daily-decluttering-habit`, `/blog/storage-solutions-vs-decluttering-dubai`, `/blog/renting-storage-vs-disposing-dubai`, `/services/furniture-removal-dubai`, `/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, waste-removal-dubai |
+| Related Area Pages | dubai-marina, downtown-dubai, jvc, business-bay |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/how-much-clutter-costs-you-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How Much Clutter Costs You in a Dubai Home \| Hidden Costs (57 chars) |
+| Meta Description | Clutter in a Dubai home costs real money through unused floor space, duplicate shopping, higher moving bills, and cooling waste. Here is the full financial impact. (156 chars) |
+| Word Count | 1,124 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #48. Differentiated from ART-215 (organizing containers vs decluttering) and ART-140 (external storage unit fees vs disposal) by owning the ongoing hidden domestic financial penalty: dead lease square footage, duplicate purchases, relocation surcharges, AC airflow disruption, and wasted time. Zero AED figures used per site convention. |
+
+### ART-253 — decluttering-for-a-new-baby-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering for a new baby |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #50, Priority 5) |
+| Search Intent | Informational (pre-arrival preparation guide) |
+| URL / Slug | `/blog/decluttering-for-a-new-baby-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-02 |
+| Last Updated Date | 2026-10-02 |
+| Internal Links Added | 10 in-body (`/areas/dubai-hills-estate`, `/areas/jumeirah`, `/services/furniture-removal-dubai`, `/areas/palm-jumeirah`, `/areas/arabian-ranches`, `/blog/room-by-room-decluttering-guide-dubai`, `/blog/decluttering-a-bedroom-dubai`, `/blog/baby-furniture-disposal-dubai`, `/services/junk-removal-dubai`, `/services/same-day-junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-hills-estate, arabian-ranches, jumeirah, palm-jumeirah |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/decluttering-for-a-new-baby-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Decluttering for a New Baby in Dubai \| Room by Room Prep (56 chars) |
+| Meta Description | Prepare your Dubai home for a new baby by clearing space room by room, setting nursery storage boundaries, managing gift influx, and booking bulky removal early. (156 chars) |
+| Word Count | 1,064 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #50. Differentiated from ART-107 `baby-furniture-disposal-dubai` (disposal of outgrown cots/strollers) and ART-217 (sorting a child's bedroom) by owning the pre-arrival nesting phase: converting spare rooms/offices, editing adult wardrobes, clearing bathroom and kitchen countertops, managing international family gift influx, and setting a trimester-by-trimester timeline. Completes Cluster 08 Priority 5. |
+
+### ART-254 — how-much-junk-does-an-average-move-out-create-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | how much junk does an average move out create |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #49, Priority 5) |
+| Search Intent | Informational (volume estimation / planning guide) |
+| URL / Slug | `/blog/how-much-junk-does-an-average-move-out-create-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-02 |
+| Last Updated Date | 2026-10-02 |
+| Internal Links Added | 9 in-body (`/areas/dubai-marina`, `/areas/jlt`, `/areas/business-bay`, `/areas/downtown-dubai`, `/blog/move-out-timeline-planner-dubai`, `/blog/packing-vs-purging-before-a-move-dubai`, `/blog/end-of-tenancy-junk-removal-dubai`, `/services/furniture-removal-dubai`, `/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jlt, business-bay, downtown-dubai |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/how-much-junk-does-an-average-move-out-create-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | How Much Junk Does a Move-Out Create in Dubai? Volume Guide (59 chars) |
+| Meta Description | Estimate discard volume for a Dubai apartment or villa move-out, identify hidden clutter zones, calculate truck space, and prevent moving day handover delays. (158 chars) |
+| Word Count | 1,037 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #49. Differentiated from ART-036 (move-out checklist), ART-061 (clearance cost factors), and ART-156 (move-out timeline planner) by owning the physical volume estimation: ratio of discards by property size, hidden storage pockets (balconies, utility rooms, under beds), weight vs cubic bulk, and separating junk clearance day from moving day. |
+
+**QA Gate Result (§42) — ART-252/253/254:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by clean production build.
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases, and 0 AED figures. All slugs, titles, meta titles, meta descriptions, and image paths are unique across all 254 articles; zero FAQ duplication. Every internal link resolves cleanly against `SERVICES`, `AREAS`, and `BLOG_POSTS`.
+
+**Image Sourcing Report (§40, requirement 15) — ART-252/253/254:** Exactly 2 images per article, 6 files in total.
+**Tier used: Priority 1 — generated directly via native AI image generation (`generate_image`) per user instruction ("do not outsource the images ,generate the images by yourself").**
+All six images were generated in-session, converted locally to 1280×720 WebP (quality 84) via `sharp`, and verified under 150KB. Zero stock photo outsourcing; 0 collisions across existing image registries.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-252 Featured | Living room with storage boxes and duplicate items | Native AI Generated (`generate_image`) | `public/blog/how-much-clutter-costs-you-dubai-featured.webp` (129.9 KB, 1280×720) | Cardboard storage boxes and duplicated household items taking up floor space in a bright apartment living room | `how-much-clutter-costs-you-dubai-featured.webp` |
+| ART-252 Inline | Overpacked built-in bedroom wardrobe closet | Native AI Generated (`generate_image`) | `public/blog/how-much-clutter-costs-you-dubai-closet-storage.webp` (123.7 KB, 1280×720) | Overcrowded built-in bedroom wardrobe shelves tightly packed with miscellaneous boxes and duplicate household goods | `how-much-clutter-costs-you-dubai-closet-storage.webp` |
+| ART-253 Featured | Minimalist nursery with wooden cot and tidy baskets | Native AI Generated (`generate_image`) | `public/blog/decluttering-for-a-new-baby-dubai-featured.webp` (113.2 KB, 1280×720) | A sunlit nursery room prepared with an assembled white wooden cot and tidy storage baskets on shelves | `decluttering-for-a-new-baby-dubai-featured.webp` |
+| ART-253 Inline | Nursery wardrobe closet with miniature hangers and bins | Native AI Generated (`generate_image`) | `public/blog/decluttering-for-a-new-baby-dubai-nursery-closet.webp` (130.1 KB, 1280×720) | Neatly organized baby wardrobe with baby clothing on miniature hangers and sorted storage bins for newborn essentials | `decluttering-for-a-new-baby-dubai-nursery-closet.webp` |
+| ART-254 Featured | Apartment corridor with stacked move-out discards | Native AI Generated (`generate_image`) | `public/blog/how-much-junk-does-an-average-move-out-create-dubai-featured.webp` (145.9 KB, 1280×720) | Stack of discarded apartment furniture pieces and packed unwanted items grouped together during a tenancy move-out | `how-much-junk-does-an-average-move-out-create-dubai-featured.webp` |
+| ART-254 Inline | Basement loading bay staging area with grouped discards | Native AI Generated (`generate_image`) | `public/blog/how-much-junk-does-an-average-move-out-create-dubai-volume-staging.webp` (113.9 KB, 1280×720) | Grouped household discards and flatpack furniture parts staged in an orderly manner before removal crew collection | `how-much-junk-does-an-average-move-out-create-dubai-volume-staging.webp` |
 
 ---
 
