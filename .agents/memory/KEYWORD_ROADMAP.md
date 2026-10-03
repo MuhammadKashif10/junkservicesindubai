@@ -33,19 +33,19 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 251 |
-| Remaining (Not Published) | 276 |
-| Completion percentage | 47.6% |
+| Published | 257 |
+| Remaining (Not Published) | 270 |
+| Completion percentage | 48.8% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 276 remain after the latest 2026-10-01 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 270 remain after the latest 2026-10-03 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 175 |
+| Informational + Comparison remaining | 169 |
 
-Completion % = Published ÷ (Published + Remaining) = 251 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-01.
+Completion % = Published ÷ (Published + Remaining) = 257 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-03.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (224/500 = 44.8%) that counts only articles inside that original 500-keyword
+tracks a stricter "roadmap progress" metric (230/500 = 46.0%) that counts only articles inside that original 500-keyword
 set. Both numbers are correct; they answer different questions — this file's 47.6% is "how much of everything we've
 ever identified is live," the registry's 44.8% is "how much of the net-new 500 specifically is live." Don't average them.
 
@@ -2636,6 +2636,18 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - Updated Summary: Published 248→251, Remaining 279→276, Completion 47.1%→47.6% (251/527). Informational + Comparison remaining 178→175. Registry roadmap progress updated from 221/500 (44.2%) to 224/500 (44.8%).
   - **Next up:** Priority 5 continues in Cluster 08 with #47 `decluttering apps and trackers` (likely blocked on verification grounds: current third-party app names and features), #48 `how much clutter costs you` (check against ART-215 and `renting-storage-vs-disposing-dubai` first), #49 `clutter free home maintenance habits` (check against ART-251 first; likely blocked), then #50 `decluttering for a new baby`.
 
+
+- **2026-10-02** — Published ART-252 `how-much-clutter-costs-you-dubai` (**C08 #48**), ART-253 `decluttering-for-a-new-baby-dubai` (**C08 #50**), and ART-254 `how-much-junk-does-an-average-move-out-create-dubai` (**C09 #49**), all Informational, Priority 5 and dated on the authoring date.
+  - **Images:** All 6 images generated directly using native AI image generation (`generate_image`) per user instruction, converted locally to 1280×720 WebP via `sharp`.
+  - Updated Summary: Published 251→254, Remaining 276→273, Completion 47.6%→48.2% (254/527). Registry roadmap progress updated to 227/500 (45.4%).
+
+- **2026-10-03** — Published ART-255 `move-out-day-junk-removal-schedule-dubai` (**C09 #50**), ART-256 `dubai-summer-waste-collection-changes` (**C10 #49**), and ART-257 `dubai-apartment-bin-room-etiquette` (**C10 #50**), all Informational, Priority 5 and dated on the authoring date.
+  - **Milestone:** Completes Cluster 09 (End of Tenancy & Move-Out Clearance) Priority 5, and completes Cluster 10 (Dubai Disposal Guides & Regulations) Priority 5.
+  - **Selection reasoning:** C09 #50 was the final open row in Cluster 09, owning the physical hour-by-hour operational schedule of move-out day. C10 #48 (green building regulations) was avoided due to the construction/renovation boundary. C10 #49 owns collection-side operational shifts during peak desert summer heat. C10 #50 owns communal high-rise floor refuse rooms, chute rules, and cardboard flattening etiquette.
+  - **Images:** Exactly 2 images per article, 6 in total. Sourced via Priority 1 native AI generation (`generate_image`) per owner instruction ("do not outsource the images ,generate the images by yourself"). Converted to 1280×720 WebP via `sharp` under 190KB.
+  - **QA:** `.qagate.cjs` passed with 0 failures across all 18 gate checks, followed by clean production build.
+  - Updated Summary: Published 254→257, Remaining 273→270, Completion 48.2%→48.8% (257/527). Informational + Comparison remaining 172→169. Registry roadmap progress updated to 230/500 (46.0%).
+
 ---
 
 ## Cannibalization guardrails
@@ -3292,9 +3304,9 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 45 | how to declutter fast before guests | Informational | Low | 5 | Published (shipped 2026-10-01 as ART-250 `how-to-declutter-fast-before-guests-dubai`. Guest-route principle, 60-minute timed table, basket sweep with a two-day sort deadline and a fifteen-minute fallback. Distinct from ART-228's two-week pre-Ramadan reset) |
 | 46 | 15 minute daily decluttering habit | Informational | Low | 5 | Published (shipped 2026-10-01 as ART-251 `15-minute-daily-decluttering-habit`. Maintenance routine: 5/7/3-minute split, seven-day zone rotation, hot spots and weekly exit bag. Distinct from ART-227's sorting sprints with children and ART-229's overwhelm starting point) |
 | 47 | decluttering apps and trackers | Informational | Low | 5 | Not Published |
-| 48 | how much clutter costs you | Informational | Low | 5 | Not Published |
+| 48 | how much clutter costs you | Informational | Low | 5 | Published (shipped 2026-10-02 as ART-252 `how-much-clutter-costs-you-dubai`) |
 | 49 | clutter free home maintenance habits | Informational | Low | 5 | Not Published |
-| 50 | decluttering for a new baby | Informational | Low | 5 | Not Published |
+| 50 | decluttering for a new baby | Informational | Low | 5 | Published (shipped 2026-10-02 as ART-253 `decluttering-for-a-new-baby-dubai`) |
 
 ### Cluster 09 — End of Tenancy & Move-Out Clearance
 Pillar: `/end-of-tenancy-clearance-dubai/` (**not yet built**). Phase 4, Days 201–225. Highest-urgency buyer cluster
@@ -3350,8 +3362,8 @@ in the UAE market; seasonal spikes around lease-renewal and school-year cycles.
 | 46 | emergency relocation clearance guide | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-25**, three-parent block as the 2026-09-24 entry anticipated. ART-079 `same-day-house-clearance-dubai` carries "emergency clearance Dubai" as a verbatim tag and an H2 "Common Reasons People Need It Today"; ART-052 owns working back from a flight and "Clearing a Home You Have Already Left"; ART-233 owns "A Clearance Timeline for a Short Notice Period" and "If You Have Already Left Dubai". Nothing left for a new URL. Suppression candidate) |
 | 47 | moving out of a shared apartment dubai | Informational | Low | 4 | Published (shipped 2026-09-25 as ART-234 `moving-out-of-a-shared-apartment-dubai`. Checked against the ART-157 H2 "Shared Flats and Joint Tenancy Disputes" flagged on 2026-09-24: one sub-section of a who-pays article, with no shared-flat phrase in its title, slug, `seoTitle` or tags, so not a block on the ART-222 precedent. Owns the partial-exit process; payment disputes link to ART-157) |
 | 48 | student move out clearance dubai | Informational | Low | 4 | Published (shipped 2026-09-25 as ART-235 `student-move-out-clearance-dubai`. Every prior "student" hit sitewide was school furniture. No institution's checkout policy stated; accommodation rules routed to the accommodation office) |
-| 49 | how much junk does an average move out create | Informational | Low | 5 | Not Published |
-| 50 | move out day junk removal schedule | Informational | Low | 5 | Not Published |
+| 49 | how much junk does an average move out create | Informational | Low | 5 | Published (shipped 2026-10-02 as ART-254 `how-much-junk-does-an-average-move-out-create-dubai`) |
+| 50 | move out day junk removal schedule | Informational | Low | 5 | Published (shipped 2026-10-03 as ART-255 `move-out-day-junk-removal-schedule-dubai`) |
 
 ### Cluster 10 — Dubai Disposal Guides & Regulations
 Pillar: `/dubai-disposal-guides/` (**not yet built** — likely a blog hub/index rather than a `SERVICES[]` entry).
@@ -3408,8 +3420,8 @@ equity for money pages; designated equity donor, should link deliberately into P
 | 46 | dubai 2030 waste strategy summary | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, §21: summarising a government strategy means stating official targets and figures that cannot be verified or kept stable here. **Do not write without a verified primary source**) |
 | 47 | dubai lift booking rules for movers | Informational | Low | 4 | Not Published (**checked and blocked 2026-09-25**, the same block as C10 #19: ART-041 has the H2 "Booking the Service Lift and Building Approval" and ART-166 `moving-day-parking-permit-dubai` owns building move approvals. Suppression candidate) |
 | 48 | dubai green building waste requirements | Informational | Low | 5 | Not Published |
-| 49 | dubai summer waste collection changes | Informational | Low | 5 | Not Published |
-| 50 | dubai apartment bin room etiquette | Informational | Low | 5 | Not Published |
+| 49 | dubai summer waste collection changes | Informational | Low | 5 | Published (shipped 2026-10-03 as ART-256 `dubai-summer-waste-collection-changes`) |
+| 50 | dubai apartment bin room etiquette | Informational | Low | 5 | Published (shipped 2026-10-03 as ART-257 `dubai-apartment-bin-room-etiquette`) |
 
 ---
 

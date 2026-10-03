@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 254 |
-| Published Articles | 254 |
+| Total Articles | 257 |
+| Published Articles | 257 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 45.4% (227 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 46.0% (230 / 500) |
 
 **Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 254 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **227** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 227/500 as the honest "roadmap progress" figure; use 254 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 254 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **230** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 230/500 as the honest "roadmap progress" figure; use 257 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -304,6 +304,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-252 | how much clutter costs you | how-much-clutter-costs-you-dubai | C08 | Published | 2026-10-02 | 2026-10-02 | 1,124 |
 | ART-253 | decluttering for a new baby | decluttering-for-a-new-baby-dubai | C08 | Published | 2026-10-02 | 2026-10-02 | 1,064 |
 | ART-254 | how much junk does an average move out create | how-much-junk-does-an-average-move-out-create-dubai | C09 | Published | 2026-10-02 | 2026-10-02 | 1,037 |
+| ART-255 | move out day junk removal schedule | move-out-day-junk-removal-schedule-dubai | C09 | Published | 2026-10-03 | 2026-10-03 | 1,114 |
+| ART-256 | dubai summer waste collection changes | dubai-summer-waste-collection-changes | C10 | Published | 2026-10-03 | 2026-10-03 | 1,092 |
+| ART-257 | dubai apartment bin room etiquette | dubai-apartment-bin-room-etiquette | C10 | Published | 2026-10-03 | 2026-10-03 | 1,122 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -9497,6 +9500,92 @@ All six images were generated in-session, converted locally to 1280×720 WebP (q
 | ART-253 Inline | Nursery wardrobe closet with miniature hangers and bins | Native AI Generated (`generate_image`) | `public/blog/decluttering-for-a-new-baby-dubai-nursery-closet.webp` (130.1 KB, 1280×720) | Neatly organized baby wardrobe with baby clothing on miniature hangers and sorted storage bins for newborn essentials | `decluttering-for-a-new-baby-dubai-nursery-closet.webp` |
 | ART-254 Featured | Apartment corridor with stacked move-out discards | Native AI Generated (`generate_image`) | `public/blog/how-much-junk-does-an-average-move-out-create-dubai-featured.webp` (145.9 KB, 1280×720) | Stack of discarded apartment furniture pieces and packed unwanted items grouped together during a tenancy move-out | `how-much-junk-does-an-average-move-out-create-dubai-featured.webp` |
 | ART-254 Inline | Basement loading bay staging area with grouped discards | Native AI Generated (`generate_image`) | `public/blog/how-much-junk-does-an-average-move-out-create-dubai-volume-staging.webp` (113.9 KB, 1280×720) | Grouped household discards and flatpack furniture parts staged in an orderly manner before removal crew collection | `how-much-junk-does-an-average-move-out-create-dubai-volume-staging.webp` |
+
+
+### ART-255 — move-out-day-junk-removal-schedule-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | move out day junk removal schedule |
+| Topic Cluster | Cluster 09 — End of Tenancy & Move-Out Clearance (roadmap #50, Priority 5) |
+| Search Intent | Informational (operational moving day timeline) |
+| URL / Slug | `/blog/move-out-day-junk-removal-schedule-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-03 |
+| Last Updated Date | 2026-10-03 |
+| Internal Links Added | 9 in-body (`/areas/dubai-marina`, `/areas/jlt`, `/areas/business-bay`, `/areas/downtown-dubai`, `/blog/how-much-junk-does-an-average-move-out-create-dubai`, `/blog/move-out-timeline-planner-dubai`, `/blog/packing-vs-purging-before-a-move-dubai`, `/services/furniture-removal-dubai`, `/services/house-clearance-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jlt, business-bay, downtown-dubai |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/move-out-day-junk-removal-schedule-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Move-Out Day Junk Removal Schedule: Dubai Planning Guide (56 chars) |
+| Meta Description | Coordinate an efficient move-out day junk removal schedule in Dubai. Manage elevator bookings, loading bay access, item staging, and handover inspections. (154 chars) |
+| Word Count | 1,114 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C09 #50. Completes Cluster 09 Priority 5. Differentiated from ART-156 (30-day timeline countdown) by owning the exact hourly operational schedule of move-out day itself: staging discards from 7:00 AM, verifying loading dock access, clearing bulky junk ahead of relocation packers, coordinating tower service lift windows, and completing the final landlord handover sweep. |
+
+### ART-256 — dubai-summer-waste-collection-changes
+| Field | Value |
+|---|---|
+| Primary Keyword | dubai summer waste collection changes |
+| Topic Cluster | Cluster 10 — Dubai Disposal Guides & Regulations (roadmap #49, Priority 5) |
+| Search Intent | Informational (seasonal collection logistics & rules) |
+| URL / Slug | `/blog/dubai-summer-waste-collection-changes` |
+| Status | Published |
+| Publication Date | 2026-10-03 |
+| Last Updated Date | 2026-10-03 |
+| Internal Links Added | 8 in-body (`/areas/arabian-ranches`, `/areas/the-springs`, `/areas/jumeirah`, `/areas/damac-hills`, `/blog/waste-disposal-during-summer-dubai`, `/blog/dubai-villa-waste-collection-guide`, `/blog/what-to-do-if-waste-is-not-collected-dubai`, `/services/waste-removal-dubai`, `/services/same-day-junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | waste-removal-dubai, garbage-removal-dubai, same-day-junk-removal-dubai, junk-removal-dubai |
+| Related Area Pages | arabian-ranches, the-springs, jumeirah, damac-hills |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/dubai-summer-waste-collection-changes-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Dubai Summer Waste Collection Changes: Timetable & Rules (56 chars) |
+| Meta Description | Understand Dubai summer waste collection changes. Discover shifted truck collection hours, midday heat rules, odour prevention, and summer holiday storage. (155 chars) |
+| Word Count | 1,092 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C10 #49. Differentiated from ART-242 (indoor household waste hygiene routine) by owning collection-side operational changes during peak desert summer: vehicle route shifts to dawn (5:00 AM–9:00 AM) and post-sunset rounds to avoid midday sun restrictions, setting villa wheelie bins out the night before, managing shaded bin enclosures, early morning bulky removal bookings, and managing waste during extended summer holidays. Avoids named authorities, fines, or laws per §21. |
+
+### ART-257 — dubai-apartment-bin-room-etiquette
+| Field | Value |
+|---|---|
+| Primary Keyword | dubai apartment bin room etiquette |
+| Topic Cluster | Cluster 10 — Dubai Disposal Guides & Regulations (roadmap #50, Priority 5) |
+| Search Intent | Informational (high-rise residential best practices) |
+| URL / Slug | `/blog/dubai-apartment-bin-room-etiquette` |
+| Status | Published |
+| Publication Date | 2026-10-03 |
+| Last Updated Date | 2026-10-03 |
+| Internal Links Added | 9 in-body (`/areas/dubai-marina`, `/areas/jlt`, `/areas/downtown-dubai`, `/areas/business-bay`, `/blog/recycling-bins-for-apartments-dubai`, `/blog/waste-disposal-mistakes-households-make-dubai`, `/blog/can-i-leave-furniture-by-the-bin-dubai`, `/services/furniture-removal-dubai`, `/services/appliance-disposal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | furniture-removal-dubai, appliance-disposal-dubai, junk-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, jlt, business-bay, downtown-dubai |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/dubai-apartment-bin-room-etiquette-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Dubai Apartment Bin Room Etiquette: Tower Best Practices (56 chars) |
+| Meta Description | Master Dubai apartment bin room etiquette. Learn chute rules, cardboard flattening, hazardous waste boundaries, and how to avoid building management notices. (157 chars) |
+| Word Count | 1,122 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C10 #50. Completes Cluster 10 Priority 5. Differentiated from ART-162 (apartment recycling station locations) and ART-202 (general household mistakes) by focusing specifically on communal floor refuse rooms and chute etiquette: hopper bag sizing (15-20L), breaking down delivery cardboard flat, strict prohibition against dumping furniture/mattresses/appliances in floor rooms, fire door latching, and avoiding building management CCTV penalty notices. |
+
+**QA Gate Result (§42) — ART-255/256/257:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by clean production build.
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases (including zero municipal/municipality), 0 banned CTA phrases, and 0 AED figures. All slugs, titles, meta titles, meta descriptions, and image paths are unique across all 257 articles; zero FAQ duplication. Every internal link resolves cleanly against `SERVICES`, `AREAS`, and `BLOG_POSTS`.
+
+**Image Sourcing Report (§40, requirement 15) — ART-255/256/257:** Exactly 2 images per article, 6 files in total.
+**Tier used: Priority 1 — generated directly via native AI image generation (`generate_image`) per user instruction ("do not outsource the images ,generate the images by yourself").**
+All six images were generated in-session, converted locally to 1280×720 WebP (quality 84) via `sharp`, and verified under 190KB. Zero stock photo outsourcing; 0 collisions across existing image registries.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-255 Featured | Staging area in a Dubai Marina apartment on move-out morning | Native AI Generated (`generate_image`) | `public/blog/move-out-day-junk-removal-schedule-dubai-featured.webp` (110.3 KB, 1280×720) | Dubai apartment living room on move-out morning with packed moving cartons separated from unwanted furniture marked for junk removal collection | `move-out-day-junk-removal-schedule-dubai-featured.webp` |
+| ART-255 Inline | Junk truck parked in a tower basement loading bay during access window | Native AI Generated (`generate_image`) | `public/blog/move-out-day-junk-removal-schedule-dubai-loading-bay-coordination.webp` (91.2 KB, 1280×720) | Junk removal truck parked in a Dubai residential tower basement loading bay during an allocated service lift access window | `move-out-day-junk-removal-schedule-dubai-loading-bay-coordination.webp` |
+| ART-256 Featured | Green and blue bins at a villa kerb at sunrise dawn in Dubai | Native AI Generated (`generate_image`) | `public/blog/dubai-summer-waste-collection-changes-featured.webp` (127.9 KB, 1280×720) | Green and blue wheelie bins set out beside a Dubai villa driveway at dawn for early morning summer waste collection | `dubai-summer-waste-collection-changes-featured.webp` |
+| ART-256 Inline | Shaded modern pergola bin enclosure beside a Dubai villa | Native AI Generated (`generate_image`) | `public/blog/dubai-summer-waste-collection-changes-shaded-bin-enclosure.webp` (187.1 KB, 1280×720) | Shaded outdoor bin enclosure beside a Dubai villa keeping domestic waste bins shielded from direct summer heat | `dubai-summer-waste-collection-changes-shaded-bin-enclosure.webp` |
+| ART-257 Featured | Spotless Dubai apartment waste chute room with stainless hopper | Native AI Generated (`generate_image`) | `public/blog/dubai-apartment-bin-room-etiquette-featured.webp` (30.3 KB, 1280×720) | Clean and well-maintained Dubai apartment waste chute room with stainless steel hopper and neatly flattened cardboard boxes | `dubai-apartment-bin-room-etiquette-featured.webp` |
+| ART-257 Inline | Neatly flattened and tied cardboard delivery boxes against wall | Native AI Generated (`generate_image`) | `public/blog/dubai-apartment-bin-room-etiquette-flattened-cardboard.webp` (64.7 KB, 1280×720) | Neatly broken down and flattened cardboard delivery boxes stacked compactly inside a residential recycling area | `dubai-apartment-bin-room-etiquette-flattened-cardboard.webp` |
 
 ---
 

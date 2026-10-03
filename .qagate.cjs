@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "how-much-clutter-costs-you-dubai",
-  "decluttering-for-a-new-baby-dubai",
-  "how-much-junk-does-an-average-move-out-create-dubai",
+  "move-out-day-junk-removal-schedule-dubai",
+  "dubai-summer-waste-collection-changes",
+  "dubai-apartment-bin-room-etiquette",
 ];
 
 const SOURCE_IDS = {};
