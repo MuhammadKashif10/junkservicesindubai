@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "move-out-day-junk-removal-schedule-dubai",
-  "dubai-summer-waste-collection-changes",
-  "dubai-apartment-bin-room-etiquette",
+  "junk-removal-payment-methods-dubai",
+  "junk-removal-cancellation-and-rescheduling-dubai",
+  "clutter-free-home-maintenance-habits-dubai",
 ];
 
 const SOURCE_IDS = {};

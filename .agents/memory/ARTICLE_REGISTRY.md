@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric | Value |
 |---|---|
-| Total Articles | 257 |
-| Published Articles | 257 |
+| Total Articles | 260 |
+| Published Articles | 260 |
 | Draft Articles | 0 |
 | Updated Articles (refreshed since first publish) | 0 |
-| Completion Percentage (of the 500-article net-new roadmap) | 46.0% (230 / 500) |
+| Completion Percentage (of the 500-article net-new roadmap) | 46.6% (233 / 500) |
 
 **Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-*net-new* roadmap keyword set. Of the 254 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **230** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 230/500 as the honest "roadmap progress" figure; use 257 as the "total live articles on the site" figure. Don't conflate the two.
+*net-new* roadmap keyword set. Of the 254 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **233** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 233/500 as the honest "roadmap progress" figure; use 260 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -307,6 +307,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-255 | move out day junk removal schedule | move-out-day-junk-removal-schedule-dubai | C09 | Published | 2026-10-03 | 2026-10-03 | 1,114 |
 | ART-256 | dubai summer waste collection changes | dubai-summer-waste-collection-changes | C10 | Published | 2026-10-03 | 2026-10-03 | 1,092 |
 | ART-257 | dubai apartment bin room etiquette | dubai-apartment-bin-room-etiquette | C10 | Published | 2026-10-03 | 2026-10-03 | 1,122 |
+| ART-258 | junk removal payment methods dubai | junk-removal-payment-methods-dubai | C01 | Published | 2026-10-05 | 2026-10-05 | 1,376 |
+| ART-259 | junk removal cancellation and rescheduling policy | junk-removal-cancellation-and-rescheduling-dubai | C01 | Published | 2026-10-05 | 2026-10-05 | 1,408 |
+| ART-260 | clutter free home maintenance habits | clutter-free-home-maintenance-habits-dubai | C08 | Published | 2026-10-05 | 2026-10-05 | 1,442 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -9586,6 +9589,90 @@ All six images were generated in-session, converted locally to 1280×720 WebP (q
 | ART-256 Inline | Shaded modern pergola bin enclosure beside a Dubai villa | Native AI Generated (`generate_image`) | `public/blog/dubai-summer-waste-collection-changes-shaded-bin-enclosure.webp` (187.1 KB, 1280×720) | Shaded outdoor bin enclosure beside a Dubai villa keeping domestic waste bins shielded from direct summer heat | `dubai-summer-waste-collection-changes-shaded-bin-enclosure.webp` |
 | ART-257 Featured | Spotless Dubai apartment waste chute room with stainless hopper | Native AI Generated (`generate_image`) | `public/blog/dubai-apartment-bin-room-etiquette-featured.webp` (30.3 KB, 1280×720) | Clean and well-maintained Dubai apartment waste chute room with stainless steel hopper and neatly flattened cardboard boxes | `dubai-apartment-bin-room-etiquette-featured.webp` |
 | ART-257 Inline | Neatly flattened and tied cardboard delivery boxes against wall | Native AI Generated (`generate_image`) | `public/blog/dubai-apartment-bin-room-etiquette-flattened-cardboard.webp` (64.7 KB, 1280×720) | Neatly broken down and flattened cardboard delivery boxes stacked compactly inside a residential recycling area | `dubai-apartment-bin-room-etiquette-flattened-cardboard.webp` |
+
+
+### ART-258 — junk-removal-payment-methods-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal payment methods dubai |
+| Topic Cluster | Cluster 01 — Core Junk Removal (roadmap #47, Priority 5) |
+| Search Intent | Informational (process / pre-booking reassurance) |
+| URL / Slug | `/blog/junk-removal-payment-methods-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-05 |
+| Last Updated Date | 2026-10-05 |
+| Internal Links Added | 9 in-body (`/blog/junk-removal-quote-dubai`, `/services/house-clearance-dubai`, `/blog/do-i-need-to-be-home-for-junk-removal-dubai`, `/areas/dubai-marina`, `/areas/business-bay`, `/blog/who-pays-for-end-of-tenancy-clearance-dubai`, `/blog/cheap-junk-removal-dubai`, `/blog/junk-removal-tipping-etiquette-dubai`, `/blog/house-clearance-expats-leaving-uae`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | dubai-marina, business-bay, jlt, jvc |
+| FAQ Included | Yes (7) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/junk-removal-payment-methods-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Junk Removal Payment Methods Dubai \| Cash, Card, Transfer (57 chars) |
+| Meta Description | Pay for junk removal in Dubai by cash, card or bank transfer: when payment is due, what to agree in writing, company invoices and the red flags to avoid. (153 chars) |
+| Word Count | 1,376 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #47, skipped in earlier sessions because it needed the owner's real policy. **Owner confirmed on 2026-10-05 that Junk Services Dubai accepts cash, card and bank transfer**; no other payment policy (deposit, card mechanism, surcharge) was stated, and the article claims none. Timing ("pay once the job is done at the price agreed before the crew travels") follows existing site copy in ART-034 `junk-removal-quote-dubai` and ART-184. Distinct from ART-184 (one H2 on paying remotely), ART-236 (tips) and ART-034 (quote mechanics): owns the method comparison table, the written-confirmation checklist, third-party payers (company, landlord, relative abroad, elderly parent), payment red flags and paying before leaving the UAE. VAT mentioned only as "ask whether the price includes it", with no rate stated. |
+
+### ART-259 — junk-removal-cancellation-and-rescheduling-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | junk removal cancellation and rescheduling policy |
+| Topic Cluster | Cluster 01 — Core Junk Removal (roadmap #50, Priority 5) |
+| Search Intent | Informational (pre-booking / booking-change guidance) |
+| URL / Slug | `/blog/junk-removal-cancellation-and-rescheduling-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-05 |
+| Last Updated Date | 2026-10-05 |
+| Internal Links Added | 9 in-body (`/blog/junk-removal-quote-dubai`, `/blog/junk-removal-payment-methods-dubai`, `/areas/downtown-dubai`, `/areas/arabian-ranches`, `/blog/seasonal-demand-for-junk-removal-dubai`, `/blog/moving-day-parking-permit-dubai`, `/blog/do-i-need-to-be-home-for-junk-removal-dubai`, `/blog/junk-removal-access-and-parking-dubai`, `/services/same-day-junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, same-day-junk-removal-dubai, house-clearance-dubai, furniture-removal-dubai |
+| Related Area Pages | downtown-dubai, arabian-ranches, dubai-marina, jbr |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/junk-removal-cancellation-and-rescheduling-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Junk Removal Cancellation and Rescheduling Policy \| Dubai (57 chars) |
+| Meta Description | What a junk removal cancellation and rescheduling policy should cover in Dubai: notice, service-lift slots, permits, wasted visits and moving a date cleanly. (157 chars) |
+| Word Count | 1,408 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C01 #50. **Owner chose on 2026-10-05 to publish it as a generic consumer guide**: the article states no Junk Services Dubai notice period, fee or deposit rule, and frames every term as "varies by operator, ask at booking". Owns the booking-element table (service-lift slot, approval, gate pass, loading bay, crew), the five-step reschedule order (building first, removal company second), common reasons collections move, wasted visits and partial cancellation. Permit paperwork stays with ART-166, access checks with ART-188, attendance with ART-184; demand-season claims match ART-238 (weekends, month-ends, June to August). |
+
+### ART-260 — clutter-free-home-maintenance-habits-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | clutter free home maintenance habits |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (roadmap #49, Priority 5) |
+| Search Intent | Informational (how-to / routine) |
+| URL / Slug | `/blog/clutter-free-home-maintenance-habits-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-05 |
+| Last Updated Date | 2026-10-05 |
+| Internal Links Added | 10 in-body (`/blog/15-minute-daily-decluttering-habit`, `/blog/minimalism-for-dubai-apartments`, `/blog/decluttering-before-ramadan-dubai`, `/blog/spring-cleaning-checklist-dubai`, `/blog/room-by-room-decluttering-guide-dubai`, `/blog/moving-out-of-a-shared-apartment-dubai`, `/services/junk-removal-dubai`, `/services/furniture-removal-dubai`, `/areas/dubai-hills-estate`, `/areas/town-square`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, house-clearance-dubai, appliance-disposal-dubai |
+| Related Area Pages | dubai-hills-estate, town-square, jvc, dubai-marina |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/clutter-free-home-maintenance-habits-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Clutter-Free Home Maintenance Habits \| Dubai Year Plan (54 chars) |
+| Meta Description | Keep a Dubai home clutter free after a clear-out with five standing habits, a weekly to yearly maintenance schedule, calendar checkpoints and warning signs. (156 chars) |
+| Word Count | 1,442 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Exact match for roadmap C08 #49, flagged on 2026-10-01 as "check against ART-251 first; likely blocked". ART-251 carries "keeping a home clutter free" as a tag but owns only the **daily** layer (15-minute split, seven-day rotation, hot spots, weekly exit bag). This article was scoped to the slower layers and links down to ART-251 for the daily routine: five standing habits, a weekly/monthly/quarterly/seasonal/yearly schedule table, Dubai calendar checkpoints (return from summer travel, school year, cooler months, pre-Ramadan, winter sales, lease renewal), warning signs, shared homes, and batching bulky items. Inflow control is one habit only, handed to ART-218 `minimalism-for-dubai-apartments`, which owns it as an H2. The tag "keeping a home clutter free" was deliberately not reused. |
+
+**QA Gate Result (§42) — ART-258/259/260:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by a clean production build with the three new routes in the build output. The first gate run failed only on the expected missing-registry-block notice.
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases, 0 AED figures. All slugs, meta titles, meta descriptions and image paths are unique across all 260 articles; no FAQ duplicates another article. Every internal link resolves against `SERVICES`, `AREAS` and `BLOG_POSTS`. `blogContent.ts` diff is purely additive.
+
+**Image Sourcing Report (§40, requirement 15) — ART-258/259/260:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** The site owner instructed at the start of the session: "do not outsource the images, use the images from available resources", the same local-resource override as earlier batches. No image-generation tool was available in the session. Each source was checked against every override source previously recorded here (none reused), viewed on a contact sheet, and **re-encoded** via `sharp` (16:9 crop to 1280×720, WebP q84) rather than byte-copied. The cancellation featured image is a manual crop around the subject of a portrait source. **Sixty override assets are now outstanding**; replace these six when image generation is available.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-258 Featured | Papers marked PAID and DUE beside a calculator and glasses | Re-encoded from `office-clearance-cost-dubai-invoices-calculator.webp` (owner-authorised local-resource override) | `public/blog/junk-removal-payment-methods-dubai-featured.webp` (15KB, 1280×720) | Two sheets of white paper marked PAID and DUE in red ink beside a black calculator and a pair of glasses on a pale desk | `junk-removal-payment-methods-dubai-featured.webp` |
+| ART-258 Inline | Hand signing a printed document with a fountain pen | Re-encoded from `clearing-a-property-with-a-broken-lease-dubai-written-terms.webp` (owner-authorised local-resource override) | `public/blog/junk-removal-payment-methods-dubai-signing-terms.webp` (27KB, 1280×720) | Close-up of a hand signing a printed document with a silver fountain pen on a light wooden desk | `junk-removal-payment-methods-dubai-signing-terms.webp` |
+| ART-259 Featured | Woman checking her phone among stacked moving boxes | Re-encoded and cropped from `same-day-house-clearance-dubai-urgent-booking.webp` (owner-authorised local-resource override) | `public/blog/junk-removal-cancellation-and-rescheduling-dubai-featured.webp` (64KB, 1280×720) | Woman in a pink jumper sitting cross-legged on the floor checking her phone among stacked cardboard boxes and a potted plant | `junk-removal-cancellation-and-rescheduling-dubai-featured.webp` |
+| ART-259 Inline | Tower corridor with padded service lift, hand truck and trolley | Re-encoded from `move-out-timeline-planner-dubai-elevator.webp` (owner-authorised local-resource override) | `public/blog/junk-removal-cancellation-and-rescheduling-dubai-service-lift.webp` (70KB, 1280×720) | Tower corridor on floor 24 with the service lift lined in grey protective padding and a hand truck and a trolley of boxes waiting outside | `junk-removal-cancellation-and-rescheduling-dubai-service-lift.webp` |
+| ART-260 Featured | Sparsely furnished bright living room with grey sofa | Re-encoded from `property-clearance-before-sale-dubai-staged-living-room.webp` (owner-authorised local-resource override) | `public/blog/clutter-free-home-maintenance-habits-dubai-featured.webp` (78KB, 1280×720) | Bright, sparsely furnished living room with a light grey sofa, a black floor lamp, a grey armchair and abstract city artwork above clear floor space | `clutter-free-home-maintenance-habits-dubai-featured.webp` |
+| ART-260 Inline | Tidy studio with clear dining table and media unit | Re-encoded from `minimalism-for-dubai-apartments-layout-check.webp` (owner-authorised local-resource override) | `public/blog/clutter-free-home-maintenance-habits-dubai-clear-surfaces.webp` (50KB, 1280×720) | Studio apartment with a made bed, a round wooden dining table holding one small plant, and a white media unit with a television and two potted plants | `clutter-free-home-maintenance-habits-dubai-clear-surfaces.webp` |
 
 ---
 

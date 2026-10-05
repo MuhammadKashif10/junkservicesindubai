@@ -33,19 +33,19 @@ Claude's memory) — those govern *how* a page is structured. This file governs 
 | Metric | Value |
 |---|---|
 | Total tracked keywords | 527 |
-| Published | 257 |
-| Remaining (Not Published) | 270 |
-| Completion percentage | 48.8% |
+| Published | 260 |
+| Remaining (Not Published) | 267 |
+| Completion percentage | 49.3% |
 | Suppressed (excluded from totals — see below) | 39 |
-| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 270 remain after the latest 2026-10-03 sync) |
+| Topic clusters | 10 (originally 50 keywords each in the Remaining set; 267 remain after the latest 2026-10-05 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~101 (three Transactional rows flipped 2026-09-05: C06 #34, C03 #48, C03 #49) |
-| Informational + Comparison remaining | 169 |
+| Informational + Comparison remaining | 166 |
 
-Completion % = Published ÷ (Published + Remaining) = 257 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-03.
+Completion % = Published ÷ (Published + Remaining) = 260 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-05.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 *net-new* keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (230/500 = 46.0%) that counts only articles inside that original 500-keyword
+tracks a stricter "roadmap progress" metric (233/500 = 46.6%) that counts only articles inside that original 500-keyword
 set. Both numbers are correct; they answer different questions — this file's 47.6% is "how much of everything we've
 ever identified is live," the registry's 44.8% is "how much of the net-new 500 specifically is live." Don't average them.
 
@@ -2648,6 +2648,14 @@ newest entry at the end (entries run oldest first, matching the order they were 
   - **QA:** `.qagate.cjs` passed with 0 failures across all 18 gate checks, followed by clean production build.
   - Updated Summary: Published 254→257, Remaining 273→270, Completion 48.2%→48.8% (257/527). Informational + Comparison remaining 172→169. Registry roadmap progress updated to 230/500 (46.0%).
 
+- **2026-10-05** — Published ART-258 `junk-removal-payment-methods-dubai` (**C01 #47**), ART-259 `junk-removal-cancellation-and-rescheduling-dubai` (**C01 #50**) and ART-260 `clutter-free-home-maintenance-habits-dubai` (**C08 #49**), all Informational, Priority 5 and dated on the authoring date.
+  - **Selection reasoning:** only five unblocked rows remained. C01 #47 and #50 had been parked since 2026-09-26 pending the owner's real policies, so the owner was asked: they confirmed **cash, card and bank transfer** are accepted and chose a **generic guide** for cancellation (no company notice period, fee or deposit rule). C08 #49 was cleared against ART-251 by scope (daily layer vs. weekly-to-yearly schedule). C08 #47 `decluttering apps and trackers` stays open but is weak without naming third-party apps; C10 #48 stays avoided under the construction boundary.
+  - **Milestone:** completes Cluster 01 Priority 5 and leaves C08 #47 as the last open C08 row.
+  - **Images:** exactly 2 per article, 6 in total, re-encoded from existing `public/blog/` files under the owner's local-resource override ("do not outsource the images, use the images from available resources"); no image-generation tool in session. Sixty override assets now outstanding.
+  - **QA:** `.qagate.cjs` GATE PASS (0 failures) followed by a clean production build.
+  - Updated Summary: Published 257→260, Remaining 270→267, Completion 48.8%→49.3% (260/527). Informational + Comparison remaining 169→166. Registry roadmap progress updated to 233/500 (46.6%).
+  - **Next up:** the clean roadmap is effectively exhausted. Remaining options are C08 #47 (only if the owner accepts an app-category guide with no product names) or the owner decisions already flagged: C01 #17 (consolidate the nine "how to choose" H2s into one page), and C06 #30 and #31 (#31 needs a verified source on bin colour conventions).
+
 ---
 
 ## Cannibalization guardrails
@@ -2906,10 +2914,10 @@ Pillar: `/junk-removal-dubai/` (**live** — expand, don't rebuild). Phase 1, Da
 | 44 | what to do before the junk truck arrives | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-09** — ART-095 `house-clearance-checklist-dubai` holds this query at title level: its `title` is "House Clearance Checklist for Dubai: **What to Do Before the Crew Arrives**" and its `seoTitle` is "House Clearance Checklist Dubai \| Before the Crew Arrives", with a stage-by-stage prep structure (two weeks out, the week before, the day before, on the day). "Junk truck" and "crew" are one query under two nouns. Two further articles carry the intent as dedicated H2s ("Preparing Your Home Before the Crew Arrives", "Preparing the Property Before the Crew Arrives"). **Suppression candidate** pointing at `/blog/house-clearance-checklist-dubai`) |
 | 45 | how to verify a junk removal permit | Informational | Medium | 4 | Not Published (**checked and blocked 2026-09-09** — ART-100 `do-you-need-a-permit-to-remove-junk-in-dubai` owns the permit question in its `slug`, `title` and `seoTitle` simultaneously, carries "junk removal permit Dubai" and "licensed junk removal Dubai" as verbatim tags, and its `quickAnswer` already answers this row directly: "The licensing requirement applies to the company transporting the waste." **Suppression candidate** pointing at `/blog/do-you-need-a-permit-to-remove-junk-in-dubai`) |
 | 46 | junk removal tipping etiquette dubai | Informational | Low | 5 | Published (shipped 2026-09-25 as ART-236 `junk-removal-tipping-etiquette-dubai`. 0 sitewide hits for tipping/gratuity before writing. Tip framed as optional and outside the flat, upfront price the service pages state; no money amount and no invented company policy. Owns what a tip must never pay for: off-record extra items, refused hazardous items, skipped building rules) |
-| 47 | junk removal payment methods dubai | Informational | Low | 5 | Not Published |
+| 47 | junk removal payment methods dubai | Informational | Low | 5 | Published (shipped 2026-10-05 as ART-258 `junk-removal-payment-methods-dubai`. Unblocked by the owner, who confirmed in-session that Junk Services Dubai accepts cash, card and bank transfer. No deposit, surcharge or card-mechanism policy stated. Owns the method comparison, written confirmation, third-party payers and payment red flags) |
 | 48 | junk removal safety and manual handling | Informational | Low | 5 | Published (shipped 2026-09-26 as ART-237 `junk-removal-safety-and-manual-handling`. "Manual handling" had 1 sitewide hit; existing safety coverage is single H2s inside item and stair-carry articles. Owns the resident's side: what to leave for the crew, a lifting routine, staging, Dubai heat/stairs/lift risks, household safety on the day. No law, working-hours rule or weight limit stated) |
 | 49 | seasonal demand for junk removal in dubai | Informational | Low | 5 | Published (shipped 2026-09-26 as ART-238 `seasonal-demand-for-junk-removal-dubai`. No title/slug/`seoTitle` held the intent; the weekend and new-resident articles carry one summer H2 each. Every demand claim matches existing site copy (weekends and month-end busiest, weekday mornings quietest, June to August the relocation peak). No statistics or prices; Ramadan described only as moving about eleven days earlier each year) |
-| 50 | junk removal cancellation and rescheduling policy | Informational | Low | 5 | Not Published |
+| 50 | junk removal cancellation and rescheduling policy | Informational | Low | 5 | Published (shipped 2026-10-05 as ART-259 `junk-removal-cancellation-and-rescheduling-dubai`. The owner chose a generic consumer guide: no company notice period, fee or deposit rule is stated. Owns the booking-element table, the building-first reschedule order, wasted visits and partial cancellation) |
 
 ### Cluster 02 — Furniture Removal & Disposal
 Pillar: `/furniture-removal-dubai/` (**live** — expand, don't rebuild). Phase 1, Days 26–50.
@@ -3305,7 +3313,7 @@ every article should end with a disposal CTA routing into Clusters 01 and 04.
 | 46 | 15 minute daily decluttering habit | Informational | Low | 5 | Published (shipped 2026-10-01 as ART-251 `15-minute-daily-decluttering-habit`. Maintenance routine: 5/7/3-minute split, seven-day zone rotation, hot spots and weekly exit bag. Distinct from ART-227's sorting sprints with children and ART-229's overwhelm starting point) |
 | 47 | decluttering apps and trackers | Informational | Low | 5 | Not Published |
 | 48 | how much clutter costs you | Informational | Low | 5 | Published (shipped 2026-10-02 as ART-252 `how-much-clutter-costs-you-dubai`) |
-| 49 | clutter free home maintenance habits | Informational | Low | 5 | Not Published |
+| 49 | clutter free home maintenance habits | Informational | Low | 5 | Published (shipped 2026-10-05 as ART-260 `clutter-free-home-maintenance-habits-dubai`. Checked against ART-251 as the 2026-10-01 entry asked: ART-251 owns only the daily layer, so this was scoped to the weekly-to-yearly schedule, Dubai calendar checkpoints, warning signs and batching bulky items, linking down to ART-251 and across to ART-218 for inflow) |
 | 50 | decluttering for a new baby | Informational | Low | 5 | Published (shipped 2026-10-02 as ART-253 `decluttering-for-a-new-baby-dubai`) |
 
 ### Cluster 09 — End of Tenancy & Move-Out Clearance
