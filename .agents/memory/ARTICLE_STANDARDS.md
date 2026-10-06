@@ -2,7 +2,7 @@
 
 **Audience: Claude Code.** This is not a template and not tied to any single article — it's a permanent, evergreen instruction manual. Read it before drafting, editing, or reviewing any blog article, regardless of topic or date. Never edit this file to reference a specific article, keyword, or date.
 
-This document governs *how* articles are written. Topic and keyword selection happen before this document is consulted.
+This document governs _how_ articles are written. Topic and keyword selection happen before this document is consulted.
 
 ---
 
@@ -40,7 +40,7 @@ This is a standing, sitewide assessment of whether content is created primarily 
 - Trust comes from operational detail and local specificity, not vague authority claims.
 - Worth bookmarking or sharing, not just skimming once.
 
-Ask before publishing: *if this exact article appeared on a competitor's site, would I still recommend a friend read it?*
+Ask before publishing: _if this exact article appeared on a competitor's site, would I still recommend a friend read it?_
 
 ---
 
@@ -129,7 +129,7 @@ Built across the whole blog, not within one article — every article either str
 - Prefer simple subject-verb-object sentences over stacked clauses — easier to parse for both machines and readers.
 - Avoid ambiguous pronoun references when the antecedent is more than one sentence back — repeat the noun.
 - One idea per sentence.
-- Keep terminology for the *same* concept consistent throughout an article; save lexical variety for genuinely different angles, not the core subject noun.
+- Keep terminology for the _same_ concept consistent throughout an article; save lexical variety for genuinely different angles, not the core subject noun.
 - Write numbers, prices, dates, and named entities in one consistent, unambiguous format throughout the piece.
 
 ---
@@ -207,12 +207,12 @@ Depth means every reasonable follow-up question is already answered — not a wo
 Full reference detail lives in `.agents/skills/seo-audit/references/ai-writing-detection.md` — this is the mandatory subset.
 
 - **Em dashes**: avoid as a stylistic crutch; use commas, colons, or parentheses. No more than one across an entire article.
-- **Overused verbs/adjectives**: avoid *delve, leverage, utilize, facilitate, foster, bolster, underscore, unveil, streamline, robust, comprehensive, pivotal, seamless, cutting-edge, groundbreaking, transformative, multifaceted, holistic* — use the plain alternative.
-- **Overused connectors**: avoid *furthermore, moreover, notwithstanding, that being said, at its core, to put it simply, it is worth noting that, in the realm of, in today's [anything]*.
+- **Overused verbs/adjectives**: avoid _delve, leverage, utilize, facilitate, foster, bolster, underscore, unveil, streamline, robust, comprehensive, pivotal, seamless, cutting-edge, groundbreaking, transformative, multifaceted, holistic_ — use the plain alternative.
+- **Overused connectors**: avoid _furthermore, moreover, notwithstanding, that being said, at its core, to put it simply, it is worth noting that, in the realm of, in today's [anything]_.
 - **Banned openings**: "In today's fast-paced world," "In today's digital age," "In the ever-evolving landscape of," "Imagine a world where," "It's important to note that," "Let's delve into."
 - **Banned closings**: "In conclusion," "To sum up," "In the final analysis," "All things considered," "At the end of the day."
 - **Banned structural tics**: the "Whether you're a [X], [Y], or [Z]" triple list, "It's not just [X], it's also [Y]," elaborate "think of [X] as..." metaphors, sentences opening with "By [gerund]-ing X, you can Y."
-- **Filler intensifiers**: strip *absolutely, actually, basically, certainly, clearly, definitely, essentially, extremely, incredibly, obviously, quite, really, significantly, simply, truly, ultimately, undoubtedly, very* wherever they add nothing.
+- **Filler intensifiers**: strip _absolutely, actually, basically, certainly, clearly, definitely, essentially, extremely, incredibly, obviously, quite, really, significantly, simply, truly, ultimately, undoubtedly, very_ wherever they add nothing.
 - **Self-check**: read the draft aloud. If a sentence wouldn't be said naturally to a colleague, rewrite it. Confirm sentence-length variety and no paragraph reads like a template with the noun swapped.
 
 ---
@@ -300,7 +300,7 @@ Full reference detail lives in `.agents/skills/seo-audit/references/ai-writing-d
 ## 26. AI Overview Optimization
 
 - Use `quickAnswer` on every article: a fully self-contained 40–60 word direct answer to the core query, rendered as a highlighted, `speakable` box — the single most important block for AI Overview/voice extraction.
-- Write it assuming it may be the *only* text an AI system ever shows — no dependency on earlier or later content.
+- Write it assuming it may be the _only_ text an AI system ever shows — no dependency on earlier or later content.
 - Make the first body section reinforce, not contradict, the `quickAnswer`.
 - Keep claims in the `quickAnswer` and first H2 maximally precise — specific ranges and scope outperform vague claims for AI citation.
 - Structured content (lists, tables, clear sections) throughout increases the chance further sections get pulled into a fuller AI Overview citation.
@@ -309,7 +309,7 @@ Full reference detail lives in `.agents/skills/seo-audit/references/ai-writing-d
 
 ## 27. Image Placement Recommendations
 
-Governs *how many* images an article uses and *where* they go. See §40 for *sourcing, technical processing, and reporting*.
+Governs _how many_ images an article uses and _where_ they go. See §40 for _sourcing, technical processing, and reporting_.
 
 - **Exactly 2 images per article: 1 featured image + 1 relevant image inside the article body.** This is a hard count, not a range — never ship an article with more than 2 images, and never with fewer.
 - The featured image must visually represent the article's actual topic — unique per article, never the shared homepage hero (per `CLAUDE.md`).
@@ -321,7 +321,7 @@ Governs *how many* images an article uses and *where* they go. See §40 for *sou
 
 ## 28. Alt Text Recommendations
 
-Governs *wording* of alt text. See §40 for the full image sourcing/processing/reporting pipeline.
+Governs _wording_ of alt text. See §40 for the full image sourcing/processing/reporting pipeline.
 
 - `featuredImageAlt` and every inline `image.alt` must describe what is literally visible, specifically enough for a screen-reader user or image-search crawler to understand the scene unseen.
 - Keep it natural and specific — never a generic phrase reused across articles, never keyword-stuffed.
@@ -463,8 +463,8 @@ Governs *wording* of alt text. See §40 for the full image sourcing/processing/r
 ## 40. Image Standards
 
 Every image an article uses — featured or inline — goes through this pipeline before the article ships. This
-section governs *sourcing, technical processing, and reporting*; §27 governs *placement* and §28 governs *alt-text
-wording* specifically. Read all three together. This is a permanent, standing instruction — apply it to every future
+section governs _sourcing, technical processing, and reporting_; §27 governs _placement_ and §28 governs _alt-text
+wording_ specifically. Read all three together. This is a permanent, standing instruction — apply it to every future
 article, not just whichever one prompted this section to be written.
 
 1. MUST use **exactly 2 images per article — 1 featured image + 1 relevant image within the article body** (§27) —
@@ -553,7 +553,7 @@ This is a **hard gate**, distinct from (and run after) §39/§41: those checklis
 quality while it's still being drafted; this gate is the final, mechanical sign-off that runs once the article is
 written, its images are sourced, and `ARTICLE_REGISTRY.md`/`KEYWORD_ROADMAP.md` have been updated. **An article is
 not complete, and must not be marked `Published` in `ARTICLE_REGISTRY.md`, until every item below passes.** If any
-item fails, fix it and re-run the *entire* gate, not just the failing item — a fix can silently break something that
+item fails, fix it and re-run the _entire_ gate, not just the failing item — a fix can silently break something that
 was already passing (e.g. a wording change that introduces a banned filler word or an accidental duplicate phrase).
 
 Run and record, in order:

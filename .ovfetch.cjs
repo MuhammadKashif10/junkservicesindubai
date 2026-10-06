@@ -26,7 +26,9 @@ const get = (url, bin) =>
         }
         const chunks = [];
         res.on("data", (c) => chunks.push(c));
-        res.on("end", () => resolve(bin ? Buffer.concat(chunks) : Buffer.concat(chunks).toString()));
+        res.on("end", () =>
+          resolve(bin ? Buffer.concat(chunks) : Buffer.concat(chunks).toString()),
+        );
       })
       .on("error", reject);
   });
@@ -61,9 +63,6 @@ const get = (url, bin) =>
       /* skip unreachable */
     }
   }
-  fs.writeFileSync(
-    path.join(outdir, "manifest.json"),
-    JSON.stringify(manifest, null, 1),
-  );
+  fs.writeFileSync(path.join(outdir, "manifest.json"), JSON.stringify(manifest, null, 1));
   console.log(`  ${q}: downloaded ${n}`);
 })();

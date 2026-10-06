@@ -1,7 +1,8 @@
 const sharp = require("sharp");
 const path = require("path");
 
-const SRC = "/tmp/claude-1000/-mnt-d-Projects-Dubai-adnanGMB/f06f3df6-0079-4831-92ba-442cfff84e0f/scratchpad/img";
+const SRC =
+  "/tmp/claude-1000/-mnt-d-Projects-Dubai-adnanGMB/f06f3df6-0079-4831-92ba-442cfff84e0f/scratchpad/img";
 const OUT = "/mnt/d/Projects/Dubai/adnanGMB/public/blog";
 
 const jobs = [

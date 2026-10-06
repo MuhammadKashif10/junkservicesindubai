@@ -35,6 +35,7 @@ The core pattern of this codebase: **routes are dumb templates, content is data.
 ### Two render branches per dynamic page
 
 `src/app/services/[slug]/page.tsx` and `src/app/areas/[slug]/page.tsx` each check `const authored = !!entity.body && entity.body.length > 0`:
+
 - **Authored layout** (body present): full gold-standard section set, rendered via `<ContentBody blocks={entity.body!} />`.
 - **Lean auto layout** (no body yet): fallback using `intro`/`description` plus generic internal-linking grids.
 

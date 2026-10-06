@@ -9,28 +9,55 @@ const LIMIT = 260 * 1024;
 
 const jobs = [
   // ART-144 glass-recycling-dubai
-  { src: "g1.jpg", crop: { left: 0, top: 650, width: 1400, height: 788 },
-    name: "glass-recycling-dubai-featured.webp" },
-  { src: "g2.jpg", crop: { left: 0, top: 550, width: 1400, height: 788 },
-    name: "glass-recycling-dubai-empty-jars.webp" },
-  { src: "g3.jpg", crop: { left: 0, top: 60, width: 1280, height: 720 },
-    name: "glass-recycling-dubai-broken-shards.webp" },
+  {
+    src: "g1.jpg",
+    crop: { left: 0, top: 650, width: 1400, height: 788 },
+    name: "glass-recycling-dubai-featured.webp",
+  },
+  {
+    src: "g2.jpg",
+    crop: { left: 0, top: 550, width: 1400, height: 788 },
+    name: "glass-recycling-dubai-empty-jars.webp",
+  },
+  {
+    src: "g3.jpg",
+    crop: { left: 0, top: 60, width: 1280, height: 720 },
+    name: "glass-recycling-dubai-broken-shards.webp",
+  },
 
   // ART-145 textile-recycling-dubai
-  { src: "t1.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
-    name: "textile-recycling-dubai-featured.webp" },
-  { src: "t2.jpg", crop: { left: 0, top: 980, width: 1400, height: 788 },
-    name: "textile-recycling-dubai-folded-stack.webp" },
-  { src: "t3.jpg", crop: { left: 0, top: 500, width: 1400, height: 788 },
-    name: "textile-recycling-dubai-fabric-offcuts.webp" },
+  {
+    src: "t1.jpg",
+    crop: { left: 0, top: 72, width: 1400, height: 788 },
+    name: "textile-recycling-dubai-featured.webp",
+  },
+  {
+    src: "t2.jpg",
+    crop: { left: 0, top: 980, width: 1400, height: 788 },
+    name: "textile-recycling-dubai-folded-stack.webp",
+  },
+  {
+    src: "t3.jpg",
+    crop: { left: 0, top: 500, width: 1400, height: 788 },
+    name: "textile-recycling-dubai-fabric-offcuts.webp",
+  },
 
   // ART-146 mobile-phone-recycling-dubai
-  { src: "p1.jpg", crop: { left: 0, top: 73, width: 1400, height: 788 },
-    name: "mobile-phone-recycling-dubai-featured.webp" },
-  { src: "p2.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
-    name: "mobile-phone-recycling-dubai-opened-handset.webp" },
-  { src: "p3.jpg", crop: { left: 0, top: 72, width: 1400, height: 788 },
-    name: "mobile-phone-recycling-dubai-charging-cables.webp" },
+  {
+    src: "p1.jpg",
+    crop: { left: 0, top: 73, width: 1400, height: 788 },
+    name: "mobile-phone-recycling-dubai-featured.webp",
+  },
+  {
+    src: "p2.jpg",
+    crop: { left: 0, top: 72, width: 1400, height: 788 },
+    name: "mobile-phone-recycling-dubai-opened-handset.webp",
+  },
+  {
+    src: "p3.jpg",
+    crop: { left: 0, top: 72, width: 1400, height: 788 },
+    name: "mobile-phone-recycling-dubai-charging-cables.webp",
+  },
 ];
 
 (async () => {
@@ -50,8 +77,6 @@ const jobs = [
     } while (q >= 50);
     fs.writeFileSync(out, buf);
     const m = await sharp(out).metadata();
-    console.log(
-      `${j.name}  ${m.width}x${m.height}  q${q}  ${(buf.length / 1024).toFixed(0)}KB`,
-    );
+    console.log(`${j.name}  ${m.width}x${m.height}  q${q}  ${(buf.length / 1024).toFixed(0)}KB`);
   }
 })();
