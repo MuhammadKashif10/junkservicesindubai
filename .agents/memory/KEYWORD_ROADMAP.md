@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 527                                                                                                |
-| Published                                                | 269                                                                                                |
+| Total tracked keywords                                   | 530                                                                                                |
+| Published                                                | 272                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 51.0%                                                                                              |
+| Completion percentage                                    | 51.3%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 269 ÷ 527. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-08.
+Completion % = Published ÷ (Published + Remaining) = 272 ÷ 530. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-09.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2670,6 +2670,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - Updated Summary: Published 263→266, Remaining 264→261, Completion 49.9%→50.5% (266/527). Commercial remaining ~101→~99, Informational remaining 163→162. Registry roadmap progress updated to 239/500 (47.8%).
   - **Next up:** Remaining open roadmap items require scoping decisions: C02 #18 (`cabinet removal dubai`), C05 #23 (`reception furniture removal dubai`), C10 #48 (`dubai green building waste requirements`), or pillar service page expansions.
 
+- **2026-10-09** — Published ART-270 `piano-removal-dubai`, ART-271 `trampoline-and-play-equipment-removal-dubai` and ART-272 `suitcase-and-luggage-disposal-dubai`, all **supplementary** (untracked before publish) and dated on the authoring date. Added as Published Keywords rows #28–#30.
+  - **Selection reasoning:** a full sweep of every `Not Published` row found none writable without cannibalising a live page: the rest are blocked, suppressed, out of scope or "expansion candidate" rows, and the previous entry's "Next up" (C05 #32 `showroom clearance dubai`) is itself marked a suppression candidate pointing at ART-076. Following the ART-038/ART-048 precedent, three in-scope item topics with **no title, slug, tag or heading coverage** were taken instead. A pool-wide image check came first: aquarium disposal was also open, but it was dropped because no existing image showed anything close to it.
+  - **Images:** exactly 2 per article, 6 in total, re-encoded from existing `public/blog/` files under the owner's local-resource override ("do not outsource the images, use the relevant images from available resources"); no image-generation tool in session. The pool has no piano, trampoline or play-equipment photograph, so the closest scenes were used with alt text that does not claim the missing object. Seventy-two override assets now outstanding.
+  - **QA:** `.qagate.cjs` GATE PASS (0 failures) followed by a clean production build.
+  - Updated Summary: Total tracked 527→530, Published 269→272, Remaining unchanged at 258, Completion 51.0%→51.3% (272/530). Registry roadmap progress unchanged at 242/500 (supplementary keywords sit outside the 500).
+  - **Next up:** the roadmap's writable rows are exhausted. Further articles need either an owner decision on a flagged row or more supplementary topics. Untaken candidates verified unclaimed on 2026-10-09: `aquarium disposal dubai`, `pool table removal dubai`, `massage chair removal dubai`, `christmas tree disposal dubai` (seasonal, December–January). None has a matching image in the pool, so each needs image generation or a new sourcing session.
+
 ---
 
 ## Cannibalization guardrails
@@ -2823,6 +2830,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 25  | tv disposal dubai                | Cluster 03     | Published (discovered during `ARTICLE_REGISTRY.md` sync, 2026-07-14 — near-duplicate risk against "tv removal dubai" and "old television disposal dubai," both still Not Published; do not write either without a clearly different angle)                                                                                    |
 | 26  | junk recycling dubai             | Cluster 07     | Published (added 2026-07-15 — untracked at write time; nearest existing rows are Cluster 07 #21 "how junk removal companies recycle" and #39 "what happens to recycled items in dubai," both still Not Published; do not write either without a clearly different angle from ART-038's donation-first sorting-stream framing) |
 | 27  | scrap metal removal dubai        | Cluster 03     | Published (added 2026-07-19 — untracked at write time, see ART-048; the only nearby row is Cluster 03 #45 "scrap metal value of old appliances," which is Informational/Priority 4 and is **not** consumed by ART-048's transactional service angle — it stays open)                                                          |
+| 28  | piano removal dubai              | Cluster 02     | Published (added 2026-10-09 — untracked at write time, see ART-270 `piano-removal-dubai`. Taken because every remaining roadmap row is blocked, suppressed or awaiting an owner decision. Only prior coverage was one ART-055 FAQ on pricing heavy items. Do not write "piano disposal dubai" or "old piano collection dubai" as separate URLs) |
+| 29  | trampoline removal dubai         | Cluster 02     | Published (added 2026-10-09 — untracked at write time, see ART-271 `trampoline-and-play-equipment-removal-dubai`, which also owns "play equipment removal dubai", "swing set removal" and "playhouse disposal". Concrete footings, sunken pits and installed turf are scoped out under the construction boundary) |
+| 30  | suitcase disposal dubai          | Cluster 08     | Published (added 2026-10-09 — untracked at write time, see ART-272 `suitcase-and-luggage-disposal-dubai`, which also owns "luggage disposal dubai" and "broken suitcase". The storage FAQ in `decluttering-with-limited-storage-dubai` is linked, not repeated) |
 
 ---
 

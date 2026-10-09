@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 269               |
-| Published Articles                                         | 269               |
+| Total Articles                                             | 272               |
+| Published Articles                                         | 272               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 254 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **233** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **5** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 233/500 as the honest "roadmap progress" figure; use 260 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 272 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **8** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 272 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -319,6 +319,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-267 | cabinet removal dubai | cabinet-removal-dubai | C02 | Published | 2026-10-08 | 2026-10-08 | 1,092 |
 | ART-268 | reception furniture removal dubai | reception-furniture-removal-dubai | C05 | Published | 2026-10-08 | 2026-10-08 | 1,031 |
 | ART-269 | dubai green building waste requirements | dubai-green-building-waste-requirements | C10 | Published | 2026-10-08 | 2026-10-08 | 1,048 |
+| ART-270 | piano removal dubai | piano-removal-dubai | C02 (supplementary) | Published | 2026-10-09 | 2026-10-09 | 1,295 |
+| ART-271 | trampoline removal dubai | trampoline-and-play-equipment-removal-dubai | C02 (supplementary) | Published | 2026-10-09 | 2026-10-09 | 1,160 |
+| ART-272 | suitcase disposal dubai | suitcase-and-luggage-disposal-dubai | C08 (supplementary) | Published | 2026-10-09 | 2026-10-09 | 1,067 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10246,6 +10249,90 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-268 Inline   | Disassembled modular reception furniture staged beside service elevator in corridor   | AI generated via image-generator  | `public/blog/reception-furniture-removal-dubai-commercial-lounge.webp` (69KB, 1280×720)         | Disassembled modular office reception furniture including guest armchairs and desk panels neatly grouped by a commercial service freight elevator | `reception-furniture-removal-dubai-commercial-lounge.webp`          |
 | ART-269 Featured | Clean sorting room in green commercial building with color-coded recycling bins        | AI generated via image-generator  | `public/blog/dubai-green-building-waste-requirements-featured.webp` (68KB, 1280×720)            | Operational waste and recycling sorting room inside a modern green commercial building in Dubai with color-coded bins and segregated surplus items | `dubai-green-building-waste-requirements-featured.webp`             |
 | ART-269 Inline   | Central recycling station in contemporary Dubai building basement with organized bins | AI generated via image-generator  | `public/blog/dubai-green-building-waste-requirements-segregation-room.webp` (135KB, 1280×720)  | Central recycling collection station in a contemporary Dubai building basement featuring organized bins and segregated packaging materials | `dubai-green-building-waste-requirements-segregation-room.webp`     |
+
+
+### ART-270 — piano-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | piano removal dubai |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (**supplementary**, untracked before publish; added as Published Keywords row #28) |
+| Search Intent | Transactional-adjacent (single heavy item removal) |
+| URL / Slug | `/blog/piano-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-09 |
+| Last Updated Date | 2026-10-09 |
+| Internal Links Added | 10 in-body (`/blog/junk-removal-safety-and-manual-handling`, `/areas/downtown-dubai`, `/areas/palm-jumeirah`, `/areas/emirates-hills`, `/blog/heavy-furniture-removal-without-lift-dubai`, `/blog/junk-removal-access-and-parking-dubai`, `/blog/house-clearance-cost-dubai`, `/services/furniture-removal-dubai`, `/blog/scrap-metal-removal-dubai`, `/blog/electronics-disposal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | furniture-removal-dubai, junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | downtown-dubai, palm-jumeirah, emirates-hills, jumeirah |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/piano-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Piano Removal Dubai \| Upright, Grand and Digital Pianos (55 chars) |
+| Meta Description | Piano removal in Dubai: what an unwanted upright, grand or digital piano weighs, how it leaves a tower or villa, and where old pianos go after collection. (154 chars) |
+| Word Count | 1,295 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Taken off-roadmap because every remaining roadmap row is blocked, suppressed or awaiting an owner decision (see the 2026-10-09 sync entry). Verified unclaimed first: "piano" appeared sitewide only in three passing mentions and one ART-055 `house-clearance-cost-dubai` FAQ ("Are heavy one-off items like a safe or a piano priced separately?"), whose answer (factored in, but must be mentioned in advance; changes crew size and sometimes equipment) this article repeats rather than contradicts. Scoped to **removal of an unwanted piano**; relocating a piano the owner keeps is handed to specialist piano movers. Weight stated only as a hedged common range (about 150 to 300 kg for an upright). No service-lift load figures, building rules or equipment the business has not confirmed. Stair carries link to ART-123, access to ART-188, metal recovery to ART-048, digital pianos to ART-027. |
+
+### ART-271 — trampoline-and-play-equipment-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | trampoline removal dubai (with play equipment removal dubai) |
+| Topic Cluster | Cluster 02 — Furniture Removal & Disposal (**supplementary**, untracked before publish; added as Published Keywords row #29) |
+| Search Intent | Transactional-adjacent (garden item dismantling and removal) |
+| URL / Slug | `/blog/trampoline-and-play-equipment-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-09 |
+| Last Updated Date | 2026-10-09 |
+| Internal Links Added | 10 in-body (`/areas/palm-jumeirah`, `/areas/arabian-ranches`, `/areas/the-springs`, `/blog/clearing-a-rented-villa-in-dubai`, `/blog/toy-recycling-and-donation-dubai`, `/blog/selling-decluttered-items-dubai`, `/blog/scrap-metal-removal-dubai`, `/blog/outdoor-furniture-removal-dubai`, `/blog/garden-shed-clearance-dubai`, `/services/garden-waste-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, garden-waste-removal-dubai, house-clearance-dubai, furniture-removal-dubai |
+| Related Area Pages | arabian-ranches, the-springs, palm-jumeirah, mudon |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/trampoline-and-play-equipment-removal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Trampoline and Play Equipment Removal Dubai \| Villa Gardens (59 chars) |
+| Meta Description | How trampolines, swing sets, slides and playhouses are dismantled and removed from Dubai villa gardens, how sun damages them, and where the parts go. (149 chars) |
+| Word Count | 1,160 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Off-roadmap, same reasoning as ART-270. Verified unclaimed first: trampolines, swing sets and playhouses appeared only as list items in ART-168 (rooftop), ART-198 (what is bulky waste), ART-254 (move-out volumes) and one ART-227 FAQ. Distinct from ART-050 `outdoor-furniture-removal-dubai` (seating and tables) and ART-107 `baby-furniture-disposal-dubai` (nursery, indoors). **Construction boundary:** concrete-set footings, built-in decks, sunken trampoline pits and installed turf are explicitly scoped out as landscaping/building work. Owns the sun-damage safety signs, the item-by-item dismantling table, spring-release safety, emptying weighted hoop bases and villa handover. |
+
+### ART-272 — suitcase-and-luggage-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | suitcase disposal dubai (with luggage disposal dubai) |
+| Topic Cluster | Cluster 08 — Decluttering & Home Organisation (**supplementary**, untracked before publish; added as Published Keywords row #30) |
+| Search Intent | Informational (item disposal decision guide) |
+| URL / Slug | `/blog/suitcase-and-luggage-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-09 |
+| Last Updated Date | 2026-10-09 |
+| Internal Links Added | 9 in-body (`/blog/decluttering-with-limited-storage-dubai`, `/blog/donating-decluttered-items-dubai`, `/blog/selling-decluttered-items-dubai`, `/blog/dubai-apartment-bin-room-etiquette`, `/blog/storage-unit-clean-out-dubai`, `/areas/jlt`, `/areas/arabian-ranches`, `/blog/house-clearance-expats-leaving-uae`, `/services/junk-removal-dubai`) + 4 `relatedServices` + 4 `relatedAreas` + 3 `relatedArticles` |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, house-clearance-dubai, same-day-junk-removal-dubai, waste-removal-dubai |
+| Related Area Pages | jlt, arabian-ranches, dubai-marina, jvc |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/suitcase-and-luggage-disposal-dubai-featured.webp` — see Image Sourcing Report below |
+| Meta Title | Suitcase and Luggage Disposal Dubai \| Old and Broken Cases (58 chars) |
+| Meta Description | Old or broken suitcases in Dubai: when a repair is worth it, how to pass on usable luggage, why cases rarely recycle, and how to clear a stored pile. (149 chars) |
+| Word Count | 1,067 (computed via `wordCount()` scope) |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Off-roadmap, same reasoning as ART-270. Verified unclaimed first: "suitcase/luggage" had 36+ body mentions but only one heading/FAQ-level hit, the storage FAQ in `decluttering-with-limited-storage-dubai` ("Where should empty suitcases be stored..."), which this article links to rather than repeats. Owns the repair-or-retire table, passing-on checklist (pockets, airline tags, resetting locks to 000), why cases have no simple recycling route, the chute/bin boundary (links ART-257) and clearing a stored collection. No charity, airline or repair business named. |
+
+**QA Gate Result (§42) — ART-270/271/272:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` — **GATE PASS, 0 failures** — followed by a clean production build with the three new routes in the build output. The first run caught three over-length meta descriptions (164 / 163 / 165 chars) plus the expected missing-registry-block notice; all were corrected before the final run.
+Mechanical results: 0 em dashes across all three articles, 0 §17 banned words or phrases, 0 banned CTA phrases, 0 AED figures. All slugs, meta titles, meta descriptions and image paths are unique across all 272 articles; no FAQ duplicates another article. Every internal link resolves against `SERVICES`, `AREAS` and `BLOG_POSTS`. `blogContent.ts` diff is purely additive.
+
+**Image Sourcing Report (§40, requirement 15) — ART-270/271/272:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** The site owner instructed at the start of the session: "do not outsource the images, use the relevant images from available resources", the same local-resource override as earlier batches. No image-generation tool was available in the session. Every source was checked against all override sources previously recorded here (none reused, and no source that is itself an override copy), viewed on a contact sheet, and **re-encoded** via `sharp` (1280×720 WebP q84). **The pool has no photograph of a piano, a trampoline or play equipment**, so per the standing note in the override memory the closest honest scenes were chosen (a stair carry, a stairwell, villa gardens) and every alt text describes only what is visible, without claiming the missing object. The luggage featured image is a manual crop of a portrait source that keeps the suitcase in frame. **Seventy-two override assets are now outstanding**; these six are high priority for replacement when image generation is available, because none shows the article's actual item.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-270 Featured | Two people carrying a bulky green item down a narrow indoor staircase | Re-encoded from `bulky-waste-collection-dubai-staircase.webp` (originally Pexels 7464373, Pexels License; owner-authorised local-resource override) | `public/blog/piano-removal-dubai-featured.webp` (26KB, 1280×720) | Two people in dark clothing carrying a bulky green item down a narrow indoor staircase with a black handrail along the white wall | `piano-removal-dubai-featured.webp` |
+| ART-270 Inline | View down a stairwell with timber handrails and a plant on the landing | Re-encoded from `how-to-move-a-fridge-safely-stairwell-route.webp` (owner-authorised local-resource override) | `public/blog/piano-removal-dubai-stairwell-turn.webp` (66KB, 1280×720) | View down an indoor stairwell with dark timber handrails, pale tiled steps and a potted plant on the landing below | `piano-removal-dubai-stairwell-turn.webp` |
+| ART-271 Featured | Aerial view of a villa back garden with pool and lawn | Re-encoded from `villa-junk-removal-dubai-pool.webp` (owner-authorised local-resource override) | `public/blog/trampoline-and-play-equipment-removal-dubai-featured.webp` (139KB, 1280×720) | Aerial view of a villa back garden with an oval swimming pool, a closed sun umbrella, a wide lawn and mature trees along the boundary | `trampoline-and-play-equipment-removal-dubai-featured.webp` |
+| ART-271 Inline | Modern villa with fenced front lawns and a paved path | Re-encoded from `residential-junk-removal-dubai-villa.webp` (owner-authorised local-resource override) | `public/blog/trampoline-and-play-equipment-removal-dubai-villa-lawn.webp` (142KB, 1280×720) | Modern two-storey villa with timber cladding behind a low fence, with a paved path between two small trees and green lawns in front | `trampoline-and-play-equipment-removal-dubai-villa-lawn.webp` |
+| ART-272 Featured | Hands on a taped box beside a teal suitcase on a bed | Re-encoded and cropped from `house-clearance-expats-leaving-uae-packing-bedroom.webp` (originally Pexels 4247769, Pexels License; owner-authorised local-resource override) | `public/blog/suitcase-and-luggage-disposal-dubai-featured.webp` (27KB, 1280×720) | Hands resting on a tall taped cardboard box in a bedroom, with a teal hard-shell suitcase and an open box on the bed beside it | `suitcase-and-luggage-disposal-dubai-featured.webp` |
+| ART-272 Inline | Aisle of grey self storage units with a hand trolley | Re-encoded from `storage-unit-clean-out-dubai-facility-aisle.webp` (owner-authorised local-resource override) | `public/blog/suitcase-and-luggage-disposal-dubai-storage-units.webp` (57KB, 1280×720) | Aisle between rows of grey metal self storage units in a warehouse, with a blue hand trolley standing on the concrete floor | `suitcase-and-luggage-disposal-dubai-storage-units.webp` |
 
 ---
 

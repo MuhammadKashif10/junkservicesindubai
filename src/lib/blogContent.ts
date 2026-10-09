@@ -81863,7 +81863,833 @@ const dubaiGreenBuildingWasteRequirements: BlogPost = {
   ],
 };
 
+const pianoRemovalDubai: BlogPost = {
+  slug: "piano-removal-dubai",
+  title: "Piano Removal Dubai: Getting Rid of an Unwanted Piano Safely",
+  excerpt:
+    "How an unwanted upright, grand or digital piano is removed from a Dubai apartment or villa: why pianos are harder than other heavy furniture, how the route is planned, and where old pianos go.",
+  seoTitle: "Piano Removal Dubai | Upright, Grand and Digital Pianos",
+  seoDescription:
+    "Piano removal in Dubai: what an unwanted upright, grand or digital piano weighs, how it leaves a tower or villa, and where old pianos go after collection.",
+  featuredImage: "/blog/piano-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Two people in dark clothing carrying a bulky green item down a narrow indoor staircase with a black handrail along the white wall",
+  category: "Guides",
+  tags: [
+    "piano removal Dubai",
+    "piano disposal Dubai",
+    "old piano collection",
+    "upright piano removal",
+    "digital piano disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-09",
+  updatedAt: "2026-10-09",
+  intro:
+    "Piano removal in Dubai means taking out a piano you no longer want, whether an old upright, a grand that no longer suits the room, or a digital piano that has stopped working. This guide covers what makes a piano harder to handle than other furniture, how it leaves a tower or villa, what to check before booking, and where an old piano can go once it is collected.",
+  quickAnswer:
+    "Piano removal in Dubai is a heavy-item collection needing extra crew, a measured route and advance notice to the building. An upright usually leaves in one piece; a grand has its legs and lid removed first. Playable pianos can be sold or donated, while worn-out acoustic pianos are broken down for metal and timber recycling.",
+  body: [
+    { kind: "h2", text: "When a Piano Needs Removing Rather Than Moving" },
+    {
+      kind: "p",
+      spans: [
+        "Removing a piano and moving a piano are different jobs. If the piano is coming with you to a new home and must arrive in tune, book a specialist piano mover. Removal is for a piano you have decided not to keep.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In Dubai that decision usually follows a change in the household. Residents leaving the UAE rarely ship an old upright, families downsizing from a villa to an apartment lose the wall space, and a child who has stopped lessons leaves an instrument nobody plays. Inherited pianos are common too, often arriving with an estate rather than by choice.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Climate plays a part. Coastal humidity outside and air-conditioned dryness inside make the timber swell and shrink through the year, which over time loosens tuning pins, sticks keys and can crack the soundboard. Many pianos removed here are worn by that cycle rather than by playing.",
+      ],
+    },
+
+    { kind: "h2", text: "Why Pianos Are Harder Than Other Heavy Furniture" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Weight packed into a small footprint",
+          text: "An upright commonly weighs somewhere between 150 and 300 kilograms, and a grand is usually heavier. Most of that sits in the cast-iron frame inside, so the piano is far heavier than its size suggests.",
+        },
+        {
+          label: "Top-heavy and narrow",
+          text: "An upright is tall with a shallow base, so it tips easily when one side drops on a step or a lift threshold.",
+        },
+        {
+          label: "Casters made for small adjustments",
+          text: "Piano casters are meant for nudging the instrument along a wall, not for rolling it across a flat. Pushed any distance, they mark floors and can snap off.",
+        },
+        {
+          label: "Little that comes apart",
+          text: "An upright does not dismantle in any useful way. A grand loses its legs, pedal lyre and lid, but the body is still one heavy, wide piece.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Those four points are why a piano needs more people than a sofa of the same size, and why the route matters as much as the lift. Our guide to ",
+        {
+          text: "junk removal safety and manual handling",
+          href: "/blog/junk-removal-safety-and-manual-handling",
+        },
+        " explains why heavy pieces like this are best left to the crew.",
+      ],
+    },
+
+    { kind: "h2", text: "Upright, Grand and Digital Pianos Compared" },
+    {
+      kind: "table",
+      headers: ["Type", "How it leaves", "Comes apart?", "Likely route after collection"],
+      rows: [
+        [
+          "Upright or console piano",
+          "Usually moved standing up on a wheeled board, then strapped in the vehicle",
+          "No",
+          "Resale or donation if playable; otherwise broken down for metal and timber",
+        ],
+        [
+          "Grand or baby grand",
+          "Legs, pedal lyre and lid removed, body carried on its side on a board",
+          "Partly",
+          "Resale if in good order; otherwise broken down for metal and timber",
+        ],
+        [
+          "Digital piano or stage keyboard",
+          "Carried by hand once the stand is unscrewed",
+          "Stand only",
+          "Donation if working; otherwise the electronics recycling route",
+        ],
+        [
+          "Piano stool or bench",
+          "Carried by hand",
+          "No",
+          "Usually goes with the piano as ordinary furniture",
+        ],
+      ],
+      caption:
+        "Tell the team which type you have. A baby grand and a tall upright need different crew sizes and different routes out.",
+    },
+
+    { kind: "h2", text: "Getting a Piano Out of a Dubai Tower or Villa" },
+    {
+      kind: "ol",
+      items: [
+        "Measure the piano: height, width and depth for an upright, or the length and width of a grand.",
+        "Measure the route: every doorway, the tightest corridor corner, and the internal depth of the service lift.",
+        "Ask building management whether the service lift has a load limit and whether heavy items need advance notice.",
+        "Book the service lift and loading bay for the collection window, and any move approval the building requires.",
+        "Send photos of the piano and the route to the removal team so the crew size can be set before the day.",
+        "Clear the route and lift rugs, so the board runs on a hard floor and nothing catches on the way out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Towers in ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " and similar high-rise districts usually route anything this heavy through the service lift only, within set hours. Villas on ",
+        { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" },
+        " and in ",
+        { text: "Emirates Hills", href: "/areas/emirates-hills" },
+        " bring different obstacles: entrance steps, polished stone floors and long carries to the gate.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/piano-removal-dubai-stairwell-turn.webp",
+      alt: "View down an indoor stairwell with dark timber handrails, pale tiled steps and a potted plant on the landing below",
+      caption:
+        "The tightest stair turn decides whether a piano can be carried at all, so measure it before booking rather than on the day.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If there is no lift, a stair carry is sometimes possible for an upright, but only when the landings are wide enough to turn it. Our guide to ",
+        {
+          text: "heavy furniture removal without a lift",
+          href: "/blog/heavy-furniture-removal-without-lift-dubai",
+        },
+        " covers how to measure a stairwell, and the ",
+        {
+          text: "junk removal access and parking guide",
+          href: "/blog/junk-removal-access-and-parking-dubai",
+        },
+        " covers loading bays and vehicle access.",
+      ],
+    },
+
+    { kind: "h2", text: "What to Check Before You Book" },
+    {
+      kind: "ul",
+      items: [
+        "The type of piano and its rough dimensions, with a photo from the front and one from the side.",
+        "The floor, whether there is a service lift, and photos of any steps or tight turns on the route.",
+        "Anything stored inside or on top: sheet music under the lid, ornaments, and items that have slipped down behind the keys.",
+        "Whether the stool, bench or a keyboard stand is going too.",
+        "Whether you want to try selling the piano first, so the collection date leaves time for that.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A piano does not usually need a separate booking if it is part of a wider clear-out, but it must be mentioned in advance. It changes the crew size and sometimes the equipment brought, as our guide to ",
+        { text: "house clearance costs in Dubai", href: "/blog/house-clearance-cost-dubai" },
+        " explains. For a single piano, a ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " collection is the usual booking.",
+      ],
+    },
+
+    { kind: "h2", text: "Can an Old Piano Be Sold, Donated or Recycled?" },
+    {
+      kind: "p",
+      spans: [
+        "Many old uprights have little resale value. Tuning, regulation and repairs often cost more than the instrument is worth, so a buyer is unlikely unless the piano is from a known maker, has been kept in a steady climate and still holds its tune. Ask a piano technician for an honest view before you list it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A playable piano may suit a school, a community centre, a place of worship or a music teacher. Contact them before the collection date, because most will want to see the piano or hear that it has been tuned recently.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A worn-out acoustic piano is broken down. The cast-iron frame and steel strings can go for metal recycling, as our article on ",
+        { text: "scrap metal removal", href: "/blog/scrap-metal-removal-dubai" },
+        " describes, while veneered and glued timber, felt and keys mostly have no reuse route. Digital pianos follow the ",
+        { text: "electronics disposal", href: "/blog/electronics-disposal-dubai" },
+        " route instead, because they contain circuit boards, speakers and power supplies.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Removal is for a piano you are not keeping; relocating a piano you want in tune needs a specialist piano mover.",
+    "An upright commonly weighs 150 to 300 kilograms, mostly in its cast-iron frame, and tips easily.",
+    "Measure the piano, every doorway and the service lift, and ask the building about load limits and notice.",
+    "Mention a piano in advance, since it changes the crew size and sometimes the equipment.",
+    "Playable pianos can be sold or donated; worn-out ones are broken down for metal and timber.",
+  ],
+  faqs: [
+    {
+      q: "How much does a piano weigh?",
+      a: "An upright piano commonly weighs between about 150 and 300 kilograms, and a grand piano is usually heavier and much wider. Most of the weight sits in the cast-iron frame inside the case.",
+    },
+    {
+      q: "Can a piano go in a passenger lift in a Dubai tower?",
+      a: "It should go in the service lift. Check the lift's internal depth and any load limit with building management before booking, since many buildings require heavy items to use the service lift within set hours.",
+    },
+    {
+      q: "Is an old piano worth selling in Dubai?",
+      a: "Often not. Older uprights in poor condition rarely sell for more than the cost of moving them, but a well-kept piano from a known maker that still holds its tune may find a buyer.",
+    },
+    {
+      q: "Does a piano need to be tuned or prepared before it is removed?",
+      a: "No tuning is needed for removal. Empty the stool and the top, check inside the lid for sheet music, and send photos of the piano and the route so the crew can plan.",
+    },
+    {
+      q: "What happens to a digital piano after collection?",
+      a: "A digital piano goes through the electronics recycling route rather than as furniture, because it contains circuit boards, speakers and power supplies. A working instrument with its stand and power lead can often be donated instead.",
+    },
+    {
+      q: "Can a piano be carried down the stairs if the lift is too small?",
+      a: "Sometimes, if the stair landings are wide enough to turn it and the crew is sized for it. Share measurements and photos in advance, because a stair carry decided on the day is a common reason a piano collection has to be rebooked.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A piano is heavy furniture with a few extra rules: measure everything, tell the building and the crew in advance, and decide early whether it is worth selling. Once those are settled, an unwanted piano leaves a Dubai home in one planned visit instead of becoming the one item nobody can shift.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Your Piano",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the piano, its type and the route out, including the floor and lift. We will confirm the crew size and a collection time that fits your building's service-lift window.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Emirates Hills", slug: "emirates-hills" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "heavy-furniture-removal-without-lift-dubai",
+    "scrap-metal-removal-dubai",
+    "junk-removal-access-and-parking-dubai",
+  ],
+};
+
+const trampolineAndPlayEquipmentRemovalDubai: BlogPost = {
+  slug: "trampoline-and-play-equipment-removal-dubai",
+  title: "Trampoline and Play Equipment Removal in Dubai Villas",
+  excerpt:
+    "How trampolines, swing sets, slides, playhouses and basketball hoops are dismantled and removed from Dubai villa gardens, what the sun does to them, and where the parts go afterwards.",
+  seoTitle: "Trampoline and Play Equipment Removal Dubai | Villa Gardens",
+  seoDescription:
+    "How trampolines, swing sets, slides and playhouses are dismantled and removed from Dubai villa gardens, how sun damages them, and where the parts go.",
+  featuredImage: "/blog/trampoline-and-play-equipment-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Aerial view of a villa back garden with an oval swimming pool, a closed sun umbrella, a wide lawn and mature trees along the boundary",
+  category: "Guides",
+  tags: [
+    "trampoline removal Dubai",
+    "play equipment removal Dubai",
+    "swing set removal",
+    "playhouse disposal Dubai",
+    "garden play equipment disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-09",
+  updatedAt: "2026-10-09",
+  intro:
+    "Trampoline and play equipment removal in Dubai usually follows one of three things: children outgrowing a garden set, a villa lease coming to an end, or the summer sun wearing nets, pads and plastic beyond safe use. This guide covers what each type of equipment involves, how it is taken apart safely, what to prepare in the garden, and what happens to the metal, plastic and timber afterwards.",
+  quickAnswer:
+    "Trampolines, swing sets, slides and playhouses are removed by dismantling them in the garden, releasing trampoline springs under control, and carrying the parts out through the side gate or the villa. Metal frames go for scrap recycling, sound items can be donated, and anything set in concrete footings needs a contractor first.",
+  body: [
+    { kind: "h2", text: "What Play Equipment Removal Covers" },
+    {
+      kind: "p",
+      spans: [
+        "Play equipment removal covers freestanding garden equipment that can be taken apart and carried out. The common items in Dubai villa gardens fall into a few groups.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Trampolines",
+          text: "Round or rectangular frames with a jumping mat, springs or flexible rods, a safety pad and an enclosure net on poles.",
+        },
+        {
+          label: "Swing sets and climbing frames",
+          text: "Metal or timber A-frames with swings, ladders and platforms, often held down with screw-in ground anchors.",
+        },
+        {
+          label: "Slides and plastic play centres",
+          text: "Moulded plastic slides, towers and activity units, which are light but bulky and awkward to carry.",
+        },
+        {
+          label: "Playhouses",
+          text: "Plastic or timber houses, some standing on a small base or deck of their own.",
+        },
+        {
+          label: "Portable basketball hoops",
+          text: "A pole and backboard on a hollow base that is filled with water or sand to keep it upright.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fixed equipment is a different job. Frames set in concrete footings, built-in timber decks, sunken trampolines with a dug pit, and installed artificial turf are landscaping or building work, and fall outside a junk removal collection.",
+      ],
+    },
+
+    { kind: "h2", text: "What the Dubai Sun Does to Play Equipment" },
+    {
+      kind: "p",
+      spans: [
+        "Garden play equipment in Dubai ages faster than the same set would in a cooler climate. Months of strong sun break down the plastics and fabrics, and coastal humidity attacks the metal, so a set that looks fine from the terrace can be unsafe up close.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "An enclosure net that feels brittle, has faded unevenly or tears when pulled.",
+        "A safety pad with a cracked cover that leaves springs or the frame exposed.",
+        "Rust at the welds, leg joints or spring hooks, which is most common in gardens near the sea.",
+        "Plastic slides and steps that have faded, gone chalky or cracked.",
+        "Timber that has split, splintered or loosened around its bolts.",
+        "A frame that wobbles when pushed, or ground anchors that have worked loose.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Gardens close to the water on ",
+        { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" },
+        " see rust soonest. Any one of these signs is a reason to take the equipment out of use, even if the children have not outgrown it.",
+      ],
+    },
+
+    { kind: "h2", text: "How Each Item Comes Apart" },
+    {
+      kind: "table",
+      headers: ["Item", "How it is dismantled", "What leaves the garden"],
+      rows: [
+        [
+          "Trampoline",
+          "Net and poles off, pad off, springs released one at a time around the frame, mat out, frame joints separated",
+          "Curved frame sections, legs, springs, mat, pad and net",
+        ],
+        [
+          "Swing set or climbing frame",
+          "Swings and accessories off, ground anchors unscrewed, frame bolts undone",
+          "Straight metal or timber sections and fittings",
+        ],
+        [
+          "Plastic slide or play centre",
+          "Unbolted into panels where the design allows",
+          "Large plastic shells and panels",
+        ],
+        [
+          "Timber playhouse",
+          "Roof, walls and floor panels unscrewed in reverse order of assembly",
+          "Flat timber panels and hardware",
+        ],
+        [
+          "Portable basketball hoop",
+          "Base emptied in advance, pole sections and backboard separated",
+          "Pole sections, backboard and an empty plastic base",
+        ],
+      ],
+      caption:
+        "Trampoline springs are under tension. Releasing them in a controlled order is the main safety step, so keep children and pets indoors while it is done.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Seized bolts and corroded springs are what slow a job down. A trampoline that has stood through several summers often needs more time than a newer one of the same size.",
+      ],
+    },
+
+    { kind: "h2", text: "Preparing the Garden Before the Crew Arrives" },
+    {
+      kind: "ol",
+      items: [
+        "Empty a basketball hoop base a few days before, pouring the water onto the garden or tipping the sand into planters, so it has time to dry.",
+        "Take off toys, cushions, hammocks and anything hung on the frame.",
+        "Cut back plants that crowd the side path, so the long frame sections can pass.",
+        "Measure the side gate and tell the team whether parts must go through the villa instead.",
+        "Register the crew and vehicle with community security if your community requires it.",
+        "Check your villa inventory first if the equipment came with the property, since landlord-owned items should stay.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/trampoline-and-play-equipment-removal-dubai-villa-lawn.webp",
+      alt: "Modern two-storey villa with timber cladding behind a low fence, with a paved path between two small trees and green lawns in front",
+      caption:
+        "A clear side path or front path decides how the dismantled frame leaves, so measure the gate and trim back plants before the collection.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Family communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " see most of these jobs at the end of a tenancy. Our guide to ",
+        { text: "clearing a rented villa in Dubai", href: "/blog/clearing-a-rented-villa-in-dubai" },
+        " covers what else needs to leave before handover.",
+      ],
+    },
+
+    { kind: "h2", text: "Can Play Equipment Be Reused?" },
+    {
+      kind: "p",
+      spans: [
+        "Equipment in sound condition can find a second home. A trampoline with an intact net and pad, or a swing set with no rust at the joints, is worth offering to another family through a community group or a resale listing before you book a collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Schools and nurseries are a less likely route, because many have their own rules on second-hand climbing equipment. Smaller items such as ride-on toys and plastic playhouses are easier to pass on, and our article on ",
+        { text: "toy recycling and donation", href: "/blog/toy-recycling-and-donation-dubai" },
+        " explains how to prepare them. For selling, see ",
+        { text: "selling decluttered items in Dubai", href: "/blog/selling-decluttered-items-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Where Removed Play Equipment Goes" },
+    {
+      kind: "p",
+      spans: [
+        "Metal is the part with a clear recycling route. Trampoline frames, springs, net poles and steel swing frames go with other ",
+        { text: "scrap metal", href: "/blog/scrap-metal-removal-dubai" },
+        " for recovery.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Nets, pads and jumping mats combine fabric, foam and plastic coatings, so they usually go as general waste. Large plastic slides and playhouses can be recycled only where a recycler accepts that kind of plastic, and sun-damaged plastic is often refused. Untreated timber has more options than painted or treated timber.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Play equipment often goes out with other garden items in the same visit. Our ",
+        { text: "outdoor furniture removal", href: "/blog/outdoor-furniture-removal-dubai" },
+        " and ",
+        { text: "garden shed clearance", href: "/blog/garden-shed-clearance-dubai" },
+        " guides cover the rest of the garden, and the ",
+        { text: "garden waste removal", href: "/services/garden-waste-removal-dubai" },
+        " service takes green waste in the same collection.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Freestanding trampolines, swing sets, slides, playhouses and hoops can be dismantled and removed; anything set in concrete needs a contractor first.",
+    "Sun and coastal humidity wear out nets, pads, plastics and metal frames faster in Dubai.",
+    "Trampoline springs are released under control, so keep children and pets indoors during dismantling.",
+    "Empty a basketball hoop base days in advance and measure the side gate before the collection.",
+    "Metal frames and springs are recycled; nets, pads and mats usually go as general waste.",
+  ],
+  faqs: [
+    {
+      q: "How long does it take to take down a trampoline?",
+      a: "A standard round garden trampoline typically takes a two-person crew between thirty minutes and an hour to dismantle. Large rectangular frames, rusted springs and seized bolts add time.",
+    },
+    {
+      q: "Can you remove a trampoline that is sunk into the ground?",
+      a: "The trampoline itself can be dismantled and taken away, but filling the pit and restoring the lawn is landscaping work outside a junk removal job. Arrange that separately with a landscaper.",
+    },
+    {
+      q: "Do I need to empty a portable basketball hoop before collection?",
+      a: "Yes. The base is filled with water or sand and is far too heavy to carry full. Drain or empty it a few days before the collection so it has time to dry.",
+    },
+    {
+      q: "Are old trampoline nets and pads recyclable?",
+      a: "Usually not through standard routes, because they combine fabric, foam and plastic coatings. The steel frame and springs are the parts that can be recycled as scrap metal.",
+    },
+    {
+      q: "Can play equipment be removed without carrying it through the house?",
+      a: "In most villas, yes, if the side gate or garden access is wide enough for the dismantled parts. Measure the narrowest point and mention it when booking so the crew can plan the route.",
+    },
+    {
+      q: "Should I remove play equipment before handing back a rented villa?",
+      a: "Yes, if you installed it, unless the landlord agrees in writing to keep it. Equipment left behind can be treated as abandoned items, and the cost of clearing it may be taken from the deposit.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Garden play equipment is easy to remove once it is treated as a dismantling job rather than a lift. Check it for sun and rust damage, empty anything weighted, measure the way out, and decide early whether a sound set can go to another family before the rest is collected.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection of Your Garden Play Equipment",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the trampoline, swing set or playhouse and your side gate, along with your community and villa number. We will confirm the crew, the dismantling and a collection time.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Mudon", slug: "mudon" },
+  ],
+  relatedArticles: [
+    "outdoor-furniture-removal-dubai",
+    "garden-shed-clearance-dubai",
+    "toy-recycling-and-donation-dubai",
+  ],
+};
+
+const suitcaseAndLuggageDisposalDubai: BlogPost = {
+  slug: "suitcase-and-luggage-disposal-dubai",
+  title: "Suitcase and Luggage Disposal in Dubai: Repair, Reuse or Remove",
+  excerpt:
+    "What to do with old or broken suitcases in Dubai: when a repair is worth it, how to pass on luggage that still works, why cases rarely recycle, and how to clear a stored pile in one go.",
+  seoTitle: "Suitcase and Luggage Disposal Dubai | Old and Broken Cases",
+  seoDescription:
+    "Old or broken suitcases in Dubai: when a repair is worth it, how to pass on usable luggage, why cases rarely recycle, and how to clear a stored pile.",
+  featuredImage: "/blog/suitcase-and-luggage-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Hands resting on a tall taped cardboard box in a bedroom, with a teal hard-shell suitcase and an open box on the bed beside it",
+  category: "Guides",
+  tags: [
+    "suitcase disposal Dubai",
+    "luggage disposal Dubai",
+    "broken suitcase Dubai",
+    "old luggage removal",
+    "travel bag recycling",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-09",
+  updatedAt: "2026-10-09",
+  intro:
+    "Suitcase and luggage disposal in Dubai comes up after a summer trip ends with a broken wheel, before a move to a smaller flat, or when a storeroom turns out to hold years of empty cases. This guide covers when a repair is worth it, how to pass on luggage that still works, why most suitcases cannot be recycled as they are, and how to clear a stored collection in one go.",
+  quickAnswer:
+    "In Dubai, a suitcase with a broken wheel, handle or zip is often worth repairing, and working luggage can be donated or sold. Cases beyond repair are bulky mixed-material waste, so they should not go down a chute or be left by the bin. Keep one set per traveller and clear the rest in a single collection.",
+  body: [
+    { kind: "h2", text: "Why Suitcases Pile Up in Dubai Homes" },
+    {
+      kind: "p",
+      spans: [
+        "Few households travel as often as Dubai's. Summer trips home, school holidays and Eid breaks mean luggage gets heavy use, and a case that fails at the airport is usually replaced on the spot rather than repaired.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Relocations add more. Families buy extra large cases for a move, then keep them for the next one. The old set stays too, nested inside the new one or pushed to the top of a wardrobe.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Over a few years the cases spread through the home: wardrobe tops, the maid's room, the villa storeroom and sometimes a rented storage unit. Our guide to ",
+        {
+          text: "decluttering with limited storage",
+          href: "/blog/decluttering-with-limited-storage-dubai",
+        },
+        " covers how to store the cases you keep.",
+      ],
+    },
+
+    { kind: "h2", text: "Repair, Pass On or Dispose: How to Decide" },
+    {
+      kind: "p",
+      spans: [
+        "Most suitcase failures are small parts on a sound body. Check what is broken before deciding the whole case has to go.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Problem", "Worth repairing?", "What to do"],
+      rows: [
+        [
+          "Broken or worn wheel",
+          "Often",
+          "Many wheels are bolted or riveted on and can be replaced by a luggage repair shop",
+        ],
+        [
+          "Stuck or broken telescopic handle",
+          "Sometimes",
+          "Ask a repair shop whether the handle unit can be swapped on that model",
+        ],
+        [
+          "Failed zip or slider",
+          "Often",
+          "A new slider usually fixes a zip that has stopped closing",
+        ],
+        [
+          "Jammed combination lock",
+          "Often",
+          "Reset or replace the lock rather than the case",
+        ],
+        [
+          "Cracked hard shell",
+          "Rarely",
+          "Retire it, because the crack spreads with each trip",
+        ],
+        [
+          "Torn fabric or bent frame on a soft case",
+          "Rarely",
+          "Retire it, unless the tear is small and away from the seams",
+        ],
+      ],
+      caption:
+        "Repairs make most sense on a good-quality case. A cheap case with a cracked shell is rarely worth the effort.",
+    },
+
+    { kind: "h2", text: "Passing On Luggage That Still Works" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Donate",
+          text: "Clean, working cases can go to charity collection points that take household goods. Call ahead, since not every drop-off point accepts luggage.",
+        },
+        {
+          label: "Sell",
+          text: "Cases from well-known makers in good condition sell on resale listings, especially larger sizes before the summer travel season.",
+        },
+        {
+          label: "Give away locally",
+          text: "Building and community groups often have families, students or new arrivals who need a case for a single trip or a move.",
+        },
+        {
+          label: "Reuse at home",
+          text: "A sound case makes good storage for out-of-season clothes, spare bedding or keepsakes on a high shelf or under a bed.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Before a case leaves your home, check every pocket and the lining, peel off old airline bag tags and name labels, and reset any combination lock to 000. Old tags and labels can carry your name, address and booking details. Our guides to ",
+        { text: "donating decluttered items", href: "/blog/donating-decluttered-items-dubai" },
+        " and ",
+        { text: "selling decluttered items", href: "/blog/selling-decluttered-items-dubai" },
+        " cover the rest of the process.",
+      ],
+    },
+
+    { kind: "h2", text: "Why Most Suitcases Cannot Be Recycled as They Are" },
+    {
+      kind: "p",
+      spans: [
+        "A suitcase is several materials fixed together. Recyclers take single materials, so a whole case has no straightforward recycling route.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A hard shell in polycarbonate, ABS or polypropylene.",
+        "An aluminium or steel telescopic handle and internal frame.",
+        "Rubber or plastic wheels on metal axles.",
+        "Nylon or polyester lining, often glued to the shell.",
+        "Zips, rivets, screws and a plastic or metal lock.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Metal parts can be recovered when a case is taken apart, but the effort rarely suits a household. Most broken suitcases go out as general bulky waste, which is why repair and reuse matter more for luggage than for many other items.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A full-size case should not go down a refuse chute, where it can jam the hopper, and it should not be left beside a communal bin either. The guide to ",
+        { text: "apartment bin room etiquette", href: "/blog/dubai-apartment-bin-room-etiquette" },
+        " explains why. A small soft bag that folds flat can go out with general waste.",
+      ],
+    },
+
+    { kind: "h2", text: "Clearing a Stored Collection of Luggage" },
+    {
+      kind: "ol",
+      items: [
+        "Gather every case from wardrobes, the storeroom, the maid's room and any storage unit into one room.",
+        "Keep one set per traveller, plus one large case if you expect to relocate in the next few years.",
+        "Open and empty every case, including inner pockets and zipped linings.",
+        "Set aside cases worth repairing, donating or selling, and give them a deadline to leave.",
+        "Group the rest with any other bulky items so everything goes in one collection.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/suitcase-and-luggage-disposal-dubai-storage-units.webp",
+      alt: "Aisle between rows of grey metal self storage units in a warehouse, with a blue hand trolley standing on the concrete floor",
+      caption:
+        "Spare luggage often ends up in a rented storage unit. Clearing it at the same time as the cases at home avoids paying to store empty bags.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cases kept in a rented unit are worth clearing at the same time, and our guide to ",
+        { text: "storage unit clean-outs", href: "/blog/storage-unit-clean-out-dubai" },
+        " covers how. Apartments in ",
+        { text: "JLT", href: "/areas/jlt" },
+        " and similar towers tend to keep cases on wardrobe tops, while villas in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and other communities often hold them in a storeroom out of sight.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you are leaving the UAE, decide which cases travel before anything else, then clear the rest with the household. Our guide to ",
+        {
+          text: "house clearance for expats leaving the UAE",
+          href: "/blog/house-clearance-expats-leaving-uae",
+        },
+        " sets out the order, and a single ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " visit can take the unwanted luggage with everything else.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Broken wheels, handles, zips and locks are often worth repairing on a good-quality case.",
+    "Working luggage can be donated, sold, given away locally or reused as storage.",
+    "Remove old bag tags and name labels, and reset combination locks, before passing a case on.",
+    "Suitcases are mixed materials with no simple recycling route, so most broken cases go as bulky waste.",
+    "Keep one set per traveller and clear the rest in a single collection, including any in a storage unit.",
+  ],
+  faqs: [
+    {
+      q: "Can I put an old suitcase in the household bin in Dubai?",
+      a: "Not a full-size case. It is too large for a chute or a standard bin bag, and leaving it beside a communal bin counts as dumping bulky waste. A small soft bag that folds flat can go out with general waste.",
+    },
+    {
+      q: "Is it worth fixing a suitcase with a broken wheel?",
+      a: "Often, yes. Wheels on many cases are bolted or riveted on and can be replaced, which usually costs far less than a new case. Cracked shells and bent frames are rarely worth repairing.",
+    },
+    {
+      q: "Can suitcases be recycled?",
+      a: "Rarely as a whole, because they combine hard plastics, aluminium, steel, fabric and rubber. Metal parts can be recovered if the case is taken apart, but most broken suitcases go out as general bulky waste.",
+    },
+    {
+      q: "Where can I donate old suitcases in Dubai?",
+      a: "Clean, working luggage can go to charity collection points that accept household goods, or to families and students through building and community groups. Call ahead, because not every drop-off point takes luggage.",
+    },
+    {
+      q: "What should I remove from a suitcase before giving it away?",
+      a: "Check every pocket and the lining, remove old airline tags and name labels, and reset any combination lock to 000. Old tags and labels can carry your name, address and booking details.",
+    },
+    {
+      q: "How many suitcases should a household keep?",
+      a: "One set per traveller suits most households, plus one large case if you expect to relocate. Anything beyond that is usually stored rather than used and can be passed on or cleared.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Luggage builds up quietly in a Dubai home because it is replaced faster than it is cleared. Repair the cases worth saving, pass on the ones that still work, and send the rest out together with any other bulky items, so the wardrobe tops and the storeroom go back to holding things you use.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup for Old Luggage",
+    paragraphs: [
+      [
+        "WhatsApp Us a photo of the suitcases and any other bulky items you want gone, with your area and building. We will arrange one collection for everything.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "decluttering-with-limited-storage-dubai",
+    "storage-unit-clean-out-dubai",
+    "house-clearance-expats-leaving-uae",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  pianoRemovalDubai,
+  trampolineAndPlayEquipmentRemovalDubai,
+  suitcaseAndLuggageDisposalDubai,
   cabinetRemovalDubai,
   receptionFurnitureRemovalDubai,
   dubaiGreenBuildingWasteRequirements,
