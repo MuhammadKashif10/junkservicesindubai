@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 272               |
-| Published Articles                                         | 272               |
+| Total Articles                                             | 275               |
+| Published Articles                                         | 275               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 272 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **8** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 272 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 275 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **11** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 275 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -322,6 +322,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-270 | piano removal dubai | piano-removal-dubai | C02 (supplementary) | Published | 2026-10-09 | 2026-10-09 | 1,295 |
 | ART-271 | trampoline removal dubai | trampoline-and-play-equipment-removal-dubai | C02 (supplementary) | Published | 2026-10-09 | 2026-10-09 | 1,160 |
 | ART-272 | suitcase disposal dubai | suitcase-and-luggage-disposal-dubai | C08 (supplementary) | Published | 2026-10-09 | 2026-10-09 | 1,067 |
+| ART-273 | aquarium disposal dubai | aquarium-disposal-dubai | C03 (supplementary) | Published | 2026-10-10 | 2026-10-10 | 1,086 |
+| ART-274 | pool table removal dubai | pool-table-removal-dubai | C02 (supplementary) | Published | 2026-10-10 | 2026-10-10 | 1,065 |
+| ART-275 | massage chair removal dubai | massage-chair-removal-dubai | C02 (supplementary) | Published | 2026-10-10 | 2026-10-10 | 1,020 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10335,6 +10338,53 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-272 Inline | Aisle of grey self storage units with a hand trolley | Re-encoded from `storage-unit-clean-out-dubai-facility-aisle.webp` (owner-authorised local-resource override) | `public/blog/suitcase-and-luggage-disposal-dubai-storage-units.webp` (57KB, 1280×720) | Aisle between rows of grey metal self storage units in a warehouse, with a blue hand trolley standing on the concrete floor | `suitcase-and-luggage-disposal-dubai-storage-units.webp` |
 
 ---
+
+### ART-273 — aquarium-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | aquarium disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Informational, disposal and safe handling |
+| URL / Slug | `/blog/aquarium-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-10 |
+| Last Updated Date | 2026-10-10 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/aquarium-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Distinct item guide. Animals are rehomed before collection; glass, equipment and stand are handled separately. Generated original images and passed the article QA gate. |
+
+### ART-274 — pool-table-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | pool table removal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/pool-table-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-10 |
+| Last Updated Date | 2026-10-10 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/pool-table-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Distinct from ordinary furniture removal by slate/composite construction, specialist relocation boundary and route planning. Generated original images and passed the article QA gate. |
+
+### ART-275 — massage-chair-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | massage chair removal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/massage-chair-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-10 |
+| Last Updated Date | 2026-10-10 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/massage-chair-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Distinct from generic furniture and appliance pages by motorized mechanism, route dimensions, and separation of electrical parts. Generated original images and passed the article QA gate. |
+
+**Image sourcing report (§40):** All six images were generated with the built-in image generator on 2026-10-09, inspected, and converted to 1280×720 WebP. No stock sources or reused assets. Featured/inline pairs: `aquarium-disposal-dubai-featured.webp` (empty glass aquarium on stand, alt describes tank and accessories) / `aquarium-disposal-dubai-empty-tank.webp` (dry tank and separated equipment, alt describes arrangement); `pool-table-removal-dubai-featured.webp` (green pool table in villa, alt describes room) / `pool-table-removal-dubai-preparation.webp` (table over blankets and packed accessories, alt describes preparation); `massage-chair-removal-dubai-featured.webp` (electric chair near doorway, alt describes chair and cord) / `massage-chair-removal-dubai-doorway.webp` (rear shell beside doorway, alt describes route). All files are in `public/blog/` with article-specific filenames and descriptive alt text in `blogContent.ts`.
 
 ## Notable Findings
 

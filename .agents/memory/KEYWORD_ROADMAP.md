@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 530                                                                                                |
-| Published                                                | 272                                                                                                |
+| Total tracked keywords                                   | 533                                                                                                |
+| Published                                                | 275                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 51.3%                                                                                              |
+| Completion percentage                                    | 51.6%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 272 ÷ 530. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-09.
+Completion % = Published ÷ (Published + Remaining) = 275 ÷ 533. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-09.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2679,6 +2679,8 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
 
 ---
 
+- **2026-10-10** — Published supplementary ART-273 `aquarium-disposal-dubai`, ART-274 `pool-table-removal-dubai` and ART-275 `massage-chair-removal-dubai`. Each topic was unclaimed in article titles, slugs and headings. Six original images were generated and saved as article-specific WebPs. Updated Summary: tracked 530→533, published 272→275, remaining 258, completion 51.3%→51.6%.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2833,6 +2835,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 28  | piano removal dubai              | Cluster 02     | Published (added 2026-10-09 — untracked at write time, see ART-270 `piano-removal-dubai`. Taken because every remaining roadmap row is blocked, suppressed or awaiting an owner decision. Only prior coverage was one ART-055 FAQ on pricing heavy items. Do not write "piano disposal dubai" or "old piano collection dubai" as separate URLs) |
 | 29  | trampoline removal dubai         | Cluster 02     | Published (added 2026-10-09 — untracked at write time, see ART-271 `trampoline-and-play-equipment-removal-dubai`, which also owns "play equipment removal dubai", "swing set removal" and "playhouse disposal". Concrete footings, sunken pits and installed turf are scoped out under the construction boundary) |
 | 30  | suitcase disposal dubai          | Cluster 08     | Published (added 2026-10-09 — untracked at write time, see ART-272 `suitcase-and-luggage-disposal-dubai`, which also owns "luggage disposal dubai" and "broken suitcase". The storage FAQ in `decluttering-with-limited-storage-dubai` is linked, not repeated) |
+| 31  | aquarium disposal dubai         | Cluster 03     | Published (added 2026-10-10 as ART-273 `aquarium-disposal-dubai`; living animals excluded from collection) |
+| 32  | pool table removal dubai        | Cluster 02     | Published (added 2026-10-10 as ART-274 `pool-table-removal-dubai`; usable-table relocation belongs to billiards specialists) |
+| 33  | massage chair removal dubai     | Cluster 02     | Published (added 2026-10-10 as ART-275 `massage-chair-removal-dubai`; includes electric recliner handling) |
 
 ---
 
