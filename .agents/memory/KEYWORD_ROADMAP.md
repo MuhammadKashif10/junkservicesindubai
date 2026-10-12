@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 533                                                                                                |
-| Published                                                | 275                                                                                                |
+| Total tracked keywords                                   | 536                                                                                                |
+| Published                                                | 278                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 51.6%                                                                                              |
+| Completion percentage                                    | 51.9%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 275 ÷ 533. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-09.
+Completion % = Published ÷ (Published + Remaining) = 278 ÷ 536. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-12.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2681,6 +2681,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
 
 - **2026-10-10** — Published supplementary ART-273 `aquarium-disposal-dubai`, ART-274 `pool-table-removal-dubai` and ART-275 `massage-chair-removal-dubai`. Each topic was unclaimed in article titles, slugs and headings. Six original images were generated and saved as article-specific WebPs. Updated Summary: tracked 530→533, published 272→275, remaining 258, completion 51.3%→51.6%.
 
+- **2026-10-12** — Published supplementary ART-276 `chest-of-drawers-removal-dubai`, ART-277 `majlis-furniture-removal-dubai` and ART-278 `metal-shelving-removal-dubai`, all dated on the authoring date and added as Published Keywords rows #34–#36.
+  - **Selection reasoning:** the roadmap's writable rows remain exhausted, so three in-scope topics with no title, slug, tag or heading coverage were taken after an image-pool check. Rejected in the same sweep: moving-box disposal (owned by `moving-day-waste-disposal-dubai`), BBQ removal (FAQ in `outdoor-furniture-removal-dubai`), lockers (`school-furniture-removal-dubai`), copiers (H3s in the electronics articles), bicycles and christmas trees (no image in the pool).
+  - **Images:** exactly 2 per article, 6 in total, re-encoded from existing `public/blog/` files under the owner's local-resource override ("do not outsource the images ,use the relevant images from available resources"); no image-generation tool in session. Seventy-eight override assets now outstanding.
+  - **QA:** `.qagate.cjs` GATE PASS (0 failures) followed by a clean production build.
+  - Updated Summary: tracked 533→536, published 275→278, remaining 258, completion 51.6%→51.9%. Registry roadmap progress unchanged at 242/500.
+  - **Next up:** still-unclaimed supplementary candidates are `christmas tree disposal dubai` (seasonal, December–January), `bicycle disposal dubai` and `office partition removal dubai` (check the "Cubicles, Partitions and Workstations" H3 in `office-junk-removal-dubai` first). None has a matching image in the pool.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2838,6 +2845,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 31  | aquarium disposal dubai         | Cluster 03     | Published (added 2026-10-10 as ART-273 `aquarium-disposal-dubai`; living animals excluded from collection) |
 | 32  | pool table removal dubai        | Cluster 02     | Published (added 2026-10-10 as ART-274 `pool-table-removal-dubai`; usable-table relocation belongs to billiards specialists) |
 | 33  | massage chair removal dubai     | Cluster 02     | Published (added 2026-10-10 as ART-275 `massage-chair-removal-dubai`; includes electric recliner handling) |
+| 34  | chest of drawers removal dubai  | Cluster 02     | Published (added 2026-10-12 as ART-276 `chest-of-drawers-removal-dubai`; also owns dresser, tallboy, bedside unit and dressing table removal. Fitted drawer banks are joinery, out of scope) |
+| 35  | majlis furniture removal dubai  | Cluster 02     | Published (added 2026-10-12 as ART-277 `majlis-furniture-removal-dubai`; owns floor seating, majlis sofa runs and majlis carpets. Do not write "majlis sofa disposal" as a separate URL) |
+| 36  | metal shelving removal dubai    | Cluster 02     | Published (added 2026-10-12 as ART-278 `metal-shelving-removal-dubai`; owns boltless, slotted angle and wire shelving. Floor-anchored pallet racking stays with `warehouse-junk-removal-dubai`) |
 
 ---
 

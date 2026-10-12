@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 275               |
-| Published Articles                                         | 275               |
+| Total Articles                                             | 278               |
+| Published Articles                                         | 278               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 275 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **11** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 275 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 278 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **14** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 278 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -325,6 +325,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-273 | aquarium disposal dubai | aquarium-disposal-dubai | C03 (supplementary) | Published | 2026-10-10 | 2026-10-10 | 1,086 |
 | ART-274 | pool table removal dubai | pool-table-removal-dubai | C02 (supplementary) | Published | 2026-10-10 | 2026-10-10 | 1,065 |
 | ART-275 | massage chair removal dubai | massage-chair-removal-dubai | C02 (supplementary) | Published | 2026-10-10 | 2026-10-10 | 1,020 |
+| ART-276 | chest of drawers removal dubai | chest-of-drawers-removal-dubai | C02 (supplementary) | Published | 2026-10-12 | 2026-10-12 | 1,199 |
+| ART-277 | majlis furniture removal dubai | majlis-furniture-removal-dubai | C02 (supplementary) | Published | 2026-10-12 | 2026-10-12 | 1,200 |
+| ART-278 | metal shelving removal dubai | metal-shelving-removal-dubai | C02 (supplementary) | Published | 2026-10-12 | 2026-10-12 | 1,114 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10385,6 +10388,62 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Notes | Distinct from generic furniture and appliance pages by motorized mechanism, route dimensions, and separation of electrical parts. Generated original images and passed the article QA gate. |
 
 **Image sourcing report (§40):** All six images were generated with the built-in image generator on 2026-10-09, inspected, and converted to 1280×720 WebP. No stock sources or reused assets. Featured/inline pairs: `aquarium-disposal-dubai-featured.webp` (empty glass aquarium on stand, alt describes tank and accessories) / `aquarium-disposal-dubai-empty-tank.webp` (dry tank and separated equipment, alt describes arrangement); `pool-table-removal-dubai-featured.webp` (green pool table in villa, alt describes room) / `pool-table-removal-dubai-preparation.webp` (table over blankets and packed accessories, alt describes preparation); `massage-chair-removal-dubai-featured.webp` (electric chair near doorway, alt describes chair and cord) / `massage-chair-removal-dubai-doorway.webp` (rear shell beside doorway, alt describes route). All files are in `public/blog/` with article-specific filenames and descriptive alt text in `blogContent.ts`.
+
+### ART-276 — chest-of-drawers-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | chest of drawers removal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/chest-of-drawers-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-12 |
+| Last Updated Date | 2026-10-12 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/chest-of-drawers-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns dressers, tallboys, bedside units and dressing tables. Prior coverage was one decluttering H2 in `decluttering-a-bedroom-dubai`. Fitted drawer banks are scoped out as joinery. Passed the article QA gate. |
+
+### ART-277 — majlis-furniture-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | majlis furniture removal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/majlis-furniture-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-12 |
+| Last Updated Date | 2026-10-12 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/majlis-furniture-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Only article with majlis in a title, tag or heading (23 prior passing mentions in body text). Covers resale limits of made-to-measure seating, the hand-knotted carpet check and timing before Ramadan/Eid deliveries. Fixed shade structures and fit-out scoped out. Passed the article QA gate. |
+
+### ART-278 — metal-shelving-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | metal shelving removal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/metal-shelving-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-12 |
+| Last Updated Date | 2026-10-12 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/metal-shelving-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Freestanding boltless, slotted angle, wire and light stockroom shelving. Hands floor-anchored pallet racking to `warehouse-junk-removal-dubai` and scrap routes to `scrap-metal-removal-dubai`; wall-fixed shelving scoped out as a fixture. Passed the article QA gate. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-276/277/278:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** The site owner instructed at the start of the session: "do not outsource the images ,use the relevant images from available resources", the same local-resource override as earlier batches. No image-generation tool was available in the session. Every source was checked against all override sources previously recorded here (none reused), viewed on a contact sheet, and **re-encoded** via `sharp` (1280×720 centre crop, WebP q84). The pool has no literal majlis photograph, so ART-277 uses the closest living-room and carpet scenes with alt text that does not claim a majlis. **Seventy-eight override assets are now outstanding**; replace these six when image generation is available.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-276 Featured | Weathered turquoise chest of drawers with a missing lower drawer | Re-encoded from `how-to-dispose-of-old-furniture-in-dubai-old-furniture.webp` (owner-authorised local-resource override) | `public/blog/chest-of-drawers-removal-dubai-featured.webp` (153KB, 1280×720) | Weathered wooden chest of drawers with flaking turquoise paint, two small drawers with rusted pulls and a loose timber board resting where the lower drawer used to be | `chest-of-drawers-removal-dubai-featured.webp` |
+| ART-276 Inline | Hands placing a folded shirt into a dresser drawer | Re-encoded from `konmari-method-explained-dubai-folded-drawer.webp` (owner-authorised local-resource override) | `public/blog/chest-of-drawers-removal-dubai-emptying-drawer.webp` (67KB, 1280×720) | Hands placing a folded light blue shirt into an open wooden dresser drawer that already holds a row of upright folded cotton clothes | `chest-of-drawers-removal-dubai-emptying-drawer.webp` |
+| ART-277 Featured | Living room with cream sofas on a patterned rug | Re-encoded from `sofa-removal-dubai-villa-living-room.webp` (owner-authorised local-resource override) | `public/blog/majlis-furniture-removal-dubai-featured.webp` (132KB, 1280×720) | Spacious living room with cream sofas and an armchair around a glass coffee table on a patterned rug, a television on a low wooden sideboard and tall bookshelves against a dark wall | `majlis-furniture-removal-dubai-featured.webp` |
+| ART-277 Inline | Rolled patterned carpet on a chipboard floor | Re-encoded from `carpet-removal-dubai-rolled-carpet.webp` (owner-authorised local-resource override) | `public/blog/majlis-furniture-removal-dubai-rolled-carpet.webp` (87KB, 1280×720) | Close-up of an old patterned carpet with a geometric border rolled tightly on a pale chipboard floor | `majlis-furniture-removal-dubai-rolled-carpet.webp` |
+| ART-278 Featured | Loaded blue and white boltless shelving in a storeroom | Re-encoded from `maid-room-clearance-dubai-overflow-store.webp` (owner-authorised local-resource override) | `public/blog/metal-shelving-removal-dubai-featured.webp` (89KB, 1280×720) | Blue and white boltless metal shelving unit in a storeroom loaded with cardboard boxes, a black carry case, a pale storage box and large printed sacks on the bottom shelf | `metal-shelving-removal-dubai-featured.webp` |
+| ART-278 Inline | Stockroom with metal shelving runs and an orange trolley | Re-encoded from `retail-shop-clearance-dubai-stockroom.webp` (owner-authorised local-resource override) | `public/blog/metal-shelving-removal-dubai-stockroom-runs.webp` (85KB, 1280×720) | Long stockroom with tall black metal shelving along both walls, stacked boxes on the floor and an orange stock trolley standing in the aisle | `metal-shelving-removal-dubai-stockroom-runs.webp` |
 
 ## Notable Findings
 
