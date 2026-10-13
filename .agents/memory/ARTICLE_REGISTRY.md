@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 278               |
-| Published Articles                                         | 278               |
+| Total Articles                                             | 281               |
+| Published Articles                                         | 281               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 278 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **14** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 278 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 281 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **17** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 281 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -328,6 +328,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-276 | chest of drawers removal dubai | chest-of-drawers-removal-dubai | C02 (supplementary) | Published | 2026-10-12 | 2026-10-12 | 1,199 |
 | ART-277 | majlis furniture removal dubai | majlis-furniture-removal-dubai | C02 (supplementary) | Published | 2026-10-12 | 2026-10-12 | 1,200 |
 | ART-278 | metal shelving removal dubai | metal-shelving-removal-dubai | C02 (supplementary) | Published | 2026-10-12 | 2026-10-12 | 1,114 |
+| ART-279 | office partition removal dubai | office-partition-removal-dubai | C05 (supplementary) | Published | 2026-10-13 | 2026-10-13 | 1,137 |
+| ART-280 | bicycle disposal dubai | bicycle-disposal-dubai | C08 (supplementary) | Published | 2026-10-13 | 2026-10-13 | 1,086 |
+| ART-281 | christmas tree disposal dubai | christmas-tree-disposal-dubai | C10 (supplementary) | Published | 2026-10-13 | 2026-10-13 | 1,172 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10444,6 +10447,62 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-277 Inline | Rolled patterned carpet on a chipboard floor | Re-encoded from `carpet-removal-dubai-rolled-carpet.webp` (owner-authorised local-resource override) | `public/blog/majlis-furniture-removal-dubai-rolled-carpet.webp` (87KB, 1280×720) | Close-up of an old patterned carpet with a geometric border rolled tightly on a pale chipboard floor | `majlis-furniture-removal-dubai-rolled-carpet.webp` |
 | ART-278 Featured | Loaded blue and white boltless shelving in a storeroom | Re-encoded from `maid-room-clearance-dubai-overflow-store.webp` (owner-authorised local-resource override) | `public/blog/metal-shelving-removal-dubai-featured.webp` (89KB, 1280×720) | Blue and white boltless metal shelving unit in a storeroom loaded with cardboard boxes, a black carry case, a pale storage box and large printed sacks on the bottom shelf | `metal-shelving-removal-dubai-featured.webp` |
 | ART-278 Inline | Stockroom with metal shelving runs and an orange trolley | Re-encoded from `retail-shop-clearance-dubai-stockroom.webp` (owner-authorised local-resource override) | `public/blog/metal-shelving-removal-dubai-stockroom-runs.webp` (85KB, 1280×720) | Long stockroom with tall black metal shelving along both walls, stacked boxes on the floor and an orange stock trolley standing in the aisle | `metal-shelving-removal-dubai-stockroom-runs.webp` |
+
+### ART-279 — office-partition-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office partition removal dubai |
+| Topic Cluster | Cluster 05 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/office-partition-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-13 |
+| Last Updated Date | 2026-10-13 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/office-partition-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Unbolting and removing modular office partitions, desk-mounted screens and cubicle dividers in commercial towers. Permanent gypsum drywall demolition scoped out as construction work. Passed the article QA gate. |
+
+### ART-280 — bicycle-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | bicycle disposal dubai |
+| Topic Cluster | Cluster 08 — supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/bicycle-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-13 |
+| Last Updated Date | 2026-10-13 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/bicycle-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns disposal and clearance of adult, child and exercise bicycles from balconies, garages and basement parking racks. Balcony rust from humidity, donation pathways for working bikes and scrap metal recycling for damaged frames. Passed the article QA gate. |
+
+### ART-281 — christmas-tree-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | christmas tree disposal dubai |
+| Topic Cluster | Cluster 10 — supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/christmas-tree-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-13 |
+| Last Updated Date | 2026-10-13 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/christmas-tree-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Seasonal guide for post-holiday clearance of cut real pine trees and artificial trees across Dubai towers and villas. Sheet wrapping to stop needle scatter, green waste composting routes, artificial tree box packing and bin room chute ban rules. Passed the article QA gate. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-279/280/281:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** The site owner instructed at the start of the session: "do not outsource the images ,use the relevant images from available resources", the same local-resource override as earlier batches. No image-generation tool was available in the session. Every source was checked against all override sources previously recorded here (none reused), and **re-encoded** via `sharp` (1280×720 centre crop, WebP q84). **Eighty-four override assets are now outstanding**; replace these six when image generation is available.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-279 Featured | Workstations with modular cubicle partition screens and cable raceways | Re-encoded from `office-junk-removal-dubai-desks-cubicles.webp` (owner-authorised local-resource override) | `public/blog/office-partition-removal-dubai-featured.webp` (42KB, 1280×720) | Modern open-plan office workstations with modular grey fabric cubicle partition screens and cable raceways before dismantling | `office-partition-removal-dubai-featured.webp` |
+| ART-279 Inline | Bench desks with acoustic privacy screens and cable management trays | Re-encoded from `office-desk-removal-dubai-bench-workstations.webp` (owner-authorised local-resource override) | `public/blog/office-partition-removal-dubai-desk-dividers.webp` (26KB, 1280×720) | Row of bench desks fitted with acoustic privacy divider screens and steel under-desk cable management trays | `office-partition-removal-dubai-desk-dividers.webp` |
+| ART-280 Featured | Balcony with discarded drying racks, planters, and stored household items | Re-encoded from `who-pays-for-end-of-tenancy-clearance-dubai-balcony-clutter.webp` (owner-authorised local-resource override) | `public/blog/bicycle-disposal-dubai-featured.webp` (144KB, 1280×720) | Apartment balcony with discarded drying racks, planters, and stored household items where outdoor equipment and bicycles accumulate | `bicycle-disposal-dubai-featured.webp` |
+| ART-280 Inline | Cleared residential garage with swept concrete floor and wall shelving | Re-encoded from `garage-clean-out-dubai-cleared.webp` (owner-authorised local-resource override) | `public/blog/bicycle-disposal-dubai-garage-storage.webp` (69KB, 1280×720) | Cleared residential garage with swept concrete floor and wall shelving where stored bicycles and outdoor sports kit are kept | `bicycle-disposal-dubai-garage-storage.webp` |
+| ART-281 Featured | Fresh cut evergreen branches and woody garden prunings | Re-encoded from `garden-waste-removal-dubai-pruning-branches.webp` (owner-authorised local-resource override) | `public/blog/christmas-tree-disposal-dubai-featured.webp` (153KB, 1280×720) | Fresh cut evergreen branches and woody garden prunings piled for green waste collection and composting | `christmas-tree-disposal-dubai-featured.webp` |
+| ART-281 Inline | Sealed cardboard packing boxes stacked indoors beside dust sheets | Re-encoded from `storage-options-when-leaving-dubai-packed-boxes.webp` (owner-authorised local-resource override) | `public/blog/christmas-tree-disposal-dubai-packed-boxes.webp` (29KB, 1280×720) | Sealed cardboard packing boxes stacked indoors beside dust sheets used for packing artificial holiday trees and ornaments | `christmas-tree-disposal-dubai-packed-boxes.webp` |
 
 ## Notable Findings
 

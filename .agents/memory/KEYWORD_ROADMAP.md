@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 536                                                                                                |
-| Published                                                | 278                                                                                                |
+| Total tracked keywords                                   | 539                                                                                                |
+| Published                                                | 281                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 51.9%                                                                                              |
+| Completion percentage                                    | 52.1%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 278 ÷ 536. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-12.
+Completion % = Published ÷ (Published + Remaining) = 281 ÷ 539. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-13.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2686,7 +2686,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 in total, re-encoded from existing `public/blog/` files under the owner's local-resource override ("do not outsource the images ,use the relevant images from available resources"); no image-generation tool in session. Seventy-eight override assets now outstanding.
   - **QA:** `.qagate.cjs` GATE PASS (0 failures) followed by a clean production build.
   - Updated Summary: tracked 533→536, published 275→278, remaining 258, completion 51.6%→51.9%. Registry roadmap progress unchanged at 242/500.
-  - **Next up:** still-unclaimed supplementary candidates are `christmas tree disposal dubai` (seasonal, December–January), `bicycle disposal dubai` and `office partition removal dubai` (check the "Cubicles, Partitions and Workstations" H3 in `office-junk-removal-dubai` first). None has a matching image in the pool.
+
+- **2026-10-13** — Published supplementary ART-279 `office-partition-removal-dubai`, ART-280 `bicycle-disposal-dubai` and ART-281 `christmas-tree-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #37–#39.
+  - **Selection reasoning:** following up on the candidates flagged in the 2026-10-12 entry. All three topics were unclaimed across titles, slugs, and headings. Commercial drywall/demolition excluded from partition removal per business boundaries.
+  - **Images:** exactly 2 per article, 6 in total, re-encoded from existing `public/blog/` files via `sharp` (1280×720 WebP q84) under the owner's standing local-resource override ("do not outsource the images ,use the relevant images from available resources"); no external downloads or outsourced assets. Eighty-four override assets now outstanding.
+  - **QA:** `.qagate.cjs` GATE PASS (0 failures) followed by a clean production build.
+  - Updated Summary: tracked 536→539, published 278→281, remaining 258, completion 51.9%→52.1%. Registry roadmap progress unchanged at 242/500.
 
 ## Cannibalization guardrails
 
@@ -2848,6 +2853,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 34  | chest of drawers removal dubai  | Cluster 02     | Published (added 2026-10-12 as ART-276 `chest-of-drawers-removal-dubai`; also owns dresser, tallboy, bedside unit and dressing table removal. Fitted drawer banks are joinery, out of scope) |
 | 35  | majlis furniture removal dubai  | Cluster 02     | Published (added 2026-10-12 as ART-277 `majlis-furniture-removal-dubai`; owns floor seating, majlis sofa runs and majlis carpets. Do not write "majlis sofa disposal" as a separate URL) |
 | 36  | metal shelving removal dubai    | Cluster 02     | Published (added 2026-10-12 as ART-278 `metal-shelving-removal-dubai`; owns boltless, slotted angle and wire shelving. Floor-anchored pallet racking stays with `warehouse-junk-removal-dubai`) |
+| 37  | office partition removal dubai  | Cluster 05     | Published (added 2026-10-13 as ART-279 `office-partition-removal-dubai`; owns demountable acoustic screens, desk dividers and modular cubicle partitions. Structural drywall demolition scoped out) |
+| 38  | bicycle disposal dubai          | Cluster 08     | Published (added 2026-10-13 as ART-280 `bicycle-disposal-dubai`; owns adult, child and fitness bicycles, balcony corrosion, communal rack clearouts and scrap metal recycling) |
+| 39  | christmas tree disposal dubai   | Cluster 10     | Published (added 2026-10-13 as ART-281 `christmas-tree-disposal-dubai`; owns post-holiday disposal of real pine trees and artificial trees, green waste composting routes and tower chute ban rules) |
 
 ---
 
