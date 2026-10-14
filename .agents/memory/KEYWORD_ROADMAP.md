@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 539                                                                                                |
-| Published                                                | 281                                                                                                |
+| Total tracked keywords                                   | 542                                                                                                |
+| Published                                                | 284                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 52.1%                                                                                              |
+| Completion percentage                                    | 52.4%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 281 ÷ 539. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-13.
+Completion % = Published ÷ (Published + Remaining) = 284 ÷ 542. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-14.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2693,6 +2693,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` GATE PASS (0 failures) followed by a clean production build.
   - Updated Summary: tracked 536→539, published 278→281, remaining 258, completion 51.9%→52.1%. Registry roadmap progress unchanged at 242/500.
 
+- **2026-10-14** — Published supplementary ART-282 `bar-stool-removal-dubai`, ART-283 `sun-lounger-and-pool-furniture-removal-dubai` and ART-284 `plant-pot-and-planter-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #40–#42.
+  - **Selection reasoning:** following up on candidates verified unclaimed across titles, slugs, tags, and headings sitewide. In-scope items cleared: kitchen counter stools and breakfast bar chairs, poolside sunbeds, daybeds and heavy parasol bases, and balcony plant pots, planter boxes and compacted soil.
+  - **Images:** exactly 2 per article, 6 in total, re-encoded from existing `public/blog/` files via `sharp` (1280×720 WebP q84) under the owner's standing local-resource override ("do not outsource the images ,use the relevant images from available resources"); no external downloads or outsourced assets. Ninety override assets now outstanding.
+  - **QA:** `.qagate.cjs` GATE PASS (0 failures) followed by a clean production build.
+  - Updated Summary: tracked 539→542, published 281→284, remaining 258, completion 52.1%→52.4%. Registry roadmap progress unchanged at 242/500.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2856,6 +2862,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 37  | office partition removal dubai  | Cluster 05     | Published (added 2026-10-13 as ART-279 `office-partition-removal-dubai`; owns demountable acoustic screens, desk dividers and modular cubicle partitions. Structural drywall demolition scoped out) |
 | 38  | bicycle disposal dubai          | Cluster 08     | Published (added 2026-10-13 as ART-280 `bicycle-disposal-dubai`; owns adult, child and fitness bicycles, balcony corrosion, communal rack clearouts and scrap metal recycling) |
 | 39  | christmas tree disposal dubai   | Cluster 10     | Published (added 2026-10-13 as ART-281 `christmas-tree-disposal-dubai`; owns post-holiday disposal of real pine trees and artificial trees, green waste composting routes and tower chute ban rules) |
+| 40  | bar stool removal dubai         | Cluster 02     | Published (added 2026-10-14 as ART-282 `bar-stool-removal-dubai`; owns breakfast bar stools, kitchen counter chairs, swivel gas-lift mechanisms and commercial bar seating) |
+| 41  | sun lounger removal dubai       | Cluster 02     | Published (added 2026-10-14 as ART-283 `sun-lounger-and-pool-furniture-removal-dubai`; owns poolside loungers, sunbeds, outdoor daybeds, and heavy parasol bases) |
+| 42  | plant pot disposal dubai        | Cluster 06     | Published (added 2026-10-14 as ART-284 `plant-pot-and-planter-disposal-dubai`; owns balcony planters, terracotta and ceramic pots, planter troughs, dead container plants and soil) |
 
 ---
 

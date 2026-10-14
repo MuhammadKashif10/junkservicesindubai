@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 281               |
-| Published Articles                                         | 281               |
+| Total Articles                                             | 284               |
+| Published Articles                                         | 284               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 281 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **17** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 281 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 284 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **20** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 284 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -331,6 +331,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-279 | office partition removal dubai | office-partition-removal-dubai | C05 (supplementary) | Published | 2026-10-13 | 2026-10-13 | 1,137 |
 | ART-280 | bicycle disposal dubai | bicycle-disposal-dubai | C08 (supplementary) | Published | 2026-10-13 | 2026-10-13 | 1,086 |
 | ART-281 | christmas tree disposal dubai | christmas-tree-disposal-dubai | C10 (supplementary) | Published | 2026-10-13 | 2026-10-13 | 1,172 |
+| ART-282 | bar stool removal dubai | bar-stool-removal-dubai | C02 (supplementary) | Published | 2026-10-14 | 2026-10-14 | 987 |
+| ART-283 | sun lounger removal dubai | sun-lounger-and-pool-furniture-removal-dubai | C02 (supplementary) | Published | 2026-10-14 | 2026-10-14 | 939 |
+| ART-284 | plant pot disposal dubai | plant-pot-and-planter-disposal-dubai | C06 (supplementary) | Published | 2026-10-14 | 2026-10-14 | 942 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10503,6 +10506,62 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-280 Inline | Cleared residential garage with swept concrete floor and wall shelving | Re-encoded from `garage-clean-out-dubai-cleared.webp` (owner-authorised local-resource override) | `public/blog/bicycle-disposal-dubai-garage-storage.webp` (69KB, 1280×720) | Cleared residential garage with swept concrete floor and wall shelving where stored bicycles and outdoor sports kit are kept | `bicycle-disposal-dubai-garage-storage.webp` |
 | ART-281 Featured | Fresh cut evergreen branches and woody garden prunings | Re-encoded from `garden-waste-removal-dubai-pruning-branches.webp` (owner-authorised local-resource override) | `public/blog/christmas-tree-disposal-dubai-featured.webp` (153KB, 1280×720) | Fresh cut evergreen branches and woody garden prunings piled for green waste collection and composting | `christmas-tree-disposal-dubai-featured.webp` |
 | ART-281 Inline | Sealed cardboard packing boxes stacked indoors beside dust sheets | Re-encoded from `storage-options-when-leaving-dubai-packed-boxes.webp` (owner-authorised local-resource override) | `public/blog/christmas-tree-disposal-dubai-packed-boxes.webp` (29KB, 1280×720) | Sealed cardboard packing boxes stacked indoors beside dust sheets used for packing artificial holiday trees and ornaments | `christmas-tree-disposal-dubai-packed-boxes.webp` |
+
+### ART-282 — bar-stool-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | bar stool removal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/bar-stool-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-14 |
+| Last Updated Date | 2026-10-14 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/bar-stool-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Kitchen breakfast counter stools, fixed-leg wooden bar chairs, metal industrial stools, and commercial bar seating batches. Manages seized pneumatic cylinders, peeling faux-leather, and heavy disc bases. Passed the article QA gate. |
+
+### ART-283 — sun-lounger-and-pool-furniture-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | sun lounger removal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/sun-lounger-and-pool-furniture-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-14 |
+| Last Updated Date | 2026-10-14 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/sun-lounger-and-pool-furniture-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Poolside loungers, sunbeds, daybeds, and heavy parasol bases. UV polymer degradation, synthetic wicker unraveling, chlorine corrosion, and villa garden side gate access versus penthouse service elevators. Passed the article QA gate. |
+
+### ART-284 — plant-pot-and-planter-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | plant pot disposal dubai |
+| Topic Cluster | Cluster 06 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/plant-pot-and-planter-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-14 |
+| Last Updated Date | 2026-10-14 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/plant-pot-and-planter-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Glazed ceramic, concrete, terracotta pots, fiberglass planter troughs, soil, and dead container plants. Chute disposal ban, end-of-tenancy balcony clearance, floor tile protection, and crushed aggregate recycling. Passed the article QA gate. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-282/283/284:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** The site owner instructed at the start of the session: "do not outsource the images ,use the relevant images from available resources", the same local-resource override as earlier batches. No image-generation tool was available in the session. Every source was checked against all override sources previously recorded here (none reused), and **re-encoded** via `sharp` (1280×720 centre crop, WebP q84). **Ninety override assets are now outstanding**; replace these six when image generation is available.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-282 Featured | High-top wooden bar stools and commercial breakfast counter seating | Re-encoded from `restaurant-equipment-removal-dubai-bar-furniture.webp` (owner-authorised local-resource override) | `public/blog/bar-stool-removal-dubai-featured.webp` (68KB, 1280×720) | High-top wooden bar stools and commercial breakfast counter seating arranged along an indoor bar counter | `bar-stool-removal-dubai-featured.webp` |
+| ART-282 Inline | Apartment dining and kitchen breakfast counter seating area | Re-encoded from `dining-table-removal-dubai-apartment-dining-set.webp` (owner-authorised local-resource override) | `public/blog/bar-stool-removal-dubai-counter-seating.webp` (63KB, 1280×720) | Modern apartment dining and kitchen breakfast counter seating area with upholstered stools and chairs | `bar-stool-removal-dubai-counter-seating.webp` |
+| ART-283 Featured | Weathered outdoor sun loungers and reclining pool chairs on terrace | Re-encoded from `outdoor-furniture-removal-dubai-sun-loungers.webp` (owner-authorised local-resource override) | `public/blog/sun-lounger-and-pool-furniture-removal-dubai-featured.webp` (146KB, 1280×720) | Pair of weathered outdoor sun loungers and reclining pool chairs positioned on a paved terrace | `sun-lounger-and-pool-furniture-removal-dubai-featured.webp` |
+| ART-283 Inline | Close-up of weathered synthetic wicker weave showing UV damage | Re-encoded from `outdoor-furniture-removal-dubai-weathered-wicker.webp` (owner-authorised local-resource override) | `public/blog/sun-lounger-and-pool-furniture-removal-dubai-weathered-materials.webp` (129KB, 1280×720) | Close-up of weathered synthetic wicker weave and outdoor patio furniture showing UV surface damage | `sun-lounger-and-pool-furniture-removal-dubai-weathered-materials.webp` |
+| ART-284 Featured | Glazed ceramic plant pot filled with potting soil on patio | Re-encoded from `composting-at-home-in-dubai-potting-soil-planter.webp` (owner-authorised local-resource override) | `public/blog/plant-pot-and-planter-disposal-dubai-featured.webp` (134KB, 1280×720) | Large glazed ceramic plant pot filled with potting soil standing beside garden containers on a patio | `plant-pot-and-planter-disposal-dubai-featured.webp` |
+| ART-284 Inline | High-rise apartment balcony showing tiled floor and containers | Re-encoded from `common-end-of-tenancy-disputes-dubai-balcony-clearance.webp` (owner-authorised local-resource override) | `public/blog/plant-pot-and-planter-disposal-dubai-balcony-clearance.webp` (100KB, 1280×720) | Residential high-rise apartment balcony showing tiled floor, glass balustrade, and outdoor containers | `plant-pot-and-planter-disposal-dubai-balcony-clearance.webp` |
 
 ## Notable Findings
 
