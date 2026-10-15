@@ -32,10 +32,10 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 542                                                                                                |
-| Published                                                | 284                                                                                                |
+| Total tracked keywords                                   | 545                                                                                                |
+| Published                                                | 287                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 52.4%                                                                                              |
+| Completion percentage                                    | 52.7%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
@@ -2699,6 +2699,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` GATE PASS (0 failures) followed by a clean production build.
   - Updated Summary: tracked 539→542, published 281→284, remaining 258, completion 52.1%→52.4%. Registry roadmap progress unchanged at 242/500.
 
+- **2026-10-16** — Published supplementary ART-285 `bean-bag-disposal-dubai`, ART-286 `pet-furniture-disposal-dubai` and ART-287 `office-whiteboard-removal-dubai`, all dated on the ship date and added as Published Keywords rows #43–#45.
+  - **Selection reasoning:** the roadmap's clean writable rows remain exhausted, so the batch continues the documented supplementary-item pattern. Each topic was checked across `blogContent.ts`, `serviceContent.ts` and `areaContent.ts`. Bean bags and pet furniture had no prior title, slug, tag or heading ownership. Whiteboards appeared only as inventory mentions inside broad office-clearance content; no existing page explains board types, fixings, protected glass handling or the boundary around bonded installations.
+  - **Images:** exactly 2 per article, 6 in total, generated as original assets with the built-in OpenAI image-generation tool, visually inspected, and converted through `sharp` to 1280×720 WebP at quality 84. No stock or previously used site image was reused.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static HTML routes were generated and all three slugs were present in the generated sitemap.
+  - Updated Summary: tracked 542→545, published 284→287, remaining unchanged at 258, completion 52.4%→52.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2865,6 +2871,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 40  | bar stool removal dubai         | Cluster 02     | Published (added 2026-10-14 as ART-282 `bar-stool-removal-dubai`; owns breakfast bar stools, kitchen counter chairs, swivel gas-lift mechanisms and commercial bar seating) |
 | 41  | sun lounger removal dubai       | Cluster 02     | Published (added 2026-10-14 as ART-283 `sun-lounger-and-pool-furniture-removal-dubai`; owns poolside loungers, sunbeds, outdoor daybeds, and heavy parasol bases) |
 | 42  | plant pot disposal dubai        | Cluster 06     | Published (added 2026-10-14 as ART-284 `plant-pot-and-planter-disposal-dubai`; owns balcony planters, terracotta and ceramic pots, planter troughs, dead container plants and soil) |
+| 43  | bean bag disposal dubai         | Cluster 02     | Published (added 2026-10-16 as ART-285 `bean-bag-disposal-dubai`; owns bean bag covers, polystyrene and foam filling containment, split liners and bulky collection) |
+| 44  | pet furniture disposal dubai    | Cluster 04     | Published (added 2026-10-16 as ART-286 `pet-furniture-disposal-dubai`; owns cat trees, pet beds, crates, carriers and gates, with hygiene and dismantling guidance) |
+| 45  | office whiteboard removal dubai | Cluster 05     | Published (added 2026-10-16 as ART-287 `office-whiteboard-removal-dubai`; owns mobile, safely demountable wall and glass writing boards. Bonded or structural installations require separate specialist assessment) |
 
 ---
 

@@ -84983,7 +84983,783 @@ const plantPotAndPlanterDisposalDubai: BlogPost = {
   ]
 };
 
+const beanBagDisposalDubai: BlogPost = {
+  slug: "bean-bag-disposal-dubai",
+  title: "Bean Bag Disposal Dubai: Covers, Filling and Bulky Pickup",
+  excerpt:
+    "How to dispose of an old bean bag in Dubai without spilling its filling, from checking reuse options to containing beads and arranging bulky collection.",
+  seoTitle: "Bean Bag Disposal Dubai | Covers, Filling & Pickup",
+  seoDescription:
+    "Dispose of an old bean bag in Dubai without spilling the filling. Check reuse options, contain loose beads and arrange a clean bulky-item pickup.",
+  featuredImage: "/blog/bean-bag-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Large worn beige bean bag chair beside the entrance of a bright Dubai apartment ready for removal",
+  category: "Furniture Removal",
+  tags: [
+    "bean bag disposal Dubai",
+    "bean bag removal Dubai",
+    "polystyrene bead disposal",
+    "bulky furniture pickup Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-16",
+  intro:
+    "Bean bags look light, but disposing of one can turn into a difficult cleanup when a tired seam or broken zip releases thousands of static-filled beads. Dubai apartments add lifts, corridors and shared loading areas to the route, while villa bean bags may have been weakened by heat on a balcony or in a playroom. This guide explains how to assess an unwanted bean bag, keep the filling contained, decide whether any part can be reused and prepare the whole item for a clean collection.",
+  quickAnswer:
+    "For clean bean bag disposal in Dubai, keep the inner liner sealed, tape any split seams and place the whole bag inside a strong furniture cover before moving it. Usable covers or complete chairs may be passed on, while damaged mixed-material bags normally need bulky-item collection rather than a recycling bin.",
+  body: [
+    { kind: "h2", text: "Why Bean Bag Disposal Needs a Plan" },
+    {
+      kind: "p",
+      spans: [
+        "A bean bag is mostly air, yet its shape makes it awkward to control through a doorway. The greater problem is the filling. Expanded polystyrene beads cling to fabric, walls and hands, scatter through air-conditioned rooms and are difficult to recover once they reach a corridor or lift. Shredded foam and memory-foam fillings are heavier, absorb moisture and can create a dusty trail when their liner tears.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Treat the chair as a sealed bulky item, not as a sack that should be emptied before collection. If you are clearing several soft furnishings together, a planned ",
+        { text: "furniture removal pickup", href: "/services/furniture-removal-dubai" },
+        " keeps the bean bag contained from the room to the vehicle.",
+      ],
+    },
+    { kind: "h2", text: "Check Whether the Bean Bag Can Be Reused" },
+    {
+      kind: "p",
+      spans: [
+        "Start with condition rather than age. A washable outer cover, sound inner liner and resilient filling can make a bean bag suitable for another home. Flattened filling alone is not always the end of the chair; some zipped models can be topped up and the cover laundered according to its care label.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Pass it on",
+          text: "The liner is sealed, the cover is washable and there are no strong odours, damp patches or pest concerns.",
+        },
+        {
+          label: "Repair it",
+          text: "A replaceable zip, small outer-cover tear or low filling level is the only fault.",
+        },
+        {
+          label: "Collect it",
+          text: "The liner is split, foam is contaminated, the cover is badly stained or the material has become brittle from sun exposure.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Photograph a reusable chair in daylight and state its diameter, filling type and any marks. The same honest condition test used when deciding whether to ",
+        {
+          text: "sell, donate or dispose of furniture",
+          href: "/blog/how-to-dispose-of-old-furniture-in-dubai",
+        },
+        " prevents an unsuitable item being passed to someone else.",
+      ],
+    },
+    { kind: "h2", text: "How to Contain Loose Bean Bag Filling" },
+    {
+      kind: "p",
+      spans: [
+        "Do not open a bean bag outdoors or tip loose beads into a communal bin. A breeze can spread them beyond the property, and a chute can release filling on several floors. Work indoors with doors and windows closed, switch off nearby fans and keep pets and children away from the area.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Inspect the cover and inner liner without squeezing the chair or dragging it by one seam.",
+        "Close every zip and secure the pull with cable ties or strong tape so it cannot work open in transit.",
+        "Patch a small split with wide cloth tape, extending the tape well beyond both ends of the tear.",
+        "Slide the complete chair into a heavy-duty furniture bag, mattress bag or two overlapping removal sacks.",
+        "If filling has already escaped, gather it slowly with a dustpan or vacuum suitable for dry debris and seal it in a separate strong bag.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/bean-bag-disposal-dubai-filling.webp",
+      alt: "White bean bag filling beads sealed in a clear heavy-duty sack beside an empty grey fabric cover",
+      caption:
+        "Keep loose filling sealed separately and close every cover before the item enters a shared corridor or lift.",
+    },
+    { kind: "h2", text: "What Happens to the Cover and Filling" },
+    {
+      kind: "p",
+      spans: [
+        "Bean bags combine materials that rarely follow one simple recycling route. The outer cover may be cotton, polyester, vinyl or faux leather; the liner is usually synthetic fabric; and the filling may be expanded polystyrene, shredded polyurethane foam or natural fibres. Separating those layers is only useful when a local receiving route accepts them in clean form.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Component", "Common condition", "Practical route"],
+      rows: [
+        [
+          "Removable fabric cover",
+          "Clean and intact",
+          "Wash and reuse, offer separately or send through a suitable textile route",
+        ],
+        [
+          "Polystyrene beads",
+          "Clean and securely bagged",
+          "Reuse as refill where practical; otherwise keep contained for disposal",
+        ],
+        [
+          "Shredded foam",
+          "Dry and clean",
+          "Reuse for cushioning where suitable; contaminated foam goes to disposal",
+        ],
+        [
+          "Vinyl or faux-leather shell",
+          "Cracked or peeling",
+          "Usually handled as mixed bulky waste rather than textile recycling",
+        ],
+      ],
+      caption:
+        "Condition and local acceptance determine whether individual bean bag materials can be reused.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not assume that a textile collection point accepts a whole filled chair. Our ",
+        { text: "textile recycling guide", href: "/blog/textile-recycling-dubai" },
+        " explains why clean fabric and mixed upholstered items need different handling.",
+      ],
+    },
+    { kind: "h2", text: "Apartment and Villa Collection Logistics" },
+    {
+      kind: "p",
+      spans: [
+        "In towers in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        ", measure the bag at its widest point and confirm service-lift access. A bean bag can usually compress through a door, but forcing it risks opening a weak seam. Keep it away from lift-door tracks, sprinklers and sharp trolley edges.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa collections in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " are simpler when the sealed chair can be carried directly from a playroom or garden room to the driveway. If it has been outdoors, mention moisture, mildew or sun damage when booking so it can be handled separately from reusable items.",
+      ],
+    },
+    { kind: "h2", text: "What to Send Before Booking" },
+    {
+      kind: "ul",
+      items: [
+        "A clear photo showing the full bean bag and any torn seam or failed zip.",
+        "Its approximate diameter and whether it contains beads, shredded foam or another filling.",
+        "Whether the inner liner is intact and the item is already covered for transport.",
+        "Your floor level, service-lift arrangements and the nearest legal loading point.",
+        "Any other chairs, mattresses or household items going in the same collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A sealed bean bag can be collected alone or included in a wider ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        ". Photos help the crew bring a suitable cover and allow enough vehicle space for an item that is light but bulky.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Keep the inner liner closed; emptying a bean bag usually creates more work and mess.",
+    "Tape weak seams and place the whole item inside a strong outer bag before moving it.",
+    "Only pass on a bean bag that is clean, dry, odour-free and structurally sound.",
+    "Tell the crew the filling type, size and access route when arranging collection.",
+  ],
+  faqs: [
+    {
+      q: "Can a bean bag be collected without emptying it?",
+      a: "Yes. Keeping the filling sealed inside its liner is normally the cleanest way to move it. Secure every zip and cover any weak seam before collection.",
+    },
+    {
+      q: "Can polystyrene bean bag beads go in a recycling bin?",
+      a: "Do not put loose beads in a household recycling bin. Acceptance varies, and the beads must remain contained. Reuse clean filling when practical or arrange controlled disposal.",
+    },
+    {
+      q: "What should I do if the bean bag has split?",
+      a: "Close windows and fans, keep people and pets away, tape the split and gather escaped filling into a strong sealed bag. Do not move the chair through a shared corridor until it is fully covered.",
+    },
+    {
+      q: "Will you collect bean bags from an apartment?",
+      a: "Yes. Share the floor, service-lift requirements and parking or loading details so the pickup can be planned around the building's rules.",
+    },
+    {
+      q: "Can a stained bean bag be donated?",
+      a: "Donation is only appropriate when the cover and liner are clean, dry and hygienic. Strong odours, damp, pest concerns or deep staining make professional collection the better route.",
+    },
+    {
+      q: "Can several bean bags be removed in one visit?",
+      a: "Yes. Send a group photo and approximate sizes. Multiple chairs can be collected with other soft furniture when the vehicle space is planned in advance.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A bean bag is easy to clear when its filling stays where it belongs. Check whether the chair still has a useful life, seal every opening and arrange the route before it leaves the room. That preparation protects your home, shared areas and the collection crew from a difficult cleanup.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for an Old Bean Bag",
+    paragraphs: [
+      [
+        "WhatsApp Us a photo of the bean bag, its approximate size and your Dubai location. We can collect it alone or with the rest of your unwanted furniture.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: ["furniture-disposal-dubai", "textile-recycling-dubai", "what-is-bulky-waste"],
+};
+
+const petFurnitureDisposalDubai: BlogPost = {
+  slug: "pet-furniture-disposal-dubai",
+  title: "Pet Furniture Disposal Dubai: Cat Trees, Beds and Crates",
+  excerpt:
+    "A clean, practical guide to removing old cat trees, pet beds, crates and scratching furniture in Dubai, including hygiene, dismantling and reuse checks.",
+  seoTitle: "Pet Furniture Disposal Dubai | Cat Trees, Beds & Crates",
+  seoDescription:
+    "Clear old cat trees, pet beds and crates in Dubai. Learn what can be reused, how to clean and dismantle items, and how to arrange collection.",
+  featuredImage: "/blog/pet-furniture-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Tall worn grey cat tree with scratched sisal posts beside the entrance of a bright Dubai apartment",
+  category: "Household Clearance",
+  tags: [
+    "pet furniture disposal Dubai",
+    "cat tree removal Dubai",
+    "pet bed disposal",
+    "animal crate collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-16",
+  intro:
+    "Cat trees, dog beds, scratching posts, crates and pet gates gradually take over corners, balconies and store rooms. When they are outgrown or worn out, the right route depends on hygiene as much as condition. A solid crate may have years of use left, while a frayed cat tower with a loose base can be unsafe to pass on. This guide explains how to sort pet furniture honestly, clean and dismantle it without spreading hair or dust, and arrange collection from a Dubai apartment or villa.",
+  quickAnswer:
+    "Pet furniture disposal in Dubai starts with a hygiene and stability check. Clean, complete crates and beds may be reused, but heavily soiled fabric, pest-affected items and unstable cat trees should be sealed and collected. Dismantle tall towers only when it can be done safely, keeping hardware and matching parts together.",
+  body: [
+    { kind: "h2", text: "What Counts as Pet Furniture" },
+    {
+      kind: "p",
+      spans: [
+        "Pet furniture includes more than a small bed. Multi-level cat towers can be taller than a person, steel dog crates fold into heavy flat panels, and enclosed litter cabinets resemble ordinary storage furniture. A move-out or pet-room reset may also include scratching boards, ramps, feeding stands, playpens, gates, carriers and foam steps.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Climb and scratch",
+          text: "Cat trees, wall-free climbing towers, sisal posts, cardboard scratchers and window perches.",
+        },
+        {
+          label: "Sleep and rest",
+          text: "Foam beds, cushions, raised cots, pet sofas, cooling mats and fabric cave beds.",
+        },
+        {
+          label: "Contain and travel",
+          text: "Wire crates, plastic carriers, fabric pens, room gates and modular enclosures.",
+        },
+        {
+          label: "Feed and store",
+          text: "Raised bowl stands, food bins, toy baskets and freestanding litter-box cabinets.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Because these items mix timber, textile, rope, foam, plastic and metal, they should not be pushed into a standard recycling container as one piece. A ",
+        { text: "household junk collection", href: "/services/junk-removal-dubai" },
+        " is the practical option when several types need to leave together.",
+      ],
+    },
+    { kind: "h2", text: "Reuse Depends on Hygiene and Stability" },
+    {
+      kind: "p",
+      spans: [
+        "An item should only be passed to another pet owner when it is clean, dry, structurally sound and free from pest concerns. Check the underside and hidden seams, not just the surface. Urine odour, mould, flea activity, deep claw damage, exposed staples or a rocking base make reuse inappropriate even if the item photographs well.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Suitable for reuse when", "Collect for disposal when"],
+      rows: [
+        [
+          "Cat tree",
+          "Base is stable, posts are tight and fabric can be cleaned",
+          "Platforms wobble, fixings pull out or coverings are deeply soiled",
+        ],
+        [
+          "Wire crate",
+          "Frame is straight, latch works and tray is intact",
+          "Wire is bent or sharp, latch fails or corrosion is severe",
+        ],
+        [
+          "Pet bed",
+          "Cover is removable, washable and odour-free",
+          "Foam is wet, contaminated, crumbling or pest affected",
+        ],
+        [
+          "Plastic carrier",
+          "Door locks securely and shell has no cracks",
+          "Ventilation grille or handle is broken and cannot be repaired",
+        ],
+      ],
+      caption:
+        "Safety and hygiene matter more than cosmetic wear when deciding whether pet furniture can be reused.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not donate an item only to avoid disposal. For clean toys and smaller accessories, the condition standards in our ",
+        { text: "toy reuse and recycling guide", href: "/blog/toy-recycling-and-donation-dubai" },
+        " provide a useful sorting approach.",
+      ],
+    },
+    { kind: "h2", text: "Clean Before You Dismantle" },
+    {
+      kind: "p",
+      spans: [
+        "Vacuum loose hair and litter in the room where the furniture stands. Remove washable covers and follow their care labels, but avoid soaking particleboard platforms or sisal posts; trapped moisture can swell the board and encourage odour. Wipe hard plastic and metal surfaces with a pet-safe product, allow them to dry and tell the crew if the item has any hygiene issue that needs separate handling.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Remove bowls, toys, collars and medication that may be hidden in cubbies or storage pockets.",
+        "Vacuum hair from seams, platform undersides and the base of scratching posts.",
+        "Bag disposable litter, food residue and heavily soiled loose fabric separately.",
+        "Fold wire crates using their intended catches; do not force bent panels flat.",
+        "Keep the pet in another closed room while furniture is being moved through open doors.",
+      ],
+    },
+    { kind: "h2", text: "How to Dismantle a Tall Cat Tree" },
+    {
+      kind: "p",
+      spans: [
+        "Many cat trees use threaded posts between fabric-covered particleboard platforms. If the tower is sound enough to dismantle, photograph it first and work from the top down. Have a second person support wide platforms, turn posts by their solid end caps rather than the sisal rope, and place bolts and washers in a labelled container.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Move the cat and all accessories away, then vacuum the complete tower.",
+        "Photograph each level so the parts can be identified if the tree is reused.",
+        "Remove hammocks and loose cushions before releasing the uppermost platform.",
+        "Unscrew posts one level at a time while another person steadies the remaining structure.",
+        "Stack the platforms flat, bundle matching posts and seal the hardware in a small labelled bag.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/pet-furniture-disposal-dubai-dismantled-cat-tree.webp",
+      alt: "Dismantled grey cat tree platforms, sisal scratching posts and hardware arranged neatly on a tiled floor",
+      caption:
+        "Photograph the tower first, then keep posts, platforms and hardware together if any part may be reused.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Leave a swollen, leaning or badly damaged tower intact if dismantling would expose staples or cause platforms to fall. The crew can assess it as a single bulky item, similar to other awkward pieces covered in our ",
+        {
+          text: "furniture dismantling guide",
+          href: "/blog/how-to-disassemble-furniture-before-disposal-dubai",
+        },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Materials and Responsible Sorting" },
+    {
+      kind: "p",
+      spans: [
+        "A cat tree's steel bolts and some crate panels can enter metal recovery when separated, while clean washable textiles may have a reuse route. Particleboard platforms, glued synthetic fur, foam contaminated by liquids and mixed plastic fittings are harder to recover. The most responsible decision is often to keep a complete safe item in use; once hygiene or structural failure rules that out, separate obvious metal parts and contain the rest.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If a clearance also includes pet gates, storage cabinets or a sofa, combine the load with ",
+        { text: "furniture removal in Dubai", href: "/services/furniture-removal-dubai" },
+        " so reusable and non-reusable pieces can be identified before loading.",
+      ],
+    },
+    { kind: "h2", text: "Collection from Apartments and Villas" },
+    {
+      kind: "p",
+      spans: [
+        "In apartments in ",
+        { text: "JVC", href: "/areas/jvc" },
+        " or ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", confirm whether a tall cat tree fits the service lift or needs dismantling. Building teams may not allow loose pet hair or litter through shared corridors, so clean and wrap the item before the booked slot.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa pickups in ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " often involve several items from a garage, maid's room or garden. Keep crates folded and secured, bundle gates in matching sets and place small parts in a box rather than leaving them loose on the driveway.",
+      ],
+    },
+    { kind: "h2", text: "What to Tell the Collection Team" },
+    {
+      kind: "ul",
+      items: [
+        "The item type, quantity and dimensions, with one clear photo of each large piece.",
+        "Whether the cat tree or enclosure is assembled, dismantled or fixed to another item.",
+        "Any strong odour, damp, pest concern or contamination requiring separate handling.",
+        "Your floor, lift-booking rules and the walking route to the collection vehicle.",
+        "Whether other household furniture will be leaving in the same visit.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Reuse pet furniture only when it is clean, dry, stable and free from pest concerns.",
+    "Vacuum and clean items before dismantling so hair and dust stay out of shared areas.",
+    "Take tall cat trees down from the top and keep every fixing with its matching parts.",
+    "Mention hygiene issues and building access when arranging collection.",
+  ],
+  faqs: [
+    {
+      q: "Can an old cat tree be donated?",
+      a: "Yes, if it is stable, clean, odour-free and all platforms and fixings are safe. Deep soiling, fleas, exposed staples or a rocking base make it unsuitable for reuse.",
+    },
+    {
+      q: "Do I need to dismantle a cat tree before collection?",
+      a: "Not always. Send a photo and measurements. A tall tower may need dismantling for a service lift, while a smaller stable tree can often be carried intact.",
+    },
+    {
+      q: "Can you collect pet beds and crates together?",
+      a: "Yes. Bag clean soft items, fold crates safely and share a group photo so the collection vehicle and handling plan can be prepared.",
+    },
+    {
+      q: "What happens to metal dog crates?",
+      a: "Complete crates with working latches may be reused. Damaged steel panels can be separated for metal recovery when practical, with plastic trays handled according to their condition.",
+    },
+    {
+      q: "Will you collect pet furniture with a hygiene issue?",
+      a: "Describe the issue when booking and keep the item contained. Heavily soiled or pest-affected furniture must be isolated from reusable items and may require specialist treatment first.",
+    },
+    {
+      q: "Can you remove pet furniture from a high-rise apartment?",
+      a: "Yes. Confirm the service lift, collection window and loading access, and wrap the cleaned item so it can move through common areas without leaving hair or debris.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Pet furniture deserves the same honest safety check as children's furniture: if it is clean and stable, keep it in use; if it is contaminated or failing, do not pass the problem on. A little cleaning, careful dismantling and clear booking information make collection straightforward.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for Pet Furniture",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the cat tree, beds, crates or gates, with your Dubai area and access details. We can collect them with other unwanted household items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "toy-recycling-and-donation-dubai",
+    "furniture-disposal-dubai",
+    "balcony-junk-removal-dubai",
+  ],
+};
+
+const officeWhiteboardRemovalDubai: BlogPost = {
+  slug: "office-whiteboard-removal-dubai",
+  title: "Office Whiteboard Removal Dubai: Mobile, Wall and Glass Boards",
+  excerpt:
+    "How to remove unwanted office whiteboards in Dubai, including mobile boards, wall-mounted panels and heavy glass boards, with safe access and sorting.",
+  seoTitle: "Office Whiteboard Removal Dubai | Wall & Glass Boards",
+  seoDescription:
+    "Remove office whiteboards in Dubai safely. Plan mobile, wall-mounted and glass board clearance, protect lifts and sort metal, glass and panels.",
+  featuredImage: "/blog/office-whiteboard-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Blank mobile whiteboard and wall-mounted glass writing board in a modern Dubai meeting room",
+  category: "Commercial Junk Removal",
+  tags: [
+    "office whiteboard removal Dubai",
+    "glass board removal Dubai",
+    "meeting room clearance",
+    "commercial office furniture disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-16",
+  intro:
+    "Whiteboards are easy to overlook in an office clearance because they sit against a wall and appear lighter than desks or cabinets. In practice, a long enamelled board can flex in a lift, a mobile board has an awkward wheeled base, and a frameless glass writing panel may be fixed through the wall at several points. This guide explains which boards a clearance crew can collect, when a handyman or glazing specialist is needed, how to protect the route and how the different materials are sorted after removal.",
+  quickAnswer:
+    "Office whiteboard removal in Dubai covers freestanding mobile boards and safely detachable wall-mounted panels. Empty trays, lock wheels and protect faces and corners before moving. Heavy glass boards need two-person handling and may require a specialist if bonded, concealed or structural fixings cannot be released without damaging the wall.",
+  body: [
+    { kind: "h2", text: "The Main Types of Office Writing Board" },
+    {
+      kind: "p",
+      spans: [
+        "The removal plan begins with construction and fixing method. A small magnetic board hung on two brackets needs a different plan from a two-metre glass panel fixed with metal stand-offs. Send a front view, a side view and a close photo of the fixings before booking.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Mobile whiteboard",
+          text: "A framed writing surface on a wheeled steel base, sometimes double-sided or able to rotate.",
+        },
+        {
+          label: "Wall-mounted enamel board",
+          text: "A lightweight steel-faced or melamine panel supported by rails, clips or corner screws.",
+        },
+        {
+          label: "Glass writing board",
+          text: "A toughened glass panel held on stand-offs, rails or concealed brackets and substantially heavier than it looks.",
+        },
+        {
+          label: "Modular board system",
+          text: "Several linked panels, pinboards or sliding tracks forming a large meeting-room installation.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Mobile and demountable boards fit naturally into an ",
+        { text: "office clearance in Dubai", href: "/blog/office-clearance-dubai" },
+        ". Permanently bonded glass, powered interactive screens and boards integrated into joinery need separate assessment before they are treated as ordinary furniture.",
+      ],
+    },
+    { kind: "h2", text: "Remove Markers, Magnets and Confidential Notes First" },
+    {
+      kind: "p",
+      spans: [
+        "Clear the marker tray, magnets, erasers and cleaning bottles before anyone tilts the board. Small objects become slip hazards in a corridor and can jam lift-door tracks. Photograph any important notes and wipe the board, especially when it contains customer names, access information, project plans or staff schedules.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Export or photograph information that the business must retain, then erase both sides.",
+        "Remove detachable trays, flip-chart pads, magnets, cables and video-conference accessories.",
+        "Place marker pens and aerosol cleaners in a separate box rather than taping them to the panel.",
+        "Check behind the board for data cables, power outlets or wall controls before releasing fixings.",
+        "Label any complete board that is intended for reuse so it is not mixed with damaged items.",
+      ],
+    },
+    { kind: "h2", text: "Safely Detaching Wall-Mounted Boards" },
+    {
+      kind: "p",
+      spans: [
+        "A wall board should be supported before its final fixing is loosened. Enamelled steel panels can bend permanently, while glass boards can shift suddenly when a lower stand-off is released. Two people should hold a large panel upright with suction grips or padded gloves as the approved fixing system is undone.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Confirm that the board is a removable fitting and obtain the landlord or facilities manager's approval where required.",
+        "Protect the floor below and clear the table, chairs and electronics from the working area.",
+        "Identify every bracket, rail or stand-off; never assume the top edge is the only support.",
+        "Support the board's full weight while releasing fixings in the manufacturer's intended order.",
+        "Cap sharp fixings, wrap the panel face and corners, and leave wall repair to the responsible maintenance contractor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Clearance crews remove safely demountable office items. Cutting bonded glass, opening walls or repairing gypsum is fit-out work and falls outside ordinary junk removal. The same boundary applies to structural elements in our ",
+        { text: "office partition removal guide", href: "/blog/office-partition-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Protecting Glass Boards and Shared Building Areas" },
+    {
+      kind: "p",
+      spans: [
+        "Glass boards stay upright during handling and should never be carried flat by one person. Fit corner guards, cover both faces with padded blankets and strap the protected panel to a suitable trolley or A-frame. Do not allow metal stand-offs or marker trays to press against the glass surface in transit.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-whiteboard-removal-dubai-protected-panels.webp",
+      alt: "Whiteboard and glass writing panels protected with moving blankets and corner guards on a trolley beside a service lift",
+      caption:
+        "Large boards travel upright with padded faces and protected corners through the service route.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Commercial towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "DIFC", href: "/areas/difc" },
+        " commonly require a booked loading bay and service lift. Check the cabin height and depth against the protected board, not just the bare panel. A board that enters the lift diagonally may still be unable to turn into a narrow service corridor.",
+      ],
+    },
+    { kind: "h2", text: "Reuse, Recycling and Material Separation" },
+    {
+      kind: "p",
+      spans: [
+        "A clean board with an unwarped surface is usually worth keeping in use. Include the wall brackets, stand-offs, mobile base and all proprietary fasteners; a replacement buyer may be unable to source them later. Test wheels and locks on mobile units, and disclose ghosting, chips or delamination.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Board part", "Typical material", "Likely route"],
+      rows: [
+        [
+          "Mobile frame and base",
+          "Powder-coated steel or aluminium",
+          "Reuse with the board or separate for metal recovery",
+        ],
+        [
+          "Magnetic writing face",
+          "Enamelled steel over a board core",
+          "Reuse when flat; separate metal where practical if damaged",
+        ],
+        [
+          "Frameless writing panel",
+          "Toughened safety glass",
+          "Reuse intact or route through an appropriate glass handler",
+        ],
+        [
+          "Melamine board core",
+          "Resin-faced particleboard",
+          "Usually mixed board disposal when swollen or delaminated",
+        ],
+        [
+          "Trays, wheels and end caps",
+          "Mixed plastic and metal",
+          "Keep with reusable units; separate obvious metal from damaged sets",
+        ],
+      ],
+      caption:
+        "Keeping a sound board complete is usually preferable to breaking a mixed product into low-value parts.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Damaged metal bases and brackets can join other office scrap described in our ",
+        { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" },
+        ". Never place broken glass loose in a mixed office load; isolate the area and arrange an appropriate glass-handling route.",
+      ],
+    },
+    { kind: "h2", text: "Plan the Clearance Around Office Operations" },
+    {
+      kind: "p",
+      spans: [
+        "Boards are usually removed late in a relocation because teams continue using meeting rooms. That creates a risk: access permits, lift slots and IT disconnection are often already closing. Add every board to the office inventory early, state its fixing type and schedule wall-mounted units after meetings end but before the final maintenance inspection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For a full-floor move, combine the boards with ",
+        { text: "commercial junk removal", href: "/services/junk-removal-dubai" },
+        " for desks, chairs and freestanding storage. Separating reusable boards before loading prevents their faces being scratched by heavier furniture.",
+      ],
+    },
+    { kind: "h2", text: "What to Send Before Booking" },
+    {
+      kind: "ul",
+      items: [
+        "A front photo, side photo and close image of the brackets or stand-offs.",
+        "Panel width and height, plus whether the writing surface is glass, enamelled steel or melamine.",
+        "The number of mobile, wall-mounted and modular boards on the floor.",
+        "Confirmation that powered screens, cables and confidential notes have been handled separately.",
+        "Service-lift dimensions, loading-bay booking, permitted work hours and contractor-access requirements.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Identify the board material and fixing system before booking removal.",
+    "Erase confidential information and clear every tray, magnet and accessory first.",
+    "Large glass boards travel upright with padded faces and protected corners.",
+    "Permanent bonded panels and wall repairs require the appropriate fit-out or maintenance specialist.",
+  ],
+  faqs: [
+    {
+      q: "Can you remove a wall-mounted office whiteboard?",
+      a: "Yes, when it is a safely demountable panel with accessible brackets or screws. Bonded panels, concealed structural systems and wall repair require separate specialist assessment.",
+    },
+    {
+      q: "Do glass writing boards need specialist handling?",
+      a: "They need at least two-person handling, protected corners and upright transport. Oversized, bonded or damaged glass panels may require a glazing specialist.",
+    },
+    {
+      q: "Can mobile whiteboards be collected assembled?",
+      a: "Usually yes. Lock or secure the wheels, remove loose trays and confirm that the complete frame fits the service lift and corridor turns.",
+    },
+    {
+      q: "What happens to an old magnetic whiteboard?",
+      a: "A sound board may be reused. Damaged units can be dismantled so metal frames and steel faces are recovered where practical, while mixed board cores follow their appropriate disposal route.",
+    },
+    {
+      q: "Will the crew repair holes left in the wall?",
+      a: "Standard collection covers removal and haulage, not plastering or painting. Confirm reinstatement work with the landlord, facilities team or maintenance contractor before handover.",
+    },
+    {
+      q: "Can whiteboards leave with the rest of an office clearance?",
+      a: "Yes. List them separately with dimensions and fixing photos so they can be protected and loaded before heavier desks, cabinets and chairs.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Whiteboards are simple to clear once their material, fixings and exit route are known. Inventory them early, preserve complete hardware for reusable units and give glass panels the same protection as any other large fragile object. That keeps the office move and final handover on schedule.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule an Office Whiteboard Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of each board and its fixings, with dimensions, your Dubai tower and the available loading window. We can coordinate collection with the rest of your office furniture.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "office-clearance-dubai",
+    "office-partition-removal-dubai",
+    "scrap-metal-removal-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  beanBagDisposalDubai,
+  petFurnitureDisposalDubai,
+  officeWhiteboardRemovalDubai,
   barStoolRemovalDubai,
   sunLoungerAndPoolFurnitureRemovalDubai,
   plantPotAndPlanterDisposalDubai,

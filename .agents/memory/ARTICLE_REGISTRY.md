@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 284               |
-| Published Articles                                         | 284               |
+| Total Articles                                             | 287               |
+| Published Articles                                         | 287               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -334,6 +334,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-282 | bar stool removal dubai | bar-stool-removal-dubai | C02 (supplementary) | Published | 2026-10-14 | 2026-10-14 | 987 |
 | ART-283 | sun lounger removal dubai | sun-lounger-and-pool-furniture-removal-dubai | C02 (supplementary) | Published | 2026-10-14 | 2026-10-14 | 939 |
 | ART-284 | plant pot disposal dubai | plant-pot-and-planter-disposal-dubai | C06 (supplementary) | Published | 2026-10-14 | 2026-10-14 | 942 |
+| ART-285 | bean bag disposal dubai | bean-bag-disposal-dubai | C02 (supplementary) | Published | 2026-10-16 | 2026-10-16 | 1,075 |
+| ART-286 | pet furniture disposal dubai | pet-furniture-disposal-dubai | C04 (supplementary) | Published | 2026-10-16 | 2026-10-16 | 1,174 |
+| ART-287 | office whiteboard removal dubai | office-whiteboard-removal-dubai | C05 (supplementary) | Published | 2026-10-16 | 2026-10-16 | 1,152 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10562,6 +10565,62 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-283 Inline | Close-up of weathered synthetic wicker weave showing UV damage | Re-encoded from `outdoor-furniture-removal-dubai-weathered-wicker.webp` (owner-authorised local-resource override) | `public/blog/sun-lounger-and-pool-furniture-removal-dubai-weathered-materials.webp` (129KB, 1280×720) | Close-up of weathered synthetic wicker weave and outdoor patio furniture showing UV surface damage | `sun-lounger-and-pool-furniture-removal-dubai-weathered-materials.webp` |
 | ART-284 Featured | Glazed ceramic plant pot filled with potting soil on patio | Re-encoded from `composting-at-home-in-dubai-potting-soil-planter.webp` (owner-authorised local-resource override) | `public/blog/plant-pot-and-planter-disposal-dubai-featured.webp` (134KB, 1280×720) | Large glazed ceramic plant pot filled with potting soil standing beside garden containers on a patio | `plant-pot-and-planter-disposal-dubai-featured.webp` |
 | ART-284 Inline | High-rise apartment balcony showing tiled floor and containers | Re-encoded from `common-end-of-tenancy-disputes-dubai-balcony-clearance.webp` (owner-authorised local-resource override) | `public/blog/plant-pot-and-planter-disposal-dubai-balcony-clearance.webp` (100KB, 1280×720) | Residential high-rise apartment balcony showing tiled floor, glass balustrade, and outdoor containers | `plant-pot-and-planter-disposal-dubai-balcony-clearance.webp` |
+
+### ART-285 — bean-bag-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | bean bag disposal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/bean-bag-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-16 |
+| Last Updated Date | 2026-10-16 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/bean-bag-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Distinct item-level guide covering sealed removal, split liners, polystyrene or foam filling, cover reuse and apartment lift logistics. Verified unclaimed across article titles, slugs, tags and headings before drafting. §42 QA gate and production build passed; static route and sitemap entry verified. |
+
+### ART-286 — pet-furniture-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | pet furniture disposal dubai |
+| Topic Cluster | Cluster 04 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/pet-furniture-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-16 |
+| Last Updated Date | 2026-10-16 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/pet-furniture-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Cat trees, pet beds, wire crates, carriers and gates, with hygiene and stability checks, top-down dismantling and reuse boundaries. Verified unclaimed across article titles, slugs, tags and headings before drafting. §42 QA gate and production build passed; static route and sitemap entry verified. |
+
+### ART-287 — office-whiteboard-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office whiteboard removal dubai |
+| Topic Cluster | Cluster 05 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/office-whiteboard-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-16 |
+| Last Updated Date | 2026-10-16 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/office-whiteboard-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Mobile boards, safely demountable wall panels and glass writing boards, including confidentiality, protected upright handling, commercial-tower access and the boundary around bonded or structural installations. Existing office-clearance articles mention whiteboards only as inventory items and do not own this removal intent. §42 QA gate and production build passed; static route and sitemap entry verified. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-285/286/287:** Exactly 2 images per article, 6 files in total. **Priority 1 — generated.** All six are original images created with the built-in OpenAI image-generation tool, then visually inspected and converted locally via `sharp` to 1280×720 WebP at quality 84. No stock source, reused site image or external license is involved.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-285 Featured | Worn beige bean bag beside a Dubai apartment entrance | Built-in OpenAI image generation; original generated asset | `public/blog/bean-bag-disposal-dubai-featured.webp` (64KB, 1280×720) | Large worn beige bean bag chair beside the entrance of a bright Dubai apartment ready for removal | `bean-bag-disposal-dubai-featured.webp` |
+| ART-285 Inline | Sealed sack of white filling beads beside an empty grey cover | Built-in OpenAI image generation; original generated asset | `public/blog/bean-bag-disposal-dubai-filling.webp` (115KB, 1280×720) | White bean bag filling beads sealed in a clear heavy-duty sack beside an empty grey fabric cover | `bean-bag-disposal-dubai-filling.webp` |
+| ART-286 Featured | Worn multi-level cat tree beside an apartment entrance | Built-in OpenAI image generation; original generated asset | `public/blog/pet-furniture-disposal-dubai-featured.webp` (81KB, 1280×720) | Tall worn grey cat tree with scratched sisal posts beside the entrance of a bright Dubai apartment | `pet-furniture-disposal-dubai-featured.webp` |
+| ART-286 Inline | Cat-tree platforms, posts and hardware arranged for removal | Built-in OpenAI image generation; original generated asset | `public/blog/pet-furniture-disposal-dubai-dismantled-cat-tree.webp` (158KB, 1280×720) | Dismantled grey cat tree platforms, sisal scratching posts and hardware arranged neatly on a tiled floor | `pet-furniture-disposal-dubai-dismantled-cat-tree.webp` |
+| ART-287 Featured | Mobile whiteboard and wall-mounted glass writing board in a meeting room | Built-in OpenAI image generation; original generated asset | `public/blog/office-whiteboard-removal-dubai-featured.webp` (110KB, 1280×720) | Blank mobile whiteboard and wall-mounted glass writing board in a modern Dubai meeting room | `office-whiteboard-removal-dubai-featured.webp` |
+| ART-287 Inline | Protected board panels strapped to a trolley beside a service lift | Built-in OpenAI image generation; original generated asset | `public/blog/office-whiteboard-removal-dubai-protected-panels.webp` (84KB, 1280×720) | Whiteboard and glass writing panels protected with moving blankets and corner guards on a trolley beside a service lift | `office-whiteboard-removal-dubai-protected-panels.webp` |
 
 ## Notable Findings
 
