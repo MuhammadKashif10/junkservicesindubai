@@ -334,9 +334,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-282 | bar stool removal dubai | bar-stool-removal-dubai | C02 (supplementary) | Published | 2026-10-14 | 2026-10-14 | 987 |
 | ART-283 | sun lounger removal dubai | sun-lounger-and-pool-furniture-removal-dubai | C02 (supplementary) | Published | 2026-10-14 | 2026-10-14 | 939 |
 | ART-284 | plant pot disposal dubai | plant-pot-and-planter-disposal-dubai | C06 (supplementary) | Published | 2026-10-14 | 2026-10-14 | 942 |
-| ART-285 | bean bag disposal dubai | bean-bag-disposal-dubai | C02 (supplementary) | Published | 2026-10-16 | 2026-10-16 | 1,075 |
-| ART-286 | pet furniture disposal dubai | pet-furniture-disposal-dubai | C04 (supplementary) | Published | 2026-10-16 | 2026-10-16 | 1,174 |
-| ART-287 | office whiteboard removal dubai | office-whiteboard-removal-dubai | C05 (supplementary) | Published | 2026-10-16 | 2026-10-16 | 1,152 |
+| ART-285 | bean bag disposal dubai | bean-bag-disposal-dubai | C02 (supplementary) | Published | 2026-10-15 | 2026-10-15 | 1,075 |
+| ART-286 | pet furniture disposal dubai | pet-furniture-disposal-dubai | C04 (supplementary) | Published | 2026-10-15 | 2026-10-15 | 1,174 |
+| ART-287 | office whiteboard removal dubai | office-whiteboard-removal-dubai | C05 (supplementary) | Published | 2026-10-15 | 2026-10-15 | 1,152 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10574,8 +10574,8 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Search Intent | Transactional-adjacent |
 | URL / Slug | `/blog/bean-bag-disposal-dubai` |
 | Status | Published |
-| Publication Date | 2026-10-16 |
-| Last Updated Date | 2026-10-16 |
+| Publication Date | 2026-10-15 |
+| Last Updated Date | 2026-10-15 |
 | FAQ Included | Yes (6) |
 | Featured Image | `/blog/bean-bag-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
@@ -10589,8 +10589,8 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Search Intent | Transactional-adjacent |
 | URL / Slug | `/blog/pet-furniture-disposal-dubai` |
 | Status | Published |
-| Publication Date | 2026-10-16 |
-| Last Updated Date | 2026-10-16 |
+| Publication Date | 2026-10-15 |
+| Last Updated Date | 2026-10-15 |
 | FAQ Included | Yes (6) |
 | Featured Image | `/blog/pet-furniture-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
@@ -10604,8 +10604,8 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Search Intent | Transactional-adjacent |
 | URL / Slug | `/blog/office-whiteboard-removal-dubai` |
 | Status | Published |
-| Publication Date | 2026-10-16 |
-| Last Updated Date | 2026-10-16 |
+| Publication Date | 2026-10-15 |
+| Last Updated Date | 2026-10-15 |
 | FAQ Included | Yes (6) |
 | Featured Image | `/blog/office-whiteboard-removal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |

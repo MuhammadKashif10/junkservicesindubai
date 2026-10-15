@@ -85002,7 +85002,7 @@ const beanBagDisposalDubai: BlogPost = {
     "bulky furniture pickup Dubai",
   ],
   authorId: "editorial-team",
-  publishedAt: "2026-10-16",
+  publishedAt: "2026-10-15",
   intro:
     "Bean bags look light, but disposing of one can turn into a difficult cleanup when a tired seam or broken zip releases thousands of static-filled beads. Dubai apartments add lifts, corridors and shared loading areas to the route, while villa bean bags may have been weakened by heat on a balcony or in a playroom. This guide explains how to assess an unwanted bean bag, keep the filling contained, decide whether any part can be reused and prepare the whole item for a clean collection.",
   quickAnswer:
@@ -85243,7 +85243,7 @@ const petFurnitureDisposalDubai: BlogPost = {
     "animal crate collection Dubai",
   ],
   authorId: "editorial-team",
-  publishedAt: "2026-10-16",
+  publishedAt: "2026-10-15",
   intro:
     "Cat trees, dog beds, scratching posts, crates and pet gates gradually take over corners, balconies and store rooms. When they are outgrown or worn out, the right route depends on hygiene as much as condition. A solid crate may have years of use left, while a frayed cat tower with a loose base can be unsafe to pass on. This guide explains how to sort pet furniture honestly, clean and dismantle it without spreading hair or dust, and arrange collection from a Dubai apartment or villa.",
   quickAnswer:
@@ -85509,7 +85509,7 @@ const officeWhiteboardRemovalDubai: BlogPost = {
     "commercial office furniture disposal",
   ],
   authorId: "editorial-team",
-  publishedAt: "2026-10-16",
+  publishedAt: "2026-10-15",
   intro:
     "Whiteboards are easy to overlook in an office clearance because they sit against a wall and appear lighter than desks or cabinets. In practice, a long enamelled board can flex in a lift, a mobile board has an awkward wheeled base, and a frameless glass writing panel may be fixed through the wall at several points. This guide explains which boards a clearance crew can collect, when a handyman or glazing specialist is needed, how to protect the route and how the different materials are sorted after removal.",
   quickAnswer:
