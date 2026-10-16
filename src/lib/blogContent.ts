@@ -80084,12 +80084,7 @@ const declutteringAppsAndTrackersDubai: BlogPost = {
     },
     {
       kind: "table",
-      headers: [
-        "Tool Category",
-        "Primary Function",
-        "Best Used For",
-        "Key Advantage",
-      ],
+      headers: ["Tool Category", "Primary Function", "Best Used For", "Key Advantage"],
       rows: [
         [
           "Visual Inventory Catalogues",
@@ -80706,12 +80701,7 @@ const clothingWasteDisposalDubai: BlogPost = {
     },
     {
       kind: "table",
-      headers: [
-        "Textile Stream",
-        "Typical Items",
-        "Processing Method",
-        "End Product Outcome",
-      ],
+      headers: ["Textile Stream", "Typical Items", "Processing Method", "End Product Outcome"],
       rows: [
         [
           "Pure Cotton & Natural Fibres",
@@ -82298,7 +82288,10 @@ const trampolineAndPlayEquipmentRemovalDubai: BlogPost = {
         " and ",
         { text: "The Springs", href: "/areas/the-springs" },
         " see most of these jobs at the end of a tenancy. Our guide to ",
-        { text: "clearing a rented villa in Dubai", href: "/blog/clearing-a-rented-villa-in-dubai" },
+        {
+          text: "clearing a rented villa in Dubai",
+          href: "/blog/clearing-a-rented-villa-in-dubai",
+        },
         " covers what else needs to leave before handover.",
       ],
     },
@@ -82316,7 +82309,10 @@ const trampolineAndPlayEquipmentRemovalDubai: BlogPost = {
         "Schools and nurseries are a less likely route, because many have their own rules on second-hand climbing equipment. Smaller items such as ride-on toys and plastic playhouses are easier to pass on, and our article on ",
         { text: "toy recycling and donation", href: "/blog/toy-recycling-and-donation-dubai" },
         " explains how to prepare them. For selling, see ",
-        { text: "selling decluttered items in Dubai", href: "/blog/selling-decluttered-items-dubai" },
+        {
+          text: "selling decluttered items in Dubai",
+          href: "/blog/selling-decluttered-items-dubai",
+        },
         ".",
       ],
     },
@@ -82492,16 +82488,8 @@ const suitcaseAndLuggageDisposalDubai: BlogPost = {
           "Often",
           "A new slider usually fixes a zip that has stopped closing",
         ],
-        [
-          "Jammed combination lock",
-          "Often",
-          "Reset or replace the lock rather than the case",
-        ],
-        [
-          "Cracked hard shell",
-          "Rarely",
-          "Retire it, because the crack spreads with each trip",
-        ],
+        ["Jammed combination lock", "Often", "Reset or replace the lock rather than the case"],
+        ["Cracked hard shell", "Rarely", "Retire it, because the crack spreads with each trip"],
         [
           "Torn fabric or bent frame on a soft case",
           "Rarely",
@@ -82689,2298 +82677,3584 @@ const suitcaseAndLuggageDisposalDubai: BlogPost = {
 const aquariumDisposalDubai: BlogPost = {
   slug: "aquarium-disposal-dubai",
   title: "Aquarium Disposal in Dubai: Empty, Rehome or Remove a Fish Tank",
-  excerpt: "A practical plan for removing an unwanted aquarium in Dubai, from rehoming fish and draining the tank to moving glass, stands and equipment safely.",
+  excerpt:
+    "A practical plan for removing an unwanted aquarium in Dubai, from rehoming fish and draining the tank to moving glass, stands and equipment safely.",
   seoTitle: "Aquarium Disposal Dubai | Safe Fish Tank Removal Guide",
-  seoDescription: "Clear an unwanted aquarium in Dubai safely: rehome the fish, drain and dry the tank, separate equipment, and plan collection around glass and building access.",
+  seoDescription:
+    "Clear an unwanted aquarium in Dubai safely: rehome the fish, drain and dry the tank, separate equipment, and plan collection around glass and building access.",
   featuredImage: "/blog/aquarium-disposal-dubai-featured.webp",
-  featuredImageAlt: "Empty glass aquarium on a wooden cabinet in a bright Dubai apartment with dry filters and accessories beside it",
+  featuredImageAlt:
+    "Empty glass aquarium on a wooden cabinet in a bright Dubai apartment with dry filters and accessories beside it",
   category: "Guides",
   tags: ["aquarium disposal Dubai", "fish tank removal Dubai", "glass aquarium clearance"],
   authorId: "editorial-team",
   publishedAt: "2026-10-10",
-  intro: "Aquarium disposal in Dubai begins with the living animals, not the glass box. This guide explains how to rehome fish, drain and dry a tank, decide which equipment can be reused, and arrange a safe pickup for the heavy glass and stand. Apartment access and villa collection routes change the job, so measure the exit before a crew arrives.",
-  quickAnswer: "Rehome fish and other living animals before disposing of an aquarium in Dubai. Unplug the equipment, drain the water through an appropriate household drain, remove substrate, and dry the tank. Offer an intact tank and working accessories for reuse. For a cracked or oversized tank, arrange bulky-item collection and tell the crew its dimensions and access route.",
+  intro:
+    "Aquarium disposal in Dubai begins with the living animals, not the glass box. This guide explains how to rehome fish, drain and dry a tank, decide which equipment can be reused, and arrange a safe pickup for the heavy glass and stand. Apartment access and villa collection routes change the job, so measure the exit before a crew arrives.",
+  quickAnswer:
+    "Rehome fish and other living animals before disposing of an aquarium in Dubai. Unplug the equipment, drain the water through an appropriate household drain, remove substrate, and dry the tank. Offer an intact tank and working accessories for reuse. For a cracked or oversized tank, arrange bulky-item collection and tell the crew its dimensions and access route.",
   body: [
     { kind: "h2", text: "Start with the Fish, Plants and Water" },
-    { kind: "p", spans: ["An aquarium is a small living system. Arrange a suitable new home for fish and other animals before scheduling removal; a junk collection crew should never be asked to transport livestock. A local aquarium keeper or specialist shop may help find a recipient, but confirm that the new setup can house the species and number of animals."] },
-    { kind: "p", spans: ["Move live plants with their new keeper if they are wanted. Never release fish, snails or aquarium plants into a pond, canal or outdoor watercourse. Their survival is uncertain and they may harm an existing habitat. Keep animals in safe, species-appropriate containers during the handover and ask an aquarium specialist if you are unsure about transport."] },
-    { kind: "ol", items: ["Confirm a recipient and transfer the animals before dismantling their habitat.", "Switch off and unplug heaters, lights, pumps and filters.", "Drain the water into a suitable household drain in manageable amounts; protect floors and keep electrical plugs dry.", "Scoop substrate into containers rather than tipping gravel into plumbing.", "Dry the glass, stand and equipment before collection."] },
+    {
+      kind: "p",
+      spans: [
+        "An aquarium is a small living system. Arrange a suitable new home for fish and other animals before scheduling removal; a junk collection crew should never be asked to transport livestock. A local aquarium keeper or specialist shop may help find a recipient, but confirm that the new setup can house the species and number of animals.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Move live plants with their new keeper if they are wanted. Never release fish, snails or aquarium plants into a pond, canal or outdoor watercourse. Their survival is uncertain and they may harm an existing habitat. Keep animals in safe, species-appropriate containers during the handover and ask an aquarium specialist if you are unsure about transport.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Confirm a recipient and transfer the animals before dismantling their habitat.",
+        "Switch off and unplug heaters, lights, pumps and filters.",
+        "Drain the water into a suitable household drain in manageable amounts; protect floors and keep electrical plugs dry.",
+        "Scoop substrate into containers rather than tipping gravel into plumbing.",
+        "Dry the glass, stand and equipment before collection.",
+      ],
+    },
     { kind: "h2", text: "Decide What Can Be Reused" },
-    { kind: "p", spans: ["A watertight tank with sound seams is often more useful to another hobbyist than as waste. Measure the glass box and stand separately, take clear photographs of any chips or repairs, and describe the equipment honestly. Give the recipient time to plan a vehicle and a safe lift; a large tank is not a casual hand-carry."] },
-    { kind: "table", headers: ["Part", "Reuse route", "When to remove"], rows: [["Glass tank", "Offer only if watertight with sound seams", "Cracked panels, failed seals or unsafe edges"], ["Cabinet or stand", "Pass on if stable and dry", "Swelling, loose joints or water damage"], ["Pump, light and heater", "Test and list separately", "Damaged cables or unreliable operation"], ["Substrate and decor", "Clean and offer where suitable", "Contaminated, sharp or unwanted material"]], caption: "Condition matters more than the age of an aquarium; describe defects before handing it on." },
-    { kind: "p", spans: ["Keep working pumps and lights separate from broken units. Electrical parts belong with an appropriate electronics collection route, not inside the glass tank. Our ", { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" }, " covers that stream; a wooden stand can travel with other unwanted furniture through ", { text: "furniture removal", href: "/services/furniture-removal-dubai" }, "."] },
+    {
+      kind: "p",
+      spans: [
+        "A watertight tank with sound seams is often more useful to another hobbyist than as waste. Measure the glass box and stand separately, take clear photographs of any chips or repairs, and describe the equipment honestly. Give the recipient time to plan a vehicle and a safe lift; a large tank is not a casual hand-carry.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Part", "Reuse route", "When to remove"],
+      rows: [
+        [
+          "Glass tank",
+          "Offer only if watertight with sound seams",
+          "Cracked panels, failed seals or unsafe edges",
+        ],
+        ["Cabinet or stand", "Pass on if stable and dry", "Swelling, loose joints or water damage"],
+        [
+          "Pump, light and heater",
+          "Test and list separately",
+          "Damaged cables or unreliable operation",
+        ],
+        [
+          "Substrate and decor",
+          "Clean and offer where suitable",
+          "Contaminated, sharp or unwanted material",
+        ],
+      ],
+      caption:
+        "Condition matters more than the age of an aquarium; describe defects before handing it on.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep working pumps and lights separate from broken units. Electrical parts belong with an appropriate electronics collection route, not inside the glass tank. Our ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        " covers that stream; a wooden stand can travel with other unwanted furniture through ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        ".",
+      ],
+    },
     { kind: "h2", text: "Prepare a Glass Tank for a Safe Lift" },
-    { kind: "p", spans: ["Empty means completely empty: no water sloshing behind a brace, no gravel loading the base, and no loose stones that can strike a panel. Remove lids and movable accessories, then cushion exposed edges. Do not rely on the decorative cabinet to support a tank while carrying it unless its design specifically allows that; separate them when possible."] },
-    { kind: "image", src: "/blog/aquarium-disposal-dubai-empty-tank.webp", alt: "Dry empty glass aquarium on protective padding with filter, cable and wooden cabinet panels arranged separately", caption: "Separating the dry tank, electrical parts and stand makes the lifting plan clearer." },
-    { kind: "p", spans: ["Large panes need a stable, level lift with enough people to keep the base supported. Glass can be heavy even when the tank is empty. If a panel is cracked, point it out before anyone touches the tank; the crew may need different wrapping and handling. Do not tape a crack and present the tank as sound."] },
+    {
+      kind: "p",
+      spans: [
+        "Empty means completely empty: no water sloshing behind a brace, no gravel loading the base, and no loose stones that can strike a panel. Remove lids and movable accessories, then cushion exposed edges. Do not rely on the decorative cabinet to support a tank while carrying it unless its design specifically allows that; separate them when possible.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/aquarium-disposal-dubai-empty-tank.webp",
+      alt: "Dry empty glass aquarium on protective padding with filter, cable and wooden cabinet panels arranged separately",
+      caption:
+        "Separating the dry tank, electrical parts and stand makes the lifting plan clearer.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Large panes need a stable, level lift with enough people to keep the base supported. Glass can be heavy even when the tank is empty. If a panel is cracked, point it out before anyone touches the tank; the crew may need different wrapping and handling. Do not tape a crack and present the tank as sound.",
+      ],
+    },
     { kind: "h2", text: "Check the Route Through Your Building" },
-    { kind: "p", spans: ["A tower apartment in ", { text: "Dubai Marina", href: "/areas/dubai-marina" }, " may require a service-lift booking and a protected path through a corridor. A villa in ", { text: "Arabian Ranches", href: "/areas/arabian-ranches" }, " may have easier ground-floor access but a narrow garden gate or steps. Measure the tank, door openings and lift rather than assuming the object will turn on a landing."] },
-    { kind: "groups", items: [{ label: "Apartment", text: "Share the floor, lift availability, loading-bay location and building move rules before booking." }, { label: "Villa", text: "Check stairs, garden gates, driveway access and whether the tank must pass through living areas." }, { label: "Commercial display", text: "Confirm who is responsible for animals, electrical isolation and access before the collection window." }] },
-    { kind: "p", spans: ["Photograph the tank in place and the narrowest part of the route. Our ", { text: "access and parking guide", href: "/blog/junk-removal-access-and-parking-dubai" }, " explains why those details can affect the crew and vehicle plan. A tank built into cabinetry or plumbing needs specialist disconnection first; collection covers the freestanding item after it is safe to move."] },
+    {
+      kind: "p",
+      spans: [
+        "A tower apartment in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " may require a service-lift booking and a protected path through a corridor. A villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " may have easier ground-floor access but a narrow garden gate or steps. Measure the tank, door openings and lift rather than assuming the object will turn on a landing.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Apartment",
+          text: "Share the floor, lift availability, loading-bay location and building move rules before booking.",
+        },
+        {
+          label: "Villa",
+          text: "Check stairs, garden gates, driveway access and whether the tank must pass through living areas.",
+        },
+        {
+          label: "Commercial display",
+          text: "Confirm who is responsible for animals, electrical isolation and access before the collection window.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Photograph the tank in place and the narrowest part of the route. Our ",
+        { text: "access and parking guide", href: "/blog/junk-removal-access-and-parking-dubai" },
+        " explains why those details can affect the crew and vehicle plan. A tank built into cabinetry or plumbing needs specialist disconnection first; collection covers the freestanding item after it is safe to move.",
+      ],
+    },
     { kind: "h2", text: "What Happens to a Broken Aquarium?" },
-    { kind: "p", spans: ["A broken aquarium is not the same as clean bottle glass. Panels may be thick, bonded with silicone and attached to plastic trim, so a household glass bottle bin is not an appropriate destination. Wrap loose shards in a rigid container and tell the collection team about all cracked edges. Keep the tank out of shared corridors until a pickup is arranged."] },
-    { kind: "p", spans: ["The destination depends on the condition and what can be separated. An intact tank may be reused; a damaged one may require controlled bulky-waste handling, while working electrical parts follow their own route. Do not promise that a mixed aquarium will be recycled whole. The ", { text: "junk recycling guide", href: "/blog/junk-recycling-donation-dubai" }, " explains how mixed loads are sorted after collection."] },
+    {
+      kind: "p",
+      spans: [
+        "A broken aquarium is not the same as clean bottle glass. Panels may be thick, bonded with silicone and attached to plastic trim, so a household glass bottle bin is not an appropriate destination. Wrap loose shards in a rigid container and tell the collection team about all cracked edges. Keep the tank out of shared corridors until a pickup is arranged.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The destination depends on the condition and what can be separated. An intact tank may be reused; a damaged one may require controlled bulky-waste handling, while working electrical parts follow their own route. Do not promise that a mixed aquarium will be recycled whole. The ",
+        { text: "junk recycling guide", href: "/blog/junk-recycling-donation-dubai" },
+        " explains how mixed loads are sorted after collection.",
+      ],
+    },
     { kind: "h2", text: "Book Collection with the Right Details" },
-    { kind: "ul", items: ["Tank length, width and height, plus whether its panels or seams are damaged.", "Whether fish, water and substrate have already been removed.", "Photos of the stand, loose accessories and any other bulky items.", "Floor number, service-lift booking, parking or villa gate details.", "Whether the stand is freestanding or attached to another fixture."] },
-    { kind: "p", spans: ["A single empty tank is a different job from an entire aquarium wall and cabinet. The amount of glass, the carrying route and the amount of dismantling shape the price and time. Send the full picture before booking rather than leaving a wet tank or a hidden cracked panel for the crew to discover on arrival. For a wider home clear-out, ", { text: "house clearance", href: "/services/house-clearance-dubai" }, " can combine the aquarium with other unwanted items."] },
+    {
+      kind: "ul",
+      items: [
+        "Tank length, width and height, plus whether its panels or seams are damaged.",
+        "Whether fish, water and substrate have already been removed.",
+        "Photos of the stand, loose accessories and any other bulky items.",
+        "Floor number, service-lift booking, parking or villa gate details.",
+        "Whether the stand is freestanding or attached to another fixture.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A single empty tank is a different job from an entire aquarium wall and cabinet. The amount of glass, the carrying route and the amount of dismantling shape the price and time. Send the full picture before booking rather than leaving a wet tank or a hidden cracked panel for the crew to discover on arrival. For a wider home clear-out, ",
+        { text: "house clearance", href: "/services/house-clearance-dubai" },
+        " can combine the aquarium with other unwanted items.",
+      ],
+    },
   ],
-  keyTakeaways: ["Rehome living animals before any removal booking.", "Drain, empty and dry the tank; keep gravel out of household plumbing.", "Describe cracks, dimensions and building access before collection.", "Separate reusable equipment, electrical parts and damaged glass."],
+  keyTakeaways: [
+    "Rehome living animals before any removal booking.",
+    "Drain, empty and dry the tank; keep gravel out of household plumbing.",
+    "Describe cracks, dimensions and building access before collection.",
+    "Separate reusable equipment, electrical parts and damaged glass.",
+  ],
   faqs: [
-    { q: "Will a junk removal crew take fish with the aquarium?", a: "No. Rehome fish and other living animals with a suitable keeper before arranging aquarium removal. The collection is for the empty tank, stand and unwanted equipment." },
-    { q: "Can I put aquarium glass in the bottle recycling bin?", a: "No. An aquarium is made of large bonded panels and may have silicone and trim attached. Keep broken panels wrapped and arrange an appropriate bulky-item collection." },
-    { q: "Should I drain a fish tank before pickup?", a: "Yes. Remove the animals first, unplug the equipment, drain the water safely and take out substrate. A dry, empty tank is safer to lift and less likely to spill in a corridor or vehicle." },
-    { q: "Can a cracked aquarium be donated?", a: "A cracked tank should not be offered as a working aquarium. Disclose the damage; someone may want it for a non-water use, but otherwise arrange safe removal with the crack identified." },
-    { q: "Does the aquarium stand need to come apart?", a: "Sometimes. A freestanding stand may travel whole if the doorway and lift allow it. Send dimensions and photos so the crew can decide whether separation or careful dismantling is needed." },
-    { q: "What affects aquarium removal cost in Dubai?", a: "Tank size, glass weight, stand size, cracked panels, stairs, lift access and parking all affect the job. Photos and measurements help the crew plan a realistic collection." },
+    {
+      q: "Will a junk removal crew take fish with the aquarium?",
+      a: "No. Rehome fish and other living animals with a suitable keeper before arranging aquarium removal. The collection is for the empty tank, stand and unwanted equipment.",
+    },
+    {
+      q: "Can I put aquarium glass in the bottle recycling bin?",
+      a: "No. An aquarium is made of large bonded panels and may have silicone and trim attached. Keep broken panels wrapped and arrange an appropriate bulky-item collection.",
+    },
+    {
+      q: "Should I drain a fish tank before pickup?",
+      a: "Yes. Remove the animals first, unplug the equipment, drain the water safely and take out substrate. A dry, empty tank is safer to lift and less likely to spill in a corridor or vehicle.",
+    },
+    {
+      q: "Can a cracked aquarium be donated?",
+      a: "A cracked tank should not be offered as a working aquarium. Disclose the damage; someone may want it for a non-water use, but otherwise arrange safe removal with the crack identified.",
+    },
+    {
+      q: "Does the aquarium stand need to come apart?",
+      a: "Sometimes. A freestanding stand may travel whole if the doorway and lift allow it. Send dimensions and photos so the crew can decide whether separation or careful dismantling is needed.",
+    },
+    {
+      q: "What affects aquarium removal cost in Dubai?",
+      a: "Tank size, glass weight, stand size, cracked panels, stairs, lift access and parking all affect the job. Photos and measurements help the crew plan a realistic collection.",
+    },
   ],
-  finalThoughts: [["Start with the animals, then treat the tank as a heavy glass object with a route through the building. An empty, dry aquarium with its condition described is much easier to rehome or collect safely."]],
-  cta: { heading: "Arrange Collection for an Empty Aquarium", paragraphs: [["WhatsApp Us photos of the drained tank, stand and exit route, with measurements and your Dubai location. We can plan collection for the unwanted items."]] },
-  relatedServices: [{ anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }],
-  relatedAreas: [{ anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "JVC", slug: "jvc" }, { anchor: "JLT", slug: "jlt" }],
-  relatedArticles: ["electronics-disposal-dubai", "junk-removal-access-and-parking-dubai", "junk-recycling-donation-dubai"],
+  finalThoughts: [
+    [
+      "Start with the animals, then treat the tank as a heavy glass object with a route through the building. An empty, dry aquarium with its condition described is much easier to rehome or collect safely.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for an Empty Aquarium",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the drained tank, stand and exit route, with measurements and your Dubai location. We can plan collection for the unwanted items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "electronics-disposal-dubai",
+    "junk-removal-access-and-parking-dubai",
+    "junk-recycling-donation-dubai",
+  ],
 };
 
 const poolTableRemovalDubai: BlogPost = {
   slug: "pool-table-removal-dubai",
   title: "Pool Table Removal in Dubai: How to Clear a Games Room Safely",
-  excerpt: "What to check before removing an unwanted pool table in Dubai, including playing surface, dismantling, route measurements, villa access and reuse options.",
+  excerpt:
+    "What to check before removing an unwanted pool table in Dubai, including playing surface, dismantling, route measurements, villa access and reuse options.",
   seoTitle: "Pool Table Removal Dubai | Games Room Clearance Guide",
-  seoDescription: "Removing a pool table in Dubai? Check the slate or composite bed, plan safe dismantling, measure the exit route and arrange collection with the right crew.",
+  seoDescription:
+    "Removing a pool table in Dubai? Check the slate or composite bed, plan safe dismantling, measure the exit route and arrange collection with the right crew.",
   featuredImage: "/blog/pool-table-removal-dubai-featured.webp",
   featuredImageAlt: "Green felt pool table in a Dubai villa games room with patio doors behind it",
   category: "Guides",
   tags: ["pool table removal Dubai", "billiards table removal", "games room clearance Dubai"],
   authorId: "editorial-team",
   publishedAt: "2026-10-10",
-  intro: "Pool table removal in Dubai is a route-planning job before it is a lifting job. The playing bed may be slate or a lighter composite, and its construction determines whether the table can be moved whole or needs specialist dismantling. This guide covers the checks that protect the table, the room and the crew when clearing a villa or commercial games space.",
-  quickAnswer: "To remove a pool table in Dubai, identify whether its playing bed is slate or composite, photograph the frame and legs, and measure every doorway and turn to the vehicle. Pack cues and balls separately. A slate table normally needs a specialist to dismantle or relocate it intact; for disposal, tell the collection crew its construction and access before booking.",
+  intro:
+    "Pool table removal in Dubai is a route-planning job before it is a lifting job. The playing bed may be slate or a lighter composite, and its construction determines whether the table can be moved whole or needs specialist dismantling. This guide covers the checks that protect the table, the room and the crew when clearing a villa or commercial games space.",
+  quickAnswer:
+    "To remove a pool table in Dubai, identify whether its playing bed is slate or composite, photograph the frame and legs, and measure every doorway and turn to the vehicle. Pack cues and balls separately. A slate table normally needs a specialist to dismantle or relocate it intact; for disposal, tell the collection crew its construction and access before booking.",
   body: [
     { kind: "h2", text: "Identify the Table Before You Move It" },
-    { kind: "p", spans: ["A pool table can look like a single piece of furniture while hiding a heavy playing bed under the cloth. Slate is dense and may be built from several fitted sections; composite beds are generally lighter but can still be awkward. Find the maker's information if you have it, photograph the underside and ask the seller or installer if the material is uncertain."] },
-    { kind: "table", headers: ["Feature", "Slate bed", "Composite bed"], rows: [["Playing surface", "Heavy stone sections under cloth", "Engineered board or other manufactured panel"], ["Moving whole", "Usually unsuitable without specialist assessment", "Sometimes possible if the route and frame allow it"], ["Reuse", "Best assessed by a billiards mover", "Condition and flatness still matter"], ["Disposal plan", "Identify stone sections and weight in advance", "Identify frame and panel materials in advance"]], caption: "Do not infer the bed material from the size or exterior finish alone." },
-    { kind: "p", spans: ["If the table is valuable and going to another address, use a specialist billiards mover who can preserve the cloth, slate alignment and level. This article concerns an unwanted table leaving the property. A standard ", { text: "furniture removal service", href: "/services/furniture-removal-dubai" }, " can assess disposal once the construction, dimensions and access are known."] },
+    {
+      kind: "p",
+      spans: [
+        "A pool table can look like a single piece of furniture while hiding a heavy playing bed under the cloth. Slate is dense and may be built from several fitted sections; composite beds are generally lighter but can still be awkward. Find the maker's information if you have it, photograph the underside and ask the seller or installer if the material is uncertain.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Feature", "Slate bed", "Composite bed"],
+      rows: [
+        [
+          "Playing surface",
+          "Heavy stone sections under cloth",
+          "Engineered board or other manufactured panel",
+        ],
+        [
+          "Moving whole",
+          "Usually unsuitable without specialist assessment",
+          "Sometimes possible if the route and frame allow it",
+        ],
+        ["Reuse", "Best assessed by a billiards mover", "Condition and flatness still matter"],
+        [
+          "Disposal plan",
+          "Identify stone sections and weight in advance",
+          "Identify frame and panel materials in advance",
+        ],
+      ],
+      caption: "Do not infer the bed material from the size or exterior finish alone.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the table is valuable and going to another address, use a specialist billiards mover who can preserve the cloth, slate alignment and level. This article concerns an unwanted table leaving the property. A standard ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        " can assess disposal once the construction, dimensions and access are known.",
+      ],
+    },
     { kind: "h2", text: "Reuse or Sell Before Disposal" },
-    { kind: "p", spans: ["A table with a flat playing surface, sound cushions and complete parts may suit a second-hand buyer, club or another household. Show the whole table and close-ups of the cloth, pockets, rails and legs. State who will dismantle and transport it; an interested recipient may withdraw when they learn that carrying and reassembly are their responsibility."] },
-    { kind: "p", spans: ["A damaged slate or warped composite bed changes that decision. Cloth wear alone may be repairable, but a broken structural part can cost more to replace than the recipient expects. Our guide to ", { text: "selling decluttered items", href: "/blog/selling-decluttered-items-dubai" }, " helps set an honest listing deadline before a villa handover. If no recipient can collect in time, plan removal."] },
+    {
+      kind: "p",
+      spans: [
+        "A table with a flat playing surface, sound cushions and complete parts may suit a second-hand buyer, club or another household. Show the whole table and close-ups of the cloth, pockets, rails and legs. State who will dismantle and transport it; an interested recipient may withdraw when they learn that carrying and reassembly are their responsibility.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A damaged slate or warped composite bed changes that decision. Cloth wear alone may be repairable, but a broken structural part can cost more to replace than the recipient expects. Our guide to ",
+        { text: "selling decluttered items", href: "/blog/selling-decluttered-items-dubai" },
+        " helps set an honest listing deadline before a villa handover. If no recipient can collect in time, plan removal.",
+      ],
+    },
     { kind: "h2", text: "Prepare the Games Room and Accessories" },
-    { kind: "ol", items: ["Photograph the table from above and below before anything is detached.", "Pack balls, cues, rack, brushes and spare parts in labelled boxes.", "Clear a working area around all four sides and protect floor surfaces.", "Keep screws, bolts and pocket fittings together if approved dismantling is planned.", "Confirm who will detach the legs, rails and bed; never start on slate without suitable expertise."] },
-    { kind: "image", src: "/blog/pool-table-removal-dubai-preparation.webp", alt: "Pool table standing over protective blankets with cues and balls packed in a box nearby", caption: "Accessories travel separately; the table itself needs an agreed lifting or dismantling plan." },
-    { kind: "p", spans: ["Never lift a slate bed by its pockets or rails. The parts that guide a ball are not lifting handles, and a sudden shift can injure people or break the frame. Do not loosen an unknown fastener to see whether a section comes free. Ask a specialist if the table must remain usable after the move."] },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the table from above and below before anything is detached.",
+        "Pack balls, cues, rack, brushes and spare parts in labelled boxes.",
+        "Clear a working area around all four sides and protect floor surfaces.",
+        "Keep screws, bolts and pocket fittings together if approved dismantling is planned.",
+        "Confirm who will detach the legs, rails and bed; never start on slate without suitable expertise.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/pool-table-removal-dubai-preparation.webp",
+      alt: "Pool table standing over protective blankets with cues and balls packed in a box nearby",
+      caption:
+        "Accessories travel separately; the table itself needs an agreed lifting or dismantling plan.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Never lift a slate bed by its pockets or rails. The parts that guide a ball are not lifting handles, and a sudden shift can injure people or break the frame. Do not loosen an unknown fastener to see whether a section comes free. Ask a specialist if the table must remain usable after the move.",
+      ],
+    },
     { kind: "h2", text: "Measure the Exit Route, Not Just the Table" },
-    { kind: "p", spans: ["Games rooms in ", { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" }, " and ", { text: "Arabian Ranches", href: "/areas/arabian-ranches" }, " villas may have patio doors, internal steps or a turn between the room and driveway. Measure clear doorway widths after opening the door fully, plus stair landings and gate openings. A straight outdoor route can still have a raised threshold or a narrow turn."] },
-    { kind: "groups", items: [{ label: "Ground-floor villa", text: "Check the path to the vehicle, gates, steps and floor protection." }, { label: "Upper floor", text: "Give the crew stair dimensions and landing photographs; a table may need more than a standard furniture carry." }, { label: "Commercial venue", text: "Confirm a collection window, loading access and who owns the table before work begins." }] },
-    { kind: "p", spans: ["For tight routes, the ", { text: "heavy furniture without a lift guide", href: "/blog/heavy-furniture-removal-without-lift-dubai" }, " explains the access questions to ask. Tell the crew about any basement parking height limit or distance from the loading bay; the ", { text: "access and parking guide", href: "/blog/junk-removal-access-and-parking-dubai" }, " covers those details."] },
+    {
+      kind: "p",
+      spans: [
+        "Games rooms in ",
+        { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" },
+        " and ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " villas may have patio doors, internal steps or a turn between the room and driveway. Measure clear doorway widths after opening the door fully, plus stair landings and gate openings. A straight outdoor route can still have a raised threshold or a narrow turn.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Ground-floor villa",
+          text: "Check the path to the vehicle, gates, steps and floor protection.",
+        },
+        {
+          label: "Upper floor",
+          text: "Give the crew stair dimensions and landing photographs; a table may need more than a standard furniture carry.",
+        },
+        {
+          label: "Commercial venue",
+          text: "Confirm a collection window, loading access and who owns the table before work begins.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For tight routes, the ",
+        {
+          text: "heavy furniture without a lift guide",
+          href: "/blog/heavy-furniture-removal-without-lift-dubai",
+        },
+        " explains the access questions to ask. Tell the crew about any basement parking height limit or distance from the loading bay; the ",
+        { text: "access and parking guide", href: "/blog/junk-removal-access-and-parking-dubai" },
+        " covers those details.",
+      ],
+    },
     { kind: "h2", text: "What Determines Removal Time and Cost?" },
-    { kind: "p", spans: ["The playing-bed material, size, dismantling requirements and carrying route matter more than the table's appearance. A small composite table at ground level differs from a full-size slate table upstairs. Disposal volume also includes the frame, rails and accessories, not just the bed. Send underside photos rather than asking for a price from one room photo."] },
-    { kind: "ul", items: ["Overall dimensions and likely slate or composite construction.", "Current condition and whether the table must remain reusable.", "Floor level, stairs, door clearances and distance to loading.", "Dismantling already done by a qualified person, if any.", "Other games-room furniture or junk to clear in the same visit."] },
-    { kind: "p", spans: ["A disposal crew may be able to separate frame and other components after the removal plan is agreed, but should not be assumed to provide expert slate reassembly or table levelling. If your goal is relocation, book the right specialist service. For a complete property clear-out, ", { text: "house clearance", href: "/services/house-clearance-dubai" }, " can account for the rest of the room too."] },
+    {
+      kind: "p",
+      spans: [
+        "The playing-bed material, size, dismantling requirements and carrying route matter more than the table's appearance. A small composite table at ground level differs from a full-size slate table upstairs. Disposal volume also includes the frame, rails and accessories, not just the bed. Send underside photos rather than asking for a price from one room photo.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Overall dimensions and likely slate or composite construction.",
+        "Current condition and whether the table must remain reusable.",
+        "Floor level, stairs, door clearances and distance to loading.",
+        "Dismantling already done by a qualified person, if any.",
+        "Other games-room furniture or junk to clear in the same visit.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A disposal crew may be able to separate frame and other components after the removal plan is agreed, but should not be assumed to provide expert slate reassembly or table levelling. If your goal is relocation, book the right specialist service. For a complete property clear-out, ",
+        { text: "house clearance", href: "/services/house-clearance-dubai" },
+        " can account for the rest of the room too.",
+      ],
+    },
     { kind: "h2", text: "Where Do the Parts Go?" },
-    { kind: "p", spans: ["An unwanted pool table is a mixture of timber or engineered board, cloth, rubber, metal fittings and sometimes slate. An intact usable table has the best chance of another life. Once broken down, the destination of each material depends on condition and available processing routes. Do not leave a heavy bed or loose slate at a communal bin."] },
-    { kind: "p", spans: ["Keep sharp or broken stone identified and separated for safe handling. Metal fittings may be recoverable, but bonded mixed parts may not be. Our ", { text: "junk recycling guide", href: "/blog/junk-recycling-donation-dubai" }, " explains why reuse usually comes before material recovery for complex furniture."] },
+    {
+      kind: "p",
+      spans: [
+        "An unwanted pool table is a mixture of timber or engineered board, cloth, rubber, metal fittings and sometimes slate. An intact usable table has the best chance of another life. Once broken down, the destination of each material depends on condition and available processing routes. Do not leave a heavy bed or loose slate at a communal bin.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep sharp or broken stone identified and separated for safe handling. Metal fittings may be recoverable, but bonded mixed parts may not be. Our ",
+        { text: "junk recycling guide", href: "/blog/junk-recycling-donation-dubai" },
+        " explains why reuse usually comes before material recovery for complex furniture.",
+      ],
+    },
   ],
-  keyTakeaways: ["Identify the playing bed before agreeing a removal plan.", "Use a billiards specialist if the table must arrive usable at a new address.", "Pack accessories separately and measure every doorway, turn and stair landing.", "Send underside and route photos so the crew can plan weight and access."],
+  keyTakeaways: [
+    "Identify the playing bed before agreeing a removal plan.",
+    "Use a billiards specialist if the table must arrive usable at a new address.",
+    "Pack accessories separately and measure every doorway, turn and stair landing.",
+    "Send underside and route photos so the crew can plan weight and access.",
+  ],
   faqs: [
-    { q: "Can a pool table be moved in one piece?", a: "Some smaller composite tables can be moved whole if their frame and exit route allow it. A full-size slate table usually needs specialist assessment and dismantling; do not assume it can be carried intact." },
-    { q: "How do I tell whether a pool table has a slate bed?", a: "Check the maker's documentation or the underside for stone sections beneath the cloth. If you cannot confirm it, tell the removal crew the material is unknown and share underside photos." },
-    { q: "Will a junk removal crew reassemble and level my pool table?", a: "Do not assume so. Reassembly and accurate levelling belong with a specialist billiards mover. A junk removal booking is for an unwanted table leaving the property." },
-    { q: "Can I sell an old pool table in Dubai?", a: "Yes, if the playing surface and structure are sound. Show its condition and explain who will dismantle, carry and reassemble it, because transport is often the deciding factor for a buyer." },
-    { q: "What should be packed before pool table removal?", a: "Pack balls, cues, racks, brushes and spare fittings separately. Clear space around the table and keep any approved dismantling hardware labelled so no loose parts are lost." },
-    { q: "What affects pool table removal cost?", a: "Construction, size, stairs, door clearances, carrying distance and the need for specialist dismantling affect the job. Share the dimensions and underside photos for an accurate plan." },
+    {
+      q: "Can a pool table be moved in one piece?",
+      a: "Some smaller composite tables can be moved whole if their frame and exit route allow it. A full-size slate table usually needs specialist assessment and dismantling; do not assume it can be carried intact.",
+    },
+    {
+      q: "How do I tell whether a pool table has a slate bed?",
+      a: "Check the maker's documentation or the underside for stone sections beneath the cloth. If you cannot confirm it, tell the removal crew the material is unknown and share underside photos.",
+    },
+    {
+      q: "Will a junk removal crew reassemble and level my pool table?",
+      a: "Do not assume so. Reassembly and accurate levelling belong with a specialist billiards mover. A junk removal booking is for an unwanted table leaving the property.",
+    },
+    {
+      q: "Can I sell an old pool table in Dubai?",
+      a: "Yes, if the playing surface and structure are sound. Show its condition and explain who will dismantle, carry and reassemble it, because transport is often the deciding factor for a buyer.",
+    },
+    {
+      q: "What should be packed before pool table removal?",
+      a: "Pack balls, cues, racks, brushes and spare fittings separately. Clear space around the table and keep any approved dismantling hardware labelled so no loose parts are lost.",
+    },
+    {
+      q: "What affects pool table removal cost?",
+      a: "Construction, size, stairs, door clearances, carrying distance and the need for specialist dismantling affect the job. Share the dimensions and underside photos for an accurate plan.",
+    },
   ],
-  finalThoughts: [["A pool table is easiest to clear when its construction and exit route are known before anyone lifts it. Decide whether reuse is realistic, then book either a specialist move or disposal with the right details."]],
-  cta: { heading: "Book a Pickup for an Unwanted Pool Table", paragraphs: [["WhatsApp Us photos of the table, underside and route to the vehicle, plus its dimensions and Dubai location. We will assess the collection plan."]] },
-  relatedServices: [{ anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Palm Jumeirah", slug: "palm-jumeirah" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Downtown Dubai", slug: "downtown-dubai" }],
-  relatedArticles: ["heavy-furniture-removal-without-lift-dubai", "junk-removal-access-and-parking-dubai", "house-clearance-cost-dubai"],
+  finalThoughts: [
+    [
+      "A pool table is easiest to clear when its construction and exit route are known before anyone lifts it. Decide whether reuse is realistic, then book either a specialist move or disposal with the right details.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for an Unwanted Pool Table",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the table, underside and route to the vehicle, plus its dimensions and Dubai location. We will assess the collection plan.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "heavy-furniture-removal-without-lift-dubai",
+    "junk-removal-access-and-parking-dubai",
+    "house-clearance-cost-dubai",
+  ],
 };
 
 const massageChairRemovalDubai: BlogPost = {
   slug: "massage-chair-removal-dubai",
   title: "Massage Chair Removal in Dubai: A Safe Plan for a Bulky Electric Chair",
-  excerpt: "How to prepare an unwanted massage chair for collection in Dubai: check whether it works, retract movable parts, measure access and separate electrical components.",
+  excerpt:
+    "How to prepare an unwanted massage chair for collection in Dubai: check whether it works, retract movable parts, measure access and separate electrical components.",
   seoTitle: "Massage Chair Removal Dubai | Bulky Chair Pickup Guide",
-  seoDescription: "Plan massage chair removal in Dubai: assess reuse, unplug and secure moving parts, measure doors and lifts, and arrange safe bulky-item collection.",
+  seoDescription:
+    "Plan massage chair removal in Dubai: assess reuse, unplug and secure moving parts, measure doors and lifts, and arrange safe bulky-item collection.",
   featuredImage: "/blog/massage-chair-removal-dubai-featured.webp",
-  featuredImageAlt: "Black and tan electric massage chair in a Dubai apartment living room near a doorway with its power cord unplugged",
+  featuredImageAlt:
+    "Black and tan electric massage chair in a Dubai apartment living room near a doorway with its power cord unplugged",
   category: "Guides",
-  tags: ["massage chair removal Dubai", "electric recliner disposal", "bulky chair collection Dubai"],
+  tags: [
+    "massage chair removal Dubai",
+    "electric recliner disposal",
+    "bulky chair collection Dubai",
+  ],
   authorId: "editorial-team",
   publishedAt: "2026-10-10",
-  intro: "Massage chair removal in Dubai needs more planning than moving an ordinary armchair. Motors, a heavy base and extending leg sections change its shape and balance, while tower lifts and villa staircases limit the route. This guide shows how to decide between reuse and disposal, prepare the chair without damaging it, and share the access details a collection crew needs.",
-  quickAnswer: "To remove an unwanted massage chair in Dubai, test and describe its condition, unplug it, retract the footrest and recline mechanism, and secure the loose cord. Measure the chair in its transport position against doors and lifts. Give the crew photos of the chair and route; some models need manufacturer-approved separation before they can leave the room.",
+  intro:
+    "Massage chair removal in Dubai needs more planning than moving an ordinary armchair. Motors, a heavy base and extending leg sections change its shape and balance, while tower lifts and villa staircases limit the route. This guide shows how to decide between reuse and disposal, prepare the chair without damaging it, and share the access details a collection crew needs.",
+  quickAnswer:
+    "To remove an unwanted massage chair in Dubai, test and describe its condition, unplug it, retract the footrest and recline mechanism, and secure the loose cord. Measure the chair in its transport position against doors and lifts. Give the crew photos of the chair and route; some models need manufacturer-approved separation before they can leave the room.",
   body: [
     { kind: "h2", text: "Check Whether the Chair Still Has a Useful Life" },
-    { kind: "p", spans: ["A working massage chair can be easier to pass on than to break down, but condition must be described accurately. Test the controls, recline, footrest and massage functions if it is safe to do so. Check upholstery, cable and remote. Do not advertise a chair as working because its lights turn on while its movement is jammed."] },
-    { kind: "p", spans: ["Photograph the model label and record any error message, noise or damaged upholstery. A buyer or recipient also needs dimensions and a plan for carrying it. Our ", { text: "selling decluttered items guide", href: "/blog/selling-decluttered-items-dubai" }, " covers the handover process; give the listing a deadline if a move-out date is approaching."] },
-    { kind: "table", headers: ["Condition", "Practical route", "What to disclose"], rows: [["Working and clean", "Sell or give away", "Model, dimensions, age and collection access"], ["Minor fault", "Ask about repair or offer honestly", "Exact function that fails and any error message"], ["Unsafe cable or jammed frame", "Arrange collection", "Electrical damage and parts that cannot retract"], ["Severely worn or incomplete", "Arrange collection", "Missing panels, remote or other components"]], caption: "A recipient can make a sound decision only when function and transport needs are clear." },
+    {
+      kind: "p",
+      spans: [
+        "A working massage chair can be easier to pass on than to break down, but condition must be described accurately. Test the controls, recline, footrest and massage functions if it is safe to do so. Check upholstery, cable and remote. Do not advertise a chair as working because its lights turn on while its movement is jammed.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Photograph the model label and record any error message, noise or damaged upholstery. A buyer or recipient also needs dimensions and a plan for carrying it. Our ",
+        { text: "selling decluttered items guide", href: "/blog/selling-decluttered-items-dubai" },
+        " covers the handover process; give the listing a deadline if a move-out date is approaching.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Condition", "Practical route", "What to disclose"],
+      rows: [
+        ["Working and clean", "Sell or give away", "Model, dimensions, age and collection access"],
+        [
+          "Minor fault",
+          "Ask about repair or offer honestly",
+          "Exact function that fails and any error message",
+        ],
+        [
+          "Unsafe cable or jammed frame",
+          "Arrange collection",
+          "Electrical damage and parts that cannot retract",
+        ],
+        [
+          "Severely worn or incomplete",
+          "Arrange collection",
+          "Missing panels, remote or other components",
+        ],
+      ],
+      caption:
+        "A recipient can make a sound decision only when function and transport needs are clear.",
+    },
     { kind: "h2", text: "Prepare the Chair Without Forcing Its Mechanism" },
-    { kind: "ol", items: ["If the chair operates safely, return it to its normal upright transport position.", "Retract the footrest and any extending arm or leg sections according to the manual.", "Switch off and unplug it; coil the cable and keep the plug clear of the floor.", "Remove loose cushions, remote controls and detachable accessories into a labelled bag.", "Photograph any part that is jammed, damaged or cannot fold before the crew arrives."] },
-    { kind: "p", spans: ["Do not manually force a motorized footrest against resistance. Some chairs have release points or removable side panels, but instructions differ by model. Use the manual or a qualified technician if separation is necessary. Collection staff should not be expected to dismantle an unfamiliar electrical mechanism from scratch at the doorway."] },
-    { kind: "image", src: "/blog/massage-chair-removal-dubai-doorway.webp", alt: "Rear and side of a bulky black massage chair with unplugged cable beside a narrow apartment doorway", caption: "The rear shell and base often set the true width that has to clear a doorway." },
+    {
+      kind: "ol",
+      items: [
+        "If the chair operates safely, return it to its normal upright transport position.",
+        "Retract the footrest and any extending arm or leg sections according to the manual.",
+        "Switch off and unplug it; coil the cable and keep the plug clear of the floor.",
+        "Remove loose cushions, remote controls and detachable accessories into a labelled bag.",
+        "Photograph any part that is jammed, damaged or cannot fold before the crew arrives.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not manually force a motorized footrest against resistance. Some chairs have release points or removable side panels, but instructions differ by model. Use the manual or a qualified technician if separation is necessary. Collection staff should not be expected to dismantle an unfamiliar electrical mechanism from scratch at the doorway.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/massage-chair-removal-dubai-doorway.webp",
+      alt: "Rear and side of a bulky black massage chair with unplugged cable beside a narrow apartment doorway",
+      caption: "The rear shell and base often set the true width that has to clear a doorway.",
+    },
     { kind: "h2", text: "Measure the Chair and the Narrowest Opening" },
-    { kind: "p", spans: ["Measure the chair in its smallest approved transport position, including the outer shell and base. Then measure the clear width of the room door, corridor, lift and any stair turn. A showroom width may exclude a protruding arm panel. Share the model number and photos of each tight turn with the crew."] },
-    { kind: "groups", items: [{ label: "Tower apartment", text: "Check service-lift size, booking requirements and the distance from the apartment door to loading." }, { label: "Villa", text: "Check internal stairs, entrance steps, gate width and driveway access." }, { label: "Wellness or office space", text: "Confirm collection hours, ownership and any loading restrictions for the premises." }] },
-    { kind: "p", spans: ["In a ", { text: "Dubai Marina", href: "/areas/dubai-marina" }, " tower, a chair may fit the apartment door but not the service-lift turn. In an ", { text: "Arabian Ranches", href: "/areas/arabian-ranches" }, " villa, the challenge may be a staircase and front step. Our ", { text: "heavy furniture access guide", href: "/blog/heavy-furniture-removal-without-lift-dubai" }, " explains why the whole route matters."] },
+    {
+      kind: "p",
+      spans: [
+        "Measure the chair in its smallest approved transport position, including the outer shell and base. Then measure the clear width of the room door, corridor, lift and any stair turn. A showroom width may exclude a protruding arm panel. Share the model number and photos of each tight turn with the crew.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Tower apartment",
+          text: "Check service-lift size, booking requirements and the distance from the apartment door to loading.",
+        },
+        {
+          label: "Villa",
+          text: "Check internal stairs, entrance steps, gate width and driveway access.",
+        },
+        {
+          label: "Wellness or office space",
+          text: "Confirm collection hours, ownership and any loading restrictions for the premises.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " tower, a chair may fit the apartment door but not the service-lift turn. In an ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " villa, the challenge may be a staircase and front step. Our ",
+        {
+          text: "heavy furniture access guide",
+          href: "/blog/heavy-furniture-removal-without-lift-dubai",
+        },
+        " explains why the whole route matters.",
+      ],
+    },
     { kind: "h2", text: "How Should a Heavy Massage Chair Be Carried?" },
-    { kind: "p", spans: ["Use a crew and equipment suited to the chair's actual weight, not a guess based on its size. The centre of gravity can shift as a reclining mechanism moves, and the smooth outer shell offers few secure handholds. Keep hands away from linkage gaps and support the base rather than pulling on the armrests or footrest."] },
-    { kind: "p", spans: ["Protect walls, thresholds and floors before the lift. A chair that does not fit must not be wedged through a fire door or forced around a landing. Manufacturer-approved panel removal or another route may be needed; if neither is safe, pause the job and obtain a specialist plan. Our ", { text: "manual handling guide", href: "/blog/junk-removal-safety-and-manual-handling" }, " covers common carry hazards."] },
+    {
+      kind: "p",
+      spans: [
+        "Use a crew and equipment suited to the chair's actual weight, not a guess based on its size. The centre of gravity can shift as a reclining mechanism moves, and the smooth outer shell offers few secure handholds. Keep hands away from linkage gaps and support the base rather than pulling on the armrests or footrest.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Protect walls, thresholds and floors before the lift. A chair that does not fit must not be wedged through a fire door or forced around a landing. Manufacturer-approved panel removal or another route may be needed; if neither is safe, pause the job and obtain a specialist plan. Our ",
+        { text: "manual handling guide", href: "/blog/junk-removal-safety-and-manual-handling" },
+        " covers common carry hazards.",
+      ],
+    },
     { kind: "h2", text: "Where Do the Electrical Parts Go?" },
-    { kind: "p", spans: ["A massage chair combines upholstery, foam, steel, plastic and motors. An intact, usable chair is best kept in use. A broken chair may be separated for material recovery where a suitable route exists, but its electrical parts should be identified and handled separately from ordinary furniture where practical. It cannot be treated as one recyclable object."] },
-    { kind: "p", spans: ["Do not cut cables from a chair that remains connected to power. Note batteries, if the model has any, and flag them before collection. The ", { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" }, " covers electrical waste; ", { text: "furniture removal", href: "/services/furniture-removal-dubai" }, " can handle the bulky chair body after the plan is agreed."] },
+    {
+      kind: "p",
+      spans: [
+        "A massage chair combines upholstery, foam, steel, plastic and motors. An intact, usable chair is best kept in use. A broken chair may be separated for material recovery where a suitable route exists, but its electrical parts should be identified and handled separately from ordinary furniture where practical. It cannot be treated as one recyclable object.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not cut cables from a chair that remains connected to power. Note batteries, if the model has any, and flag them before collection. The ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        " covers electrical waste; ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " can handle the bulky chair body after the plan is agreed.",
+      ],
+    },
     { kind: "h2", text: "What to Send Before Booking" },
-    { kind: "ul", items: ["Photos from the front, side and back, including the model label.", "Chair width, depth and height in its smallest safe transport position.", "Whether the motor works and whether the footrest fully retracts.", "Floor level, doorway and lift dimensions, and stairs or loading restrictions.", "Any detachable panels already removed under the manual, plus other items for collection."] },
-    { kind: "p", spans: ["These details determine the crew, vehicle space and likely time. A working chair on a ground-floor route differs from one with a jammed footrest in an upper-floor apartment. If the chair is part of a wider clear-out, ", { text: "house clearance", href: "/services/house-clearance-dubai" }, " can include it with other unwanted furniture once its specific handling needs are disclosed."] },
+    {
+      kind: "ul",
+      items: [
+        "Photos from the front, side and back, including the model label.",
+        "Chair width, depth and height in its smallest safe transport position.",
+        "Whether the motor works and whether the footrest fully retracts.",
+        "Floor level, doorway and lift dimensions, and stairs or loading restrictions.",
+        "Any detachable panels already removed under the manual, plus other items for collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "These details determine the crew, vehicle space and likely time. A working chair on a ground-floor route differs from one with a jammed footrest in an upper-floor apartment. If the chair is part of a wider clear-out, ",
+        { text: "house clearance", href: "/services/house-clearance-dubai" },
+        " can include it with other unwanted furniture once its specific handling needs are disclosed.",
+      ],
+    },
   ],
-  keyTakeaways: ["Test and describe the chair honestly before deciding on reuse or collection.", "Retract only through the normal controls or manufacturer instructions, then unplug it.", "Measure the rear shell and base against every doorway, turn and lift.", "Tell the crew about jammed mechanisms, damaged cables and detachable parts."],
+  keyTakeaways: [
+    "Test and describe the chair honestly before deciding on reuse or collection.",
+    "Retract only through the normal controls or manufacturer instructions, then unplug it.",
+    "Measure the rear shell and base against every doorway, turn and lift.",
+    "Tell the crew about jammed mechanisms, damaged cables and detachable parts.",
+  ],
   faqs: [
-    { q: "Can a massage chair go through a standard apartment door?", a: "Some can, but dimensions vary widely. Measure the chair in its approved transport position and compare its outer shell and base with the clear opening, not just the nominal door size." },
-    { q: "Should I dismantle a massage chair before collection?", a: "Only detach parts covered by the model's instructions or handled by a qualified technician. Forcing panels or motorized sections can damage the chair and create a lifting hazard." },
-    { q: "Can a broken massage chair be recycled?", a: "Its metal and electrical components may have recovery routes after separation, but the upholstered chair cannot be recycled as one object. Tell the crew about motors, cables and any batteries." },
-    { q: "Is a working massage chair worth donating?", a: "It may be, if it is clean, safe and fully working. Confirm that a recipient wants that model and can transport it; the chair's size is often the main obstacle." },
-    { q: "What if the footrest will not retract?", a: "Do not force it. Photograph the chair fully extended, share the dimensions, and consult its manual or a qualified technician before removal. Tell the collection crew about the jam." },
-    { q: "What affects massage chair removal cost in Dubai?", a: "Chair size and weight, whether it can fold, stairs, lift access, carrying distance and loading restrictions all affect the work. Photos of the chair and route help the crew plan it." },
+    {
+      q: "Can a massage chair go through a standard apartment door?",
+      a: "Some can, but dimensions vary widely. Measure the chair in its approved transport position and compare its outer shell and base with the clear opening, not just the nominal door size.",
+    },
+    {
+      q: "Should I dismantle a massage chair before collection?",
+      a: "Only detach parts covered by the model's instructions or handled by a qualified technician. Forcing panels or motorized sections can damage the chair and create a lifting hazard.",
+    },
+    {
+      q: "Can a broken massage chair be recycled?",
+      a: "Its metal and electrical components may have recovery routes after separation, but the upholstered chair cannot be recycled as one object. Tell the crew about motors, cables and any batteries.",
+    },
+    {
+      q: "Is a working massage chair worth donating?",
+      a: "It may be, if it is clean, safe and fully working. Confirm that a recipient wants that model and can transport it; the chair's size is often the main obstacle.",
+    },
+    {
+      q: "What if the footrest will not retract?",
+      a: "Do not force it. Photograph the chair fully extended, share the dimensions, and consult its manual or a qualified technician before removal. Tell the collection crew about the jam.",
+    },
+    {
+      q: "What affects massage chair removal cost in Dubai?",
+      a: "Chair size and weight, whether it can fold, stairs, lift access, carrying distance and loading restrictions all affect the work. Photos of the chair and route help the crew plan it.",
+    },
   ],
-  finalThoughts: [["The safest massage chair pickup begins with an honest condition check and measurements of the complete route. Once the mechanism is secure and the access details are known, the chair can be offered for reuse or collected with an appropriate lifting plan."]],
-  cta: { heading: "Schedule a Pickup for a Massage Chair", paragraphs: [["WhatsApp Us photos of the chair, its model label and the route out, with your location in Dubai. We can assess collection of the chair and any other bulky items."]] },
-  relatedServices: [{ anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }],
-  relatedAreas: [{ anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "JVC", slug: "jvc" }, { anchor: "Downtown Dubai", slug: "downtown-dubai" }],
-  relatedArticles: ["heavy-furniture-removal-without-lift-dubai", "junk-removal-safety-and-manual-handling", "electronics-disposal-dubai"],
+  finalThoughts: [
+    [
+      "The safest massage chair pickup begins with an honest condition check and measurements of the complete route. Once the mechanism is secure and the access details are known, the chair can be offered for reuse or collected with an appropriate lifting plan.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup for a Massage Chair",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the chair, its model label and the route out, with your location in Dubai. We can assess collection of the chair and any other bulky items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "heavy-furniture-removal-without-lift-dubai",
+    "junk-removal-safety-and-manual-handling",
+    "electronics-disposal-dubai",
+  ],
 };
 
 const chestOfDrawersRemovalDubai: BlogPost = {
   slug: "chest-of-drawers-removal-dubai",
   title: "Chest of Drawers Removal in Dubai: Dressers, Bedside Units and Dressing Tables",
-  excerpt: "How to clear an unwanted chest of drawers, dresser or dressing table in Dubai: empty it properly, decide on the drawers, plan the route out and choose between reuse and disposal.",
+  excerpt:
+    "How to clear an unwanted chest of drawers, dresser or dressing table in Dubai: empty it properly, decide on the drawers, plan the route out and choose between reuse and disposal.",
   seoTitle: "Chest of Drawers Removal Dubai | Dresser Pickup Guide",
-  seoDescription: "Remove a chest of drawers or dresser in Dubai: empty and check every drawer, secure loose parts, plan lift or stair access and book a bulky pickup.",
+  seoDescription:
+    "Remove a chest of drawers or dresser in Dubai: empty and check every drawer, secure loose parts, plan lift or stair access and book a bulky pickup.",
   featuredImage: "/blog/chest-of-drawers-removal-dubai-featured.webp",
-  featuredImageAlt: "Weathered wooden chest of drawers with flaking turquoise paint, two small drawers with rusted pulls and a loose timber board resting where the lower drawer used to be",
+  featuredImageAlt:
+    "Weathered wooden chest of drawers with flaking turquoise paint, two small drawers with rusted pulls and a loose timber board resting where the lower drawer used to be",
   category: "Guides",
-  tags: ["chest of drawers removal Dubai", "dresser disposal Dubai", "dressing table removal", "bedside table pickup"],
+  tags: [
+    "chest of drawers removal Dubai",
+    "dresser disposal Dubai",
+    "dressing table removal",
+    "bedside table pickup",
+  ],
   authorId: "editorial-team",
   publishedAt: "2026-10-12",
-  intro: "This guide explains how to clear an unwanted chest of drawers, dresser, tallboy, bedside unit or dressing table from a Dubai apartment or villa. It covers emptying the unit, deciding whether the drawers come out, planning the route through a tower or villa and choosing between reuse and disposal. Drawers that slide out mid-carry and thin back panels that flex are the usual problems, and both are easy to prevent before the crew arrives.",
-  quickAnswer: "To remove a chest of drawers in Dubai, empty every drawer and check the cavity behind them, then either take the drawers out or tape them shut. Detach any mirror, measure the unit against doors and the lift, and send the crew photos. Solid wood pieces in good condition can be sold or donated; swollen particleboard usually cannot.",
+  intro:
+    "This guide explains how to clear an unwanted chest of drawers, dresser, tallboy, bedside unit or dressing table from a Dubai apartment or villa. It covers emptying the unit, deciding whether the drawers come out, planning the route through a tower or villa and choosing between reuse and disposal. Drawers that slide out mid-carry and thin back panels that flex are the usual problems, and both are easy to prevent before the crew arrives.",
+  quickAnswer:
+    "To remove a chest of drawers in Dubai, empty every drawer and check the cavity behind them, then either take the drawers out or tape them shut. Detach any mirror, measure the unit against doors and the lift, and send the crew photos. Solid wood pieces in good condition can be sold or donated; swollen particleboard usually cannot.",
   body: [
     { kind: "h2", text: "What Counts as a Chest of Drawers Pickup" },
-    { kind: "p", spans: ["The term covers any freestanding storage unit built around drawers. Each type carries differently, so name the exact piece when booking."] },
-    { kind: "groups", items: [{ label: "Tallboy or chest", text: "Narrow and tall with four to six drawers. Two people can carry it, but it can tip on a stair turn." }, { label: "Wide dresser", text: "Low and wide with two columns of drawers. The weight sits in the long carcass and the solid top panel." }, { label: "Bedside units", text: "Small and light, and usually collected as a pair with a bed or wardrobe." }, { label: "Dressing table", text: "Often has an attached mirror, a stool and a glass or veneer top that marks easily." }] },
-    { kind: "p", spans: ["Fitted drawer banks inside built-in wardrobes are part of the property's joinery, not loose furniture. They stay with the unit unless the landlord arranges otherwise, and removing them falls outside a furniture collection. Freestanding pieces that only sit against a wall are what a crew collects."] },
+    {
+      kind: "p",
+      spans: [
+        "The term covers any freestanding storage unit built around drawers. Each type carries differently, so name the exact piece when booking.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Tallboy or chest",
+          text: "Narrow and tall with four to six drawers. Two people can carry it, but it can tip on a stair turn.",
+        },
+        {
+          label: "Wide dresser",
+          text: "Low and wide with two columns of drawers. The weight sits in the long carcass and the solid top panel.",
+        },
+        {
+          label: "Bedside units",
+          text: "Small and light, and usually collected as a pair with a bed or wardrobe.",
+        },
+        {
+          label: "Dressing table",
+          text: "Often has an attached mirror, a stool and a glass or veneer top that marks easily.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fitted drawer banks inside built-in wardrobes are part of the property's joinery, not loose furniture. They stay with the unit unless the landlord arranges otherwise, and removing them falls outside a furniture collection. Freestanding pieces that only sit against a wall are what a crew collects.",
+      ],
+    },
     { kind: "h2", text: "Empty Every Drawer, Then Check Behind It" },
-    { kind: "p", spans: ["Full drawers add weight and slide open the moment a unit tilts. Empty them completely, including the bottom drawer that often holds documents, chargers and spare keys. Then pull each drawer fully out and look into the cavity behind it, where papers and jewellery tend to drop."] },
-    { kind: "ol", items: ["Empty each drawer into a labelled box or bag, top drawer first.", "Pull every drawer out and check the carcass floor and back panel for fallen items.", "Remove drawer liners, scented sachets and anything stuck to the base.", "Bag any knobs or handles that are already loose so they travel with the unit.", "Wipe out dust and sand so the unit is presentable if it will be offered for reuse."] },
-    { kind: "image", src: "/blog/chest-of-drawers-removal-dubai-emptying-drawer.webp", alt: "Hands placing a folded light blue shirt into an open wooden dresser drawer that already holds a row of upright folded cotton clothes", caption: "Folded clothes weigh more than they look; every drawer should be empty before collection." },
-    { kind: "p", spans: ["Tenants clearing before a handover should check twice. Emirates ID copies, tenancy papers and bank cards are easy to leave in a bedside drawer, and a collected unit cannot be searched afterwards. Our ", { text: "move-out timeline planner", href: "/blog/move-out-timeline-planner-dubai" }, " shows where this sweep fits in the final week."] },
+    {
+      kind: "p",
+      spans: [
+        "Full drawers add weight and slide open the moment a unit tilts. Empty them completely, including the bottom drawer that often holds documents, chargers and spare keys. Then pull each drawer fully out and look into the cavity behind it, where papers and jewellery tend to drop.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Empty each drawer into a labelled box or bag, top drawer first.",
+        "Pull every drawer out and check the carcass floor and back panel for fallen items.",
+        "Remove drawer liners, scented sachets and anything stuck to the base.",
+        "Bag any knobs or handles that are already loose so they travel with the unit.",
+        "Wipe out dust and sand so the unit is presentable if it will be offered for reuse.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/chest-of-drawers-removal-dubai-emptying-drawer.webp",
+      alt: "Hands placing a folded light blue shirt into an open wooden dresser drawer that already holds a row of upright folded cotton clothes",
+      caption:
+        "Folded clothes weigh more than they look; every drawer should be empty before collection.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tenants clearing before a handover should check twice. Emirates ID copies, tenancy papers and bank cards are easy to leave in a bedside drawer, and a collected unit cannot be searched afterwards. Our ",
+        { text: "move-out timeline planner", href: "/blog/move-out-timeline-planner-dubai" },
+        " shows where this sweep fits in the final week.",
+      ],
+    },
     { kind: "h2", text: "Should the Drawers Come Out Before Collection?" },
-    { kind: "p", spans: ["Usually yes for a large dresser, and usually no for a small bedside unit. Taking the drawers out removes much of the weight and lets the carcass be carried by its frame. The drawers then travel stacked, so none can slide out on a stair."] },
-    { kind: "table", headers: ["Construction", "Best approach", "What to watch"], rows: [["Solid wood", "Remove drawers and carry the carcass upright", "Heavy top panel; protect corners and door frames"], ["Particleboard or MDF flat pack", "Remove drawers; dismantle only if the cam locks still hold", "Thin hardboard backs tear and swollen edges crumble"], ["Metal runners or soft-close slides", "Release drawers using the runner levers", "Forcing a locked runner bends it and jams the drawer"], ["Dressing table with mirror", "Detach the mirror and carry it separately", "Glass must be wrapped and kept upright"]], caption: "Construction decides whether a unit is carried whole, in parts or dismantled." },
-    { kind: "p", spans: ["If a drawer will not release, tape it shut across the front with painter's tape rather than parcel tape, which can lift veneer and paint. Units that have lost their cam-lock grip are covered in our ", { text: "flat pack furniture disposal guide", href: "/blog/flat-pack-furniture-disposal-dubai" }, ". Mirrors and glass tops follow the handling in the ", { text: "mirror and glass furniture guide", href: "/blog/mirror-and-glass-furniture-disposal-dubai" }, "."] },
+    {
+      kind: "p",
+      spans: [
+        "Usually yes for a large dresser, and usually no for a small bedside unit. Taking the drawers out removes much of the weight and lets the carcass be carried by its frame. The drawers then travel stacked, so none can slide out on a stair.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Construction", "Best approach", "What to watch"],
+      rows: [
+        [
+          "Solid wood",
+          "Remove drawers and carry the carcass upright",
+          "Heavy top panel; protect corners and door frames",
+        ],
+        [
+          "Particleboard or MDF flat pack",
+          "Remove drawers; dismantle only if the cam locks still hold",
+          "Thin hardboard backs tear and swollen edges crumble",
+        ],
+        [
+          "Metal runners or soft-close slides",
+          "Release drawers using the runner levers",
+          "Forcing a locked runner bends it and jams the drawer",
+        ],
+        [
+          "Dressing table with mirror",
+          "Detach the mirror and carry it separately",
+          "Glass must be wrapped and kept upright",
+        ],
+      ],
+      caption: "Construction decides whether a unit is carried whole, in parts or dismantled.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If a drawer will not release, tape it shut across the front with painter's tape rather than parcel tape, which can lift veneer and paint. Units that have lost their cam-lock grip are covered in our ",
+        {
+          text: "flat pack furniture disposal guide",
+          href: "/blog/flat-pack-furniture-disposal-dubai",
+        },
+        ". Mirrors and glass tops follow the handling in the ",
+        {
+          text: "mirror and glass furniture guide",
+          href: "/blog/mirror-and-glass-furniture-disposal-dubai",
+        },
+        ".",
+      ],
+    },
     { kind: "h2", text: "Planning the Route Out of a Tower or Villa" },
-    { kind: "p", spans: ["Measure the unit's height and depth against the bedroom door, the corridor and the service lift. A tallboy that clears a door may still be too tall to stand upright in a lift car. Laying a full-height unit flat strains its back panel, so send the crew those measurements and the floor level."] },
-    { kind: "p", spans: ["In a ", { text: "JLT", href: "/areas/jlt" }, " or ", { text: "Business Bay", href: "/areas/business-bay" }, " tower, the building usually needs a service-lift booking, and some require lift padding and a set collection window. In a ", { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" }, " or ", { text: "Al Furjan", href: "/areas/al-furjan" }, " villa, bedrooms are often upstairs, so the tight point is the stair turn rather than the lift. Our ", { text: "heavy furniture guide", href: "/blog/heavy-furniture-removal-without-lift-dubai" }, " explains how crews handle stair-only routes."] },
-    { kind: "p", spans: ["Floors need attention too. A dresser dragged across marble or tile leaves scratches that can come up at a handover inspection. The unit should be lifted, not slid, and ", { text: "floor protection", href: "/blog/protecting-floors-during-furniture-removal" }, " matters most along the corridor."] },
+    {
+      kind: "p",
+      spans: [
+        "Measure the unit's height and depth against the bedroom door, the corridor and the service lift. A tallboy that clears a door may still be too tall to stand upright in a lift car. Laying a full-height unit flat strains its back panel, so send the crew those measurements and the floor level.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a ",
+        { text: "JLT", href: "/areas/jlt" },
+        " or ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " tower, the building usually needs a service-lift booking, and some require lift padding and a set collection window. In a ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " or ",
+        { text: "Al Furjan", href: "/areas/al-furjan" },
+        " villa, bedrooms are often upstairs, so the tight point is the stair turn rather than the lift. Our ",
+        { text: "heavy furniture guide", href: "/blog/heavy-furniture-removal-without-lift-dubai" },
+        " explains how crews handle stair-only routes.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Floors need attention too. A dresser dragged across marble or tile leaves scratches that can come up at a handover inspection. The unit should be lifted, not slid, and ",
+        { text: "floor protection", href: "/blog/protecting-floors-during-furniture-removal" },
+        " matters most along the corridor.",
+      ],
+    },
     { kind: "h2", text: "Which Chests of Drawers Are Worth Passing On?" },
-    { kind: "p", spans: ["Solid wood pieces with smooth-running drawers are the easiest to sell or donate. A dresser with sound joints and only surface wear can be refinished, and bedroom storage is something many newly arrived renters need."] },
-    { kind: "p", spans: ["Particleboard units are a different story. Humidity, and long periods with the AC off during summer travel, can swell particleboard edges and loosen fixings. A chest with swollen corners or drawers that drop off their runners rarely finds a taker. Describe condition honestly in any listing; our ", { text: "selling guide", href: "/blog/selling-decluttered-items-dubai" }, " covers how."] },
-    { kind: "ul", items: ["Sell or donate: solid wood, smooth drawers, intact back panel and every handle present.", "Ask about refinishing: solid wood with worn paint or a marked top.", "Arrange collection: swollen particleboard, broken runners, missing drawers or a split carcass.", "Check value first: older carved or veneered pieces that may be worth more than they look."] },
-    { kind: "p", spans: ["For that last group, the ", { text: "antique furniture valuation guide", href: "/blog/antique-furniture-disposal-and-valuation-dubai" }, " explains how to get a piece assessed before it leaves the house."] },
+    {
+      kind: "p",
+      spans: [
+        "Solid wood pieces with smooth-running drawers are the easiest to sell or donate. A dresser with sound joints and only surface wear can be refinished, and bedroom storage is something many newly arrived renters need.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Particleboard units are a different story. Humidity, and long periods with the AC off during summer travel, can swell particleboard edges and loosen fixings. A chest with swollen corners or drawers that drop off their runners rarely finds a taker. Describe condition honestly in any listing; our ",
+        { text: "selling guide", href: "/blog/selling-decluttered-items-dubai" },
+        " covers how.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Sell or donate: solid wood, smooth drawers, intact back panel and every handle present.",
+        "Ask about refinishing: solid wood with worn paint or a marked top.",
+        "Arrange collection: swollen particleboard, broken runners, missing drawers or a split carcass.",
+        "Check value first: older carved or veneered pieces that may be worth more than they look.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For that last group, the ",
+        {
+          text: "antique furniture valuation guide",
+          href: "/blog/antique-furniture-disposal-and-valuation-dubai",
+        },
+        " explains how to get a piece assessed before it leaves the house.",
+      ],
+    },
     { kind: "h2", text: "What to Send Before Booking" },
-    { kind: "ul", items: ["A photo of the unit from the front and side, with drawers in place.", "Height, width and depth, and whether the drawers are already out.", "Whether there is a mirror, glass top or stool to collect with it.", "Floor level, lift access and any stairs on the route out.", "Other bedroom items going at the same time, such as a bed or wardrobe."] },
-    { kind: "p", spans: ["A single chest is a small job, but adding it to a ", { text: "bed removal", href: "/blog/bed-removal-dubai" }, " or ", { text: "wardrobe removal", href: "/blog/wardrobe-removal-dubai" }, " uses the same crew visit. ", { text: "Furniture removal", href: "/services/furniture-removal-dubai" }, " covers single pieces and full bedroom sets."] },
+    {
+      kind: "ul",
+      items: [
+        "A photo of the unit from the front and side, with drawers in place.",
+        "Height, width and depth, and whether the drawers are already out.",
+        "Whether there is a mirror, glass top or stool to collect with it.",
+        "Floor level, lift access and any stairs on the route out.",
+        "Other bedroom items going at the same time, such as a bed or wardrobe.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A single chest is a small job, but adding it to a ",
+        { text: "bed removal", href: "/blog/bed-removal-dubai" },
+        " or ",
+        { text: "wardrobe removal", href: "/blog/wardrobe-removal-dubai" },
+        " uses the same crew visit. ",
+        { text: "Furniture removal", href: "/services/furniture-removal-dubai" },
+        " covers single pieces and full bedroom sets.",
+      ],
+    },
   ],
-  keyTakeaways: ["Empty every drawer and check the cavity behind it for documents and valuables.", "Take the drawers out of large units, or tape them shut with painter's tape.", "Measure height and depth against the door, corridor and service lift.", "Solid wood in good order can be reused; swollen particleboard usually goes for disposal."],
+  keyTakeaways: [
+    "Empty every drawer and check the cavity behind it for documents and valuables.",
+    "Take the drawers out of large units, or tape them shut with painter's tape.",
+    "Measure height and depth against the door, corridor and service lift.",
+    "Solid wood in good order can be reused; swollen particleboard usually goes for disposal.",
+  ],
   faqs: [
-    { q: "Do I need to empty the drawers before collection?", a: "Yes. Full drawers add weight, slide open when the unit is tilted and can hide personal documents. Empty each drawer and check the cavity behind it before the crew arrives." },
-    { q: "Will the crew take the drawers out for me?", a: "Yes, a crew can lift out standard drawers on the day. Units with locking runners, soft-close slides or jammed drawers take longer, so mention them when booking." },
-    { q: "Can a chest of drawers go in the building's bin room?", a: "No. A chest of drawers is bulky furniture, and communal bin rooms and chutes are meant for bagged household waste. Building management usually expects residents to arrange a separate collection for furniture." },
-    { q: "Is a dressing table mirror collected with the table?", a: "Yes, if it is mentioned when booking. The mirror is detached and carried separately, wrapped and upright, because the glass is the part most likely to crack during a carry." },
-    { q: "Can a swollen particleboard dresser be recycled?", a: "Rarely as furniture. Swollen particleboard has little reuse value, although metal runners and handles can be separated for metal recovery where a suitable route exists. The board itself usually goes to general disposal." },
-    { q: "How long does a chest of drawers pickup take?", a: "A single unit with clear access is often done in under 30 minutes on site. Stairs, a long walk to the loading point or a service-lift wait add time, which is why the crew asks about the route in advance." },
+    {
+      q: "Do I need to empty the drawers before collection?",
+      a: "Yes. Full drawers add weight, slide open when the unit is tilted and can hide personal documents. Empty each drawer and check the cavity behind it before the crew arrives.",
+    },
+    {
+      q: "Will the crew take the drawers out for me?",
+      a: "Yes, a crew can lift out standard drawers on the day. Units with locking runners, soft-close slides or jammed drawers take longer, so mention them when booking.",
+    },
+    {
+      q: "Can a chest of drawers go in the building's bin room?",
+      a: "No. A chest of drawers is bulky furniture, and communal bin rooms and chutes are meant for bagged household waste. Building management usually expects residents to arrange a separate collection for furniture.",
+    },
+    {
+      q: "Is a dressing table mirror collected with the table?",
+      a: "Yes, if it is mentioned when booking. The mirror is detached and carried separately, wrapped and upright, because the glass is the part most likely to crack during a carry.",
+    },
+    {
+      q: "Can a swollen particleboard dresser be recycled?",
+      a: "Rarely as furniture. Swollen particleboard has little reuse value, although metal runners and handles can be separated for metal recovery where a suitable route exists. The board itself usually goes to general disposal.",
+    },
+    {
+      q: "How long does a chest of drawers pickup take?",
+      a: "A single unit with clear access is often done in under 30 minutes on site. Stairs, a long walk to the loading point or a service-lift wait add time, which is why the crew asks about the route in advance.",
+    },
   ],
-  finalThoughts: [["A chest of drawers becomes an easy pickup once it is empty, its drawers are out or secured and the route has been measured. Spend ten minutes on the drawer check, decide honestly whether the piece has another life, and the collection itself takes little time."]],
-  cta: { heading: "Book a Pickup for a Chest of Drawers", paragraphs: [["WhatsApp Us a photo of the unit, its measurements and the route out, with your area in Dubai. We can collect it on its own or with the rest of your bedroom furniture."]] },
-  relatedServices: [{ anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "JLT", slug: "jlt" }, { anchor: "Business Bay", slug: "business-bay" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "Al Furjan", slug: "al-furjan" }],
-  relatedArticles: ["wardrobe-removal-dubai", "flat-pack-furniture-disposal-dubai", "bed-removal-dubai"],
+  finalThoughts: [
+    [
+      "A chest of drawers becomes an easy pickup once it is empty, its drawers are out or secured and the route has been measured. Spend ten minutes on the drawer check, decide honestly whether the piece has another life, and the collection itself takes little time.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for a Chest of Drawers",
+    paragraphs: [
+      [
+        "WhatsApp Us a photo of the unit, its measurements and the route out, with your area in Dubai. We can collect it on its own or with the rest of your bedroom furniture.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+  ],
+  relatedArticles: [
+    "wardrobe-removal-dubai",
+    "flat-pack-furniture-disposal-dubai",
+    "bed-removal-dubai",
+  ],
 };
 
 const majlisFurnitureRemovalDubai: BlogPost = {
   slug: "majlis-furniture-removal-dubai",
   title: "Majlis Furniture Removal in Dubai: Clearing Floor Seating, Sofas and Carpets",
-  excerpt: "A practical guide to clearing an old majlis in a Dubai villa or apartment: custom floor seating, long sofa runs, carpets and side tables, plus reuse options and timing around gatherings.",
+  excerpt:
+    "A practical guide to clearing an old majlis in a Dubai villa or apartment: custom floor seating, long sofa runs, carpets and side tables, plus reuse options and timing around gatherings.",
   seoTitle: "Majlis Furniture Removal Dubai | Seating & Carpet Pickup",
-  seoDescription: "Clear an old majlis in Dubai: custom floor cushions, long sofa runs, carpets and side tables. Learn what can be reused, how to plan access and when to book.",
+  seoDescription:
+    "Clear an old majlis in Dubai: custom floor cushions, long sofa runs, carpets and side tables. Learn what can be reused, how to plan access and when to book.",
   featuredImage: "/blog/majlis-furniture-removal-dubai-featured.webp",
-  featuredImageAlt: "Spacious living room with cream sofas and an armchair around a glass coffee table on a patterned rug, a television on a low wooden sideboard and tall bookshelves against a dark wall",
+  featuredImageAlt:
+    "Spacious living room with cream sofas and an armchair around a glass coffee table on a patterned rug, a television on a low wooden sideboard and tall bookshelves against a dark wall",
   category: "Guides",
-  tags: ["majlis furniture removal Dubai", "majlis sofa disposal", "floor seating cushion removal", "villa majlis clearance"],
+  tags: [
+    "majlis furniture removal Dubai",
+    "majlis sofa disposal",
+    "floor seating cushion removal",
+    "villa majlis clearance",
+  ],
   authorId: "editorial-team",
   publishedAt: "2026-10-12",
-  intro: "This guide explains how to clear an old majlis in a Dubai villa or apartment, from custom floor cushions and long wall-to-wall sofa runs to carpets, side tables and serving trolleys. It covers what can realistically be reused, why made-to-measure seating is harder to pass on than an ordinary sofa, and how to time the clearance around family gatherings and new furniture deliveries.",
-  quickAnswer: "Majlis furniture removal in Dubai means collecting the room's seating, cushions, carpets and loose tables in one visit. Measure or photograph each seating run, separate any carpets worth valuing, and tell the crew about stairs and gate access. Made-to-measure cushions rarely suit another room, so plan for disposal unless a buyer wants the whole set.",
+  intro:
+    "This guide explains how to clear an old majlis in a Dubai villa or apartment, from custom floor cushions and long wall-to-wall sofa runs to carpets, side tables and serving trolleys. It covers what can realistically be reused, why made-to-measure seating is harder to pass on than an ordinary sofa, and how to time the clearance around family gatherings and new furniture deliveries.",
+  quickAnswer:
+    "Majlis furniture removal in Dubai means collecting the room's seating, cushions, carpets and loose tables in one visit. Measure or photograph each seating run, separate any carpets worth valuing, and tell the crew about stairs and gate access. Made-to-measure cushions rarely suit another room, so plan for disposal unless a buyer wants the whole set.",
   body: [
     { kind: "h2", text: "What a Majlis Clearance Usually Includes" },
-    { kind: "p", spans: ["A majlis is the sitting and reception room many Dubai homes keep for guests, and its furniture is usually bought or made as one set. Clearing it is less like removing a sofa and more like emptying a room in one coordinated visit."] },
-    { kind: "groups", items: [{ label: "Floor seating", text: "Firm foam floor mattresses, backrest cushions and armrest bolsters arranged along the walls." }, { label: "Raised majlis sofas", text: "Long, low upholstered runs, often built in sections that bolt or clip together into an L or U shape." }, { label: "Carpets and rugs", text: "Room-sized carpets, runners and smaller rugs under the tables." }, { label: "Tables and serving pieces", text: "Low centre tables, side tables, tea and coffee trolleys, and display cabinets for serving sets." }, { label: "Soft furnishings", text: "Curtains, cushion covers and throws, which can go in the same load." }] },
-    { kind: "p", spans: ["Wall panelling, fixed lighting, built-in cabinets and anything screwed to the structure stays with the property. A furniture collection takes the loose contents of the room, not its fit-out."] },
+    {
+      kind: "p",
+      spans: [
+        "A majlis is the sitting and reception room many Dubai homes keep for guests, and its furniture is usually bought or made as one set. Clearing it is less like removing a sofa and more like emptying a room in one coordinated visit.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Floor seating",
+          text: "Firm foam floor mattresses, backrest cushions and armrest bolsters arranged along the walls.",
+        },
+        {
+          label: "Raised majlis sofas",
+          text: "Long, low upholstered runs, often built in sections that bolt or clip together into an L or U shape.",
+        },
+        {
+          label: "Carpets and rugs",
+          text: "Room-sized carpets, runners and smaller rugs under the tables.",
+        },
+        {
+          label: "Tables and serving pieces",
+          text: "Low centre tables, side tables, tea and coffee trolleys, and display cabinets for serving sets.",
+        },
+        {
+          label: "Soft furnishings",
+          text: "Curtains, cushion covers and throws, which can go in the same load.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Wall panelling, fixed lighting, built-in cabinets and anything screwed to the structure stays with the property. A furniture collection takes the loose contents of the room, not its fit-out.",
+      ],
+    },
     { kind: "h2", text: "Why Made-to-Measure Seating Is Hard to Pass On" },
-    { kind: "p", spans: ["Majlis seating is often upholstered to fit one room's exact wall lengths. A four-metre run that suits your majlis will not suit a buyer's room unless their walls match. That narrows the pool of buyers far more than a standard three-seater sofa faces."] },
-    { kind: "p", spans: ["Foam is the second issue. Floor cushions carry a lot of daily weight, and after years of use the foam flattens and the covers fade in the sunlight that comes through villa windows. A set with firm foam and clean, removable covers has a chance on the resale market; a sagging, stained set usually does not."] },
-    { kind: "table", headers: ["Condition of the set", "Realistic route", "What helps"], rows: [["Firm foam, clean covers, standard sections", "Sell or donate as a complete set", "Photos of the whole layout and each section's length"], ["Good frames, tired fabric", "Offer to someone willing to reupholster", "Honest notes on foam and fabric condition"], ["Flattened foam, stains or odour", "Arrange collection", "Bag loose cushions so they travel cleanly"], ["Mixed, with some sections damaged", "Keep or sell the good pieces and collect the rest", "Label which sections stay and which go"]], caption: "Selling the set together works better than splitting it, because the sections are sized to match each other." },
-    { kind: "p", spans: ["Our ", { text: "donating decluttered items guide", href: "/blog/donating-decluttered-items-dubai" }, " explains what charities usually accept. Upholstered seating with soiled foam is one of the items most often declined, so check before arranging a drop-off."] },
+    {
+      kind: "p",
+      spans: [
+        "Majlis seating is often upholstered to fit one room's exact wall lengths. A four-metre run that suits your majlis will not suit a buyer's room unless their walls match. That narrows the pool of buyers far more than a standard three-seater sofa faces.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Foam is the second issue. Floor cushions carry a lot of daily weight, and after years of use the foam flattens and the covers fade in the sunlight that comes through villa windows. A set with firm foam and clean, removable covers has a chance on the resale market; a sagging, stained set usually does not.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Condition of the set", "Realistic route", "What helps"],
+      rows: [
+        [
+          "Firm foam, clean covers, standard sections",
+          "Sell or donate as a complete set",
+          "Photos of the whole layout and each section's length",
+        ],
+        [
+          "Good frames, tired fabric",
+          "Offer to someone willing to reupholster",
+          "Honest notes on foam and fabric condition",
+        ],
+        [
+          "Flattened foam, stains or odour",
+          "Arrange collection",
+          "Bag loose cushions so they travel cleanly",
+        ],
+        [
+          "Mixed, with some sections damaged",
+          "Keep or sell the good pieces and collect the rest",
+          "Label which sections stay and which go",
+        ],
+      ],
+      caption:
+        "Selling the set together works better than splitting it, because the sections are sized to match each other.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        {
+          text: "donating decluttered items guide",
+          href: "/blog/donating-decluttered-items-dubai",
+        },
+        " explains what charities usually accept. Upholstered seating with soiled foam is one of the items most often declined, so check before arranging a drop-off.",
+      ],
+    },
     { kind: "h2", text: "Carpets and Rugs Need Their Own Check" },
-    { kind: "p", spans: ["A majlis carpet can be the most valuable item in the room or the least, and the two are easy to confuse. Turn a corner over and look at the back. A hand-knotted carpet shows the full pattern on the reverse with small, slightly uneven knots; a machine-made one usually shows a regular grid and often a glued or latex backing."] },
-    { kind: "image", src: "/blog/majlis-furniture-removal-dubai-rolled-carpet.webp", alt: "Close-up of an old patterned carpet with a geometric border rolled tightly on a pale chipboard floor", caption: "A rolled carpet is easier to carry and takes far less vehicle space than one folded in layers." },
-    { kind: "p", spans: ["If a carpet might be hand-knotted, have it looked at before it leaves with a general load. The ", { text: "antique valuation guide", href: "/blog/antique-furniture-disposal-and-valuation-dubai" }, " covers how to get an older piece assessed. Worn machine-made carpets, and any carpet with damp damage or a strong odour, can go with the rest of the room; the ", { text: "carpet removal guide", href: "/blog/carpet-removal-dubai" }, " explains how they are handled."] },
-    { kind: "p", spans: ["Vacuum the carpets and roll them before collection where you can. A room-sized carpet is heavy once rolled, so leave the carrying to the crew rather than dragging it across tiles."] },
+    {
+      kind: "p",
+      spans: [
+        "A majlis carpet can be the most valuable item in the room or the least, and the two are easy to confuse. Turn a corner over and look at the back. A hand-knotted carpet shows the full pattern on the reverse with small, slightly uneven knots; a machine-made one usually shows a regular grid and often a glued or latex backing.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/majlis-furniture-removal-dubai-rolled-carpet.webp",
+      alt: "Close-up of an old patterned carpet with a geometric border rolled tightly on a pale chipboard floor",
+      caption:
+        "A rolled carpet is easier to carry and takes far less vehicle space than one folded in layers.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If a carpet might be hand-knotted, have it looked at before it leaves with a general load. The ",
+        {
+          text: "antique valuation guide",
+          href: "/blog/antique-furniture-disposal-and-valuation-dubai",
+        },
+        " covers how to get an older piece assessed. Worn machine-made carpets, and any carpet with damp damage or a strong odour, can go with the rest of the room; the ",
+        { text: "carpet removal guide", href: "/blog/carpet-removal-dubai" },
+        " explains how they are handled.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Vacuum the carpets and roll them before collection where you can. A room-sized carpet is heavy once rolled, so leave the carrying to the crew rather than dragging it across tiles.",
+      ],
+    },
     { kind: "h2", text: "Timing the Clearance Around Gatherings and Deliveries" },
-    { kind: "p", spans: ["Many households refresh the majlis ahead of Ramadan, Eid or a family occasion, and that is when crews and furniture shops are busiest. Book the old set's collection early and fix it before the new furniture's delivery date, not on the same morning."] },
-    { kind: "ol", items: ["Confirm the delivery date for the new set first.", "Book the collection one or two days earlier, so the room is empty and cleaned before delivery.", "Box ornaments, small items and spare cushion covers the evening before.", "Keep the route from the majlis to the gate or driveway free of cars and planters.", "Check the empty room for marks or wall damage before the new set arrives."] },
-    { kind: "p", spans: ["If the new set arrives on the same day, the old furniture has nowhere to go while the room is reset. Our ", { text: "Ramadan and Eid waste tips", href: "/blog/ramadan-and-eid-waste-disposal-tips" }, " cover the extra household waste these periods create."] },
+    {
+      kind: "p",
+      spans: [
+        "Many households refresh the majlis ahead of Ramadan, Eid or a family occasion, and that is when crews and furniture shops are busiest. Book the old set's collection early and fix it before the new furniture's delivery date, not on the same morning.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Confirm the delivery date for the new set first.",
+        "Book the collection one or two days earlier, so the room is empty and cleaned before delivery.",
+        "Box ornaments, small items and spare cushion covers the evening before.",
+        "Keep the route from the majlis to the gate or driveway free of cars and planters.",
+        "Check the empty room for marks or wall damage before the new set arrives.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the new set arrives on the same day, the old furniture has nowhere to go while the room is reset. Our ",
+        { text: "Ramadan and Eid waste tips", href: "/blog/ramadan-and-eid-waste-disposal-tips" },
+        " cover the extra household waste these periods create.",
+      ],
+    },
     { kind: "h2", text: "Villa Majlis, Apartment Majlis and Outdoor Seating" },
-    { kind: "p", spans: ["In a villa in ", { text: "Arabian Ranches", href: "/areas/arabian-ranches" }, ", ", { text: "The Springs", href: "/areas/the-springs" }, " or ", { text: "Jumeirah", href: "/areas/jumeirah" }, ", the majlis is usually on the ground floor near the entrance, so access is easy and volume is the main factor. Long sofa sections may need to angle through the front door, and community gates sometimes need the crew's details in advance."] },
-    { kind: "p", spans: ["Apartment majlis rooms are smaller, but the seating still has to fit the service lift. Sections that bolt together should be separated before the crew arrives if you can do it safely, or flagged so the crew brings tools."] },
-    { kind: "p", spans: ["Outdoor majlis seating on a terrace or in a garden fades and fills with sand faster than an indoor set. Loose cushions, frames and low tables can be collected with the rest. Fixed shade structures, pergolas and anything set in concrete are building elements, not furniture; the ", { text: "outdoor furniture removal guide", href: "/blog/outdoor-furniture-removal-dubai" }, " lists what crews take from outdoor spaces."] },
+    {
+      kind: "p",
+      spans: [
+        "In a villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " or ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ", the majlis is usually on the ground floor near the entrance, so access is easy and volume is the main factor. Long sofa sections may need to angle through the front door, and community gates sometimes need the crew's details in advance.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Apartment majlis rooms are smaller, but the seating still has to fit the service lift. Sections that bolt together should be separated before the crew arrives if you can do it safely, or flagged so the crew brings tools.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Outdoor majlis seating on a terrace or in a garden fades and fills with sand faster than an indoor set. Loose cushions, frames and low tables can be collected with the rest. Fixed shade structures, pergolas and anything set in concrete are building elements, not furniture; the ",
+        { text: "outdoor furniture removal guide", href: "/blog/outdoor-furniture-removal-dubai" },
+        " lists what crews take from outdoor spaces.",
+      ],
+    },
     { kind: "h2", text: "What to Send Before Booking" },
-    { kind: "ul", items: ["A wide photo of the whole majlis, plus close-ups of any damaged sections.", "The number of seating sections and the length of the longest piece.", "Which carpets, tables and cabinets are going, and which stay.", "Floor level, stairs and the distance from the room to the vehicle.", "The delivery date for new furniture, if the room is being refurnished."] },
-    { kind: "p", spans: ["With that list the crew can plan the right vehicle and team size for one visit. ", { text: "Sofa removal", href: "/services/sofa-removal-dubai" }, " covers the seating on its own, and ", { text: "house clearance", href: "/services/house-clearance-dubai" }, " suits a majlis cleared as part of a wider refresh."] },
+    {
+      kind: "ul",
+      items: [
+        "A wide photo of the whole majlis, plus close-ups of any damaged sections.",
+        "The number of seating sections and the length of the longest piece.",
+        "Which carpets, tables and cabinets are going, and which stay.",
+        "Floor level, stairs and the distance from the room to the vehicle.",
+        "The delivery date for new furniture, if the room is being refurnished.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "With that list the crew can plan the right vehicle and team size for one visit. ",
+        { text: "Sofa removal", href: "/services/sofa-removal-dubai" },
+        " covers the seating on its own, and ",
+        { text: "house clearance", href: "/services/house-clearance-dubai" },
+        " suits a majlis cleared as part of a wider refresh.",
+      ],
+    },
   ],
-  keyTakeaways: ["Treat the majlis as one room clearance, not a list of separate pieces.", "Made-to-measure seating sells best as a complete set in good condition.", "Check the back of each carpet before it goes; hand-knotted pieces deserve a valuation.", "Book the collection a day or two before new furniture is delivered."],
+  keyTakeaways: [
+    "Treat the majlis as one room clearance, not a list of separate pieces.",
+    "Made-to-measure seating sells best as a complete set in good condition.",
+    "Check the back of each carpet before it goes; hand-knotted pieces deserve a valuation.",
+    "Book the collection a day or two before new furniture is delivered.",
+  ],
   faqs: [
-    { q: "Can you take majlis floor cushions as well as the sofas?", a: "Yes. Floor mattresses, backrests and bolsters are collected with the rest of the seating. Bag loose cushions if they are dusty or stained so they load cleanly." },
-    { q: "Is there a market for second-hand majlis seating in Dubai?", a: "There is a small one, mainly for complete sets in good condition. Made-to-measure sections only suit rooms with similar wall lengths, so worn or partial sets are hard to sell." },
-    { q: "Do I need to separate bolted majlis sofa sections?", a: "It helps but is not essential. If the sections unbolt easily, separating them speeds up loading. If the fixings are stiff or hidden, tell the crew so they bring the right tools." },
-    { q: "How can I tell whether my majlis carpet is valuable?", a: "Check the back. Hand-knotted carpets show the full pattern on the reverse with slightly irregular knots, while machine-made ones usually show a regular grid or a glued backing. Have a possible hand-knotted piece assessed before disposal." },
-    { q: "Can an outdoor majlis tent be removed?", a: "Loose seating, cushions and tables from an outdoor majlis can be collected. Tents, shades or frames anchored into the ground or fixed to a wall are structures and need a separate contractor." },
-    { q: "When should I book majlis removal before Ramadan?", a: "Book a few weeks ahead if you can, because many households refurbish before Ramadan and Eid. Schedule the collection a day or two before the new furniture is delivered." },
+    {
+      q: "Can you take majlis floor cushions as well as the sofas?",
+      a: "Yes. Floor mattresses, backrests and bolsters are collected with the rest of the seating. Bag loose cushions if they are dusty or stained so they load cleanly.",
+    },
+    {
+      q: "Is there a market for second-hand majlis seating in Dubai?",
+      a: "There is a small one, mainly for complete sets in good condition. Made-to-measure sections only suit rooms with similar wall lengths, so worn or partial sets are hard to sell.",
+    },
+    {
+      q: "Do I need to separate bolted majlis sofa sections?",
+      a: "It helps but is not essential. If the sections unbolt easily, separating them speeds up loading. If the fixings are stiff or hidden, tell the crew so they bring the right tools.",
+    },
+    {
+      q: "How can I tell whether my majlis carpet is valuable?",
+      a: "Check the back. Hand-knotted carpets show the full pattern on the reverse with slightly irregular knots, while machine-made ones usually show a regular grid or a glued backing. Have a possible hand-knotted piece assessed before disposal.",
+    },
+    {
+      q: "Can an outdoor majlis tent be removed?",
+      a: "Loose seating, cushions and tables from an outdoor majlis can be collected. Tents, shades or frames anchored into the ground or fixed to a wall are structures and need a separate contractor.",
+    },
+    {
+      q: "When should I book majlis removal before Ramadan?",
+      a: "Book a few weeks ahead if you can, because many households refurbish before Ramadan and Eid. Schedule the collection a day or two before the new furniture is delivered.",
+    },
   ],
-  finalThoughts: [["Clearing a majlis goes smoothly when it is treated as one room rather than a pile of separate pieces. Check the carpets, be realistic about what custom seating can be resold, and set the collection before the new furniture arrives so the room is ready for guests again."]],
-  cta: { heading: "Arrange Collection of Your Old Majlis", paragraphs: [["WhatsApp Us a wide photo of the room, the number of seating sections and your area in Dubai. We can clear the seating, carpets and tables in one visit."]] },
-  relatedServices: [{ anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" }, { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Emirates Hills", slug: "emirates-hills" }],
-  relatedArticles: ["carpet-removal-dubai", "sofa-removal-dubai", "outdoor-furniture-removal-dubai"],
+  finalThoughts: [
+    [
+      "Clearing a majlis goes smoothly when it is treated as one room rather than a pile of separate pieces. Check the carpets, be realistic about what custom seating can be resold, and set the collection before the new furniture arrives so the room is ready for guests again.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection of Your Old Majlis",
+    paragraphs: [
+      [
+        "WhatsApp Us a wide photo of the room, the number of seating sections and your area in Dubai. We can clear the seating, carpets and tables in one visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Emirates Hills", slug: "emirates-hills" },
+  ],
+  relatedArticles: [
+    "carpet-removal-dubai",
+    "sofa-removal-dubai",
+    "outdoor-furniture-removal-dubai",
+  ],
 };
 
 const metalShelvingRemovalDubai: BlogPost = {
   slug: "metal-shelving-removal-dubai",
   title: "Metal Shelving Removal in Dubai: Garage, Storeroom and Stockroom Racks",
-  excerpt: "How to clear unwanted metal shelving in Dubai: unload it safely, decide whether to dismantle, keep the parts together for reuse and send damaged steel to metal recovery.",
+  excerpt:
+    "How to clear unwanted metal shelving in Dubai: unload it safely, decide whether to dismantle, keep the parts together for reuse and send damaged steel to metal recovery.",
   seoTitle: "Metal Shelving Removal Dubai | Garage & Storeroom Racks",
-  seoDescription: "Clear steel shelving from Dubai garages, maid's rooms and stockrooms: unload safely, dismantle boltless racks, keep sets complete for resale and book a pickup.",
+  seoDescription:
+    "Clear steel shelving from Dubai garages, maid's rooms and stockrooms: unload safely, dismantle boltless racks, keep sets complete for resale and book a pickup.",
   featuredImage: "/blog/metal-shelving-removal-dubai-featured.webp",
-  featuredImageAlt: "Blue and white boltless metal shelving unit in a storeroom loaded with cardboard boxes, a black carry case, a pale storage box and large printed sacks on the bottom shelf",
+  featuredImageAlt:
+    "Blue and white boltless metal shelving unit in a storeroom loaded with cardboard boxes, a black carry case, a pale storage box and large printed sacks on the bottom shelf",
   category: "Guides",
-  tags: ["metal shelving removal Dubai", "boltless rack disposal", "garage shelving removal", "storeroom shelving Dubai"],
+  tags: [
+    "metal shelving removal Dubai",
+    "boltless rack disposal",
+    "garage shelving removal",
+    "storeroom shelving Dubai",
+  ],
   authorId: "editorial-team",
   publishedAt: "2026-10-12",
-  intro: "This guide covers the removal of freestanding metal shelving from Dubai garages, maid's rooms, storerooms and small shop stockrooms. It explains how to unload a unit safely, when to dismantle it, how to keep a set complete enough to sell and where steel shelving goes when nobody wants it. Floor-anchored warehouse racking is a separate job with its own guide.",
-  quickAnswer: "To remove metal shelving in Dubai, unload every shelf from the top down, release any wall strap, and dismantle the unit if it will not fit the door or lift. Bundle the uprights, beams and shelf boards together. Complete sets in good condition can be sold; damaged or rusted steel goes for metal recovery.",
+  intro:
+    "This guide covers the removal of freestanding metal shelving from Dubai garages, maid's rooms, storerooms and small shop stockrooms. It explains how to unload a unit safely, when to dismantle it, how to keep a set complete enough to sell and where steel shelving goes when nobody wants it. Floor-anchored warehouse racking is a separate job with its own guide.",
+  quickAnswer:
+    "To remove metal shelving in Dubai, unload every shelf from the top down, release any wall strap, and dismantle the unit if it will not fit the door or lift. Bundle the uprights, beams and shelf boards together. Complete sets in good condition can be sold; damaged or rusted steel goes for metal recovery.",
   body: [
     { kind: "h2", text: "Which Shelving Units This Covers" },
-    { kind: "p", spans: ["Most metal shelving in Dubai homes and small businesses is one of four types. Each comes apart differently, so identify yours before booking."] },
-    { kind: "groups", items: [{ label: "Boltless or rivet shelving", text: "Steel uprights with keyhole slots and beams that tap into place. Shelves are usually particleboard or steel panels." }, { label: "Slotted angle shelving", text: "Perforated steel angles held together with nuts and bolts at every corner, common in older stores and garages." }, { label: "Chrome wire shelving", text: "Wire shelves on round posts, held at height by plastic sleeves. Often found in pantries, kitchens and cold stores." }, { label: "Light stockroom racking", text: "Taller, heavier boltless units in shop and office storerooms, sometimes joined into long runs." }] },
-    { kind: "p", spans: ["Floor-anchored pallet racking needs a different plan and is covered in our ", { text: "warehouse junk removal guide", href: "/blog/warehouse-junk-removal-dubai" }, ". Shelving brackets and boards screwed into a wall are fixtures. The crew collects the freestanding unit, and any filling of drill holes is for the landlord or a handyman."] },
+    {
+      kind: "p",
+      spans: [
+        "Most metal shelving in Dubai homes and small businesses is one of four types. Each comes apart differently, so identify yours before booking.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Boltless or rivet shelving",
+          text: "Steel uprights with keyhole slots and beams that tap into place. Shelves are usually particleboard or steel panels.",
+        },
+        {
+          label: "Slotted angle shelving",
+          text: "Perforated steel angles held together with nuts and bolts at every corner, common in older stores and garages.",
+        },
+        {
+          label: "Chrome wire shelving",
+          text: "Wire shelves on round posts, held at height by plastic sleeves. Often found in pantries, kitchens and cold stores.",
+        },
+        {
+          label: "Light stockroom racking",
+          text: "Taller, heavier boltless units in shop and office storerooms, sometimes joined into long runs.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Floor-anchored pallet racking needs a different plan and is covered in our ",
+        { text: "warehouse junk removal guide", href: "/blog/warehouse-junk-removal-dubai" },
+        ". Shelving brackets and boards screwed into a wall are fixtures. The crew collects the freestanding unit, and any filling of drill holes is for the landlord or a handyman.",
+      ],
+    },
     { kind: "h2", text: "Unload It and Check What Was Stored" },
-    { kind: "p", spans: ["A loaded shelving unit is the part of the job most likely to hurt someone. Empty it fully before anyone touches the frame, and work from the top shelf down so the unit gets more stable as you go."] },
-    { kind: "ol", items: ["Clear the top shelf first, then work down level by level.", "Sort contents into keep, give away and dispose as they come off.", "Set aside paint, solvents, pool chemicals, aerosols and gas bottles.", "Release any wall strap or anti-tip bracket only after the unit is empty.", "Sweep away sand and dust before photographing the unit."] },
-    { kind: "p", spans: ["Garages and maid's rooms in Dubai often hold old chemicals on the lowest shelves, and summer heat in an unventilated garage can swell or weaken their containers. Those items are not part of a shelving collection and follow the ", { text: "hazardous household waste guide", href: "/blog/hazardous-household-waste-disposal-dubai" }, ". For the rest of the room, see our ", { text: "garage clean out", href: "/blog/garage-clean-out-dubai" }, " and ", { text: "maid's room clearance", href: "/blog/maid-room-clearance-dubai" }, " guides."] },
+    {
+      kind: "p",
+      spans: [
+        "A loaded shelving unit is the part of the job most likely to hurt someone. Empty it fully before anyone touches the frame, and work from the top shelf down so the unit gets more stable as you go.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Clear the top shelf first, then work down level by level.",
+        "Sort contents into keep, give away and dispose as they come off.",
+        "Set aside paint, solvents, pool chemicals, aerosols and gas bottles.",
+        "Release any wall strap or anti-tip bracket only after the unit is empty.",
+        "Sweep away sand and dust before photographing the unit.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Garages and maid's rooms in Dubai often hold old chemicals on the lowest shelves, and summer heat in an unventilated garage can swell or weaken their containers. Those items are not part of a shelving collection and follow the ",
+        {
+          text: "hazardous household waste guide",
+          href: "/blog/hazardous-household-waste-disposal-dubai",
+        },
+        ". For the rest of the room, see our ",
+        { text: "garage clean out", href: "/blog/garage-clean-out-dubai" },
+        " and ",
+        { text: "maid's room clearance", href: "/blog/maid-room-clearance-dubai" },
+        " guides.",
+      ],
+    },
     { kind: "h2", text: "Dismantle It or Carry It Whole?" },
-    { kind: "p", spans: ["Carry it whole if it fits the route when empty and two people can hold it upright. Dismantle it if it is taller than the door or lift, joined to other units or loose at the joints."] },
-    { kind: "table", headers: ["Shelving type", "Usual approach", "Watch for"], rows: [["Boltless or rivet", "Knock the beams out of the uprights with a rubber mallet", "Beams can drop suddenly; keep feet clear"], ["Slotted angle", "Unbolt corner by corner from the top", "Rusted bolts may need cutting; keep nuts in a bag"], ["Chrome wire", "Lift each shelf to release the sleeves, then slide it off", "Sleeves are small and easily lost"], ["Linked stockroom runs", "Separate the bays, then strip each one", "Shared uprights carry two bays at once"]], caption: "Most shelving comes apart without power tools, but rusted fixings change that." },
-    { kind: "p", spans: ["Keep each unit's parts together and tape the beams into bundles. A set missing two beams or the right clips is hard to sell and harder to rebuild. If you dismantle it yourself, our ", { text: "furniture disassembly guide", href: "/blog/how-to-disassemble-furniture-before-disposal-dubai" }, " covers safe working habits; if not, leave it standing and the crew will strip it on the day."] },
+    {
+      kind: "p",
+      spans: [
+        "Carry it whole if it fits the route when empty and two people can hold it upright. Dismantle it if it is taller than the door or lift, joined to other units or loose at the joints.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Shelving type", "Usual approach", "Watch for"],
+      rows: [
+        [
+          "Boltless or rivet",
+          "Knock the beams out of the uprights with a rubber mallet",
+          "Beams can drop suddenly; keep feet clear",
+        ],
+        [
+          "Slotted angle",
+          "Unbolt corner by corner from the top",
+          "Rusted bolts may need cutting; keep nuts in a bag",
+        ],
+        [
+          "Chrome wire",
+          "Lift each shelf to release the sleeves, then slide it off",
+          "Sleeves are small and easily lost",
+        ],
+        [
+          "Linked stockroom runs",
+          "Separate the bays, then strip each one",
+          "Shared uprights carry two bays at once",
+        ],
+      ],
+      caption: "Most shelving comes apart without power tools, but rusted fixings change that.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep each unit's parts together and tape the beams into bundles. A set missing two beams or the right clips is hard to sell and harder to rebuild. If you dismantle it yourself, our ",
+        {
+          text: "furniture disassembly guide",
+          href: "/blog/how-to-disassemble-furniture-before-disposal-dubai",
+        },
+        " covers safe working habits; if not, leave it standing and the crew will strip it on the day.",
+      ],
+    },
     { kind: "h2", text: "Where Old Steel Shelving Ends Up" },
-    { kind: "p", spans: ["Complete shelving in sound condition can be resold, mainly to small businesses and households setting up storage. Photograph it assembled, list the dimensions and number of shelves, and state any rust or bent uprights. Our ", { text: "selling guide", href: "/blog/selling-decluttered-items-dubai" }, " covers listing and handover."] },
-    { kind: "p", spans: ["Rusted, bent or incomplete shelving goes for metal recovery. Steel is one of the more widely recycled household materials, but it has to be separated first. Particleboard shelf panels, plastic feet and wire sleeves come off before the steel can be processed, and the ", { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" }, " explains what happens next."] },
-    { kind: "ul", items: ["Sell: a complete set with straight uprights, all beams and clips, and light surface marks.", "Give away: sound but scuffed units, or odd sizes that suit a garage.", "Metal recovery: rust through the steel, bent uprights or missing parts.", "General disposal: swollen or broken particleboard shelf panels."] },
+    {
+      kind: "p",
+      spans: [
+        "Complete shelving in sound condition can be resold, mainly to small businesses and households setting up storage. Photograph it assembled, list the dimensions and number of shelves, and state any rust or bent uprights. Our ",
+        { text: "selling guide", href: "/blog/selling-decluttered-items-dubai" },
+        " covers listing and handover.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Rusted, bent or incomplete shelving goes for metal recovery. Steel is one of the more widely recycled household materials, but it has to be separated first. Particleboard shelf panels, plastic feet and wire sleeves come off before the steel can be processed, and the ",
+        { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" },
+        " explains what happens next.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Sell: a complete set with straight uprights, all beams and clips, and light surface marks.",
+        "Give away: sound but scuffed units, or odd sizes that suit a garage.",
+        "Metal recovery: rust through the steel, bent uprights or missing parts.",
+        "General disposal: swollen or broken particleboard shelf panels.",
+      ],
+    },
     { kind: "h2", text: "Homes, Shops and Offices Need Different Plans" },
-    { kind: "p", spans: ["A single garage unit in ", { text: "The Springs", href: "/areas/the-springs" }, " or ", { text: "Arabian Ranches", href: "/areas/arabian-ranches" }, " is a quick job with driveway loading. A run of stockroom shelving in a shop or office takes more planning, because the building controls access."] },
-    { kind: "image", src: "/blog/metal-shelving-removal-dubai-stockroom-runs.webp", alt: "Long stockroom with tall black metal shelving along both walls, stacked boxes on the floor and an orange stock trolley standing in the aisle", caption: "Linked shelving runs in a stockroom are cleared bay by bay, often outside trading hours." },
-    { kind: "groups", items: [{ label: "Villa garage or storeroom", text: "Easy loading, but often heavy contents, stored chemicals and rust from coastal humidity." }, { label: "Apartment storeroom or maid's room", text: "Units must be stripped to fit the service lift, which usually needs booking in advance." }, { label: "Shop or office stockroom", text: "Collection may be limited to evenings or set loading-bay hours, so check with building management." }] },
-    { kind: "p", spans: ["In mixed-use buildings in ", { text: "Business Bay", href: "/areas/business-bay" }, " or ", { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" }, ", loading bays and service lifts are often booked in slots. Clearing shelving as part of a full stockroom job is covered in the ", { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" }, "."] },
+    {
+      kind: "p",
+      spans: [
+        "A single garage unit in ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " or ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " is a quick job with driveway loading. A run of stockroom shelving in a shop or office takes more planning, because the building controls access.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/metal-shelving-removal-dubai-stockroom-runs.webp",
+      alt: "Long stockroom with tall black metal shelving along both walls, stacked boxes on the floor and an orange stock trolley standing in the aisle",
+      caption:
+        "Linked shelving runs in a stockroom are cleared bay by bay, often outside trading hours.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Villa garage or storeroom",
+          text: "Easy loading, but often heavy contents, stored chemicals and rust from coastal humidity.",
+        },
+        {
+          label: "Apartment storeroom or maid's room",
+          text: "Units must be stripped to fit the service lift, which usually needs booking in advance.",
+        },
+        {
+          label: "Shop or office stockroom",
+          text: "Collection may be limited to evenings or set loading-bay hours, so check with building management.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In mixed-use buildings in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " or ",
+        { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" },
+        ", loading bays and service lifts are often booked in slots. Clearing shelving as part of a full stockroom job is covered in the ",
+        { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" },
+        ".",
+      ],
+    },
     { kind: "h2", text: "What to Send Before Booking" },
-    { kind: "ul", items: ["A photo of each unit, loaded or empty, with the type of shelving visible.", "Height, width and number of shelves, and whether units are joined.", "Whether it is already dismantled, and if the parts are bundled.", "Floor level, lift access and loading restrictions at the building.", "Any other items going in the same load, such as boxes or old furniture."] },
-    { kind: "p", spans: ["A few units from a garage can be collected alongside a wider clear-out. ", { text: "Junk removal", href: "/services/junk-removal-dubai" }, " handles mixed loads that include shelving, and ", { text: "waste removal", href: "/services/waste-removal-dubai" }, " suits larger commercial quantities."] },
+    {
+      kind: "ul",
+      items: [
+        "A photo of each unit, loaded or empty, with the type of shelving visible.",
+        "Height, width and number of shelves, and whether units are joined.",
+        "Whether it is already dismantled, and if the parts are bundled.",
+        "Floor level, lift access and loading restrictions at the building.",
+        "Any other items going in the same load, such as boxes or old furniture.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A few units from a garage can be collected alongside a wider clear-out. ",
+        { text: "Junk removal", href: "/services/junk-removal-dubai" },
+        " handles mixed loads that include shelving, and ",
+        { text: "waste removal", href: "/services/waste-removal-dubai" },
+        " suits larger commercial quantities.",
+      ],
+    },
   ],
-  keyTakeaways: ["Unload from the top shelf down and release wall straps only once the unit is empty.", "Set aside chemicals, aerosols and gas bottles; they are handled separately.", "Bundle every unit's uprights, beams and clips together if it might be resold.", "Rusted or incomplete steel goes for metal recovery after the boards and plastic parts come off."],
+  keyTakeaways: [
+    "Unload from the top shelf down and release wall straps only once the unit is empty.",
+    "Set aside chemicals, aerosols and gas bottles; they are handled separately.",
+    "Bundle every unit's uprights, beams and clips together if it might be resold.",
+    "Rusted or incomplete steel goes for metal recovery after the boards and plastic parts come off.",
+  ],
   faqs: [
-    { q: "Do I need to dismantle metal shelving before collection?", a: "No. The crew can dismantle standard boltless, slotted angle and wire shelving on the day. Units must be emptied first, and rusted bolts should be mentioned when booking." },
-    { q: "Is old metal shelving worth anything?", a: "Complete sets in good condition can sell second-hand, especially boltless units with all their beams and shelves. Rusted, bent or incomplete shelving is mostly worth its value as scrap steel." },
-    { q: "Can metal shelving be recycled in Dubai?", a: "Yes, the steel frame can go for metal recovery once particleboard shelves, plastic feet and sleeves are removed. The particleboard panels usually go to general disposal." },
-    { q: "Will the crew remove shelving fixed to the wall?", a: "Freestanding units are collected, including those held by a removable anti-tip strap. Shelving screwed into the wall is a fixture, and removing it and repairing the wall is a job for a handyman or the landlord." },
-    { q: "Can you collect warehouse pallet racking?", a: "Floor-anchored warehouse racking is planned as a commercial clearance rather than a shelving pickup. Send photos and measurements so the job can be scoped properly." },
-    { q: "What happens to the things stored on the shelves?", a: "Contents can be collected in the same visit if they are sorted beforehand. Paint, chemicals and gas bottles are handled separately and should be set aside before the crew arrives." },
+    {
+      q: "Do I need to dismantle metal shelving before collection?",
+      a: "No. The crew can dismantle standard boltless, slotted angle and wire shelving on the day. Units must be emptied first, and rusted bolts should be mentioned when booking.",
+    },
+    {
+      q: "Is old metal shelving worth anything?",
+      a: "Complete sets in good condition can sell second-hand, especially boltless units with all their beams and shelves. Rusted, bent or incomplete shelving is mostly worth its value as scrap steel.",
+    },
+    {
+      q: "Can metal shelving be recycled in Dubai?",
+      a: "Yes, the steel frame can go for metal recovery once particleboard shelves, plastic feet and sleeves are removed. The particleboard panels usually go to general disposal.",
+    },
+    {
+      q: "Will the crew remove shelving fixed to the wall?",
+      a: "Freestanding units are collected, including those held by a removable anti-tip strap. Shelving screwed into the wall is a fixture, and removing it and repairing the wall is a job for a handyman or the landlord.",
+    },
+    {
+      q: "Can you collect warehouse pallet racking?",
+      a: "Floor-anchored warehouse racking is planned as a commercial clearance rather than a shelving pickup. Send photos and measurements so the job can be scoped properly.",
+    },
+    {
+      q: "What happens to the things stored on the shelves?",
+      a: "Contents can be collected in the same visit if they are sorted beforehand. Paint, chemicals and gas bottles are handled separately and should be set aside before the crew arrives.",
+    },
   ],
-  finalThoughts: [["Metal shelving is straightforward to clear once it is empty and its parts are kept together. Decide early whether a complete set is worth selling, move anything hazardous off the lower shelves, and let the crew handle rusted or linked units on the day."]],
-  cta: { heading: "Book a Pickup for Metal Shelving", paragraphs: [["WhatsApp Us a photo of the units and the room they stand in, with your area in Dubai. We can strip and collect the shelving with any other items you are clearing."]] },
-  relatedServices: [{ anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }],
-  relatedAreas: [{ anchor: "The Springs", slug: "the-springs" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Business Bay", slug: "business-bay" }, { anchor: "Dubai Investment Park", slug: "dubai-investment-park" }],
-  relatedArticles: ["garage-clean-out-dubai", "scrap-metal-removal-dubai", "warehouse-junk-removal-dubai"],
+  finalThoughts: [
+    [
+      "Metal shelving is straightforward to clear once it is empty and its parts are kept together. Decide early whether a complete set is worth selling, move anything hazardous off the lower shelves, and let the crew handle rusted or linked units on the day.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup for Metal Shelving",
+    paragraphs: [
+      [
+        "WhatsApp Us a photo of the units and the room they stand in, with your area in Dubai. We can strip and collect the shelving with any other items you are clearing.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+  ],
+  relatedArticles: [
+    "garage-clean-out-dubai",
+    "scrap-metal-removal-dubai",
+    "warehouse-junk-removal-dubai",
+  ],
 };
 
 const officePartitionRemovalDubai: BlogPost = {
-  "slug": "office-partition-removal-dubai",
-  "title": "Office Partition Removal in Dubai: Clearing Screens, Dividers and Cubicles",
-  "excerpt": "How to clear unwanted office partitions, acoustic screens and cubicle dividers in Dubai: unbolting modular panels, wire disconnection, lift bookings and tower clearances.",
-  "seoTitle": "Office Partition Removal Dubai | Screens & Cubicles Pickup",
-  "seoDescription": "Remove office partitions and cubicle screens in Dubai: unbolting modular panels, wire disconnection, lift access and commercial building clearance.",
-  "featuredImage": "/blog/office-partition-removal-dubai-featured.webp",
-  "featuredImageAlt": "Modern open-plan office workstations with modular grey fabric cubicle partition screens and cable raceways before dismantling",
-  "category": "Guides",
-  "tags": [
+  slug: "office-partition-removal-dubai",
+  title: "Office Partition Removal in Dubai: Clearing Screens, Dividers and Cubicles",
+  excerpt:
+    "How to clear unwanted office partitions, acoustic screens and cubicle dividers in Dubai: unbolting modular panels, wire disconnection, lift bookings and tower clearances.",
+  seoTitle: "Office Partition Removal Dubai | Screens & Cubicles Pickup",
+  seoDescription:
+    "Remove office partitions and cubicle screens in Dubai: unbolting modular panels, wire disconnection, lift access and commercial building clearance.",
+  featuredImage: "/blog/office-partition-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Modern open-plan office workstations with modular grey fabric cubicle partition screens and cable raceways before dismantling",
+  category: "Guides",
+  tags: [
     "office partition removal Dubai",
     "office screen disposal",
     "cubicle dismantling Dubai",
-    "commercial office clearance"
+    "commercial office clearance",
   ],
-  "authorId": "editorial-team",
-  "publishedAt": "2026-10-13",
-  "intro": "This guide explains how to clear unwanted office partitions, acoustic desk screens and modular cubicle dividers from commercial premises across Dubai. It covers uncoupling power and data raceways, releasing structural clamps, booking service elevators in commercial towers and handling materials responsibly. Understanding the difference between freestanding demountable furniture and permanent architectural walls prevents costly handover delays.",
-  "quickAnswer": "Office partition removal in Dubai involves unbolting modular acoustic screens, fabric dividers and demountable cubicle panels, disconnecting internal wiring raceways and clearing the components through the service lift. Freestanding and desk-mounted partitions are fully collected; permanent drywall or gypsum demolition is structural work and falls outside standard commercial junk removal.",
-  "body": [
+  authorId: "editorial-team",
+  publishedAt: "2026-10-13",
+  intro:
+    "This guide explains how to clear unwanted office partitions, acoustic desk screens and modular cubicle dividers from commercial premises across Dubai. It covers uncoupling power and data raceways, releasing structural clamps, booking service elevators in commercial towers and handling materials responsibly. Understanding the difference between freestanding demountable furniture and permanent architectural walls prevents costly handover delays.",
+  quickAnswer:
+    "Office partition removal in Dubai involves unbolting modular acoustic screens, fabric dividers and demountable cubicle panels, disconnecting internal wiring raceways and clearing the components through the service lift. Freestanding and desk-mounted partitions are fully collected; permanent drywall or gypsum demolition is structural work and falls outside standard commercial junk removal.",
+  body: [
     {
-      "kind": "h2",
-      "text": "What Counts as Office Partition Removal"
+      kind: "h2",
+      text: "What Counts as Office Partition Removal",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Commercial office spaces across Dubai use various partition systems to separate departments, provide acoustic dampening and run cabling to workstations. Different designs require distinct handling methods during an office cleanout or lease expiry."
-      ]
+      kind: "p",
+      spans: [
+        "Commercial office spaces across Dubai use various partition systems to separate departments, provide acoustic dampening and run cabling to workstations. Different designs require distinct handling methods during an office cleanout or lease expiry.",
+      ],
     },
     {
-      "kind": "groups",
-      "items": [
+      kind: "groups",
+      items: [
         {
-          "label": "Desk-mounted privacy screens",
-          "text": "Fabric-wrapped or acrylic panels clamped or bolted directly to desk frames to provide visual and acoustic separation between staff."
+          label: "Desk-mounted privacy screens",
+          text: "Fabric-wrapped or acrylic panels clamped or bolted directly to desk frames to provide visual and acoustic separation between staff.",
         },
         {
-          "label": "Freestanding floor screens",
-          "text": "Full-height movable acoustic barriers mounted on steel stabilizing feet, commonly rearranged in collaborative zones and phone booths."
+          label: "Freestanding floor screens",
+          text: "Full-height movable acoustic barriers mounted on steel stabilizing feet, commonly rearranged in collaborative zones and phone booths.",
         },
         {
-          "label": "Modular cubicle panel systems",
-          "text": "Interlocking full-height or mid-height panels with internal aluminum raceways carrying power, network data and telephone lines."
+          label: "Modular cubicle panel systems",
+          text: "Interlocking full-height or mid-height panels with internal aluminum raceways carrying power, network data and telephone lines.",
         },
         {
-          "label": "Mobile folding dividers",
-          "text": "Hinged concertina acoustic partitions on castor wheels used to partition training rooms, breakout hubs and flexible meeting suites."
-        }
-      ]
+          label: "Mobile folding dividers",
+          text: "Hinged concertina acoustic partitions on castor wheels used to partition training rooms, breakout hubs and flexible meeting suites.",
+        },
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Fixed gypsum walls, structural drywall studs, glass storefronts fixed to ceiling slabs and brickwork belong to construction and demolition contractors. A furniture clearance crew handles demountable, non-structural office furniture screens that unbolt without damaging base building architecture."
-      ]
+      kind: "p",
+      spans: [
+        "Fixed gypsum walls, structural drywall studs, glass storefronts fixed to ceiling slabs and brickwork belong to construction and demolition contractors. A furniture clearance crew handles demountable, non-structural office furniture screens that unbolt without damaging base building architecture.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "If an office reconfiguration includes clearing other workstation components alongside screens, combining items into a single logistics sweep saves building management fees. Desks, mobile drawer pedestals and ergonomic chairs can exit the floor alongside screen panels in one coordinated load."
-      ]
+      kind: "p",
+      spans: [
+        "If an office reconfiguration includes clearing other workstation components alongside screens, combining items into a single logistics sweep saves building management fees. Desks, mobile drawer pedestals and ergonomic chairs can exit the floor alongside screen panels in one coordinated load.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Unbolting Hardware and Releasing Cabling Raceways"
+      kind: "h2",
+      text: "Unbolting Hardware and Releasing Cabling Raceways",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Modular partitions cannot be forced apart without damaging floor finishes and neighbouring desks. Taking down cubicles requires an orderly sequence to protect the space and salvage reusable frames."
-      ]
+      kind: "p",
+      spans: [
+        "Modular partitions cannot be forced apart without damaging floor finishes and neighbouring desks. Taking down cubicles requires an orderly sequence to protect the space and salvage reusable frames.",
+      ],
     },
     {
-      "kind": "ol",
-      "items": [
+      kind: "ol",
+      items: [
         "Ensure an electrician or IT technician has disconnected and isolated all live power feeds and network cables entering the partition base raceways.",
         "Remove plastic raceway covers and pull redundant patch leads and extension sockets free from the metal conduits.",
         "Unscrew desk mounting brackets and side clamps holding desktop screens to the workstation frames.",
         "Loosen vertical connector posts, hinges and top-cap locking tabs connecting adjacent cubicle panels.",
-        "Stack matching panels flat onto rubber-wheeled furniture dollies and secure small hardware in labelled bags."
-      ]
+        "Stack matching panels flat onto rubber-wheeled furniture dollies and secure small hardware in labelled bags.",
+      ],
     },
     {
-      "kind": "image",
-      "src": "/blog/office-partition-removal-dubai-desk-dividers.webp",
-      "alt": "Row of bench desks fitted with acoustic privacy divider screens and steel under-desk cable management trays",
-      "caption": "Acoustic screens and under-desk cable channels must be detached carefully before bench frames are moved."
+      kind: "image",
+      src: "/blog/office-partition-removal-dubai-desk-dividers.webp",
+      alt: "Row of bench desks fitted with acoustic privacy divider screens and steel under-desk cable management trays",
+      caption:
+        "Acoustic screens and under-desk cable channels must be detached carefully before bench frames are moved.",
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "For companies vacating tenancy space in ",
         {
-          "text": "Business Bay",
-          "href": "/areas/business-bay"
+          text: "Business Bay",
+          href: "/areas/business-bay",
         },
         " or ",
         {
-          "text": "DIFC",
-          "href": "/areas/difc"
+          text: "DIFC",
+          href: "/areas/difc",
         },
         ", leaving orphaned power cords poses an inspection hazard. Our ",
         {
-          "text": "office clearance guide",
-          "href": "/blog/office-clearance-dubai"
+          text: "office clearance guide",
+          href: "/blog/office-clearance-dubai",
         },
-        " details how to coordinate IT decommission work with general furniture removal."
-      ]
-    },
-    {
-      "kind": "p",
-      "spans": [
-        "When unbolting shared screen runs across four-pod or six-pod bench desks, taking down the central spine panel requires two crew members supporting the weight while fasteners are loosened. Dropping an unsupported screen risks cracking the laminate desktop edges below."
-      ]
-    },
-    {
-      "kind": "h2",
-      "text": "Sorting Fabrics, Metals and Acoustic Core Materials"
-    },
-    {
-      "kind": "p",
-      "spans": [
-        "Modern office screens combine multiple materials that must be separated for proper recycling and disposal. Knowing what your partitions contain helps anticipate handling requirements."
-      ]
-    },
-    {
-      "kind": "table",
-      "headers": [
-        "Partition Component",
-        "Primary Material",
-        "Disposal & Recycling Route"
+        " details how to coordinate IT decommission work with general furniture removal.",
       ],
-      "rows": [
+    },
+    {
+      kind: "p",
+      spans: [
+        "When unbolting shared screen runs across four-pod or six-pod bench desks, taking down the central spine panel requires two crew members supporting the weight while fasteners are loosened. Dropping an unsupported screen risks cracking the laminate desktop edges below.",
+      ],
+    },
+    {
+      kind: "h2",
+      text: "Sorting Fabrics, Metals and Acoustic Core Materials",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Modern office screens combine multiple materials that must be separated for proper recycling and disposal. Knowing what your partitions contain helps anticipate handling requirements.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Partition Component", "Primary Material", "Disposal & Recycling Route"],
+      rows: [
         [
           "Screen frames & upright posts",
           "Extruded aluminum",
-          "Metal scrap recovery and smelting facilities"
+          "Metal scrap recovery and smelting facilities",
         ],
         [
           "Foot stabilizers & desk clamps",
           "Pressed steel",
-          "Ferrous scrap recycling with zero landfill impact"
+          "Ferrous scrap recycling with zero landfill impact",
         ],
         [
           "Acoustic core padding",
           "Recycled polyester fiber or mineral wool",
-          "Soundproofing reuse or industrial textile processing"
+          "Soundproofing reuse or industrial textile processing",
         ],
         [
           "Inner panel substrate",
           "Particleboard or honeycomb card",
-          "General timber recovery or secondary board manufacture"
+          "General timber recovery or secondary board manufacture",
         ],
         [
           "Surface covering",
           "Woven synthetic fabric",
-          "Stripped for textile processing or general waste stream"
-        ]
+          "Stripped for textile processing or general waste stream",
+        ],
       ],
-      "caption": "Separating aluminum framing from upholstered cores maximizes metal recovery across Dubai industrial yards."
+      caption:
+        "Separating aluminum framing from upholstered cores maximizes metal recovery across Dubai industrial yards.",
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "High-grade aluminum profiles from commercial partitions hold solid scrap value. Our ",
         {
-          "text": "scrap metal removal guide",
-          "href": "/blog/scrap-metal-removal-dubai"
+          text: "scrap metal removal guide",
+          href: "/blog/scrap-metal-removal-dubai",
         },
-        " explains how commercial recyclers grade non-ferrous office metals."
-      ]
+        " explains how commercial recyclers grade non-ferrous office metals.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Where screens remain clean and free from fabric tears, offering complete panels to growing startups or co-working operators extends their lifecycle. However, proprietary mounting brackets must remain intact, as third-party buyers rarely source obsolete hardware clips."
-      ]
+      kind: "p",
+      spans: [
+        "Where screens remain clean and free from fabric tears, offering complete panels to growing startups or co-working operators extends their lifecycle. However, proprietary mounting brackets must remain intact, as third-party buyers rarely source obsolete hardware clips.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Building Logistics in Dubai Commercial Towers"
+      kind: "h2",
+      text: "Building Logistics in Dubai Commercial Towers",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Removing bulky office partitions from high-rise commercial towers requires strict adherence to property management protocols. Most business towers do not permit moving materials through main guest lobbies."
-      ]
+      kind: "p",
+      spans: [
+        "Removing bulky office partitions from high-rise commercial towers requires strict adherence to property management protocols. Most business towers do not permit moving materials through main guest lobbies.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Commercial towers in ",
         {
-          "text": "Downtown Dubai",
-          "href": "/areas/downtown-dubai"
+          text: "Downtown Dubai",
+          href: "/areas/downtown-dubai",
         },
         " and ",
         {
-          "text": "JLT",
-          "href": "/areas/jlt"
+          text: "JLT",
+          href: "/areas/jlt",
         },
-        " mandate advance loading dock reservations and dedicated service lift bookings. Security teams will inspect protective wall pads inside the lift cabin and require contractor access permits with valid public liability coverage before work starts."
-      ]
+        " mandate advance loading dock reservations and dedicated service lift bookings. Security teams will inspect protective wall pads inside the lift cabin and require contractor access permits with valid public liability coverage before work starts.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Operating after business hours or during weekend windows prevents hallway congestion and elevator contention with office workers. For complete business relocations, coordinating partition clearance alongside our ",
         {
-          "text": "office furniture removal",
-          "href": "/services/furniture-removal-dubai"
+          text: "office furniture removal",
+          href: "/services/furniture-removal-dubai",
         },
-        " keeps the clearance window tight."
-      ]
+        " keeps the clearance window tight.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Facilities managers should confirm clearance heights in service basements. Standard three-ton collection trucks require at least 2.6 metres of headroom to reach loading docks, while underground bays with lower clearance require specialized low-profile vehicles."
-      ]
+      kind: "p",
+      spans: [
+        "Facilities managers should confirm clearance heights in service basements. Standard three-ton collection trucks require at least 2.6 metres of headroom to reach loading docks, while underground bays with lower clearance require specialized low-profile vehicles.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Protecting Raised Access Floors and Finishes"
+      kind: "h2",
+      text: "Protecting Raised Access Floors and Finishes",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Office partitions often sit across raised floor tiles housing sub-floor cabling and ventilation. Dragging unbolted metal feet across commercial carpet tiles leaves gouges that trigger tenant security deposit deductions."
-      ]
+      kind: "p",
+      spans: [
+        "Office partitions often sit across raised floor tiles housing sub-floor cabling and ventilation. Dragging unbolted metal feet across commercial carpet tiles leaves gouges that trigger tenant security deposit deductions.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Crews use dollies fitted with soft non-marking polyurethane wheels to roll panels smoothly across floor seams. Where partitions were fixed into floor boxes or carpet tracks, fixing holes should be vacuumed and checked against lease reinstatement terms. Reviewing our ",
         {
-          "text": "commercial junk removal",
-          "href": "/services/junk-removal-dubai"
+          text: "commercial junk removal",
+          href: "/services/junk-removal-dubai",
         },
-        " process helps facilities managers prepare smooth handovers."
-      ]
+        " process helps facilities managers prepare smooth handovers.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Wall finishes also need consideration when removing full-height divider runs. If acoustic seals were compressed against painted drywall columns, removing them gently prevents peeling paint layers that would require plaster touch-ups before final handover inspections."
-      ]
+      kind: "p",
+      spans: [
+        "Wall finishes also need consideration when removing full-height divider runs. If acoustic seals were compressed against painted drywall columns, removing them gently prevents peeling paint layers that would require plaster touch-ups before final handover inspections.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "What to Prepare Before Booking Partition Removal"
+      kind: "h2",
+      text: "What to Prepare Before Booking Partition Removal",
     },
     {
-      "kind": "ul",
-      "items": [
+      kind: "ul",
+      items: [
         "Count the total number of floor-standing partitions and desk-mounted screens to be removed.",
         "Note partition heights, widths and whether panels interlock or stand independently.",
         "Confirm that all electrical feeds, data cables and monitor arms have been safely disconnected.",
         "Check building management requirements for loading bay passes, service elevator timing and insurance forms.",
-        "Specify whether accompanying workstation desks, pedestals or meeting chairs go in the same collection load."
-      ]
+        "Specify whether accompanying workstation desks, pedestals or meeting chairs go in the same collection load.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Consolidating partition dismantling with general ",
         {
-          "text": "waste removal",
-          "href": "/services/waste-removal-dubai"
+          text: "waste removal",
+          href: "/services/waste-removal-dubai",
         },
-        " ensures that redundant cabling, packaging and broken furniture leave the floor in a single coordinated logistics operation."
-      ]
-    }
+        " ensures that redundant cabling, packaging and broken furniture leave the floor in a single coordinated logistics operation.",
+      ],
+    },
   ],
-  "keyTakeaways": [
+  keyTakeaways: [
     "Freestanding screens and modular cubicles are collected; permanent architectural drywall is excluded.",
     "Internal electrical feeds and network wiring must be isolated and unplugged prior to dismantling.",
     "Aluminum uprights and steel clamps are separated for commercial metal scrap recycling.",
-    "Commercial towers require loading bay reservations and service lift bookings for bulk transport."
+    "Commercial towers require loading bay reservations and service lift bookings for bulk transport.",
   ],
-  "faqs": [
+  faqs: [
     {
-      "q": "Can you dismantle desk-mounted partition screens?",
-      "a": "Yes. Crews release the clamps, unbolt under-desk brackets and detach desk-mounted privacy dividers on site so they travel flat."
+      q: "Can you dismantle desk-mounted partition screens?",
+      a: "Yes. Crews release the clamps, unbolt under-desk brackets and detach desk-mounted privacy dividers on site so they travel flat.",
     },
     {
-      "q": "Do you remove drywall or permanent office partitions?",
-      "a": "No. Permanent gypsum walls, stud drywall and structural partitions are construction and demolition work. We collect demountable and freestanding office partition furniture."
+      q: "Do you remove drywall or permanent office partitions?",
+      a: "No. Permanent gypsum walls, stud drywall and structural partitions are construction and demolition work. We collect demountable and freestanding office partition furniture.",
     },
     {
-      "q": "Can fabric partition panels be recycled in Dubai?",
-      "a": "The aluminum frames and steel feet are recycled through scrap facilities, while fabric-covered boards are routed through appropriate commercial sorting streams."
+      q: "Can fabric partition panels be recycled in Dubai?",
+      a: "The aluminum frames and steel feet are recycled through scrap facilities, while fabric-covered boards are routed through appropriate commercial sorting streams.",
     },
     {
-      "q": "How are cables inside partition raceways handled?",
-      "a": "All live electrical feeds must be disconnected by your building engineer beforehand. Crews can then pull redundant data cords free and pack them for e-waste disposal."
+      q: "How are cables inside partition raceways handled?",
+      a: "All live electrical feeds must be disconnected by your building engineer beforehand. Crews can then pull redundant data cords free and pack them for e-waste disposal.",
     },
     {
-      "q": "Do we need building management approval to remove partitions?",
-      "a": "Yes. Most commercial towers in Dubai require an approved work permit, loading bay booking and service elevator reservation before bulk panels can be moved."
+      q: "Do we need building management approval to remove partitions?",
+      a: "Yes. Most commercial towers in Dubai require an approved work permit, loading bay booking and service elevator reservation before bulk panels can be moved.",
     },
     {
-      "q": "How long does an office partition clearance take?",
-      "a": "Small offices with 10 to 15 screens are typically cleared within two hours, while multi-bay cubicle floors with dozens of interconnected panels can take half a day."
-    }
+      q: "How long does an office partition clearance take?",
+      a: "Small offices with 10 to 15 screens are typically cleared within two hours, while multi-bay cubicle floors with dozens of interconnected panels can take half a day.",
+    },
   ],
-  "finalThoughts": [
+  finalThoughts: [
     [
-      "Clearing office partitions smoothly comes down to verifying electrical disconnections in advance, protecting raised flooring during removal and booking dedicated service elevator slots. With panels unbolted and hardware bagged, commercial spaces can be restored for lease handover without disruption."
-    ]
+      "Clearing office partitions smoothly comes down to verifying electrical disconnections in advance, protecting raised flooring during removal and booking dedicated service elevator slots. With panels unbolted and hardware bagged, commercial spaces can be restored for lease handover without disruption.",
+    ],
   ],
-  "cta": {
-    "heading": "Book a Pickup for Office Partitions",
-    "paragraphs": [
+  cta: {
+    heading: "Book a Pickup for Office Partitions",
+    paragraphs: [
       [
-        "WhatsApp Us photos of your office partitions, total panel counts and building location in Dubai. Our team can coordinate prompt collection during or after business hours."
-      ]
-    ]
+        "WhatsApp Us photos of your office partitions, total panel counts and building location in Dubai. Our team can coordinate prompt collection during or after business hours.",
+      ],
+    ],
   },
-  "relatedServices": [
+  relatedServices: [
     {
-      "anchor": "Junk Removal Dubai",
-      "slug": "junk-removal-dubai"
+      anchor: "Junk Removal Dubai",
+      slug: "junk-removal-dubai",
     },
     {
-      "anchor": "Furniture Removal Dubai",
-      "slug": "furniture-removal-dubai"
+      anchor: "Furniture Removal Dubai",
+      slug: "furniture-removal-dubai",
     },
     {
-      "anchor": "Waste Removal Dubai",
-      "slug": "waste-removal-dubai"
+      anchor: "Waste Removal Dubai",
+      slug: "waste-removal-dubai",
     },
     {
-      "anchor": "Same Day Junk Removal Dubai",
-      "slug": "same-day-junk-removal-dubai"
-    }
+      anchor: "Same Day Junk Removal Dubai",
+      slug: "same-day-junk-removal-dubai",
+    },
   ],
-  "relatedAreas": [
+  relatedAreas: [
     {
-      "anchor": "Business Bay",
-      "slug": "business-bay"
+      anchor: "Business Bay",
+      slug: "business-bay",
     },
     {
-      "anchor": "DIFC",
-      "slug": "difc"
+      anchor: "DIFC",
+      slug: "difc",
     },
     {
-      "anchor": "Downtown Dubai",
-      "slug": "downtown-dubai"
+      anchor: "Downtown Dubai",
+      slug: "downtown-dubai",
     },
     {
-      "anchor": "JLT",
-      "slug": "jlt"
-    }
+      anchor: "JLT",
+      slug: "jlt",
+    },
   ],
-  "relatedArticles": [
+  relatedArticles: [
     "office-junk-removal-dubai",
     "office-clearance-dubai",
-    "scrap-metal-removal-dubai"
-  ]
+    "scrap-metal-removal-dubai",
+  ],
 };
 
 const bicycleDisposalDubai: BlogPost = {
-  "slug": "bicycle-disposal-dubai",
-  "title": "Bicycle Disposal in Dubai: Clearing Old, Outgrown and Broken Bikes",
-  "excerpt": "How to dispose of old, broken or outgrown bicycles in Dubai: sorting balcony rust, communal rack clearouts, donation routes and scrap metal recovery.",
-  "seoTitle": "Bicycle Disposal Dubai | Old & Broken Bike Removal Guide",
-  "seoDescription": "How to dispose of old, broken or outgrown bicycles in Dubai: sorting balcony rust, communal rack clearouts, donation routes and scrap metal recovery.",
-  "featuredImage": "/blog/bicycle-disposal-dubai-featured.webp",
-  "featuredImageAlt": "Apartment balcony with discarded drying racks, planters, and stored household items where outdoor equipment and bicycles accumulate",
-  "category": "Guides",
-  "tags": [
+  slug: "bicycle-disposal-dubai",
+  title: "Bicycle Disposal in Dubai: Clearing Old, Outgrown and Broken Bikes",
+  excerpt:
+    "How to dispose of old, broken or outgrown bicycles in Dubai: sorting balcony rust, communal rack clearouts, donation routes and scrap metal recovery.",
+  seoTitle: "Bicycle Disposal Dubai | Old & Broken Bike Removal Guide",
+  seoDescription:
+    "How to dispose of old, broken or outgrown bicycles in Dubai: sorting balcony rust, communal rack clearouts, donation routes and scrap metal recovery.",
+  featuredImage: "/blog/bicycle-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Apartment balcony with discarded drying racks, planters, and stored household items where outdoor equipment and bicycles accumulate",
+  category: "Guides",
+  tags: [
     "bicycle disposal Dubai",
     "bike removal Dubai",
     "old bicycle recycling",
-    "balcony clutter clearance"
+    "balcony clutter clearance",
   ],
-  "authorId": "editorial-team",
-  "publishedAt": "2026-10-13",
-  "intro": "This guide covers how to dispose of old, outgrown or weathered bicycles from apartments and villas across Dubai. From sun-damaged tires on humid balconies to abandoned bikes in residential basement parking racks, we explain how to inspect condition, explore donation avenues, recycle metal frames and book reliable collection. Clearing outdoor gear safely keeps storage areas tidy and complies with residential community regulations.",
-  "quickAnswer": "To dispose of a bicycle in Dubai, check whether the frame, brakes and gears still function. Sound bicycles can be donated to charity drives or community workers, while rust-damaged or bent frames go for scrap metal recycling. For apartment towers and villas, book a bulky collection rather than abandoning bikes in bin rooms.",
-  "body": [
+  authorId: "editorial-team",
+  publishedAt: "2026-10-13",
+  intro:
+    "This guide covers how to dispose of old, outgrown or weathered bicycles from apartments and villas across Dubai. From sun-damaged tires on humid balconies to abandoned bikes in residential basement parking racks, we explain how to inspect condition, explore donation avenues, recycle metal frames and book reliable collection. Clearing outdoor gear safely keeps storage areas tidy and complies with residential community regulations.",
+  quickAnswer:
+    "To dispose of a bicycle in Dubai, check whether the frame, brakes and gears still function. Sound bicycles can be donated to charity drives or community workers, while rust-damaged or bent frames go for scrap metal recycling. For apartment towers and villas, book a bulky collection rather than abandoning bikes in bin rooms.",
+  body: [
     {
-      "kind": "h2",
-      "text": "Types of Bicycles Collected from Dubai Homes"
+      kind: "h2",
+      text: "Types of Bicycles Collected from Dubai Homes",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Bicycles serve various roles in Dubai households, from weekend leisure on coastal tracks to daily commuting and children's recreation. When space runs short, different styles demand tailored disposal approaches."
-      ]
+      kind: "p",
+      spans: [
+        "Bicycles serve various roles in Dubai households, from weekend leisure on coastal tracks to daily commuting and children's recreation. When space runs short, different styles demand tailored disposal approaches.",
+      ],
     },
     {
-      "kind": "groups",
-      "items": [
+      kind: "groups",
+      items: [
         {
-          "label": "Children's balance and pedal bikes",
-          "text": "Quickly outgrown bikes that often remain in sound mechanical condition, making them prime candidates for charitable donation."
+          label: "Children's balance and pedal bikes",
+          text: "Quickly outgrown bikes that often remain in sound mechanical condition, making them prime candidates for charitable donation.",
         },
         {
-          "label": "Commuter and road bicycles",
-          "text": "Alloy or steel frame cycles with multi-speed gear sets, often stored on balconies or in shared basement racks."
+          label: "Commuter and road bicycles",
+          text: "Alloy or steel frame cycles with multi-speed gear sets, often stored on balconies or in shared basement racks.",
         },
         {
-          "label": "Stationary exercise and spin bikes",
-          "text": "Heavy indoor fitness equipment featuring weighted flywheels, digital consoles and tension cables."
+          label: "Stationary exercise and spin bikes",
+          text: "Heavy indoor fitness equipment featuring weighted flywheels, digital consoles and tension cables.",
         },
         {
-          "label": "Mountain bikes and beach cruisers",
-          "text": "Wide-tire leisure cycles with suspension forks that frequently suffer chain and bearing corrosion from coastal humidity."
-        }
-      ]
+          label: "Mountain bikes and beach cruisers",
+          text: "Wide-tire leisure cycles with suspension forks that frequently suffer chain and bearing corrosion from coastal humidity.",
+        },
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Standard bicycle pickups can include loose helmets, floor pumps, child carrier seats, wall hanging hooks and spare wheels. Bundling these items with our general ",
         {
-          "text": "house clearance",
-          "href": "/services/house-clearance-dubai"
+          text: "house clearance",
+          href: "/services/house-clearance-dubai",
         },
-        " clears cluttered utility rooms in one sweep."
-      ]
+        " clears cluttered utility rooms in one sweep.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Electric scooters and e-bikes with lithium batteries require checking that power cells are intact. If batteries are damaged, they follow specialized battery recycling rather than standard scrap processing."
-      ]
+      kind: "p",
+      spans: [
+        "Electric scooters and e-bikes with lithium batteries require checking that power cells are intact. If batteries are damaged, they follow specialized battery recycling rather than standard scrap processing.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Balcony Rust and Desert Sun: Evaluating Bike Condition"
+      kind: "h2",
+      text: "Balcony Rust and Desert Sun: Evaluating Bike Condition",
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Dubai's unique environment places severe stress on bicycles stored outdoors. High summer heat degrades rubber compounds, while coastal humidity in ",
         {
-          "text": "Dubai Marina",
-          "href": "/areas/dubai-marina"
+          text: "Dubai Marina",
+          href: "/areas/dubai-marina",
         },
         " and ",
         {
-          "text": "Palm Jumeirah",
-          "href": "/areas/palm-jumeirah"
+          text: "Palm Jumeirah",
+          href: "/areas/palm-jumeirah",
         },
-        " accelerates metallic oxidisation."
-      ]
+        " accelerates metallic oxidisation.",
+      ],
     },
     {
-      "kind": "table",
-      "headers": [
-        "Condition Tier",
-        "Physical Symptoms",
-        "Recommended Pathway"
-      ],
-      "rows": [
+      kind: "table",
+      headers: ["Condition Tier", "Physical Symptoms", "Recommended Pathway"],
+      rows: [
         [
           "Fully rideable",
           "True wheels, smooth gearing, responsive brakes, intact chain",
-          "Pass along to colleagues, domestic staff or charitable donation"
+          "Pass along to colleagues, domestic staff or charitable donation",
         ],
         [
           "Minor repairs needed",
           "Flat tubes, surface rust on chain, weathered handlebar grips",
-          "Donate to community maintenance teams or charity bike workshops"
+          "Donate to community maintenance teams or charity bike workshops",
         ],
         [
           "Severely corroded",
           "Frozen gear shifters, cracked frame welds, crumbling perished tires",
-          "Direct scrap metal collection for aluminum and steel sorting"
+          "Direct scrap metal collection for aluminum and steel sorting",
         ],
         [
           "Stationary spin bike",
           "Heavy cast-iron flywheel, seized resistance knob, dead display",
-          "Bulky appliance pickup with scrap recovery for dense metal parts"
-        ]
+          "Bulky appliance pickup with scrap recovery for dense metal parts",
+        ],
       ],
-      "caption": "Evaluating frame and mechanical integrity determines whether an unwanted bicycle can be refurbished or scrapped."
+      caption:
+        "Evaluating frame and mechanical integrity determines whether an unwanted bicycle can be refurbished or scrapped.",
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Leaving rusted bicycles on apartment balconies violates many community appearance guidelines. Our ",
         {
-          "text": "balcony junk removal guide",
-          "href": "/blog/balcony-junk-removal-dubai"
+          text: "balcony junk removal guide",
+          href: "/blog/balcony-junk-removal-dubai",
         },
-        " highlights how clear balconies prevent management notices."
-      ]
+        " highlights how clear balconies prevent management notices.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Bicycles stored near villa pools also encounter chlorine vapour, which pits aluminum rims and weakens spoke nipples. If a wheel wobbles noticeably or spokes have snapped from corrosion, riding the cycle becomes unsafe and recycling the frame is the sensible choice."
-      ]
+      kind: "p",
+      spans: [
+        "Bicycles stored near villa pools also encounter chlorine vapour, which pits aluminum rims and weakens spoke nipples. If a wheel wobbles noticeably or spokes have snapped from corrosion, riding the cycle becomes unsafe and recycling the frame is the sensible choice.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Donation Pathways for Working Bicycles"
+      kind: "h2",
+      text: "Donation Pathways for Working Bicycles",
     },
     {
-      "kind": "p",
-      "spans": [
-        "If a bicycle still rolls cleanly and stops reliably, passing it forward prevents unnecessary waste and supports individuals who depend on two-wheeled transport. Donating a usable bicycle provides direct practical benefit."
-      ]
+      kind: "p",
+      spans: [
+        "If a bicycle still rolls cleanly and stops reliably, passing it forward prevents unnecessary waste and supports individuals who depend on two-wheeled transport. Donating a usable bicycle provides direct practical benefit.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Building security personnel, landscape maintenance staff and facility cleaners frequently welcome dependable bicycles for commuting between work sites and staff accommodation. Before handing a bicycle over, wipe down accumulated desert sand, pump up the tires and ensure the brake cables engage securely."
-      ]
+      kind: "p",
+      spans: [
+        "Building security personnel, landscape maintenance staff and facility cleaners frequently welcome dependable bicycles for commuting between work sites and staff accommodation. Before handing a bicycle over, wipe down accumulated desert sand, pump up the tires and ensure the brake cables engage securely.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "For outgrown children's cycles, our ",
         {
-          "text": "toy recycling and donation guide",
-          "href": "/blog/toy-recycling-and-donation-dubai"
+          text: "toy recycling and donation guide",
+          href: "/blog/toy-recycling-and-donation-dubai",
         },
-        " outlines how community sports clubs and non-profit donation drives collect recreational goods."
-      ]
+        " outlines how community sports clubs and non-profit donation drives collect recreational goods.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Communal Bike Rack Clearouts in Apartment Towers"
+      kind: "h2",
+      text: "Communal Bike Rack Clearouts in Apartment Towers",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Basement parking garages and podium courtyards across Dubai towers often contain communal bike racks clogged with forgotten bicycles left behind by relocated tenants. These abandoned frames create hazards and reduce rack availability."
-      ]
+      kind: "p",
+      spans: [
+        "Basement parking garages and podium courtyards across Dubai towers often contain communal bike racks clogged with forgotten bicycles left behind by relocated tenants. These abandoned frames create hazards and reduce rack availability.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Owners associations and building management companies typically place audit tags on stationary bikes, giving residents a two-week notice period to claim their property. After the deadline expires, uncollected bicycles must be removed as a batch. Professional teams can clear tagged racks cleanly, hauling scrap frames and transferring viable bikes according to building guidelines."
-      ]
+      kind: "p",
+      spans: [
+        "Owners associations and building management companies typically place audit tags on stationary bikes, giving residents a two-week notice period to claim their property. After the deadline expires, uncollected bicycles must be removed as a batch. Professional teams can clear tagged racks cleanly, hauling scrap frames and transferring viable bikes according to building guidelines.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Residents clearing belongings before international flights should plan disposal well ahead of lease termination. Check our ",
         {
-          "text": "moving day waste disposal guide",
-          "href": "/blog/moving-day-waste-disposal-dubai"
+          text: "moving day waste disposal guide",
+          href: "/blog/moving-day-waste-disposal-dubai",
         },
-        " to avoid leaving unclaimed gear in parking areas."
-      ]
+        " to avoid leaving unclaimed gear in parking areas.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Step-by-Step Preparation for a Bike Pickup"
+      kind: "h2",
+      text: "Step-by-Step Preparation for a Bike Pickup",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Preparing an unwanted bicycle before collection ensures swift, courteous service whether you live in a multi-story apartment or a gated villa estate."
-      ]
+      kind: "p",
+      spans: [
+        "Preparing an unwanted bicycle before collection ensures swift, courteous service whether you live in a multi-story apartment or a gated villa estate.",
+      ],
     },
     {
-      "kind": "ol",
-      "items": [
+      kind: "ol",
+      items: [
         "Remove personal accessories including water bottles, clip-on tool bags, bike computers and high-visibility lights.",
         "Unlock the bicycle from ground anchors, wall brackets or communal railings and retrieve all padlocks.",
         "Detach bulky child seats or front baskets if they are being passed to friends separately.",
         "Wipe loose dust and grease off the chain and frame tubes so handlers can load the bike cleanly.",
-        "Move the bicycle to the villa driveway or apartment entrance ready for collection by the crew."
-      ]
+        "Move the bicycle to the villa driveway or apartment entrance ready for collection by the crew.",
+      ],
     },
     {
-      "kind": "image",
-      "src": "/blog/bicycle-disposal-dubai-garage-storage.webp",
-      "alt": "Cleared residential garage with swept concrete floor and wall shelving where stored bicycles and outdoor sports kit are kept",
-      "caption": "Clearing out unused bicycles from residential garages restores space for cars and organized storage."
+      kind: "image",
+      src: "/blog/bicycle-disposal-dubai-garage-storage.webp",
+      alt: "Cleared residential garage with swept concrete floor and wall shelving where stored bicycles and outdoor sports kit are kept",
+      caption:
+        "Clearing out unused bicycles from residential garages restores space for cars and organized storage.",
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "In gated communities like ",
         {
-          "text": "The Springs",
-          "href": "/areas/the-springs"
+          text: "The Springs",
+          href: "/areas/the-springs",
         },
         " or ",
         {
-          "text": "JVC",
-          "href": "/areas/jvc"
+          text: "JVC",
+          href: "/areas/jvc",
         },
         ", having items positioned by the garage enables collection within minutes. Reviewing our ",
         {
-          "text": "residential junk removal",
-          "href": "/services/junk-removal-dubai"
+          text: "residential junk removal",
+          href: "/services/junk-removal-dubai",
         },
-        " options explains vehicle capacities."
-      ]
+        " options explains vehicle capacities.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "When moving bicycles out of high-rise apartment towers, wheeling the cycle through carpeted common hallways requires clean tires to avoid leaving black rubber scuff marks on baseboards."
-      ]
+      kind: "p",
+      spans: [
+        "When moving bicycles out of high-rise apartment towers, wheeling the cycle through carpeted common hallways requires clean tires to avoid leaving black rubber scuff marks on baseboards.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "What to Tell the Clearance Crew Before Arrival"
+      kind: "h2",
+      text: "What to Tell the Clearance Crew Before Arrival",
     },
     {
-      "kind": "ul",
-      "items": [
+      kind: "ul",
+      items: [
         "Send a clear photo of the bicycle showing its general condition and whether tires are flat.",
         "Indicate the total quantity of bicycles and outdoor items going in the same pickup.",
         "Specify whether the bicycle is located in an apartment unit, a basement parking bay or a villa garden.",
         "Mention if heavy stationary exercise bikes or treadmills are included in the collection.",
-        "Provide your gate access code or building security contact for smooth entry."
-      ]
+        "Provide your gate access code or building security contact for smooth entry.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Scheduling an on-demand ",
         {
-          "text": "same-day junk removal",
-          "href": "/services/same-day-junk-removal-dubai"
+          text: "same-day junk removal",
+          href: "/services/same-day-junk-removal-dubai",
         },
-        " visit is ideal when move-out deadlines require prompt clearance without leaving scrap by communal waste bins."
-      ]
-    }
+        " visit is ideal when move-out deadlines require prompt clearance without leaving scrap by communal waste bins.",
+      ],
+    },
   ],
-  "keyTakeaways": [
+  keyTakeaways: [
     "Sound bicycles can be donated to community workers or charitable drives instead of scrapped.",
     "Sun exposure and coastal humidity damage tires, chains and brake cables over prolonged outdoor storage.",
     "Communal bike rack audits in apartment towers require advance tagging before bulk collection.",
-    "Stationary exercise bikes feature heavy cast flywheels and qualify for bulky fitness equipment collection."
+    "Stationary exercise bikes feature heavy cast flywheels and qualify for bulky fitness equipment collection.",
   ],
-  "faqs": [
+  faqs: [
     {
-      "q": "Can you collect a bicycle from an apartment balcony?",
-      "a": "Yes. Our team can enter your apartment, carry the bicycle off the balcony and navigate it down through the service elevator."
+      q: "Can you collect a bicycle from an apartment balcony?",
+      a: "Yes. Our team can enter your apartment, carry the bicycle off the balcony and navigate it down through the service elevator.",
     },
     {
-      "q": "What happens to bicycles that cannot be repaired?",
-      "a": "Corroded and damaged bikes are dismantled so steel and aluminum frame elements can be diverted to licensed metal scrap recyclers."
+      q: "What happens to bicycles that cannot be repaired?",
+      a: "Corroded and damaged bikes are dismantled so steel and aluminum frame elements can be diverted to licensed metal scrap recyclers.",
     },
     {
-      "q": "Can abandoned bicycles in a tower rack be cleared?",
-      "a": "Yes. Building management companies and owners associations frequently book our team to clear tagged, unclaimed bikes from basement racks."
+      q: "Can abandoned bicycles in a tower rack be cleared?",
+      a: "Yes. Building management companies and owners associations frequently book our team to clear tagged, unclaimed bikes from basement racks.",
     },
     {
-      "q": "Do I need to remove child seats or baskets before collection?",
-      "a": "Only if you intend to keep them. If they are no longer wanted, our team can collect child carriers, baskets and helmets alongside the bicycle."
+      q: "Do I need to remove child seats or baskets before collection?",
+      a: "Only if you intend to keep them. If they are no longer wanted, our team can collect child carriers, baskets and helmets alongside the bicycle.",
     },
     {
-      "q": "Can you take stationary exercise bikes as well as road bikes?",
-      "a": "Yes. We collect heavy spin bikes, exercise cycles, ellipticals and treadmills along with standard outdoor bicycles in the same load."
+      q: "Can you take stationary exercise bikes as well as road bikes?",
+      a: "Yes. We collect heavy spin bikes, exercise cycles, ellipticals and treadmills along with standard outdoor bicycles in the same load.",
     },
     {
-      "q": "How quickly can a bicycle collection be scheduled in Dubai?",
-      "a": "Collection can often be arranged on the same day or scheduled for a specific time window that fits your building move-out schedule."
-    }
+      q: "How quickly can a bicycle collection be scheduled in Dubai?",
+      a: "Collection can often be arranged on the same day or scheduled for a specific time window that fits your building move-out schedule.",
+    },
   ],
-  "finalThoughts": [
+  finalThoughts: [
     [
-      "Disposing of an old bicycle in Dubai is straightforward once you separate working cycles from severely weathered frames. Donating usable bikes helps the local community, while responsible scrap collection keeps metal out of desert landfills."
-    ]
+      "Disposing of an old bicycle in Dubai is straightforward once you separate working cycles from severely weathered frames. Donating usable bikes helps the local community, while responsible scrap collection keeps metal out of desert landfills.",
+    ],
   ],
-  "cta": {
-    "heading": "Arrange Collection for Your Old Bicycle",
-    "paragraphs": [
+  cta: {
+    heading: "Arrange Collection for Your Old Bicycle",
+    paragraphs: [
       [
-        "WhatsApp Us a photo of your bicycle, your building or community name in Dubai, and our team will collect it swiftly from your apartment, garage or parking bay."
-      ]
-    ]
+        "WhatsApp Us a photo of your bicycle, your building or community name in Dubai, and our team will collect it swiftly from your apartment, garage or parking bay.",
+      ],
+    ],
   },
-  "relatedServices": [
+  relatedServices: [
     {
-      "anchor": "Junk Removal Dubai",
-      "slug": "junk-removal-dubai"
+      anchor: "Junk Removal Dubai",
+      slug: "junk-removal-dubai",
     },
     {
-      "anchor": "House Clearance Dubai",
-      "slug": "house-clearance-dubai"
+      anchor: "House Clearance Dubai",
+      slug: "house-clearance-dubai",
     },
     {
-      "anchor": "Same Day Junk Removal Dubai",
-      "slug": "same-day-junk-removal-dubai"
+      anchor: "Same Day Junk Removal Dubai",
+      slug: "same-day-junk-removal-dubai",
     },
     {
-      "anchor": "Waste Removal Dubai",
-      "slug": "waste-removal-dubai"
-    }
+      anchor: "Waste Removal Dubai",
+      slug: "waste-removal-dubai",
+    },
   ],
-  "relatedAreas": [
+  relatedAreas: [
     {
-      "anchor": "Dubai Marina",
-      "slug": "dubai-marina"
+      anchor: "Dubai Marina",
+      slug: "dubai-marina",
     },
     {
-      "anchor": "Palm Jumeirah",
-      "slug": "palm-jumeirah"
+      anchor: "Palm Jumeirah",
+      slug: "palm-jumeirah",
     },
     {
-      "anchor": "JVC",
-      "slug": "jvc"
+      anchor: "JVC",
+      slug: "jvc",
     },
     {
-      "anchor": "The Springs",
-      "slug": "the-springs"
-    }
+      anchor: "The Springs",
+      slug: "the-springs",
+    },
   ],
-  "relatedArticles": [
+  relatedArticles: [
     "balcony-junk-removal-dubai",
     "scrap-metal-removal-dubai",
-    "toy-recycling-and-donation-dubai"
-  ]
+    "toy-recycling-and-donation-dubai",
+  ],
 };
 
 const christmasTreeDisposalDubai: BlogPost = {
-  "slug": "christmas-tree-disposal-dubai",
-  "title": "Christmas Tree Disposal in Dubai: Clearing Real and Artificial Trees",
-  "excerpt": "How to dispose of real and artificial Christmas trees in Dubai: avoiding needle mess, elevator rules, seasonal green waste collection and box storage.",
-  "seoTitle": "Christmas Tree Disposal Dubai | Holiday Tree Removal Guide",
-  "seoDescription": "How to dispose of real and artificial Christmas trees in Dubai: avoiding needle mess, elevator rules, seasonal green waste collection and box storage.",
-  "featuredImage": "/blog/christmas-tree-disposal-dubai-featured.webp",
-  "featuredImageAlt": "Fresh cut evergreen branches and woody garden prunings piled for green waste collection and composting",
-  "category": "Guides",
-  "tags": [
+  slug: "christmas-tree-disposal-dubai",
+  title: "Christmas Tree Disposal in Dubai: Clearing Real and Artificial Trees",
+  excerpt:
+    "How to dispose of real and artificial Christmas trees in Dubai: avoiding needle mess, elevator rules, seasonal green waste collection and box storage.",
+  seoTitle: "Christmas Tree Disposal Dubai | Holiday Tree Removal Guide",
+  seoDescription:
+    "How to dispose of real and artificial Christmas trees in Dubai: avoiding needle mess, elevator rules, seasonal green waste collection and box storage.",
+  featuredImage: "/blog/christmas-tree-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Fresh cut evergreen branches and woody garden prunings piled for green waste collection and composting",
+  category: "Guides",
+  tags: [
     "Christmas tree disposal Dubai",
     "holiday tree removal",
     "artificial tree disposal",
-    "seasonal green waste Dubai"
+    "seasonal green waste Dubai",
   ],
-  "authorId": "editorial-team",
-  "publishedAt": "2026-10-13",
-  "intro": "This guide explains how to dispose of real and artificial Christmas trees after the holiday season across Dubai. It covers managing needle drop inside apartment buildings, complying with tower waste guidelines, routing natural pines toward green waste composting facilities and dismantling broken artificial trees. Taking simple precautions prevents hallway litter and protects delicate finishes during post-festive cleanouts.",
-  "quickAnswer": "Christmas tree disposal in Dubai involves stripping all ornaments, lights and tinsel, then wrapping real dried trees in a sheet to stop needle scatter through hallways and lifts. Real pine trees are routed to green waste composting facilities, while broken artificial metal and plastic trees go to general bulky clearance.",
-  "body": [
+  authorId: "editorial-team",
+  publishedAt: "2026-10-13",
+  intro:
+    "This guide explains how to dispose of real and artificial Christmas trees after the holiday season across Dubai. It covers managing needle drop inside apartment buildings, complying with tower waste guidelines, routing natural pines toward green waste composting facilities and dismantling broken artificial trees. Taking simple precautions prevents hallway litter and protects delicate finishes during post-festive cleanouts.",
+  quickAnswer:
+    "Christmas tree disposal in Dubai involves stripping all ornaments, lights and tinsel, then wrapping real dried trees in a sheet to stop needle scatter through hallways and lifts. Real pine trees are routed to green waste composting facilities, while broken artificial metal and plastic trees go to general bulky clearance.",
+  body: [
     {
-      "kind": "h2",
-      "text": "Real Trees vs Artificial Trees: Different Disposal Paths"
+      kind: "h2",
+      text: "Real Trees vs Artificial Trees: Different Disposal Paths",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Holiday celebrations in Dubai feature both fresh imported conifers and modular artificial trees. When January arrives, their physical construction dictates entirely separate disposal and recycling channels."
-      ]
+      kind: "p",
+      spans: [
+        "Holiday celebrations in Dubai feature both fresh imported conifers and modular artificial trees. When January arrives, their physical construction dictates entirely separate disposal and recycling channels.",
+      ],
     },
     {
-      "kind": "groups",
-      "items": [
+      kind: "groups",
+      items: [
         {
-          "label": "Real cut pine and fir trees",
-          "text": "Organic wood and needles that dry rapidly in air-conditioned interiors, creating a fragile seasonal green waste stream."
+          label: "Real cut pine and fir trees",
+          text: "Organic wood and needles that dry rapidly in air-conditioned interiors, creating a fragile seasonal green waste stream.",
         },
         {
-          "label": "Artificial folding PVC trees",
-          "text": "Composite items featuring steel central trunk poles, hinged wire branches and synthetic plastic needle coatings."
+          label: "Artificial folding PVC trees",
+          text: "Composite items featuring steel central trunk poles, hinged wire branches and synthetic plastic needle coatings.",
         },
         {
-          "label": "Pre-lit synthetic trees",
-          "text": "Integrated artificial trees carrying built-in wiring looms, mini incandescent bulbs or low-voltage LED diodes."
+          label: "Pre-lit synthetic trees",
+          text: "Integrated artificial trees carrying built-in wiring looms, mini incandescent bulbs or low-voltage LED diodes.",
         },
         {
-          "label": "Fresh holiday wreaths and garlands",
-          "text": "Cut evergreen boughs fastened with floristry wire, pinecones, ribbons and dried botanical decorations."
-        }
-      ]
+          label: "Fresh holiday wreaths and garlands",
+          text: "Cut evergreen boughs fastened with floristry wire, pinecones, ribbons and dried botanical decorations.",
+        },
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Natural conifers can be chipped and converted into garden mulch, whereas composite artificial trees require disassembly so metallic center poles can be recycled. Knowing which type you have allows our team to direct materials through the proper channel."
-      ]
+      kind: "p",
+      spans: [
+        "Natural conifers can be chipped and converted into garden mulch, whereas composite artificial trees require disassembly so metallic center poles can be recycled. Knowing which type you have allows our team to direct materials through the proper channel.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "While artificial trees often last five to eight seasons, hinges become loose and plastic needle branches shed heavily once aged. Disposing of worn synthetic trees alongside post-holiday packaging restores closet space before the new year."
-      ]
+      kind: "p",
+      spans: [
+        "While artificial trees often last five to eight seasons, hinges become loose and plastic needle branches shed heavily once aged. Disposing of worn synthetic trees alongside post-holiday packaging restores closet space before the new year.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Preventing the Dry Needle Trail Through Apartment Towers"
+      kind: "h2",
+      text: "Preventing the Dry Needle Trail Through Apartment Towers",
     },
     {
-      "kind": "p",
-      "spans": [
-        "In Dubai's warm climate and constant air conditioning, a cut Christmas tree dries out much faster than in colder countries. By early January, branches become brittle and shed millions of sharp, dry needles at the slightest touch."
-      ]
+      kind: "p",
+      spans: [
+        "In Dubai's warm climate and constant air conditioning, a cut Christmas tree dries out much faster than in colder countries. By early January, branches become brittle and shed millions of sharp, dry needles at the slightest touch.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Carrying an uncovered dried pine tree down carpeted corridors or through shared elevators causes widespread mess and draws immediate complaints from building facilities managers. Dried pine foliage is also flammable and must never be stored near electrical risers or fire exit stairwells."
-      ]
+      kind: "p",
+      spans: [
+        "Carrying an uncovered dried pine tree down carpeted corridors or through shared elevators causes widespread mess and draws immediate complaints from building facilities managers. Dried pine foliage is also flammable and must never be stored near electrical risers or fire exit stairwells.",
+      ],
     },
     {
-      "kind": "ol",
-      "items": [
+      kind: "ol",
+      items: [
         "Carefully detach all fragile glass baubles, metallic ornament hooks, tinsel garlands and electrical string lights.",
         "Lay an old bedsheet, plastic drop cloth or painter's tarpaulin on the floor beside the tree base.",
         "Lift the tree out of its water stand and place it gently onto the center of the sheet.",
         "Wrap the sheet tightly around the branches from bottom to top and bind it with parcel tape or twine.",
-        "Vacuum the remaining dropped needles immediately to avoid tracking them across timber or marble floors."
-      ]
+        "Vacuum the remaining dropped needles immediately to avoid tracking them across timber or marble floors.",
+      ],
     },
     {
-      "kind": "image",
-      "src": "/blog/christmas-tree-disposal-dubai-packed-boxes.webp",
-      "alt": "Sealed cardboard packing boxes stacked indoors beside dust sheets used for packing artificial holiday trees and ornaments",
-      "caption": "Packing ornaments and wrapping trees in dust sheets prevents corridor litter during move-out collection."
+      kind: "image",
+      src: "/blog/christmas-tree-disposal-dubai-packed-boxes.webp",
+      alt: "Sealed cardboard packing boxes stacked indoors beside dust sheets used for packing artificial holiday trees and ornaments",
+      caption:
+        "Packing ornaments and wrapping trees in dust sheets prevents corridor litter during move-out collection.",
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "In high-rise developments across ",
         {
-          "text": "Downtown Dubai",
-          "href": "/areas/downtown-dubai"
+          text: "Downtown Dubai",
+          href: "/areas/downtown-dubai",
         },
         ", building management rules prohibit dragging bare trees through lobby areas. Checking our ",
         {
-          "text": "apartment bin room etiquette guide",
-          "href": "/blog/dubai-apartment-bin-room-etiquette"
+          text: "apartment bin room etiquette guide",
+          href: "/blog/dubai-apartment-bin-room-etiquette",
         },
-        " helps avoid fines from property managers."
-      ]
-    },
-    {
-      "kind": "p",
-      "spans": [
-        "Using a tree bag placed beneath the tree stand when decorating in December offers another convenient containment option. When January arrives, pulling the bag upward over the branches seals needles inside before the tree leaves the living room."
-      ]
-    },
-    {
-      "kind": "h2",
-      "text": "How Dubai Processes Holiday Tree Waste"
-    },
-    {
-      "kind": "p",
-      "spans": [
-        "Responsible disposal ensures that festive waste does not end up as unnecessary desert landfill. Material segregation allows valuable organic elements and scrap metals to be repurposed."
-      ]
-    },
-    {
-      "kind": "table",
-      "headers": [
-        "Holiday Tree Material",
-        "Composition",
-        "Processing Pathway"
+        " helps avoid fines from property managers.",
       ],
-      "rows": [
+    },
+    {
+      kind: "p",
+      spans: [
+        "Using a tree bag placed beneath the tree stand when decorating in December offers another convenient containment option. When January arrives, pulling the bag upward over the branches seals needles inside before the tree leaves the living room.",
+      ],
+    },
+    {
+      kind: "h2",
+      text: "How Dubai Processes Holiday Tree Waste",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Responsible disposal ensures that festive waste does not end up as unnecessary desert landfill. Material segregation allows valuable organic elements and scrap metals to be repurposed.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Holiday Tree Material", "Composition", "Processing Pathway"],
+      rows: [
         [
           "Real conifer trunks & boughs",
           "Natural untreated pine timber",
-          "Shredded into organic woodchips and soil-enriching landscape compost"
+          "Shredded into organic woodchips and soil-enriching landscape compost",
         ],
         [
           "Tree needles & fine foliage",
           "Organic compostable greens",
-          "Blended into commercial composting pits for regional park landscaping"
+          "Blended into commercial composting pits for regional park landscaping",
         ],
         [
           "Artificial steel center trunks",
           "Welded tubular steel",
-          "Sorted with scrap metals for industrial melting and reprocessing"
+          "Sorted with scrap metals for industrial melting and reprocessing",
         ],
         [
           "Synthetic PVC branch tips",
           "Chlorinated polyvinyl plastic",
-          "Diverted through general bulky non-recyclable waste streams"
+          "Diverted through general bulky non-recyclable waste streams",
         ],
         [
           "Integrated holiday string lights",
           "Copper wire and LED diodes",
-          "Separated and delivered to specialized electronic waste recyclers"
-        ]
+          "Separated and delivered to specialized electronic waste recyclers",
+        ],
       ],
-      "caption": "Segregating natural timber from metallic and plastic components ensures high diversion rates across Dubai processing facilities."
+      caption:
+        "Segregating natural timber from metallic and plastic components ensures high diversion rates across Dubai processing facilities.",
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Natural wood chipping provides valuable mulch that conserves soil moisture in desert heat. Our ",
         {
-          "text": "garden waste removal guide",
-          "href": "/blog/garden-waste-removal-dubai"
+          text: "garden waste removal guide",
+          href: "/blog/garden-waste-removal-dubai",
         },
-        " details how organic trimmings are diverted to sustainable processing centres."
-      ]
+        " details how organic trimmings are diverted to sustainable processing centres.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Dismantling and Packing Artificial Holiday Trees"
+      kind: "h2",
+      text: "Dismantling and Packing Artificial Holiday Trees",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Artificial trees that have bent branches, missing hinge pins or failed electrical circuits can no longer be assembled safely. Preparing them for collection involves collapsing the sections into manageable parcels."
-      ]
+      kind: "p",
+      spans: [
+        "Artificial trees that have bent branches, missing hinge pins or failed electrical circuits can no longer be assembled safely. Preparing them for collection involves collapsing the sections into manageable parcels.",
+      ],
     },
     {
-      "kind": "ul",
-      "items": [
+      kind: "ul",
+      items: [
         "Unplug all power transformers and remove string lights that are not permanently molded to branches.",
         "Unlock the hinged branch tiers and fold each tier upward against the vertical pole section.",
         "Separate the multi-piece trunk into its numbered interlocking segments.",
         "Collapse the folding metal floor stand and bag the thumb screws so parts do not roll free.",
-        "Pack the collapsed sections into their original storage carton or bind them with heavy tape."
-      ]
+        "Pack the collapsed sections into their original storage carton or bind them with heavy tape.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Taking artificial trees apart prevents sharp wire branches from tearing garbage bags or catching on elevator doors. For broader home decluttering sessions following the festive holidays, consult our ",
         {
-          "text": "what is bulky waste guide",
-          "href": "/blog/what-is-bulky-waste"
+          text: "what is bulky waste guide",
+          href: "/blog/what-is-bulky-waste",
         },
-        " to identify eligible household items."
-      ]
+        " to identify eligible household items.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Building Regulations and Communal Bin Room Rules"
+      kind: "h2",
+      text: "Building Regulations and Communal Bin Room Rules",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Residential towers and gated master communities enforce strict policies regarding large seasonal items. Disposing of a Christmas tree incorrectly can result in formal violation notices from community developers."
-      ]
+      kind: "p",
+      spans: [
+        "Residential towers and gated master communities enforce strict policies regarding large seasonal items. Disposing of a Christmas tree incorrectly can result in formal violation notices from community developers.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Under no circumstances should a Christmas tree be stuffed into an apartment garbage chute; doing so instantly jams the chute hopper and blocks waste disposal for the entire vertical riser. Leaning bare trees against communal bins in outdoor parking areas also causes clutter."
-      ]
+      kind: "p",
+      spans: [
+        "Under no circumstances should a Christmas tree be stuffed into an apartment garbage chute; doing so instantly jams the chute hopper and blocks waste disposal for the entire vertical riser. Leaning bare trees against communal bins in outdoor parking areas also causes clutter.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "In villa communities such as ",
         {
-          "text": "Arabian Ranches",
-          "href": "/areas/arabian-ranches"
+          text: "Arabian Ranches",
+          href: "/areas/arabian-ranches",
         },
         ", ",
         {
-          "text": "The Springs",
-          "href": "/areas/the-springs"
+          text: "The Springs",
+          href: "/areas/the-springs",
         },
         " or ",
         {
-          "text": "Dubai Hills Estate",
-          "href": "/areas/dubai-hills-estate"
+          text: "Dubai Hills Estate",
+          href: "/areas/dubai-hills-estate",
         },
         ", community security requires trees to be placed inside private curtilage until the collection truck arrives. Booking dedicated ",
         {
-          "text": "waste removal",
-          "href": "/services/waste-removal-dubai"
+          text: "waste removal",
+          href: "/services/waste-removal-dubai",
         },
-        " guarantees prompt clearance directly from your driveway."
-      ]
+        " guarantees prompt clearance directly from your driveway.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "What to Confirm Before Arranging Tree Collection"
+      kind: "h2",
+      text: "What to Confirm Before Arranging Tree Collection",
     },
     {
-      "kind": "ul",
-      "items": [
+      kind: "ul",
+      items: [
         "Specify whether your tree is real natural pine or a synthetic artificial model.",
         "State the approximate height of the tree and whether the trunk diameter exceeds 15 centimetres.",
         "Confirm that all glass decorations, electrical strings and metal hooks have been removed.",
         "Advise our team whether you are in a ground-floor villa or an apartment requiring elevator access.",
-        "Mention any additional post-holiday packaging, cardboard cartons or broken furniture to be collected."
-      ]
+        "Mention any additional post-holiday packaging, cardboard cartons or broken furniture to be collected.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Booking a dedicated pickup through our ",
         {
-          "text": "junk removal Dubai",
-          "href": "/services/junk-removal-dubai"
+          text: "junk removal Dubai",
+          href: "/services/junk-removal-dubai",
         },
-        " team ensures that your holiday cleanup concludes swiftly, cleanly and in full compliance with local regulations."
-      ]
-    }
+        " team ensures that your holiday cleanup concludes swiftly, cleanly and in full compliance with local regulations.",
+      ],
+    },
   ],
-  "keyTakeaways": [
+  keyTakeaways: [
     "Wrap real dried Christmas trees in an old sheet to prevent carpet needle shedding.",
     "Real trees are routed to composting and mulch facilities; artificial trees go to scrap and bulky waste.",
     "Never force a Christmas tree into a building garbage chute or leave it blocking communal bin rooms.",
-    "Remove all baubles, hooks and lights before our clearance crew arrives."
+    "Remove all baubles, hooks and lights before our clearance crew arrives.",
   ],
-  "faqs": [
+  faqs: [
     {
-      "q": "Can I put a dried Christmas tree down the building garbage chute?",
-      "a": "No. Forcing a Christmas tree into a chute causes immediate blockages that disrupt waste disposal for the entire building. Bulky items require dedicated collection."
+      q: "Can I put a dried Christmas tree down the building garbage chute?",
+      a: "No. Forcing a Christmas tree into a chute causes immediate blockages that disrupt waste disposal for the entire building. Bulky items require dedicated collection.",
     },
     {
-      "q": "Are real Christmas trees recycled or composted in Dubai?",
-      "a": "Yes. Natural pine and fir trees collected by professional teams are chipped into mulch and organic compost used in landscaping projects."
+      q: "Are real Christmas trees recycled or composted in Dubai?",
+      a: "Yes. Natural pine and fir trees collected by professional teams are chipped into mulch and organic compost used in landscaping projects.",
     },
     {
-      "q": "Do you collect artificial Christmas trees as well as real ones?",
-      "a": "Yes. We collect broken artificial trees, metal stands and pre-lit models along with standard real evergreen trees in any size."
+      q: "Do you collect artificial Christmas trees as well as real ones?",
+      a: "Yes. We collect broken artificial trees, metal stands and pre-lit models along with standard real evergreen trees in any size.",
     },
     {
-      "q": "How should I prepare a real Christmas tree before pickup?",
-      "a": "Strip all ornaments, tinsel and lights from the branches, then bundle the dry tree in an old sheet or tarp to contain falling needles during transit."
+      q: "How should I prepare a real Christmas tree before pickup?",
+      a: "Strip all ornaments, tinsel and lights from the branches, then bundle the dry tree in an old sheet or tarp to contain falling needles during transit.",
     },
     {
-      "q": "Can Christmas tree ornaments and lights be collected with the tree?",
-      "a": "Yes. If old baubles, garlands or string lights are broken, place them into a separate bag or box and our team will haul them together."
+      q: "Can Christmas tree ornaments and lights be collected with the tree?",
+      a: "Yes. If old baubles, garlands or string lights are broken, place them into a separate bag or box and our team will haul them together.",
     },
     {
-      "q": "When is the best time to arrange post-holiday tree disposal?",
-      "a": "Most residents arrange pickup during the first two weeks of January. Booking a collection slot in advance ensures prompt removal before needles dry out completely."
-    }
+      q: "When is the best time to arrange post-holiday tree disposal?",
+      a: "Most residents arrange pickup during the first two weeks of January. Booking a collection slot in advance ensures prompt removal before needles dry out completely.",
+    },
   ],
-  "finalThoughts": [
+  finalThoughts: [
     [
-      "Clearing a Christmas tree in Dubai does not have to leave a trail of brittle needles through your home or elevator. Stripping the decorations, wrapping the trunk securely and arranging collection keeps your living space pristine for the new year."
-    ]
+      "Clearing a Christmas tree in Dubai does not have to leave a trail of brittle needles through your home or elevator. Stripping the decorations, wrapping the trunk securely and arranging collection keeps your living space pristine for the new year.",
+    ],
   ],
-  "cta": {
-    "heading": "Schedule a Pickup for Your Christmas Tree",
-    "paragraphs": [
+  cta: {
+    heading: "Schedule a Pickup for Your Christmas Tree",
+    paragraphs: [
       [
-        "WhatsApp Us your location in Dubai and whether you have a real or artificial tree. Our team will arrange collection from your villa driveway or apartment doorway."
-      ]
-    ]
+        "WhatsApp Us your location in Dubai and whether you have a real or artificial tree. Our team will arrange collection from your villa driveway or apartment doorway.",
+      ],
+    ],
   },
-  "relatedServices": [
+  relatedServices: [
     {
-      "anchor": "Garden Waste Removal Dubai",
-      "slug": "garden-waste-removal-dubai"
+      anchor: "Garden Waste Removal Dubai",
+      slug: "garden-waste-removal-dubai",
     },
     {
-      "anchor": "Junk Removal Dubai",
-      "slug": "junk-removal-dubai"
+      anchor: "Junk Removal Dubai",
+      slug: "junk-removal-dubai",
     },
     {
-      "anchor": "Waste Removal Dubai",
-      "slug": "waste-removal-dubai"
+      anchor: "Waste Removal Dubai",
+      slug: "waste-removal-dubai",
     },
     {
-      "anchor": "House Clearance Dubai",
-      "slug": "house-clearance-dubai"
-    }
+      anchor: "House Clearance Dubai",
+      slug: "house-clearance-dubai",
+    },
   ],
-  "relatedAreas": [
+  relatedAreas: [
     {
-      "anchor": "Arabian Ranches",
-      "slug": "arabian-ranches"
+      anchor: "Arabian Ranches",
+      slug: "arabian-ranches",
     },
     {
-      "anchor": "Dubai Hills Estate",
-      "slug": "dubai-hills-estate"
+      anchor: "Dubai Hills Estate",
+      slug: "dubai-hills-estate",
     },
     {
-      "anchor": "Downtown Dubai",
-      "slug": "downtown-dubai"
+      anchor: "Downtown Dubai",
+      slug: "downtown-dubai",
     },
     {
-      "anchor": "The Springs",
-      "slug": "the-springs"
-    }
+      anchor: "The Springs",
+      slug: "the-springs",
+    },
   ],
-  "relatedArticles": [
+  relatedArticles: [
     "garden-waste-removal-dubai",
     "what-is-bulky-waste",
-    "dubai-apartment-bin-room-etiquette"
-  ]
+    "dubai-apartment-bin-room-etiquette",
+  ],
 };
 
 const barStoolRemovalDubai: BlogPost = {
-  "slug": "bar-stool-removal-dubai",
-  "title": "Bar Stool Removal Dubai: Counter Chairs & High Stool Disposal",
-  "excerpt": "Professional bar stool removal in Dubai. We clear kitchen counter chairs, swivel stools, and cafe seating from apartments, villas, and venues. Book online.",
-  "seoTitle": "Bar Stool Removal Dubai | Counter Chair & High Stool Disposal",
-  "seoDescription": "Professional bar stool removal in Dubai. We clear kitchen counter chairs, swivel stools, and cafe seating from apartments, villas, and venues. Book online.",
-  "featuredImage": "/blog/bar-stool-removal-dubai-featured.webp",
-  "featuredImageAlt": "High-top wooden bar stools and commercial breakfast counter seating arranged along an indoor bar counter",
-  "category": "Furniture Removal",
-  "tags": [
+  slug: "bar-stool-removal-dubai",
+  title: "Bar Stool Removal Dubai: Counter Chairs & High Stool Disposal",
+  excerpt:
+    "Professional bar stool removal in Dubai. We clear kitchen counter chairs, swivel stools, and cafe seating from apartments, villas, and venues. Book online.",
+  seoTitle: "Bar Stool Removal Dubai | Counter Chair & High Stool Disposal",
+  seoDescription:
+    "Professional bar stool removal in Dubai. We clear kitchen counter chairs, swivel stools, and cafe seating from apartments, villas, and venues. Book online.",
+  featuredImage: "/blog/bar-stool-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "High-top wooden bar stools and commercial breakfast counter seating arranged along an indoor bar counter",
+  category: "Furniture Removal",
+  tags: [
     "bar stool removal dubai",
     "counter chair disposal dubai",
     "kitchen furniture removal dubai",
-    "swivel stool collection dubai"
+    "swivel stool collection dubai",
   ],
-  "authorId": "editorial-team",
-  "publishedAt": "2026-10-14",
-  "intro": "Modern apartments and villas across Dubai frequently feature open kitchens with breakfast bars and high counters. Over time, high stools suffer from peeled synthetic leather, seized gas-lift cylinders, or loose welded footrests caused by daily use. When renovating your kitchen counter or moving between homes, getting rid of bulky bar seating requires a practical collection plan. Junk Services Dubai collects all types of residential and commercial bar stools directly from your property, loading and clearing them in one visit.",
-  "quickAnswer": "To arrange bar stool removal in Dubai, share photos of your stools on WhatsApp to confirm a flat price based on item count and access. An insured collection crew arrives at your apartment, villa, or commercial venue, carries the stools out, and transports them for donation, material recovery, or responsible disposal.",
-  "body": [
+  authorId: "editorial-team",
+  publishedAt: "2026-10-14",
+  intro:
+    "Modern apartments and villas across Dubai frequently feature open kitchens with breakfast bars and high counters. Over time, high stools suffer from peeled synthetic leather, seized gas-lift cylinders, or loose welded footrests caused by daily use. When renovating your kitchen counter or moving between homes, getting rid of bulky bar seating requires a practical collection plan. Junk Services Dubai collects all types of residential and commercial bar stools directly from your property, loading and clearing them in one visit.",
+  quickAnswer:
+    "To arrange bar stool removal in Dubai, share photos of your stools on WhatsApp to confirm a flat price based on item count and access. An insured collection crew arrives at your apartment, villa, or commercial venue, carries the stools out, and transports them for donation, material recovery, or responsible disposal.",
+  body: [
     {
-      "kind": "h2",
-      "text": "Common Types of Bar Stools We Collect"
+      kind: "h2",
+      text: "Common Types of Bar Stools We Collect",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Kitchen counter furniture comes in numerous shapes, frame materials, and mechanical configurations. Identifying the construction of your stools ensures our team brings the right vehicle capacity and handling tools for collection day."
-      ]
+      kind: "p",
+      spans: [
+        "Kitchen counter furniture comes in numerous shapes, frame materials, and mechanical configurations. Identifying the construction of your stools ensures our team brings the right vehicle capacity and handling tools for collection day.",
+      ],
     },
     {
-      "kind": "groups",
-      "items": [
+      kind: "groups",
+      items: [
         {
-          "label": "Gas-Lift Swivel Stools",
-          "text": "Pedestal stools with pneumatic height-adjustment cylinders, heavy round chrome bases, and faux-leather or moulded plastic seats."
+          label: "Gas-Lift Swivel Stools",
+          text: "Pedestal stools with pneumatic height-adjustment cylinders, heavy round chrome bases, and faux-leather or moulded plastic seats.",
         },
         {
-          "label": "Fixed-Leg Wooden Stools",
-          "text": "Four-legged timber counter stools and breakfast bar chairs featuring integrated timber backrests or woven cane surfaces."
+          label: "Fixed-Leg Wooden Stools",
+          text: "Four-legged timber counter stools and breakfast bar chairs featuring integrated timber backrests or woven cane surfaces.",
         },
         {
-          "label": "Metal Industrial Counter Chairs",
-          "text": "Tubular steel and wrought-iron frame stools commonly found in urban lofts, outdoor barbecue areas, and commercial hospitality fit-outs."
+          label: "Metal Industrial Counter Chairs",
+          text: "Tubular steel and wrought-iron frame stools commonly found in urban lofts, outdoor barbecue areas, and commercial hospitality fit-outs.",
         },
         {
-          "label": "Commercial Hospitality Seating",
-          "text": "Heavy-duty upholstered cafe stools, bolted counter chairs, and restaurant bar furniture batches cleared during venue renovations."
-        }
-      ]
+          label: "Commercial Hospitality Seating",
+          text: "Heavy-duty upholstered cafe stools, bolted counter chairs, and restaurant bar furniture batches cleared during venue renovations.",
+        },
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "In residential developments across Downtown Dubai, Jumeirah Beach Residence, and Dubai Marina, breakfast bars are a standard architectural feature. Stools in these high-rise apartments experience steady wear from breakfast routines and remote laptop work, accelerating mechanical fatigue in swivel joints."
-      ]
+      kind: "p",
+      spans: [
+        "In residential developments across Downtown Dubai, Jumeirah Beach Residence, and Dubai Marina, breakfast bars are a standard architectural feature. Stools in these high-rise apartments experience steady wear from breakfast routines and remote laptop work, accelerating mechanical fatigue in swivel joints.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Why Discarding Bar Stools in Dubai Can Be Challenging"
+      kind: "h2",
+      text: "Why Discarding Bar Stools in Dubai Can Be Challenging",
     },
     {
-      "kind": "p",
-      "spans": [
-        "While a single kitchen stool might look lightweight, discarding counter seating in Dubai towers poses several distinct operational obstacles. Discarding bulky furniture incorrectly can lead to building management complaints or unexpected community penalties."
-      ]
+      kind: "p",
+      spans: [
+        "While a single kitchen stool might look lightweight, discarding counter seating in Dubai towers poses several distinct operational obstacles. Discarding bulky furniture incorrectly can lead to building management complaints or unexpected community penalties.",
+      ],
     },
     {
-      "kind": "ul",
-      "items": [
+      kind: "ul",
+      items: [
         "Heavy circular steel disc bases on pedestal stools can scratch elevator flooring and tile thresholds when dragged.",
         "Pneumatic gas cylinders cannot be crushed in standard building trash compactors without posing pressure risks.",
         "Oversized backrests and welded footbars do not fit inside residential garbage chute hoppers.",
-        "Leaving metal stools in tower corridor bin rooms violates community fire safety rules and causes tenant disputes."
-      ]
+        "Leaving metal stools in tower corridor bin rooms violates community fire safety rules and causes tenant disputes.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Instead of struggling with heavy metal bases down narrow hallways, hiring a professional ",
         {
-          "text": "furniture removal in Dubai",
-          "href": "/services/furniture-removal-dubai"
+          text: "furniture removal in Dubai",
+          href: "/services/furniture-removal-dubai",
         },
-        " team eliminates the physical hassle while ensuring full compliance with tower access policies."
-      ]
-    },
-    {
-      "kind": "h2",
-      "text": "Comparing Bar Stool Disposal Options in Dubai"
-    },
-    {
-      "kind": "p",
-      "spans": [
-        "Depending on the condition of your seating and your move-out timeline, several pathways exist for clearing unwanted stools. Reviewing the options helps you choose between charitable re-use, online resale, and on-demand removal."
-      ]
-    },
-    {
-      "kind": "table",
-      "headers": [
-        "Method",
-        "Best Suited For",
-        "Effort Level",
-        "Key Consideration"
+        " team eliminates the physical hassle while ensuring full compliance with tower access policies.",
       ],
-      "rows": [
+    },
+    {
+      kind: "h2",
+      text: "Comparing Bar Stool Disposal Options in Dubai",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Depending on the condition of your seating and your move-out timeline, several pathways exist for clearing unwanted stools. Reviewing the options helps you choose between charitable re-use, online resale, and on-demand removal.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Method", "Best Suited For", "Effort Level", "Key Consideration"],
+      rows: [
         [
           "Charity Donation",
           "Matching sets in good condition with intact upholstery",
           "Moderate",
-          "Requires drop-off or charity schedule approval"
+          "Requires drop-off or charity schedule approval",
         ],
         [
           "Online Secondhand Sale",
           "Branded or designer wooden bar chairs",
           "High",
-          "Time spent messaging buyers and arranging pickup"
+          "Time spent messaging buyers and arranging pickup",
         ],
         [
           "On-Demand Collection Crew",
           "Damaged, mismatched, or broken stools of any quantity",
           "Low",
-          "Immediate same-day pickup with full manual handling"
-        ]
+          "Immediate same-day pickup with full manual handling",
+        ],
       ],
-      "caption": "Comparison of bar stool disposal pathways for Dubai residents."
+      caption: "Comparison of bar stool disposal pathways for Dubai residents.",
     },
     {
-      "kind": "p",
-      "spans": [
-        "When chairs exhibit peeling vinyl or mechanical play in the swivel bearing, local charities normally decline collection. In those scenarios, booking a dedicated crew provides the most dependable route for fast clearance."
-      ]
+      kind: "p",
+      spans: [
+        "When chairs exhibit peeling vinyl or mechanical play in the swivel bearing, local charities normally decline collection. In those scenarios, booking a dedicated crew provides the most dependable route for fast clearance.",
+      ],
     },
     {
-      "kind": "image",
-      "src": "/blog/bar-stool-removal-dubai-counter-seating.webp",
-      "alt": "Modern apartment dining and kitchen breakfast counter seating area with upholstered stools and chairs",
-      "caption": "Breakfast counter stools often need removal when reconfiguring apartment open-plan dining zones."
+      kind: "image",
+      src: "/blog/bar-stool-removal-dubai-counter-seating.webp",
+      alt: "Modern apartment dining and kitchen breakfast counter seating area with upholstered stools and chairs",
+      caption:
+        "Breakfast counter stools often need removal when reconfiguring apartment open-plan dining zones.",
     },
     {
-      "kind": "h2",
-      "text": "Step-by-Step Bar Stool Removal Process"
+      kind: "h2",
+      text: "Step-by-Step Bar Stool Removal Process",
     },
     {
-      "kind": "p",
-      "spans": [
-        "We keep the collection workflow straightforward so you can schedule a pickup without interrupting your workday. Our team manages every step from initial photo assessment to loading and broom-clean departure."
-      ]
+      kind: "p",
+      spans: [
+        "We keep the collection workflow straightforward so you can schedule a pickup without interrupting your workday. Our team manages every step from initial photo assessment to loading and broom-clean departure.",
+      ],
     },
     {
-      "kind": "ol",
-      "items": [
+      kind: "ol",
+      items: [
         "Send clear photos of your stools via WhatsApp with your community location.",
         "Receive an upfront flat rate quotation covering all labour, lifting, and transport.",
         "Select your preferred arrival window, including same-day collection slots.",
         "Our crew enters your premises, safely carries the furniture out, and sweeps the area.",
-        "Items are separated into metal recovery, upholstery donation, or licensed recycling facilities."
-      ]
+        "Items are separated into metal recovery, upholstery donation, or licensed recycling facilities.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Our team arrives with heavy-duty furniture blankets and padded hand trucks. Even if your apartment has tight foyer corners or delicate marble skirting boards, we maneuver the heavy cast bases without touching walls."
-      ]
+      kind: "p",
+      spans: [
+        "Our team arrives with heavy-duty furniture blankets and padded hand trucks. Even if your apartment has tight foyer corners or delicate marble skirting boards, we maneuver the heavy cast bases without touching walls.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Material Sorting and Environmental Handling"
+      kind: "h2",
+      text: "Material Sorting and Environmental Handling",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Responsible disposal means diverting usable raw materials away from desert landfill sites. Metal frame counter chairs contain high-grade steel and aluminium tubing that is stripped and routed directly to industrial metal reclamation plants."
-      ]
+      kind: "p",
+      spans: [
+        "Responsible disposal means diverting usable raw materials away from desert landfill sites. Metal frame counter chairs contain high-grade steel and aluminium tubing that is stripped and routed directly to industrial metal reclamation plants.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "For wooden kitchen chairs, intact timber pieces can be salvaged for carpentry workshops, while damaged particleboard cores are processed appropriately. Polyurethane foam cushions and vinyl seat covers are separated from metal substructures to ensure clean recycling streams. We strive to minimise waste across every residential and commercial pickup."
-      ]
+      kind: "p",
+      spans: [
+        "For wooden kitchen chairs, intact timber pieces can be salvaged for carpentry workshops, while damaged particleboard cores are processed appropriately. Polyurethane foam cushions and vinyl seat covers are separated from metal substructures to ensure clean recycling streams. We strive to minimise waste across every residential and commercial pickup.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Preparing Your Counter Stools for Collection Day"
+      kind: "h2",
+      text: "Preparing Your Counter Stools for Collection Day",
     },
     {
-      "kind": "p",
-      "spans": [
-        "To ensure a swift visit, confirm that access pathways between your kitchen counter and the entrance doorway are free of loose obstacles. If your apartment building requires an entry permit for external contractors, informing security in advance prevents gate delays."
-      ]
+      kind: "p",
+      spans: [
+        "To ensure a swift visit, confirm that access pathways between your kitchen counter and the entrance doorway are free of loose obstacles. If your apartment building requires an entry permit for external contractors, informing security in advance prevents gate delays.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Wipe down sticky spills or food grease from seat cushions and footrests so the items can be handled cleanly. If you are clearing out an entire apartment before relocating, combining your counter stools with other bulky items under our ",
         {
-          "text": "house clearance in Dubai",
-          "href": "/services/house-clearance-dubai"
+          text: "house clearance in Dubai",
+          href: "/services/house-clearance-dubai",
         },
-        " service keeps the total project cost economical."
-      ]
-    }
+        " service keeps the total project cost economical.",
+      ],
+    },
   ],
-  "keyTakeaways": [
+  keyTakeaways: [
     "Bar stools with pneumatic cylinders or heavy steel pedestal bases require specialized handling rather than domestic bin disposal.",
     "Intense indoor cooling combined with ambient humidity often causes PU faux-leather to peel, making donation difficult.",
-    "Our insured team removes single kitchen stools or full commercial venue seating runs directly from your property."
+    "Our insured team removes single kitchen stools or full commercial venue seating runs directly from your property.",
   ],
-  "faqs": [
+  faqs: [
     {
-      "q": "Can you take a single bar stool or do you require a minimum set?",
-      "a": "We collect single bar stools as well as full dining sets and commercial seating batches. When booking an individual piece, we combine your collection with nearby rounds across your district to keep pricing fair."
+      q: "Can you take a single bar stool or do you require a minimum set?",
+      a: "We collect single bar stools as well as full dining sets and commercial seating batches. When booking an individual piece, we combine your collection with nearby rounds across your district to keep pricing fair.",
     },
     {
-      "q": "How do you handle bar stools with stuck hydraulic gas cylinders?",
-      "a": "Our team carries tools to safely compress or detach seized pneumatic lift cylinders without forcing them. We transport hydraulic units whole to specialized metal recycling depots where pressure chambers are safely decommissioned."
+      q: "How do you handle bar stools with stuck hydraulic gas cylinders?",
+      a: "Our team carries tools to safely compress or detach seized pneumatic lift cylinders without forcing them. We transport hydraulic units whole to specialized metal recycling depots where pressure chambers are safely decommissioned.",
     },
     {
-      "q": "Will dragging heavy metal bar stool bases scratch my apartment tiles?",
-      "a": "Our crew lifts every stool completely off the floor rather than sliding or dragging weighted pedestal bases across delicate finishes. We protect building corridors, elevators, and thresholds using moving blankets whenever shifting multiple bulky items."
+      q: "Will dragging heavy metal bar stool bases scratch my apartment tiles?",
+      a: "Our crew lifts every stool completely off the floor rather than sliding or dragging weighted pedestal bases across delicate finishes. We protect building corridors, elevators, and thresholds using moving blankets whenever shifting multiple bulky items.",
     },
     {
-      "q": "Can peeling faux-leather bar stools be donated in Dubai?",
-      "a": "Local charitable organisations generally decline stools with flaking PU leather or shredded vinyl upholstery. In those cases, we direct the stools to recycling facilities where the metal framework is stripped from the degraded padding."
+      q: "Can peeling faux-leather bar stools be donated in Dubai?",
+      a: "Local charitable organisations generally decline stools with flaking PU leather or shredded vinyl upholstery. In those cases, we direct the stools to recycling facilities where the metal framework is stripped from the degraded padding.",
     },
     {
-      "q": "Do I need to book a service elevator for bar stool collection?",
-      "a": "For standard residential quantities of two to four stools, regular passenger lifts are usually acceptable to building security. If you are clearing ten or more commercial bar chairs from an office or restaurant, booking the service elevator avoids security delays."
+      q: "Do I need to book a service elevator for bar stool collection?",
+      a: "For standard residential quantities of two to four stools, regular passenger lifts are usually acceptable to building security. If you are clearing ten or more commercial bar chairs from an office or restaurant, booking the service elevator avoids security delays.",
     },
     {
-      "q": "How quickly can you arrange collection for my breakfast counter chairs?",
-      "a": "Same-day collection is available across most Dubai districts when booking before mid-afternoon. You can share your location and photos on WhatsApp to lock in an immediate morning or evening arrival slot."
-    }
+      q: "How quickly can you arrange collection for my breakfast counter chairs?",
+      a: "Same-day collection is available across most Dubai districts when booking before mid-afternoon. You can share your location and photos on WhatsApp to lock in an immediate morning or evening arrival slot.",
+    },
   ],
-  "finalThoughts": [
+  finalThoughts: [
     [
       "Upgrading your kitchen breakfast counter should not leave you stuck with unwanted high chairs blocking your hallway. Choosing a dedicated collection service ensures your stools are carried out safely without scuffing floors or risking building penalties. When you are ready to reclaim your kitchen space, ",
       {
-        "text": "arrange collection with our team",
-        "href": "/services/furniture-removal-dubai"
+        text: "arrange collection with our team",
+        href: "/services/furniture-removal-dubai",
       },
-      "."
-    ]
+      ".",
+    ],
   ],
-  "cta": {
-    "heading": "Ready to Clear Out Your Unwanted Bar Stools?",
-    "paragraphs": [
+  cta: {
+    heading: "Ready to Clear Out Your Unwanted Bar Stools?",
+    paragraphs: [
       [
-        "Contact Us on WhatsApp or Call Now to confirm a flat price and arrange swift collection from your home or business."
-      ]
-    ]
+        "Contact Us on WhatsApp or Call Now to confirm a flat price and arrange swift collection from your home or business.",
+      ],
+    ],
   },
-  "relatedServices": [
+  relatedServices: [
     {
-      "anchor": "Furniture Removal Dubai",
-      "slug": "furniture-removal-dubai"
+      anchor: "Furniture Removal Dubai",
+      slug: "furniture-removal-dubai",
     },
     {
-      "anchor": "Junk Removal Dubai",
-      "slug": "junk-removal-dubai"
+      anchor: "Junk Removal Dubai",
+      slug: "junk-removal-dubai",
     },
     {
-      "anchor": "House Clearance Dubai",
-      "slug": "house-clearance-dubai"
+      anchor: "House Clearance Dubai",
+      slug: "house-clearance-dubai",
     },
     {
-      "anchor": "Same-Day Junk Removal Dubai",
-      "slug": "same-day-junk-removal-dubai"
-    }
+      anchor: "Same-Day Junk Removal Dubai",
+      slug: "same-day-junk-removal-dubai",
+    },
   ],
-  "relatedAreas": [
+  relatedAreas: [
     {
-      "anchor": "Downtown Dubai",
-      "slug": "downtown-dubai"
+      anchor: "Downtown Dubai",
+      slug: "downtown-dubai",
     },
     {
-      "anchor": "Dubai Marina",
-      "slug": "dubai-marina"
+      anchor: "Dubai Marina",
+      slug: "dubai-marina",
     },
     {
-      "anchor": "Business Bay",
-      "slug": "business-bay"
+      anchor: "Business Bay",
+      slug: "business-bay",
     },
     {
-      "anchor": "Jumeirah Village Circle",
-      "slug": "jvc"
-    }
+      anchor: "Jumeirah Village Circle",
+      slug: "jvc",
+    },
   ],
-  "relatedArticles": [
+  relatedArticles: [
     "dining-table-removal-dubai",
     "broken-furniture-removal-dubai",
-    "single-item-junk-removal-dubai"
-  ]
+    "single-item-junk-removal-dubai",
+  ],
 };
 
 const sunLoungerAndPoolFurnitureRemovalDubai: BlogPost = {
-  "slug": "sun-lounger-and-pool-furniture-removal-dubai",
-  "title": "Sun Lounger Removal Dubai: Pool Furniture & Daybed Disposal",
-  "excerpt": "Professional sun lounger removal in Dubai. We clear brittle plastic pool beds, weathered rattan daybeds, and heavy parasol bases across villas and towers.",
-  "seoTitle": "Sun Lounger Removal Dubai | Pool Furniture & Daybed Disposal",
-  "seoDescription": "Professional sun lounger removal in Dubai. We clear brittle plastic pool beds, weathered rattan daybeds, and heavy parasol bases across villas and towers.",
-  "featuredImage": "/blog/sun-lounger-and-pool-furniture-removal-dubai-featured.webp",
-  "featuredImageAlt": "Pair of weathered outdoor sun loungers and reclining pool chairs positioned on a paved terrace",
-  "category": "Bulky Item Removal",
-  "tags": [
+  slug: "sun-lounger-and-pool-furniture-removal-dubai",
+  title: "Sun Lounger Removal Dubai: Pool Furniture & Daybed Disposal",
+  excerpt:
+    "Professional sun lounger removal in Dubai. We clear brittle plastic pool beds, weathered rattan daybeds, and heavy parasol bases across villas and towers.",
+  seoTitle: "Sun Lounger Removal Dubai | Pool Furniture & Daybed Disposal",
+  seoDescription:
+    "Professional sun lounger removal in Dubai. We clear brittle plastic pool beds, weathered rattan daybeds, and heavy parasol bases across villas and towers.",
+  featuredImage: "/blog/sun-lounger-and-pool-furniture-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Pair of weathered outdoor sun loungers and reclining pool chairs positioned on a paved terrace",
+  category: "Bulky Item Removal",
+  tags: [
     "sun lounger removal dubai",
     "pool furniture disposal dubai",
     "outdoor daybed removal dubai",
-    "patio lounger collection dubai"
+    "patio lounger collection dubai",
   ],
-  "authorId": "editorial-team",
-  "publishedAt": "2026-10-14",
-  "intro": "Private pools and landscaped garden terraces are central to outdoor living in Dubai villas and rooftop penthouses. However, intense summer heat and year-round UV exposure take a severe toll on outdoor furniture, causing plastic loungers to snap and synthetic wicker to unravel. When poolside seating becomes brittle or discoloured, disposing of these bulky items requires dedicated transport. Junk Services Dubai provides prompt collection for all types of sun loungers, poolside daybeds, and weighted parasol bases across the emirate.",
-  "quickAnswer": "To arrange sun lounger removal in Dubai, message photos of your poolside furniture on WhatsApp to receive a firm, flat quote. An insured team visits your villa, penthouse, or community terrace, carries out the loungers and heavy bases, and transports the materials for recycling or responsible disposal.",
-  "body": [
+  authorId: "editorial-team",
+  publishedAt: "2026-10-14",
+  intro:
+    "Private pools and landscaped garden terraces are central to outdoor living in Dubai villas and rooftop penthouses. However, intense summer heat and year-round UV exposure take a severe toll on outdoor furniture, causing plastic loungers to snap and synthetic wicker to unravel. When poolside seating becomes brittle or discoloured, disposing of these bulky items requires dedicated transport. Junk Services Dubai provides prompt collection for all types of sun loungers, poolside daybeds, and weighted parasol bases across the emirate.",
+  quickAnswer:
+    "To arrange sun lounger removal in Dubai, message photos of your poolside furniture on WhatsApp to receive a firm, flat quote. An insured team visits your villa, penthouse, or community terrace, carries out the loungers and heavy bases, and transports the materials for recycling or responsible disposal.",
+  body: [
     {
-      "kind": "h2",
-      "text": "Common Types of Poolside Furniture We Remove"
+      kind: "h2",
+      text: "Common Types of Poolside Furniture We Remove",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Terrace and poolside furniture encompasses diverse materials designed for wet outdoor environments. Our teams collect every variety of outdoor leisure furniture, whether from residential backyards or commercial leisure developments."
-      ]
+      kind: "p",
+      spans: [
+        "Terrace and poolside furniture encompasses diverse materials designed for wet outdoor environments. Our teams collect every variety of outdoor leisure furniture, whether from residential backyards or commercial leisure developments.",
+      ],
     },
     {
-      "kind": "groups",
-      "items": [
+      kind: "groups",
+      items: [
         {
-          "label": "Moulded Plastic Loungers",
-          "text": "Stackable resin sun loungers that have become discoloured, chalky, or structurally cracked from continuous sun exposure."
+          label: "Moulded Plastic Loungers",
+          text: "Stackable resin sun loungers that have become discoloured, chalky, or structurally cracked from continuous sun exposure.",
         },
         {
-          "label": "Synthetic Wicker Daybeds",
-          "text": "Oversized round or rectangular rattan daybeds with weathered woven webbing and faded waterproof cushions."
+          label: "Synthetic Wicker Daybeds",
+          text: "Oversized round or rectangular rattan daybeds with weathered woven webbing and faded waterproof cushions.",
         },
         {
-          "label": "Aluminium & Sling Sunbeds",
-          "text": "Powder-coated metal pool chairs with stretched, torn, or salt-corroded fabric sling mesh."
+          label: "Aluminium & Sling Sunbeds",
+          text: "Powder-coated metal pool chairs with stretched, torn, or salt-corroded fabric sling mesh.",
         },
         {
-          "label": "Weighted Parasol Bases",
-          "text": "Granite slabs, cast-iron plates, and water- or sand-filled plastic bases used to secure large garden umbrellas."
-        }
-      ]
+          label: "Weighted Parasol Bases",
+          text: "Granite slabs, cast-iron plates, and water- or sand-filled plastic bases used to secure large garden umbrellas.",
+        },
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Communities like Palm Jumeirah, Jumeirah Islands, and Arabian Ranches contain hundreds of private pools where sun loungers remain outside twelve months a year. Without covered pergolas, these items face relentless solar baking that degrades structural resins."
-      ]
+      kind: "p",
+      spans: [
+        "Communities like Palm Jumeirah, Jumeirah Islands, and Arabian Ranches contain hundreds of private pools where sun loungers remain outside twelve months a year. Without covered pergolas, these items face relentless solar baking that degrades structural resins.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "How Dubai Weather Damages Outdoor Loungers"
+      kind: "h2",
+      text: "How Dubai Weather Damages Outdoor Loungers",
     },
     {
-      "kind": "p",
-      "spans": [
-        "The Arabian Gulf climate subjects outdoor furniture to extreme conditions ranging from desert dust storms to high coastal humidity and searing ambient heat. These factors break down outdoor materials much faster than in temperate climates."
-      ]
+      kind: "p",
+      spans: [
+        "The Arabian Gulf climate subjects outdoor furniture to extreme conditions ranging from desert dust storms to high coastal humidity and searing ambient heat. These factors break down outdoor materials much faster than in temperate climates.",
+      ],
     },
     {
-      "kind": "ul",
-      "items": [
+      kind: "ul",
+      items: [
         "Continuous ultraviolet rays degrade polymer binders, turning supple plastic brittle enough to snap under body weight.",
         "Synthetic polyethylene wicker shrinks and snaps along stress seams around armrests and headrests.",
         "Pool water splashes containing chlorine or salt accelerate hidden oxidisation inside hollow aluminium and steel legs.",
-        "Waterproof foam cushions develop internal mildew or disintegrate into dry powder after multiple high-humidity seasons."
-      ]
+        "Waterproof foam cushions develop internal mildew or disintegrate into dry powder after multiple high-humidity seasons.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "When outdoor daybeds lose structural integrity, keeping them poolside poses safety hazards to guests and children. Scheduling a ",
         {
-          "text": "waste removal in Dubai",
-          "href": "/services/waste-removal-dubai"
+          text: "waste removal in Dubai",
+          href: "/services/waste-removal-dubai",
         },
-        " collection ensures dangerous, splintered furniture is promptly cleared."
-      ]
+        " collection ensures dangerous, splintered furniture is promptly cleared.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Pool Furniture Disposal and Recycling Pathways"
+      kind: "h2",
+      text: "Pool Furniture Disposal and Recycling Pathways",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Different poolside materials require distinct handling protocols to maximise recycling efficiency. We sort items at our collection hubs so raw metals and polymers are directed to the appropriate processing streams."
-      ]
+      kind: "p",
+      spans: [
+        "Different poolside materials require distinct handling protocols to maximise recycling efficiency. We sort items at our collection hubs so raw metals and polymers are directed to the appropriate processing streams.",
+      ],
     },
     {
-      "kind": "table",
-      "headers": [
+      kind: "table",
+      headers: [
         "Furniture Material",
         "Primary Failure Mode",
         "Recycling / Disposal Route",
-        "Handling Requirement"
+        "Handling Requirement",
       ],
-      "rows": [
+      rows: [
         [
           "Moulded Polypropylene",
           "Chalking and structural cracking",
           "Industrial plastic granulation",
-          "Stacked or broken down to maximise truck volume"
+          "Stacked or broken down to maximise truck volume",
         ],
         [
           "Aluminium Framing",
           "Stretched sling or joint oxidation",
           "Scrap metal melting and reuse",
-          "Fabric mesh stripped from metal tubing"
+          "Fabric mesh stripped from metal tubing",
         ],
         [
           "Synthetic Resin Wicker",
           "Unravelled and snapped strands",
           "Material recovery sorting",
-          "Separated from internal aluminium armature"
+          "Separated from internal aluminium armature",
         ],
         [
           "Weighted Parasol Stands",
           "Cracked shell or rusted collars",
           "Aggregate / metal reclamation",
-          "Water or sand contents drained prior to loading"
-        ]
+          "Water or sand contents drained prior to loading",
+        ],
       ],
-      "caption": "Overview of pool furniture materials and their processing destinations in Dubai."
+      caption: "Overview of pool furniture materials and their processing destinations in Dubai.",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Aluminium tubing and stainless steel fixings from sunbeds are separated and sent to local smelters for re-manufacturing, drastically reducing industrial landfill impact across the UAE."
-      ]
+      kind: "p",
+      spans: [
+        "Aluminium tubing and stainless steel fixings from sunbeds are separated and sent to local smelters for re-manufacturing, drastically reducing industrial landfill impact across the UAE.",
+      ],
     },
     {
-      "kind": "image",
-      "src": "/blog/sun-lounger-and-pool-furniture-removal-dubai-weathered-materials.webp",
-      "alt": "Close-up of weathered synthetic wicker weave and outdoor patio furniture showing UV surface damage",
-      "caption": "Synthetic wicker strands break down under continuous exposure to sun and coastal humidity."
+      kind: "image",
+      src: "/blog/sun-lounger-and-pool-furniture-removal-dubai-weathered-materials.webp",
+      alt: "Close-up of weathered synthetic wicker weave and outdoor patio furniture showing UV surface damage",
+      caption:
+        "Synthetic wicker strands break down under continuous exposure to sun and coastal humidity.",
     },
     {
-      "kind": "h2",
-      "text": "Access Logistics for Villas and High-Rise Terraces"
+      kind: "h2",
+      text: "Access Logistics for Villas and High-Rise Terraces",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Clearing oversized daybeds and loungers demands careful planning around building access points. In gated communities across Arabian Ranches, Jumeirah, and Emirates Hills, our crew normally accesses pool decks via external side garden gates, keeping your indoor villa floors clean."
-      ]
+      kind: "p",
+      spans: [
+        "Clearing oversized daybeds and loungers demands careful planning around building access points. In gated communities across Arabian Ranches, Jumeirah, and Emirates Hills, our crew normally accesses pool decks via external side garden gates, keeping your indoor villa floors clean.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "For penthouse terraces and high-rise apartments in Dubai Marina or Palm Jumeirah, we coordinate with concierge security to book service elevators. We measure narrow hallway turns to ensure large circular daybed frames exit smoothly without touching painted corridor walls."
-      ]
+      kind: "p",
+      spans: [
+        "For penthouse terraces and high-rise apartments in Dubai Marina or Palm Jumeirah, we coordinate with concierge security to book service elevators. We measure narrow hallway turns to ensure large circular daybed frames exit smoothly without touching painted corridor walls.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "The Sun Lounger Collection Workflow"
+      kind: "h2",
+      text: "The Sun Lounger Collection Workflow",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Our booking system is designed to provide rapid turnaround without complex paperwork. From your first message to complete removal, our crew handles all heavy lifting and vehicle loading."
-      ]
+      kind: "p",
+      spans: [
+        "Our booking system is designed to provide rapid turnaround without complex paperwork. From your first message to complete removal, our crew handles all heavy lifting and vehicle loading.",
+      ],
     },
     {
-      "kind": "ol",
-      "items": [
+      kind: "ol",
+      items: [
         "Capture photos of your loungers, daybeds, and parasol bases and share them on WhatsApp.",
         "Receive a fixed upfront price based on load volume without hidden carry charges.",
         "Choose an appointment that suits your schedule, including early morning slots before pool hours.",
         "Our crew navigates garden side paths or service lifts to remove all items without disturbing your garden.",
-        "The vehicle departs directly to dedicated recycling hubs and certified waste facilities."
-      ]
+        "The vehicle departs directly to dedicated recycling hubs and certified waste facilities.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Preparing Your Pool Deck Before the Crew Arrives"
+      kind: "h2",
+      text: "Preparing Your Pool Deck Before the Crew Arrives",
     },
     {
-      "kind": "p",
-      "spans": [
-        "A few simple preparations can accelerate the removal process on collection day. If you have parasol bases filled with water, draining them in advance reduces excess weight and prevents dirty pool water from spilling during transport."
-      ]
+      kind: "p",
+      spans: [
+        "A few simple preparations can accelerate the removal process on collection day. If you have parasol bases filled with water, draining them in advance reduces excess weight and prevents dirty pool water from spilling during transport.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Stacking modular plastic loungers and collecting loose cushions into a single pile allows our team to load the truck quickly. If you have accompanying broken outdoor tables or garden clutter, our ",
         {
-          "text": "garden waste removal in Dubai",
-          "href": "/services/garden-waste-removal-dubai"
+          text: "garden waste removal in Dubai",
+          href: "/services/garden-waste-removal-dubai",
         },
-        " crew can clear everything during the same appointment."
-      ]
-    }
+        " crew can clear everything during the same appointment.",
+      ],
+    },
   ],
-  "keyTakeaways": [
+  keyTakeaways: [
     "Sun loungers weakened by UV degradation pose a snapping hazard and cannot be repaired safely.",
     "Parasol bases filled with sand or water should be drained where possible to allow safe lifting.",
-    "Our team handles full removal through villa garden side gates or tower service elevators without scratching floors."
+    "Our team handles full removal through villa garden side gates or tower service elevators without scratching floors.",
   ],
-  "faqs": [
+  faqs: [
     {
-      "q": "Do you remove heavy concrete and granite parasol bases?",
-      "a": "Yes. We collect heavy parasol stands made of solid granite, cast iron, and concrete-filled plastic. Our crew brings heavy-duty dollies and lifting straps to move these dense weights safely without damaging your patio stone."
+      q: "Do you remove heavy concrete and granite parasol bases?",
+      a: "Yes. We collect heavy parasol stands made of solid granite, cast iron, and concrete-filled plastic. Our crew brings heavy-duty dollies and lifting straps to move these dense weights safely without damaging your patio stone.",
     },
     {
-      "q": "Can broken plastic sun loungers be recycled in Dubai?",
-      "a": "Yes. Rigid polypropylene and resin pool loungers are transported to specialized plastic recycling processors where they are cleaned, shredded, and re-pelletised for industrial manufacturing."
+      q: "Can broken plastic sun loungers be recycled in Dubai?",
+      a: "Yes. Rigid polypropylene and resin pool loungers are transported to specialized plastic recycling processors where they are cleaned, shredded, and re-pelletised for industrial manufacturing.",
     },
     {
-      "q": "Do you take the outdoor cushions along with the sunbeds?",
-      "a": "We collect outdoor cushions, daybed toppers, and weather covers alongside the furniture frames. Even if the fabric is mildewed or sun-faded, our team bundles and clears all textile accessories in the same collection."
+      q: "Do you take the outdoor cushions along with the sunbeds?",
+      a: "We collect outdoor cushions, daybed toppers, and weather covers alongside the furniture frames. Even if the fabric is mildewed or sun-faded, our team bundles and clears all textile accessories in the same collection.",
     },
     {
-      "q": "Can you remove pool furniture from rooftop terraces or penthouses?",
-      "a": "Yes. We regularly clear pool furniture and sunbeds from high-rise penthouse decks and rooftop community pools across Dubai. We coordinate with building security and take service lifts to transport large daybeds smoothly."
+      q: "Can you remove pool furniture from rooftop terraces or penthouses?",
+      a: "Yes. We regularly clear pool furniture and sunbeds from high-rise penthouse decks and rooftop community pools across Dubai. We coordinate with building security and take service lifts to transport large daybeds smoothly.",
     },
     {
-      "q": "What should I do with sand-filled umbrella bases before collection?",
-      "a": "If your plastic umbrella base has a drainage plug, emptying the sand or water into a garden bed beforehand helps speed up removal. However, if the cap is seized or jammed, our team can lift and transport the weighted base intact."
+      q: "What should I do with sand-filled umbrella bases before collection?",
+      a: "If your plastic umbrella base has a drainage plug, emptying the sand or water into a garden bed beforehand helps speed up removal. However, if the cap is seized or jammed, our team can lift and transport the weighted base intact.",
     },
     {
-      "q": "Can you take other garden items during the same visit?",
-      "a": "Yes. We can remove old barbecues, patio dining tables, garden storage boxes, and general terrace clutter in the same visit. Sharing photos of all unwanted outdoor items ensures our truck has adequate space reserved."
-    }
+      q: "Can you take other garden items during the same visit?",
+      a: "Yes. We can remove old barbecues, patio dining tables, garden storage boxes, and general terrace clutter in the same visit. Sharing photos of all unwanted outdoor items ensures our truck has adequate space reserved.",
+    },
   ],
-  "finalThoughts": [
+  finalThoughts: [
     [
       "Replacing weathered sun loungers refreshes your pool deck in time for the cooler outdoor season. Clearing out brittle plastic frames and bulky daybeds protects your family from accidental collapses while freeing up valuable terrace space. When you are ready to update your outdoor oasis, ",
       {
-        "text": "arrange collection with our team",
-        "href": "/services/furniture-removal-dubai"
+        text: "arrange collection with our team",
+        href: "/services/furniture-removal-dubai",
       },
-      "."
-    ]
+      ".",
+    ],
   ],
-  "cta": {
-    "heading": "Ready to Clear Your Old Pool Loungers and Patio Furniture?",
-    "paragraphs": [
+  cta: {
+    heading: "Ready to Clear Your Old Pool Loungers and Patio Furniture?",
+    paragraphs: [
       [
-        "WhatsApp Us or Call Now to receive an immediate flat rate and book a pickup for your villa or penthouse."
-      ]
-    ]
+        "WhatsApp Us or Call Now to receive an immediate flat rate and book a pickup for your villa or penthouse.",
+      ],
+    ],
   },
-  "relatedServices": [
+  relatedServices: [
     {
-      "anchor": "Furniture Removal Dubai",
-      "slug": "furniture-removal-dubai"
+      anchor: "Furniture Removal Dubai",
+      slug: "furniture-removal-dubai",
     },
     {
-      "anchor": "Garden Waste Removal Dubai",
-      "slug": "garden-waste-removal-dubai"
+      anchor: "Garden Waste Removal Dubai",
+      slug: "garden-waste-removal-dubai",
     },
     {
-      "anchor": "Junk Removal Dubai",
-      "slug": "junk-removal-dubai"
+      anchor: "Junk Removal Dubai",
+      slug: "junk-removal-dubai",
     },
     {
-      "anchor": "Same-Day Junk Removal Dubai",
-      "slug": "same-day-junk-removal-dubai"
-    }
+      anchor: "Same-Day Junk Removal Dubai",
+      slug: "same-day-junk-removal-dubai",
+    },
   ],
-  "relatedAreas": [
+  relatedAreas: [
     {
-      "anchor": "Arabian Ranches",
-      "slug": "arabian-ranches"
+      anchor: "Arabian Ranches",
+      slug: "arabian-ranches",
     },
     {
-      "anchor": "Palm Jumeirah",
-      "slug": "palm-jumeirah"
+      anchor: "Palm Jumeirah",
+      slug: "palm-jumeirah",
     },
     {
-      "anchor": "Jumeirah",
-      "slug": "jumeirah"
+      anchor: "Jumeirah",
+      slug: "jumeirah",
     },
     {
-      "anchor": "Dubai Hills Estate",
-      "slug": "dubai-hills-estate"
-    }
+      anchor: "Dubai Hills Estate",
+      slug: "dubai-hills-estate",
+    },
   ],
-  "relatedArticles": [
+  relatedArticles: [
     "outdoor-furniture-removal-dubai",
     "balcony-junk-removal-dubai",
-    "broken-furniture-removal-dubai"
-  ]
+    "broken-furniture-removal-dubai",
+  ],
 };
 
 const plantPotAndPlanterDisposalDubai: BlogPost = {
-  "slug": "plant-pot-and-planter-disposal-dubai",
-  "title": "Plant Pot Disposal Dubai: Balcony Planter & Container Clearance",
-  "excerpt": "Professional plant pot disposal in Dubai. We clear heavy ceramic, concrete, and terracotta planters, soil, and dead plants from balconies and villas. Book now.",
-  "seoTitle": "Plant Pot Disposal Dubai | Balcony Planter Clearance",
-  "seoDescription": "Professional plant pot disposal in Dubai. We clear heavy ceramic, concrete, and terracotta planters, soil, and dead plants from balconies and villas. Book now.",
-  "featuredImage": "/blog/plant-pot-and-planter-disposal-dubai-featured.webp",
-  "featuredImageAlt": "Large glazed ceramic plant pot filled with potting soil standing beside garden containers on a patio",
-  "category": "Waste Disposal",
-  "tags": [
+  slug: "plant-pot-and-planter-disposal-dubai",
+  title: "Plant Pot Disposal Dubai: Balcony Planter & Container Clearance",
+  excerpt:
+    "Professional plant pot disposal in Dubai. We clear heavy ceramic, concrete, and terracotta planters, soil, and dead plants from balconies and villas. Book now.",
+  seoTitle: "Plant Pot Disposal Dubai | Balcony Planter Clearance",
+  seoDescription:
+    "Professional plant pot disposal in Dubai. We clear heavy ceramic, concrete, and terracotta planters, soil, and dead plants from balconies and villas. Book now.",
+  featuredImage: "/blog/plant-pot-and-planter-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Large glazed ceramic plant pot filled with potting soil standing beside garden containers on a patio",
+  category: "Waste Disposal",
+  tags: [
     "plant pot disposal dubai",
     "balcony planter removal dubai",
     "garden container clearance dubai",
-    "terracotta pot disposal dubai"
+    "terracotta pot disposal dubai",
   ],
-  "authorId": "editorial-team",
-  "publishedAt": "2026-10-14",
-  "intro": "Balconies, terraces, and villa courtyards across Dubai are often decorated with potted palms, bougainvillea, and ceramic planters. However, the relentless summer heat frequently kills container plants, leaving behind brittle pots and heavy buckets of compacted soil. When preparing for a lease handover or re-landscaping a garden, moving these dense, fragile containers is physically demanding. Junk Services Dubai collects all varieties of plant pots, planter boxes, and garden containers, hauling them safely from your premises in a single visit.",
-  "quickAnswer": "To arrange plant pot disposal in Dubai, send photos of your containers and balcony setup via WhatsApp for a transparent flat quote. Our insured crew arrives at your apartment or villa, carefully lifts and removes heavy pots, soil, and dead plants, and transports everything for aggregate recycling or responsible disposal.",
-  "body": [
+  authorId: "editorial-team",
+  publishedAt: "2026-10-14",
+  intro:
+    "Balconies, terraces, and villa courtyards across Dubai are often decorated with potted palms, bougainvillea, and ceramic planters. However, the relentless summer heat frequently kills container plants, leaving behind brittle pots and heavy buckets of compacted soil. When preparing for a lease handover or re-landscaping a garden, moving these dense, fragile containers is physically demanding. Junk Services Dubai collects all varieties of plant pots, planter boxes, and garden containers, hauling them safely from your premises in a single visit.",
+  quickAnswer:
+    "To arrange plant pot disposal in Dubai, send photos of your containers and balcony setup via WhatsApp for a transparent flat quote. Our insured crew arrives at your apartment or villa, carefully lifts and removes heavy pots, soil, and dead plants, and transports everything for aggregate recycling or responsible disposal.",
+  body: [
     {
-      "kind": "h2",
-      "text": "Types of Garden Pots and Planters We Collect"
+      kind: "h2",
+      text: "Types of Garden Pots and Planters We Collect",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Residential container gardens encompass a broad range of vessels, from lightweight polymer window boxes to massive architectural masonry urns. Our crew handles the full spectrum of container types, regardless of weight or physical condition."
-      ]
+      kind: "p",
+      spans: [
+        "Residential container gardens encompass a broad range of vessels, from lightweight polymer window boxes to massive architectural masonry urns. Our crew handles the full spectrum of container types, regardless of weight or physical condition.",
+      ],
     },
     {
-      "kind": "groups",
-      "items": [
+      kind: "groups",
+      items: [
         {
-          "label": "Heavy Glazed Ceramic & Terracotta",
-          "text": "Decorative clay pots, urns, and glazed earthenware that crack easily under thermal stress or aggressive root expansion."
+          label: "Heavy Glazed Ceramic & Terracotta",
+          text: "Decorative clay pots, urns, and glazed earthenware that crack easily under thermal stress or aggressive root expansion.",
         },
         {
-          "label": "Cast Concrete & Stone Planters",
-          "text": "Dense, square or rectangular architectural planters frequently installed on villa driveways, pool decks, and large terraces."
+          label: "Cast Concrete & Stone Planters",
+          text: "Dense, square or rectangular architectural planters frequently installed on villa driveways, pool decks, and large terraces.",
         },
         {
-          "label": "Fiberglass & Resin Troughs",
-          "text": "Long balcony planter boxes used for privacy screening and decorative hedging along apartment balustrades."
+          label: "Fiberglass & Resin Troughs",
+          text: "Long balcony planter boxes used for privacy screening and decorative hedging along apartment balustrades.",
         },
         {
-          "label": "Plastic Nursery Pots & Hanging Baskets",
-          "text": "Thin plastic cultivation pots, seedling trays, and wire hanging baskets that have degraded and become brittle in the sun."
-        }
-      ]
+          label: "Plastic Nursery Pots & Hanging Baskets",
+          text: "Thin plastic cultivation pots, seedling trays, and wire hanging baskets that have degraded and become brittle in the sun.",
+        },
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "In community developments like The Greens, Jumeirah Village Circle, and Dubai Marina, balcony gardens provide natural shade. However, shifting weather patterns cause soil compaction, leading to pots that crack when moved after several seasons."
-      ]
+      kind: "p",
+      spans: [
+        "In community developments like The Greens, Jumeirah Village Circle, and Dubai Marina, balcony gardens provide natural shade. However, shifting weather patterns cause soil compaction, leading to pots that crack when moved after several seasons.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Challenges of Clearing Heavy Pots in Dubai Buildings"
+      kind: "h2",
+      text: "Challenges of Clearing Heavy Pots in Dubai Buildings",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Clearing container gardens from high-rise towers presents unique challenges that distinguish it from standard furniture removal. Neglecting building regulations can lead to security disputes or forfeiting your rental deposit."
-      ]
+      kind: "p",
+      spans: [
+        "Clearing container gardens from high-rise towers presents unique challenges that distinguish it from standard furniture removal. Neglecting building regulations can lead to security disputes or forfeiting your rental deposit.",
+      ],
     },
     {
-      "kind": "ul",
-      "items": [
+      kind: "ul",
+      items: [
         "Dry clay and potting compost become compacted, creating pots weighing upwards of forty kilograms that strain backs.",
         "Cracked terracotta can shatter during transport, scattering dirty soil across common building lobbies.",
         "Building managers penalize residents who leave heavy pots by domestic garbage chute rooms or service corridors.",
-        "Balcony drainage holes often bond pots to porcelain floor tiles with mineral lime scale, requiring careful release."
-      ]
+        "Balcony drainage holes often bond pots to porcelain floor tiles with mineral lime scale, requiring careful release.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Rather than risking broken tiles or stained communal carpets, our trained team deploys protective runners and rolling dollies. Booking professional ",
         {
-          "text": "same-day junk removal in Dubai",
-          "href": "/services/same-day-junk-removal-dubai"
+          text: "same-day junk removal in Dubai",
+          href: "/services/same-day-junk-removal-dubai",
         },
-        " ensures containers are carried out cleanly and efficiently."
-      ]
-    },
-    {
-      "kind": "h2",
-      "text": "Comparing Disposal Routes for Unwanted Plant Pots"
-    },
-    {
-      "kind": "p",
-      "spans": [
-        "Determining how to dispose of old garden containers depends largely on their structural condition and whether the materials can be reclaimed. Here is how common plant container materials are handled."
-      ]
-    },
-    {
-      "kind": "table",
-      "headers": [
-        "Container Material",
-        "Condition",
-        "Best Disposal Route",
-        "Handling Notes"
+        " ensures containers are carried out cleanly and efficiently.",
       ],
-      "rows": [
+    },
+    {
+      kind: "h2",
+      text: "Comparing Disposal Routes for Unwanted Plant Pots",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Determining how to dispose of old garden containers depends largely on their structural condition and whether the materials can be reclaimed. Here is how common plant container materials are handled.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Container Material", "Condition", "Best Disposal Route", "Handling Notes"],
+      rows: [
         [
           "Intact Glazed Ceramic",
           "Reusable with clean interior",
           "Community gardening donation",
-          "Wipe down exterior and clear dead root mass"
+          "Wipe down exterior and clear dead root mass",
         ],
         [
           "Broken Terracotta",
           "Cracked, chipped, or spalled",
           "Crushed aggregate recycling",
-          "Bagged to prevent sharp ceramic shards escaping"
+          "Bagged to prevent sharp ceramic shards escaping",
         ],
         [
           "Moulded Plastic Pots",
           "Sun-faded or deformed",
           "Polymer recycling facilities",
-          "Empty soil completely before stacking"
+          "Empty soil completely before stacking",
         ],
         [
           "Reinforced Concrete",
           "Intact or structurally cracked",
           "Mineral masonry reclamation",
-          "Requires two-person lifting or wheeled dollies"
-        ]
+          "Requires two-person lifting or wheeled dollies",
+        ],
       ],
-      "caption": "Disposal and recycling pathways for common garden container materials."
+      caption: "Disposal and recycling pathways for common garden container materials.",
     },
     {
-      "kind": "p",
-      "spans": [
-        "Crushed terracotta and broken pottery are particularly useful as inorganic drainage material for landscaping projects, giving discarded garden vessels a productive secondary life across the UAE."
-      ]
+      kind: "p",
+      spans: [
+        "Crushed terracotta and broken pottery are particularly useful as inorganic drainage material for landscaping projects, giving discarded garden vessels a productive secondary life across the UAE.",
+      ],
     },
     {
-      "kind": "image",
-      "src": "/blog/plant-pot-and-planter-disposal-dubai-balcony-clearance.webp",
-      "alt": "Residential high-rise apartment balcony showing tiled floor, glass balustrade, and outdoor containers",
-      "caption": "Clearing sun-damaged pots and soil from high-rise balconies is essential before end-of-tenancy inspections."
+      kind: "image",
+      src: "/blog/plant-pot-and-planter-disposal-dubai-balcony-clearance.webp",
+      alt: "Residential high-rise apartment balcony showing tiled floor, glass balustrade, and outdoor containers",
+      caption:
+        "Clearing sun-damaged pots and soil from high-rise balconies is essential before end-of-tenancy inspections.",
     },
     {
-      "kind": "h2",
-      "text": "Dealing with Soil, Roots, and Dead Plant Matter"
+      kind: "h2",
+      text: "Dealing with Soil, Roots, and Dead Plant Matter",
     },
     {
-      "kind": "p",
-      "spans": [
-        "A common question residents face is what to do with the heavy soil inside unwanted pots. Dumping earth into residential garbage chutes is strictly prohibited across Dubai as it clogs chutes, damages mechanical compactors, and triggers building maintenance charges."
-      ]
+      kind: "p",
+      spans: [
+        "A common question residents face is what to do with the heavy soil inside unwanted pots. Dumping earth into residential garbage chutes is strictly prohibited across Dubai as it clogs chutes, damages mechanical compactors, and triggers building maintenance charges.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
-        "Our crew removes full pots without requiring you to shovel dirt or pull out stubborn root balls beforehand. We load containers whole, or bag excess earth into heavy-duty sacks, delivering organic soil and dead plants to licensed composting yards."
-      ]
+      kind: "p",
+      spans: [
+        "Our crew removes full pots without requiring you to shovel dirt or pull out stubborn root balls beforehand. We load containers whole, or bag excess earth into heavy-duty sacks, delivering organic soil and dead plants to licensed composting yards.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Step-by-Step Balcony Planter Removal Process"
+      kind: "h2",
+      text: "Step-by-Step Balcony Planter Removal Process",
     },
     {
-      "kind": "p",
-      "spans": [
-        "We make clearing your balcony or villa terrace effortless. Our collection protocol prioritises home cleanliness and safety from the moment we arrive at your door."
-      ]
+      kind: "p",
+      spans: [
+        "We make clearing your balcony or villa terrace effortless. Our collection protocol prioritises home cleanliness and safety from the moment we arrive at your door.",
+      ],
     },
     {
-      "kind": "ol",
-      "items": [
+      kind: "ol",
+      items: [
         "Take a quick photo showing the size, quantity, and location of your planters and send it via WhatsApp.",
         "Receive a confirmed flat-rate price covering all lifting, containment, and vehicle transport.",
         "Our crew arrives equipped with heavy-duty plastic sacks, dollies, and floor runners.",
         "We carefully detach pots from balcony tiles, bag loose soil, and carry containers to the vehicle.",
-        "Materials are delivered to recycling depots for masonry crushing, green waste composting, and plastic sorting."
-      ]
+        "Materials are delivered to recycling depots for masonry crushing, green waste composting, and plastic sorting.",
+      ],
     },
     {
-      "kind": "h2",
-      "text": "Move-Out Balcony Inspection Preparation"
+      kind: "h2",
+      text: "Move-Out Balcony Inspection Preparation",
     },
     {
-      "kind": "p",
-      "spans": [
-        "During tenancy handovers, landlords and building agents scrutinise outdoor areas just as strictly as interior rooms. Dead potted plants and stubborn water ring stains under ceramic planters frequently trigger security deposit deductions."
-      ]
+      kind: "p",
+      spans: [
+        "During tenancy handovers, landlords and building agents scrutinise outdoor areas just as strictly as interior rooms. Dead potted plants and stubborn water ring stains under ceramic planters frequently trigger security deposit deductions.",
+      ],
     },
     {
-      "kind": "p",
-      "spans": [
+      kind: "p",
+      spans: [
         "Having our team clear heavy planters well before your inspection allows you to wash balcony tiles and check drainage channels. If you have additional outdoor items, our full ",
         {
-          "text": "junk removal in Dubai",
-          "href": "/services/junk-removal-dubai"
+          text: "junk removal in Dubai",
+          href: "/services/junk-removal-dubai",
         },
-        " service clears all garden refuse in one coordinated visit."
-      ]
-    }
+        " service clears all garden refuse in one coordinated visit.",
+      ],
+    },
   ],
-  "keyTakeaways": [
+  keyTakeaways: [
     "Pots filled with dry soil are deceptively heavy and should never be dragged across indoor tiles.",
     "Building security strictly prohibits dumping soil or heavy pots into tower garbage chutes.",
-    "Our team clears plants, soil, and pots in one clean visit, leaving your balcony handover-ready."
+    "Our team clears plants, soil, and pots in one clean visit, leaving your balcony handover-ready.",
   ],
-  "faqs": [
+  faqs: [
     {
-      "q": "Can you remove plant pots that still have soil and dead trees inside?",
-      "a": "Yes. You do not need to empty the soil or pull out dead shrubs before we arrive. Our team handles complete containers, lifting the pot, root ball, and soil together without spilling dirt across your living room."
+      q: "Can you remove plant pots that still have soil and dead trees inside?",
+      a: "Yes. You do not need to empty the soil or pull out dead shrubs before we arrive. Our team handles complete containers, lifting the pot, root ball, and soil together without spilling dirt across your living room.",
     },
     {
-      "q": "What happens to broken terracotta and ceramic pots after collection?",
-      "a": "Broken ceramic and terracotta containers are delivered to licensed aggregate recycling yards. The clay and earthenware are crushed into gravel substitutes used for road bedding and drainage fill."
+      q: "What happens to broken terracotta and ceramic pots after collection?",
+      a: "Broken ceramic and terracotta containers are delivered to licensed aggregate recycling yards. The clay and earthenware are crushed into gravel substitutes used for road bedding and drainage fill.",
     },
     {
-      "q": "How do you protect indoor apartment floors when removing dirty balcony pots?",
-      "a": "Our crew places heavy protective runners along the path between your balcony and the front door. We bag weeping pots or crumbly soil in heavy plastic tubs to ensure zero dirt or dirty water touches your carpets and tiles."
+      q: "How do you protect indoor apartment floors when removing dirty balcony pots?",
+      a: "Our crew places heavy protective runners along the path between your balcony and the front door. We bag weeping pots or crumbly soil in heavy plastic tubs to ensure zero dirt or dirty water touches your carpets and tiles.",
     },
     {
-      "q": "Can you take large concrete planters from villa entrance driveways?",
-      "a": "Yes. We remove architectural concrete planters and stone troughs of all sizes from villas and commercial entrances. Our crew uses commercial dollies and hydraulic tail-lifts to load oversized planters safely."
+      q: "Can you take large concrete planters from villa entrance driveways?",
+      a: "Yes. We remove architectural concrete planters and stone troughs of all sizes from villas and commercial entrances. Our crew uses commercial dollies and hydraulic tail-lifts to load oversized planters safely.",
     },
     {
-      "q": "Will building security allow you to use the lift for soil and pots?",
-      "a": "Yes, provided the load is transported cleanly via the designated service elevator. We ensure all soil is securely bagged and containers are wiped down so building common areas remain spotless."
+      q: "Will building security allow you to use the lift for soil and pots?",
+      a: "Yes, provided the load is transported cleanly via the designated service elevator. We ensure all soil is securely bagged and containers are wiped down so building common areas remain spotless.",
     },
     {
-      "q": "Do you take plastic nursery pots and empty seedling trays?",
-      "a": "Yes. We collect plastic gardening pots, seed trays, hanging baskets, and broken trellis netting in bulk. Clean plastic pots are sorted and channelled into local polymer recycling streams."
-    }
+      q: "Do you take plastic nursery pots and empty seedling trays?",
+      a: "Yes. We collect plastic gardening pots, seed trays, hanging baskets, and broken trellis netting in bulk. Clean plastic pots are sorted and channelled into local polymer recycling streams.",
+    },
   ],
-  "finalThoughts": [
+  finalThoughts: [
     [
       "Leaving abandoned plant pots on your balcony risks security deposit deductions and creates an eyesore on your terrace. Having an experienced crew remove heavy planters and compacted soil saves your back and keeps your building corridors clean. When you need your balcony or garden cleared quickly, ",
       {
-        "text": "arrange collection with our helpful team",
-        "href": "/services/garden-waste-removal-dubai"
+        text: "arrange collection with our helpful team",
+        href: "/services/garden-waste-removal-dubai",
       },
-      "."
-    ]
+      ".",
+    ],
   ],
-  "cta": {
-    "heading": "Need to Clear Heavy Pots and Balcony Planters?",
-    "paragraphs": [
+  cta: {
+    heading: "Need to Clear Heavy Pots and Balcony Planters?",
+    paragraphs: [
       [
-        "Contact Us on WhatsApp or Call Now to receive a flat rate quote and schedule a pickup at your convenience."
-      ]
-    ]
+        "Contact Us on WhatsApp or Call Now to receive a flat rate quote and schedule a pickup at your convenience.",
+      ],
+    ],
   },
-  "relatedServices": [
+  relatedServices: [
     {
-      "anchor": "Garden Waste Removal Dubai",
-      "slug": "garden-waste-removal-dubai"
+      anchor: "Garden Waste Removal Dubai",
+      slug: "garden-waste-removal-dubai",
     },
     {
-      "anchor": "Junk Removal Dubai",
-      "slug": "junk-removal-dubai"
+      anchor: "Junk Removal Dubai",
+      slug: "junk-removal-dubai",
     },
     {
-      "anchor": "House Clearance Dubai",
-      "slug": "house-clearance-dubai"
+      anchor: "House Clearance Dubai",
+      slug: "house-clearance-dubai",
     },
     {
-      "anchor": "Same-Day Junk Removal Dubai",
-      "slug": "same-day-junk-removal-dubai"
-    }
+      anchor: "Same-Day Junk Removal Dubai",
+      slug: "same-day-junk-removal-dubai",
+    },
   ],
-  "relatedAreas": [
+  relatedAreas: [
     {
-      "anchor": "Dubai Marina",
-      "slug": "dubai-marina"
+      anchor: "Dubai Marina",
+      slug: "dubai-marina",
     },
     {
-      "anchor": "Jumeirah Village Circle",
-      "slug": "jvc"
+      anchor: "Jumeirah Village Circle",
+      slug: "jvc",
     },
     {
-      "anchor": "Arabian Ranches",
-      "slug": "arabian-ranches"
+      anchor: "Arabian Ranches",
+      slug: "arabian-ranches",
     },
     {
-      "anchor": "The Greens",
-      "slug": "the-greens"
-    }
+      anchor: "The Greens",
+      slug: "the-greens",
+    },
   ],
-  "relatedArticles": [
+  relatedArticles: [
     "balcony-junk-removal-dubai",
     "garden-shed-clearance-dubai",
-    "spring-cleaning-checklist-dubai"
-  ]
+    "spring-cleaning-checklist-dubai",
+  ],
 };
 
 const beanBagDisposalDubai: BlogPost = {
@@ -85756,7 +87030,697 @@ const officeWhiteboardRemovalDubai: BlogPost = {
   ],
 };
 
+const officeClearanceAfterBusinessClosureDubai: BlogPost = {
+  slug: "office-clearance-after-business-closure-dubai",
+  title: "Office Clearance After a Business Closure in Dubai",
+  excerpt:
+    "A practical sequence for clearing a closed Dubai office while protecting records, leased assets, reusable furniture and the final property handover.",
+  seoTitle: "Office Clearance After Business Closure Dubai | Guide",
+  seoDescription:
+    "Clear a closed Dubai office in the right order. Secure records, separate leased assets, sort furniture and coordinate lift access before handover.",
+  featuredImage: "/blog/office-clearance-after-business-closure-dubai-featured.webp",
+  featuredImageAlt:
+    "Before-and-after view of a furnished Dubai office floor cleared of desks, chairs, cabinets and boxes",
+  category: "Commercial Junk Removal",
+  tags: [
+    "office clearance after business closure Dubai",
+    "closed company office clearance",
+    "commercial lease handover",
+    "office asset removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-16",
+  intro:
+    "Closing a Dubai office is not the same as throwing away everything left inside. Company records, employee property, leased equipment and reusable furniture need separate decisions before a clearance crew can load the remaining contents. This guide sets out the correct sequence from authority and inventory through sorting, collection and the final empty-office check.",
+  quickAnswer:
+    "After a Dubai business closes, secure records and data first, confirm who can authorise removal, and separate leased or employee-owned items from company assets. Inventory the remaining furniture, book the building's service route, label reuse and disposal streams, then clear the office before the landlord's inspection and key handover.",
+  body: [
+    { kind: "h2", text: "Confirm Authority Before Anything Leaves" },
+    {
+      kind: "p",
+      spans: [
+        "A closure may involve directors, an appointed administrator, a landlord, a parent company or several asset owners. The clearance team needs one named person who can approve what leaves and answer questions on the day. If ownership is disputed or instructions conflict, keep the item in place until the responsible parties resolve it.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Record the name and contact details of the person authorising the collection.",
+        "Identify furniture or machines owned by a landlord, supplier or finance company.",
+        "Give former staff a controlled deadline for collecting personal belongings.",
+        "Keep keys, access cards, company seals and original contracts outside the junk-removal area.",
+        "Photograph rooms before sorting begins and again after collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The physical work can then join a wider ",
+        { text: "office clearance in Dubai", href: "/blog/office-clearance-dubai" },
+        ", but a closed company needs a firmer approval trail than a normal furniture refresh.",
+      ],
+    },
+    { kind: "h2", text: "Secure Records, Data and Access Credentials" },
+    {
+      kind: "p",
+      spans: [
+        "Paper files, computers and phones do not belong in the general furniture stream. Box records by their approved retention or destruction route, and ask the business's IT owner to remove accounts, back up required material and deal with storage devices. A removal crew should not decide which records can be destroyed.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Paper records",
+          text: "Separate active, archived and confidential files before cabinets are emptied.",
+        },
+        {
+          label: "Data hardware",
+          text: "List desktops, laptops, servers, drives and phones by asset number where one exists.",
+        },
+        {
+          label: "Building access",
+          text: "Collect staff cards, parking tags, keys and alarm tokens for the property manager.",
+        },
+        {
+          label: "Online services",
+          text: "Let the authorised IT team close accounts and remote access before devices leave.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Use the site's ",
+        {
+          text: "office electronics data-destruction guide",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " for the device stream. Keep it physically separate from desks, chairs and general rubbish throughout loading.",
+      ],
+    },
+    { kind: "h2", text: "Build a Room-by-Room Asset List" },
+    {
+      kind: "p",
+      spans: [
+        "Count by room and item type rather than estimating a single office total. Ten matching task chairs may stack efficiently, while one boardroom table can require dismantling and a longer service-lift slot. Photos should show the route as well as the contents, including doorways, corridor turns and any steps.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Stream", "Examples", "Decision owner"],
+      rows: [
+        ["Return", "Leased copier, water dispenser, rented plants", "Contract or supplier owner"],
+        [
+          "Retain",
+          "Records, keys, selected furniture, branded stock",
+          "Authorised company contact",
+        ],
+        [
+          "Reuse or sell",
+          "Sound desks, chairs, meeting tables, storage",
+          "Company or appointed representative",
+        ],
+        [
+          "Special handling",
+          "Computers, drives, batteries, confidential paper",
+          "IT or records owner",
+        ],
+        [
+          "Remove",
+          "Broken furniture, empty packaging, non-hazardous loose waste",
+          "Clearance coordinator",
+        ],
+      ],
+      caption:
+        "A simple destination list prevents valuable or supplier-owned assets entering the removal load.",
+    },
+    { kind: "h2", text: "Sort the Office Before the Collection Window" },
+    {
+      kind: "p",
+      spans: [
+        "Attach a clear label to every retained, returned or collected item. Do not rely on verbal instructions passed between several people. Create separate zones without narrowing corridors, covering fire equipment or blocking the lift lobby.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-clearance-after-business-closure-dubai-sorted-assets.webp",
+      alt: "Office clearance team sorting telephones, electronics, furniture and reusable items into labelled streams",
+      caption: "Sort company assets by destination before the loading team arrives.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Remove confidential records and personal belongings from the floor.",
+        "Arrange supplier collections for rented and leased equipment.",
+        "Label furniture that will move to another branch or enter storage.",
+        "Group reusable items without dismantling complete sets unnecessarily.",
+        "Stage the approved removal load near the service route at the agreed time.",
+      ],
+    },
+    { kind: "h2", text: "Coordinate the Building and Loading Plan" },
+    {
+      kind: "p",
+      spans: [
+        "Commercial buildings in Business Bay, DIFC and JLT may control contractor registration, loading-bay times and service-lift use. Send the building team the crew and vehicle details they request, reserve a realistic window and confirm how floors and wall corners must be protected. A missed lift slot can delay both collection and handover.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Load fragile and reusable items separately from broken furniture. Desks that need dismantling should have their fittings bagged and labelled if they are being reused. The practical access checks in our ",
+        {
+          text: "junk-removal access and parking guide",
+          href: "/blog/junk-removal-access-and-parking-dubai",
+        },
+        " apply to office towers as well as residential buildings.",
+      ],
+    },
+    { kind: "h2", text: "Finish With an Empty-Office Check" },
+    {
+      kind: "p",
+      spans: [
+        "Walk the floor with the authorised contact after loading. Open every pedestal, cupboard and storage room; check kitchen cabinets, server cupboards and meeting-room wall items; then compare the result with the inventory. Photograph the cleared rooms and record any fitting that was deliberately left for a specialist or landlord.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "No records, devices, keys or access cards remain in drawers.",
+        "Supplier-owned assets have been returned or left under written instruction.",
+        "Loading areas, corridors and lift cabins are clear of loose packing material.",
+        "Items outside the collection scope are listed for the responsible contractor.",
+        "The landlord inspection and key return still have enough time after collection.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Use one authorised contact and keep disputed assets in place.",
+    "Separate records, data-bearing devices and leased equipment before furniture loading.",
+    "Count the office room by room and label every destination.",
+    "Complete a documented walk-through before the property handover.",
+  ],
+  faqs: [
+    {
+      q: "Who can authorise an office clearance after a company closes?",
+      a: "The instruction should come from the person or organisation with documented authority over the premises and assets. The clearance crew should not resolve ownership disputes.",
+    },
+    {
+      q: "Can leased office equipment go with the clearance load?",
+      a: "No, unless the asset owner has approved that route. Copiers, dispensers, plants and other rented equipment usually return under their supplier agreements.",
+    },
+    {
+      q: "What should happen to employee belongings left behind?",
+      a: "Keep employee property separate and follow the company's approved contact and collection process. Do not treat personal items as company junk without authority.",
+    },
+    {
+      q: "Can computers leave with office furniture?",
+      a: "They can be collected during the same project, but data-bearing hardware needs its own inventory, data process and protected handling stream.",
+    },
+    {
+      q: "How soon should building access be booked?",
+      a: "Book as soon as the office volume and handover date are known. The building team can confirm its contractor, loading-bay and service-lift lead times.",
+    },
+    {
+      q: "Does an office clearance include fit-out removal?",
+      a: "Standard clearance covers loose contents and safely demountable items agreed in advance. Structural partitions, ceilings, floors and other fit-out works belong to an appropriate contractor.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A closed office can be cleared quickly once authority, ownership and data decisions are settled. Make those decisions before the crew arrives, then use the collection window for physical removal and a careful final check rather than last-minute sorting.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange a Closed-Office Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us room photos, an item count, the authorised contact and your building's access window. We can plan the furniture and non-hazardous loose-content collection around the handover date.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+  ],
+  relatedArticles: [
+    "office-clearance-dubai",
+    "data-destruction-office-electronics-dubai",
+    "how-to-plan-an-office-clearance-dubai",
+  ],
+};
+
+const landlordOfficeClearanceBetweenTenantsDubai: BlogPost = {
+  slug: "landlord-office-clearance-between-tenants-dubai",
+  title: "Landlord Office Clearance Between Tenants in Dubai",
+  excerpt:
+    "A landlord and property-manager guide to documenting, sorting and clearing loose office contents between commercial tenancies in Dubai.",
+  seoTitle: "Landlord Office Clearance Between Tenants Dubai",
+  seoDescription:
+    "Clear a Dubai office between tenants with an inventory, written authority, protected building access and a clean handover for the incoming occupier.",
+  featuredImage: "/blog/landlord-office-clearance-between-tenants-dubai-featured.webp",
+  featuredImageAlt:
+    "Vacant furnished office with meeting tables, chairs, a computer monitor and keys before a between-tenant clearance",
+  category: "Commercial Junk Removal",
+  tags: [
+    "landlord office clearance Dubai",
+    "office clearance between tenants",
+    "commercial unit handover",
+    "property manager junk removal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-16",
+  intro:
+    "A vacant office can still contain furniture, files, branded material and supplier-owned equipment from the previous occupier. Before clearing it, a Dubai landlord or property manager needs a documented instruction, a room inventory and a boundary between loose contents and the building's own fixtures. This guide explains how to prepare the unit for collection without creating an ownership or handover problem.",
+  quickAnswer:
+    "For an office clearance between tenants in Dubai, document the unit first, confirm written authority over the remaining contents, and separate landlord fixtures from tenant assets. Inventory every room, isolate records and electronics, approve the loose-item removal list, reserve building access, then inspect the cleared unit before the incoming tenant receives it.",
+  body: [
+    { kind: "h2", text: "Document the Unit Before Moving Anything" },
+    {
+      kind: "p",
+      spans: [
+        "Take dated room photos, record the condition of doors and finishes, and list the contents in plain language. Photograph serial numbers or labels on copiers, servers, water dispensers and other items that may belong to a supplier. This record supports the clearance instruction and prevents an empty room from becoming the only evidence of what was there.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Photograph each room from the doorway and from the opposite corner.",
+        "Open and record cupboards, pedestals, kitchen storage and server rooms.",
+        "Note branded items, confidential-looking files and employee belongings separately.",
+        "Mark built-in joinery, landlord appliances and fixtures that must remain.",
+        "Record damaged glass, sharp items or unstable furniture before the crew attends.",
+      ],
+    },
+    { kind: "h2", text: "Confirm the Clearance Instruction in Writing" },
+    {
+      kind: "p",
+      spans: [
+        "The lease, handover correspondence and the responsible parties determine who can instruct removal. A clearance company can act on an approved list, but it should not interpret a lease or decide that uncollected property is abandoned. If the status is unclear, keep the contents secure and obtain the appropriate advice before booking.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This is especially important when a former tenant has left records, stock or high-value equipment. Our guide to ",
+        {
+          text: "abandoned tenant belongings in Dubai",
+          href: "/blog/abandoned-tenant-belongings-dubai",
+        },
+        " explains the practical documentation approach for residential property; commercial units need the same caution, with the lease and business representatives governing the decision.",
+      ],
+    },
+    { kind: "h2", text: "Separate Loose Contents From Fixtures" },
+    {
+      kind: "table",
+      headers: ["Usually loose contents", "Check before removal", "Outside normal clearance"],
+      rows: [
+        [
+          "Desks, chairs and freestanding cabinets",
+          "Wall-mounted screens and whiteboards",
+          "Fixed ceilings and raised floors",
+        ],
+        [
+          "Boxes and non-hazardous general clutter",
+          "Supplier-owned copiers and dispensers",
+          "Structural walls and bonded finishes",
+        ],
+        [
+          "Meeting tables and reception seating",
+          "Built-in cupboards and fixed counters",
+          "Electrical or mechanical installations",
+        ],
+        [
+          "Freestanding shelving and pedestals",
+          "Demountable partitions",
+          "Demolition and renovation debris",
+        ],
+      ],
+      caption: "Written scope is more reliable than deciding by appearance on collection day.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Ask the building or landlord representative to mark every item that stays. For safely removable wall items, send fixing photos with the inventory. Fit-out dismantling, repairs and construction waste are not part of ordinary ",
+        { text: "commercial junk removal", href: "/blog/commercial-junk-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Create a Destination for Each Item Group" },
+    {
+      kind: "p",
+      spans: [
+        "Usable furniture should stay complete when possible. Keep matching chairs together, bag desk fixings and retain cabinet keys. Damaged items can be separated by material where practical, while electronics and confidential paper need their own approved routes.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Return",
+          text: "Items collected by the former tenant, supplier or finance owner.",
+        },
+        {
+          label: "Retain",
+          text: "Landlord furniture, appliances, access equipment and approved fittings.",
+        },
+        {
+          label: "Reuse",
+          text: "Sound desks, chairs, tables and storage suitable for another occupier.",
+        },
+        {
+          label: "Special stream",
+          text: "Computers, storage media, batteries and confidential files.",
+        },
+        {
+          label: "Remove",
+          text: "Approved broken furniture, packaging and non-hazardous loose waste.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Plan the Collection Around Building Operations" },
+    {
+      kind: "p",
+      spans: [
+        "Reserve the loading bay and service lift for a realistic period, then give security the contractor and vehicle details it requests. Protect stone lobbies, lift interiors and corridor corners before furniture moves. In an occupied tower, schedule noisy dismantling and trolley movements within the building's approved hours.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/landlord-office-clearance-between-tenants-dubai-inspection.webp",
+      alt: "Dubai commercial office with desks, blue task chairs and freestanding reception furniture awaiting landlord clearance",
+      caption: "Record retained fixtures and reusable furniture before approving the removal list.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Properties in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        " often have managed loading routes. Confirm access with the actual building team instead of copying conditions from another tower.",
+      ],
+    },
+    { kind: "h2", text: "Inspect the Unit Before the Next Tenant" },
+    {
+      kind: "ol",
+      items: [
+        "Compare every room with the approved removal inventory.",
+        "Check drawers, kitchen cupboards, storage rooms and balcony or utility areas.",
+        "Confirm that landlord fixtures, keys and access equipment remain.",
+        "Photograph the empty unit and any item left for another contractor.",
+        "Arrange cleaning or maintenance only after the removal route is finished.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A clearance ends when the approved contents are gone and the shared route is clear, not when every repair is complete. Keep a short exceptions list for damaged fittings, confidential files or specialist work so the next handover team knows what remains.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Photograph and inventory the unit before moving contents.",
+    "Confirm authority rather than assuming leftover business property can be discarded.",
+    "Keep landlord fixtures and supplier assets outside the load.",
+    "Inspect the cleared unit against the approved list before reletting.",
+  ],
+  faqs: [
+    {
+      q: "Can a landlord clear everything left in a Dubai office?",
+      a: "Only after confirming the right to instruct removal under the relevant documents and circumstances. A clearance crew should work from written authority, not make an ownership decision.",
+    },
+    {
+      q: "Should confidential files go with general office waste?",
+      a: "No. Secure them and use the former tenant's or property owner's approved records process before furniture collection begins.",
+    },
+    {
+      q: "How do I identify leased office equipment?",
+      a: "Check asset labels, serial numbers, service stickers and supplier contracts. Copiers, dispensers, coffee machines and plants are often supplied under separate agreements.",
+    },
+    {
+      q: "Can built-in office furniture be removed?",
+      a: "Only when it is confirmed in scope and safely demountable. Fixed joinery, structural elements and repairs may need a fit-out or maintenance contractor.",
+    },
+    {
+      q: "Can reusable furniture stay for the next tenant?",
+      a: "Yes, if the landlord approves it and it is recorded as part of the incoming unit. Keep complete sets, keys and fixings together.",
+    },
+    {
+      q: "Does the clearance include final cleaning?",
+      a: "Removal and cleaning are separate scopes unless agreed otherwise. Schedule cleaning after furniture loading so the route does not need to be cleaned twice.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The safest between-tenancy clearance starts with evidence and a written scope. Once ownership and fixtures are separated from approved loose contents, the collection becomes a controlled building operation and the empty unit is easier to inspect, clean and offer to the next occupier.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Between-Tenant Office Clearance",
+    paragraphs: [
+      [
+        "WhatsApp Us the room inventory, access details and approved removal scope. We can arrange collection of office furniture and non-hazardous loose contents within the building's loading window.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+  ],
+  relatedArticles: [
+    "office-clearance-dubai",
+    "abandoned-tenant-belongings-dubai",
+    "commercial-junk-removal-dubai",
+  ],
+};
+
+const preRefurbishmentOfficeClearanceDubai: BlogPost = {
+  slug: "pre-refurbishment-office-clearance-dubai",
+  title: "Pre-Refurbishment Office Clearance in Dubai",
+  excerpt:
+    "How to remove loose office assets before refurbishment while protecting retained equipment and keeping construction work outside the clearance scope.",
+  seoTitle: "Pre-Refurbishment Office Clearance Dubai | Checklist",
+  seoDescription:
+    "Prepare a Dubai office for refurbishment by separating retained assets, leased equipment and loose furniture before contractors take possession.",
+  featuredImage: "/blog/pre-refurbishment-office-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Dubai office with desks, chairs, boxes and loose equipment being prepared for pre-refurbishment clearance",
+  category: "Commercial Junk Removal",
+  tags: [
+    "pre-refurbishment office clearance Dubai",
+    "office furniture removal before fit-out",
+    "commercial refurbishment preparation",
+    "office strip-out preparation",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-16",
+  intro:
+    "An office refurbishment should begin with a clean boundary between loose contents and contractor work. Desks, chairs, freestanding storage and approved electronics can leave through a planned clearance, while ceilings, fixed wiring, flooring and demolition debris belong to the fit-out team. This guide shows how to empty the usable floor before trades arrive without losing retained or leased assets.",
+  quickAnswer:
+    "Before refurbishing a Dubai office, freeze the layout, identify everything that will return, and remove approved loose furniture before contractors mobilise. Separate leased equipment, records and data devices, label retained assets, reserve the service lift, and leave fixed fittings, dismantling works and construction debris to the appointed fit-out contractor.",
+  body: [
+    { kind: "h2", text: "Set the Scope With the Refurbishment Team" },
+    {
+      kind: "p",
+      spans: [
+        "Walk the office with the facilities lead and fit-out contractor before booking removal. Mark what stays, what goes into storage, what returns to a supplier and what the clearance crew collects. A drawing or room schedule is useful, but visible labels on the actual items prevent mistakes during loading.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Loose desks, chairs, meeting tables and freestanding cabinets approved for removal.",
+        "Furniture that will return after the refurbishment and needs protected storage.",
+        "Landlord fixtures and retained equipment that must not move.",
+        "Leased machines requiring supplier collection.",
+        "Fixed elements and work-generated debris assigned to the fit-out contractor.",
+      ],
+    },
+    { kind: "h2", text: "Protect Retained and Returning Assets" },
+    {
+      kind: "p",
+      spans: [
+        "Move retained equipment into a locked room outside the work zone or arrange off-site storage before the site becomes dusty. Use numbered labels that match an inventory, not vague notes such as keep. Photograph condition, bag fixings with dismantled furniture and state which room each item returns to.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Return after works",
+          text: "Sound workstations, ergonomic chairs and meeting furniture that suit the new plan.",
+        },
+        {
+          label: "Relocate",
+          text: "Assets moving to another branch or a temporary project office.",
+        },
+        {
+          label: "Supplier return",
+          text: "Rented copiers, dispensers, plants and other contracted equipment.",
+        },
+        {
+          label: "Protected in place",
+          text: "Approved fixed equipment isolated by the refurbishment contractor.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Separate Data, Records and Building Systems" },
+    {
+      kind: "p",
+      spans: [
+        "IT staff should disconnect and inventory data-bearing equipment before the furniture crew arrives. Records owners should remove confidential files from cabinets, and the building team should identify controls, access readers or cables that are not part of the clearance. Do not cut a cable because it appears unused.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Use ",
+        { text: "computer disposal guidance", href: "/blog/computer-disposal-dubai" },
+        " for obsolete IT and keep devices away from mixed furniture. Screens, servers and storage drives need protected handling even when they leave on the same day.",
+      ],
+    },
+    { kind: "h2", text: "Clear Loose Furniture Before Trades Mobilise" },
+    {
+      kind: "p",
+      spans: [
+        "The best collection window is after staff and retained assets leave but before contractors bring tools, protection boards and materials onto the floor. Two teams sharing a service corridor create congestion and make responsibility for damage unclear. Finish the loose-content clearance first, inspect the floor, then hand the work zone to the refurbishment team.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/pre-refurbishment-office-clearance-dubai-workstations.webp",
+      alt: "Rows of office workstations, chairs and desk dividers awaiting removal before a Dubai office refurbishment",
+      caption: "Count workstation components before dismantling so reusable sets stay complete.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Empty desks, cabinets and shared storage.",
+        "Disconnect approved devices and separate data hardware.",
+        "Remove chairs and small freestanding items from the route.",
+        "Dismantle only the agreed reusable or disposable furniture.",
+        "Load large desks, tables and cabinets through the reserved service lift.",
+        "Inspect the empty floor before fit-out access begins.",
+      ],
+    },
+    { kind: "h2", text: "Keep Clearance and Construction Waste Separate" },
+    {
+      kind: "table",
+      headers: ["Clearance stream", "Fit-out stream"],
+      rows: [
+        ["Loose office furniture", "Removed ceilings, flooring and wall finishes"],
+        ["Freestanding cupboards and shelving", "Fixed joinery and structural partitions"],
+        ["Approved boxed contents", "Plasterboard, timber offcuts and demolition rubble"],
+        ["Separated office electronics", "Electrical and mechanical installation waste"],
+      ],
+      caption:
+        "The crew collecting office contents should not inherit waste generated by later building work.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "This boundary needs to appear in both bookings. Junk Services Dubai handles approved loose contents and furniture, not construction, renovation or demolition debris. If a fit-out contractor removes a fixed element, that contractor remains responsible for the resulting material unless another suitable arrangement is made.",
+      ],
+    },
+    { kind: "h2", text: "Plan Access and the Final Floor Check" },
+    {
+      kind: "p",
+      spans: [
+        "Confirm contractor registration, vehicle access, lift protection and permitted work hours with the building. Offices in DIFC, Business Bay and Dubai Internet City can have different rules even when managed by the same facilities company. Measure the largest furniture after wrapping or dismantling, not only in its installed form.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "After loading, check the floor against the keep, store, return and remove list. Record any wall-mounted item left for the fit-out team and photograph the clear route. The next phase should start with no loose junk hidden in store rooms or under raised desks.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Agree the boundary between loose contents and fit-out work before booking.",
+    "Inventory and protect every asset that will return after refurbishment.",
+    "Finish furniture collection before trades bring materials onto the floor.",
+    "Keep construction and demolition debris outside the junk-removal scope.",
+  ],
+  faqs: [
+    {
+      q: "What can leave in a pre-refurbishment office clearance?",
+      a: "Approved loose contents such as desks, chairs, freestanding cabinets, boxed clutter and separated electronics can leave. Confirm every category in the written scope.",
+    },
+    {
+      q: "Can the crew remove fixed office partitions?",
+      a: "Safely demountable modular screens may be agreed in advance, but structural walls, bonded panels and demolition work require the appropriate fit-out contractor.",
+    },
+    {
+      q: "Should reusable desks be dismantled?",
+      a: "Dismantle them only as much as access requires. Bag and label fixings, photograph the assembly and keep matched components together for reinstallation.",
+    },
+    {
+      q: "When should the clearance happen?",
+      a: "Schedule it after staff, records and retained equipment have moved but before refurbishment contractors occupy the route with tools and materials.",
+    },
+    {
+      q: "Who handles waste created during refurbishment?",
+      a: "The appointed fit-out contractor should manage construction, renovation and demolition waste under its project arrangements. It is outside ordinary office junk removal.",
+    },
+    {
+      q: "Can furniture be donated before an office refurbishment?",
+      a: "Usable furniture may be set aside for reuse or donation where a suitable route is available. Decide early so complete sets are not damaged during general loading.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Pre-refurbishment clearance works best as a clean handoff. Remove approved loose assets, document what remains and let the fit-out contractor enter an empty, inspected work zone with no confusion over ownership or waste responsibility.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange a Pre-Refurbishment Office Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us the room plan, item photos, keep labels and building access details. We can schedule loose furniture and non-hazardous office-content removal before the fit-out team mobilises.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+  ],
+  relatedArticles: [
+    "office-clearance-dubai",
+    "office-partition-removal-dubai",
+    "pre-renovation-house-clearance-dubai",
+  ],
+};
+
 export const blogPosts: BlogPost[] = [
+  officeClearanceAfterBusinessClosureDubai,
+  landlordOfficeClearanceBetweenTenantsDubai,
+  preRefurbishmentOfficeClearanceDubai,
   beanBagDisposalDubai,
   petFurnitureDisposalDubai,
   officeWhiteboardRemovalDubai,

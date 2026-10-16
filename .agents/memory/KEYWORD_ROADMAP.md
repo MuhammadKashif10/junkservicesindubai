@@ -32,22 +32,22 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 545                                                                                                |
-| Published                                                | 287                                                                                                |
+| Total tracked keywords                                   | 548                                                                                                |
+| Published                                                | 290                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 52.7%                                                                                              |
+| Completion percentage                                    | 52.9%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 284 ÷ 542. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-14.
+Completion % = Published ÷ (Published + Remaining) = 290 ÷ 548. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-16.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
-tracks a stricter "roadmap progress" metric (233/500 = 46.6%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions — this file's 47.6% is "how much of everything we've
-ever identified is live," the registry's 44.8% is "how much of the net-new 500 specifically is live." Don't average them.
+tracks a stricter "roadmap progress" metric (242/500 = 48.4%) that counts only articles inside that original 500-keyword
+set. Both numbers are correct; they answer different questions: this file's 52.9% is "how much of everything we've
+ever identified is live," while the registry's 48.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
 
@@ -2705,6 +2705,8 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static HTML routes were generated and all three slugs were present in the generated sitemap.
   - Updated Summary: tracked 542→545, published 284→287, remaining unchanged at 258, completion 52.4%→52.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-10-16** — Published three owner-directed Cluster 05 supplementary guides after confirming that the remaining tracked queue is blocked, suppressed or decision-gated: ART-288 `office-clearance-after-business-closure-dubai`, ART-289 `landlord-office-clearance-between-tenants-dubai` and ART-290 `pre-refurbishment-office-clearance-dubai`. Added Published Keywords rows #46–48. Updated totals to 548 tracked, 290 published and 258 remaining; the original-roadmap progress remains 242/500 because all three are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2874,6 +2876,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 43  | bean bag disposal dubai         | Cluster 02     | Published (added 2026-10-16 as ART-285 `bean-bag-disposal-dubai`; owns bean bag covers, polystyrene and foam filling containment, split liners and bulky collection) |
 | 44  | pet furniture disposal dubai    | Cluster 04     | Published (added 2026-10-16 as ART-286 `pet-furniture-disposal-dubai`; owns cat trees, pet beds, crates, carriers and gates, with hygiene and dismantling guidance) |
 | 45  | office whiteboard removal dubai | Cluster 05     | Published (added 2026-10-16 as ART-287 `office-whiteboard-removal-dubai`; owns mobile, safely demountable wall and glass writing boards. Bonded or structural installations require separate specialist assessment) |
+| 46  | office clearance after business closure dubai | Cluster 05 | Published (added 2026-10-16 as ART-288 `office-clearance-after-business-closure-dubai`; owns the post-closure sequence of authority, record security, leased-asset separation and final empty-office verification) |
+| 47  | landlord office clearance between tenants dubai | Cluster 05 | Published (added 2026-10-16 as ART-289 `landlord-office-clearance-between-tenants-dubai`; owns the commercial landlord/property-manager angle, written authority, fixture boundary and between-tenant unit inspection) |
+| 48  | pre-refurbishment office clearance dubai | Cluster 05 | Published (added 2026-10-16 as ART-290 `pre-refurbishment-office-clearance-dubai`; owns the handoff from loose-asset removal to fit-out work and explicitly excludes construction, renovation and demolition debris) |
 
 ---
 

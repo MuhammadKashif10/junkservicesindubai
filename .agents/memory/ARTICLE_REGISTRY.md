@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 287               |
-| Published Articles                                         | 287               |
+| Total Articles                                             | 290               |
+| Published Articles                                         | 290               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
-**Why "Completion Percentage" isn't just 242/500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 284 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **20** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 284 as the "total live articles on the site" figure. Don't conflate the two.
+**Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
+_net-new_ roadmap keyword set. Of the 290 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **26** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 290 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -337,6 +337,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-285 | bean bag disposal dubai | bean-bag-disposal-dubai | C02 (supplementary) | Published | 2026-10-15 | 2026-10-15 | 1,075 |
 | ART-286 | pet furniture disposal dubai | pet-furniture-disposal-dubai | C04 (supplementary) | Published | 2026-10-15 | 2026-10-15 | 1,174 |
 | ART-287 | office whiteboard removal dubai | office-whiteboard-removal-dubai | C05 (supplementary) | Published | 2026-10-15 | 2026-10-15 | 1,152 |
+| ART-288 | office clearance after business closure dubai | office-clearance-after-business-closure-dubai | C05 (supplementary) | Published | 2026-10-16 | 2026-10-16 | 897 |
+| ART-289 | landlord office clearance between tenants dubai | landlord-office-clearance-between-tenants-dubai | C05 (supplementary) | Published | 2026-10-16 | 2026-10-16 | 810 |
+| ART-290 | pre-refurbishment office clearance dubai | pre-refurbishment-office-clearance-dubai | C05 (supplementary) | Published | 2026-10-16 | 2026-10-16 | 791 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10621,6 +10624,62 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-286 Inline | Cat-tree platforms, posts and hardware arranged for removal | Built-in OpenAI image generation; original generated asset | `public/blog/pet-furniture-disposal-dubai-dismantled-cat-tree.webp` (158KB, 1280×720) | Dismantled grey cat tree platforms, sisal scratching posts and hardware arranged neatly on a tiled floor | `pet-furniture-disposal-dubai-dismantled-cat-tree.webp` |
 | ART-287 Featured | Mobile whiteboard and wall-mounted glass writing board in a meeting room | Built-in OpenAI image generation; original generated asset | `public/blog/office-whiteboard-removal-dubai-featured.webp` (110KB, 1280×720) | Blank mobile whiteboard and wall-mounted glass writing board in a modern Dubai meeting room | `office-whiteboard-removal-dubai-featured.webp` |
 | ART-287 Inline | Protected board panels strapped to a trolley beside a service lift | Built-in OpenAI image generation; original generated asset | `public/blog/office-whiteboard-removal-dubai-protected-panels.webp` (84KB, 1280×720) | Whiteboard and glass writing panels protected with moving blankets and corner guards on a trolley beside a service lift | `office-whiteboard-removal-dubai-protected-panels.webp` |
+
+### ART-288 — office-clearance-after-business-closure-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office clearance after business closure dubai |
+| Topic Cluster | Cluster 05 — supplementary |
+| Search Intent | Informational / transactional-adjacent |
+| URL / Slug | `/blog/office-clearance-after-business-closure-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-16 |
+| Last Updated Date | 2026-10-16 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/office-clearance-after-business-closure-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Distinct closure-specific guide covering authority, employee and supplier property, record and data security, room inventory, building access and the final documented handover check. §42 QA gate and production build passed; static route and sitemap entry verified. |
+
+### ART-289 — landlord-office-clearance-between-tenants-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | landlord office clearance between tenants dubai |
+| Topic Cluster | Cluster 05 — supplementary |
+| Search Intent | Informational / transactional-adjacent |
+| URL / Slug | `/blog/landlord-office-clearance-between-tenants-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-16 |
+| Last Updated Date | 2026-10-16 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/landlord-office-clearance-between-tenants-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns the commercial landlord and property-manager situation between occupiers: evidence, written authority, supplier assets, fixture boundaries, loading and unit inspection. §42 QA gate and production build passed; static route and sitemap entry verified. |
+
+### ART-290 — pre-refurbishment-office-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | pre-refurbishment office clearance dubai |
+| Topic Cluster | Cluster 05 — supplementary |
+| Search Intent | Informational / transactional-adjacent |
+| URL / Slug | `/blog/pre-refurbishment-office-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-16 |
+| Last Updated Date | 2026-10-16 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/pre-refurbishment-office-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns the pre-fit-out handoff: protect returning assets, remove loose contents before trades mobilise and preserve the boundary around fixed work and construction, renovation or demolition debris. §42 QA gate and production build passed; static route and sitemap entry verified. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-288/289/290:** Exactly 2 images per article, 6 files in total. **Tier used: neither.** The site owner instructed this session to use relevant images already available in the project and not outsource images. Two unused local PNG assets were visually inspected and converted; four existing local office images were re-encoded under the owner-authorised local-resource override used by recent supplementary batches. All outputs were converted locally with `sharp` to 1280×720 WebP at quality 84.
+
+| Image | What it shows | Source / license | Local path (size) | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-288 Featured | Before-and-after furnished and cleared Dubai office floor | Converted from unused local `sofaremoval.png` under owner-authorised local-resource override | `public/blog/office-clearance-after-business-closure-dubai-featured.webp` (106KB, 1280×720) | Before-and-after view of a furnished Dubai office floor cleared of desks, chairs, cabinets and boxes | `office-clearance-after-business-closure-dubai-featured.webp` |
+| ART-288 Inline | Office team sorting telephones, electronics, furniture and reusable items | Converted from unused local office-sorting PNG under owner-authorised local-resource override | `public/blog/office-clearance-after-business-closure-dubai-sorted-assets.webp` (101KB, 1280×720) | Office clearance team sorting telephones, electronics, furniture and reusable items into labelled streams | `office-clearance-after-business-closure-dubai-sorted-assets.webp` |
+| ART-289 Featured | Vacant furnished office with meeting tables, chairs, a monitor and keys | Re-encoded from local `office-furniture-liquidation-dubai-dated-office.webp` under owner-authorised local-resource override | `public/blog/landlord-office-clearance-between-tenants-dubai-featured.webp` (1280×720) | Vacant furnished office with meeting tables, chairs, a computer monitor and keys before a between-tenant clearance | `landlord-office-clearance-between-tenants-dubai-featured.webp` |
+| ART-289 Inline | Furnished commercial office with desks, blue task chairs and reception furniture | Re-encoded from local `office-furniture-removal-dubai-featured.webp` under owner-authorised local-resource override | `public/blog/landlord-office-clearance-between-tenants-dubai-inspection.webp` (1280×720) | Dubai commercial office with desks, blue task chairs and freestanding reception furniture awaiting landlord clearance | `landlord-office-clearance-between-tenants-dubai-inspection.webp` |
+| ART-290 Featured | Office floor with boxes and loose equipment before works | Re-encoded from local `office-clearance-mistakes-to-avoid-dubai-featured.webp` under owner-authorised local-resource override | `public/blog/pre-refurbishment-office-clearance-dubai-featured.webp` (100KB, 1280×720) | Dubai office with desks, chairs, boxes and loose equipment being prepared for pre-refurbishment clearance | `pre-refurbishment-office-clearance-dubai-featured.webp` |
+| ART-290 Inline | Rows of workstations, chairs and desk dividers | Re-encoded from local `office-partition-removal-dubai-desk-dividers.webp` under owner-authorised local-resource override | `public/blog/pre-refurbishment-office-clearance-dubai-workstations.webp` (25KB, 1280×720) | Rows of office workstations, chairs and desk dividers awaiting removal before a Dubai office refurbishment | `pre-refurbishment-office-clearance-dubai-workstations.webp` |
 
 ## Notable Findings
 
