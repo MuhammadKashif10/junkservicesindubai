@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 290               |
-| Published Articles                                         | 290               |
+| Total Articles                                             | 293               |
+| Published Articles                                         | 293               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 290 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **26** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 290 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 293 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **29** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 293 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -340,6 +340,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-288 | office clearance after business closure dubai | office-clearance-after-business-closure-dubai | C05 (supplementary) | Published | 2026-10-16 | 2026-10-16 | 897 |
 | ART-289 | landlord office clearance between tenants dubai | landlord-office-clearance-between-tenants-dubai | C05 (supplementary) | Published | 2026-10-16 | 2026-10-16 | 810 |
 | ART-290 | pre-refurbishment office clearance dubai | pre-refurbishment-office-clearance-dubai | C05 (supplementary) | Published | 2026-10-16 | 2026-10-16 | 791 |
+| ART-291 | office downsizing clearance dubai | office-downsizing-clearance-dubai | C05 (supplementary) | Published | 2026-10-17 | 2026-10-17 | 1,164 |
+| ART-292 | office storeroom clearance dubai | office-storeroom-clearance-dubai | C05 (supplementary) | Published | 2026-10-17 | 2026-10-17 | 1,082 |
+| ART-293 | phased office clearance dubai | phased-office-clearance-dubai | C05 (supplementary) | Published | 2026-10-17 | 2026-10-17 | 1,197 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10680,6 +10683,88 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-289 Inline | Furnished commercial office with desks, blue task chairs and reception furniture | Re-encoded from local `office-furniture-removal-dubai-featured.webp` under owner-authorised local-resource override | `public/blog/landlord-office-clearance-between-tenants-dubai-inspection.webp` (1280×720) | Dubai commercial office with desks, blue task chairs and freestanding reception furniture awaiting landlord clearance | `landlord-office-clearance-between-tenants-dubai-inspection.webp` |
 | ART-290 Featured | Office floor with boxes and loose equipment before works | Re-encoded from local `office-clearance-mistakes-to-avoid-dubai-featured.webp` under owner-authorised local-resource override | `public/blog/pre-refurbishment-office-clearance-dubai-featured.webp` (100KB, 1280×720) | Dubai office with desks, chairs, boxes and loose equipment being prepared for pre-refurbishment clearance | `pre-refurbishment-office-clearance-dubai-featured.webp` |
 | ART-290 Inline | Rows of workstations, chairs and desk dividers | Re-encoded from local `office-partition-removal-dubai-desk-dividers.webp` under owner-authorised local-resource override | `public/blog/pre-refurbishment-office-clearance-dubai-workstations.webp` (25KB, 1280×720) | Rows of office workstations, chairs and desk dividers awaiting removal before a Dubai office refurbishment | `pre-refurbishment-office-clearance-dubai-workstations.webp` |
+
+### ART-291 — office-downsizing-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office downsizing clearance dubai |
+| Topic Cluster | Cluster 05 — supplementary |
+| Search Intent | Informational / transactional-adjacent |
+| URL / Slug | `/blog/office-downsizing-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-17 |
+| Last Updated Date | 2026-10-17 |
+| Internal Links Added | 5 in-body + 4 related services + 4 related areas + 3 related articles |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, jlt, dubai-internet-city |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/office-downsizing-clearance-dubai-featured.webp` |
+| Meta Title | Office Downsizing Clearance Dubai | Asset Plan (46 chars) |
+| Meta Description | Downsizing a Dubai office? Audit desks, chairs, records and IT, match assets to the smaller floor plan, then schedule surplus collection with less disruption. (158 chars) |
+| Word Count | 1,164 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns the decision layer created by a smaller approved floor plan: retained quantities, destination coding, supplier returns, active-office staging and final retained-asset reconciliation. Distinct from ART-058, which owns moving between addresses, and ART-192, which owns liquidation of a whole workspace. |
+
+### ART-292 — office-storeroom-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | office storeroom clearance dubai |
+| Topic Cluster | Cluster 05 — supplementary |
+| Search Intent | Informational / transactional-adjacent |
+| URL / Slug | `/blog/office-storeroom-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-17 |
+| Last Updated Date | 2026-10-17 |
+| Internal Links Added | 4 in-body + 4 related services + 4 related areas + 3 related articles |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, jlt, dubai-internet-city |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/office-storeroom-clearance-dubai-featured.webp` |
+| Meta Title | Office Storeroom Clearance Dubai | Sorting Guide (48 chars) |
+| Meta Description | Clear a Dubai office storeroom safely. Inventory records, IT, stock and furniture, assign each a route, then collect approved surplus without losing assets. (156 chars) |
+| Word Count | 1,082 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns the mixed internal storeroom problem: safe aisle creation, named decision owners, record and device segregation, visible sorting zones, shelving boundaries and post-clearance capacity controls. Distinct from ART-174, which owns rented self-storage facilities. |
+
+### ART-293 — phased-office-clearance-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | phased office clearance dubai |
+| Topic Cluster | Cluster 05 — supplementary |
+| Search Intent | Informational / transactional-adjacent |
+| URL / Slug | `/blog/phased-office-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-17 |
+| Last Updated Date | 2026-10-17 |
+| Internal Links Added | 2 in-body + 4 related services + 4 related areas + 3 related articles |
+| External References | None |
+| Related Service Pages | junk-removal-dubai, furniture-removal-dubai, waste-removal-dubai, same-day-junk-removal-dubai |
+| Related Area Pages | business-bay, difc, jlt, dubai-internet-city |
+| FAQ Included | Yes (6) |
+| Schema Used | BlogPosting + FAQPage + BreadcrumbList |
+| Featured Image | `/blog/phased-office-clearance-dubai-featured.webp` |
+| Meta Title | Phased Office Clearance Dubai | Keep Business Working (53 chars) |
+| Meta Description | Keep a Dubai office operating during clearance. Divide work into zones, protect routes, schedule noisy tasks and verify each phase before the next collection. (158 chars) |
+| Word Count | 1,197 |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns the execution method for an occupied office: live, transition, clearance and completed zones; route protection; noise windows; phase sign-off and change control. Distinct from ART-175, which owns the overall office-clearance timeline. |
+
+**QA Gate Result (§42) — ART-291/292/293:** Full gate run via `.qagate.cjs` with this batch in `SLUGS` passed with 0 failures, followed by a clean production build. All three static routes were generated.
+
+**Image Sourcing Report (§40, requirement 15) — ART-291/292/293:** Exactly 2 images per article, 6 files in total. All six are original assets generated with the built-in OpenAI image-generation tool, visually inspected, then converted through `sharp` to 1280×720 WebP at quality 84. No stock image or existing site image was reused.
+
+| Image | What it shows | Source / license | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-291 Featured | Active workstations beside grouped surplus office assets | Built-in OpenAI image generation; original generated asset | `public/blog/office-downsizing-clearance-dubai-featured.webp` | Active workstations beside grouped surplus desks, chairs, pedestals and cartons in a bright Dubai office | `office-downsizing-clearance-dubai-featured.webp` |
+| ART-291 Inline | Tagged chairs, desk tops and components staged by a service lift | Built-in OpenAI image generation; original generated asset | `public/blog/office-downsizing-clearance-dubai-inventory-staging.webp` | Tagged office chairs, padded desk tops, monitor arms and cable trays staged on trolleys beside a service lift | `office-downsizing-clearance-dubai-inventory-staging.webp` |
+| ART-292 Featured | Mixed office storeroom with records, furniture and electronics | Built-in OpenAI image generation; original generated asset | `public/blog/office-storeroom-clearance-dubai-featured.webp` | Office storeroom filled with archive cartons, spare chairs, monitors, shelving and display materials around a narrow aisle | `office-storeroom-clearance-dubai-featured.webp` |
+| ART-292 Inline | Storeroom contents separated into visible sorting zones | Built-in OpenAI image generation; original generated asset | `public/blog/office-storeroom-clearance-dubai-sorting-zones.webp` | Archive cartons, computers, stationery, metal shelf parts and discard bags separated into colour-coded office storeroom sorting zones | `office-storeroom-clearance-dubai-sorting-zones.webp` |
+| ART-293 Featured | Crew moving wrapped furniture beside an active office | Built-in OpenAI image generation; original generated asset | `public/blog/phased-office-clearance-dubai-featured.webp` | Removal crew moving wrapped office chairs and desk panels beside employees working in a separated Dubai office zone | `phased-office-clearance-dubai-featured.webp` |
+| ART-293 Inline | Protected trolley route leading to a service lift | Built-in OpenAI image generation; original generated asset | `public/blog/phased-office-clearance-dubai-protected-route.webp` | Removal worker pushing wrapped office chair components along floor runners and temporary barriers toward a padded service lift | `phased-office-clearance-dubai-protected-route.webp` |
 
 ## Notable Findings
 

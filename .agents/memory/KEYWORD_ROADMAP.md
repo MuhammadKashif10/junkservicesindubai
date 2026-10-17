@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 548                                                                                                |
-| Published                                                | 290                                                                                                |
+| Total tracked keywords                                   | 551                                                                                                |
+| Published                                                | 293                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 52.9%                                                                                              |
+| Completion percentage                                    | 53.2%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 290 ÷ 548. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-16.
+Completion % = Published ÷ (Published + Remaining) = 293 ÷ 551. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-17.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2707,6 +2707,8 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
 
 - **2026-10-16** — Published three owner-directed Cluster 05 supplementary guides after confirming that the remaining tracked queue is blocked, suppressed or decision-gated: ART-288 `office-clearance-after-business-closure-dubai`, ART-289 `landlord-office-clearance-between-tenants-dubai` and ART-290 `pre-refurbishment-office-clearance-dubai`. Added Published Keywords rows #46–48. Updated totals to 548 tracked, 290 published and 258 remaining; the original-roadmap progress remains 242/500 because all three are supplementary.
 
+- **2026-10-17** — Published three supplementary Cluster 05 guides after the tracked queue remained blocked, suppressed or decision-gated: ART-291 `office-downsizing-clearance-dubai`, ART-292 `office-storeroom-clearance-dubai` and ART-293 `phased-office-clearance-dubai`. Each topic was checked across blog, service and area content before drafting and given a distinct operational owner: right-sizing decisions, mixed storeroom control, and occupied-office execution. Added Published Keywords rows #49–51. Six original images were generated with the built-in OpenAI image-generation tool and saved as article-specific WebPs. Updated totals to 551 tracked, 293 published and 258 remaining; original-roadmap progress remains 242/500 because all three are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2879,6 +2881,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 46  | office clearance after business closure dubai | Cluster 05 | Published (added 2026-10-16 as ART-288 `office-clearance-after-business-closure-dubai`; owns the post-closure sequence of authority, record security, leased-asset separation and final empty-office verification) |
 | 47  | landlord office clearance between tenants dubai | Cluster 05 | Published (added 2026-10-16 as ART-289 `landlord-office-clearance-between-tenants-dubai`; owns the commercial landlord/property-manager angle, written authority, fixture boundary and between-tenant unit inspection) |
 | 48  | pre-refurbishment office clearance dubai | Cluster 05 | Published (added 2026-10-16 as ART-290 `pre-refurbishment-office-clearance-dubai`; owns the handoff from loose-asset removal to fit-out work and explicitly excludes construction, renovation and demolition debris) |
+| 49  | office downsizing clearance dubai | Cluster 05 | Published (added 2026-10-17 as ART-291 `office-downsizing-clearance-dubai`; owns matching retained assets to a smaller approved floor plan, destination coding, supplier returns and active-office staging) |
+| 50  | office storeroom clearance dubai | Cluster 05 | Published (added 2026-10-17 as ART-292 `office-storeroom-clearance-dubai`; owns mixed internal storeroom assessment, records and IT segregation, sorting zones, shelving decisions and capacity controls) |
+| 51  | phased office clearance dubai | Cluster 05 | Published (added 2026-10-17 as ART-293 `phased-office-clearance-dubai`; owns zone-by-zone removal while the business remains open, protected routes, repeated sign-off and change control) |
 
 ---
 
