@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 293               |
-| Published Articles                                         | 293               |
+| Total Articles                                             | 296               |
+| Published Articles                                         | 296               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 293 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **29** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 293 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 296 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **32** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 296 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -343,6 +343,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-291 | office downsizing clearance dubai | office-downsizing-clearance-dubai | C05 (supplementary) | Published | 2026-10-17 | 2026-10-17 | 1,164 |
 | ART-292 | office storeroom clearance dubai | office-storeroom-clearance-dubai | C05 (supplementary) | Published | 2026-10-17 | 2026-10-17 | 1,082 |
 | ART-293 | phased office clearance dubai | phased-office-clearance-dubai | C05 (supplementary) | Published | 2026-10-17 | 2026-10-17 | 1,197 |
+| ART-294 | drying rack and ironing board disposal dubai | drying-rack-and-ironing-board-disposal-dubai | C02 (supplementary) | Published | 2026-10-19 | 2026-10-19 | 676 |
+| ART-295 | metal locker removal dubai | metal-locker-removal-dubai | C05 (supplementary) | Published | 2026-10-19 | 2026-10-19 | 674 |
+| ART-296 | wine cooler disposal dubai | wine-cooler-disposal-dubai | C03 (supplementary) | Published | 2026-10-19 | 2026-10-19 | 693 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10765,6 +10768,62 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-292 Inline | Storeroom contents separated into visible sorting zones | Built-in OpenAI image generation; original generated asset | `public/blog/office-storeroom-clearance-dubai-sorting-zones.webp` | Archive cartons, computers, stationery, metal shelf parts and discard bags separated into colour-coded office storeroom sorting zones | `office-storeroom-clearance-dubai-sorting-zones.webp` |
 | ART-293 Featured | Crew moving wrapped furniture beside an active office | Built-in OpenAI image generation; original generated asset | `public/blog/phased-office-clearance-dubai-featured.webp` | Removal crew moving wrapped office chairs and desk panels beside employees working in a separated Dubai office zone | `phased-office-clearance-dubai-featured.webp` |
 | ART-293 Inline | Protected trolley route leading to a service lift | Built-in OpenAI image generation; original generated asset | `public/blog/phased-office-clearance-dubai-protected-route.webp` | Removal worker pushing wrapped office chair components along floor runners and temporary barriers toward a padded service lift | `phased-office-clearance-dubai-protected-route.webp` |
+
+### ART-294 — drying-rack-and-ironing-board-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | drying rack and ironing board disposal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/drying-rack-and-ironing-board-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-19 |
+| Last Updated Date | 2026-10-19 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/drying-rack-and-ironing-board-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns folding laundry frames, hinge control, exposed wire ends, material separation and the apartment-chute boundary. Existing pages mentioned drying racks only as list items. Full QA gate and production build passed. |
+
+### ART-295 — metal-locker-removal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | metal locker removal dubai |
+| Topic Cluster | Cluster 05 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/metal-locker-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-19 |
+| Last Updated Date | 2026-10-19 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/metal-locker-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns compartment-by-compartment checks, found property, fixing status, linked banks, keys and steel recovery. Distinct from school and office furniture umbrella pages. Full QA gate and production build passed. |
+
+### ART-296 — wine-cooler-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | wine cooler disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/wine-cooler-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-19 |
+| Last Updated Date | 2026-10-19 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/wine-cooler-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns glass-door protection, loose wine shelves, under-counter installation checks and small sealed refrigeration recovery. Existing pages mentioned wine coolers only once. Full QA gate and production build passed. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-294/295/296:** Exactly 2 images per article, 6 files total. The owner instructed that images must come from relevant assets already available in the project, so no image generation or external sourcing was used. Each selected local image was visually inspected and re-encoded with `sharp` to a unique 1280×720 WebP at quality 84.
+
+| Image | Local source used | Output | Alt text |
+|---|---|---|---|
+| ART-294 Featured | `who-pays-for-end-of-tenancy-clearance-dubai-balcony-clutter.webp` | `public/blog/drying-rack-and-ironing-board-disposal-dubai-featured.webp` | Folding clothes drying rack on a high-rise Dubai balcony beside outdoor furniture and plant pots |
+| ART-294 Inline | `hoarder-house-clearance-dubai-overflowing-laundry.webp` | `public/blog/drying-rack-and-ironing-board-disposal-dubai-laundry-area.webp` | Laundry baskets filled with towels and bedding in a bedroom laundry area |
+| ART-295 Featured | `school-furniture-removal-dubai-lockers.webp` | `public/blog/metal-locker-removal-dubai-featured.webp` | Numbered cream metal lockers with vented doors and individual locks |
+| ART-295 Inline | `office-junk-removal-dubai-filing-cabinets.webp` | `public/blog/metal-locker-removal-dubai-storage-check.webp` | Rows of labelled steel office filing drawers with reference books stored above |
+| ART-296 Featured | `refrigerator-removal-dubai-featured.webp` | `public/blog/wine-cooler-disposal-dubai-featured.webp` | Bright fitted kitchen with a stainless steel refrigerator and clear access across the floor |
+| ART-296 Inline | `refrigerator-removal-dubai-defrost-empty.webp` | `public/blog/wine-cooler-disposal-dubai-empty-and-dry.webp` | Open compact refrigerator compartment with removable shelves and stored food before emptying |
 
 ## Notable Findings
 

@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 551                                                                                                |
-| Published                                                | 293                                                                                                |
+| Total tracked keywords                                   | 554                                                                                                |
+| Published                                                | 296                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 53.2%                                                                                              |
+| Completion percentage                                    | 53.4%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 293 ÷ 551. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-17.
+Completion % = Published ÷ (Published + Remaining) = 296 ÷ 554. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-19.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2884,6 +2884,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 49  | office downsizing clearance dubai | Cluster 05 | Published (added 2026-10-17 as ART-291 `office-downsizing-clearance-dubai`; owns matching retained assets to a smaller approved floor plan, destination coding, supplier returns and active-office staging) |
 | 50  | office storeroom clearance dubai | Cluster 05 | Published (added 2026-10-17 as ART-292 `office-storeroom-clearance-dubai`; owns mixed internal storeroom assessment, records and IT segregation, sorting zones, shelving decisions and capacity controls) |
 | 51  | phased office clearance dubai | Cluster 05 | Published (added 2026-10-17 as ART-293 `phased-office-clearance-dubai`; owns zone-by-zone removal while the business remains open, protected routes, repeated sign-off and change control) |
+| 52  | drying rack and ironing board disposal dubai | Cluster 02 | Published (added 2026-10-19 as ART-294 `drying-rack-and-ironing-board-disposal-dubai`; owns folding laundry frames, hinge control, sharp ends and apartment chute exclusion) |
+| 53  | metal locker removal dubai | Cluster 05 | Published (added 2026-10-19 as ART-295 `metal-locker-removal-dubai`; owns compartment checks, fixing status, linked banks, keys and staff-property controls) |
+| 54  | wine cooler disposal dubai | Cluster 03 | Published (added 2026-10-19 as ART-296 `wine-cooler-disposal-dubai`; owns glass-door protection, under-counter installation and small refrigeration recovery) |
 
 ---
 

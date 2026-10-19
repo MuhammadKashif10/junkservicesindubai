@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "office-downsizing-clearance-dubai",
-  "office-storeroom-clearance-dubai",
-  "phased-office-clearance-dubai",
+  "drying-rack-and-ironing-board-disposal-dubai",
+  "metal-locker-removal-dubai",
+  "wine-cooler-disposal-dubai",
 ];
 
 const SOURCE_IDS = {};
