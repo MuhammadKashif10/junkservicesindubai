@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 554                                                                                                |
-| Published                                                | 296                                                                                                |
+| Total tracked keywords                                   | 557                                                                                                |
+| Published                                                | 299                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 53.4%                                                                                              |
+| Completion percentage                                    | 53.7%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 296 ÷ 554. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-19.
+Completion % = Published ÷ (Published + Remaining) = 299 ÷ 557. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-20.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2709,6 +2709,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
 
 - **2026-10-17** — Published three supplementary Cluster 05 guides after the tracked queue remained blocked, suppressed or decision-gated: ART-291 `office-downsizing-clearance-dubai`, ART-292 `office-storeroom-clearance-dubai` and ART-293 `phased-office-clearance-dubai`. Each topic was checked across blog, service and area content before drafting and given a distinct operational owner: right-sizing decisions, mixed storeroom control, and occupied-office execution. Added Published Keywords rows #49–51. Six original images were generated with the built-in OpenAI image-generation tool and saved as article-specific WebPs. Updated totals to 551 tracked, 293 published and 258 remaining; original-roadmap progress remains 242/500 because all three are supplementary.
 
+- **2026-10-20** — Published supplementary ART-297 `air-purifier-disposal-dubai`, ART-298 `dehumidifier-disposal-dubai` and ART-299 `floor-lamp-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #55–57.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so the established supplementary-item pattern continues. All three topics were checked across blog, service and area content before drafting. Air purifiers had no title, slug, tag or heading ownership; dehumidifiers appeared only in one broad sealed-circuit appliance list; floor lamps appeared only in image descriptions and incidental room inventories.
+  - **Distinct intent:** ART-297 owns the split between a residue-bearing filter and the electrical cabinet. ART-298 owns water drain-down plus compressor and refrigerant protection. ART-299 owns freestanding lighting, bulb and shade separation, long stems and heavy bases while excluding hardwired disconnection.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1280×720 WebPs at quality 84.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build.
+  - Updated Summary: tracked 554→557, published 296→299, remaining unchanged at 258, completion 53.4%→53.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2887,6 +2894,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 52  | drying rack and ironing board disposal dubai | Cluster 02 | Published (added 2026-10-19 as ART-294 `drying-rack-and-ironing-board-disposal-dubai`; owns folding laundry frames, hinge control, sharp ends and apartment chute exclusion) |
 | 53  | metal locker removal dubai | Cluster 05 | Published (added 2026-10-19 as ART-295 `metal-locker-removal-dubai`; owns compartment checks, fixing status, linked banks, keys and staff-property controls) |
 | 54  | wine cooler disposal dubai | Cluster 03 | Published (added 2026-10-19 as ART-296 `wine-cooler-disposal-dubai`; owns glass-door protection, under-counter installation and small refrigeration recovery) |
+| 55  | air purifier disposal dubai | Cluster 03 | Published (added 2026-10-20 as ART-297 `air-purifier-disposal-dubai`; owns used-filter containment, connected-device account checks and appliance recovery) |
+| 56  | dehumidifier disposal dubai | Cluster 03 | Published (added 2026-10-20 as ART-298 `dehumidifier-disposal-dubai`; owns tank and hose drain-down, compressor identification and sealed-circuit handling) |
+| 57  | floor lamp disposal dubai | Cluster 02 | Published (added 2026-10-20 as ART-299 `floor-lamp-disposal-dubai`; owns freestanding lighting, bulb and shade separation, long stems and weighted bases) |
 
 ---
 

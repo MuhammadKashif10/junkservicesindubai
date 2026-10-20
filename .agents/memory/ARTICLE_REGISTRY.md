@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 296               |
-| Published Articles                                         | 296               |
+| Total Articles                                             | 299               |
+| Published Articles                                         | 299               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 296 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **32** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 296 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 299 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **35** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 299 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -346,6 +346,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-294 | drying rack and ironing board disposal dubai | drying-rack-and-ironing-board-disposal-dubai | C02 (supplementary) | Published | 2026-10-19 | 2026-10-19 | 676 |
 | ART-295 | metal locker removal dubai | metal-locker-removal-dubai | C05 (supplementary) | Published | 2026-10-19 | 2026-10-19 | 674 |
 | ART-296 | wine cooler disposal dubai | wine-cooler-disposal-dubai | C03 (supplementary) | Published | 2026-10-19 | 2026-10-19 | 693 |
+| ART-297 | air purifier disposal dubai | air-purifier-disposal-dubai | C03 (supplementary) | Published | 2026-10-20 | 2026-10-20 | 893 |
+| ART-298 | dehumidifier disposal dubai | dehumidifier-disposal-dubai | C03 (supplementary) | Published | 2026-10-20 | 2026-10-20 | 940 |
+| ART-299 | floor lamp disposal dubai | floor-lamp-disposal-dubai | C02 (supplementary) | Published | 2026-10-20 | 2026-10-20 | 950 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10824,6 +10827,62 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-295 Inline | `office-junk-removal-dubai-filing-cabinets.webp` | `public/blog/metal-locker-removal-dubai-storage-check.webp` | Rows of labelled steel office filing drawers with reference books stored above |
 | ART-296 Featured | `refrigerator-removal-dubai-featured.webp` | `public/blog/wine-cooler-disposal-dubai-featured.webp` | Bright fitted kitchen with a stainless steel refrigerator and clear access across the floor |
 | ART-296 Inline | `refrigerator-removal-dubai-defrost-empty.webp` | `public/blog/wine-cooler-disposal-dubai-empty-and-dry.webp` | Open compact refrigerator compartment with removable shelves and stored food before emptying |
+
+### ART-297 — air-purifier-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | air purifier disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/air-purifier-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-20 |
+| Last Updated Date | 2026-10-20 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/air-purifier-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns the split between the electrical cabinet and residue-bearing filter, connected-device account removal, reuse checks and contamination disclosure. Existing content had no air-purifier title, slug, tag or heading. Full QA gate and production build passed. |
+
+### ART-298 — dehumidifier-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | dehumidifier disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/dehumidifier-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-20 |
+| Last Updated Date | 2026-10-20 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/dehumidifier-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns tank and hose drain-down, drying, compressor versus thermoelectric identification, upright handling and sealed-circuit protection. Prior coverage named dehumidifiers only inside a broader appliance-components list. Full QA gate and production build passed. |
+
+### ART-299 — floor-lamp-disposal-dubai
+| Field | Value |
+|---|---|
+| Primary Keyword | floor lamp disposal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/floor-lamp-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-20 |
+| Last Updated Date | 2026-10-20 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/floor-lamp-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns freestanding versus hardwired scope, bulb and shade separation, cable control, long-stem handling and heavy stone or cast-metal bases. Earlier floor-lamp mentions occurred only in image descriptions and passing room inventories. Full QA gate and production build passed. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-297/298/299:** Exactly 2 images per article, 6 files total. All six are original assets generated with the built-in OpenAI image-generation tool, visually inspected, then converted through `sharp` to 1280×720 WebP at quality 84. No stock image or existing site image was reused.
+
+| Image | What it shows | Source / license | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-297 Featured | Unplugged air purifier in a bright Dubai apartment | Built-in OpenAI image generation; original generated asset | `public/blog/air-purifier-disposal-dubai-featured.webp` | Unplugged white air purifier beside a coiled power cable in a bright Dubai apartment living room | `air-purifier-disposal-dubai-featured.webp` |
+| ART-297 Inline | Dusty filter removed from the open purifier | Built-in OpenAI image generation; original generated asset | `public/blog/air-purifier-disposal-dubai-filter.webp` | Dusty pleated air-purifier filter removed onto protective paper beside the open unplugged appliance | `air-purifier-disposal-dubai-filter.webp` |
+| ART-298 Featured | Portable dehumidifier with empty tank and secured cable | Built-in OpenAI image generation; original generated asset | `public/blog/dehumidifier-disposal-dubai-featured.webp` | Portable dehumidifier with an empty clear tank and secured cable in a bright Dubai apartment laundry area | `dehumidifier-disposal-dubai-featured.webp` |
+| ART-298 Inline | Empty tank and washable filter beside the unit | Built-in OpenAI image generation; original generated asset | `public/blog/dehumidifier-disposal-dubai-empty-tank.webp` | Empty clear dehumidifier water tank and washable filter beside the open unplugged appliance | `dehumidifier-disposal-dubai-empty-tank.webp` |
+| ART-299 Featured | Prepared floor lamp in a Dubai apartment | Built-in OpenAI image generation; original generated asset | `public/blog/floor-lamp-disposal-dubai-featured.webp` | Unplugged metal floor lamp with a fabric shade and secured cable beside a clear route in a Dubai apartment | `floor-lamp-disposal-dubai-featured.webp` |
+| ART-299 Inline | Lamp separated on a blanket with bulb protected | Built-in OpenAI image generation; original generated asset | `public/blog/floor-lamp-disposal-dubai-separated-parts.webp` | Floor lamp laid on a protective blanket with its fabric shade detached, bulb padded in a box and cable tied to the stem | `floor-lamp-disposal-dubai-separated-parts.webp` |
 
 ## Notable Findings
 
