@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "air-purifier-disposal-dubai",
-  "dehumidifier-disposal-dubai",
-  "floor-lamp-disposal-dubai",
+  "storage-trunk-removal-dubai",
+  "garden-chair-removal-dubai",
+  "clothes-rail-disposal-dubai",
 ];
 
 const SOURCE_IDS = {};
@@ -37,13 +37,20 @@ const EXTERNAL_ALLOWED = {
 
 function loadContent() {
   const src = fs.readFileSync("./src/lib/blogContent.ts", "utf8");
+  const nextSrc = fs.readFileSync("./src/lib/blogContentNext.ts", "utf8");
   const js = ts.transpileModule(src, {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
   }).outputText;
-  const out = path.join(require("os").tmpdir(), `blogContent.${process.pid}.cjs`);
+  const nextJs = ts.transpileModule(nextSrc, {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
+  }).outputText;
+  const outDir = path.join(require("os").tmpdir(), `blogContent.${process.pid}`);
+  fs.mkdirSync(outDir, { recursive: true });
+  const out = path.join(outDir, "blogContent.cjs");
+  fs.writeFileSync(path.join(outDir, "blogContentNext.js"), nextJs);
   fs.writeFileSync(out, js);
   const mod = require(out);
-  fs.unlinkSync(out);
+  fs.rmSync(outDir, { recursive: true, force: true });
   return mod.blogPosts;
 }
 

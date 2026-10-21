@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 557                                                                                                |
-| Published                                                | 299                                                                                                |
+| Total tracked keywords                                   | 560                                                                                                |
+| Published                                                | 302                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 53.7%                                                                                              |
+| Completion percentage                                    | 53.9%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 299 ÷ 557. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-20.
+Completion % = Published ÷ (Published + Remaining) = 302 ÷ 560. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-21.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2716,6 +2716,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build.
   - Updated Summary: tracked 554→557, published 296→299, remaining unchanged at 258, completion 53.4%→53.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-10-21** — Published supplementary ART-300 `storage-trunk-removal-dubai`, ART-301 `garden-chair-removal-dubai` and ART-302 `clothes-rail-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #58–60.
+  - **Selection reasoning:** the tracked roadmap remains exhausted. Each topic was checked across blog, service and area content. Storage trunks and garden chairs had no dedicated title, slug or heading ownership; clothes rails appeared only as incidental inventory inside broader laundry and clearance guides.
+  - **Images:** exactly 2 per article, 6 total. Per the owner's instruction, all came from relevant resources already in `public/blog/`; no external sourcing or image generation was used. Each source was inspected and re-encoded to a unique 1280×720 WebP.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated.
+  - Updated Summary: tracked 557→560, published 299→302, remaining unchanged at 258, completion 53.7%→53.9%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2897,6 +2903,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 55  | air purifier disposal dubai | Cluster 03 | Published (added 2026-10-20 as ART-297 `air-purifier-disposal-dubai`; owns used-filter containment, connected-device account checks and appliance recovery) |
 | 56  | dehumidifier disposal dubai | Cluster 03 | Published (added 2026-10-20 as ART-298 `dehumidifier-disposal-dubai`; owns tank and hose drain-down, compressor identification and sealed-circuit handling) |
 | 57  | floor lamp disposal dubai | Cluster 02 | Published (added 2026-10-20 as ART-299 `floor-lamp-disposal-dubai`; owns freestanding lighting, bulb and shade separation, long stems and weighted bases) |
+| 58  | storage trunk removal dubai | Cluster 02 | Published (added 2026-10-21 as ART-300 `storage-trunk-removal-dubai`; owns storage trunks, blanket boxes, hidden-compartment checks, lid restraint and retained hardware) |
+| 59  | garden chair removal dubai | Cluster 02 | Published (added 2026-10-21 as ART-301 `garden-chair-removal-dubai`; owns item-level outdoor chair stability checks, cushion separation, brittle frames and stacking) |
+| 60  | clothes rail disposal dubai | Cluster 02 | Published (added 2026-10-21 as ART-302 `clothes-rail-disposal-dubai`; owns freestanding garment racks, castors, telescopic tubes, connector retention and fixed-rail boundaries) |
 
 ---
 

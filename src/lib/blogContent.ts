@@ -1,4 +1,5 @@
 import type { BlogPost } from "./blog";
+import { nextBlogPosts } from "./blogContentNext";
 
 // Approved, verbatim authored blog articles. Copy only — no rendering logic
 // lives here (exactly like ./serviceContent.ts and ./areaContent.ts). Each
@@ -88647,6 +88648,7 @@ export const floorLampDisposalDubai: BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  ...nextBlogPosts,
   airPurifierDisposalDubai,
   dehumidifierDisposalDubai,
   floorLampDisposalDubai,

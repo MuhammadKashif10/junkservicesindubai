@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 299               |
-| Published Articles                                         | 299               |
+| Total Articles                                             | 302               |
+| Published Articles                                         | 302               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 299 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **35** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 299 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 302 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **38** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 302 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -349,6 +349,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-297 | air purifier disposal dubai | air-purifier-disposal-dubai | C03 (supplementary) | Published | 2026-10-20 | 2026-10-20 | 893 |
 | ART-298 | dehumidifier disposal dubai | dehumidifier-disposal-dubai | C03 (supplementary) | Published | 2026-10-20 | 2026-10-20 | 940 |
 | ART-299 | floor lamp disposal dubai | floor-lamp-disposal-dubai | C02 (supplementary) | Published | 2026-10-20 | 2026-10-20 | 950 |
+| ART-300 | storage trunk removal dubai | storage-trunk-removal-dubai | C02 (supplementary) | Published | 2026-10-21 | 2026-10-21 | 833 |
+| ART-301 | garden chair removal dubai | garden-chair-removal-dubai | C02 (supplementary) | Published | 2026-10-21 | 2026-10-21 | 814 |
+| ART-302 | clothes rail disposal dubai | clothes-rail-disposal-dubai | C02 (supplementary) | Published | 2026-10-21 | 2026-10-21 | 828 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10883,6 +10886,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-298 Inline | Empty tank and washable filter beside the unit | Built-in OpenAI image generation; original generated asset | `public/blog/dehumidifier-disposal-dubai-empty-tank.webp` | Empty clear dehumidifier water tank and washable filter beside the open unplugged appliance | `dehumidifier-disposal-dubai-empty-tank.webp` |
 | ART-299 Featured | Prepared floor lamp in a Dubai apartment | Built-in OpenAI image generation; original generated asset | `public/blog/floor-lamp-disposal-dubai-featured.webp` | Unplugged metal floor lamp with a fabric shade and secured cable beside a clear route in a Dubai apartment | `floor-lamp-disposal-dubai-featured.webp` |
 | ART-299 Inline | Lamp separated on a blanket with bulb protected | Built-in OpenAI image generation; original generated asset | `public/blog/floor-lamp-disposal-dubai-separated-parts.webp` | Floor lamp laid on a protective blanket with its fabric shade detached, bulb padded in a box and cable tied to the stem | `floor-lamp-disposal-dubai-separated-parts.webp` |
+
+### ART-300 — storage-trunk-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | storage trunk removal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/storage-trunk-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-21 |
+| Last Updated Date | 2026-10-21 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/storage-trunk-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns hidden-compartment checks, lid restraint, retained hardware, weak bases and the appraisal boundary for storage trunks and blanket boxes. |
+
+### ART-301 — garden-chair-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | garden chair removal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/garden-chair-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-21 |
+| Last Updated Date | 2026-10-21 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/garden-chair-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns item-level checks for UV-brittle plastic, rusted metal, split timber, loose wicker, cushion separation and stable stacking. |
+
+### ART-302 — clothes-rail-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | clothes rail disposal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/clothes-rail-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-21 |
+| Last Updated Date | 2026-10-21 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/clothes-rail-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns freestanding garment racks, contents separation, castor control, telescopic tubes, connector retention and fixed-rail boundaries. |
+
+**QA Gate Result (§42) — ART-300/301/302:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated.
+
+**Image Sourcing Report (§40, requirement 15) — ART-300/301/302:** Exactly 2 images per article, 6 files total. The site owner required relevant images already available in the project, so no external sourcing or image generation was used. Each selected local source was visually inspected and re-encoded with `sharp` to a unique 1280×720 WebP at quality 84.
+
+| Image | Local source used | Output | Alt text |
+|---|---|---|---|
+| ART-300 Featured | `renting-storage-vs-disposing-dubai-sorting-trunk.webp` | `public/blog/storage-trunk-removal-dubai-featured.webp` | Woman sorting folded clothes beside an open wooden storage trunk in a crowded dressing room |
+| ART-300 Inline | `how-to-dispose-of-old-furniture-in-dubai-recycle-upcycle.webp` | `public/blog/storage-trunk-removal-dubai-hardware.webp` | Close view of an old wooden chest with dark metal latch hardware and slender black legs |
+| ART-301 Featured | `outdoor-furniture-removal-dubai-featured.webp` | `public/blog/garden-chair-removal-dubai-featured.webp` | Woven rattan-style outdoor chairs and a small round table arranged beside potted plants |
+| ART-301 Inline | `outdoor-furniture-removal-dubai-weathered-wicker.webp` | `public/blog/garden-chair-removal-dubai-outdoor-seating.webp` | Two white outdoor chairs with orange cushions on a shaded terrace beside large plant pots |
+| ART-302 Featured | `house-clearance-charity-donation-dubai-clothing-rails.webp` | `public/blog/clothes-rail-disposal-dubai-featured.webp` | Two freestanding metal clothing rails filled with shirts, jackets and trousers on hangers |
+| ART-302 Inline | `bedroom-clearance-dubai-clothes-and-hangers.webp` | `public/blog/clothes-rail-disposal-dubai-wardrobe-sort.webp` | Open wardrobe with hanging clothes, empty wooden hangers, wire baskets and storage boxes |
 
 ## Notable Findings
 
