@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 302               |
-| Published Articles                                         | 302               |
+| Total Articles                                             | 305               |
+| Published Articles                                         | 305               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 302 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **38** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 302 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 305 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **41** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 305 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -352,6 +352,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-300 | storage trunk removal dubai | storage-trunk-removal-dubai | C02 (supplementary) | Published | 2026-10-21 | 2026-10-21 | 833 |
 | ART-301 | garden chair removal dubai | garden-chair-removal-dubai | C02 (supplementary) | Published | 2026-10-21 | 2026-10-21 | 814 |
 | ART-302 | clothes rail disposal dubai | clothes-rail-disposal-dubai | C02 (supplementary) | Published | 2026-10-21 | 2026-10-21 | 828 |
+| ART-303 | console table removal dubai | console-table-removal-dubai | C02 (supplementary) | Published | 2026-10-22 | 2026-10-22 | 1039 |
+| ART-304 | side table disposal dubai | side-table-disposal-dubai | C02 (supplementary) | Published | 2026-10-22 | 2026-10-22 | 938 |
+| ART-305 | crockery and glassware disposal dubai | crockery-and-glassware-disposal-dubai | C06 (supplementary) | Published | 2026-10-22 | 2026-10-22 | 842 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -10947,6 +10950,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-301 Inline | `outdoor-furniture-removal-dubai-weathered-wicker.webp` | `public/blog/garden-chair-removal-dubai-outdoor-seating.webp` | Two white outdoor chairs with orange cushions on a shaded terrace beside large plant pots |
 | ART-302 Featured | `house-clearance-charity-donation-dubai-clothing-rails.webp` | `public/blog/clothes-rail-disposal-dubai-featured.webp` | Two freestanding metal clothing rails filled with shirts, jackets and trousers on hangers |
 | ART-302 Inline | `bedroom-clearance-dubai-clothes-and-hangers.webp` | `public/blog/clothes-rail-disposal-dubai-wardrobe-sort.webp` | Open wardrobe with hanging clothes, empty wooden hangers, wire baskets and storage boxes |
+
+### ART-303 — console-table-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | console table removal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/console-table-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-22 |
+| Last Updated Date | 2026-10-22 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/console-table-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns slim hallway and sofa-back console tables: glass and stone tops, drawer contents, wall-fixed ledges, lift and corridor measurement, mirror-first removal and floor protection. Differentiated from coffee-table-removal-dubai (low living-room table) and tv-unit-and-media-console-disposal-dubai (media storage). |
+
+### ART-304 — side-table-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | side table disposal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/side-table-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-22 |
+| Last Updated Date | 2026-10-22 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/side-table-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns small occasional tables: nesting sets, pedestal and hairpin-leg tables, glass tops, folding trays, designed-fixing dismantling and bundling by room. Bedside units are deliberately left to chest-of-drawers-removal-dubai (linked in the first section). |
+
+### ART-305 — crockery-and-glassware-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | crockery and glassware disposal dubai |
+| Topic Cluster | Cluster 06 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/crockery-and-glassware-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-22 |
+| Last Updated Date | 2026-10-22 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/crockery-and-glassware-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns sorting plates, mugs and drinking glasses by condition, packing sound sets for donation, sealing broken glass and the boundary with container-glass recycling. Consistent with glass-recycling-dubai: drinking glasses, ovenware and ceramics are not container glass. |
+
+**QA Gate Result (§42) — ART-303/304/305:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated.
+
+**Image Sourcing Report (§40, requirement 15) — ART-303/304/305:** Exactly 2 images per article, 6 files total. The site owner again required relevant images already available in the project ("do not outsource the images, use the images from available resources"), so no external sourcing or image generation was used and §40 Priority 1 was not exercised. Each selected local source was visually inspected on a contact sheet, confirmed absent from every earlier override line in this registry, and re-encoded with `sharp` to a unique 1280×720 WebP at quality 84 (centre crop). Six more override assets are now outstanding (**eighty-four** in total) and should be replaced with generated originals when image generation is available.
+
+| Image | Local source used | Output | Alt text |
+|---|---|---|---|
+| ART-303 Featured | `weekend-junk-removal-dubai-carrying-table-out.webp` | `public/blog/console-table-removal-dubai-featured.webp` | Man in a red top carrying a dark wooden table tipped on its side through an apartment while a woman carries a wicker basket of cushions behind him |
+| ART-303 Inline | `junk-removal-for-property-managers-dubai-unit-corridor.webp` | `public/blog/console-table-removal-dubai-hallway-route.webp` | Narrow internal corridor of an apartment with several closed doors along it, a console table and a small potted plant |
+| ART-304 Featured | `old-furniture-removal-dubai-donate-reuse.webp` | `public/blog/side-table-disposal-dubai-featured.webp` | Round wooden side table on white hairpin legs between an orange patterned chair and a green geometric-print chair on a polished floor |
+| ART-304 Inline | `furniture-removal-cost-dubai-dismantling.webp` | `public/blog/side-table-disposal-dubai-metal-frame.webp` | Hands holding a red screwdriver against the black metal frame of a wooden-topped table |
+| ART-305 Featured | `selling-everything-before-leaving-dubai-items-for-sale.webp` | `public/blog/crockery-and-glassware-disposal-dubai-featured.webp` | Stacked blue, yellow and white ceramic plates, bowls and mugs in mixed colours grouped on a plain grey background |
+| ART-305 Inline | `dining-table-removal-dubai-wooden-dining-set.webp` | `public/blog/crockery-and-glassware-disposal-dubai-stemware.webp` | Wine glasses and white bowls set on a rustic wooden table beside stacked logs and tall green leaves |
 
 ## Notable Findings
 
