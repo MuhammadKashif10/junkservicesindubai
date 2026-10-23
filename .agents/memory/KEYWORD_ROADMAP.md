@@ -32,21 +32,21 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 563                                                                                                |
-| Published                                                | 305                                                                                                |
+| Total tracked keywords                                   | 566                                                                                                |
+| Published                                                | 308                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 54.2%                                                                                              |
+| Completion percentage                                    | 54.4%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 305 ÷ 563. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-22.
+Completion % = Published ÷ (Published + Remaining) = 308 ÷ 566. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-23.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
 tracks a stricter "roadmap progress" metric (242/500 = 48.4%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions: this file's 52.9% is "how much of everything we've
+set. Both numbers are correct; they answer different questions: this file's 54.4% is "how much of everything we've
 ever identified is live," while the registry's 48.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
@@ -2728,6 +2728,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - Updated Summary: tracked 560→563, published 302→305, remaining unchanged at 258, completion 53.9%→54.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
   - Updated Summary: tracked 557→560, published 299→302, remaining unchanged at 258, completion 53.7%→53.9%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-10-23** — Published supplementary ART-306 `cookware-disposal-dubai`, ART-307 `picture-frame-and-wall-art-disposal-dubai` and ART-308 `cushion-and-pillow-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #64–66.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so the established supplementary-item pattern continues. All three topics were checked across blog, service and area content before drafting. Cookware had no title, slug, tag or heading ownership; picture frames and wall art appeared only incidentally inside broader glass and clearance guides; cushions and pillows appeared only as components of sofas, beds or textile lists.
+  - **Distinct intent:** ART-306 owns material and condition sorting for pots, pans and lids. ART-307 owns ownership, appraisal, glazing and loose-versus-fixed checks for framed décor. ART-308 owns separate cover and filling checks, hygiene screening and loose-fill containment.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1280×720 WebPs at quality 84.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 563→566, published 305→308, remaining unchanged at 258, completion 54.2%→54.4%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2915,6 +2922,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 61  | console table removal dubai | Cluster 02 | Published (added 2026-10-22 as ART-303 `console-table-removal-dubai`; owns slim hallway and sofa-back console tables, glass and stone tops, wall-fixed ledges and lift or corridor measurement) |
 | 62  | side table disposal dubai | Cluster 02 | Published (added 2026-10-22 as ART-304 `side-table-disposal-dubai`; owns small occasional tables, nesting sets, hairpin legs, glass tops and designed-fixing dismantling; bedside units stay with ART-276) |
 | 63  | crockery and glassware disposal dubai | Cluster 06 | Published (added 2026-10-22 as ART-305 `crockery-and-glassware-disposal-dubai`; owns condition sorting, packing sound sets, sealing broken glass and the container-glass boundary) |
+| 64  | cookware disposal dubai | Cluster 06 | Published (added 2026-10-23 as ART-306 `cookware-disposal-dubai`; owns pots, pans and lids by condition and material, including coated cookware and cookware-glass boundaries) |
+| 65  | picture frame and wall art disposal dubai | Cluster 02 | Published (added 2026-10-23 as ART-307 `picture-frame-and-wall-art-disposal-dubai`; owns loose framed décor, ownership and value checks, glazing protection and fixed-installation boundaries) |
+| 66  | cushion and pillow disposal dubai | Cluster 06 | Published (added 2026-10-23 as ART-308 `cushion-and-pillow-disposal-dubai`; owns cover and filling separation, hygiene screening, loose-fill containment and sofa-set matching) |
 
 ---
 

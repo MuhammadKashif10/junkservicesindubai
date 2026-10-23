@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 305               |
-| Published Articles                                         | 305               |
+| Total Articles                                             | 308               |
+| Published Articles                                         | 308               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 305 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **41** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 305 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 308 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **44** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 308 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -355,6 +355,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-303 | console table removal dubai | console-table-removal-dubai | C02 (supplementary) | Published | 2026-10-22 | 2026-10-22 | 1039 |
 | ART-304 | side table disposal dubai | side-table-disposal-dubai | C02 (supplementary) | Published | 2026-10-22 | 2026-10-22 | 938 |
 | ART-305 | crockery and glassware disposal dubai | crockery-and-glassware-disposal-dubai | C06 (supplementary) | Published | 2026-10-22 | 2026-10-22 | 842 |
+| ART-306 | cookware disposal dubai | cookware-disposal-dubai | C06 (supplementary) | Published | 2026-10-23 | 2026-10-23 | 835 |
+| ART-307 | picture frame and wall art disposal dubai | picture-frame-and-wall-art-disposal-dubai | C02 (supplementary) | Published | 2026-10-23 | 2026-10-23 | 878 |
+| ART-308 | cushion and pillow disposal dubai | cushion-and-pillow-disposal-dubai | C06 (supplementary) | Published | 2026-10-23 | 2026-10-23 | 847 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11011,6 +11014,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-304 Inline | `furniture-removal-cost-dubai-dismantling.webp` | `public/blog/side-table-disposal-dubai-metal-frame.webp` | Hands holding a red screwdriver against the black metal frame of a wooden-topped table |
 | ART-305 Featured | `selling-everything-before-leaving-dubai-items-for-sale.webp` | `public/blog/crockery-and-glassware-disposal-dubai-featured.webp` | Stacked blue, yellow and white ceramic plates, bowls and mugs in mixed colours grouped on a plain grey background |
 | ART-305 Inline | `dining-table-removal-dubai-wooden-dining-set.webp` | `public/blog/crockery-and-glassware-disposal-dubai-stemware.webp` | Wine glasses and white bowls set on a rustic wooden table beside stacked logs and tall green leaves |
+
+### ART-306 — cookware-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | cookware disposal dubai |
+| Topic Cluster | Cluster 06 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/cookware-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-23 |
+| Last Updated Date | 2026-10-23 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/cookware-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns condition-first sorting for pots, pans and lids; steel, aluminium, cast iron and coated cookware; glass-lid containment; and the boundary between cookware glass and container-glass recycling. |
+
+### ART-307 — picture-frame-and-wall-art-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | picture frame and wall art disposal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/picture-frame-and-wall-art-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-23 |
+| Last Updated Date | 2026-10-23 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/picture-frame-and-wall-art-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns loose framed prints, canvases and empty frames: ownership and value checks, glazing and corner protection, hanging-hardware retention and the boundary around bonded or built-in wall pieces. |
+
+### ART-308 — cushion-and-pillow-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | cushion and pillow disposal dubai |
+| Topic Cluster | Cluster 06 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/cushion-and-pillow-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-23 |
+| Last Updated Date | 2026-10-23 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/cushion-and-pillow-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns bed pillows, decorative cushions and loose sofa inserts: separate cover and filling checks, dampness and pest screening, damaged-filling containment and sofa-set matching. |
+
+**QA Gate Result (§42) — ART-306/307/308:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-306/307/308:** Exactly 2 images per article, 6 files total. All six were generated as original assets with the built-in OpenAI image-generation tool (Priority 1), visually inspected, and converted with `sharp` to unique 1280×720 WebP files at quality 84. No stock or previously published image was reused.
+
+| Image | Priority/source | Output | Alt text |
+|---|---|---|---|
+| ART-306 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/cookware-disposal-dubai-featured.webp` | Used stainless-steel pots, a scratched frying pan, cast-iron casserole and loose lids sorted on a Dubai kitchen counter |
+| ART-306 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/cookware-disposal-dubai-material-sorting.webp` | Gloved hands sorting stainless-steel, aluminium and cast-iron cookware while a glass lid rests separately on cardboard |
+| ART-307 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/picture-frame-and-wall-art-disposal-dubai-featured.webp` | Assorted framed abstract prints and empty picture frames staged upright with cardboard corner guards in a Dubai apartment |
+| ART-307 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/picture-frame-and-wall-art-disposal-dubai-corner-protection.webp` | Gloved hands wrapping an intact wooden picture frame with cardboard corner guards on a protective moving blanket |
+| ART-308 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/cushion-and-pillow-disposal-dubai-featured.webp` | Bed pillows, decorative sofa cushions, removable covers and a flattened seat cushion sorted by condition in a Dubai apartment |
+| ART-308 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/cushion-and-pillow-disposal-dubai-insert-check.webp` | Gloved hands opening a zipped sofa cushion cover to inspect the clean foam insert on a bright work surface |
 
 ## Notable Findings
 
