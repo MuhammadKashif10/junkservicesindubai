@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 308               |
-| Published Articles                                         | 308               |
+| Total Articles                                             | 311               |
+| Published Articles                                         | 311               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 308 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **44** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 308 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 311 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **47** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 311 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -358,6 +358,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-306 | cookware disposal dubai | cookware-disposal-dubai | C06 (supplementary) | Published | 2026-10-23 | 2026-10-23 | 835 |
 | ART-307 | picture frame and wall art disposal dubai | picture-frame-and-wall-art-disposal-dubai | C02 (supplementary) | Published | 2026-10-23 | 2026-10-23 | 878 |
 | ART-308 | cushion and pillow disposal dubai | cushion-and-pillow-disposal-dubai | C06 (supplementary) | Published | 2026-10-23 | 2026-10-23 | 847 |
+| ART-309 | duvet and bedding disposal dubai | duvet-and-bedding-disposal-dubai | C06 (supplementary) | Published | 2026-10-24 | 2026-10-24 | 947 |
+| ART-310 | cutlery and kitchen utensil disposal dubai | cutlery-and-kitchen-utensil-disposal-dubai | C06 (supplementary) | Published | 2026-10-24 | 2026-10-24 | 912 |
+| ART-311 | home decor and ornament disposal dubai | home-decor-and-ornament-disposal-dubai | C04 (supplementary) | Published | 2026-10-24 | 2026-10-24 | 912 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11075,6 +11078,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-307 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/picture-frame-and-wall-art-disposal-dubai-corner-protection.webp` | Gloved hands wrapping an intact wooden picture frame with cardboard corner guards on a protective moving blanket |
 | ART-308 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/cushion-and-pillow-disposal-dubai-featured.webp` | Bed pillows, decorative sofa cushions, removable covers and a flattened seat cushion sorted by condition in a Dubai apartment |
 | ART-308 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/cushion-and-pillow-disposal-dubai-insert-check.webp` | Gloved hands opening a zipped sofa cushion cover to inspect the clean foam insert on a bright work surface |
+
+### ART-309 — duvet-and-bedding-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | duvet and bedding disposal dubai |
+| Topic Cluster | Cluster 06 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/duvet-and-bedding-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-24 |
+| Last Updated Date | 2026-10-24 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/duvet-and-bedding-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns item-level checks for duvets, quilts, flat linen and mattress protectors: moisture and pest screening, cover and filling separation, dry packing and high-volume soft-load collection. |
+
+### ART-310 — cutlery-and-kitchen-utensil-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | cutlery and kitchen utensil disposal dubai |
+| Topic Cluster | Cluster 06 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/cutlery-and-kitchen-utensil-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-24 |
+| Last Updated Date | 2026-10-24 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/cutlery-and-kitchen-utensil-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns condition-first sorting for table cutlery, serving pieces and cooking tools; rigid containment for sharp or projecting parts; set retention; and mixed-material recovery limits. |
+
+### ART-311 — home-decor-and-ornament-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | home decor and ornament disposal dubai |
+| Topic Cluster | Cluster 04 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/home-decor-and-ornament-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-24 |
+| Last Updated Date | 2026-10-24 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/home-decor-and-ornament-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns loose vases, candleholders, bowls, small sculptures and ornaments: ownership and appraisal checks, material and weight sorting, divided-box packing and battery removal. |
+
+**QA Gate Result (§42) — ART-309/310/311:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-309/310/311:** Exactly 2 images per article, 6 files total. All six were generated as original assets with the built-in OpenAI image-generation tool (Priority 1), visually inspected, and converted with `sharp` to unique 1280×720 WebP files at quality 84. No stock or previously published image was reused.
+
+| Image | Priority/source | Output | Alt text |
+|---|---|---|---|
+| ART-309 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/duvet-and-bedding-disposal-dubai-featured.webp` | Folded duvet, quilt, blankets, sheets and a mattress protector sorted into separate groups on a bright bedroom bed |
+| ART-309 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/duvet-and-bedding-disposal-dubai-seam-check.webp` | Gloved hands checking the seam and filling of a duvet beside its removable cover and a separate fabric collection bag |
+| ART-310 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/cutlery-and-kitchen-utensil-disposal-dubai-featured.webp` | Stainless-steel cutlery, wooden spoons, silicone spatulas, a ladle, whisk and tongs sorted by material on a kitchen counter |
+| ART-310 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/cutlery-and-kitchen-utensil-disposal-dubai-safe-packing.webp` | Gloved hands wrapping damaged metal utensils while intact cutlery sits in a divided box and wooden tools remain separate |
+| ART-311 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/home-decor-and-ornament-disposal-dubai-featured.webp` | Ceramic vase, metal candleholder, wooden sculpture, decorative bowl and glass ornament sorted beside padded boxes in a living room |
+| ART-311 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/home-decor-and-ornament-disposal-dubai-fragile-packing.webp` | Gloved hands wrapping a ceramic vase and placing it upright in a divided box beside metal and wooden decorative objects |
 
 ## Notable Findings
 

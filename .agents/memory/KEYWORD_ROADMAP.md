@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 566                                                                                                |
-| Published                                                | 308                                                                                                |
+| Total tracked keywords                                   | 569                                                                                                |
+| Published                                                | 311                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 54.4%                                                                                              |
+| Completion percentage                                    | 54.7%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 308 ÷ 566. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-23.
+Completion % = Published ÷ (Published + Remaining) = 311 ÷ 569. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-24.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2735,6 +2735,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 563→566, published 305→308, remaining unchanged at 258, completion 54.2%→54.4%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-10-24** — Published supplementary ART-309 `duvet-and-bedding-disposal-dubai`, ART-310 `cutlery-and-kitchen-utensil-disposal-dubai` and ART-311 `home-decor-and-ornament-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #67–69.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so the established supplementary household-item sequence continues. All three topics were checked across blog, service and area content. Duvets and bedding appeared inside textile and bedroom guidance but had no item-level disposal title or slug; cutlery and utensils appeared only in broader kitchen lists; ornaments appeared only as incidental shelf contents or image details.
+  - **Distinct intent:** ART-309 owns filled bedding versus flat-linen checks, moisture screening and soft-load volume. ART-310 owns mixed kitchen-tool condition, sharp-edge containment and complete-set handling. ART-311 owns loose decorative objects, ownership and value checks, material-weight packing and the boundary with framed art and glass recycling.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1280×720 WebPs at quality 84.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 566→569, published 308→311, remaining unchanged at 258, completion 54.4%→54.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2925,6 +2932,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 64  | cookware disposal dubai | Cluster 06 | Published (added 2026-10-23 as ART-306 `cookware-disposal-dubai`; owns pots, pans and lids by condition and material, including coated cookware and cookware-glass boundaries) |
 | 65  | picture frame and wall art disposal dubai | Cluster 02 | Published (added 2026-10-23 as ART-307 `picture-frame-and-wall-art-disposal-dubai`; owns loose framed décor, ownership and value checks, glazing protection and fixed-installation boundaries) |
 | 66  | cushion and pillow disposal dubai | Cluster 06 | Published (added 2026-10-23 as ART-308 `cushion-and-pillow-disposal-dubai`; owns cover and filling separation, hygiene screening, loose-fill containment and sofa-set matching) |
+| 67  | duvet and bedding disposal dubai | Cluster 06 | Published (added 2026-10-24 as ART-309 `duvet-and-bedding-disposal-dubai`; owns duvets, quilts, flat linen and mattress protectors, including moisture screening, filling containment and bulky soft-load collection) |
+| 68  | cutlery and kitchen utensil disposal dubai | Cluster 06 | Published (added 2026-10-24 as ART-310 `cutlery-and-kitchen-utensil-disposal-dubai`; owns table cutlery, serving pieces and cooking utensils, including sharp-part containment and mixed-material sorting) |
+| 69  | home decor and ornament disposal dubai | Cluster 04 | Published (added 2026-10-24 as ART-311 `home-decor-and-ornament-disposal-dubai`; owns loose vases, candleholders, bowls, small sculptures and ornaments, including ownership, value and fragile-packing checks) |
 
 ---
 

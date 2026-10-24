@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "cookware-disposal-dubai",
-  "picture-frame-and-wall-art-disposal-dubai",
-  "cushion-and-pillow-disposal-dubai",
+  "duvet-and-bedding-disposal-dubai",
+  "cutlery-and-kitchen-utensil-disposal-dubai",
+  "home-decor-and-ornament-disposal-dubai",
 ];
 
 const SOURCE_IDS = {};
