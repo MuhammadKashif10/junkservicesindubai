@@ -361,9 +361,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-309 | duvet and bedding disposal dubai | duvet-and-bedding-disposal-dubai | C06 (supplementary) | Published | 2026-10-24 | 2026-10-24 | 947 |
 | ART-310 | cutlery and kitchen utensil disposal dubai | cutlery-and-kitchen-utensil-disposal-dubai | C06 (supplementary) | Published | 2026-10-24 | 2026-10-24 | 912 |
 | ART-311 | home decor and ornament disposal dubai | home-decor-and-ornament-disposal-dubai | C04 (supplementary) | Published | 2026-10-24 | 2026-10-24 | 912 |
-| ART-312 | pedestal and tower fan disposal dubai | pedestal-and-tower-fan-disposal-dubai | C03 (supplementary) | Published | 2026-10-27 | 2026-10-27 | 868 |
-| ART-313 | plastic storage box disposal dubai | plastic-storage-box-disposal-dubai | C06 (supplementary) | Published | 2026-10-27 | 2026-10-27 | 829 |
-| ART-314 | mop broom and cleaning tool disposal dubai | mop-broom-and-cleaning-tool-disposal-dubai | C06 (supplementary) | Published | 2026-10-27 | 2026-10-27 | 833 |
+| ART-312 | pedestal and tower fan disposal dubai | pedestal-and-tower-fan-disposal-dubai | C03 (supplementary) | Published | 2026-10-26 | 2026-10-26 | 868 |
+| ART-313 | plastic storage box disposal dubai | plastic-storage-box-disposal-dubai | C06 (supplementary) | Published | 2026-10-26 | 2026-10-26 | 829 |
+| ART-314 | mop broom and cleaning tool disposal dubai | mop-broom-and-cleaning-tool-disposal-dubai | C06 (supplementary) | Published | 2026-10-26 | 2026-10-26 | 833 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11152,8 +11152,8 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Search Intent | Transactional-adjacent |
 | URL / Slug | `/blog/pedestal-and-tower-fan-disposal-dubai` |
 | Status | Published |
-| Publication Date | 2026-10-27 |
-| Last Updated Date | 2026-10-27 |
+| Publication Date | 2026-10-26 |
+| Last Updated Date | 2026-10-26 |
 | FAQ Included | Yes (6) |
 | Featured Image | `/blog/pedestal-and-tower-fan-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
@@ -11168,8 +11168,8 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Search Intent | Transactional-adjacent |
 | URL / Slug | `/blog/plastic-storage-box-disposal-dubai` |
 | Status | Published |
-| Publication Date | 2026-10-27 |
-| Last Updated Date | 2026-10-27 |
+| Publication Date | 2026-10-26 |
+| Last Updated Date | 2026-10-26 |
 | FAQ Included | Yes (6) |
 | Featured Image | `/blog/plastic-storage-box-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
@@ -11184,8 +11184,8 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Search Intent | Transactional-adjacent |
 | URL / Slug | `/blog/mop-broom-and-cleaning-tool-disposal-dubai` |
 | Status | Published |
-| Publication Date | 2026-10-27 |
-| Last Updated Date | 2026-10-27 |
+| Publication Date | 2026-10-26 |
+| Last Updated Date | 2026-10-26 |
 | FAQ Included | Yes (6) |
 | Featured Image | `/blog/mop-broom-and-cleaning-tool-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |

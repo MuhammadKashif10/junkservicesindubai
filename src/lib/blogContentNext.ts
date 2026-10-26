@@ -644,8 +644,8 @@ export const pedestalAndTowerFanDisposalDubai: BlogPost = {
   category: "Appliance Removal",
   tags: ["pedestal fan disposal Dubai", "tower fan disposal Dubai", "desk fan collection"],
   authorId: "editorial-team",
-  publishedAt: "2026-10-27",
-  updatedAt: "2026-10-27",
+  publishedAt: "2026-10-26",
+  updatedAt: "2026-10-26",
   intro: "Freestanding fans look simple, but their long stems, unstable bases and hidden electrical parts need a planned route out. This guide explains how to prepare pedestal, tower and desk fans for collection in Dubai, decide whether a working unit can be reused and keep damaged cables or batteries away from general household waste.",
   quickAnswer: "For pedestal and tower fan disposal in Dubai, unplug the fan, wipe away loose dust, secure the cable and remove accessible remote-control batteries. Keep the grille and base attached unless the model is designed to separate. A working fan may suit reuse; a broken powered unit should follow an electrical-waste collection route.",
   body: [
@@ -694,8 +694,8 @@ export const plasticStorageBoxDisposalDubai: BlogPost = {
   category: "Waste Disposal",
   tags: ["plastic storage box disposal Dubai", "storage tub removal Dubai", "plastic tote collection"],
   authorId: "editorial-team",
-  publishedAt: "2026-10-27",
-  updatedAt: "2026-10-27",
+  publishedAt: "2026-10-26",
+  updatedAt: "2026-10-26",
   intro: "Plastic storage tubs create more work when they leave than when they arrive because every box must be emptied, checked and matched with its lid. This guide explains how to prepare unwanted totes, under-bed boxes and rigid organisers in a Dubai home, separate reusable containers from brittle or contaminated ones and arrange collection without wasting vehicle space.",
   quickAnswer: "For plastic storage box disposal in Dubai, empty every tub, remove labels and residue, match each usable lid and nest compatible boxes without forcing them. Keep cracked or sun-brittle plastic separate and contain sharp edges. Durable tubs are not automatically accepted with bottle recycling, so confirm the collection route before setting them out.",
   body: [
@@ -744,8 +744,8 @@ export const mopBroomAndCleaningToolDisposalDubai: BlogPost = {
   category: "House Clearance",
   tags: ["mop disposal Dubai", "broom disposal Dubai", "cleaning tool collection"],
   authorId: "editorial-team",
-  publishedAt: "2026-10-27",
-  updatedAt: "2026-10-27",
+  publishedAt: "2026-10-26",
+  updatedAt: "2026-10-26",
   intro: "Cleaning cupboards mix long handles, wet fibres, cracked buckets and chemical bottles in one tight space. This guide explains how to clear unwanted mops, brooms, brushes, squeegees and non-powered cleaning tools from a Dubai home, dry and separate their parts and keep liquids or contaminated cloths out of an ordinary junk load.",
   quickAnswer: "For mop, broom and cleaning-tool disposal in Dubai, remove all chemical bottles, rinse only ordinary dirt where safe, and let every tool dry fully. Detach replaceable heads, bundle long handles and nest sound empty buckets. Bag dirty fibres separately, contain sharp cracked plastic and declare any tool exposed to hazardous substances.",
   body: [
