@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 311               |
-| Published Articles                                         | 311               |
+| Total Articles                                             | 314               |
+| Published Articles                                         | 314               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 311 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **47** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 311 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 314 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **50** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 314 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -361,6 +361,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-309 | duvet and bedding disposal dubai | duvet-and-bedding-disposal-dubai | C06 (supplementary) | Published | 2026-10-24 | 2026-10-24 | 947 |
 | ART-310 | cutlery and kitchen utensil disposal dubai | cutlery-and-kitchen-utensil-disposal-dubai | C06 (supplementary) | Published | 2026-10-24 | 2026-10-24 | 912 |
 | ART-311 | home decor and ornament disposal dubai | home-decor-and-ornament-disposal-dubai | C04 (supplementary) | Published | 2026-10-24 | 2026-10-24 | 912 |
+| ART-312 | pedestal and tower fan disposal dubai | pedestal-and-tower-fan-disposal-dubai | C03 (supplementary) | Published | 2026-10-27 | 2026-10-27 | 868 |
+| ART-313 | plastic storage box disposal dubai | plastic-storage-box-disposal-dubai | C06 (supplementary) | Published | 2026-10-27 | 2026-10-27 | 829 |
+| ART-314 | mop broom and cleaning tool disposal dubai | mop-broom-and-cleaning-tool-disposal-dubai | C06 (supplementary) | Published | 2026-10-27 | 2026-10-27 | 833 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11139,6 +11142,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-310 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/cutlery-and-kitchen-utensil-disposal-dubai-safe-packing.webp` | Gloved hands wrapping damaged metal utensils while intact cutlery sits in a divided box and wooden tools remain separate |
 | ART-311 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/home-decor-and-ornament-disposal-dubai-featured.webp` | Ceramic vase, metal candleholder, wooden sculpture, decorative bowl and glass ornament sorted beside padded boxes in a living room |
 | ART-311 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/home-decor-and-ornament-disposal-dubai-fragile-packing.webp` | Gloved hands wrapping a ceramic vase and placing it upright in a divided box beside metal and wooden decorative objects |
+
+### ART-312 — pedestal-and-tower-fan-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | pedestal and tower fan disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/pedestal-and-tower-fan-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-27 |
+| Last Updated Date | 2026-10-27 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/pedestal-and-tower-fan-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns freestanding pedestal, tower and desk fans: reuse checks, designed-part separation, cable control, accessible remote batteries, misting-tank drain-down and the fixed-fan boundary. |
+
+### ART-313 — plastic-storage-box-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | plastic storage box disposal dubai |
+| Topic Cluster | Cluster 06 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/plastic-storage-box-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-27 |
+| Last Updated Date | 2026-10-27 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/plastic-storage-box-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns rigid household tubs, totes and lids: hidden-content checks, complete-set reuse, durable-plastic acceptance, compact nesting, brittle edges and contaminated-container separation. |
+
+### ART-314 — mop-broom-and-cleaning-tool-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | mop broom and cleaning tool disposal dubai |
+| Topic Cluster | Cluster 06 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/mop-broom-and-cleaning-tool-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-27 |
+| Last Updated Date | 2026-10-27 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/mop-broom-and-cleaning-tool-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns manual mops, brooms, buckets, brushes and squeegees: chemical separation, full drying, replaceable-head handling, long-handle bundling and powered-cleaner boundaries. |
+
+**QA Gate Result (§42) — ART-312/313/314:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-312/313/314:** Exactly 2 images per article, 6 files total. All six were generated as original assets with the built-in OpenAI image-generation tool (Priority 1), visually inspected, and converted with `sharp` to unique 1280×720 WebP files at quality 84. No stock or previously published image was reused.
+
+| Image | Priority/source | Output | Alt text |
+|---|---|---|---|
+| ART-312 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/pedestal-and-tower-fan-disposal-dubai-featured.webp` | White pedestal fan, black tower fan and compact desk fan grouped beside an open moving carton in a bright apartment |
+| ART-312 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/pedestal-and-tower-fan-disposal-dubai-cable-and-parts.webp` | Gloved hands securing the coiled cable of an unplugged pedestal fan beside its removed grille, fan blade and small hardware bag |
+| ART-313 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/plastic-storage-box-disposal-dubai-featured.webp` | Clean clear and grey plastic storage tubs with matching lids beside a separate cracked sun-faded box in a bright storeroom |
+| ART-313 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/plastic-storage-box-disposal-dubai-lid-and-condition-check.webp` | Gloved hands matching a lid to nested clear storage tubs beside stacked blue lids and a carton containing cracked plastic pieces |
+| ART-314 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/mop-broom-and-cleaning-tool-disposal-dubai-featured.webp` | Dry mop, broom, dustpan, squeegee, scrub brushes and empty buckets sorted on a bright tiled utility-room floor |
+| ART-314 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/mop-broom-and-cleaning-tool-disposal-dubai-dry-preparation.webp` | Gloved hands removing a dry mop head beside nested empty buckets, grouped brush heads and broom handles secured with a strap |
 
 ## Notable Findings
 
