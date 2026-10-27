@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 314               |
-| Published Articles                                         | 314               |
+| Total Articles                                             | 317               |
+| Published Articles                                         | 317               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 314 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **50** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 314 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 317 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **53** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 317 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -364,6 +364,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-312 | pedestal and tower fan disposal dubai | pedestal-and-tower-fan-disposal-dubai | C03 (supplementary) | Published | 2026-10-26 | 2026-10-26 | 868 |
 | ART-313 | plastic storage box disposal dubai | plastic-storage-box-disposal-dubai | C06 (supplementary) | Published | 2026-10-26 | 2026-10-26 | 829 |
 | ART-314 | mop broom and cleaning tool disposal dubai | mop-broom-and-cleaning-tool-disposal-dubai | C06 (supplementary) | Published | 2026-10-26 | 2026-10-26 | 833 |
+| ART-315 | toolbox and hand tool disposal dubai | toolbox-and-hand-tool-disposal-dubai | C04 (supplementary) | Published | 2026-10-27 | 2026-10-27 | 938 |
+| ART-316 | stepladder disposal dubai | stepladder-disposal-dubai | C04 (supplementary) | Published | 2026-10-27 | 2026-10-27 | 837 |
+| ART-317 | garden hose and reel disposal dubai | garden-hose-and-reel-disposal-dubai | C06 (supplementary) | Published | 2026-10-27 | 2026-10-27 | 890 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11190,6 +11193,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Featured Image | `/blog/mop-broom-and-cleaning-tool-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
 | Notes | Owns manual mops, brooms, buckets, brushes and squeegees: chemical separation, full drying, replaceable-head handling, long-handle bundling and powered-cleaner boundaries. |
+
+### ART-315 — toolbox-and-hand-tool-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | toolbox and hand tool disposal dubai |
+| Topic Cluster | Cluster 04 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/toolbox-and-hand-tool-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-27 |
+| Last Updated Date | 2026-10-27 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/toolbox-and-hand-tool-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns household toolboxes and manual hand tools: complete emptying, reuse triage, battery and chemical separation, rigid containment of loose metal and edge protection for saws, chisels and damaged tools. |
+
+### ART-316 — stepladder-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | stepladder disposal dubai |
+| Topic Cluster | Cluster 04 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/stepladder-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-27 |
+| Last Updated Date | 2026-10-27 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/stepladder-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns portable household stepladders and folding stools: hinge, tread, rail and foot checks; safe folding and transport restraint; telescopic locks; reuse limits; route measurement; and the fixed-building-ladder boundary. |
+
+### ART-317 — garden-hose-and-reel-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | garden hose and reel disposal dubai |
+| Topic Cluster | Cluster 06 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/garden-hose-and-reel-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-27 |
+| Last Updated Date | 2026-10-27 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/garden-hose-and-reel-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns loose garden hoses and portable reels: ownership and fixed-irrigation boundaries, pressure release, full drainage, shaded drying, heat-damage handling, wide coiling and fitting separation. |
+
+**QA Gate Result (§42) — ART-315/316/317:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-315/316/317:** Exactly 2 images per article, 6 files total. All six were generated as original assets with the built-in OpenAI image-generation tool (Priority 1), visually inspected, and converted with `sharp` to unique 1280×720 WebP files at quality 84. No stock or previously published image was reused.
+
+| Image | Priority/source | Output | Alt text |
+|---|---|---|---|
+| ART-315 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/toolbox-and-hand-tool-disposal-dubai-featured.webp` | Open red metal toolbox with screwdrivers, spanners, pliers, a hammer and hand saw arranged on a tiled garage floor |
+| ART-315 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/toolbox-and-hand-tool-disposal-dubai-sharp-tool-packing.webp` | Gloved hands covering a hand saw blade and sorting screwdrivers, pliers, spanners and loose bits into a compartmented toolbox |
+| ART-316 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/stepladder-disposal-dubai-featured.webp` | Four-step aluminium household ladder and compact folding step stool standing on a bright apartment utility-room floor |
+| ART-316 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/stepladder-disposal-dubai-lock-and-strap-check.webp` | Gloved hands checking a folding ladder hinge and tightening a black securing strap around its closed aluminium rails |
+| ART-317 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/garden-hose-and-reel-disposal-dubai-featured.webp` | Coiled green garden hose, black portable reel, spray nozzle and cracked sun-faded hose section arranged on a villa patio |
+| ART-317 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/garden-hose-and-reel-disposal-dubai-drain-and-coil.webp` | Gloved hands draining a disconnected green garden hose beside a portable reel, spray nozzle and separated brass fittings |
 
 **QA Gate Result (§42) — ART-312/313/314:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
 

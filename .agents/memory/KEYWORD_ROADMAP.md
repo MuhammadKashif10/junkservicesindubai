@@ -32,21 +32,21 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 572                                                                                                |
-| Published                                                | 314                                                                                                |
+| Total tracked keywords                                   | 575                                                                                                |
+| Published                                                | 317                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 54.9%                                                                                              |
+| Completion percentage                                    | 55.1%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 314 ÷ 572. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-26.
+Completion % = Published ÷ (Published + Remaining) = 317 ÷ 575. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-27.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
 tracks a stricter "roadmap progress" metric (242/500 = 48.4%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions: this file's 54.4% is "how much of everything we've
+set. Both numbers are correct; they answer different questions: this file's 55.1% is "how much of everything we've
 ever identified is live," while the registry's 48.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
@@ -2749,6 +2749,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 569→572, published 311→314, remaining unchanged at 258, completion 54.7%→54.9%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-10-27** — Published supplementary ART-315 `toolbox-and-hand-tool-disposal-dubai`, ART-316 `stepladder-disposal-dubai` and ART-317 `garden-hose-and-reel-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #73–75.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so the documented supplementary household-item sequence continues. Exact keywords and disposal variants were checked across blog, service and area content before drafting. Toolboxes and hand tools appeared only inside broader garage and shed lists; stepladders had no title, slug or heading owner; garden hoses and reels appeared only as incidental move-out or garage inventory.
+  - **Distinct intent:** ART-315 owns sharp-edge containment plus battery, chemical and fuel separation. ART-316 owns portable ladder condition, folding restraint and the fixed-ladder boundary. ART-317 owns pressure release, drainage, heat-damaged coiling and the fixed-irrigation boundary.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1280×720 WebPs at quality 84.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 572→575, published 314→317, remaining unchanged at 258, completion 54.9%→55.1%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2945,6 +2952,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 70  | pedestal and tower fan disposal dubai | Cluster 03 | Published (added 2026-10-26 as ART-312 `pedestal-and-tower-fan-disposal-dubai`; owns freestanding fans, cable and control preparation, designed-part separation, misting-tank drain-down and the fixed-fan boundary) |
 | 71  | plastic storage box disposal dubai | Cluster 06 | Published (added 2026-10-26 as ART-313 `plastic-storage-box-disposal-dubai`; owns rigid tubs and totes, hidden contents, lid matching, nesting, durable-plastic acceptance and contaminated-container separation) |
 | 72  | mop broom and cleaning tool disposal dubai | Cluster 06 | Published (added 2026-10-26 as ART-314 `mop-broom-and-cleaning-tool-disposal-dubai`; owns dry manual cleaning tools, chemical separation, detachable heads, long-handle bundling and powered-cleaner boundaries) |
+| 73  | toolbox and hand tool disposal dubai | Cluster 04 | Published (added 2026-10-27 as ART-315 `toolbox-and-hand-tool-disposal-dubai`; owns toolbox emptying, manual-tool triage, battery and chemical separation, edge covers and rigid containment) |
+| 74  | stepladder disposal dubai | Cluster 04 | Published (added 2026-10-27 as ART-316 `stepladder-disposal-dubai`; owns portable ladder condition checks, safe folding, restraint, route planning and the fixed-ladder boundary) |
+| 75  | garden hose and reel disposal dubai | Cluster 06 | Published (added 2026-10-27 as ART-317 `garden-hose-and-reel-disposal-dubai`; owns pressure release, drainage, heat-damage checks, controlled coiling, fittings and fixed-irrigation boundaries) |
 
 ---
 
