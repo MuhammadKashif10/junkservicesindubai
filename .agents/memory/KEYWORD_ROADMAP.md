@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 575                                                                                                |
-| Published                                                | 317                                                                                                |
+| Total tracked keywords                                   | 578                                                                                                |
+| Published                                                | 320                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 55.1%                                                                                              |
+| Completion percentage                                    | 55.4%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 317 ÷ 575. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-27.
+Completion % = Published ÷ (Published + Remaining) = 320 ÷ 578. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-28.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2756,6 +2756,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 572→575, published 314→317, remaining unchanged at 258, completion 54.9%→55.1%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-10-28** — Published supplementary ART-318 `barbecue-disposal-dubai`, ART-319 `lawn-mower-disposal-dubai` and ART-320 `wheelbarrow-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #76–78.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so the supplementary outdoor-item sequence continues. Exact keywords and removal/disposal variants were checked across blog, service and area content. Barbecues appeared as list items in broader outdoor guides, garden machinery appeared inside a shed inventory, and wheelbarrows appeared once in image alt text; none had title, slug, tag or heading ownership.
+  - **Distinct intent:** ART-318 owns cooling, grease and ash removal plus fuel-container and fixed-installation boundaries. ART-319 owns mower power isolation, grass residue, batteries, fuel and protected cutting decks. ART-320 owns empty-tray handling, structural checks, sharp edges, wheel hardware and gate measurement.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1280×720 WebPs at quality 84.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 575→578, published 317→320, remaining unchanged at 258, completion 55.1%→55.4%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2955,6 +2962,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 73  | toolbox and hand tool disposal dubai | Cluster 04 | Published (added 2026-10-27 as ART-315 `toolbox-and-hand-tool-disposal-dubai`; owns toolbox emptying, manual-tool triage, battery and chemical separation, edge covers and rigid containment) |
 | 74  | stepladder disposal dubai | Cluster 04 | Published (added 2026-10-27 as ART-316 `stepladder-disposal-dubai`; owns portable ladder condition checks, safe folding, restraint, route planning and the fixed-ladder boundary) |
 | 75  | garden hose and reel disposal dubai | Cluster 06 | Published (added 2026-10-27 as ART-317 `garden-hose-and-reel-disposal-dubai`; owns pressure release, drainage, heat-damage checks, controlled coiling, fittings and fixed-irrigation boundaries) |
+| 76  | barbecue disposal dubai | Cluster 06 | Published (added 2026-10-28 as ART-318 `barbecue-disposal-dubai`; owns gas, charcoal and electric grill cooling, residue removal, loose-part restraint, fuel separation and the fixed-installation boundary) |
+| 77  | lawn mower disposal dubai | Cluster 03 | Published (added 2026-10-28 as ART-319 `lawn-mower-disposal-dubai`; owns mower power identification, grass removal, cable and battery isolation, fuel and oil boundaries, guarded decks and route planning) |
+| 78  | wheelbarrow disposal dubai | Cluster 06 | Published (added 2026-10-28 as ART-320 `wheelbarrow-disposal-dubai`; owns empty-tray preparation, frame and wheel checks, loose hardware, sharp-edge containment and villa gate measurement) |
 
 ---
 

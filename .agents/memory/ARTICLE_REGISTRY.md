@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 317               |
-| Published Articles                                         | 317               |
+| Total Articles                                             | 320               |
+| Published Articles                                         | 320               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 317 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **53** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 317 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 320 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **56** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 320 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -367,6 +367,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-315 | toolbox and hand tool disposal dubai | toolbox-and-hand-tool-disposal-dubai | C04 (supplementary) | Published | 2026-10-27 | 2026-10-27 | 938 |
 | ART-316 | stepladder disposal dubai | stepladder-disposal-dubai | C04 (supplementary) | Published | 2026-10-27 | 2026-10-27 | 837 |
 | ART-317 | garden hose and reel disposal dubai | garden-hose-and-reel-disposal-dubai | C06 (supplementary) | Published | 2026-10-27 | 2026-10-27 | 890 |
+| ART-318 | barbecue disposal dubai | barbecue-disposal-dubai | C06 (supplementary) | Published | 2026-10-28 | 2026-10-28 | 1,044 |
+| ART-319 | lawn mower disposal dubai | lawn-mower-disposal-dubai | C03 (supplementary) | Published | 2026-10-28 | 2026-10-28 | 1,038 |
+| ART-320 | wheelbarrow disposal dubai | wheelbarrow-disposal-dubai | C06 (supplementary) | Published | 2026-10-28 | 2026-10-28 | 995 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11241,6 +11244,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Featured Image | `/blog/garden-hose-and-reel-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
 | Notes | Owns loose garden hoses and portable reels: ownership and fixed-irrigation boundaries, pressure release, full drainage, shaded drying, heat-damage handling, wide coiling and fitting separation. |
+
+### ART-318 — barbecue-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | barbecue disposal dubai |
+| Topic Cluster | Cluster 06 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/barbecue-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-28 |
+| Last Updated Date | 2026-10-28 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/barbecue-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns freestanding gas, charcoal and electric grill preparation: cooling, ash and grease removal, loose-part restraint, fuel separation, corrosion handling and the fixed outdoor-kitchen boundary. Exact keyword and removal/disposal variants had no prior title, slug, tag or heading owner. Full QA gate and production build passed. |
+
+### ART-319 — lawn-mower-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | lawn mower disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/lawn-mower-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-28 |
+| Last Updated Date | 2026-10-28 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/lawn-mower-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns domestic mower power identification, grass removal, cord and detachable-battery isolation, fuel and oil boundaries, guarded-deck handling, designed handle folding and ride-on access planning. Exact keyword and synonyms had no prior title, slug, tag or heading owner. Full QA gate and production build passed. |
+
+### ART-320 — wheelbarrow-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | wheelbarrow disposal dubai |
+| Topic Cluster | Cluster 06 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/wheelbarrow-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-28 |
+| Last Updated Date | 2026-10-28 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/wheelbarrow-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns empty-tray preparation, steel and plastic tray faults, wheel and axle checks, loose hardware, sharp-edge containment, mixed-material assessment and villa gate measurement. The only prior wheelbarrow occurrence was an image description. Full QA gate and production build passed. |
+
+**QA Gate Result (§42) — ART-318/319/320:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-318/319/320:** Exactly 2 images per article, 6 files total. All six are original assets generated with the built-in OpenAI image-generation tool (Priority 1), visually inspected, then converted through `sharp` to 1280×720 WebP at quality 84. No stock image or existing site image was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-318 Featured | Kettle and gas barbecues on a villa patio | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/barbecue-disposal-dubai-featured.webp` | Used black kettle barbecue and stainless steel gas grill standing open on a sunlit villa patio | `barbecue-disposal-dubai-featured.webp` |
+| ART-318 Inline | Kettle grill lid secured beside boxed removable parts | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/barbecue-disposal-dubai-secured-parts.webp` | Gloved hands securing a black kettle barbecue lid while removable grates and drip trays sit in a cardboard box | `barbecue-disposal-dubai-secured-parts.webp` |
+| ART-319 Featured | Corded mower with empty catcher and coiled cable | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/lawn-mower-disposal-dubai-featured.webp` | Used green electric lawn mower with empty grass box and coiled power cable beside a Dubai villa lawn | `lawn-mower-disposal-dubai-featured.webp` |
+| ART-319 Inline | Upright mower with handle and cable secured | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/lawn-mower-disposal-dubai-folded-handle.webp` | Gloved hands strapping the folded handle and coiled cable of an upright electric lawn mower beside its empty grass box | `lawn-mower-disposal-dubai-folded-handle.webp` |
+| ART-320 Featured | Empty steel wheelbarrow in a villa side yard | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/wheelbarrow-disposal-dubai-featured.webp` | Empty worn galvanized steel wheelbarrow with a single black tyre on a bright tiled villa side yard | `wheelbarrow-disposal-dubai-featured.webp` |
+| ART-320 Inline | Wheel and handles checked beside bagged axle hardware | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/wheelbarrow-disposal-dubai-wheel-check.webp` | Gloved hands checking a wheelbarrow tyre and handle grips beside a small bag of loose axle hardware | `wheelbarrow-disposal-dubai-wheel-check.webp` |
 
 **QA Gate Result (§42) — ART-315/316/317:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
 
