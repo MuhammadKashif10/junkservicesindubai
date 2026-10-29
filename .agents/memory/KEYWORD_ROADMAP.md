@@ -32,21 +32,21 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 578                                                                                                |
-| Published                                                | 320                                                                                                |
+| Total tracked keywords                                   | 581                                                                                                |
+| Published                                                | 323                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 55.4%                                                                                              |
+| Completion percentage                                    | 55.6%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 320 ÷ 578. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-28.
+Completion % = Published ÷ (Published + Remaining) = 323 ÷ 581. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-29.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
 tracks a stricter "roadmap progress" metric (242/500 = 48.4%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions: this file's 55.1% is "how much of everything we've
+set. Both numbers are correct; they answer different questions: this file's 55.6% is "how much of everything we've
 ever identified is live," while the registry's 48.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
@@ -2763,6 +2763,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 575→578, published 317→320, remaining unchanged at 258, completion 55.1%→55.4%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-10-29** — Published supplementary ART-321 `leaf-blower-disposal-dubai`, ART-322 `hedge-trimmer-disposal-dubai` and ART-323 `pressure-washer-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #79–81.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so the powered garden and outdoor-cleaning sequence continues from the lawn-mower batch. Exact keywords and removal, collection and disposal variants were checked across blog, service and area content. Leaf blowers appeared only as a broad shed inventory item, hedge trimmers only in one image description, and pressure washers had no prior ownership.
+  - **Distinct intent:** ART-321 owns blower power identification, debris clearing, battery and fuel separation, tube control and villa pickup. ART-322 owns blade guarding, safe power isolation, long cutting-bar handling and pole-tool access. ART-323 owns water-pressure release, hose and detergent draining, accessory control and the separation of electric, petrol and hot-water machines.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1280×720 WebPs at quality 84.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 578→581, published 320→323, remaining unchanged at 258, completion 55.4%→55.6%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2965,6 +2972,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 76  | barbecue disposal dubai | Cluster 06 | Published (added 2026-10-28 as ART-318 `barbecue-disposal-dubai`; owns gas, charcoal and electric grill cooling, residue removal, loose-part restraint, fuel separation and the fixed-installation boundary) |
 | 77  | lawn mower disposal dubai | Cluster 03 | Published (added 2026-10-28 as ART-319 `lawn-mower-disposal-dubai`; owns mower power identification, grass removal, cable and battery isolation, fuel and oil boundaries, guarded decks and route planning) |
 | 78  | wheelbarrow disposal dubai | Cluster 06 | Published (added 2026-10-28 as ART-320 `wheelbarrow-disposal-dubai`; owns empty-tray preparation, frame and wheel checks, loose hardware, sharp-edge containment and villa gate measurement) |
+| 79  | leaf blower disposal dubai | Cluster 03 | Published (added 2026-10-29 as ART-321 `leaf-blower-disposal-dubai`; owns corded, cordless, petrol and blower-vacuum preparation, battery and fuel separation, debris clearing and tube control) |
+| 80  | hedge trimmer disposal dubai | Cluster 03 | Published (added 2026-10-29 as ART-322 `hedge-trimmer-disposal-dubai`; owns power isolation, full blade guarding, clipping and battery separation, pole-tool dimensions and villa access) |
+| 81  | pressure washer disposal dubai | Cluster 03 | Published (added 2026-10-29 as ART-323 `pressure-washer-disposal-dubai`; owns pressure release, hose and wand draining, detergent and fuel separation, accessory control and equipment pickup) |
 
 ---
 

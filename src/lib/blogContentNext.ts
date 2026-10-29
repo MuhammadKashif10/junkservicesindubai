@@ -1255,6 +1255,775 @@ export const wheelbarrowDisposalDubai: BlogPost = {
   relatedArticles: ["garden-shed-clearance-dubai", "garden-hose-and-reel-disposal-dubai", "scrap-metal-removal-dubai"],
 };
 
+export const leafBlowerDisposalDubai: BlogPost = {
+  slug: "leaf-blower-disposal-dubai",
+  title: "Leaf Blower Disposal Dubai: Safe Garden Tool Collection",
+  excerpt:
+    "How to prepare a corded, cordless or petrol leaf blower for collection in Dubai, with battery, fuel, tube and garden-access checks.",
+  seoTitle: "Leaf Blower Disposal Dubai | Garden Tool Pickup",
+  seoDescription:
+    "Dispose of an old leaf blower in Dubai safely. Remove batteries, separate fuel, clear the tube, secure loose parts and plan collection from your villa.",
+  featuredImage: "/blog/leaf-blower-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Used green cordless leaf blower with its battery removed beside a pile of dry leaves on a villa patio",
+  category: "Appliance Disposal",
+  tags: ["leaf blower disposal Dubai", "garden tool collection Dubai", "cordless blower recycling"],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-29",
+  updatedAt: "2026-10-29",
+  intro:
+    "An unwanted leaf blower needs more preparation than an ordinary plastic garden item. Its power source, long tube, fan housing and trapped garden debris create separate handling questions. This guide explains how Dubai residents can isolate the tool, control its loose parts and arrange a safe collection.",
+  quickAnswer:
+    "Leaf blower disposal in Dubai starts by identifying whether the tool is corded, battery-powered or petrol-powered. Unplug it, remove a detachable battery, empty fuel through an appropriate specialist route and clear dry leaves from the tube. Keep the blower intact, secure removable parts and share its condition before collection.",
+  body: [
+    { kind: "h2", text: "Identify the Leaf Blower's Power Source First" },
+    {
+      kind: "p",
+      spans: [
+        "The label and power connection decide the first preparation step. A corded electric blower needs an unplugged, coiled cable. A cordless model needs its detachable battery removed, while a petrol model must be declared before anyone moves it because fuel and oil cannot travel as hidden contents.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not press the trigger to test a blower marked for disposal. A cracked fan housing, damaged switch or seized motor can turn an informal test into a blade, dust or electrical hazard. Photograph the rating label, power connection and visible damage while the machine is switched off.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Corded electric",
+          text: "Unplug the cable, inspect it for cuts and secure the plug against the tool body.",
+        },
+        {
+          label: "Cordless",
+          text: "Remove the battery if the design allows and protect its terminals from loose metal.",
+        },
+        {
+          label: "Petrol",
+          text: "Declare the engine and arrange fuel and oil separation before ordinary collection.",
+        },
+        {
+          label: "Blower vacuum",
+          text: "Empty the collection bag and disclose a fitted shredding or mulching mechanism.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Remove Leaves, Dust and Moisture Without Opening the Housing" },
+    {
+      kind: "p",
+      spans: [
+        "Disconnect all power before clearing the outside of the tool. Tip loose dry leaves from the tube and empty a detachable vacuum bag outdoors. Do not reach through the nozzle toward the fan, remove a safety grille or rinse the motor housing with a hose.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai garden dust can pack around intake slots and tube joints. Brush loose material from the exterior and place collected leaves with the correct garden stream. The ",
+        { text: "garden waste collection guide", href: "/blog/garden-waste-removal-dubai" },
+        " covers branches, grass and plant material; the machine itself remains a separate electrical or mechanical item.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Empty a vacuum bag and let it dry before packing it with the tool.",
+        "Remove loose leaves from the tube without inserting a hand or metal object.",
+        "Wipe surface dust with a dry cloth instead of washing the motor.",
+        "Keep stones, screws and other hard debris out of the fan path.",
+        "Photograph a cracked intake grille or tube before covering sharp edges.",
+      ],
+    },
+
+    { kind: "h2", text: "Separate Batteries, Cables and Fuel Safely" },
+    {
+      kind: "table",
+      headers: ["Component", "Main risk", "Preparation"],
+      rows: [
+        [
+          "Lithium-ion battery",
+          "Short circuit or damaged cells",
+          "Remove, cover terminals and keep dry",
+        ],
+        ["Power cable", "Cut insulation or loose plug", "Coil loosely and secure to the tool"],
+        ["Petrol tank", "Flammable residue", "Use an appropriate fuel-handling route"],
+        ["Two-stroke oil", "Liquid leakage", "Declare it and keep it outside the household load"],
+        ["Vacuum bag", "Dust and damp organic matter", "Empty, dry and bag separately"],
+      ],
+      caption: "The power source and detachable parts must be visible in the collection details.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A swollen, cracked, hot or leaking battery should not go in a cardboard box with the blower. Move people away from it and seek the correct battery advice for its condition. A sound detachable battery can follow the preparation steps in the ",
+        { text: "Dubai battery disposal guide", href: "/blog/battery-disposal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/leaf-blower-disposal-dubai-battery-removal.webp",
+      alt: "Gloved hands holding a detached black battery beside a used green cordless leaf blower and an empty cardboard box",
+      caption:
+        "Remove a detachable battery with the tool switched off, then protect it as a separate item.",
+    },
+
+    { kind: "h2", text: "How to Prepare a Leaf Blower for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Read the label and identify the power source.",
+        "Unplug the cable or remove the detachable battery.",
+        "Arrange safe separation of any petrol or oil before pickup.",
+        "Empty the vacuum bag and clear loose debris from the tube.",
+        "Leave safety grilles and the motor housing intact.",
+        "Secure the cable, tube, shoulder strap and detachable nozzles.",
+        "Photograph the full tool, label, accessories and damage.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Only remove a blower tube at its designed twist lock or hand-operated clip. Do not saw a long tube or force a joint that has seized in heat and dust. Bag small nozzles and straps, then label them so the receiving route can assess the complete tool.",
+      ],
+    },
+
+    { kind: "h2", text: "Decide Whether the Tool Can Be Reused or Recovered" },
+    {
+      kind: "p",
+      spans: [
+        "A working blower may have a reuse route if its guards, switch, cable or battery mount and tube are sound. Keep the charger and compatible battery with it when both are safe. State known faults instead of passing a machine on as working after a brief test.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A failed electric blower combines a motor, wiring, circuit parts, mixed plastics and metal. Those parts need assessment through an electrical recovery route. Keep the housing intact rather than dismantling it at home, since the fan and capacitor area are not a household sorting task.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A petrol blower adds an engine, fuel system and oily residue, so it cannot be treated as a clean electric appliance. Confirm the fuel state when arranging the pickup. Unknown liquid inside the tank can change whether the item is accepted with the planned load.",
+      ],
+    },
+
+    { kind: "h2", text: "Plan a Clear Route From a Dubai Villa Garden" },
+    {
+      kind: "p",
+      spans: [
+        "Keep the blower in a dry shaded place after preparation. In Arabian Ranches, The Springs or Dubai Hills Estate, check the path from the garden store to the side gate for irrigation hoses, steps and pool edges. Do not leave the tool beside a community bin or outside the plot before the agreed time.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Long blower tubes catch on gateposts and vehicle interiors. Measure the assembled length and state whether the tube releases at a designed connector. If the blower is part of a larger shed clear-out, list it separately from hand tools, chemicals and loose ",
+        { text: "garden equipment", href: "/blog/garden-shed-clearance-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Book the Blower as a Powered Garden Item" },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the complete blower, power label, battery or plug, tube, bag and damage when arranging ",
+        { text: "household junk removal", href: "/services/junk-removal-dubai" },
+        ". State whether it is one tool or a blower-vacuum kit and whether any liquid was used in it. This lets the crew plan space and keep electrical parts away from damp garden material.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "List chargers, spare batteries and attachments as separate pieces. Keep the machine switched off and inaccessible to children until collection. If the blower shares a pickup with a mower, trimmer or pressure washer, provide one clear inventory rather than describing the load as mixed garden junk.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Identify the blower as corded, cordless, petrol or blower-vacuum before preparation.",
+    "Remove detachable batteries and keep fuel or oil outside an ordinary household load.",
+    "Clear external debris without opening the fan or motor housing.",
+    "Secure the tube, cable and accessories and disclose every powered garden item.",
+  ],
+  faqs: [
+    {
+      q: "Can an old leaf blower be collected in Dubai?",
+      a: "Yes. A leaf blower can be collected when its power source, condition, accessories and fuel state are declared before pickup.",
+    },
+    {
+      q: "Should I remove the battery from a cordless leaf blower?",
+      a: "Yes, remove a detachable battery with the tool switched off. Protect the terminals and keep the battery dry as a separate item.",
+    },
+    {
+      q: "Can petrol stay inside a leaf blower for collection?",
+      a: "No. Petrol and oily residue need an appropriate handling route and must be disclosed before collection. Do not hide fuel inside the machine.",
+    },
+    {
+      q: "May I wash dust out of the blower tube?",
+      a: "Do not hose the motor, intake or electrical parts. Disconnect power, empty loose dry debris and wipe accessible exterior surfaces with a dry cloth.",
+    },
+    {
+      q: "Is a broken leaf blower electronic waste?",
+      a: "An electric leaf blower contains a motor, wiring and mixed electronic parts, so it needs an electrical recovery assessment rather than a general bin.",
+    },
+    {
+      q: "Can the blower leave with other garden tools?",
+      a: "Yes. List every powered tool, battery, charger and attachment separately so the crew can plan the load and isolate unsafe components.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A leaf blower is ready to leave only when its power source and contents are known. Disconnect it, separate batteries or fuel, control the tube and bag, then show the collection team the complete tool and route.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the blower, power label, battery or cable, accessories and villa access to arrange a prepared pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "lawn-mower-disposal-dubai",
+    "battery-disposal-dubai",
+    "garden-shed-clearance-dubai",
+  ],
+};
+
+export const hedgeTrimmerDisposalDubai: BlogPost = {
+  slug: "hedge-trimmer-disposal-dubai",
+  title: "Hedge Trimmer Disposal Dubai: Blade-Safe Collection",
+  excerpt:
+    "How to isolate, guard and prepare an electric, cordless or petrol hedge trimmer for collection from a Dubai villa or garden store.",
+  seoTitle: "Hedge Trimmer Disposal Dubai | Safe Tool Pickup",
+  seoDescription:
+    "Dispose of an old hedge trimmer in Dubai safely. Isolate power, fit the blade guard, separate batteries or fuel and prepare the tool for collection.",
+  featuredImage: "/blog/hedge-trimmer-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Used green cordless hedge trimmer with a black blade guard and detached battery on an outdoor workbench",
+  category: "Appliance Disposal",
+  tags: [
+    "hedge trimmer disposal Dubai",
+    "garden power tool pickup",
+    "hedge cutter collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-29",
+  updatedAt: "2026-10-29",
+  intro:
+    "A hedge trimmer carries a long cutting bar even after the motor stops. Safe disposal depends on isolating its power, protecting the teeth and keeping the complete tool stable through a villa gate or vehicle load. This guide covers each step for electric, cordless and petrol hedge cutters in Dubai.",
+  quickAnswer:
+    "Hedge trimmer disposal in Dubai requires the tool to be switched off, unplugged or separated from its detachable battery, with all fuel declared. Fit the original blade guard or rigid edge protection, keep safety parts intact and secure the cable and accessories. Share the trimmer's length, condition and access route before collection.",
+  body: [
+    { kind: "h2", text: "Make the Hedge Trimmer Unable to Start" },
+    {
+      kind: "p",
+      spans: [
+        "Isolate the power before touching the cutting bar. Unplug a corded model at the socket, remove the detachable battery from a cordless model and declare fuel in a petrol machine. Do not rely on the trigger lock alone, since a damaged switch or interlock may not hold.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Place the stopped tool on a stable surface with the blade pointing away from walkways. Do not carry it by the blade guard, cable or front hand shield. Photograph the power connection, model label, cutting bar and any broken casing before further preparation.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Corded",
+          text: "Unplug the machine and coil the lead without folding damaged insulation.",
+        },
+        {
+          label: "Cordless",
+          text: "Remove a detachable battery and protect its terminals from metal contact.",
+        },
+        {
+          label: "Petrol",
+          text: "State the fuel and oil condition before collection and use the correct liquid route.",
+        },
+        {
+          label: "Pole trimmer",
+          text: "Measure the full extended length and retract only the designed telescopic section.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Protect the Blade Without Hiding Damage" },
+    {
+      kind: "p",
+      spans: [
+        "Fit the original scabbard or blade guard after power isolation. If it is missing, use rigid protection that covers the complete toothed edge and cannot slide off. Thin film, a loose towel or an open cardboard sleeve can tear and should not be the only barrier.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not straighten bent teeth or free a jam with your fingers. A blade can shift as trapped pressure releases, even when the motor has no power. Show close photos of missing teeth, a bent bar or a seized mechanism so the crew knows where not to grip.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Keep both hands away from the teeth while fitting the guard.",
+        "Leave factory hand shields and trigger locks attached.",
+        "Cover the full blade tip, not only the middle section.",
+        "Mark a cracked or loose guard so it is not used as a handle.",
+        "Keep children and pets outside the preparation area.",
+      ],
+    },
+
+    { kind: "h2", text: "Separate Clippings, Battery, Cable and Fuel" },
+    {
+      kind: "table",
+      headers: ["Part or residue", "What to check", "Collection preparation"],
+      rows: [
+        [
+          "Leaf clippings",
+          "Dry material caught outside the teeth",
+          "Brush off after power isolation",
+        ],
+        [
+          "Detachable battery",
+          "Swelling, cracks, heat or leakage",
+          "Protect sound terminals; escalate damage",
+        ],
+        [
+          "Power lead",
+          "Cuts, crushed insulation or loose plug",
+          "Coil and secure without tape repairs",
+        ],
+        ["Petrol and oil", "Liquid or strong fuel odour", "Declare and route separately"],
+        [
+          "Blade lubricant",
+          "Leaking container or wet cutting bar",
+          "Remove loose container and disclose residue",
+        ],
+      ],
+      caption: "Keep garden clippings and energy sources separate from the guarded machine.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Brush only loose external clippings from the stopped blade. Do not use water around the motor or battery mount, and do not apply fresh oil to a tool that is leaving for disposal. Bag the plant material separately for a ",
+        { text: "garden waste pickup", href: "/services/garden-waste-removal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/hedge-trimmer-disposal-dubai-blade-guard.webp",
+      alt: "Gloved hands sliding a rigid black guard over a cordless hedge trimmer blade beside its detached battery and bagged fasteners",
+      caption:
+        "A rigid guard should cover the complete cutting edge after the battery has been removed.",
+    },
+
+    { kind: "h2", text: "How to Prepare a Hedge Trimmer for Pickup" },
+    {
+      kind: "ol",
+      items: [
+        "Identify the machine as corded, cordless, petrol or pole-mounted.",
+        "Switch it off and disconnect its power source.",
+        "Let a recently used petrol machine cool in a ventilated area.",
+        "Brush away loose external clippings without reaching into the teeth.",
+        "Fit the blade scabbard or secure rigid full-length protection.",
+        "Coil the cable and bag safe detachable accessories.",
+        "Measure the tool and photograph the guarded blade and route.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not shorten a cutting bar, detach factory guards or open the gearbox to make the trimmer fit a vehicle. The complete unit gives the receiving route the safest form to assess. A designed pole joint may collapse or disconnect according to its instructions, but a seized joint should stay assembled.",
+      ],
+    },
+
+    { kind: "h2", text: "Choose Reuse, Repair or Electrical Recovery" },
+    {
+      kind: "p",
+      spans: [
+        "A reusable trimmer needs a sound guard, working controls, secure handles and a straight cutting bar. Include the charger and safe compatible battery with a cordless tool. Disclose a blunt blade, weak battery or intermittent switch so the next owner can assess it before use.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A failed electric hedge trimmer contains a motor, wiring, switches, metal blades and mixed plastic housing. It belongs in an electrical recovery assessment rather than a general bin. The ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        " explains why powered equipment should stay intact for sorting.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A petrol trimmer has an engine and fluid system as well as the cutting assembly. It needs a different intake decision from a clean cordless body. State whether the tank is empty, whether the machine leaks and whether a fuel container is present.",
+      ],
+    },
+
+    { kind: "h2", text: "Move the Long Tool Through a Villa Safely" },
+    {
+      kind: "p",
+      spans: [
+        "Measure the complete length with the guard fitted. In The Springs, Arabian Ranches and Jumeirah villas, the main challenge is often the turn from a garden store through a narrow side gate. Clear hoses, planters and toys before the trimmer leaves its resting place.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Carry the isolated trimmer with the guarded blade behind the person and away from walls or other people. A collection crew can decide the best grip and support. Do not leave the tool standing on its blade or leaning where it can slide into a walkway.",
+      ],
+    },
+
+    { kind: "h2", text: "Arrange Collection With a Complete Tool Inventory" },
+    {
+      kind: "p",
+      spans: [
+        "Share the trimmer type, power source, length, blade condition and property route when booking ",
+        { text: "junk removal in Dubai", href: "/services/junk-removal-dubai" },
+        ". Include chargers, batteries, pole sections and any fuel or lubricant containers as separate inventory lines. This prevents loose components from entering the wrong part of the load.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the collection also includes a mower, blower or hand tools, show each item in one wide photo and add close views of its risks. Keep the guarded trimmer dry and isolated until the crew arrives. Powered tools should never be hidden under branches, bags or loose garden waste.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Disconnect the power source before touching the blade area.",
+    "Cover the complete cutting edge with its guard or rigid protection.",
+    "Keep batteries, fuel, oil and clippings in their correct separate routes.",
+    "Measure long and pole-mounted trimmers and disclose blade damage.",
+  ],
+  faqs: [
+    {
+      q: "Can a hedge trimmer be collected from a Dubai villa?",
+      a: "Yes. A hedge trimmer can be collected when its power source, blade protection, length, condition and access route are shared before pickup.",
+    },
+    {
+      q: "What if I lost the hedge trimmer blade guard?",
+      a: "Use rigid protection that covers the full toothed edge and cannot slide off. Do not rely on thin plastic film, fabric or loose cardboard alone.",
+    },
+    {
+      q: "Should I remove a cordless trimmer battery?",
+      a: "Yes, remove a detachable battery after switching the tool off. Protect sound terminals and report swelling, cracks, heat or leakage.",
+    },
+    {
+      q: "Can fuel remain in a petrol hedge cutter?",
+      a: "No fuel should be hidden inside a collection load. Declare the tank and arrange the correct handling route before the machine is moved.",
+    },
+    {
+      q: "May I cut the blade shorter before disposal?",
+      a: "No. Keep the blade, gearbox and safety guards intact. Cutting or forced dismantling creates sharp parts and removes the safest carrying form.",
+    },
+    {
+      q: "Can a pole hedge trimmer fit the same pickup?",
+      a: "Yes. Give its full and collapsed dimensions and use only its designed telescopic or hand-operated joints. Do not force a seized pole section.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The cutting bar remains the defining risk after a hedge trimmer stops. Isolate the energy source, cover every tooth, control the long carrying shape and show the crew every battery, cable or fuel-related part.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the trimmer, guarded blade, power source, accessories and villa route to book a prepared collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "lawn-mower-disposal-dubai",
+    "toolbox-and-hand-tool-disposal-dubai",
+    "garden-shed-clearance-dubai",
+  ],
+};
+
+export const pressureWasherDisposalDubai: BlogPost = {
+  slug: "pressure-washer-disposal-dubai",
+  title: "Pressure Washer Disposal Dubai: Drain and Collect Safely",
+  excerpt:
+    "How to disconnect, drain and prepare an electric or petrol pressure washer for collection from a Dubai villa, balcony or commercial store.",
+  seoTitle: "Pressure Washer Disposal Dubai | Equipment Pickup",
+  seoDescription:
+    "Dispose of a pressure washer in Dubai safely. Disconnect power and water, drain hoses, separate detergent and fuel, secure the wand and arrange pickup.",
+  featuredImage: "/blog/pressure-washer-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Used yellow electric pressure washer with coiled cable, drained hose and spray wand on a dry villa driveway",
+  category: "Appliance Disposal",
+  tags: [
+    "pressure washer disposal Dubai",
+    "jet washer pickup Dubai",
+    "cleaning equipment collection",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-29",
+  updatedAt: "2026-10-29",
+  intro:
+    "A pressure washer combines electricity or fuel with trapped water, a rigid spray wand and high-pressure fittings. Before it joins a Dubai collection, each energy source and liquid path needs to be disconnected and visible. This guide explains how to drain, secure and describe the machine without opening its pump.",
+  quickAnswer:
+    "Pressure washer disposal in Dubai starts by switching off the machine, unplugging electricity or declaring fuel, closing the water supply and releasing pressure according to the controls. Disconnect and drain the inlet hose, high-pressure hose and wand. Remove detergent, secure the accessories and keep the pump intact for collection assessment.",
+  body: [
+    { kind: "h2", text: "Disconnect Power, Water and Stored Pressure" },
+    {
+      kind: "p",
+      spans: [
+        "Turn the machine off before disconnecting anything. Unplug an electric model with dry hands, close the water tap and use the normal trigger procedure to release remaining line pressure. A petrol washer must cool before preparation, and its fuel and oil state must be declared.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not loosen a fitting that remains under pressure. If a hose coupling will not release through its normal collar, leave it connected and flag the problem. Opening a pump casing or cutting a hose is not part of household disposal preparation.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Electric washer",
+          text: "Unplug, keep the plug dry and coil the lead without sharp bends.",
+        },
+        {
+          label: "Battery washer",
+          text: "Remove a detachable battery and protect its terminals as a separate item.",
+        },
+        {
+          label: "Petrol washer",
+          text: "Let the engine cool and arrange safe fuel and oil handling before pickup.",
+        },
+        {
+          label: "Hot-water unit",
+          text: "State the model and do not treat it as an ordinary domestic cold-water washer.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "Drain Hoses, Wand and Detergent Lines" },
+    {
+      kind: "p",
+      spans: [
+        "Water can remain in the pump, hose coils, spray gun and detergent tube after the tap closes. Follow the normal shutdown controls, then lay disconnected hoses on a suitable outdoor surface so gravity can remove residual clean water. Keep electrical plugs and battery mounts away from the drainage area.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Empty a removable detergent bottle into its original approved storage route rather than pouring cleaner onto paving or into another unlabelled container. Tell the collection team if soap, solvent, oil or unknown liquid remains. A machine that only looks dry from the outside may still leak when tilted.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Close the water supply before releasing pressure.",
+        "Disconnect hoses only through their normal hand-operated couplings.",
+        "Drain clean residual water away from electrical components.",
+        "Remove detachable detergent bottles and keep labels readable.",
+        "Report a seized connector or leaking pump instead of forcing it.",
+      ],
+    },
+
+    { kind: "h2", text: "Check Each Accessory Before Packing" },
+    {
+      kind: "table",
+      headers: ["Part", "Fault to disclose", "Preparation"],
+      rows: [
+        ["High-pressure hose", "Split cover, bulge or crushed coupling", "Drain and coil loosely"],
+        [
+          "Spray gun and wand",
+          "Cracked trigger, bent lance or sharp end",
+          "Lay flat and protect the tip",
+        ],
+        ["Power cable", "Cut insulation, burnt plug or failed reel", "Keep unplugged and secure"],
+        ["Detergent bottle", "Chemical residue or missing label", "Remove and declare separately"],
+        ["Wheels and handle", "Broken latch or loose wheel", "Bag hardware and state instability"],
+      ],
+      caption: "Accessories affect both the carrying shape and the receiving route.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not wind the pressure hose tightly around the machine if that creates kinks or pulls on the pump outlet. Use broad coils and a soft restraint. Lay the wand beside the unit or place it in its designed holder, with the nozzle protected from impact.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/pressure-washer-disposal-dubai-hose-drain.webp",
+      alt: "Gloved hands coiling a drained black pressure hose beside an unplugged yellow pressure washer and spray wand",
+      caption:
+        "Drain and coil the disconnected hose, then keep the unplugged cable and wand visible as separate parts.",
+    },
+
+    { kind: "h2", text: "How to Prepare a Pressure Washer for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Identify the washer as electric, battery, petrol or hot-water equipment.",
+        "Switch off the machine and disconnect its energy source.",
+        "Close the water tap and release pressure through the normal controls.",
+        "Disconnect and drain hoses that release without force.",
+        "Remove detergent containers and declare any liquid residue.",
+        "Coil cables and hoses broadly, then secure the wand and nozzles.",
+        "Photograph the label, pump area, accessories and collection route.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep the washer upright after draining. Tilting may release water, oil or detergent trapped in internal paths. If the machine has a cracked pump, frost-damaged fitting or leaking tank, place an absorbent barrier beneath it and tell the collector what has leaked.",
+      ],
+    },
+
+    { kind: "h2", text: "Choose Repair, Reuse or Equipment Recovery" },
+    {
+      kind: "p",
+      spans: [
+        "A washer with a sound cable, pump, hose and trigger may be reusable even if it needs a new nozzle or seal. Keep compatible attachments, the manual and safe detergent bottle together. State the known fault instead of testing a leaking machine under pressure for a sale or donation.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "An electric pressure washer contains a motor, pump, wiring, plastic housing, steel fittings and mixed hoses. It needs an appliance or electrical recovery assessment. The ",
+        { text: "appliance disposal service", href: "/services/appliance-disposal-dubai" },
+        " can assess the complete unit alongside its declared accessories.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A petrol model has an engine, fuel system and lubricants, so it needs a separate intake decision. Commercial hot-water machines may include burners, larger tanks and heavier frames. Share the model label and dimensions rather than assuming every wheeled washer follows the domestic route.",
+      ],
+    },
+
+    { kind: "h2", text: "Plan for Weight, Water and Dubai Property Access" },
+    {
+      kind: "p",
+      spans: [
+        "Domestic washers are compact but dense, and their wheels may seize after outdoor storage. Check whether the handle locks and whether the unit rolls without shedding parts. In Dubai Hills Estate or Arabian Ranches, clear the villa side path and keep hoses away from steps and vehicle routes.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Apartment and commercial-store collections need a dry route to the service lift or loading area. Do not drag a leaking washer through an indoor corridor. If it was stored on a balcony, show the door threshold, any stairs and the distance to the lift when arranging ",
+        { text: "bulky item collection", href: "/blog/bulky-waste-collection-dubai" },
+        ".",
+      ],
+    },
+
+    { kind: "h2", text: "Book the Machine and Accessories as One Declared Set" },
+    {
+      kind: "p",
+      spans: [
+        "Send one photo of the full set and close views of the label, hose ends, plug, pump and damage when booking ",
+        { text: "junk removal in Dubai", href: "/services/junk-removal-dubai" },
+        ". List the washer body, hose, gun, wand, nozzles, detergent bottle and battery or fuel state. The crew can then reserve the right space and containment.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep the equipment upright, dry and disconnected until collection. Do not conceal it under wet hoses, car-care chemicals or garden waste. If several cleaning machines are leaving together, separate powered equipment from mops, buckets, chemicals and ordinary dry tools in the inventory.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Switch off and disconnect the machine before releasing water pressure.",
+    "Drain hoses and remove detergent without opening the pump.",
+    "Coil accessories broadly and protect the wand and electrical parts.",
+    "Declare fuel, oil, chemicals, leaks and the complete property route.",
+  ],
+  faqs: [
+    {
+      q: "Can a pressure washer be collected in Dubai?",
+      a: "Yes. A pressure washer can be collected when its power type, liquid state, accessories, condition and property access are shared before pickup.",
+    },
+    {
+      q: "Must I drain the pressure washer first?",
+      a: "Yes, release pressure and drain detachable hoses through the machine's normal shutdown procedure. Keep plugs and battery mounts dry.",
+    },
+    {
+      q: "Can detergent stay in the pressure washer bottle?",
+      a: "Remove a detachable bottle and keep its product label readable. Declare any chemical residue and do not pour it into an unlabelled container.",
+    },
+    {
+      q: "Should I cut a stuck high-pressure hose?",
+      a: "No. Leave a seized coupling or pressurised hose attached and report it. Cutting can release liquid and create sharp reinforced ends.",
+    },
+    {
+      q: "Is an electric pressure washer electronic waste?",
+      a: "It contains a motor, wiring and mixed appliance parts, so the complete machine needs an electrical or appliance recovery assessment.",
+    },
+    {
+      q: "Can a petrol pressure washer join the same pickup?",
+      a: "It may be accepted only after its fuel and oil state are declared and the correct handling route is confirmed. Never hide liquid inside the engine or tank.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A pressure washer is ready for collection when its energy and liquid paths are controlled. Disconnect it, release pressure, drain what can be drained through normal fittings and keep every hose, wand and residue visible in the booking details.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the washer, label, drained accessories, damage and property route to schedule a prepared equipment pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "vacuum-cleaner-disposal-dubai",
+    "garden-hose-and-reel-disposal-dubai",
+    "lawn-mower-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
   storageTrunkRemovalDubai,
   gardenChairRemovalDubai,
@@ -1277,4 +2046,7 @@ export const nextBlogPosts: BlogPost[] = [
   barbecueDisposalDubai,
   lawnMowerDisposalDubai,
   wheelbarrowDisposalDubai,
+  leafBlowerDisposalDubai,
+  hedgeTrimmerDisposalDubai,
+  pressureWasherDisposalDubai,
 ];

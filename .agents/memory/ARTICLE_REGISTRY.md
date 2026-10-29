@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 320               |
-| Published Articles                                         | 320               |
+| Total Articles                                             | 323               |
+| Published Articles                                         | 323               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 320 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **56** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 320 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 323 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **59** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 323 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -370,6 +370,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-318 | barbecue disposal dubai | barbecue-disposal-dubai | C06 (supplementary) | Published | 2026-10-28 | 2026-10-28 | 1,044 |
 | ART-319 | lawn mower disposal dubai | lawn-mower-disposal-dubai | C03 (supplementary) | Published | 2026-10-28 | 2026-10-28 | 1,038 |
 | ART-320 | wheelbarrow disposal dubai | wheelbarrow-disposal-dubai | C06 (supplementary) | Published | 2026-10-28 | 2026-10-28 | 995 |
+| ART-321 | leaf blower disposal dubai | leaf-blower-disposal-dubai | C03 (supplementary) | Published | 2026-10-29 | 2026-10-29 | 1,129 |
+| ART-322 | hedge trimmer disposal dubai | hedge-trimmer-disposal-dubai | C03 (supplementary) | Published | 2026-10-29 | 2026-10-29 | 1,085 |
+| ART-323 | pressure washer disposal dubai | pressure-washer-disposal-dubai | C03 (supplementary) | Published | 2026-10-29 | 2026-10-29 | 1,084 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11292,6 +11295,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Featured Image | `/blog/wheelbarrow-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
 | Notes | Owns empty-tray preparation, steel and plastic tray faults, wheel and axle checks, loose hardware, sharp-edge containment, mixed-material assessment and villa gate measurement. The only prior wheelbarrow occurrence was an image description. Full QA gate and production build passed. |
+
+### ART-321 — leaf-blower-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | leaf blower disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/leaf-blower-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-29 |
+| Last Updated Date | 2026-10-29 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/leaf-blower-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns corded, cordless, petrol and blower-vacuum preparation: power identification, external debris removal, battery and fuel separation, tube and bag control, reuse assessment and villa access. Earlier content mentioned a blower only as a shed inventory item. |
+
+### ART-322 — hedge-trimmer-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | hedge trimmer disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/hedge-trimmer-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-29 |
+| Last Updated Date | 2026-10-29 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/hedge-trimmer-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns electric, cordless, petrol and pole hedge trimmer disposal: power isolation, full blade guarding, clipping and battery separation, long-tool access and intact electrical recovery. The only earlier occurrence was an image description of a trimmer in use. |
+
+### ART-323 — pressure-washer-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | pressure washer disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/pressure-washer-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-29 |
+| Last Updated Date | 2026-10-29 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/pressure-washer-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns electric, battery, petrol and hot-water pressure washer disposal: power and water isolation, hose and wand draining, detergent and fuel separation, accessory control, dense-load access and complete-set booking. No prior title, slug, tag or heading owned the topic. |
+
+**QA Gate Result (§42) — ART-321/322/323:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-321/322/323:** Exactly 2 images per article, 6 files total. All six are original assets generated with the built-in OpenAI image-generation tool (Priority 1), visually inspected, then converted through `sharp` to 1280×720 WebP at quality 84. No stock image or existing site image was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-321 Featured | Cordless leaf blower with detached battery on a villa patio | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/leaf-blower-disposal-dubai-featured.webp` | Used green cordless leaf blower with its battery removed beside a pile of dry leaves on a villa patio | `leaf-blower-disposal-dubai-featured.webp` |
+| ART-321 Inline | Battery separated from leaf blower beside an empty box | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/leaf-blower-disposal-dubai-battery-removal.webp` | Gloved hands holding a detached black battery beside a used green cordless leaf blower and an empty cardboard box | `leaf-blower-disposal-dubai-battery-removal.webp` |
+| ART-322 Featured | Guarded cordless hedge trimmer and detached battery | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/hedge-trimmer-disposal-dubai-featured.webp` | Used green cordless hedge trimmer with a black blade guard and detached battery on an outdoor workbench | `hedge-trimmer-disposal-dubai-featured.webp` |
+| ART-322 Inline | Rigid guard fitted over a trimmer blade | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/hedge-trimmer-disposal-dubai-blade-guard.webp` | Gloved hands sliding a rigid black guard over a cordless hedge trimmer blade beside its detached battery and bagged fasteners | `hedge-trimmer-disposal-dubai-blade-guard.webp` |
+| ART-323 Featured | Electric pressure washer with hose, cable and wand | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/pressure-washer-disposal-dubai-featured.webp` | Used yellow electric pressure washer with coiled cable, drained hose and spray wand on a dry villa driveway | `pressure-washer-disposal-dubai-featured.webp` |
+| ART-323 Inline | Drained hose coiled beside unplugged washer | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/pressure-washer-disposal-dubai-hose-drain.webp` | Gloved hands coiling a drained black pressure hose beside an unplugged yellow pressure washer and spray wand | `pressure-washer-disposal-dubai-hose-drain.webp` |
 
 **QA Gate Result (§42) — ART-318/319/320:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
 
