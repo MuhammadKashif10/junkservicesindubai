@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 581                                                                                                |
-| Published                                                | 323                                                                                                |
+| Total tracked keywords                                   | 584                                                                                                |
+| Published                                                | 326                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 55.6%                                                                                              |
+| Completion percentage                                    | 55.8%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 323 ÷ 581. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-29.
+Completion % = Published ÷ (Published + Remaining) = 326 ÷ 584. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-30.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2770,6 +2770,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 578→581, published 320→323, remaining unchanged at 258, completion 55.4%→55.6%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-10-30** — Published supplementary ART-324 `chainsaw-disposal-dubai`, ART-325 `grass-trimmer-disposal-dubai` and ART-326 `garden-shredder-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #82–84.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so the supplementary powered-garden-equipment sequence continues. Exact keywords and removal, pickup, collection and disposal variants were checked across blog, service and area content. Chainsaws had no prior occurrence; grass trimmers appeared only twice as a strimmer inside a shed article; garden shredders appeared once in a composting FAQ.
+  - **Distinct intent:** ART-324 owns full-chain guarding plus battery, fuel and chain-oil control. ART-325 owns cutting-line or blade control, long-shaft restraint and normal split-shaft handling. ART-326 owns collection-box emptying, jam disclosure, closed cutter-housing handling and dense wheeled-machine access.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1280×720 WebPs at quality 84.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 581→584, published 323→326, remaining unchanged at 258, completion 55.6%→55.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2975,6 +2982,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 79  | leaf blower disposal dubai | Cluster 03 | Published (added 2026-10-29 as ART-321 `leaf-blower-disposal-dubai`; owns corded, cordless, petrol and blower-vacuum preparation, battery and fuel separation, debris clearing and tube control) |
 | 80  | hedge trimmer disposal dubai | Cluster 03 | Published (added 2026-10-29 as ART-322 `hedge-trimmer-disposal-dubai`; owns power isolation, full blade guarding, clipping and battery separation, pole-tool dimensions and villa access) |
 | 81  | pressure washer disposal dubai | Cluster 03 | Published (added 2026-10-29 as ART-323 `pressure-washer-disposal-dubai`; owns pressure release, hose and wand draining, detergent and fuel separation, accessory control and equipment pickup) |
+| 82  | chainsaw disposal dubai | Cluster 03 | Published (added 2026-10-30 as ART-324 `chainsaw-disposal-dubai`; owns power isolation, full guide-bar guarding, battery, fuel and chain-oil separation, accessories and villa access) |
+| 83  | grass trimmer disposal dubai | Cluster 03 | Published (added 2026-10-30 as ART-325 `grass-trimmer-disposal-dubai`; owns corded, cordless and petrol trimmer preparation, cutting-line or blade control, shaft restraint and long-tool access) |
+| 84  | garden shredder disposal dubai | Cluster 03 | Published (added 2026-10-30 as ART-326 `garden-shredder-disposal-dubai`; owns power isolation, collection-box emptying, jam disclosure, closed cutter housing, accessories and villa access) |
 
 ---
 

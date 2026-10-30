@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 323               |
-| Published Articles                                         | 323               |
+| Total Articles                                             | 326               |
+| Published Articles                                         | 326               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 323 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **59** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 323 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 326 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **62** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 326 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -373,6 +373,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-321 | leaf blower disposal dubai | leaf-blower-disposal-dubai | C03 (supplementary) | Published | 2026-10-29 | 2026-10-29 | 1,129 |
 | ART-322 | hedge trimmer disposal dubai | hedge-trimmer-disposal-dubai | C03 (supplementary) | Published | 2026-10-29 | 2026-10-29 | 1,085 |
 | ART-323 | pressure washer disposal dubai | pressure-washer-disposal-dubai | C03 (supplementary) | Published | 2026-10-29 | 2026-10-29 | 1,084 |
+| ART-324 | chainsaw disposal dubai | chainsaw-disposal-dubai | C03 (supplementary) | Published | 2026-10-30 | 2026-10-30 | 841 |
+| ART-325 | grass trimmer disposal dubai | grass-trimmer-disposal-dubai | C03 (supplementary) | Published | 2026-10-30 | 2026-10-30 | 830 |
+| ART-326 | garden shredder disposal dubai | garden-shredder-disposal-dubai | C03 (supplementary) | Published | 2026-10-30 | 2026-10-30 | 851 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11343,6 +11346,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Featured Image | `/blog/pressure-washer-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
 | Notes | Owns electric, battery, petrol and hot-water pressure washer disposal: power and water isolation, hose and wand draining, detergent and fuel separation, accessory control, dense-load access and complete-set booking. No prior title, slug, tag or heading owned the topic. |
+
+### ART-324 — chainsaw-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | chainsaw disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/chainsaw-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-30 |
+| Last Updated Date | 2026-10-30 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/chainsaw-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns electric, cordless, petrol and pole-saw preparation: energy isolation, full guide-bar guarding, fuel and chain-oil disclosure, accessory control and villa access. No earlier article title, slug, tag or heading owned the topic. |
+
+### ART-325 — grass-trimmer-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | grass trimmer disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/grass-trimmer-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-30 |
+| Last Updated Date | 2026-10-30 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/grass-trimmer-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns corded, cordless, petrol and split-shaft trimmer preparation: power isolation, cutting-line and blade control, shaft restraint, accessory separation and long-tool access. Earlier strimmer mentions were limited to a shed inventory. |
+
+### ART-326 — garden-shredder-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | garden shredder disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/garden-shredder-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-10-30 |
+| Last Updated Date | 2026-10-30 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/garden-shredder-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns domestic electric, battery and petrol garden-shredder disposal: energy isolation, collection-box emptying, jam disclosure, closed cutter-housing handling, accessory control, weight and villa access. The only earlier mention was a composting FAQ. |
+
+**QA Gate Result (§42) — ART-324/325/326:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-324/325/326:** Exactly 2 images per article, 6 files total. All six are original assets generated with the built-in OpenAI image-generation tool (Priority 1), visually inspected, then converted through `sharp` to 1280×720 WebP at quality 84. No stock image or existing site image was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-324 Featured | Guarded cordless chainsaw and detached battery on a villa workbench | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/chainsaw-disposal-dubai-featured.webp` | Used orange cordless chainsaw with a full black bar guard and detached battery on a villa workbench | `chainsaw-disposal-dubai-featured.webp` |
+| ART-324 Inline | Full guide-bar scabbard checked beside detached battery | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/chainsaw-disposal-dubai-bar-guard.webp` | Gloved hands checking a rigid black scabbard over a chainsaw guide bar beside its detached battery | `chainsaw-disposal-dubai-bar-guard.webp` |
+| ART-325 Featured | Cordless grass trimmer and detached battery on a villa path | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/grass-trimmer-disposal-dubai-featured.webp` | Used green cordless grass trimmer with guarded cutting head and detached battery on a tiled villa path | `grass-trimmer-disposal-dubai-featured.webp` |
+| ART-325 Inline | Battery removed while guarded cutting head rests on cardboard | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/grass-trimmer-disposal-dubai-battery-removal.webp` | Gloved hands removing the battery from a used grass trimmer while its guarded cutting head rests on cardboard | `grass-trimmer-disposal-dubai-battery-removal.webp` |
+| ART-326 Featured | Electric garden shredder with empty box and secured cable | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/garden-shredder-disposal-dubai-featured.webp` | Used green electric garden shredder with coiled cable and empty collection box on a Dubai villa side path | `garden-shredder-disposal-dubai-featured.webp` |
+| ART-326 Inline | Shredder cable secured beside empty box and pusher | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/garden-shredder-disposal-dubai-cable-and-box.webp` | Gloved hands securing a garden shredder power cable beside its empty black collection box and wooden pusher | `garden-shredder-disposal-dubai-cable-and-box.webp` |
 
 **QA Gate Result (§42) — ART-321/322/323:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
 

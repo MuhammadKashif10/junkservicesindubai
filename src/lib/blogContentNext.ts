@@ -2024,6 +2024,371 @@ export const pressureWasherDisposalDubai: BlogPost = {
   ],
 };
 
+export const chainsawDisposalDubai: BlogPost = {
+  slug: "chainsaw-disposal-dubai",
+  title: "Chainsaw Disposal Dubai: Guard and Collect Safely",
+  excerpt:
+    "How to isolate, guard and prepare an electric, cordless or petrol chainsaw for collection from a Dubai villa, garage or garden store.",
+  seoTitle: "Chainsaw Disposal Dubai | Safe Garden Tool Pickup",
+  seoDescription:
+    "Dispose of an old chainsaw in Dubai safely. Isolate power, cover the chain, declare fuel and oil, secure accessories and arrange garden tool collection.",
+  featuredImage: "/blog/chainsaw-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Used orange cordless chainsaw with a full black bar guard and detached battery on a villa workbench",
+  category: "Appliance Disposal",
+  tags: ["chainsaw disposal Dubai", "garden power tool collection", "cordless chainsaw recycling"],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-30",
+  updatedAt: "2026-10-30",
+  intro:
+    "An unwanted chainsaw must be made unable to start and unable to expose its chain before it moves through a Dubai property. The preparation differs for corded, cordless and petrol machines, but the collection rule is the same: keep the tool intact, guard the cutting assembly and disclose every energy source.",
+  quickAnswer:
+    "Chainsaw disposal in Dubai starts by unplugging the tool, removing its detachable battery or declaring its fuel and chain-oil state. Engage the chain brake, fit a rigid scabbard over the full guide bar and secure loose accessories. Never open the motor or remove the chain for scrap; arrange intact equipment collection instead.",
+  body: [
+    { kind: "h2", text: "Isolate the Chainsaw Before Touching the Bar" },
+    {
+      kind: "p",
+      spans: [
+        "Identify the power type from the label and connection point. Unplug a corded saw at the wall, remove a detachable battery from a cordless model and leave a petrol saw switched off in a ventilated outdoor position. Do not pull a starter cord or squeeze a trigger to prove that an unwanted machine still runs.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        { label: "Corded electric", text: "Unplug it, inspect the cable and coil it without tight bends." },
+        { label: "Cordless", text: "Remove the battery and keep its terminals dry and protected." },
+        { label: "Petrol", text: "Declare fuel and chain oil before collection; never hide liquids in the tanks." },
+        { label: "Pole saw", text: "Isolate power and share the full transport length, including the cutting head." },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A damaged switch, split battery housing or leaking tank changes the intake decision. Photograph the label, power connection and damage rather than experimenting with the fault. A swollen, hot or leaking battery needs a specialist battery route and should not travel fitted to the tool.",
+      ],
+    },
+
+    { kind: "h2", text: "Cover the Chain and Control the Guide Bar" },
+    {
+      kind: "p",
+      spans: [
+        "The guide bar needs a rigid scabbard that covers the full chain from the nose back to the saw body. Engage the chain brake, let the machine cool and slide the guard on without placing a hand against the cutters. Tape wrapped directly around an oily chain is not a safe substitute for a proper cover.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/chainsaw-disposal-dubai-bar-guard.webp",
+      alt: "Gloved hands checking a rigid black scabbard over a chainsaw guide bar beside its detached battery",
+      caption:
+        "A full-length rigid scabbard controls the sharp chain while the detached battery remains separate.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep the bar and chain assembled unless a qualified repairer has already removed them. A loose oily chain is harder to contain and easier to lose than a guarded assembly. Bag only separate files, spanners and spare chains, then label the bag so it stays with the machine.",
+      ],
+    },
+
+    { kind: "h2", text: "Handle Fuel, Oil and Garden Residue Separately" },
+    {
+      kind: "table",
+      headers: ["Material", "What to do", "What not to do"],
+      rows: [
+        ["Petrol mix", "Declare it and confirm an approved liquid route", "Do not pour it into a drain or bin"],
+        ["Chain oil", "Report the tank level and any leak", "Do not conceal it with absorbent material"],
+        ["Battery", "Remove it if designed to detach", "Do not tape over damage or swelling"],
+        ["Sawdust and chips", "Brush off dry external residue", "Do not open the clutch or motor housing"],
+      ],
+      caption: "Liquids and batteries require a separate decision from the chainsaw body.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Wipe loose dust from handles and cooling vents with the machine isolated. Do not wash the saw or flood the chain area with solvent. If oil is already leaking, place the machine upright on an absorbent barrier and tell the collector where the leak appears.",
+      ],
+    },
+
+    { kind: "h2", text: "Prepare the Complete Tool for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the chainsaw, label, guide bar and visible damage.",
+        "Disconnect electricity, remove the battery or declare petrol and oil.",
+        "Engage the chain brake and fit a rigid full-length bar guard.",
+        "Bag loose tools, spare chains and the charger separately.",
+        "Measure the complete length and clear the carrying route.",
+        "Keep the guarded saw flat and inaccessible to children until pickup.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not dismantle a chainsaw for copper, aluminium or steel. The motor, electronics, lubricated cutting assembly and plastic housing need an intact equipment assessment. A planned ",
+        { text: "appliance disposal collection", href: "/services/appliance-disposal-dubai" },
+        " can assess the machine alongside its declared battery, charger and accessories.",
+      ],
+    },
+
+    { kind: "h2", text: "Plan Villa, Garage and Vehicle Access" },
+    {
+      kind: "ul",
+      items: [
+        "Show the complete guide-bar guard in the booking photo.",
+        "State whether the machine is corded, cordless, petrol or a pole saw.",
+        "List the battery, charger, spare chain and tools separately.",
+        "Mention leaking oil, trapped fuel, broken handles or a failed brake.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Most domestic chainsaws leave from a villa store, garage or garden shed. In Arabian Ranches or Dubai Hills Estate, clear hoses, pots and irrigation lines from the side path before the crew arrives. Do not leave a guarded saw outside a gate or beside communal waste while waiting.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send the tool type, dimensions, condition, liquid state and access photos when booking ",
+        { text: "junk removal in Dubai", href: "/services/junk-removal-dubai" },
+        ". List a long pole saw separately from compact handheld equipment. If other shed contents are leaving, keep chemicals, fuel cans and loose garden waste outside the dry equipment group.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Isolate the power source before handling the guide bar.",
+    "Cover the full chain with a rigid scabbard.",
+    "Declare fuel, chain oil, battery damage and leaks.",
+    "Keep the machine intact and measure the complete transport length.",
+  ],
+  faqs: [
+    { q: "Can an old chainsaw be collected in Dubai?", a: "Yes. An old chainsaw can be collected when its power type, fuel and oil state, chain guard, condition and property access are declared first." },
+    { q: "Must I remove the chain before pickup?", a: "No. Leave the chain assembled, engage the brake and fit a rigid scabbard over the full guide bar. A loose chain is harder to contain safely." },
+    { q: "Can the battery stay inside a cordless chainsaw?", a: "Remove a detachable battery and protect its terminals. Declare any swelling, heat, cracking or leakage so the battery receives the correct separate route." },
+    { q: "What should I do with petrol left in the saw?", a: "Declare the remaining petrol before collection and follow the confirmed liquid-handling route. Never pour fuel into a drain, onto soil or into household waste." },
+    { q: "Can a broken chainsaw be recycled?", a: "Its metal, motor and electrical parts may be recoverable, but the oily chain, plastics and mixed components need assessment. Keep the machine intact rather than stripping it." },
+    { q: "Can a chainsaw leave with other garden tools?", a: "Yes. It can share a planned pickup when each battery, fuel container, sharp tool and long item is listed and prepared separately." },
+  ],
+  finalThoughts: [["A chainsaw is ready to move only when it cannot start and its chain cannot contact anyone. Isolate the energy source, guard the full bar and make every liquid or damaged component visible before collection."]],
+  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us photos of the chainsaw, label, guarded bar, power source and property route to arrange a prepared garden-tool pickup."]] },
+  relatedServices: [{ anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }],
+  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Jumeirah", slug: "jumeirah" }],
+  relatedArticles: ["hedge-trimmer-disposal-dubai", "toolbox-and-hand-tool-disposal-dubai", "garden-shed-clearance-dubai"],
+};
+
+export const grassTrimmerDisposalDubai: BlogPost = {
+  slug: "grass-trimmer-disposal-dubai",
+  title: "Grass Trimmer Disposal Dubai: Strimmer Collection Guide",
+  excerpt:
+    "How to isolate, clean and prepare a corded, cordless or petrol grass trimmer for collection from a Dubai villa or garden store.",
+  seoTitle: "Grass Trimmer Disposal Dubai | Strimmer Pickup",
+  seoDescription:
+    "Dispose of an old grass trimmer in Dubai safely. Remove batteries, declare fuel, shorten loose line, secure the shaft and arrange garden tool pickup.",
+  featuredImage: "/blog/grass-trimmer-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Used green cordless grass trimmer with guarded cutting head and detached battery on a tiled villa path",
+  category: "Appliance Disposal",
+  tags: ["grass trimmer disposal Dubai", "strimmer collection Dubai", "garden tool pickup"],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-30",
+  updatedAt: "2026-10-30",
+  intro:
+    "A grass trimmer looks light, but its long shaft, loose cutting line and battery or fuel system make it awkward to carry through a Dubai villa. Safe collection starts with power isolation, a clean guarded head and an accurate transport length. This guide covers corded, cordless and petrol models without asking you to dismantle the drive system.",
+  quickAnswer:
+    "Grass trimmer disposal in Dubai starts by unplugging the tool, removing its detachable battery or declaring petrol and oil. Brush dry clippings from the guard, cut loose line back to the spool and secure removable handles or shafts. Keep the motor and cutting head intact, then share the full length and access route.",
+  body: [
+    { kind: "h2", text: "Identify and Isolate the Trimmer's Power System" },
+    { kind: "p", spans: ["Check the model label before moving the tool. Corded trimmers need an unplugged cable secured to the shaft, cordless trimmers need a detached battery, and petrol brush cutters need their fuel state declared. Do not test a cracked trigger, damaged cable or seized head."] },
+    {
+      kind: "groups",
+      items: [
+        { label: "Corded trimmer", text: "Unplug it and loop the cable loosely against the shaft." },
+        { label: "Cordless trimmer", text: "Remove the battery and keep the charger as a labelled accessory." },
+        { label: "Petrol brush cutter", text: "Declare fuel, oil and any leak before the booking is accepted." },
+        { label: "Split-shaft model", text: "Separate it only at the manufacturer's normal tool-free coupling." },
+      ],
+    },
+    { kind: "p", spans: ["A battery that is swollen, split, hot or leaking does not belong in an ordinary equipment load. Keep people away from it and describe the fault when arranging the correct route. Never force a battery out of a distorted mount."] },
+
+    { kind: "h2", text: "Clean the Guard and Control the Cutting Line" },
+    { kind: "p", spans: ["Wait for the head to stop fully, isolate power and wear gloves before working near the spool. Brush away dry grass and soil from the outside of the guard. Do not place fingers inside the head or remove the spool merely to make the machine look clean."] },
+    {
+      kind: "image",
+      src: "/blog/grass-trimmer-disposal-dubai-battery-removal.webp",
+      alt: "Gloved hands removing the battery from a used grass trimmer while its guarded cutting head rests on cardboard",
+      caption: "Remove a detachable battery before controlling the cutting line and long shaft.",
+    },
+    { kind: "p", spans: ["Cut a loose length of nylon line back near the spool so it cannot snag a gate, stair rail or vehicle load. Leave the factory guard attached. A metal brush-cutter blade needs its purpose-made transport cover; cardboard taped over a sharp disc is not enough for a long carry."] },
+
+    { kind: "h2", text: "Secure the Long Shaft Without Damaging It" },
+    {
+      kind: "table",
+      headers: ["Trimmer type", "Main collection issue", "Preparation"],
+      rows: [
+        ["Fixed straight shaft", "Long turning radius", "Measure end to end and clear doorways"],
+        ["Curved shaft", "Awkward stacking", "Keep the cutting guard facing outward"],
+        ["Split shaft", "Loose coupling and attachments", "Separate at the normal joint and label parts"],
+        ["Brush cutter", "Blade and harness", "Fit the blade cover and bag the harness"],
+        ["Telescopic trimmer", "Sliding shaft", "Lock it at the shortest normal setting"],
+      ],
+      caption: "Transport length and cutting attachment matter more than the tool's weight alone.",
+    },
+    { kind: "p", spans: ["Do not bend an aluminium shaft to fit a smaller vehicle. If the auxiliary handle folds or the shaft telescopes through its normal controls, lock it in the shortest stable position. Bag the shoulder harness, spare spool, charger and small fasteners so they do not disappear during loading."] },
+
+    { kind: "h2", text: "How to Prepare a Grass Trimmer for Pickup" },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the whole trimmer and its model label.",
+        "Unplug it, remove the battery or declare the petrol state.",
+        "Brush dry debris from the outside of the head and guard.",
+        "Shorten loose nylon line and cover any metal blade.",
+        "Secure the cable, harness, handle and detachable accessories.",
+        "Measure the transport length and photograph the gate or stairs.",
+      ],
+    },
+    { kind: "p", spans: ["Keep the trimmer intact for an electrical or equipment assessment. The motor, wiring, metal shaft, spool, guard and mixed plastics do not belong in one household recycling container. An ", { text: "appliance disposal service", href: "/services/appliance-disposal-dubai" }, " can assess the complete unit and its declared battery or charger."] },
+
+    { kind: "h2", text: "Plan Collection From a Dubai Villa" },
+    {
+      kind: "ul",
+      items: [
+        "Show the cutting head, guard and complete shaft in photos.",
+        "State whether the attachment uses nylon line or a metal blade.",
+        "List batteries, chargers, harnesses and spare spools separately.",
+        "Mention a seized head, cracked guard, fuel leak or failed shaft joint.",
+      ],
+    },
+    { kind: "p", spans: ["Long trimmers catch on narrow side gates, parked bicycles and low storage shelves. In The Springs or Jumeirah, clear the route from the garden store to the driveway and keep the cutting head away from walls and irrigation pipes. Do not stage the tool on a pavement or outside the community gate."] },
+    { kind: "p", spans: ["Send the power type, total length, attachment, condition and access route when booking ", { text: "garden and household collection", href: "/services/junk-removal-dubai" }, ". If a mower, blower or hedge trimmer is leaving too, list every machine separately so batteries, fuel and sharp attachments are not hidden inside a general garden-tools description."] },
+  ],
+  keyTakeaways: [
+    "Isolate electricity, batteries or fuel before touching the cutting head.",
+    "Keep the factory guard fitted and control loose line or blades.",
+    "Use only normal couplings or telescopic controls to shorten the tool.",
+    "Share the complete length and villa route before pickup.",
+  ],
+  faqs: [
+    { q: "Can a grass trimmer be collected in Dubai?", a: "Yes. A grass trimmer can be collected when its power type, cutting attachment, condition, dimensions and property access are shared first." },
+    { q: "Should I remove the trimmer line before pickup?", a: "No. Leave the spool fitted and trim only loose line that could snag. Keep the factory guard attached to the cutting head." },
+    { q: "Can I fold a grass trimmer in half?", a: "Only use a manufacturer's normal split-shaft, folding or telescopic control. Never bend or cut the shaft to reduce its transport length." },
+    { q: "What happens to the battery?", a: "Remove a detachable battery and declare its condition. A damaged or swollen battery needs a separate specialist route from the trimmer body." },
+    { q: "Can a petrol brush cutter join the pickup?", a: "It may be accepted after its fuel and oil state are declared and the handling route is confirmed. Fit the proper cover over any metal blade." },
+    { q: "Can the trimmer leave with garden waste?", a: "List the powered trimmer separately from leaves, branches and grass bags. Equipment, batteries, fuel and green waste require different preparation and assessment." },
+  ],
+  finalThoughts: [["A grass trimmer is easiest to collect when its energy source, cutting head and full length are all controlled. Isolate the power, keep the guard in place and use only the tool's normal joints before pickup."]],
+  cta: { heading: "Book a Pickup", paragraphs: [["WhatsApp Us photos of the complete trimmer, power source, cutting head and villa route to book a prepared garden-equipment pickup."]] },
+  relatedServices: [{ anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }],
+  relatedAreas: [{ anchor: "The Springs", slug: "the-springs" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }],
+  relatedArticles: ["lawn-mower-disposal-dubai", "leaf-blower-disposal-dubai", "hedge-trimmer-disposal-dubai"],
+};
+
+export const gardenShredderDisposalDubai: BlogPost = {
+  slug: "garden-shredder-disposal-dubai",
+  title: "Garden Shredder Disposal Dubai: Empty and Collect Safely",
+  excerpt:
+    "How to empty, isolate and prepare an electric or petrol garden shredder for collection from a Dubai villa without opening its cutting chamber.",
+  seoTitle: "Garden Shredder Disposal Dubai | Equipment Pickup",
+  seoDescription:
+    "Dispose of a garden shredder in Dubai safely. Unplug power, empty the collection box, declare jams and fuel, secure the cable and arrange equipment pickup.",
+  featuredImage: "/blog/garden-shredder-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Used green electric garden shredder with coiled cable and empty collection box on a Dubai villa side path",
+  category: "Appliance Disposal",
+  tags: ["garden shredder disposal Dubai", "wood chipper collection Dubai", "garden equipment pickup"],
+  authorId: "editorial-team",
+  publishedAt: "2026-10-30",
+  updatedAt: "2026-10-30",
+  intro:
+    "A domestic garden shredder is a dense wheeled machine with a feed chute, concealed cutters and a box that may still hold damp chips. Before collection from a Dubai villa, it needs to be isolated, emptied through its normal openings and kept closed. This guide explains how to prepare electric, battery and petrol models without reaching into the cutting chamber.",
+  quickAnswer:
+    "Garden shredder disposal in Dubai starts by unplugging the machine, removing a detachable battery or declaring petrol and oil. Empty the collection box, brush loose chips from external surfaces and report any jam without opening the cutting chamber. Secure the cable and pusher, keep guards fitted and share the machine's weight and route.",
+  body: [
+    { kind: "h2", text: "Isolate the Shredder and Leave the Cutter Housing Closed" },
+    { kind: "p", spans: ["Disconnect the machine from every energy source before cleaning or moving it. Pull the plug from the socket rather than relying on the switch, remove a detachable battery where the design allows, and declare fuel or oil in a petrol chipper. Wait for all sound and movement to stop."] },
+    {
+      kind: "groups",
+      items: [
+        { label: "Corded electric", text: "Unplug at the wall and inspect the cable before coiling it." },
+        { label: "Battery model", text: "Remove the battery and protect dry, undamaged terminals." },
+        { label: "Petrol chipper", text: "Declare fuel, oil, leaks and the machine's larger weight." },
+        { label: "Jammed machine", text: "Leave the blockage inside and mark the machine as jammed." },
+      ],
+    },
+    { kind: "p", spans: ["Do not put a hand, stick or metal tool into the feed chute to test whether it is clear. A jam can hold spring tension even when the motor is off. If the normal reverse control does not clear the obstruction during ordinary use, stop and report the jam for service or collection."] },
+
+    { kind: "h2", text: "Empty the Collection Box and Separate Garden Material" },
+    { kind: "p", spans: ["Slide out the collection box through its normal release and tip dry chips into the correct garden-waste container. Damp mulch, mould and compacted leaves add weight and odour, so disclose any material that will not fall out normally. Do not wash water through the motor or cutter housing."] },
+    { kind: "p", spans: ["Branches, palm fronds and bagged clippings are green waste, not accessories. Keep them separate from the machine and arrange ", { text: "garden waste removal", href: "/services/garden-waste-removal-dubai" }, " if the volume exceeds the property's usual route. Stones, soil, wire and plastic plant labels should never be hidden inside the box."] },
+    {
+      kind: "image",
+      src: "/blog/garden-shredder-disposal-dubai-cable-and-box.webp",
+      alt: "Gloved hands securing a garden shredder power cable beside its empty black collection box and wooden pusher",
+      caption: "Keep the empty collection box and pusher visible while securing the unplugged cable.",
+    },
+
+    { kind: "h2", text: "Control the Cable, Pusher and Removable Parts" },
+    {
+      kind: "table",
+      headers: ["Part", "Preparation", "Reason"],
+      rows: [
+        ["Power cable", "Coil loosely and secure to the handle", "Stops dragging and plug damage"],
+        ["Collection box", "Empty, dry and latch in place", "Prevents hidden weight and loose movement"],
+        ["Pusher", "Bag or strap beside the handle", "Keeps it out of the feed chute"],
+        ["Hopper or chute", "Leave fitted unless tool-free by design", "Preserves guards and avoids loose panels"],
+        ["Wheels", "Check they roll and report cracks", "Changes how the dense machine can be moved"],
+      ],
+      caption: "Every removable part should be visible and controlled before the shredder leaves storage.",
+    },
+    { kind: "p", spans: ["A shredder may be top-heavy even when the collection box is empty. Do not lift it by the feed hopper, cable or plastic lid. Use the designed transport handle and wheels on a clear, level route, or leave it in place for the crew if a wheel or frame has failed."] },
+
+    { kind: "h2", text: "How to Prepare a Garden Shredder for Pickup" },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the full machine, model label and damage.",
+        "Unplug it, remove the battery or declare petrol and oil.",
+        "Empty the collection box through its normal release.",
+        "Brush loose external chips away without opening the cutter housing.",
+        "Secure the cable, pusher and any tool-free accessories.",
+        "Measure the machine and photograph gates, steps and the driveway route.",
+      ],
+    },
+    { kind: "p", spans: ["Keep the shredder intact for an equipment assessment. Its motor, cutter, wiring, steel frame, wheels and moulded housing need different material routes. A planned ", { text: "appliance disposal collection", href: "/services/appliance-disposal-dubai" }, " can take the complete domestic machine once its power and residue state are known."] },
+
+    { kind: "h2", text: "Plan for Weight and Villa Access" },
+    {
+      kind: "ul",
+      items: [
+        "Show the feed chute, empty box, wheels and model label.",
+        "State whether the machine is electric, battery-powered or petrol-powered.",
+        "Declare a jam, failed reverse control, leak or damaged cable.",
+        "Mention steps, gravel, narrow gates and any wheel that no longer rolls.",
+      ],
+    },
+    { kind: "p", spans: ["Measure the widest point across the wheels and the highest point of the hopper. Dubai villa side gates often narrow around utility boxes, planters and parked vehicles. In Arabian Ranches or Dubai Hills Estate, clear a dry route to the driveway and mention steps or gravel that stop the wheels rolling."] },
+    { kind: "p", spans: ["Send photos of the machine, empty box, power source, label and route when booking ", { text: "junk removal in Dubai", href: "/services/junk-removal-dubai" }, ". A large petrol chipper, towable machine or commercial branch processor is not the same load as a domestic wheeled shredder and needs a separate intake decision."] },
+  ],
+  keyTakeaways: [
+    "Disconnect every energy source and leave the cutter housing closed.",
+    "Empty the collection box through its normal release.",
+    "Secure the cable, pusher and tool-free accessories.",
+    "Declare jams, fuel, leaks, failed wheels and the full access route.",
+  ],
+  faqs: [
+    { q: "Can a garden shredder be collected in Dubai?", a: "Yes. A domestic garden shredder can be collected when its power type, residue, condition, dimensions and villa access are shared before pickup." },
+    { q: "Must the collection box be empty?", a: "Yes. Empty the box through its normal release and keep garden chips separate. Report damp or compacted material that cannot be removed without tools." },
+    { q: "What if a branch is jammed inside the shredder?", a: "Leave the blockage in place and mark the machine as jammed. Do not reach into the chute or open the cutter housing for collection preparation." },
+    { q: "Can a petrol wood chipper join the same pickup?", a: "Only after its fuel, oil, weight and dimensions are declared and the correct vehicle and handling route are confirmed. Large or towable machines need separate assessment." },
+    { q: "Is an electric garden shredder recyclable?", a: "Its steel, motor and electrical parts may be recoverable, but the cutter, plastics and mixed assembly need specialist assessment. Keep the machine intact." },
+    { q: "Can branches leave with the shredder?", a: "Yes, if they are listed as a separate garden-waste load. Do not conceal branches, soil, stones or other material inside the shredder's collection box." },
+  ],
+  finalThoughts: [["A garden shredder is ready for collection when its power is isolated, its box is empty and its cutter remains closed. Control the accessories, disclose any jam and let the crew plan for the machine's real weight and route."]],
+  cta: { heading: "Schedule a Pickup", paragraphs: [["WhatsApp Us photos of the shredder, label, empty collection box, power source and villa route to schedule prepared equipment collection."]] },
+  relatedServices: [{ anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" }, { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }],
+  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Jumeirah", slug: "jumeirah" }],
+  relatedArticles: ["garden-waste-removal-dubai", "lawn-mower-disposal-dubai", "pressure-washer-disposal-dubai"],
+};
+
 export const nextBlogPosts: BlogPost[] = [
   storageTrunkRemovalDubai,
   gardenChairRemovalDubai,
@@ -2049,4 +2414,7 @@ export const nextBlogPosts: BlogPost[] = [
   leafBlowerDisposalDubai,
   hedgeTrimmerDisposalDubai,
   pressureWasherDisposalDubai,
+  chainsawDisposalDubai,
+  grassTrimmerDisposalDubai,
+  gardenShredderDisposalDubai,
 ];
