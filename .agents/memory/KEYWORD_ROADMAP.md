@@ -32,21 +32,21 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 584                                                                                                |
-| Published                                                | 326                                                                                                |
+| Total tracked keywords                                   | 587                                                                                                |
+| Published                                                | 329                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 55.8%                                                                                              |
+| Completion percentage                                    | 56.0%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 326 ÷ 584. Last synced against `ARTICLE_REGISTRY.md`: 2026-10-30.
+Completion % = Published ÷ (Published + Remaining) = 329 ÷ 587. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-02.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
 tracks a stricter "roadmap progress" metric (242/500 = 48.4%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions: this file's 55.6% is "how much of everything we've
+set. Both numbers are correct; they answer different questions: this file's 56.0% is "how much of everything we've
 ever identified is live," while the registry's 48.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
@@ -2777,6 +2777,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 581→584, published 323→326, remaining unchanged at 258, completion 55.6%→55.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-11-02** — Published supplementary ART-327 `patio-heater-disposal-dubai`, ART-328 `garden-parasol-disposal-dubai` and ART-329 `portable-gazebo-canopy-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #85–#87.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so the supplementary outdoor-equipment sequence continues from the garden-tool batch. Exact keywords and removal, pickup, collection and disposal variants were checked across blog, service and area content before drafting.
+  - **Distinct intent:** ART-327 owns heater cooling, separate gas-cylinder return, fixed connections and tall-frame control. ART-328 owns complete centre-pole and cantilever parasols, canopy restraint, base preparation and fixed sockets. ART-329 owns portable gazebo frames, dry canopy separation, temporary anchors, scissor joints and the boundary with fixed pergolas.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1400×788 WebPs at quality 82.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 584→587, published 326→329, remaining unchanged at 258, completion 55.8%→56.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2985,6 +2992,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 82  | chainsaw disposal dubai | Cluster 03 | Published (added 2026-10-30 as ART-324 `chainsaw-disposal-dubai`; owns power isolation, full guide-bar guarding, battery, fuel and chain-oil separation, accessories and villa access) |
 | 83  | grass trimmer disposal dubai | Cluster 03 | Published (added 2026-10-30 as ART-325 `grass-trimmer-disposal-dubai`; owns corded, cordless and petrol trimmer preparation, cutting-line or blade control, shaft restraint and long-tool access) |
 | 84  | garden shredder disposal dubai | Cluster 03 | Published (added 2026-10-30 as ART-326 `garden-shredder-disposal-dubai`; owns power isolation, collection-box emptying, jam disclosure, closed cutter housing, accessories and villa access) |
+| 85  | patio heater disposal dubai | Cluster 03 | Published (added 2026-11-02 as ART-327 `patio-heater-disposal-dubai`; owns freestanding gas and electric patio heaters, cooling, separate cylinder return, fixed-connection boundaries, tall-frame restraint and hospitality access) |
+| 86  | garden parasol disposal dubai | Cluster 02 | Published (added 2026-11-02 as ART-328 `garden-parasol-disposal-dubai`; owns complete freestanding and cantilever parasols, canopy restraint, base emptying, rib damage, long-section access and fixed-socket boundaries) |
+| 87  | portable gazebo disposal dubai | Cluster 06 | Published (added 2026-11-02 as ART-329 `portable-gazebo-canopy-disposal-dubai`; owns portable pop-up frames and demountable canopies, dry fabric, temporary anchors, seized joints and the fixed-pergola boundary) |
 
 ---
 

@@ -2389,6 +2389,465 @@ export const gardenShredderDisposalDubai: BlogPost = {
   relatedArticles: ["garden-waste-removal-dubai", "lawn-mower-disposal-dubai", "pressure-washer-disposal-dubai"],
 };
 
+export const patioHeaterDisposalDubai: BlogPost = {
+  slug: "patio-heater-disposal-dubai",
+  title: "Patio Heater Disposal Dubai: Gas and Electric Units",
+  excerpt:
+    "How to cool, isolate and prepare a freestanding gas or electric patio heater for collection from a Dubai villa, terrace or hospitality venue.",
+  seoTitle: "Patio Heater Disposal Dubai | Gas & Electric Units",
+  seoDescription:
+    "Dispose of a patio heater in Dubai safely. Cool the unit, remove the gas cylinder, isolate electricity, secure loose parts and plan collection access.",
+  featuredImage: "/blog/patio-heater-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Used stainless-steel patio heater with its lower cylinder compartment open and empty on a villa terrace",
+  category: "Appliance Disposal",
+  tags: ["patio heater disposal Dubai", "outdoor heater collection", "gas heater removal"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-02",
+  updatedAt: "2026-11-02",
+  intro:
+    "A freestanding patio heater should leave a Dubai terrace only after it is cold, isolated from its energy source and stable enough to carry. Gas cylinders, electric cables, glass tubes and tall reflectors each change the collection plan. This guide explains how to prepare the complete unit without dismantling fuel controls or fixed connections.",
+  quickAnswer:
+    "Patio heater disposal in Dubai starts with a fully cooled unit and a confirmed power type. Remove a detachable gas cylinder for its approved return route, unplug an electric model and secure doors, cables and loose reflector parts. Keep the heater upright, disclose damage and share its full height and access route before collection.",
+  body: [
+    { kind: "h2", text: "Let the Patio Heater Cool and Identify Its Power Source" },
+    {
+      kind: "p",
+      spans: [
+        "Switch the heater off and leave it untouched until the burner, emitter, reflector and protective mesh are cold. A metal reflector can remain hot after the visible flame has gone. Do not use water to speed cooling, because rapid temperature change can damage glass and metal parts.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        { label: "Gas mushroom heater", text: "Close the cylinder valve, disconnect only at the designed coupling and remove the cylinder." },
+        { label: "Glass-tube pyramid", text: "Cool fully, protect the tube and disclose any crack or missing guard." },
+        { label: "Electric freestanding", text: "Unplug at the socket, inspect the cable and coil it without sharp bends." },
+        { label: "Fixed heater", text: "Leave connected equipment in place for a qualified trade assessment." },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Check the rating label and photograph the energy connection before moving anything. Do not guess whether a line contains gas, and do not cut a hose or electrical cable. Wall-mounted, ceiling-mounted and hard-piped heaters fall outside an ordinary loose-item pickup until they have been disconnected by the appropriate qualified person.",
+      ],
+    },
+
+    { kind: "h2", text: "Remove the Gas Cylinder From the Collection Load" },
+    {
+      kind: "p",
+      spans: [
+        "A gas cylinder is not part of the scrap heater body. Once the heater is cold, close the valve, follow the manufacturer's designed disconnection point and lift the cylinder from the base without dragging it by the hose. Keep the cylinder upright in a ventilated position for return through its supplier or another confirmed cylinder route.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/patio-heater-disposal-dubai-empty-compartment.webp",
+      alt: "Gloved worker checking the open and empty cylinder compartment at the base of a stainless-steel patio heater",
+      caption: "Show the open, empty cylinder compartment in the booking photos and keep the detached cylinder outside the collection load.",
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Collection preparation", "Keep separate"],
+      rows: [
+        ["Gas cylinder", "Close valve and return through a confirmed route", "Yes"],
+        ["Regulator and hose", "Leave fitted to the heater unless designed to detach", "No"],
+        ["Electric cable", "Unplug, inspect and secure to the frame", "No"],
+        ["Loose glass or broken mesh", "Contain rigidly and label the damage", "Yes"],
+        ["Protective cover", "Remove if wet, fold and bag", "Yes"],
+      ],
+      caption: "Fuel containers and loose damaged parts need decisions separate from the heater body.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the valve, regulator or hose smells of gas, stop handling the unit and move people away from the area without operating switches nearby. Tell the cylinder supplier or collection contact what you observed. An uncertain or leaking cylinder needs specialist direction, not concealment inside the heater base.",
+      ],
+    },
+
+    { kind: "h2", text: "Secure the Tall Frame, Door and Reflector" },
+    {
+      kind: "ul",
+      items: [
+        "Latch or tie the empty cylinder door so it cannot swing during carrying.",
+        "Check whether the reflector sections are loose, bent or sharp at the edges.",
+        "Leave protective mesh and glass guards fitted around the burner area.",
+        "Secure an electric cable high on the frame so it cannot trail under the base.",
+        "Report failed wheels, a leaning mast or corrosion around the base.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Most freestanding heaters are top-heavy. Do not carry one by its reflector, burner hood or gas hose, and do not lay a glass-tube model flat unless its manufacturer provides a transport method. Keep the complete unit upright on a level surface and let the crew decide how to control the mast and base.",
+      ],
+    },
+
+    { kind: "h2", text: "How to Prepare a Patio Heater for Pickup" },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the complete heater, rating label, power connection and visible damage.",
+        "Switch it off and wait until every heated surface is cold.",
+        "Remove a detachable cylinder for its separate approved route, or unplug the electric cable.",
+        "Empty the base compartment and secure its door.",
+        "Control loose reflector panels, covers and cables without stripping the burner assembly.",
+        "Measure the full height, reflector width and base width.",
+        "Photograph steps, gates, lifts and the route to the collection vehicle.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep the heater intact for assessment. Stainless steel, coated steel, wiring, controls, glass and mixed burner parts do not share one recovery route. A planned ",
+        { text: "appliance disposal collection", href: "/services/appliance-disposal-dubai" },
+        " can assess the loose heater once its fuel and connection state are known.",
+      ],
+    },
+
+    { kind: "h2", text: "Plan Access From a Villa Terrace or Commercial Patio" },
+    {
+      kind: "p",
+      spans: [
+        "Measure the reflector before assuming the heater fits through a side gate or service door. In Arabian Ranches and Dubai Hills Estate villas, plan a level route around pools, planters and irrigation lines. Do not roll a tall heater across gravel or a slope if its small base wheels cannot stay stable.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Hotels, restaurants and managed terraces may require a loading slot and confirmation that every cylinder has already been removed by the venue's supplier. List the number and type of heaters when arranging ",
+        { text: "junk removal in Dubai", href: "/services/junk-removal-dubai" },
+        ". A bank of commercial heaters needs more floor space and restraint than one domestic unit.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Cool the heater fully before handling any part.",
+    "Remove a detachable gas cylinder for its separate approved route.",
+    "Keep guards fitted and secure the door, cable and loose parts.",
+    "Measure the full heater and disclose fixed connections or damage.",
+  ],
+  faqs: [
+    { q: "Can a patio heater be collected in Dubai?", a: "Yes. A loose patio heater can be collected after it has cooled, its energy source is isolated and its dimensions, condition and access route are shared." },
+    { q: "Can the gas cylinder stay inside the heater?", a: "No. Remove a detachable cylinder and keep it upright for its supplier or another confirmed cylinder route. Do not hide it inside the heater base." },
+    { q: "What if the heater smells of gas?", a: "Stop handling it, keep people away and seek direction from the cylinder supplier or an appropriate specialist. Do not operate nearby switches or place the unit in a collection vehicle." },
+    { q: "Can a broken glass-tube heater be moved?", a: "It needs a separate damage assessment first. Keep the guard fitted, do not touch loose glass and describe the crack or break so rigid containment can be planned." },
+    { q: "Will a wall-mounted patio heater be removed?", a: "Not as an ordinary loose-item pickup. A fixed gas or electrical heater must be safely disconnected by the appropriate qualified person before collection is considered." },
+    { q: "Can several restaurant patio heaters leave together?", a: "Yes, once the count, dimensions, fuel status, loading access and cylinder-return plan are confirmed. Each unit should be cold, stable and empty of cylinders." },
+  ],
+  finalThoughts: [["A patio heater is ready for collection when it is cold, disconnected and empty of its separate fuel container. Keep the tall frame intact, control every loose part and make any leak, crack or fixed connection known before it moves."]],
+  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us photos of the heater, empty base, power connection, full dimensions and access route to arrange a prepared pickup."]] },
+  relatedServices: [{ anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
+  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Palm Jumeirah", slug: "palm-jumeirah" }],
+  relatedArticles: ["barbecue-disposal-dubai", "outdoor-furniture-removal-dubai", "sun-lounger-and-pool-furniture-removal-dubai"],
+};
+
+export const gardenParasolDisposalDubai: BlogPost = {
+  slug: "garden-parasol-disposal-dubai",
+  title: "Garden Parasol Disposal Dubai: Canopy, Mast and Base",
+  excerpt:
+    "How to close, secure and prepare a garden parasol or cantilever umbrella for collection from a Dubai villa, balcony or pool terrace.",
+  seoTitle: "Garden Parasol Disposal Dubai | Umbrella Collection",
+  seoDescription:
+    "Dispose of a garden parasol in Dubai safely. Close and tie the canopy, empty the base, control the mast and ribs, and measure the route before collection.",
+  featuredImage: "/blog/garden-parasol-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Folded beige cantilever garden parasol secured with a black tie beside its separate square base on a villa patio",
+  category: "Furniture Removal",
+  tags: ["garden parasol disposal Dubai", "patio umbrella removal", "cantilever parasol collection"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-02",
+  updatedAt: "2026-11-02",
+  intro:
+    "A garden parasol becomes difficult to remove when its canopy catches wind, its cantilever arm swings or its base still holds water or sand. Dubai sun also makes old fabric and plastic fittings brittle. This guide shows how to close, restrain and separate a freestanding parasol without turning a worn frame into loose sharp parts.",
+  quickAnswer:
+    "Garden parasol disposal in Dubai starts with a dry, fully closed canopy secured by its fabric tie. Empty a refillable base through the designed cap, separate a removable base from the mast and control crank handles, ribs and cantilever arms. Measure the longest collapsed section and report corrosion, torn fabric or seized joints before collection.",
+  body: [
+    { kind: "h2", text: "Close the Canopy Before Moving the Parasol" },
+    {
+      kind: "p",
+      spans: [
+        "Work on a calm, dry day and use the parasol's normal crank, slider or release to close it. Never force a seized mechanism, because brittle ribs can snap and the loaded spring or arm can move without warning. If the canopy will not close, leave the parasol anchored and disclose the fault before collection.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Let damp fabric dry before it is folded or bagged.",
+        "Gather the canopy around the mast without twisting the ribs.",
+        "Use the attached fabric tie or a wide removable strap around the folded canopy.",
+        "Lock a cantilever arm in its transport position where the design allows.",
+        "Keep hands away from exposed rib tips and loaded joints.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garden-parasol-disposal-dubai-canopy-tie.webp",
+      alt: "Gloved hands fastening a wide beige retaining strap around the folded canopy of a cantilever garden parasol",
+      caption: "Restrain the folded fabric with a wide tie and leave the crank and rib mechanism intact.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not wrap tape around the canopy fabric or exposed ribs. Adhesive can tear a reusable cover and still fails to control a moving cantilever arm. A wide tie spreads pressure and can be removed without leaving a sticky surface.",
+      ],
+    },
+
+    { kind: "h2", text: "Identify the Base Before Separating the Mast" },
+    {
+      kind: "table",
+      headers: ["Base type", "Preparation", "Main handling issue"],
+      rows: [
+        ["Water-filled plastic", "Drain through the designed cap", "Hidden liquid weight"],
+        ["Sand-filled plastic", "Disclose the filling and confirm a route", "Sand may not pour out cleanly"],
+        ["Concrete or stone", "Leave intact and share the weight", "Dense lift with fragile edges"],
+        ["Steel cross base", "Fold or separate only at designed fixings", "Long loose arms"],
+        ["Bolted deck socket", "Treat as fixed until professionally detached", "Part of the installed surface"],
+      ],
+      caption: "The base often weighs more than the folded canopy and mast together.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Empty only refillable bases with an accessible manufacturer cap. Do not drill a plastic reservoir or break concrete to reduce weight. If wet sand, algae or a damaged cap prevents normal emptying, photograph the problem and declare the base as filled.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Separate the mast from a freestanding base only when the collar or pin is designed for routine removal. Keep the pin, collar and crank handle in a labelled bag. A socket fixed into decking, paving or a roof terrace needs a separate assessment and is not loose furniture.",
+      ],
+    },
+
+    { kind: "h2", text: "Check Sun Damage, Corrosion and Sharp Ribs" },
+    {
+      kind: "groups",
+      items: [
+        { label: "Faded canopy", text: "Dry and fold it; colour loss alone does not make the fabric unsafe to handle." },
+        { label: "Torn fabric", text: "Gather loose panels inside the tied canopy so they cannot flap or trail." },
+        { label: "Broken rib", text: "Cover the sharp end with a rigid sleeve and mark its position." },
+        { label: "Corroded mast", text: "Do not force telescoping joints; report any section that may collapse." },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai heat and ultraviolet exposure can weaken canopy fabric, plastic hubs and crank housings even when the parasol still looks upright. Open-and-close testing is unnecessary once disposal has been decided. Photograph damage while the canopy is controlled and keep children away from fractured ribs.",
+      ],
+    },
+
+    { kind: "h2", text: "How to Prepare a Garden Parasol for Pickup" },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the open shape only if an existing photo is available; do not reopen a failed parasol.",
+        "Close the canopy in calm conditions and secure it with a wide tie.",
+        "Lock the cantilever arm or telescoping mast in its designed transport position.",
+        "Drain a refillable base through its normal cap and refit the cap.",
+        "Separate the mast and base only at routine removable fittings.",
+        "Bag pins, handles and small hardware, then label the bag.",
+        "Measure the longest collapsed section and clear the route to the vehicle.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A parasol combines fabric, aluminium or steel ribs, plastic joints and a dense base. Keep the main assembly intact rather than cutting the canopy from the frame. A planned ",
+        { text: "furniture removal collection", href: "/services/furniture-removal-dubai" },
+        " can assess the sections once their condition and longest dimensions are known.",
+      ],
+    },
+
+    { kind: "h2", text: "Plan the Route From a Garden, Balcony or Pool Deck" },
+    {
+      kind: "p",
+      spans: [
+        "A closed cantilever parasol can still be longer and wider than a villa side gate. In The Springs or Jumeirah, measure turns around pool fencing, planters and outdoor kitchens. Carry the base separately from the mast where the design permits, and never use the folded canopy as a lifting handle.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For an apartment balcony or managed pool deck, confirm service-lift access and a calm route through common areas. Send the closed dimensions, base type, damage and access photos when arranging ",
+        { text: "junk removal in Dubai", href: "/services/junk-removal-dubai" },
+        ". List loungers, chairs and plant pots separately so dense bases do not get hidden inside a general patio-furniture count.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Close and tie the canopy in calm, dry conditions.",
+    "Empty refillable bases only through their designed caps.",
+    "Cover broken ribs and do not force seized joints.",
+    "Measure the longest collapsed section and route each base separately.",
+  ],
+  faqs: [
+    { q: "Can an old garden parasol be collected in Dubai?", a: "Yes. A freestanding garden parasol can be collected once the canopy is closed, the base type is declared and all sections and access dimensions are shared." },
+    { q: "Should I remove the fabric canopy from the frame?", a: "No. Keep the canopy fitted and tied around the closed ribs unless it detaches through a normal tool-free release. Cutting it away creates loose fabric and exposed rib tips." },
+    { q: "How do I empty a water-filled parasol base?", a: "Open the designed filling cap, drain the water in a suitable outdoor location and refit the cap. Do not drill or split the reservoir." },
+    { q: "What if the parasol will not close?", a: "Do not force the crank, slider or arm. Keep the parasol anchored, prevent access around it and arrange an assessment that accounts for its open dimensions." },
+    { q: "Can a concrete parasol base be broken up first?", a: "No. Leave the base intact and share its size and estimated weight. Breaking it creates sharp fragments and moves the task into a different material-handling category." },
+    { q: "Can a fixed balcony parasol socket be removed too?", a: "A socket fixed into decking, paving or the building needs separate approval and detachment assessment. Ordinary collection covers loose parasol sections, not installed fittings." },
+  ],
+  finalThoughts: [["A parasol is ready to leave when the canopy cannot catch wind, the arm cannot swing and the base's true weight is known. Close it without force, retain the small fittings and treat fixed sockets as part of the property until assessed."]],
+  cta: { heading: "Book a Pickup", paragraphs: [["WhatsApp Us photos of the closed parasol, base, damage, measurements and route to book a prepared outdoor-item pickup."]] },
+  relatedServices: [{ anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
+  relatedAreas: [{ anchor: "The Springs", slug: "the-springs" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Marina", slug: "dubai-marina" }],
+  relatedArticles: ["outdoor-furniture-removal-dubai", "garden-chair-removal-dubai", "sun-lounger-and-pool-furniture-removal-dubai"],
+};
+
+export const portableGazeboCanopyDisposalDubai: BlogPost = {
+  slug: "portable-gazebo-canopy-disposal-dubai",
+  title: "Portable Gazebo Disposal Dubai: Frame and Canopy",
+  excerpt:
+    "How to collapse, sort and prepare a pop-up gazebo or portable canopy for collection from a Dubai villa garden, terrace or event site.",
+  seoTitle: "Portable Gazebo Disposal Dubai | Canopy Collection",
+  seoDescription:
+    "Dispose of a portable gazebo in Dubai safely. Remove the dry canopy, collapse the frame, bag pegs and guy lines, and separate fixed pergolas from pickup.",
+  featuredImage: "/blog/portable-gazebo-canopy-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Collapsed aluminium pop-up gazebo frame beside a folded beige canopy and sealed bag of pegs on a villa patio",
+  category: "Waste Disposal",
+  tags: ["portable gazebo disposal Dubai", "pop up canopy removal", "gazebo frame collection"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-02",
+  updatedAt: "2026-11-02",
+  intro:
+    "A portable gazebo is a loose outdoor item only when its canopy, folding frame, pegs and weights can be separated without disturbing paving or fixed supports. Bent scissor joints and sun-weakened fabric make careless collapse risky. This guide covers pop-up shelters and demountable canopies, while keeping fixed pergolas outside the collection scope.",
+  quickAnswer:
+    "Portable gazebo disposal in Dubai requires a dry canopy, a controlled collapse and every peg, bolt and guy line contained. Remove weights and loose fabric, restrain the folded scissor frame and report seized or bent joints. Fixed pergolas, anchored posts and built-in shade structures need a separate property-work assessment before any loose-item collection.",
+  body: [
+    { kind: "h2", text: "Confirm the Gazebo Is Portable, Not a Fixed Structure" },
+    {
+      kind: "p",
+      spans: [
+        "A pop-up gazebo usually has an accordion frame, removable fabric roof and temporary feet held by weights, pegs or short guy lines. A pergola bolted to concrete, posts set into the ground or a shade frame attached to the villa is part of the property. Do not loosen anchors or cut structural posts for a junk pickup.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Shelter type", "Ordinary collection status", "First check"],
+      rows: [
+        ["Pop-up scissor gazebo", "Loose item", "Remove canopy, weights and pegs"],
+        ["Demountable pole canopy", "Loose item when fully disassembled", "Label poles and joints"],
+        ["Weighted event tent", "Loose item", "Empty water weights and contain stakes"],
+        ["Bolted pergola", "Fixed structure", "Arrange a separate property assessment"],
+        ["Wall-mounted awning", "Fixed equipment", "Leave installed for qualified detachment"],
+      ],
+      caption: "Attachment to the property, not the word gazebo, decides whether the item is ready for collection.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Check every foot before collapse. A hidden bolt through decking or paving changes the job, as does wiring for integrated lights or fans. Photograph any anchor, cable or fixed drain rather than removing it during ordinary collection preparation.",
+      ],
+    },
+
+    { kind: "h2", text: "Remove a Dry Canopy and Separate the Temporary Anchors" },
+    {
+      kind: "p",
+      spans: [
+        "Take the canopy off in calm conditions before folding the frame. Release hook-and-loop tabs and corner pockets one at a time while another adult controls the fabric. Let damp material dry flat enough to avoid trapping moisture, mould and extra weight inside a storage bag.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Empty water-filled leg weights through their normal caps.",
+        "Brush soil from pegs and cover pointed ends before bagging them.",
+        "Coil guy lines separately so they cannot tangle in the frame.",
+        "Remove clip-on lights, fans and battery packs as separate electrical items.",
+        "Keep sidewalls and roof panels folded and labelled by set.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/portable-gazebo-canopy-disposal-dubai-parts-bag.webp",
+      alt: "Gloved worker closing a parts bag beside a folded beige gazebo canopy and collapsed aluminium scissor frame",
+      caption: "Contain pegs, bolts and guy lines before the folded fabric and frame are moved.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not leave concrete blocks, plant pots or loose pavers attached as improvised weights. List those objects separately and remove ropes without cutting through the gazebo fabric. The collection record should show the frame, every fabric panel and the type of temporary weight used.",
+      ],
+    },
+
+    { kind: "h2", text: "Collapse the Frame Without Forcing Bent Joints" },
+    {
+      kind: "groups",
+      items: [
+        { label: "Frame moves freely", text: "Release the corner locks in sequence and bring the legs together evenly." },
+        { label: "One joint is seized", text: "Stop before the scissor bars twist or spring; mark and photograph the joint." },
+        { label: "Tube is bent", text: "Cover sharp edges and keep the damaged side facing away from the carrying grip." },
+        { label: "Frame is already loose", text: "Bundle matching poles and contain small connectors in a labelled bag." },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep fingers outside the scissor joints and use the frame's designed release buttons. Sun exposure can make plastic sliders brittle, while blown-over frames may store tension in bent crossbars. If the frame resists normal movement, leave it partly open in a controlled area and share its current dimensions.",
+      ],
+    },
+
+    { kind: "h2", text: "How to Prepare a Portable Gazebo for Pickup" },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the full shelter and every attachment point before dismantling.",
+        "Disconnect and remove clip-on electrical accessories.",
+        "Remove the dry canopy, sidewalls, guy lines, pegs and temporary weights.",
+        "Collapse the frame through its normal releases without forcing damaged joints.",
+        "Strap the folded frame and cover any bent or sharp tube end.",
+        "Bag and label pegs, bolts, connectors and ropes.",
+        "Measure the folded frame, fabric bundle and any base weights separately.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Aluminium or steel tubes, coated fabric, plastic sliders and mixed fasteners need different recovery decisions. Do not strip a sound folded frame into short scrap sections. A planned ",
+        { text: "junk removal collection", href: "/services/junk-removal-dubai" },
+        " can keep the complete set controlled while the receiving route assesses its materials.",
+      ],
+    },
+
+    { kind: "h2", text: "Plan Villa, Rooftop and Event-Site Access" },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai villa, clear the folded frame past side gates, pool fencing and parked vehicles. In Arabian Ranches or The Springs, keep the canopy bundle dry and away from irrigation. Do not drag aluminium feet across tiles or artificial grass, because bent foot plates can catch and tear the surface.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Rooftop terraces and event sites need lift dimensions, loading access and a count of frames, fabric sets and weights. If the gazebo leaves with chairs, tables or outdoor equipment, list each group separately when booking ",
+        { text: "house clearance support", href: "/services/house-clearance-dubai" },
+        ". A compact frame can still be too long for a passenger lift once folded.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Confirm the shelter is portable and free of fixed anchors or wiring.",
+    "Dry and remove the canopy before collapsing the frame.",
+    "Contain pegs, lines, connectors and temporary weights separately.",
+    "Do not force seized scissor joints or dismantle fixed pergolas.",
+  ],
+  faqs: [
+    { q: "Can a pop-up gazebo be collected in Dubai?", a: "Yes. A portable pop-up gazebo can be collected when its canopy is dry, its frame is controlled and all pegs, lines, weights and access details are declared." },
+    { q: "Must I collapse the gazebo before pickup?", a: "Collapse it only if the normal releases move safely. If a joint is seized or bent, stop and share the partly open dimensions so the collection can be planned around the damage." },
+    { q: "Can the fabric canopy stay on the frame?", a: "Remove the canopy first when the design allows. Dry, fold and bag it separately so the frame can collapse without pinching or tearing the fabric." },
+    { q: "What should I do with gazebo pegs and guy lines?", a: "Brush soil from the pegs, cover their points and place them with coiled guy lines in a sealed labelled bag. Do not leave sharp stakes loose inside folded fabric." },
+    { q: "Will a fixed pergola be removed as a gazebo?", a: "No. A pergola bolted to paving, set into concrete or attached to the building needs a separate property-work assessment before collection." },
+    { q: "Can event gazebos and furniture leave in one collection?", a: "Yes, when the number and folded size of every frame, canopy, weight, table and chair are listed. Separate counts help allocate safe loading space." },
+  ],
+  finalThoughts: [["A portable gazebo is ready to move when fabric, anchors and loose hardware are controlled and the folding frame cannot spring open. The key boundary is attachment: temporary weights belong to the set, while fixed posts and building-mounted shade remain property work."]],
+  cta: { heading: "Schedule a Pickup", paragraphs: [["WhatsApp Us photos of the folded frame, dry canopy, parts bag, weights and access route to schedule a prepared outdoor-item collection."]] },
+  relatedServices: [{ anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
+  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }],
+  relatedArticles: ["trampoline-and-play-equipment-removal-dubai", "garden-shed-clearance-dubai", "event-waste-cleanup-dubai"],
+};
+
 export const nextBlogPosts: BlogPost[] = [
   storageTrunkRemovalDubai,
   gardenChairRemovalDubai,
@@ -2417,4 +2876,7 @@ export const nextBlogPosts: BlogPost[] = [
   chainsawDisposalDubai,
   grassTrimmerDisposalDubai,
   gardenShredderDisposalDubai,
+  patioHeaterDisposalDubai,
+  gardenParasolDisposalDubai,
+  portableGazeboCanopyDisposalDubai,
 ];

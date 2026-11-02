@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 326               |
-| Published Articles                                         | 326               |
+| Total Articles                                             | 329               |
+| Published Articles                                         | 329               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -376,6 +376,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-324 | chainsaw disposal dubai | chainsaw-disposal-dubai | C03 (supplementary) | Published | 2026-10-30 | 2026-10-30 | 841 |
 | ART-325 | grass trimmer disposal dubai | grass-trimmer-disposal-dubai | C03 (supplementary) | Published | 2026-10-30 | 2026-10-30 | 830 |
 | ART-326 | garden shredder disposal dubai | garden-shredder-disposal-dubai | C03 (supplementary) | Published | 2026-10-30 | 2026-10-30 | 851 |
+| ART-327 | patio heater disposal dubai | patio-heater-disposal-dubai | C03 (supplementary) | Published | 2026-11-02 | 2026-11-02 | 917 |
+| ART-328 | garden parasol disposal dubai | garden-parasol-disposal-dubai | C02 (supplementary) | Published | 2026-11-02 | 2026-11-02 | 903 |
+| ART-329 | portable gazebo disposal dubai | portable-gazebo-canopy-disposal-dubai | C06 (supplementary) | Published | 2026-11-02 | 2026-11-02 | 877 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11394,6 +11397,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Featured Image | `/blog/garden-shredder-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
 | Notes | Owns domestic electric, battery and petrol garden-shredder disposal: energy isolation, collection-box emptying, jam disclosure, closed cutter-housing handling, accessory control, weight and villa access. The only earlier mention was a composting FAQ. |
+
+### ART-327 — patio-heater-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | patio heater disposal dubai |
+| Topic Cluster | Cluster 03 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/patio-heater-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-02 |
+| Last Updated Date | 2026-11-02 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/patio-heater-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns freestanding gas, glass-tube and electric patio-heater preparation: full cooling, separate gas-cylinder return, fixed-connection boundaries, glass and reflector control, upright transport and hospitality loading access. Earlier heater references did not own an outdoor-heater title, slug, tag or heading. |
+
+### ART-328 — garden-parasol-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | garden parasol disposal dubai |
+| Topic Cluster | Cluster 02 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/garden-parasol-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-02 |
+| Last Updated Date | 2026-11-02 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/garden-parasol-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns freestanding centre-pole and cantilever parasols: controlled canopy closure, refillable and dense base handling, rib and corrosion damage, retained fittings, longest-section measurement and the fixed-socket boundary. ART-283 owns heavy parasol bases only as one pool-furniture item; this guide owns the complete parasol system. |
+
+### ART-329 — portable-gazebo-canopy-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | portable gazebo disposal dubai |
+| Topic Cluster | Cluster 06 — supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/portable-gazebo-canopy-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-02 |
+| Last Updated Date | 2026-11-02 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/portable-gazebo-canopy-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns portable pop-up gazebos and demountable canopies: temporary-versus-fixed classification, dry fabric removal, weight and peg separation, controlled scissor-frame collapse, damaged-joint handling and event-site access. Fixed pergolas, installed awnings and anchored posts remain outside loose-item collection. |
+
+**QA Gate Result (§42) — ART-327/328/329:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-327/328/329:** Exactly 2 images per article, 6 files total. All six are original assets generated with the built-in OpenAI image-generation tool (Priority 1), visually inspected, then converted through `sharp` to 1400×788 WebP at quality 82. No stock image or existing site image was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-327 Featured | Freestanding patio heater with an empty open cylinder compartment | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/patio-heater-disposal-dubai-featured.webp` | Used stainless-steel patio heater with its lower cylinder compartment open and empty on a villa terrace | `patio-heater-disposal-dubai-featured.webp` |
+| ART-327 Inline | Empty patio-heater cylinder compartment checked by a worker | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/patio-heater-disposal-dubai-empty-compartment.webp` | Gloved worker checking the open and empty cylinder compartment at the base of a stainless-steel patio heater | `patio-heater-disposal-dubai-empty-compartment.webp` |
+| ART-328 Featured | Folded cantilever parasol beside its separate heavy base | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/garden-parasol-disposal-dubai-featured.webp` | Folded beige cantilever garden parasol secured with a black tie beside its separate square base on a villa patio | `garden-parasol-disposal-dubai-featured.webp` |
+| ART-328 Inline | Wide retaining strap secured around a folded parasol canopy | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/garden-parasol-disposal-dubai-canopy-tie.webp` | Gloved hands fastening a wide beige retaining strap around the folded canopy of a cantilever garden parasol | `garden-parasol-disposal-dubai-canopy-tie.webp` |
+| ART-329 Featured | Collapsed pop-up gazebo frame, folded canopy and bagged pegs | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/portable-gazebo-canopy-disposal-dubai-featured.webp` | Collapsed aluminium pop-up gazebo frame beside a folded beige canopy and sealed bag of pegs on a villa patio | `portable-gazebo-canopy-disposal-dubai-featured.webp` |
+| ART-329 Inline | Bagged gazebo hardware beside folded fabric and scissor frame | Priority 1 — built-in OpenAI image generation; original asset | `public/blog/portable-gazebo-canopy-disposal-dubai-parts-bag.webp` | Gloved worker closing a parts bag beside a folded beige gazebo canopy and collapsed aluminium scissor frame | `portable-gazebo-canopy-disposal-dubai-parts-bag.webp` |
 
 **QA Gate Result (§42) — ART-324/325/326:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
 
