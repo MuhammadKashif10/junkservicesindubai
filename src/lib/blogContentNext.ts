@@ -3,1256 +3,4630 @@ import type { BlogPost } from "./blog";
 export const storageTrunkRemovalDubai: BlogPost = {
   slug: "storage-trunk-removal-dubai",
   title: "Storage Trunk Removal Dubai: Chests and Blanket Boxes",
-  excerpt: "How to check, empty and remove an old storage trunk or blanket box from a Dubai home without losing hidden belongings or damaging floors.",
+  excerpt:
+    "How to check, empty and remove an old storage trunk or blanket box from a Dubai home without losing hidden belongings or damaging floors.",
   seoTitle: "Storage Trunk Removal Dubai | Chests & Blanket Boxes",
-  seoDescription: "Remove an old storage trunk in Dubai safely. Check hidden contents, control heavy lids, protect floors and choose reuse, repair or furniture collection.",
+  seoDescription:
+    "Remove an old storage trunk in Dubai safely. Check hidden contents, control heavy lids, protect floors and choose reuse, repair or furniture collection.",
   featuredImage: "/blog/storage-trunk-removal-dubai-featured.webp",
-  featuredImageAlt: "Woman sorting folded clothes beside an open wooden storage trunk in a crowded dressing room",
+  featuredImageAlt:
+    "Woman sorting folded clothes beside an open wooden storage trunk in a crowded dressing room",
   category: "Furniture Removal",
   tags: ["storage trunk removal Dubai", "blanket box disposal Dubai", "wooden chest collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-21",
   updatedAt: "2026-10-21",
-  intro: "A storage trunk can hide years of belongings and far more weight than its size suggests. Before an old chest or blanket box leaves a Dubai apartment or villa, it needs a complete contents check, a safe lid and a route that protects floors and door frames. This guide covers each decision from emptying to collection.",
-  quickAnswer: "Storage trunk removal in Dubai starts by emptying every compartment, checking beneath liners and removing loose trays. Secure the lid, keep keys and hardware with the chest, and declare unusually heavy construction. A sound trunk may be reused; a damaged one can join a planned furniture collection for material sorting.",
+  intro:
+    "A storage trunk can hide years of belongings and far more weight than its size suggests. Before an old chest or blanket box leaves a Dubai apartment or villa, it needs a complete contents check, a safe lid and a route that protects floors and door frames. This guide covers each decision from emptying to collection.",
+  quickAnswer:
+    "Storage trunk removal in Dubai starts by emptying every compartment, checking beneath liners and removing loose trays. Secure the lid, keep keys and hardware with the chest, and declare unusually heavy construction. A sound trunk may be reused; a damaged one can join a planned furniture collection for material sorting.",
   body: [
     { kind: "h2", text: "Why a Storage Trunk Needs a Full Contents Check" },
-    { kind: "p", spans: ["Treat every trunk as occupied until the base, lid and any false floor have been checked. Blanket boxes often become long-term storage for documents, jewellery, photographs, winter clothing and spare keys. A removal crew can lift the furniture, but the owner must decide what happens to its contents."] },
-    { kind: "p", spans: ["Work in good light and move the contents to labelled keep, donate and discard groups. If the trunk came from an estate, furnished tenancy or shared home, confirm who has authority to empty it before anything leaves. The same check applies during a ", { text: "partial house clearance", href: "/blog/partial-house-clearance-dubai" }, "."] },
-    { kind: "ul", items: ["Lift removable trays and inspect the space below them.", "Check liners for pins, broken glass or sharp fittings before reaching underneath.", "Look inside document pockets and beneath folded textiles.", "Keep keys, handles, feet and loose hinges in a labelled bag.", "Photograph valuable-looking or unidentified items before moving them."] },
+    {
+      kind: "p",
+      spans: [
+        "Treat every trunk as occupied until the base, lid and any false floor have been checked. Blanket boxes often become long-term storage for documents, jewellery, photographs, winter clothing and spare keys. A removal crew can lift the furniture, but the owner must decide what happens to its contents.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Work in good light and move the contents to labelled keep, donate and discard groups. If the trunk came from an estate, furnished tenancy or shared home, confirm who has authority to empty it before anything leaves. The same check applies during a ",
+        { text: "partial house clearance", href: "/blog/partial-house-clearance-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Lift removable trays and inspect the space below them.",
+        "Check liners for pins, broken glass or sharp fittings before reaching underneath.",
+        "Look inside document pockets and beneath folded textiles.",
+        "Keep keys, handles, feet and loose hinges in a labelled bag.",
+        "Photograph valuable-looking or unidentified items before moving them.",
+      ],
+    },
     { kind: "h2", text: "Identify the Trunk Type and Hidden Weight" },
-    { kind: "table", headers: ["Trunk type", "Main issue", "Preparation"], rows: [["Solid timber blanket box", "Dense panels and heavy lid", "Empty it and secure the lid"], ["Metal travel trunk", "Sharp corners and corrosion", "Wrap corners and retain the key"], ["Storage ottoman", "Hinged mechanism", "Empty it and restrain the lid"], ["Antique chest", "Unknown value", "Pause for appraisal"], ["Flat-pack chest", "Weak joints", "Carry from the base"]], caption: "The outside dimensions do not reveal the weight or condition of the base." },
-    { kind: "p", spans: ["Dubai humidity and unconditioned storage can loosen veneer, corrode hinges and swell composite board. A chest that looks intact from above may have a soft base that fails when lifted. Photograph the underside and report water marks, insects, rust or a lid that will not stay open."] },
+    {
+      kind: "table",
+      headers: ["Trunk type", "Main issue", "Preparation"],
+      rows: [
+        ["Solid timber blanket box", "Dense panels and heavy lid", "Empty it and secure the lid"],
+        ["Metal travel trunk", "Sharp corners and corrosion", "Wrap corners and retain the key"],
+        ["Storage ottoman", "Hinged mechanism", "Empty it and restrain the lid"],
+        ["Antique chest", "Unknown value", "Pause for appraisal"],
+        ["Flat-pack chest", "Weak joints", "Carry from the base"],
+      ],
+      caption: "The outside dimensions do not reveal the weight or condition of the base.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai humidity and unconditioned storage can loosen veneer, corrode hinges and swell composite board. A chest that looks intact from above may have a soft base that fails when lifted. Photograph the underside and report water marks, insects, rust or a lid that will not stay open.",
+      ],
+    },
     { kind: "h2", text: "How to Prepare a Storage Trunk for Removal" },
-    { kind: "ol", items: ["Confirm ownership and empty every compartment.", "Remove loose trays, dividers and castors, then bag the hardware.", "Secure the lid with a removable strap.", "Wrap protruding handles, metal corners and damaged edges.", "Measure the widest point, including handles and feet.", "Clear the route and protect floors and lift finishes.", "Send photos of the trunk, underside, route and damage."] },
-    { kind: "image", src: "/blog/storage-trunk-removal-dubai-hardware.webp", alt: "Close view of an old wooden chest with dark metal latch hardware and slender black legs", caption: "Keep original handles, keys and fittings with a reusable chest, and flag loose metal before carrying." },
-    { kind: "p", spans: ["Do not lift a loaded trunk by decorative handles. Older handles were not designed for the weight of books, tools or household goods accumulated over time. Emptying the box protects both the furniture and the people carrying it."] },
+    {
+      kind: "ol",
+      items: [
+        "Confirm ownership and empty every compartment.",
+        "Remove loose trays, dividers and castors, then bag the hardware.",
+        "Secure the lid with a removable strap.",
+        "Wrap protruding handles, metal corners and damaged edges.",
+        "Measure the widest point, including handles and feet.",
+        "Clear the route and protect floors and lift finishes.",
+        "Send photos of the trunk, underside, route and damage.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/storage-trunk-removal-dubai-hardware.webp",
+      alt: "Close view of an old wooden chest with dark metal latch hardware and slender black legs",
+      caption:
+        "Keep original handles, keys and fittings with a reusable chest, and flag loose metal before carrying.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not lift a loaded trunk by decorative handles. Older handles were not designed for the weight of books, tools or household goods accumulated over time. Emptying the box protects both the furniture and the people carrying it.",
+      ],
+    },
     { kind: "h2", text: "Reuse, Repair or Material Recovery" },
-    { kind: "groups", items: [{ label: "Reuse", text: "Choose this for a clean, dry chest with a sound base and complete fittings." }, { label: "Repair", text: "A furniture restorer may correct loose hinges, feet, veneer or a damaged lock." }, { label: "Recover", text: "Choose collection when the base is rotten, the frame is split or contamination prevents reuse." }] },
-    { kind: "p", spans: ["Age alone does not make a trunk valuable, and cosmetic wear alone does not make it waste. Check maker marks, joinery, original hardware and provenance before altering an inherited piece. The ", { text: "antique furniture guide", href: "/blog/antique-furniture-disposal-and-valuation-dubai" }, " explains when an appraisal should come first."] },
-    { kind: "p", spans: ["Damaged trunks often combine timber or board, steel fittings, fabric lining, foam and adhesives. Those layers do not share one recycling route. Keep the item intact unless a loose tray or fitting lifts out without tools, then let the receiving route assess separation."] },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Reuse",
+          text: "Choose this for a clean, dry chest with a sound base and complete fittings.",
+        },
+        {
+          label: "Repair",
+          text: "A furniture restorer may correct loose hinges, feet, veneer or a damaged lock.",
+        },
+        {
+          label: "Recover",
+          text: "Choose collection when the base is rotten, the frame is split or contamination prevents reuse.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Age alone does not make a trunk valuable, and cosmetic wear alone does not make it waste. Check maker marks, joinery, original hardware and provenance before altering an inherited piece. The ",
+        {
+          text: "antique furniture guide",
+          href: "/blog/antique-furniture-disposal-and-valuation-dubai",
+        },
+        " explains when an appraisal should come first.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Damaged trunks often combine timber or board, steel fittings, fabric lining, foam and adhesives. Those layers do not share one recycling route. Keep the item intact unless a loose tray or fitting lifts out without tools, then let the receiving route assess separation.",
+      ],
+    },
     { kind: "h2", text: "Plan the Route Through a Dubai Property" },
-    { kind: "p", spans: ["In Dubai Marina and JLT apartments, measure the service-lift opening and the turn into the corridor. In a villa, check stairs, narrow landings and the distance to the driveway. A long blanket box may clear a door only after removable feet or handles are taken off."] },
-    { kind: "p", spans: ["Keep the trunk inside until the approved collection window. A planned ", { text: "furniture removal collection", href: "/services/furniture-removal-dubai" }, " can take the chest with other declared loose furniture in one visit. Send photos with the lid open and closed, plus dimensions, condition, floor and access route."] },
-    { kind: "p", spans: ["Protect the route before the crew arrives rather than after the trunk is already moving. Clear shoes and small furniture from turns, reserve the lift where required, and keep children and pets away from the lid and carrying path."] },
+    {
+      kind: "p",
+      spans: [
+        "In Dubai Marina and JLT apartments, measure the service-lift opening and the turn into the corridor. In a villa, check stairs, narrow landings and the distance to the driveway. A long blanket box may clear a door only after removable feet or handles are taken off.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep the trunk inside until the approved collection window. A planned ",
+        { text: "furniture removal collection", href: "/services/furniture-removal-dubai" },
+        " can take the chest with other declared loose furniture in one visit. Send photos with the lid open and closed, plus dimensions, condition, floor and access route.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Protect the route before the crew arrives rather than after the trunk is already moving. Clear shoes and small furniture from turns, reserve the lift where required, and keep children and pets away from the lid and carrying path.",
+      ],
+    },
   ],
-  keyTakeaways: ["Empty every compartment and check beneath liners and trays.", "Secure the lid and retain keys and hardware.", "Assess unusual or inherited chests before disposal.", "Declare a weak base, corrosion or contamination before collection."],
+  keyTakeaways: [
+    "Empty every compartment and check beneath liners and trays.",
+    "Secure the lid and retain keys and hardware.",
+    "Assess unusual or inherited chests before disposal.",
+    "Declare a weak base, corrosion or contamination before collection.",
+  ],
   faqs: [
-    { q: "Can you collect one old storage trunk in Dubai?", a: "Yes. A single empty storage trunk can be collected when you share its dimensions, material, condition and property access in advance." },
-    { q: "Do I need to empty a blanket box before pickup?", a: "Yes. Empty every compartment and remove loose trays. The crew should not transport unknown personal belongings inside the furniture." },
-    { q: "What if the trunk is locked and I lost the key?", a: "Confirm ownership and arrange authorised opening before collection. A closed trunk with unknown contents should not be forced or removed as ordinary furniture." },
-    { q: "Can an antique wooden chest be donated?", a: "It may be reusable if it is dry, stable, clean and complete, but unusual age, markings or hardware deserve an appraisal first." },
-    { q: "Can a storage trunk be recycled?", a: "Some timber and metal parts may be recoverable, but linings, foam, coatings and adhesives complicate separation. Keep the chest intact for assessment." },
-    { q: "Can the trunk leave with bedroom furniture?", a: "Yes. An empty trunk can share a planned collection with a bed, wardrobe or drawers when every item and the route are shown in the booking details." },
+    {
+      q: "Can you collect one old storage trunk in Dubai?",
+      a: "Yes. A single empty storage trunk can be collected when you share its dimensions, material, condition and property access in advance.",
+    },
+    {
+      q: "Do I need to empty a blanket box before pickup?",
+      a: "Yes. Empty every compartment and remove loose trays. The crew should not transport unknown personal belongings inside the furniture.",
+    },
+    {
+      q: "What if the trunk is locked and I lost the key?",
+      a: "Confirm ownership and arrange authorised opening before collection. A closed trunk with unknown contents should not be forced or removed as ordinary furniture.",
+    },
+    {
+      q: "Can an antique wooden chest be donated?",
+      a: "It may be reusable if it is dry, stable, clean and complete, but unusual age, markings or hardware deserve an appraisal first.",
+    },
+    {
+      q: "Can a storage trunk be recycled?",
+      a: "Some timber and metal parts may be recoverable, but linings, foam, coatings and adhesives complicate separation. Keep the chest intact for assessment.",
+    },
+    {
+      q: "Can the trunk leave with bedroom furniture?",
+      a: "Yes. An empty trunk can share a planned collection with a bed, wardrobe or drawers when every item and the route are shown in the booking details.",
+    },
   ],
-  finalThoughts: [["The most important part of trunk removal happens before anyone lifts it. Empty the hidden spaces, preserve keys and hardware, then choose reuse, repair or collection from the chest's real condition."]],
-  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us photos of the open and closed trunk, its dimensions, condition and route to arrange a prepared furniture pickup."]] },
-  relatedServices: [{ anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "JLT", slug: "jlt" }, { anchor: "JVC", slug: "jvc" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }],
-  relatedArticles: ["antique-furniture-disposal-and-valuation-dubai", "chest-of-drawers-removal-dubai", "partial-house-clearance-dubai"],
+  finalThoughts: [
+    [
+      "The most important part of trunk removal happens before anyone lifts it. Empty the hidden spaces, preserve keys and hardware, then choose reuse, repair or collection from the chest's real condition.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the open and closed trunk, its dimensions, condition and route to arrange a prepared furniture pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "antique-furniture-disposal-and-valuation-dubai",
+    "chest-of-drawers-removal-dubai",
+    "partial-house-clearance-dubai",
+  ],
 };
 
 export const gardenChairRemovalDubai: BlogPost = {
   slug: "garden-chair-removal-dubai",
   title: "Garden Chair Removal Dubai: Outdoor Seating Collection",
-  excerpt: "How to prepare sun-damaged, rusted or broken garden chairs for collection from a Dubai balcony, terrace or villa without scattering brittle parts.",
+  excerpt:
+    "How to prepare sun-damaged, rusted or broken garden chairs for collection from a Dubai balcony, terrace or villa without scattering brittle parts.",
   seoTitle: "Garden Chair Removal Dubai | Outdoor Seating Pickup",
-  seoDescription: "Remove old garden chairs in Dubai safely. Check brittle plastic, rusted metal and loose wicker, stack stable pieces and plan balcony or villa access.",
+  seoDescription:
+    "Remove old garden chairs in Dubai safely. Check brittle plastic, rusted metal and loose wicker, stack stable pieces and plan balcony or villa access.",
   featuredImage: "/blog/garden-chair-removal-dubai-featured.webp",
-  featuredImageAlt: "Woven rattan-style outdoor chairs and a small round table arranged beside potted plants",
+  featuredImageAlt:
+    "Woven rattan-style outdoor chairs and a small round table arranged beside potted plants",
   category: "Furniture Removal",
   tags: ["garden chair removal Dubai", "outdoor chair disposal Dubai", "patio seating collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-21",
   updatedAt: "2026-10-21",
-  intro: "Dubai sun can turn an ordinary garden chair into a brittle, sharp load that fails as soon as it is lifted. Rusted steel, split timber and unravelled synthetic wicker each need different preparation before outdoor seating crosses a balcony, lift or villa path. This guide explains how to inspect, contain and collect old garden chairs.",
-  quickAnswer: "Garden chair removal in Dubai requires a stability check before stacking or carrying. Remove cushions, contain loose wicker and cracked plastic, fold only chairs with safe working hinges, and report rusted frames. Keep the seating inside your property until a collection slot, then use the approved balcony, service-lift or villa route.",
+  intro:
+    "Dubai sun can turn an ordinary garden chair into a brittle, sharp load that fails as soon as it is lifted. Rusted steel, split timber and unravelled synthetic wicker each need different preparation before outdoor seating crosses a balcony, lift or villa path. This guide explains how to inspect, contain and collect old garden chairs.",
+  quickAnswer:
+    "Garden chair removal in Dubai requires a stability check before stacking or carrying. Remove cushions, contain loose wicker and cracked plastic, fold only chairs with safe working hinges, and report rusted frames. Keep the seating inside your property until a collection slot, then use the approved balcony, service-lift or villa route.",
   body: [
     { kind: "h2", text: "Check Each Garden Chair Before Moving It" },
-    { kind: "p", spans: ["Do not test a weathered chair by sitting on it. Press the frame gently at ground level and look for cracks around legs, seat rails, welds and folding joints. A chair stored through several Dubai summers may appear complete after UV damage has weakened it."] },
-    { kind: "p", spans: ["Inspect the underside for rust flakes, nesting insects, loose screws and trapped water. Wear gloves around split cane, exposed wire or sharp aluminium edges. If the frame flexes or sheds material, leave it in place until it can be wrapped and carried as one piece."] },
-    { kind: "groups", items: [{ label: "Plastic", text: "Look for chalking, stress lines and cracks around the legs." }, { label: "Metal", text: "Check welds, tube ends and rust beneath the seat." }, { label: "Timber", text: "Look for loose joints, rot and splinters." }, { label: "Synthetic wicker", text: "Contain unravelled strands before they snag." }] },
+    {
+      kind: "p",
+      spans: [
+        "Do not test a weathered chair by sitting on it. Press the frame gently at ground level and look for cracks around legs, seat rails, welds and folding joints. A chair stored through several Dubai summers may appear complete after UV damage has weakened it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Inspect the underside for rust flakes, nesting insects, loose screws and trapped water. Wear gloves around split cane, exposed wire or sharp aluminium edges. If the frame flexes or sheds material, leave it in place until it can be wrapped and carried as one piece.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        { label: "Plastic", text: "Look for chalking, stress lines and cracks around the legs." },
+        { label: "Metal", text: "Check welds, tube ends and rust beneath the seat." },
+        { label: "Timber", text: "Look for loose joints, rot and splinters." },
+        { label: "Synthetic wicker", text: "Contain unravelled strands before they snag." },
+      ],
+    },
     { kind: "h2", text: "Separate Cushions and Loose Outdoor Parts" },
-    { kind: "p", spans: ["Remove every cushion, tie, cover and detachable foot before moving the frame. Dry textiles can be assessed for reuse, while damp, mould-marked or foam-filled cushions need separate containment. Do not hide wet cushions inside a chair stack."] },
-    { kind: "image", src: "/blog/garden-chair-removal-dubai-outdoor-seating.webp", alt: "Two white outdoor chairs with orange cushions on a shaded terrace beside large plant pots", caption: "Remove cushions and loose covers so frames and textiles can be assessed separately." },
-    { kind: "p", spans: ["Keep pots, parasol bases and garden chemicals out of the stack. They add concentrated weight and can stain otherwise reusable seating. Old planters can follow the ", { text: "plant pot disposal guide", href: "/blog/plant-pot-and-planter-disposal-dubai" }, "."] },
+    {
+      kind: "p",
+      spans: [
+        "Remove every cushion, tie, cover and detachable foot before moving the frame. Dry textiles can be assessed for reuse, while damp, mould-marked or foam-filled cushions need separate containment. Do not hide wet cushions inside a chair stack.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garden-chair-removal-dubai-outdoor-seating.webp",
+      alt: "Two white outdoor chairs with orange cushions on a shaded terrace beside large plant pots",
+      caption:
+        "Remove cushions and loose covers so frames and textiles can be assessed separately.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep pots, parasol bases and garden chemicals out of the stack. They add concentrated weight and can stain otherwise reusable seating. Old planters can follow the ",
+        { text: "plant pot disposal guide", href: "/blog/plant-pot-and-planter-disposal-dubai" },
+        ".",
+      ],
+    },
     { kind: "h2", text: "How to Prepare Outdoor Chairs for Collection" },
-    { kind: "ol", items: ["Photograph the chairs before moving them.", "Remove and bag cushions, covers and loose hardware.", "Fold only chairs whose hinges move without force.", "Stack matching stable chairs no higher than you can control.", "Wrap brittle or unravelled sections.", "Sweep loose rust, plastic or wicker into a separate bag.", "Measure the widest stack and confirm the route."] },
-    { kind: "p", spans: ["Never tie a damaged chair into the middle of a stable stack. Its failed leg can collapse and shift the whole load on a lift threshold or villa step. Keep damaged frames separate and show the collector the weak point."] },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the chairs before moving them.",
+        "Remove and bag cushions, covers and loose hardware.",
+        "Fold only chairs whose hinges move without force.",
+        "Stack matching stable chairs no higher than you can control.",
+        "Wrap brittle or unravelled sections.",
+        "Sweep loose rust, plastic or wicker into a separate bag.",
+        "Measure the widest stack and confirm the route.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Never tie a damaged chair into the middle of a stable stack. Its failed leg can collapse and shift the whole load on a lift threshold or villa step. Keep damaged frames separate and show the collector the weak point.",
+      ],
+    },
     { kind: "h2", text: "Choose Reuse, Repair or Material Sorting" },
-    { kind: "table", headers: ["Condition", "Best route", "Preparation"], rows: [["Stable and complete", "Reuse", "Clean, dry and retain cushions"], ["Loose screw or sling", "Repair", "Bag the fittings"], ["Brittle plastic", "Controlled collection", "Contain fragments"], ["Rusted steel", "Metal assessment", "Flag sharp weak points"], ["Split timber", "Material assessment", "Wrap splinters"]], caption: "Condition, not appearance alone, decides whether outdoor seating has another safe use." },
-    { kind: "p", spans: ["A faded chair may remain sound, while a bright chair can hide UV cracks. Reuse requires stable legs, a sound seat and no sharp edges. Metal recovery may be possible after cushions, plastic caps and weave are separated, but mixed frames need assessment."] },
+    {
+      kind: "table",
+      headers: ["Condition", "Best route", "Preparation"],
+      rows: [
+        ["Stable and complete", "Reuse", "Clean, dry and retain cushions"],
+        ["Loose screw or sling", "Repair", "Bag the fittings"],
+        ["Brittle plastic", "Controlled collection", "Contain fragments"],
+        ["Rusted steel", "Metal assessment", "Flag sharp weak points"],
+        ["Split timber", "Material assessment", "Wrap splinters"],
+      ],
+      caption:
+        "Condition, not appearance alone, decides whether outdoor seating has another safe use.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A faded chair may remain sound, while a bright chair can hide UV cracks. Reuse requires stable legs, a sound seat and no sharp edges. Metal recovery may be possible after cushions, plastic caps and weave are separated, but mixed frames need assessment.",
+      ],
+    },
     { kind: "h2", text: "Balcony, Terrace and Villa Access" },
-    { kind: "p", spans: ["Apartment chairs should stay inside the property until the service-lift window. Do not leave brittle chairs in a corridor. A ", { text: "balcony junk removal", href: "/blog/balcony-junk-removal-dubai" }, " can combine seating with declared outdoor items after soil, liquids and loose debris are separated."] },
-    { kind: "p", spans: ["Villa routes still need checks for side gates, irrigation hoses and pool edges. Group chairs on a dry paved area without blocking a gate or footpath. Built-in benches, concrete footings and seating fixed to decking or masonry need separate assessment because detachment is property work."] },
+    {
+      kind: "p",
+      spans: [
+        "Apartment chairs should stay inside the property until the service-lift window. Do not leave brittle chairs in a corridor. A ",
+        { text: "balcony junk removal", href: "/blog/balcony-junk-removal-dubai" },
+        " can combine seating with declared outdoor items after soil, liquids and loose debris are separated.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa routes still need checks for side gates, irrigation hoses and pool edges. Group chairs on a dry paved area without blocking a gate or footpath. Built-in benches, concrete footings and seating fixed to decking or masonry need separate assessment because detachment is property work.",
+      ],
+    },
     { kind: "h2", text: "Book the Right Size of Pickup" },
-    { kind: "p", spans: ["Send the chair count, material, stacked dimensions, condition and route photos. Mention cushions, tables, loungers and parasol bases separately rather than calling everything a patio set. A complete list lets the crew reserve enough space and isolate brittle pieces from reusable furniture."] },
-    { kind: "ul", items: ["Show close views of cracks, failed welds and loose wicker.", "State whether chairs fold, stack or must travel separately.", "List wet cushions and loose covers as separate items.", "Mention stairs, narrow balcony doors and long carries.", "Keep gas cylinders, paint and garden chemicals off the furniture list."] },
-    { kind: "p", spans: ["Collection timing matters in exposed outdoor areas. Choose a dry window where possible, since rain, irrigation or wash-down water makes cushions heavier and metal routes slippery. Keep the approved staging point shaded if brittle plastic will wait there."] },
+    {
+      kind: "p",
+      spans: [
+        "Send the chair count, material, stacked dimensions, condition and route photos. Mention cushions, tables, loungers and parasol bases separately rather than calling everything a patio set. A complete list lets the crew reserve enough space and isolate brittle pieces from reusable furniture.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Show close views of cracks, failed welds and loose wicker.",
+        "State whether chairs fold, stack or must travel separately.",
+        "List wet cushions and loose covers as separate items.",
+        "Mention stairs, narrow balcony doors and long carries.",
+        "Keep gas cylinders, paint and garden chemicals off the furniture list.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Collection timing matters in exposed outdoor areas. Choose a dry window where possible, since rain, irrigation or wash-down water makes cushions heavier and metal routes slippery. Keep the approved staging point shaded if brittle plastic will wait there.",
+      ],
+    },
   ],
-  keyTakeaways: ["Check the frame without sitting on a weathered chair.", "Remove cushions and loose hardware before stacking.", "Contain brittle plastic, loose wicker and rust flakes.", "Keep fixed seating and hazardous items outside the furniture load."],
+  keyTakeaways: [
+    "Check the frame without sitting on a weathered chair.",
+    "Remove cushions and loose hardware before stacking.",
+    "Contain brittle plastic, loose wicker and rust flakes.",
+    "Keep fixed seating and hazardous items outside the furniture load.",
+  ],
   faqs: [
-    { q: "Can you collect only two old garden chairs?", a: "Yes. A small number of garden chairs can be collected alone or with other declared household items when photos and access details are shared first." },
-    { q: "Should plastic garden chairs be stacked for pickup?", a: "Stack them only if every frame is stable and the stack is easy to control. Keep cracked chairs separate and wrap loose pieces." },
-    { q: "Can rusted metal garden chairs be recycled?", a: "The metal frame may be recoverable after cushions, plastic feet and synthetic weave are removed. Declare severe rust and sharp weak sections." },
-    { q: "What should I do with wet outdoor cushions?", a: "Remove them from the frames, contain them separately and disclose dampness, mould or odour. Do not trap wet cushions inside a chair stack." },
-    { q: "Can fixed garden benches be removed with the chairs?", a: "Not as ordinary loose furniture. Seating fixed to concrete, decking or masonry needs a separate assessment before detachment." },
-    { q: "Can garden chairs leave with loungers and a table?", a: "Yes. Share the full count, materials and dimensions so the vehicle and crew are planned for the complete outdoor furniture load." },
+    {
+      q: "Can you collect only two old garden chairs?",
+      a: "Yes. A small number of garden chairs can be collected alone or with other declared household items when photos and access details are shared first.",
+    },
+    {
+      q: "Should plastic garden chairs be stacked for pickup?",
+      a: "Stack them only if every frame is stable and the stack is easy to control. Keep cracked chairs separate and wrap loose pieces.",
+    },
+    {
+      q: "Can rusted metal garden chairs be recycled?",
+      a: "The metal frame may be recoverable after cushions, plastic feet and synthetic weave are removed. Declare severe rust and sharp weak sections.",
+    },
+    {
+      q: "What should I do with wet outdoor cushions?",
+      a: "Remove them from the frames, contain them separately and disclose dampness, mould or odour. Do not trap wet cushions inside a chair stack.",
+    },
+    {
+      q: "Can fixed garden benches be removed with the chairs?",
+      a: "Not as ordinary loose furniture. Seating fixed to concrete, decking or masonry needs a separate assessment before detachment.",
+    },
+    {
+      q: "Can garden chairs leave with loungers and a table?",
+      a: "Yes. Share the full count, materials and dimensions so the vehicle and crew are planned for the complete outdoor furniture load.",
+    },
   ],
-  finalThoughts: [["Old outdoor chairs are safest when condition is checked before stacking. Separate the soft parts, contain anything brittle or sharp, and keep the route clear until collection begins."]],
-  cta: { heading: "Book a Pickup", paragraphs: [["WhatsApp Us photos of the chairs, cushions, damage and property access to arrange collection from your balcony, terrace or villa."]] },
-  relatedServices: [{ anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "Dubai Marina", slug: "dubai-marina" }],
-  relatedArticles: ["outdoor-furniture-removal-dubai", "balcony-junk-removal-dubai", "sun-lounger-and-pool-furniture-removal-dubai"],
+  finalThoughts: [
+    [
+      "Old outdoor chairs are safest when condition is checked before stacking. Separate the soft parts, contain anything brittle or sharp, and keep the route clear until collection begins.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the chairs, cushions, damage and property access to arrange collection from your balcony, terrace or villa.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "outdoor-furniture-removal-dubai",
+    "balcony-junk-removal-dubai",
+    "sun-lounger-and-pool-furniture-removal-dubai",
+  ],
 };
 
 export const clothesRailDisposalDubai: BlogPost = {
   slug: "clothes-rail-disposal-dubai",
   title: "Clothes Rail Disposal Dubai: Garment Rack Collection",
-  excerpt: "How to empty, dismantle and remove an old freestanding clothes rail or garment rack from a Dubai bedroom, dressing room or retail back room.",
+  excerpt:
+    "How to empty, dismantle and remove an old freestanding clothes rail or garment rack from a Dubai bedroom, dressing room or retail back room.",
   seoTitle: "Clothes Rail Disposal Dubai | Garment Rack Pickup",
-  seoDescription: "Dispose of an old clothes rail in Dubai safely. Remove garments, secure wheels and loose tubes, separate covers, and arrange collection from home or work.",
+  seoDescription:
+    "Dispose of an old clothes rail in Dubai safely. Remove garments, secure wheels and loose tubes, separate covers, and arrange collection from home or work.",
   featuredImage: "/blog/clothes-rail-disposal-dubai-featured.webp",
-  featuredImageAlt: "Two freestanding metal clothing rails filled with shirts, jackets and trousers on hangers",
+  featuredImageAlt:
+    "Two freestanding metal clothing rails filled with shirts, jackets and trousers on hangers",
   category: "Furniture Removal",
   tags: ["clothes rail disposal Dubai", "garment rack removal Dubai", "clothing rail collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-21",
   updatedAt: "2026-10-21",
-  intro: "A freestanding clothes rail becomes unstable when it rolls over a threshold with garments still hanging from it. Telescopic tubes, loose castors and fabric covers add smaller parts that are easy to lose or leave across a corridor. This guide explains how to empty, break down and collect garment racks in Dubai homes and workplaces.",
-  quickAnswer: "For clothes rail disposal in Dubai, remove every garment and hanger, empty shelves and covers, then photograph the assembled rack. Lock or remove castors, lower telescopic bars and bag loose connectors. Dismantle only at designed joints, contain sharp tube ends, and use furniture collection instead of a chute or corridor.",
+  intro:
+    "A freestanding clothes rail becomes unstable when it rolls over a threshold with garments still hanging from it. Telescopic tubes, loose castors and fabric covers add smaller parts that are easy to lose or leave across a corridor. This guide explains how to empty, break down and collect garment racks in Dubai homes and workplaces.",
+  quickAnswer:
+    "For clothes rail disposal in Dubai, remove every garment and hanger, empty shelves and covers, then photograph the assembled rack. Lock or remove castors, lower telescopic bars and bag loose connectors. Dismantle only at designed joints, contain sharp tube ends, and use furniture collection instead of a chute or corridor.",
   body: [
     { kind: "h2", text: "Which Clothes Rails Can Be Collected?" },
-    { kind: "p", spans: ["Collection can cover single-bar bedroom rails, double-tier racks, wheeled commercial garment rails, covered fabric wardrobes and small display racks. This guide concerns freestanding items. A rail fixed inside a wardrobe, wall or shop fitting must be detached through the approved maintenance route first."] },
-    { kind: "groups", items: [{ label: "Bedroom rail", text: "Light tubular frame with plastic connectors or a shoe shelf." }, { label: "Covered wardrobe", text: "Metal frame inside a zippered fabric cover." }, { label: "Commercial rail", text: "Heavy wheeled base built for dense garment loads." }, { label: "Retail display", text: "May belong to the landlord, brand or shopfitting inventory." }] },
+    {
+      kind: "p",
+      spans: [
+        "Collection can cover single-bar bedroom rails, double-tier racks, wheeled commercial garment rails, covered fabric wardrobes and small display racks. This guide concerns freestanding items. A rail fixed inside a wardrobe, wall or shop fitting must be detached through the approved maintenance route first.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Bedroom rail",
+          text: "Light tubular frame with plastic connectors or a shoe shelf.",
+        },
+        { label: "Covered wardrobe", text: "Metal frame inside a zippered fabric cover." },
+        { label: "Commercial rail", text: "Heavy wheeled base built for dense garment loads." },
+        {
+          label: "Retail display",
+          text: "May belong to the landlord, brand or shopfitting inventory.",
+        },
+      ],
+    },
     { kind: "h2", text: "Remove Clothing and Confirm Ownership First" },
-    { kind: "p", spans: ["Take every garment, hanger, box and accessory off the rack before it moves. Clothing adds uneven weight and hides bent joints. Sort wearable items through the ", { text: "clothing waste disposal guide", href: "/blog/clothing-waste-disposal-dubai" }, " rather than sending textiles out with the frame."] },
-    { kind: "image", src: "/blog/clothes-rail-disposal-dubai-wardrobe-sort.webp", alt: "Open wardrobe with hanging clothes, empty wooden hangers, wire baskets and storage boxes", caption: "Sort garments, hangers and shelf contents before dismantling or moving the rail." },
-    { kind: "p", spans: ["In a shared home, office costume store or retail back room, appoint one person to approve the contents and rack. A wheeled rail may be supplier-owned or part of a stockroom inventory. Photograph asset labels and obtain approval before commercial clearance."] },
+    {
+      kind: "p",
+      spans: [
+        "Take every garment, hanger, box and accessory off the rack before it moves. Clothing adds uneven weight and hides bent joints. Sort wearable items through the ",
+        { text: "clothing waste disposal guide", href: "/blog/clothing-waste-disposal-dubai" },
+        " rather than sending textiles out with the frame.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/clothes-rail-disposal-dubai-wardrobe-sort.webp",
+      alt: "Open wardrobe with hanging clothes, empty wooden hangers, wire baskets and storage boxes",
+      caption: "Sort garments, hangers and shelf contents before dismantling or moving the rail.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a shared home, office costume store or retail back room, appoint one person to approve the contents and rack. A wheeled rail may be supplier-owned or part of a stockroom inventory. Photograph asset labels and obtain approval before commercial clearance.",
+      ],
+    },
     { kind: "h2", text: "How to Prepare a Garment Rack for Removal" },
-    { kind: "ol", items: ["Empty the rail, cover, shelves and baskets.", "Photograph the rack while assembled.", "Lock or remove the castors.", "Lower telescopic bars and release intended clips or bolts.", "Bag connectors, screws, feet and wheels.", "Cover open tube ends and bind long sections together.", "Measure the bundle and confirm the route."] },
-    { kind: "p", spans: ["Do not twist apart a jammed tube. Thin steel can split along a crushed end and leave a sharp edge. If heat, humidity or overloading has seized a joint, secure the frame as it stands and show the collector the problem."] },
+    {
+      kind: "ol",
+      items: [
+        "Empty the rail, cover, shelves and baskets.",
+        "Photograph the rack while assembled.",
+        "Lock or remove the castors.",
+        "Lower telescopic bars and release intended clips or bolts.",
+        "Bag connectors, screws, feet and wheels.",
+        "Cover open tube ends and bind long sections together.",
+        "Measure the bundle and confirm the route.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not twist apart a jammed tube. Thin steel can split along a crushed end and leave a sharp edge. If heat, humidity or overloading has seized a joint, secure the frame as it stands and show the collector the problem.",
+      ],
+    },
     { kind: "h2", text: "Control Wheels, Long Tubes and Folding Joints" },
-    { kind: "table", headers: ["Part", "Risk", "Preparation"], rows: [["Castors", "Rolling at thresholds", "Lock or remove them"], ["Telescopic bar", "Sliding out", "Lower and pin it"], ["Open tube", "Sharp edge", "Cap or wrap it"], ["Fabric cover", "Hidden dampness", "Empty and bag it dry"], ["Wire shelf", "Snagging", "Detach and bind flat"], ["Folding joint", "Finger trap", "Secure it folded"]], caption: "Small controls prevent a light rack from becoming a shared-area hazard." },
-    { kind: "p", spans: ["A rack that rolls well inside a bedroom may veer when one wheel catches a grout line or lift sill. Move it empty and keep hands away from folding braces. Long commercial rails often need two people because one person cannot control both ends through a turn."] },
+    {
+      kind: "table",
+      headers: ["Part", "Risk", "Preparation"],
+      rows: [
+        ["Castors", "Rolling at thresholds", "Lock or remove them"],
+        ["Telescopic bar", "Sliding out", "Lower and pin it"],
+        ["Open tube", "Sharp edge", "Cap or wrap it"],
+        ["Fabric cover", "Hidden dampness", "Empty and bag it dry"],
+        ["Wire shelf", "Snagging", "Detach and bind flat"],
+        ["Folding joint", "Finger trap", "Secure it folded"],
+      ],
+      caption: "Small controls prevent a light rack from becoming a shared-area hazard.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A rack that rolls well inside a bedroom may veer when one wheel catches a grout line or lift sill. Move it empty and keep hands away from folding braces. Long commercial rails often need two people because one person cannot control both ends through a turn.",
+      ],
+    },
     { kind: "h2", text: "Reuse and Material Sorting" },
-    { kind: "p", spans: ["A complete rack with straight bars, secure joints and all wheels may be useful to another household or retailer. Keep the cover, shelves and connector bag with it. A rack missing one proprietary fitting can be difficult to rebuild even when the steel remains sound."] },
-    { kind: "ul", items: ["Reuse complete rails with working locks and castors.", "Repair a replaceable wheel when the frame remains stable.", "Assess clean steel or aluminium sections for recovery.", "Keep covers and plastic connectors separate from metal.", "Contain rust and sharp tube ends before collection."] },
+    {
+      kind: "p",
+      spans: [
+        "A complete rack with straight bars, secure joints and all wheels may be useful to another household or retailer. Keep the cover, shelves and connector bag with it. A rack missing one proprietary fitting can be difficult to rebuild even when the steel remains sound.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Reuse complete rails with working locks and castors.",
+        "Repair a replaceable wheel when the frame remains stable.",
+        "Assess clean steel or aluminium sections for recovery.",
+        "Keep covers and plastic connectors separate from metal.",
+        "Contain rust and sharp tube ends before collection.",
+      ],
+    },
     { kind: "h2", text: "Apartment and Commercial Collection in Dubai" },
-    { kind: "p", spans: ["In a Dubai Marina or JVC apartment, keep the rack inside until the service-lift slot. Long tubes do not belong in a rubbish chute. A small rack can join ", { text: "apartment junk removal", href: "/blog/apartment-junk-removal-dubai" }, " with other loose bedroom furniture."] },
-    { kind: "p", spans: ["Retail and office racks need an inventory check, loading-bay window and separation between stock, hangers and furniture. Send a full view, a close photo of the wheels and joints, the quantity, longest dimension, floor and access route. Declare bent bars, seized wheels and sharp ends."] },
-    { kind: "p", spans: ["Bundle matching sections together instead of mixing several rack designs in one pile. Labels or coloured ties make it easier to keep reusable frames complete, while damaged tubes can stay visibly separated for safe loading and later material assessment."] },
-    { kind: "p", spans: ["Never stage a dismantled rail across a doorway or emergency route. Keep bundles flat against an internal wall inside the approved room until the crew is ready to move them directly to the lift or loading bay."] },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai Marina or JVC apartment, keep the rack inside until the service-lift slot. Long tubes do not belong in a rubbish chute. A small rack can join ",
+        { text: "apartment junk removal", href: "/blog/apartment-junk-removal-dubai" },
+        " with other loose bedroom furniture.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Retail and office racks need an inventory check, loading-bay window and separation between stock, hangers and furniture. Send a full view, a close photo of the wheels and joints, the quantity, longest dimension, floor and access route. Declare bent bars, seized wheels and sharp ends.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bundle matching sections together instead of mixing several rack designs in one pile. Labels or coloured ties make it easier to keep reusable frames complete, while damaged tubes can stay visibly separated for safe loading and later material assessment.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Never stage a dismantled rail across a doorway or emergency route. Keep bundles flat against an internal wall inside the approved room until the crew is ready to move them directly to the lift or loading bay.",
+      ],
+    },
   ],
-  keyTakeaways: ["Remove clothing, hangers and boxes before moving the rail.", "Photograph the assembled rack before taking it apart.", "Secure wheels, folding joints and open tube ends.", "Keep fixed rails and supplier-owned fittings outside the load."],
+  keyTakeaways: [
+    "Remove clothing, hangers and boxes before moving the rail.",
+    "Photograph the assembled rack before taking it apart.",
+    "Secure wheels, folding joints and open tube ends.",
+    "Keep fixed rails and supplier-owned fittings outside the load.",
+  ],
   faqs: [
-    { q: "Can you collect one freestanding clothes rail?", a: "Yes. Share its assembled dimensions, condition and access route so it can be collected alone or with other declared furniture." },
-    { q: "Should I dismantle a clothes rail before pickup?", a: "Dismantle it only at designed clips, screws or telescopic joints. Leave a seized or damaged frame assembled and identify the unsafe joint." },
-    { q: "Can clothes stay hanging during rail collection?", a: "No. Remove all garments and hangers first. Clothing hides damage, adds unstable weight and belongs in a separate keep, donation or textile route." },
-    { q: "Can a rusted garment rack be recycled?", a: "Steel or aluminium sections may be recoverable after fabric, plastic and wheels are separated. Wrap sharp corroded ends before handling." },
-    { q: "Can you remove a rail fixed inside a wardrobe?", a: "A fixed wardrobe rail must be detached through the property's approved maintenance route before loose-item collection. The crew should not alter fitted joinery." },
-    { q: "Can retail clothing racks be collected in bulk?", a: "Yes, after ownership and stock are signed off. Provide the count, dimensions, fixing status, loading window and asset labels before pickup." },
+    {
+      q: "Can you collect one freestanding clothes rail?",
+      a: "Yes. Share its assembled dimensions, condition and access route so it can be collected alone or with other declared furniture.",
+    },
+    {
+      q: "Should I dismantle a clothes rail before pickup?",
+      a: "Dismantle it only at designed clips, screws or telescopic joints. Leave a seized or damaged frame assembled and identify the unsafe joint.",
+    },
+    {
+      q: "Can clothes stay hanging during rail collection?",
+      a: "No. Remove all garments and hangers first. Clothing hides damage, adds unstable weight and belongs in a separate keep, donation or textile route.",
+    },
+    {
+      q: "Can a rusted garment rack be recycled?",
+      a: "Steel or aluminium sections may be recoverable after fabric, plastic and wheels are separated. Wrap sharp corroded ends before handling.",
+    },
+    {
+      q: "Can you remove a rail fixed inside a wardrobe?",
+      a: "A fixed wardrobe rail must be detached through the property's approved maintenance route before loose-item collection. The crew should not alter fitted joinery.",
+    },
+    {
+      q: "Can retail clothing racks be collected in bulk?",
+      a: "Yes, after ownership and stock are signed off. Provide the count, dimensions, fixing status, loading window and asset labels before pickup.",
+    },
   ],
-  finalThoughts: [["A clothes rail is straightforward to clear once contents and moving parts are separated. Empty it, record its assembled form, secure the tubes and wheels, then keep the bundle inside until the route is ready."]],
-  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us photos of the clothes rails, joints, wheels and property access to arrange a home or commercial furniture pickup."]] },
-  relatedServices: [{ anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "JVC", slug: "jvc" }, { anchor: "Business Bay", slug: "business-bay" }, { anchor: "DIFC", slug: "difc" }],
-  relatedArticles: ["clothing-waste-disposal-dubai", "drying-rack-and-ironing-board-disposal-dubai", "bedroom-clearance-dubai"],
+  finalThoughts: [
+    [
+      "A clothes rail is straightforward to clear once contents and moving parts are separated. Empty it, record its assembled form, secure the tubes and wheels, then keep the bundle inside until the route is ready.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the clothes rails, joints, wheels and property access to arrange a home or commercial furniture pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+  ],
+  relatedArticles: [
+    "clothing-waste-disposal-dubai",
+    "drying-rack-and-ironing-board-disposal-dubai",
+    "bedroom-clearance-dubai",
+  ],
 };
 
 export const consoleTableRemovalDubai: BlogPost = {
   slug: "console-table-removal-dubai",
   title: "Console Table Removal Dubai: Hallway and Entryway Tables",
-  excerpt: "How to clear, check and prepare a slim hallway or sofa-back console table for collection from a Dubai apartment or villa without chipping the top or the floor.",
+  excerpt:
+    "How to clear, check and prepare a slim hallway or sofa-back console table for collection from a Dubai apartment or villa without chipping the top or the floor.",
   seoTitle: "Console Table Removal Dubai | Hallway Table Pickup",
-  seoDescription: "Remove an old console table in Dubai safely. Clear drawers, separate glass or stone tops, protect legs and floors, and plan lift and corridor access for pickup.",
+  seoDescription:
+    "Remove an old console table in Dubai safely. Clear drawers, separate glass or stone tops, protect legs and floors, and plan lift and corridor access for pickup.",
   featuredImage: "/blog/console-table-removal-dubai-featured.webp",
-  featuredImageAlt: "Man in a red top carrying a dark wooden table tipped on its side through an apartment while a woman carries a wicker basket of cushions behind him",
+  featuredImageAlt:
+    "Man in a red top carrying a dark wooden table tipped on its side through an apartment while a woman carries a wicker basket of cushions behind him",
   category: "Furniture Removal",
-  tags: ["console table removal Dubai", "hallway table disposal Dubai", "entryway furniture collection"],
+  tags: [
+    "console table removal Dubai",
+    "hallway table disposal Dubai",
+    "entryway furniture collection",
+  ],
   authorId: "editorial-team",
   publishedAt: "2026-10-22",
   updatedAt: "2026-10-22",
-  intro: "A console table looks light because it is slim, yet its glass top, thin legs and wall fixings make it easy to damage and awkward to carry. This guide explains how to clear, check and prepare a hallway or sofa-back console for collection from a Dubai apartment or villa. It also covers when reuse makes more sense than removal.",
-  quickAnswer: "Console table removal in Dubai starts with clearing the top, drawers and shelf, then checking the legs, glass or stone surface and any wall fixing. Detach loose tops, wrap the corners, and measure the longest edge and the corridor. A slim hallway table can be collected alone or with other declared furniture.",
+  intro:
+    "A console table looks light because it is slim, yet its glass top, thin legs and wall fixings make it easy to damage and awkward to carry. This guide explains how to clear, check and prepare a hallway or sofa-back console for collection from a Dubai apartment or villa. It also covers when reuse makes more sense than removal.",
+  quickAnswer:
+    "Console table removal in Dubai starts with clearing the top, drawers and shelf, then checking the legs, glass or stone surface and any wall fixing. Detach loose tops, wrap the corners, and measure the longest edge and the corridor. A slim hallway table can be collected alone or with other declared furniture.",
   body: [
     { kind: "h2", text: "What Counts as a Console Table?" },
-    { kind: "p", spans: ["A console table is a narrow, shallow table placed against a wall in a hallway, behind a sofa or beneath a mirror. It usually has no more than one shelf or drawer, which is why owners often forget it when planning a clearance. Because it stands near the entrance, it is also the piece that blocks the route if it is left until last."] },
-    { kind: "groups", items: [{ label: "Hallway console", text: "A shallow table with slim legs that often holds keys, post and a lamp." }, { label: "Sofa-back console", text: "A longer, lower table that sits behind a living-room sofa." }, { label: "Glass or stone top", text: "A heavy loose top resting on a metal or timber base." }, { label: "Wall-fixed ledge", text: "A bracket-mounted shelf that may belong to the property and needs approval before it comes down." }] },
+    {
+      kind: "p",
+      spans: [
+        "A console table is a narrow, shallow table placed against a wall in a hallway, behind a sofa or beneath a mirror. It usually has no more than one shelf or drawer, which is why owners often forget it when planning a clearance. Because it stands near the entrance, it is also the piece that blocks the route if it is left until last.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Hallway console",
+          text: "A shallow table with slim legs that often holds keys, post and a lamp.",
+        },
+        {
+          label: "Sofa-back console",
+          text: "A longer, lower table that sits behind a living-room sofa.",
+        },
+        {
+          label: "Glass or stone top",
+          text: "A heavy loose top resting on a metal or timber base.",
+        },
+        {
+          label: "Wall-fixed ledge",
+          text: "A bracket-mounted shelf that may belong to the property and needs approval before it comes down.",
+        },
+      ],
+    },
     { kind: "h2", text: "Clear the Top, Drawer and Shelf First" },
-    { kind: "p", spans: ["Take everything off the surface before checking the table itself: keys, lamps, post, ornaments and decorative bowls. Console drawers are shallow and collect chargers, cards, receipts and spare keys, so empty them over a tray. In a shared household, confirm which pieces belong to the occupants before anything leaves."] },
-    { kind: "ul", items: ["Lift the lamp and any ornament away before touching the top.", "Empty the drawer and remove the runners only if they slide free without force.", "Check the underside for loose brackets, adhesive and mirror hooks.", "Press each leg gently to test it, instead of rocking the whole table.", "Photograph chips, cracks and stains before the table is moved.", "Keep spare keys and access cards in a labelled bag, away from the load."] },
+    {
+      kind: "p",
+      spans: [
+        "Take everything off the surface before checking the table itself: keys, lamps, post, ornaments and decorative bowls. Console drawers are shallow and collect chargers, cards, receipts and spare keys, so empty them over a tray. In a shared household, confirm which pieces belong to the occupants before anything leaves.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Lift the lamp and any ornament away before touching the top.",
+        "Empty the drawer and remove the runners only if they slide free without force.",
+        "Check the underside for loose brackets, adhesive and mirror hooks.",
+        "Press each leg gently to test it, instead of rocking the whole table.",
+        "Photograph chips, cracks and stains before the table is moved.",
+        "Keep spare keys and access cards in a labelled bag, away from the load.",
+      ],
+    },
     { kind: "h2", text: "Console Table Types and Their Weak Points" },
-    { kind: "table", headers: ["Top or frame", "Weak point", "Preparation"], rows: [["Glass top", "Edge chips and a loose top", "Lift the top off, wrap it and carry it upright"], ["Marble or stone top", "Heavy slab and cracked corners", "Separate it from the base and use two people"], ["Solid timber", "Weight and scratched feet", "Pad the feet and lift from the underside"], ["Veneer or MDF", "Swollen edges after humidity", "Keep it upright and avoid pressure on the top"], ["Metal frame", "Sharp welds and loose joints", "Wrap the corners and bag any bolts"]], caption: "The top is often the heaviest and most breakable part of a slim console." },
-    { kind: "p", spans: ["Dubai humidity and strong sunlight through hallway glazing can lift veneer and loosen glue at the joints. A table that feels steady against the wall may flex as soon as it is lifted. Report swollen board, cracked glass and wobbling legs before collection so the right crew size is planned."] },
+    {
+      kind: "table",
+      headers: ["Top or frame", "Weak point", "Preparation"],
+      rows: [
+        [
+          "Glass top",
+          "Edge chips and a loose top",
+          "Lift the top off, wrap it and carry it upright",
+        ],
+        [
+          "Marble or stone top",
+          "Heavy slab and cracked corners",
+          "Separate it from the base and use two people",
+        ],
+        ["Solid timber", "Weight and scratched feet", "Pad the feet and lift from the underside"],
+        [
+          "Veneer or MDF",
+          "Swollen edges after humidity",
+          "Keep it upright and avoid pressure on the top",
+        ],
+        ["Metal frame", "Sharp welds and loose joints", "Wrap the corners and bag any bolts"],
+      ],
+      caption: "The top is often the heaviest and most breakable part of a slim console.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai humidity and strong sunlight through hallway glazing can lift veneer and loosen glue at the joints. A table that feels steady against the wall may flex as soon as it is lifted. Report swollen board, cracked glass and wobbling legs before collection so the right crew size is planned.",
+      ],
+    },
     { kind: "h2", text: "How to Prepare a Console Table for Removal" },
-    { kind: "ol", items: ["Clear the top, shelf and drawer, and keep personal items apart.", "Photograph the table from the front, the side and underneath.", "Lift off any separate glass or stone top and wrap it on its own.", "Remove loose shelves, bag the fixings and note any wall brackets.", "Pad the corners and feet with a blanket or flattened cardboard.", "Measure the longest edge, the depth and the narrowest point on the route.", "Clear shoes, rugs and small furniture from the hallway."] },
-    { kind: "image", src: "/blog/console-table-removal-dubai-hallway-route.webp", alt: "Narrow internal corridor of an apartment with several closed doors along it, a console table and a small potted plant", caption: "Measure the narrowest point of the hallway, including door frames and any plants beside the table." },
-    { kind: "p", spans: ["Never lift a console by its top rail or a thin front edge. The joints that look decorative are often the weakest, and a loaded corner can pull a leg out of its socket. Carry the table from underneath with the top level, while a second person guides the leading edge."] },
+    {
+      kind: "ol",
+      items: [
+        "Clear the top, shelf and drawer, and keep personal items apart.",
+        "Photograph the table from the front, the side and underneath.",
+        "Lift off any separate glass or stone top and wrap it on its own.",
+        "Remove loose shelves, bag the fixings and note any wall brackets.",
+        "Pad the corners and feet with a blanket or flattened cardboard.",
+        "Measure the longest edge, the depth and the narrowest point on the route.",
+        "Clear shoes, rugs and small furniture from the hallway.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/console-table-removal-dubai-hallway-route.webp",
+      alt: "Narrow internal corridor of an apartment with several closed doors along it, a console table and a small potted plant",
+      caption:
+        "Measure the narrowest point of the hallway, including door frames and any plants beside the table.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Never lift a console by its top rail or a thin front edge. The joints that look decorative are often the weakest, and a loaded corner can pull a leg out of its socket. Carry the table from underneath with the top level, while a second person guides the leading edge.",
+      ],
+    },
     { kind: "h2", text: "Moving a Slim Table Through Dubai Corridors and Lifts" },
-    { kind: "p", spans: ["In Dubai Marina, JLT and Business Bay towers the table has to fit the service lift, not the passenger lift. Measure the lift door and the turn out of the corridor, because a shallow table can still jam when it is tilted. Book the lift slot with building management before the crew arrives."] },
-    { kind: "p", spans: ["Villas bring different problems. Marble floors in entrance halls mark easily, and a long console may need to leave by a side door because the front entry has a step. Lay protection along the whole route, and let a planned ", { text: "furniture removal collection", href: "/services/furniture-removal-dubai" }, " take the table with other loose pieces in one visit."] },
-    { kind: "p", spans: ["If the console sits beneath a mirror, take the mirror down first. The ", { text: "mirror and glass furniture guide", href: "/blog/mirror-and-glass-furniture-disposal-dubai" }, " explains how framed and bare glass should be wrapped and carried."] },
+    {
+      kind: "p",
+      spans: [
+        "In Dubai Marina, JLT and Business Bay towers the table has to fit the service lift, not the passenger lift. Measure the lift door and the turn out of the corridor, because a shallow table can still jam when it is tilted. Book the lift slot with building management before the crew arrives.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villas bring different problems. Marble floors in entrance halls mark easily, and a long console may need to leave by a side door because the front entry has a step. Lay protection along the whole route, and let a planned ",
+        { text: "furniture removal collection", href: "/services/furniture-removal-dubai" },
+        " take the table with other loose pieces in one visit.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the console sits beneath a mirror, take the mirror down first. The ",
+        {
+          text: "mirror and glass furniture guide",
+          href: "/blog/mirror-and-glass-furniture-disposal-dubai",
+        },
+        " explains how framed and bare glass should be wrapped and carried.",
+      ],
+    },
     { kind: "h2", text: "Reuse, Donation or Collection" },
-    { kind: "p", spans: ["A console with a sound top, steady legs and no water marks is usually worth offering for reuse. Photograph it in daylight and give an accurate depth, because buyers of hallway furniture check that first. The ", { text: "donation guide for decluttered items", href: "/blog/donating-decluttered-items-dubai" }, " covers where clean, usable pieces can go."] },
-    { kind: "p", spans: ["A console with a split top, swollen veneer or a snapped leg is better sent for collection than offered to someone else. Damaged tables often combine board, glass, metal and adhesive, so they do not separate neatly at home. Keep the table intact and describe the damage so the crew can load it safely."] },
-    { kind: "p", spans: ["Do not stage a console face down on rough ground or lean it against a wall. Corner chips on glass and stone happen during waiting more often than during the carry itself."] },
+    {
+      kind: "p",
+      spans: [
+        "A console with a sound top, steady legs and no water marks is usually worth offering for reuse. Photograph it in daylight and give an accurate depth, because buyers of hallway furniture check that first. The ",
+        {
+          text: "donation guide for decluttered items",
+          href: "/blog/donating-decluttered-items-dubai",
+        },
+        " covers where clean, usable pieces can go.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A console with a split top, swollen veneer or a snapped leg is better sent for collection than offered to someone else. Damaged tables often combine board, glass, metal and adhesive, so they do not separate neatly at home. Keep the table intact and describe the damage so the crew can load it safely.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not stage a console face down on rough ground or lean it against a wall. Corner chips on glass and stone happen during waiting more often than during the carry itself.",
+      ],
+    },
   ],
-  keyTakeaways: ["Clear the top, drawer and shelf before checking the table.", "Separate and wrap any glass or stone top.", "Measure the lift, corridor and turns, not only the doorway.", "Take the mirror down before the table below it is moved."],
+  keyTakeaways: [
+    "Clear the top, drawer and shelf before checking the table.",
+    "Separate and wrap any glass or stone top.",
+    "Measure the lift, corridor and turns, not only the doorway.",
+    "Take the mirror down before the table below it is moved.",
+  ],
   faqs: [
-    { q: "Can you collect a single console table in Dubai?", a: "Yes. Share the length, depth, top material, condition and floor level so the collection can be planned for the table alone or with other declared furniture." },
-    { q: "Should I remove a glass top before pickup?", a: "Yes, if it lifts off the base. A separate glass or stone top should be wrapped and carried upright on its own, not left resting on the frame." },
-    { q: "What if the console table is fixed to the wall?", a: "A wall-fixed table should be detached with landlord or building approval before collection. The crew does not alter fixtures or repair wall holes." },
-    { q: "Can a console table be collected with the mirror above it?", a: "Yes, but the mirror should come down first and be declared separately. Hanging glass and the table below it need different handling." },
-    { q: "How do I protect floors when a console table leaves a villa?", a: "Lay a runner or flattened cardboard from the table to the exit and pad the feet. Marble and polished tile mark easily under a dragged table." },
-    { q: "Is a damaged console table worth donating?", a: "Only if the damage is cosmetic and the table is stable. Cracked glass, swollen veneer and loose legs make it unsafe to pass on, so arrange collection instead." },
+    {
+      q: "Can you collect a single console table in Dubai?",
+      a: "Yes. Share the length, depth, top material, condition and floor level so the collection can be planned for the table alone or with other declared furniture.",
+    },
+    {
+      q: "Should I remove a glass top before pickup?",
+      a: "Yes, if it lifts off the base. A separate glass or stone top should be wrapped and carried upright on its own, not left resting on the frame.",
+    },
+    {
+      q: "What if the console table is fixed to the wall?",
+      a: "A wall-fixed table should be detached with landlord or building approval before collection. The crew does not alter fixtures or repair wall holes.",
+    },
+    {
+      q: "Can a console table be collected with the mirror above it?",
+      a: "Yes, but the mirror should come down first and be declared separately. Hanging glass and the table below it need different handling.",
+    },
+    {
+      q: "How do I protect floors when a console table leaves a villa?",
+      a: "Lay a runner or flattened cardboard from the table to the exit and pad the feet. Marble and polished tile mark easily under a dragged table.",
+    },
+    {
+      q: "Is a damaged console table worth donating?",
+      a: "Only if the damage is cosmetic and the table is stable. Cracked glass, swollen veneer and loose legs make it unsafe to pass on, so arrange collection instead.",
+    },
   ],
-  finalThoughts: [["A console table is easy to underestimate because it is narrow. Clear the top, separate any glass or stone, protect the corners and measure the route, then choose reuse or collection based on the table's real condition."]],
-  cta: { heading: "Book a Pickup", paragraphs: [["WhatsApp Us photos of the console table, its top, its legs and the hallway route to book a pickup from your apartment or villa."]] },
-  relatedServices: [{ anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "JLT", slug: "jlt" }, { anchor: "Business Bay", slug: "business-bay" }, { anchor: "Downtown Dubai", slug: "downtown-dubai" }],
-  relatedArticles: ["coffee-table-removal-dubai", "tv-unit-and-media-console-disposal-dubai", "mirror-and-glass-furniture-disposal-dubai"],
+  finalThoughts: [
+    [
+      "A console table is easy to underestimate because it is narrow. Clear the top, separate any glass or stone, protect the corners and measure the route, then choose reuse or collection based on the table's real condition.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the console table, its top, its legs and the hallway route to book a pickup from your apartment or villa.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "coffee-table-removal-dubai",
+    "tv-unit-and-media-console-disposal-dubai",
+    "mirror-and-glass-furniture-disposal-dubai",
+  ],
 };
 
 export const sideTableDisposalDubai: BlogPost = {
   slug: "side-table-disposal-dubai",
   title: "Side Table Disposal Dubai: End Tables and Accent Tables",
-  excerpt: "How to sort, tighten, dismantle and remove old side tables, nesting sets and end tables from a Dubai home without losing fixings or chipping the tops.",
+  excerpt:
+    "How to sort, tighten, dismantle and remove old side tables, nesting sets and end tables from a Dubai home without losing fixings or chipping the tops.",
   seoTitle: "Side Table Disposal Dubai | End Table Collection",
-  seoDescription: "Dispose of old side tables in Dubai properly. Separate nesting sets, protect glass tops, bag loose fixings, bundle small pieces and arrange furniture pickup.",
+  seoDescription:
+    "Dispose of old side tables in Dubai properly. Separate nesting sets, protect glass tops, bag loose fixings, bundle small pieces and arrange furniture pickup.",
   featuredImage: "/blog/side-table-disposal-dubai-featured.webp",
-  featuredImageAlt: "Round wooden side table on white hairpin legs between an orange patterned chair and a green geometric-print chair on a polished floor",
+  featuredImageAlt:
+    "Round wooden side table on white hairpin legs between an orange patterned chair and a green geometric-print chair on a polished floor",
   category: "Furniture Removal",
   tags: ["side table disposal Dubai", "end table removal Dubai", "nesting table collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-22",
   updatedAt: "2026-10-22",
-  intro: "Side tables collect in every Dubai home: beside a sofa, under a lamp, on a balcony or in a spare room. They look easy to get rid of, but nesting sets, drawer units and thin metal frames each need a different approach. This guide explains how to sort, tighten or dismantle small tables and send them for reuse or collection.",
-  quickAnswer: "Side table disposal in Dubai works best when you empty the top and shelf, separate nesting sets and check the frame for wobble, rust or loose glass. Tighten or remove detachable legs, bag the fixings and bundle matching pieces. Collect small tables with other furniture instead of leaving them beside a bin.",
+  intro:
+    "Side tables collect in every Dubai home: beside a sofa, under a lamp, on a balcony or in a spare room. They look easy to get rid of, but nesting sets, drawer units and thin metal frames each need a different approach. This guide explains how to sort, tighten or dismantle small tables and send them for reuse or collection.",
+  quickAnswer:
+    "Side table disposal in Dubai works best when you empty the top and shelf, separate nesting sets and check the frame for wobble, rust or loose glass. Tighten or remove detachable legs, bag the fixings and bundle matching pieces. Collect small tables with other furniture instead of leaving them beside a bin.",
   body: [
     { kind: "h2", text: "Which Side Tables Can Be Collected?" },
-    { kind: "p", spans: ["Collection can cover almost any small occasional table, whatever it is called. Owners use side table, end table, accent table and lamp table for the same group of pieces. Bedside units are handled in the ", { text: "chest of drawers guide", href: "/blog/chest-of-drawers-removal-dubai" }, ", so this article concentrates on tables that stand beside seating."] },
-    { kind: "groups", items: [{ label: "Nesting set", text: "Two or three tables that slide beneath each other and scratch if they are carried together." }, { label: "Pedestal or drum table", text: "A round top on one central base that can tip as the top overbalances." }, { label: "Metal frame with glass or timber", text: "A light frame with a loose or bonded top and thin welded joints." }, { label: "Shelf or drawer unit", text: "A small box-style table that may still hold papers or remote controls." }, { label: "Folding tray table", text: "A hinged frame that can pinch fingers when it is lifted open." }] },
+    {
+      kind: "p",
+      spans: [
+        "Collection can cover almost any small occasional table, whatever it is called. Owners use side table, end table, accent table and lamp table for the same group of pieces. Bedside units are handled in the ",
+        { text: "chest of drawers guide", href: "/blog/chest-of-drawers-removal-dubai" },
+        ", so this article concentrates on tables that stand beside seating.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Nesting set",
+          text: "Two or three tables that slide beneath each other and scratch if they are carried together.",
+        },
+        {
+          label: "Pedestal or drum table",
+          text: "A round top on one central base that can tip as the top overbalances.",
+        },
+        {
+          label: "Metal frame with glass or timber",
+          text: "A light frame with a loose or bonded top and thin welded joints.",
+        },
+        {
+          label: "Shelf or drawer unit",
+          text: "A small box-style table that may still hold papers or remote controls.",
+        },
+        {
+          label: "Folding tray table",
+          text: "A hinged frame that can pinch fingers when it is lifted open.",
+        },
+      ],
+    },
     { kind: "h2", text: "Empty Every Surface, Shelf and Cable" },
-    { kind: "p", spans: ["Small tables hold more than they seem to. Lamps, coasters, chargers, books and remote controls end up on, under and inside them. Clear each one completely and keep the contents in a labelled box, so nothing personal leaves with the furniture."] },
-    { kind: "ul", items: ["Unplug lamps and chargers and coil the cables away from the table.", "Remove glass tops, trays and loose shelves and wrap them separately.", "Check the underside for tape, labels and hidden notes.", "Test each leg by pressing the corners, not by rocking the table.", "Keep matching fixings, keys and caps with the piece they came from."] },
+    {
+      kind: "p",
+      spans: [
+        "Small tables hold more than they seem to. Lamps, coasters, chargers, books and remote controls end up on, under and inside them. Clear each one completely and keep the contents in a labelled box, so nothing personal leaves with the furniture.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Unplug lamps and chargers and coil the cables away from the table.",
+        "Remove glass tops, trays and loose shelves and wrap them separately.",
+        "Check the underside for tape, labels and hidden notes.",
+        "Test each leg by pressing the corners, not by rocking the table.",
+        "Keep matching fixings, keys and caps with the piece they came from.",
+      ],
+    },
     { kind: "h2", text: "Check the Frame, Top and Legs" },
-    { kind: "table", headers: ["Construction", "Weak point", "Preparation"], rows: [["Hairpin or thin metal legs", "Bending and loose welds", "Carry upright and pad the leg tips"], ["Pedestal base", "The top overbalances", "Carry it by the base and keep the top level"], ["Glass top", "Chipped edges and a loose pane", "Lift the top off and wrap it"], ["Veneer or board", "Peeling edges after humidity", "Keep it covered and avoid stacking weight on it"], ["Nesting set", "Scratches between tables", "Separate each piece and pad it"], ["Folding frame", "Pinch points", "Close the hinge and strap it shut"]], caption: "Small tables fail at the joint, not in the middle of the top." },
-    { kind: "p", spans: ["A side table that wobbles in a living room may be unsafe to carry through a corridor. Report rust, sticky glue and any leg that turns freely before collection. A crew that knows the weak point in advance can lift the table so the joint carries no load."] },
+    {
+      kind: "table",
+      headers: ["Construction", "Weak point", "Preparation"],
+      rows: [
+        [
+          "Hairpin or thin metal legs",
+          "Bending and loose welds",
+          "Carry upright and pad the leg tips",
+        ],
+        ["Pedestal base", "The top overbalances", "Carry it by the base and keep the top level"],
+        ["Glass top", "Chipped edges and a loose pane", "Lift the top off and wrap it"],
+        [
+          "Veneer or board",
+          "Peeling edges after humidity",
+          "Keep it covered and avoid stacking weight on it",
+        ],
+        ["Nesting set", "Scratches between tables", "Separate each piece and pad it"],
+        ["Folding frame", "Pinch points", "Close the hinge and strap it shut"],
+      ],
+      caption: "Small tables fail at the joint, not in the middle of the top.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A side table that wobbles in a living room may be unsafe to carry through a corridor. Report rust, sticky glue and any leg that turns freely before collection. A crew that knows the weak point in advance can lift the table so the joint carries no load.",
+      ],
+    },
     { kind: "h2", text: "How to Dismantle or Bundle Small Tables" },
-    { kind: "ol", items: ["Empty the table and photograph it assembled.", "Unscrew legs only at the fixings the maker designed to come apart.", "Bag the screws, bolts and washers and tape the bag to the table.", "Wrap the top and the legs separately in blankets or flattened cardboard.", "Bind nesting pieces together only after padding the contact points.", "Mark the bundle with the room name, for example living room or balcony.", "Measure the longest piece and confirm the route out."] },
-    { kind: "image", src: "/blog/side-table-disposal-dubai-metal-frame.webp", alt: "Hands holding a red screwdriver against the black metal frame of a wooden-topped table", caption: "Remove fixings only where the table was designed to come apart, and keep every screw." },
-    { kind: "p", spans: ["Do not force a seized bolt or twist a bonded leg. Thin steel can split, and veneer can tear away from the board. If a joint will not release, leave the table assembled and show the crew the problem. The ", { text: "furniture disassembly guide", href: "/blog/how-to-disassemble-furniture-before-disposal-dubai" }, " explains which joints are safe to undo."] },
+    {
+      kind: "ol",
+      items: [
+        "Empty the table and photograph it assembled.",
+        "Unscrew legs only at the fixings the maker designed to come apart.",
+        "Bag the screws, bolts and washers and tape the bag to the table.",
+        "Wrap the top and the legs separately in blankets or flattened cardboard.",
+        "Bind nesting pieces together only after padding the contact points.",
+        "Mark the bundle with the room name, for example living room or balcony.",
+        "Measure the longest piece and confirm the route out.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/side-table-disposal-dubai-metal-frame.webp",
+      alt: "Hands holding a red screwdriver against the black metal frame of a wooden-topped table",
+      caption:
+        "Remove fixings only where the table was designed to come apart, and keep every screw.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not force a seized bolt or twist a bonded leg. Thin steel can split, and veneer can tear away from the board. If a joint will not release, leave the table assembled and show the crew the problem. The ",
+        {
+          text: "furniture disassembly guide",
+          href: "/blog/how-to-disassemble-furniture-before-disposal-dubai",
+        },
+        " explains which joints are safe to undo.",
+      ],
+    },
     { kind: "h2", text: "Reuse, Donation or Disposal" },
-    { kind: "p", spans: ["A clean, stable side table is one of the easiest furniture pieces to pass on. Check that the legs are firm and the top is flat, then photograph it beside a familiar object so buyers can judge its size. The ", { text: "old furniture disposal guide", href: "/blog/how-to-dispose-of-old-furniture-in-dubai" }, " covers the full range of reuse options."] },
-    { kind: "p", spans: ["Tables with cracked glass, swollen board or rusted frames should not be passed on. They can injure a user and are hard to sell. Send them for collection with a short description of the damage so the right wrapping is ready."] },
+    {
+      kind: "p",
+      spans: [
+        "A clean, stable side table is one of the easiest furniture pieces to pass on. Check that the legs are firm and the top is flat, then photograph it beside a familiar object so buyers can judge its size. The ",
+        {
+          text: "old furniture disposal guide",
+          href: "/blog/how-to-dispose-of-old-furniture-in-dubai",
+        },
+        " covers the full range of reuse options.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tables with cracked glass, swollen board or rusted frames should not be passed on. They can injure a user and are hard to sell. Send them for collection with a short description of the damage so the right wrapping is ready.",
+      ],
+    },
     { kind: "h2", text: "Collecting Small Tables From Apartments and Villas" },
-    { kind: "p", spans: ["Small tables are the pieces most likely to be forgotten in a lift lobby or left on a balcony. In JVC and Dubai Hills Estate, they often sit in spare rooms and guest bedrooms long after the larger furniture has gone. List every table by room before booking, so the crew arrives with the right count."] },
-    { kind: "p", spans: ["A few small tables can join ", { text: "apartment junk removal", href: "/blog/apartment-junk-removal-dubai" }, " in one visit alongside other declared items. Villa owners with outdoor side tables should bring them inside the same day, because direct sun can make hot metal unsafe to handle. Send photos of each table, the longest dimension and the floor level."] },
+    {
+      kind: "p",
+      spans: [
+        "Small tables are the pieces most likely to be forgotten in a lift lobby or left on a balcony. In JVC and Dubai Hills Estate, they often sit in spare rooms and guest bedrooms long after the larger furniture has gone. List every table by room before booking, so the crew arrives with the right count.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A few small tables can join ",
+        { text: "apartment junk removal", href: "/blog/apartment-junk-removal-dubai" },
+        " in one visit alongside other declared items. Villa owners with outdoor side tables should bring them inside the same day, because direct sun can make hot metal unsafe to handle. Send photos of each table, the longest dimension and the floor level.",
+      ],
+    },
   ],
-  keyTakeaways: ["Empty tops, shelves and cables before lifting any table.", "Separate nesting sets and wrap each piece individually.", "Undo only designed fixings and keep every screw.", "List every table by room so none is missed at collection."],
+  keyTakeaways: [
+    "Empty tops, shelves and cables before lifting any table.",
+    "Separate nesting sets and wrap each piece individually.",
+    "Undo only designed fixings and keep every screw.",
+    "List every table by room so none is missed at collection.",
+  ],
   faqs: [
-    { q: "Can you collect one small side table?", a: "Yes. Share its size, material, condition and access route so a single side table can be collected alone or with other declared furniture." },
-    { q: "Do nesting tables need to be separated before pickup?", a: "Yes. Pull the pieces apart and pad each one so the legs and tops do not scratch each other during the carry." },
-    { q: "Can a side table with a glass top be collected?", a: "Yes. Lift off a loose glass top, wrap it and carry it upright on its own. Tell the booking team if the glass is chipped or cracked." },
-    { q: "Is a wobbly side table safe to donate?", a: "No. A table with a loose leg or rusted frame can collapse under a lamp or a drink, so arrange collection instead of passing it on." },
-    { q: "What should I do with a side table that has a lamp and cable?", a: "Unplug the lamp, coil the cable away from the table and pack the lamp separately. Keep cables off the carrying route." },
-    { q: "Can side tables from a balcony be collected with indoor furniture?", a: "Yes. Declare each table, its material and its location so outdoor pieces are loaded with the right protection." },
+    {
+      q: "Can you collect one small side table?",
+      a: "Yes. Share its size, material, condition and access route so a single side table can be collected alone or with other declared furniture.",
+    },
+    {
+      q: "Do nesting tables need to be separated before pickup?",
+      a: "Yes. Pull the pieces apart and pad each one so the legs and tops do not scratch each other during the carry.",
+    },
+    {
+      q: "Can a side table with a glass top be collected?",
+      a: "Yes. Lift off a loose glass top, wrap it and carry it upright on its own. Tell the booking team if the glass is chipped or cracked.",
+    },
+    {
+      q: "Is a wobbly side table safe to donate?",
+      a: "No. A table with a loose leg or rusted frame can collapse under a lamp or a drink, so arrange collection instead of passing it on.",
+    },
+    {
+      q: "What should I do with a side table that has a lamp and cable?",
+      a: "Unplug the lamp, coil the cable away from the table and pack the lamp separately. Keep cables off the carrying route.",
+    },
+    {
+      q: "Can side tables from a balcony be collected with indoor furniture?",
+      a: "Yes. Declare each table, its material and its location so outdoor pieces are loaded with the right protection.",
+    },
   ],
-  finalThoughts: [["Small tables are quick to move once they are emptied, tightened and counted. Sort them by construction, keep the fixings together, and choose reuse or collection from the condition of each piece."]],
-  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us photos of your side tables, any damage and your building access to arrange a furniture collection that includes every small piece."]] },
-  relatedServices: [{ anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "JVC", slug: "jvc" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Palm Jumeirah", slug: "palm-jumeirah" }],
-  relatedArticles: ["coffee-table-removal-dubai", "chest-of-drawers-removal-dubai", "how-to-disassemble-furniture-before-disposal-dubai"],
+  finalThoughts: [
+    [
+      "Small tables are quick to move once they are emptied, tightened and counted. Sort them by construction, keep the fixings together, and choose reuse or collection from the condition of each piece.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of your side tables, any damage and your building access to arrange a furniture collection that includes every small piece.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  relatedArticles: [
+    "coffee-table-removal-dubai",
+    "chest-of-drawers-removal-dubai",
+    "how-to-disassemble-furniture-before-disposal-dubai",
+  ],
 };
 
 export const crockeryAndGlasswareDisposalDubai: BlogPost = {
   slug: "crockery-and-glassware-disposal-dubai",
   title: "Crockery and Glassware Disposal Dubai: Plates, Cups and Glasses",
-  excerpt: "How to sort old plates, mugs and drinking glasses by condition, pack sound sets for reuse and contain chipped or broken pieces before collection in Dubai.",
+  excerpt:
+    "How to sort old plates, mugs and drinking glasses by condition, pack sound sets for reuse and contain chipped or broken pieces before collection in Dubai.",
   seoTitle: "Crockery & Glassware Disposal Dubai | Safe Pickup",
-  seoDescription: "Dispose of old crockery and glassware in Dubai safely. Sort by condition, pack sound sets, seal broken pieces and learn why drinking glasses skip recycling.",
+  seoDescription:
+    "Dispose of old crockery and glassware in Dubai safely. Sort by condition, pack sound sets, seal broken pieces and learn why drinking glasses skip recycling.",
   featuredImage: "/blog/crockery-and-glassware-disposal-dubai-featured.webp",
-  featuredImageAlt: "Stacked blue, yellow and white ceramic plates, bowls and mugs in mixed colours grouped on a plain grey background",
+  featuredImageAlt:
+    "Stacked blue, yellow and white ceramic plates, bowls and mugs in mixed colours grouped on a plain grey background",
   category: "Waste Disposal",
   tags: ["crockery disposal Dubai", "glassware disposal Dubai", "broken glass disposal"],
   authorId: "editorial-team",
   publishedAt: "2026-10-22",
   updatedAt: "2026-10-22",
-  intro: "Chipped plates, mismatched mugs and cracked glasses pile up in Dubai kitchens, especially around a move or a tenancy change. This guide explains how to sort crockery and glassware by condition, pack sound pieces for reuse and contain broken pieces safely before collection. It also explains why drinking glasses and ceramics do not belong in a glass recycling bin.",
-  quickAnswer: "For crockery and glassware disposal in Dubai, sort pieces into reusable, chipped and broken groups. Pack sound sets in padded boxes for donation, and wrap damaged items in thick paper inside a sealed rigid box marked glass. Drinking glasses and ceramics are not container glass, so keep them out of glass recycling.",
+  intro:
+    "Chipped plates, mismatched mugs and cracked glasses pile up in Dubai kitchens, especially around a move or a tenancy change. This guide explains how to sort crockery and glassware by condition, pack sound pieces for reuse and contain broken pieces safely before collection. It also explains why drinking glasses and ceramics do not belong in a glass recycling bin.",
+  quickAnswer:
+    "For crockery and glassware disposal in Dubai, sort pieces into reusable, chipped and broken groups. Pack sound sets in padded boxes for donation, and wrap damaged items in thick paper inside a sealed rigid box marked glass. Drinking glasses and ceramics are not container glass, so keep them out of glass recycling.",
   body: [
     { kind: "h2", text: "Sort Crockery and Glassware by Condition" },
-    { kind: "p", spans: ["Work through the cupboards in batches and give every piece one of three labels. A plate with a hairline crack still holds food but can split without warning, so it belongs in the chipped or cracked group. Sorting before packing stops damaged pieces from ending up in a donation box."] },
-    { kind: "groups", items: [{ label: "Reusable", text: "Intact plates, bowls, mugs and glasses with no chips or crazing, ideally in complete sets." }, { label: "Chipped or cracked", text: "Pieces with a rough rim, a hairline crack or a deep scratch that can cut or fail." }, { label: "Broken", text: "Loose shards and fragments that need containment before they leave the property." }] },
+    {
+      kind: "p",
+      spans: [
+        "Work through the cupboards in batches and give every piece one of three labels. A plate with a hairline crack still holds food but can split without warning, so it belongs in the chipped or cracked group. Sorting before packing stops damaged pieces from ending up in a donation box.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Reusable",
+          text: "Intact plates, bowls, mugs and glasses with no chips or crazing, ideally in complete sets.",
+        },
+        {
+          label: "Chipped or cracked",
+          text: "Pieces with a rough rim, a hairline crack or a deep scratch that can cut or fail.",
+        },
+        {
+          label: "Broken",
+          text: "Loose shards and fragments that need containment before they leave the property.",
+        },
+      ],
+    },
     { kind: "h2", text: "Which Pieces Can Be Donated or Reused?" },
-    { kind: "p", spans: ["Donation works for clean, intact pieces that someone could use today. Wash and dry each item and keep sets together, because partial sets are harder to place. The ", { text: "charity donation guide for house clearances", href: "/blog/house-clearance-charity-donation-dubai" }, " explains how usable household items are handled."] },
-    { kind: "ul", items: ["Complete dinner sets with matching plates and bowls.", "Mugs and cups without rim chips or stained cracks.", "Stemware with undamaged bowls and stems.", "Serving dishes and platters that sit flat and are unmarked.", "Single spare glasses that are sound, kept with matching stemware."] },
+    {
+      kind: "p",
+      spans: [
+        "Donation works for clean, intact pieces that someone could use today. Wash and dry each item and keep sets together, because partial sets are harder to place. The ",
+        {
+          text: "charity donation guide for house clearances",
+          href: "/blog/house-clearance-charity-donation-dubai",
+        },
+        " explains how usable household items are handled.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Complete dinner sets with matching plates and bowls.",
+        "Mugs and cups without rim chips or stained cracks.",
+        "Stemware with undamaged bowls and stems.",
+        "Serving dishes and platters that sit flat and are unmarked.",
+        "Single spare glasses that are sound, kept with matching stemware.",
+      ],
+    },
     { kind: "h2", text: "Why Drinking Glasses and Ceramics Skip Glass Recycling" },
-    { kind: "p", spans: ["Glass recycling in Dubai takes container glass, meaning bottles and food jars. Drinking glasses, ovenware, ceramics, porcelain and mirrors melt differently and can spoil a whole load if they are mixed in. Our ", { text: "glass recycling guide", href: "/blog/glass-recycling-dubai" }, " lists exactly what qualifies."] },
-    { kind: "table", headers: ["Item", "Container glass route?", "What to do"], rows: [["Rinsed food jar", "Yes", "Use the container glass route"], ["Drinking glass", "No", "Reuse, donate or contain if damaged"], ["Ceramic mug or plate", "No", "Reuse, or contain if chipped"], ["Ovenware", "No", "Pass on if intact, wrap if cracked"], ["Porcelain bowl", "No", "Reuse or contain if cracked"]], caption: "The material, not the appearance, decides the route." },
+    {
+      kind: "p",
+      spans: [
+        "Glass recycling in Dubai takes container glass, meaning bottles and food jars. Drinking glasses, ovenware, ceramics, porcelain and mirrors melt differently and can spoil a whole load if they are mixed in. Our ",
+        { text: "glass recycling guide", href: "/blog/glass-recycling-dubai" },
+        " lists exactly what qualifies.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Container glass route?", "What to do"],
+      rows: [
+        ["Rinsed food jar", "Yes", "Use the container glass route"],
+        ["Drinking glass", "No", "Reuse, donate or contain if damaged"],
+        ["Ceramic mug or plate", "No", "Reuse, or contain if chipped"],
+        ["Ovenware", "No", "Pass on if intact, wrap if cracked"],
+        ["Porcelain bowl", "No", "Reuse or contain if cracked"],
+      ],
+      caption: "The material, not the appearance, decides the route.",
+    },
     { kind: "h2", text: "How to Pack Crockery and Glassware Safely" },
-    { kind: "ol", items: ["Wash, dry and sort every piece by condition.", "Line a strong box with paper or a folded towel.", "Stand plates on their edges, separated by paper, rather than flat in a stack.", "Wrap cups and glasses individually and place them upright, with the heaviest items at the bottom.", "Fill every gap so nothing shifts when the box is tilted.", "Tape the box and label it with the contents and which side is up.", "Photograph the packed boxes and count them for the booking."] },
-    { kind: "image", src: "/blog/crockery-and-glassware-disposal-dubai-stemware.webp", alt: "Wine glasses and white bowls set on a rustic wooden table beside stacked logs and tall green leaves", caption: "Stemware needs individual wrapping and upright packing, never a loose bag." },
+    {
+      kind: "ol",
+      items: [
+        "Wash, dry and sort every piece by condition.",
+        "Line a strong box with paper or a folded towel.",
+        "Stand plates on their edges, separated by paper, rather than flat in a stack.",
+        "Wrap cups and glasses individually and place them upright, with the heaviest items at the bottom.",
+        "Fill every gap so nothing shifts when the box is tilted.",
+        "Tape the box and label it with the contents and which side is up.",
+        "Photograph the packed boxes and count them for the booking.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/crockery-and-glassware-disposal-dubai-stemware.webp",
+      alt: "Wine glasses and white bowls set on a rustic wooden table beside stacked logs and tall green leaves",
+      caption: "Stemware needs individual wrapping and upright packing, never a loose bag.",
+    },
     { kind: "h2", text: "Handling Chipped and Broken Pieces" },
-    { kind: "p", spans: ["Wear thick gloves and closed shoes, and use a dustpan rather than bare hands for shards. Wrap sharp pieces in several layers of paper, place them in a rigid box and seal it. Write glass on the lid so the crew handles it carefully."] },
-    { kind: "p", spans: ["Do not put broken crockery in a thin bag. A bag can tear in a corridor or lift, and a cut is the most likely injury in this job. Keep the sealed box away from the sound sets."] },
-    { kind: "p", spans: ["Sweep the surrounding floor and then wipe it with a damp cloth, because fine slivers travel. Keep children and pets out of the kitchen until the area is clear."] },
+    {
+      kind: "p",
+      spans: [
+        "Wear thick gloves and closed shoes, and use a dustpan rather than bare hands for shards. Wrap sharp pieces in several layers of paper, place them in a rigid box and seal it. Write glass on the lid so the crew handles it carefully.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not put broken crockery in a thin bag. A bag can tear in a corridor or lift, and a cut is the most likely injury in this job. Keep the sealed box away from the sound sets.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Sweep the surrounding floor and then wipe it with a damp cloth, because fine slivers travel. Keep children and pets out of the kitchen until the area is clear.",
+      ],
+    },
     { kind: "h2", text: "Collection From Dubai Kitchens, Move-Outs and Holiday Homes" },
-    { kind: "p", spans: ["A few boxes of sound crockery can join a furniture or house clearance collection when they are declared with the other items. Holiday-home changeovers in Dubai Marina and Downtown Dubai often leave mismatched sets and chipped glasses behind between guests. The ", { text: "holiday home waste guide", href: "/blog/holiday-home-waste-removal-dubai" }, " covers that rhythm."] },
-    { kind: "p", spans: ["At a move-out, sort the kitchen early. Boxes packed for donation and one sealed box of broken pieces are easier to plan than open cupboards on the final day. The ", { text: "move-out timeline planner", href: "/blog/move-out-timeline-planner-dubai" }, " shows where kitchen sorting fits in the schedule."] },
-    { kind: "p", spans: ["Send photos of the boxes, a count and the floor level, and tell the booking team which box holds broken glass. That detail lets the crew load it last and place it where nothing can press against it."] },
+    {
+      kind: "p",
+      spans: [
+        "A few boxes of sound crockery can join a furniture or house clearance collection when they are declared with the other items. Holiday-home changeovers in Dubai Marina and Downtown Dubai often leave mismatched sets and chipped glasses behind between guests. The ",
+        { text: "holiday home waste guide", href: "/blog/holiday-home-waste-removal-dubai" },
+        " covers that rhythm.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "At a move-out, sort the kitchen early. Boxes packed for donation and one sealed box of broken pieces are easier to plan than open cupboards on the final day. The ",
+        { text: "move-out timeline planner", href: "/blog/move-out-timeline-planner-dubai" },
+        " shows where kitchen sorting fits in the schedule.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the boxes, a count and the floor level, and tell the booking team which box holds broken glass. That detail lets the crew load it last and place it where nothing can press against it.",
+      ],
+    },
   ],
-  keyTakeaways: ["Sort every piece into reusable, chipped or broken groups.", "Pack sound sets upright with paper between pieces.", "Seal broken glass in a rigid box marked glass.", "Keep drinking glasses and ceramics out of glass recycling."],
+  keyTakeaways: [
+    "Sort every piece into reusable, chipped or broken groups.",
+    "Pack sound sets upright with paper between pieces.",
+    "Seal broken glass in a rigid box marked glass.",
+    "Keep drinking glasses and ceramics out of glass recycling.",
+  ],
   faqs: [
-    { q: "Can crockery go in the glass recycling bin?", a: "No. Glass recycling is for container glass such as bottles and jars. Ceramics, porcelain, drinking glasses and ovenware are made differently and should be reused, donated or contained for collection." },
-    { q: "How do I dispose of broken glasses safely?", a: "Wrap the shards in thick paper, seal them in a rigid box and write glass on the lid. Use gloves and a dustpan, never bare hands." },
-    { q: "Can chipped plates be donated?", a: "Usually not. A chipped rim can cut a user and a crazed surface is hard to clean, so keep damaged plates out of donation boxes and send them for collection." },
-    { q: "Can you collect a few boxes of old crockery in Dubai?", a: "Yes. Share the number of boxes, whether any contain broken pieces, the floor level and the lift access so the collection can be planned." },
-    { q: "Should I wash dishes before donating them?", a: "Yes. Wash and dry every piece, keep sets together and pack them upright so they arrive clean and intact." },
-    { q: "What should I do with one glass left from a broken set?", a: "Keep it if it is sound, because a single glass still works as a spare. Separate it from damaged pieces and pack it with other stemware." },
+    {
+      q: "Can crockery go in the glass recycling bin?",
+      a: "No. Glass recycling is for container glass such as bottles and jars. Ceramics, porcelain, drinking glasses and ovenware are made differently and should be reused, donated or contained for collection.",
+    },
+    {
+      q: "How do I dispose of broken glasses safely?",
+      a: "Wrap the shards in thick paper, seal them in a rigid box and write glass on the lid. Use gloves and a dustpan, never bare hands.",
+    },
+    {
+      q: "Can chipped plates be donated?",
+      a: "Usually not. A chipped rim can cut a user and a crazed surface is hard to clean, so keep damaged plates out of donation boxes and send them for collection.",
+    },
+    {
+      q: "Can you collect a few boxes of old crockery in Dubai?",
+      a: "Yes. Share the number of boxes, whether any contain broken pieces, the floor level and the lift access so the collection can be planned.",
+    },
+    {
+      q: "Should I wash dishes before donating them?",
+      a: "Yes. Wash and dry every piece, keep sets together and pack them upright so they arrive clean and intact.",
+    },
+    {
+      q: "What should I do with one glass left from a broken set?",
+      a: "Keep it if it is sound, because a single glass still works as a spare. Separate it from damaged pieces and pack it with other stemware.",
+    },
   ],
-  finalThoughts: [["Crockery and glassware are easy to clear once they are sorted by condition. Pack the sound sets for reuse, contain chips and shards in a sealed rigid box, and keep drinking glasses and ceramics away from the glass recycling bin."]],
-  cta: { heading: "Schedule a Pickup", paragraphs: [["WhatsApp Us the number of boxes, whether any hold broken pieces and your building access to schedule a pickup from your Dubai kitchen."]] },
-  relatedServices: [{ anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }],
-  relatedAreas: [{ anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "Downtown Dubai", slug: "downtown-dubai" }, { anchor: "JBR", slug: "jbr" }, { anchor: "Business Bay", slug: "business-bay" }],
-  relatedArticles: ["glass-recycling-dubai", "decluttering-a-kitchen-dubai", "selling-everything-before-leaving-dubai"],
+  finalThoughts: [
+    [
+      "Crockery and glassware are easy to clear once they are sorted by condition. Pack the sound sets for reuse, contain chips and shards in a sealed rigid box, and keep drinking glasses and ceramics away from the glass recycling bin.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us the number of boxes, whether any hold broken pieces and your building access to schedule a pickup from your Dubai kitchen.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "JBR", slug: "jbr" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "glass-recycling-dubai",
+    "decluttering-a-kitchen-dubai",
+    "selling-everything-before-leaving-dubai",
+  ],
 };
 
 export const cookwareDisposalDubai: BlogPost = {
   slug: "cookware-disposal-dubai",
   title: "Cookware Disposal Dubai: Pots, Pans and Lids",
-  excerpt: "How to sort unwanted pots, pans and lids in Dubai by material and condition, prepare reusable cookware and contain damaged non-stick or glass pieces.",
+  excerpt:
+    "How to sort unwanted pots, pans and lids in Dubai by material and condition, prepare reusable cookware and contain damaged non-stick or glass pieces.",
   seoTitle: "Cookware Disposal Dubai | Pots & Pans Collection",
-  seoDescription: "Dispose of old cookware in Dubai safely. Sort steel, aluminium, cast iron and coated pans, separate glass lids and prepare pots for reuse or collection.",
+  seoDescription:
+    "Dispose of old cookware in Dubai safely. Sort steel, aluminium, cast iron and coated pans, separate glass lids and prepare pots for reuse or collection.",
   featuredImage: "/blog/cookware-disposal-dubai-featured.webp",
-  featuredImageAlt: "Used stainless-steel pots, a scratched frying pan, cast-iron casserole and loose lids sorted on a Dubai kitchen counter",
+  featuredImageAlt:
+    "Used stainless-steel pots, a scratched frying pan, cast-iron casserole and loose lids sorted on a Dubai kitchen counter",
   category: "Waste Disposal",
   tags: ["cookware disposal Dubai", "pots and pans disposal", "old kitchenware collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-23",
   updatedAt: "2026-10-23",
-  intro: "Unwanted cookware needs more sorting than an ordinary kitchen box. A steel saucepan, coated frying pan, cast-iron casserole and glass lid may look like one category, but their condition and materials point to different reuse or recovery routes. This guide explains how to clear old pots and pans from a Dubai kitchen without hiding sharp edges, grease or mixed parts.",
-  quickAnswer: "For cookware disposal in Dubai, empty, wash and dry every item, then sort it by condition and material. Donate complete food-safe pieces, keep metal pots separate for assessment, and wrap cracked glass lids or sharp handles in a rigid box. Do not place coated pans or cookware glass in a container-glass recycling bin.",
+  intro:
+    "Unwanted cookware needs more sorting than an ordinary kitchen box. A steel saucepan, coated frying pan, cast-iron casserole and glass lid may look like one category, but their condition and materials point to different reuse or recovery routes. This guide explains how to clear old pots and pans from a Dubai kitchen without hiding sharp edges, grease or mixed parts.",
+  quickAnswer:
+    "For cookware disposal in Dubai, empty, wash and dry every item, then sort it by condition and material. Donate complete food-safe pieces, keep metal pots separate for assessment, and wrap cracked glass lids or sharp handles in a rigid box. Do not place coated pans or cookware glass in a container-glass recycling bin.",
   body: [
     { kind: "h2", text: "Sort Pots and Pans by Condition First" },
-    { kind: "p", spans: ["Begin with usability, not the metal name stamped on the base. A clean saucepan with a flat bottom and firm handle may have years of use left. A pan with a loose handle, warped base, peeling coating or deep corrosion should not enter a donation box, even if it still looks presentable from above."] },
-    { kind: "groups", items: [{ label: "Reusable", text: "Clean cookware with a stable handle, flat base and intact cooking surface." }, { label: "Repairable", text: "A sound pot with a replaceable knob, handle or missing matching lid." }, { label: "Material recovery", text: "Bare metal cookware that is warped, burnt through or no longer food-safe." }, { label: "Contained disposal", text: "Cracked glass lids, sharp broken handles and badly flaking coated pans." }] },
-    { kind: "p", spans: ["Empty cupboards completely and match each lid before deciding. During a Dubai move-out, lids often end up in a different box from their pans. A final matching pass can turn two apparently incomplete pieces into a reusable set."] },
+    {
+      kind: "p",
+      spans: [
+        "Begin with usability, not the metal name stamped on the base. A clean saucepan with a flat bottom and firm handle may have years of use left. A pan with a loose handle, warped base, peeling coating or deep corrosion should not enter a donation box, even if it still looks presentable from above.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Reusable",
+          text: "Clean cookware with a stable handle, flat base and intact cooking surface.",
+        },
+        {
+          label: "Repairable",
+          text: "A sound pot with a replaceable knob, handle or missing matching lid.",
+        },
+        {
+          label: "Material recovery",
+          text: "Bare metal cookware that is warped, burnt through or no longer food-safe.",
+        },
+        {
+          label: "Contained disposal",
+          text: "Cracked glass lids, sharp broken handles and badly flaking coated pans.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Empty cupboards completely and match each lid before deciding. During a Dubai move-out, lids often end up in a different box from their pans. A final matching pass can turn two apparently incomplete pieces into a reusable set.",
+      ],
+    },
     { kind: "h2", text: "Identify the Cookware Material" },
-    { kind: "table", headers: ["Cookware", "Main check", "Preparation"], rows: [["Stainless steel", "Loose handles or a separated base", "Clean and group with metal"], ["Aluminium", "Deep pitting or distortion", "Keep dry and separate"], ["Cast iron", "Cracks rather than surface rust", "Keep dry; do not stack on glass"], ["Non-stick pan", "Peeling or blistered coating", "Keep intact for assessment"], ["Enamel pot", "Sharp chips or exposed rust", "Wrap chipped rims"], ["Glass lid", "Chips around the rim", "Pad and carry upright"]], caption: "Material and condition determine the route; colour and brand do not." },
-    { kind: "p", spans: ["Cookware is not the same as food-container packaging. Drinking glasses, heat-resistant lids and ceramic casserole dishes melt differently from bottles and jars, so they do not belong in a container-glass bin. The ", { text: "glass recycling guide", href: "/blog/glass-recycling-dubai" }, " explains that boundary in detail."] },
+    {
+      kind: "table",
+      headers: ["Cookware", "Main check", "Preparation"],
+      rows: [
+        ["Stainless steel", "Loose handles or a separated base", "Clean and group with metal"],
+        ["Aluminium", "Deep pitting or distortion", "Keep dry and separate"],
+        ["Cast iron", "Cracks rather than surface rust", "Keep dry; do not stack on glass"],
+        ["Non-stick pan", "Peeling or blistered coating", "Keep intact for assessment"],
+        ["Enamel pot", "Sharp chips or exposed rust", "Wrap chipped rims"],
+        ["Glass lid", "Chips around the rim", "Pad and carry upright"],
+      ],
+      caption: "Material and condition determine the route; colour and brand do not.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cookware is not the same as food-container packaging. Drinking glasses, heat-resistant lids and ceramic casserole dishes melt differently from bottles and jars, so they do not belong in a container-glass bin. The ",
+        { text: "glass recycling guide", href: "/blog/glass-recycling-dubai" },
+        " explains that boundary in detail.",
+      ],
+    },
     { kind: "h2", text: "How to Prepare Old Cookware for Collection" },
-    { kind: "ol", items: ["Empty every pot and remove paper liners or stored utensils.", "Wash away food residue and dry the cookware fully.", "Match lids, handles and removable knobs to their original pieces.", "Nest only clean, stable pots with cardboard between coated surfaces.", "Wrap chipped glass lids and sharp metal edges separately.", "Place loose screws and knobs in a labelled bag.", "Photograph the sorted group and state how many boxes or loose pieces there are."] },
-    { kind: "image", src: "/blog/cookware-disposal-dubai-material-sorting.webp", alt: "Gloved hands sorting stainless-steel, aluminium and cast-iron cookware while a glass lid rests separately on cardboard", caption: "Separate lids and sort cookware by material without forcing damaged pieces into a nested stack." },
-    { kind: "p", spans: ["Do not compress a pile by forcing a frying pan into a smaller saucepan. Handles can snap, coatings scratch and nested pans can lock together. If cookware is oily or wet, clean it before packing so boxes remain dry through the apartment corridor and service lift."] },
+    {
+      kind: "ol",
+      items: [
+        "Empty every pot and remove paper liners or stored utensils.",
+        "Wash away food residue and dry the cookware fully.",
+        "Match lids, handles and removable knobs to their original pieces.",
+        "Nest only clean, stable pots with cardboard between coated surfaces.",
+        "Wrap chipped glass lids and sharp metal edges separately.",
+        "Place loose screws and knobs in a labelled bag.",
+        "Photograph the sorted group and state how many boxes or loose pieces there are.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/cookware-disposal-dubai-material-sorting.webp",
+      alt: "Gloved hands sorting stainless-steel, aluminium and cast-iron cookware while a glass lid rests separately on cardboard",
+      caption:
+        "Separate lids and sort cookware by material without forcing damaged pieces into a nested stack.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not compress a pile by forcing a frying pan into a smaller saucepan. Handles can snap, coatings scratch and nested pans can lock together. If cookware is oily or wet, clean it before packing so boxes remain dry through the apartment corridor and service lift.",
+      ],
+    },
     { kind: "h2", text: "Can Old Cookware Be Donated or Recycled?" },
-    { kind: "p", spans: ["Cookware can be donated when it is clean, complete and safe to cook with immediately. Keep matching lids with pots and disclose cosmetic wear. Burnt residue, unstable handles and flaking non-stick surfaces make an item unsuitable for another kitchen."] },
-    { kind: "p", spans: ["Bare steel, aluminium and cast iron may have a material-recovery route, but mixed handles, coatings, rivets and glass must be assessed. Do not strip handles or grind coatings at home. A planned ", { text: "scrap metal collection", href: "/blog/scrap-metal-removal-dubai" }, " can assess a larger metal batch alongside other declared household items."] },
+    {
+      kind: "p",
+      spans: [
+        "Cookware can be donated when it is clean, complete and safe to cook with immediately. Keep matching lids with pots and disclose cosmetic wear. Burnt residue, unstable handles and flaking non-stick surfaces make an item unsuitable for another kitchen.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bare steel, aluminium and cast iron may have a material-recovery route, but mixed handles, coatings, rivets and glass must be assessed. Do not strip handles or grind coatings at home. A planned ",
+        { text: "scrap metal collection", href: "/blog/scrap-metal-removal-dubai" },
+        " can assess a larger metal batch alongside other declared household items.",
+      ],
+    },
     { kind: "h2", text: "Clear Cookware During a Dubai Kitchen Move-Out" },
-    { kind: "p", spans: ["Sort cookware before the final packing day in a Dubai Marina or Downtown Dubai apartment. The last saucepan, kettle and frying pan often remain in use, so mark a small keep-open set and clear the rest. This prevents greasy, hot or wet items being packed in a rush on handover morning."] },
-    { kind: "p", spans: ["A few boxes can join a wider ", { text: "house clearance collection", href: "/services/house-clearance-dubai" }, " when they are listed in advance. Keep cookware boxes below a weight one person can control, label any glass, and tell the booking team if loose cast iron or other dense pieces are included."] },
-    { kind: "ul", items: ["Keep knives and powered kitchen appliances out of the cookware box.", "Declare cracked glass separately from intact lids.", "Use small strong boxes for dense cast iron.", "Keep donation-quality sets away from damaged pieces.", "Do not leave pots beside a communal bin or refuse-room door."] },
+    {
+      kind: "p",
+      spans: [
+        "Sort cookware before the final packing day in a Dubai Marina or Downtown Dubai apartment. The last saucepan, kettle and frying pan often remain in use, so mark a small keep-open set and clear the rest. This prevents greasy, hot or wet items being packed in a rush on handover morning.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A few boxes can join a wider ",
+        { text: "house clearance collection", href: "/services/house-clearance-dubai" },
+        " when they are listed in advance. Keep cookware boxes below a weight one person can control, label any glass, and tell the booking team if loose cast iron or other dense pieces are included.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Keep knives and powered kitchen appliances out of the cookware box.",
+        "Declare cracked glass separately from intact lids.",
+        "Use small strong boxes for dense cast iron.",
+        "Keep donation-quality sets away from damaged pieces.",
+        "Do not leave pots beside a communal bin or refuse-room door.",
+      ],
+    },
   ],
-  keyTakeaways: ["Sort cookware by condition before sorting it by material.", "Clean and dry every pot before donation or collection.", "Keep cookware glass and coated pans out of container-glass recycling.", "Pack dense cast iron and damaged lids separately."],
+  keyTakeaways: [
+    "Sort cookware by condition before sorting it by material.",
+    "Clean and dry every pot before donation or collection.",
+    "Keep cookware glass and coated pans out of container-glass recycling.",
+    "Pack dense cast iron and damaged lids separately.",
+  ],
   faqs: [
-    { q: "Can old pots and pans be recycled in Dubai?", a: "Some bare metal cookware may be suitable for material recovery, but coatings, plastic handles and glass parts complicate the route. Keep the items intact and declare their materials for assessment." },
-    { q: "Can I donate a scratched non-stick frying pan?", a: "No if the coating is peeling, blistered or deeply cut. Donation cookware should be clean, stable and safe for another person to use immediately." },
-    { q: "Do glass saucepan lids go in glass recycling?", a: "No. Heat-resistant cookware glass differs from bottle and jar glass, so wrap an unwanted or damaged lid and keep it out of the container-glass bin." },
-    { q: "Should I wash cookware before collection?", a: "Yes. Remove food and grease, then dry every item. Clean cookware is safer to pack and easier to assess for reuse or material recovery." },
-    { q: "Can cast-iron pans be collected with other kitchen items?", a: "Yes. Declare the cast iron because it adds concentrated weight, and pack it in a small strong box rather than at the bottom of a large mixed carton." },
-    { q: "What should I do with loose pan handles and knobs?", a: "Bag the loose hardware and keep it with the matching cookware. Complete parts can make a sound pot repairable or reusable." },
+    {
+      q: "Can old pots and pans be recycled in Dubai?",
+      a: "Some bare metal cookware may be suitable for material recovery, but coatings, plastic handles and glass parts complicate the route. Keep the items intact and declare their materials for assessment.",
+    },
+    {
+      q: "Can I donate a scratched non-stick frying pan?",
+      a: "No if the coating is peeling, blistered or deeply cut. Donation cookware should be clean, stable and safe for another person to use immediately.",
+    },
+    {
+      q: "Do glass saucepan lids go in glass recycling?",
+      a: "No. Heat-resistant cookware glass differs from bottle and jar glass, so wrap an unwanted or damaged lid and keep it out of the container-glass bin.",
+    },
+    {
+      q: "Should I wash cookware before collection?",
+      a: "Yes. Remove food and grease, then dry every item. Clean cookware is safer to pack and easier to assess for reuse or material recovery.",
+    },
+    {
+      q: "Can cast-iron pans be collected with other kitchen items?",
+      a: "Yes. Declare the cast iron because it adds concentrated weight, and pack it in a small strong box rather than at the bottom of a large mixed carton.",
+    },
+    {
+      q: "What should I do with loose pan handles and knobs?",
+      a: "Bag the loose hardware and keep it with the matching cookware. Complete parts can make a sound pot repairable or reusable.",
+    },
   ],
-  finalThoughts: [["Cookware clears cleanly when condition comes first. Keep useful sets complete, separate dense metal from fragile lids, and contain anything sharp so each material can be assessed without creating a handling risk."]],
-  cta: { heading: "Schedule a Pickup", paragraphs: [["WhatsApp Us photos of the cookware, damaged pieces and your building access to schedule a prepared household collection."]] },
-  relatedServices: [{ anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "Downtown Dubai", slug: "downtown-dubai" }, { anchor: "JVC", slug: "jvc" }, { anchor: "Business Bay", slug: "business-bay" }],
-  relatedArticles: ["crockery-and-glassware-disposal-dubai", "glass-recycling-dubai", "scrap-metal-removal-dubai"],
+  finalThoughts: [
+    [
+      "Cookware clears cleanly when condition comes first. Keep useful sets complete, separate dense metal from fragile lids, and contain anything sharp so each material can be assessed without creating a handling risk.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the cookware, damaged pieces and your building access to schedule a prepared household collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "crockery-and-glassware-disposal-dubai",
+    "glass-recycling-dubai",
+    "scrap-metal-removal-dubai",
+  ],
 };
 
 export const pictureFrameAndWallArtDisposalDubai: BlogPost = {
   slug: "picture-frame-and-wall-art-disposal-dubai",
   title: "Picture Frame and Wall Art Disposal Dubai",
-  excerpt: "How to remove, sort and protect unwanted framed prints, canvases and empty picture frames in a Dubai home without breaking glass or discarding valuable work.",
+  excerpt:
+    "How to remove, sort and protect unwanted framed prints, canvases and empty picture frames in a Dubai home without breaking glass or discarding valuable work.",
   seoTitle: "Picture Frame & Wall Art Disposal Dubai | Safe Pickup",
-  seoDescription: "Dispose of picture frames and wall art in Dubai safely. Check value and ownership, protect glass and corners, remove hanging hardware and plan collection.",
+  seoDescription:
+    "Dispose of picture frames and wall art in Dubai safely. Check value and ownership, protect glass and corners, remove hanging hardware and plan collection.",
   featuredImage: "/blog/picture-frame-and-wall-art-disposal-dubai-featured.webp",
-  featuredImageAlt: "Assorted framed abstract prints and empty picture frames staged upright with cardboard corner guards in a Dubai apartment",
+  featuredImageAlt:
+    "Assorted framed abstract prints and empty picture frames staged upright with cardboard corner guards in a Dubai apartment",
   category: "Furniture Removal",
   tags: ["picture frame disposal Dubai", "wall art removal Dubai", "framed print collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-23",
   updatedAt: "2026-10-23",
-  intro: "Wall art needs a decision before it needs a vehicle. A framed family print, signed work, decorative canvas and empty frame can share the same wall but not the same disposal route. This guide explains how to check ownership and value, remove loose pieces safely and prepare glass, corners and hanging hardware for collection from a Dubai property.",
-  quickAnswer: "For picture-frame and wall-art disposal in Dubai, confirm ownership and possible value before removing anything. Take down only loose, owner-installed pieces, keep signed or original work aside for appraisal, protect glass and corners, and bag the hanging hardware. Fixed feature panels, bonded mirrors and built-in displays need separate property-work assessment.",
+  intro:
+    "Wall art needs a decision before it needs a vehicle. A framed family print, signed work, decorative canvas and empty frame can share the same wall but not the same disposal route. This guide explains how to check ownership and value, remove loose pieces safely and prepare glass, corners and hanging hardware for collection from a Dubai property.",
+  quickAnswer:
+    "For picture-frame and wall-art disposal in Dubai, confirm ownership and possible value before removing anything. Take down only loose, owner-installed pieces, keep signed or original work aside for appraisal, protect glass and corners, and bag the hanging hardware. Fixed feature panels, bonded mirrors and built-in displays need separate property-work assessment.",
   body: [
     { kind: "h2", text: "Check Ownership and Value Before Removal" },
-    { kind: "p", spans: ["Do not assume art belongs to the person clearing the room. Furnished tenancies, serviced apartments and inherited homes can contain pieces owned by a landlord, operator or another family member. Photograph the front, back, signature and any label before deciding what leaves."] },
-    { kind: "ul", items: ["Set aside signed, numbered or apparently original work.", "Check the back for gallery labels, receipts and handwritten notes.", "Confirm landlord ownership in furnished rentals.", "Keep family photographs and documents out of the disposal group.", "Record matching pairs or multi-panel sets together."] },
-    { kind: "groups", items: [{ label: "Keep", text: "Personal photographs, records and pieces confirmed as part of the property inventory." }, { label: "Appraise", text: "Signed, numbered, inherited or apparently original work whose value is uncertain." }, { label: "Reuse", text: "Clean frames, intact prints and canvases that another household can hang immediately." }, { label: "Collect", text: "Damaged loose frames and decorative work with no safe reuse route." }] },
-    { kind: "p", spans: ["A damaged frame does not make the artwork worthless. Likewise, an ornate frame is not proof of value. If age, provenance or a signature creates doubt, pause and use the checks in the ", { text: "antique furniture and valuation guide", href: "/blog/antique-furniture-disposal-and-valuation-dubai" }, " before cleaning, reframing or discarding it."] },
+    {
+      kind: "p",
+      spans: [
+        "Do not assume art belongs to the person clearing the room. Furnished tenancies, serviced apartments and inherited homes can contain pieces owned by a landlord, operator or another family member. Photograph the front, back, signature and any label before deciding what leaves.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Set aside signed, numbered or apparently original work.",
+        "Check the back for gallery labels, receipts and handwritten notes.",
+        "Confirm landlord ownership in furnished rentals.",
+        "Keep family photographs and documents out of the disposal group.",
+        "Record matching pairs or multi-panel sets together.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep",
+          text: "Personal photographs, records and pieces confirmed as part of the property inventory.",
+        },
+        {
+          label: "Appraise",
+          text: "Signed, numbered, inherited or apparently original work whose value is uncertain.",
+        },
+        {
+          label: "Reuse",
+          text: "Clean frames, intact prints and canvases that another household can hang immediately.",
+        },
+        {
+          label: "Collect",
+          text: "Damaged loose frames and decorative work with no safe reuse route.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A damaged frame does not make the artwork worthless. Likewise, an ornate frame is not proof of value. If age, provenance or a signature creates doubt, pause and use the checks in the ",
+        {
+          text: "antique furniture and valuation guide",
+          href: "/blog/antique-furniture-disposal-and-valuation-dubai",
+        },
+        " before cleaning, reframing or discarding it.",
+      ],
+    },
     { kind: "h2", text: "Which Wall Pieces Fit an Ordinary Collection?" },
-    { kind: "table", headers: ["Item", "Collection route", "Main preparation"], rows: [["Framed print or photograph", "Loose household item", "Protect glass and corners"], ["Canvas on a stretcher", "Loose household item", "Keep dry and avoid pressure"], ["Empty timber or metal frame", "Loose household item", "Remove exposed hooks"], ["Multi-panel artwork", "Loose set", "Number panels in order"], ["Bonded wall panel", "Separate assessment", "Do not pry from the wall"], ["Large mirror", "Glass handling route", "Use the dedicated mirror guide"]], caption: "The boundary is whether the piece is loose décor or attached property work." },
-    { kind: "p", spans: ["A picture hanging from a hook is normally a loose household item. A panel glued across a feature wall, a frame built into joinery or a heavy piece bolted through a stone finish is not. Removal that risks the wall, wiring or fixed interior belongs with an authorised property contractor, not an ordinary junk collection."] },
+    {
+      kind: "table",
+      headers: ["Item", "Collection route", "Main preparation"],
+      rows: [
+        ["Framed print or photograph", "Loose household item", "Protect glass and corners"],
+        ["Canvas on a stretcher", "Loose household item", "Keep dry and avoid pressure"],
+        ["Empty timber or metal frame", "Loose household item", "Remove exposed hooks"],
+        ["Multi-panel artwork", "Loose set", "Number panels in order"],
+        ["Bonded wall panel", "Separate assessment", "Do not pry from the wall"],
+        ["Large mirror", "Glass handling route", "Use the dedicated mirror guide"],
+      ],
+      caption: "The boundary is whether the piece is loose décor or attached property work.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A picture hanging from a hook is normally a loose household item. A panel glued across a feature wall, a frame built into joinery or a heavy piece bolted through a stone finish is not. Removal that risks the wall, wiring or fixed interior belongs with an authorised property contractor, not an ordinary junk collection.",
+      ],
+    },
     { kind: "h2", text: "How to Remove and Pack Picture Frames" },
-    { kind: "ol", items: ["Clear furniture from below the frame and protect the floor.", "Use two people for any wide or glass-fronted piece.", "Lift the frame from its hook without pulling it toward you.", "Remove loose wire, stand legs and projecting hooks where designed to detach.", "Bag the hardware and label it for the matching frame.", "Fit cardboard guards to every corner and wrap the face.", "Keep glass-fronted frames upright in a stable rack or padded gap."] },
-    { kind: "image", src: "/blog/picture-frame-and-wall-art-disposal-dubai-corner-protection.webp", alt: "Gloved hands wrapping an intact wooden picture frame with cardboard corner guards on a protective moving blanket", caption: "Corner guards and face protection prevent one frame from scratching or striking the next." },
-    { kind: "p", spans: ["Never stack weight flat on framed glass or stretched canvas. Glass can crack under a point load, and a stretcher bar can print a permanent line through a canvas. If the glazing is already broken, leave the frame flat and undisturbed until gloves, rigid backing and a sealed shard container are ready."] },
+    {
+      kind: "ol",
+      items: [
+        "Clear furniture from below the frame and protect the floor.",
+        "Use two people for any wide or glass-fronted piece.",
+        "Lift the frame from its hook without pulling it toward you.",
+        "Remove loose wire, stand legs and projecting hooks where designed to detach.",
+        "Bag the hardware and label it for the matching frame.",
+        "Fit cardboard guards to every corner and wrap the face.",
+        "Keep glass-fronted frames upright in a stable rack or padded gap.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/picture-frame-and-wall-art-disposal-dubai-corner-protection.webp",
+      alt: "Gloved hands wrapping an intact wooden picture frame with cardboard corner guards on a protective moving blanket",
+      caption:
+        "Corner guards and face protection prevent one frame from scratching or striking the next.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Never stack weight flat on framed glass or stretched canvas. Glass can crack under a point load, and a stretcher bar can print a permanent line through a canvas. If the glazing is already broken, leave the frame flat and undisturbed until gloves, rigid backing and a sealed shard container are ready.",
+      ],
+    },
     { kind: "h2", text: "Reuse the Art, the Frame or the Materials" },
-    { kind: "p", spans: ["Separate the decision about the image from the decision about the frame. An unwanted print may come out while a standard-size frame is reused. A worn timber frame can sometimes be repaired, while clean aluminium frame sections may have a material route after glass, board and hanging wire are removed by the receiver."] },
-    { kind: "p", spans: ["Keep glazing intact during collection. Picture-frame glass and acrylic should not be mixed blindly with bottle recycling. Larger mirrors and glass furniture have different weight and breakage controls, covered in the ", { text: "mirror and glass furniture disposal guide", href: "/blog/mirror-and-glass-furniture-disposal-dubai" }, "."] },
+    {
+      kind: "p",
+      spans: [
+        "Separate the decision about the image from the decision about the frame. An unwanted print may come out while a standard-size frame is reused. A worn timber frame can sometimes be repaired, while clean aluminium frame sections may have a material route after glass, board and hanging wire are removed by the receiver.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep glazing intact during collection. Picture-frame glass and acrylic should not be mixed blindly with bottle recycling. Larger mirrors and glass furniture have different weight and breakage controls, covered in the ",
+        {
+          text: "mirror and glass furniture disposal guide",
+          href: "/blog/mirror-and-glass-furniture-disposal-dubai",
+        },
+        ".",
+      ],
+    },
     { kind: "h2", text: "Plan Wall-Art Collection in a Dubai Building" },
-    { kind: "p", spans: ["In high-rise homes in Downtown Dubai or Dubai Marina, move wrapped frames during the booked service-lift window and keep them out of the public corridor. Tall frames can fit the lift only upright, so share the largest dimensions and a photo of the lift entrance before collection."] },
-    { kind: "p", spans: ["Villa collections in Jumeirah still need a dry, shaded staging point. Direct sun can heat metal frames and soften some tapes or adhesives, while humidity can mark paper and backing board. Keep the pieces indoors until the crew is ready to carry them to the vehicle."] },
-    { kind: "p", spans: ["Several frames can join a planned ", { text: "furniture removal collection", href: "/services/furniture-removal-dubai" }, " with other declared loose items. Send a count, the largest dimensions, whether any glass is cracked and whether stairs or a service lift sit on the route."] },
+    {
+      kind: "p",
+      spans: [
+        "In high-rise homes in Downtown Dubai or Dubai Marina, move wrapped frames during the booked service-lift window and keep them out of the public corridor. Tall frames can fit the lift only upright, so share the largest dimensions and a photo of the lift entrance before collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa collections in Jumeirah still need a dry, shaded staging point. Direct sun can heat metal frames and soften some tapes or adhesives, while humidity can mark paper and backing board. Keep the pieces indoors until the crew is ready to carry them to the vehicle.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Several frames can join a planned ",
+        { text: "furniture removal collection", href: "/services/furniture-removal-dubai" },
+        " with other declared loose items. Send a count, the largest dimensions, whether any glass is cracked and whether stairs or a service lift sit on the route.",
+      ],
+    },
   ],
-  keyTakeaways: ["Confirm ownership and possible value before anything leaves.", "Remove only loose décor through an ordinary collection.", "Protect corners and keep glass-fronted frames upright.", "Declare cracked glazing and fixed installations separately."],
+  keyTakeaways: [
+    "Confirm ownership and possible value before anything leaves.",
+    "Remove only loose décor through an ordinary collection.",
+    "Protect corners and keep glass-fronted frames upright.",
+    "Declare cracked glazing and fixed installations separately.",
+  ],
   faqs: [
-    { q: "Can you collect framed pictures from a Dubai apartment?", a: "Yes. Loose framed pictures can be collected when you provide the count, largest dimensions, glass condition and building access details." },
-    { q: "Should I remove the glass from an old picture frame?", a: "No. Keep intact glass secured inside the frame and protect the face and corners. Loose glass is harder and less safe to transport." },
-    { q: "What if the picture frame glass is already cracked?", a: "Do not lift the frame until the face has rigid support and loose shards can be contained. Tell the collection team about the crack before the visit." },
-    { q: "Can signed artwork be thrown away?", a: "Pause first. Photograph the signature, back and labels and seek an appraisal if the work may be original, numbered or connected to an estate." },
-    { q: "Will a collection remove art glued to a feature wall?", a: "Not as an ordinary loose-item pickup. Bonded panels and built-in displays need separate assessment because detachment can damage the wall or fixed interior." },
-    { q: "Can empty frames be donated without artwork?", a: "Yes. Clean, stable standard-size frames with intact glazing and backing can be useful for reuse when their measurements and condition are clear." },
+    {
+      q: "Can you collect framed pictures from a Dubai apartment?",
+      a: "Yes. Loose framed pictures can be collected when you provide the count, largest dimensions, glass condition and building access details.",
+    },
+    {
+      q: "Should I remove the glass from an old picture frame?",
+      a: "No. Keep intact glass secured inside the frame and protect the face and corners. Loose glass is harder and less safe to transport.",
+    },
+    {
+      q: "What if the picture frame glass is already cracked?",
+      a: "Do not lift the frame until the face has rigid support and loose shards can be contained. Tell the collection team about the crack before the visit.",
+    },
+    {
+      q: "Can signed artwork be thrown away?",
+      a: "Pause first. Photograph the signature, back and labels and seek an appraisal if the work may be original, numbered or connected to an estate.",
+    },
+    {
+      q: "Will a collection remove art glued to a feature wall?",
+      a: "Not as an ordinary loose-item pickup. Bonded panels and built-in displays need separate assessment because detachment can damage the wall or fixed interior.",
+    },
+    {
+      q: "Can empty frames be donated without artwork?",
+      a: "Yes. Clean, stable standard-size frames with intact glazing and backing can be useful for reuse when their measurements and condition are clear.",
+    },
   ],
-  finalThoughts: [["Treat the artwork, glazing and frame as three separate decisions. Confirm who owns the piece, protect what is loose and reusable, and identify fixed or cracked items before the collection route is booked."]],
-  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us photos, dimensions, glass condition and access details to arrange collection for loose picture frames and wall art."]] },
-  relatedServices: [{ anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Downtown Dubai", slug: "downtown-dubai" }, { anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Palm Jumeirah", slug: "palm-jumeirah" }],
-  relatedArticles: ["mirror-and-glass-furniture-disposal-dubai", "antique-furniture-disposal-and-valuation-dubai", "move-out-furniture-disposal-dubai"],
+  finalThoughts: [
+    [
+      "Treat the artwork, glazing and frame as three separate decisions. Confirm who owns the piece, protect what is loose and reusable, and identify fixed or cracked items before the collection route is booked.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos, dimensions, glass condition and access details to arrange collection for loose picture frames and wall art.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  relatedArticles: [
+    "mirror-and-glass-furniture-disposal-dubai",
+    "antique-furniture-disposal-and-valuation-dubai",
+    "move-out-furniture-disposal-dubai",
+  ],
 };
 
 export const cushionAndPillowDisposalDubai: BlogPost = {
   slug: "cushion-and-pillow-disposal-dubai",
   title: "Cushion and Pillow Disposal Dubai: Covers, Foam and Filling",
-  excerpt: "How to inspect unwanted sofa cushions and bed pillows in Dubai, separate washable covers and contain foam or fibre filling before reuse or collection.",
+  excerpt:
+    "How to inspect unwanted sofa cushions and bed pillows in Dubai, separate washable covers and contain foam or fibre filling before reuse or collection.",
   seoTitle: "Cushion & Pillow Disposal Dubai | Textile Collection",
-  seoDescription: "Dispose of cushions and pillows in Dubai safely. Check hygiene, remove washable covers, contain foam or fibre filling and choose reuse or collection.",
+  seoDescription:
+    "Dispose of cushions and pillows in Dubai safely. Check hygiene, remove washable covers, contain foam or fibre filling and choose reuse or collection.",
   featuredImage: "/blog/cushion-and-pillow-disposal-dubai-featured.webp",
-  featuredImageAlt: "Bed pillows, decorative sofa cushions, removable covers and a flattened seat cushion sorted by condition in a Dubai apartment",
+  featuredImageAlt:
+    "Bed pillows, decorative sofa cushions, removable covers and a flattened seat cushion sorted by condition in a Dubai apartment",
   category: "Waste Disposal",
   tags: ["cushion disposal Dubai", "pillow disposal Dubai", "foam cushion collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-23",
   updatedAt: "2026-10-23",
-  intro: "Cushions and pillows combine washable fabric with fillings that may hold dust, moisture or odour. That makes condition more important than appearance when a Dubai household decides what to reuse, donate or collect. This guide covers bed pillows, decorative cushions and loose sofa inserts, including how to separate covers and contain damaged foam or fibre.",
-  quickAnswer: "For cushion and pillow disposal in Dubai, inspect each item for moisture, odour, pests and damaged filling before choosing a route. Wash reusable removable covers, keep clean complete cushions together, and seal torn foam or loose fibre so it cannot scatter. Wet, mould-marked or pest-affected items should never enter a donation pile.",
+  intro:
+    "Cushions and pillows combine washable fabric with fillings that may hold dust, moisture or odour. That makes condition more important than appearance when a Dubai household decides what to reuse, donate or collect. This guide covers bed pillows, decorative cushions and loose sofa inserts, including how to separate covers and contain damaged foam or fibre.",
+  quickAnswer:
+    "For cushion and pillow disposal in Dubai, inspect each item for moisture, odour, pests and damaged filling before choosing a route. Wash reusable removable covers, keep clean complete cushions together, and seal torn foam or loose fibre so it cannot scatter. Wet, mould-marked or pest-affected items should never enter a donation pile.",
   body: [
     { kind: "h2", text: "Inspect Every Cushion Before Sorting" },
-    { kind: "p", spans: ["Use good light and check more than the visible face. Open removable covers, inspect seams and zips, and smell the insert without pressing it against your face. Dubai humidity, balcony storage and an air-conditioning leak can leave filling damp even when the cover has dried."] },
-    { kind: "groups", items: [{ label: "Reusable", text: "Clean, dry cushions that regain their shape and have intact seams." }, { label: "Cover only", text: "A washable removable cover with a worn or unsuitable insert." }, { label: "Repair", text: "A sound insert needing a new zip, seam or replacement cover." }, { label: "Contained collection", text: "Flattened, torn, wet, odorous or contaminated filling." }] },
-    { kind: "p", spans: ["Keep any item with suspected pests away from clean textiles and upholstered furniture. Do not unzip or shake it indoors. The ", { text: "infested furniture disposal guide", href: "/blog/bed-bug-infested-furniture-disposal-dubai" }, " explains the containment steps and why the condition must be declared before collection."] },
+    {
+      kind: "p",
+      spans: [
+        "Use good light and check more than the visible face. Open removable covers, inspect seams and zips, and smell the insert without pressing it against your face. Dubai humidity, balcony storage and an air-conditioning leak can leave filling damp even when the cover has dried.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Reusable",
+          text: "Clean, dry cushions that regain their shape and have intact seams.",
+        },
+        {
+          label: "Cover only",
+          text: "A washable removable cover with a worn or unsuitable insert.",
+        },
+        { label: "Repair", text: "A sound insert needing a new zip, seam or replacement cover." },
+        {
+          label: "Contained collection",
+          text: "Flattened, torn, wet, odorous or contaminated filling.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep any item with suspected pests away from clean textiles and upholstered furniture. Do not unzip or shake it indoors. The ",
+        {
+          text: "infested furniture disposal guide",
+          href: "/blog/bed-bug-infested-furniture-disposal-dubai",
+        },
+        " explains the containment steps and why the condition must be declared before collection.",
+      ],
+    },
     { kind: "h2", text: "Separate Covers, Foam and Loose Filling" },
-    { kind: "table", headers: ["Part", "Common material", "Preparation"], rows: [["Removable cover", "Cotton, polyester or blend", "Wash only to the care label and dry fully"], ["Foam insert", "Solid polyurethane foam", "Keep intact and dry"], ["Fibre pillow", "Loose polyester fibre", "Seal if the seam has opened"], ["Feather or down insert", "Natural filling", "Contain tears without shaking"], ["Outdoor cushion", "Fabric, foam and water-resistant layer", "Declare moisture and mildew"], ["Sofa seat cushion", "Dense shaped foam", "Keep with the matching sofa if possible"]], caption: "A cushion is a small mixed-material product, not one uniform textile." },
-    { kind: "p", spans: ["Do not cut sound foam into pieces to make it fit a bag. Cutting creates crumbs and removes any chance of reuse. If a zip works, open the cover only far enough to check the insert, then close it again for transport."] },
+    {
+      kind: "table",
+      headers: ["Part", "Common material", "Preparation"],
+      rows: [
+        [
+          "Removable cover",
+          "Cotton, polyester or blend",
+          "Wash only to the care label and dry fully",
+        ],
+        ["Foam insert", "Solid polyurethane foam", "Keep intact and dry"],
+        ["Fibre pillow", "Loose polyester fibre", "Seal if the seam has opened"],
+        ["Feather or down insert", "Natural filling", "Contain tears without shaking"],
+        [
+          "Outdoor cushion",
+          "Fabric, foam and water-resistant layer",
+          "Declare moisture and mildew",
+        ],
+        ["Sofa seat cushion", "Dense shaped foam", "Keep with the matching sofa if possible"],
+      ],
+      caption: "A cushion is a small mixed-material product, not one uniform textile.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not cut sound foam into pieces to make it fit a bag. Cutting creates crumbs and removes any chance of reuse. If a zip works, open the cover only far enough to check the insert, then close it again for transport.",
+      ],
+    },
     { kind: "h2", text: "How to Prepare Cushions and Pillows for Collection" },
-    { kind: "ol", items: ["Count the bed pillows, decorative cushions and sofa inserts separately.", "Check each item for dampness, odour, staining and pests.", "Remove only covers designed to come off.", "Wash reusable covers according to their labels and dry them fully.", "Close zips and stitch or tape small transport tears.", "Place loose foam or fibre in a sealed strong bag without compressing wet material.", "Send photos of the full group and disclose any contamination."] },
-    { kind: "image", src: "/blog/cushion-and-pillow-disposal-dubai-insert-check.webp", alt: "Gloved hands opening a zipped sofa cushion cover to inspect the clean foam insert on a bright work surface", caption: "A removable cover and its insert can have different conditions, so inspect both before choosing a route." },
-    { kind: "p", spans: ["Avoid vacuum-compressing cushions for disposal. A dense compressed bag can split when moved, and trapped moisture or odour becomes harder to detect. Use clean breathable storage only for sound items you plan to keep; use sealed containment for damaged loose filling on its way to collection."] },
+    {
+      kind: "ol",
+      items: [
+        "Count the bed pillows, decorative cushions and sofa inserts separately.",
+        "Check each item for dampness, odour, staining and pests.",
+        "Remove only covers designed to come off.",
+        "Wash reusable covers according to their labels and dry them fully.",
+        "Close zips and stitch or tape small transport tears.",
+        "Place loose foam or fibre in a sealed strong bag without compressing wet material.",
+        "Send photos of the full group and disclose any contamination.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/cushion-and-pillow-disposal-dubai-insert-check.webp",
+      alt: "Gloved hands opening a zipped sofa cushion cover to inspect the clean foam insert on a bright work surface",
+      caption:
+        "A removable cover and its insert can have different conditions, so inspect both before choosing a route.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Avoid vacuum-compressing cushions for disposal. A dense compressed bag can split when moved, and trapped moisture or odour becomes harder to detect. Use clean breathable storage only for sound items you plan to keep; use sealed containment for damaged loose filling on its way to collection.",
+      ],
+    },
     { kind: "h2", text: "Can Cushions and Pillows Be Donated or Recycled?" },
-    { kind: "p", spans: ["Donation depends on hygiene and the receiving organisation's current acceptance rules. Decorative covers are easier to reuse than used sleeping pillows because they can be washed and paired with a new insert. Never donate anything with odour, dampness, unexplained staining, pests or collapsed filling."] },
-    { kind: "p", spans: ["Textile recycling does not automatically accept foam, feathers or complete pillows. Remove a clean cover only when it was designed to come off, then assess it as fabric. The ", { text: "textile recycling guide", href: "/blog/textile-recycling-dubai" }, " explains why mixed and contaminated textiles need a different route."] },
+    {
+      kind: "p",
+      spans: [
+        "Donation depends on hygiene and the receiving organisation's current acceptance rules. Decorative covers are easier to reuse than used sleeping pillows because they can be washed and paired with a new insert. Never donate anything with odour, dampness, unexplained staining, pests or collapsed filling.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Textile recycling does not automatically accept foam, feathers or complete pillows. Remove a clean cover only when it was designed to come off, then assess it as fabric. The ",
+        { text: "textile recycling guide", href: "/blog/textile-recycling-dubai" },
+        " explains why mixed and contaminated textiles need a different route.",
+      ],
+    },
     { kind: "h2", text: "Apartment, Villa and Sofa-Set Collection" },
-    { kind: "p", spans: ["In a Dubai apartment, keep bagged loose filling inside the unit until the service-lift slot. Soft items left in a refuse room can block access and absorb spills. State the bag count because ten cushions occupy more vehicle space than their weight suggests."] },
-    { kind: "p", spans: ["Villa households in Arabian Ranches or Dubai Hills Estate often clear outdoor and indoor cushions together. Keep the groups separate: sun-damaged or damp patio inserts should not touch clean bedroom pillows. Photograph outdoor pieces in daylight so water marks and split seams are visible."] },
-    { kind: "p", spans: ["Loose cushions can join a ", { text: "sofa removal", href: "/services/sofa-removal-dubai" }, " when every piece is declared. Keep fitted seat and back cushions with their original sofa if it may be reused, and mark any separate cushions that are staying in the home."] },
-    { kind: "ul", items: ["Count loose cushions separately from pillows and sofa inserts.", "Keep clean indoor textiles apart from outdoor pieces.", "Disclose dampness, odour, torn seams or suspected pests.", "Use strong sealed bags only where filling may escape.", "Keep the route and service-lift doorway free of loose soft items."] },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai apartment, keep bagged loose filling inside the unit until the service-lift slot. Soft items left in a refuse room can block access and absorb spills. State the bag count because ten cushions occupy more vehicle space than their weight suggests.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa households in Arabian Ranches or Dubai Hills Estate often clear outdoor and indoor cushions together. Keep the groups separate: sun-damaged or damp patio inserts should not touch clean bedroom pillows. Photograph outdoor pieces in daylight so water marks and split seams are visible.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Loose cushions can join a ",
+        { text: "sofa removal", href: "/services/sofa-removal-dubai" },
+        " when every piece is declared. Keep fitted seat and back cushions with their original sofa if it may be reused, and mark any separate cushions that are staying in the home.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Count loose cushions separately from pillows and sofa inserts.",
+        "Keep clean indoor textiles apart from outdoor pieces.",
+        "Disclose dampness, odour, torn seams or suspected pests.",
+        "Use strong sealed bags only where filling may escape.",
+        "Keep the route and service-lift doorway free of loose soft items.",
+      ],
+    },
   ],
-  keyTakeaways: ["Inspect the cover and filling separately.", "Keep damp, odorous or pest-affected items out of donation.", "Contain torn foam and loose fibre before it moves.", "Keep fitted cushions with a reusable sofa set."],
+  keyTakeaways: [
+    "Inspect the cover and filling separately.",
+    "Keep damp, odorous or pest-affected items out of donation.",
+    "Contain torn foam and loose fibre before it moves.",
+    "Keep fitted cushions with a reusable sofa set.",
+  ],
   faqs: [
-    { q: "Can old pillows be donated in Dubai?", a: "Only if a receiving organisation currently accepts them and they are clean, dry, odour-free and supportive. Used sleeping pillows are often declined for hygiene reasons, so confirm before travelling." },
-    { q: "Can foam cushion inserts be recycled?", a: "Not through ordinary textile recycling. Foam needs a specialist route where available, and mixed or contaminated inserts may require controlled disposal instead." },
-    { q: "Should I remove cushion covers before pickup?", a: "Remove covers only when they have working zips and are designed to come off. Wash reusable covers and keep each one with its matching insert or add a label." },
-    { q: "What should I do with a mouldy outdoor cushion?", a: "Keep it separate from clean textiles, contain it without shaking and disclose the moisture or mould when booking. Do not donate or store it indoors with sound cushions." },
-    { q: "Can loose sofa cushions leave with the sofa?", a: "Yes. Keep fitted cushions with the matching sofa and include their number and condition in the collection details so the set stays complete." },
-    { q: "Can torn pillows go in a normal bag?", a: "Use a strong sealed bag if fibre or foam is escaping, and do not overfill it. A thin open bag can scatter filling through a corridor or service lift." },
+    {
+      q: "Can old pillows be donated in Dubai?",
+      a: "Only if a receiving organisation currently accepts them and they are clean, dry, odour-free and supportive. Used sleeping pillows are often declined for hygiene reasons, so confirm before travelling.",
+    },
+    {
+      q: "Can foam cushion inserts be recycled?",
+      a: "Not through ordinary textile recycling. Foam needs a specialist route where available, and mixed or contaminated inserts may require controlled disposal instead.",
+    },
+    {
+      q: "Should I remove cushion covers before pickup?",
+      a: "Remove covers only when they have working zips and are designed to come off. Wash reusable covers and keep each one with its matching insert or add a label.",
+    },
+    {
+      q: "What should I do with a mouldy outdoor cushion?",
+      a: "Keep it separate from clean textiles, contain it without shaking and disclose the moisture or mould when booking. Do not donate or store it indoors with sound cushions.",
+    },
+    {
+      q: "Can loose sofa cushions leave with the sofa?",
+      a: "Yes. Keep fitted cushions with the matching sofa and include their number and condition in the collection details so the set stays complete.",
+    },
+    {
+      q: "Can torn pillows go in a normal bag?",
+      a: "Use a strong sealed bag if fibre or foam is escaping, and do not overfill it. A thin open bag can scatter filling through a corridor or service lift.",
+    },
   ],
-  finalThoughts: [["The cover and filling deserve separate checks. Save clean washable parts where they have another use, keep complete sofa sets together and contain damaged filling before it crosses a shared Dubai building route."]],
-  cta: { heading: "Book a Pickup", paragraphs: [["WhatsApp Us photos, quantities, condition and access details to book a pickup for unwanted cushions, pillows and other declared household items."]] },
-  relatedServices: [{ anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }],
-  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "JVC", slug: "jvc" }],
-  relatedArticles: ["textile-recycling-dubai", "bed-bug-infested-furniture-disposal-dubai", "sofa-removal-dubai"],
+  finalThoughts: [
+    [
+      "The cover and filling deserve separate checks. Save clean washable parts where they have another use, keep complete sofa sets together and contain damaged filling before it crosses a shared Dubai building route.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos, quantities, condition and access details to book a pickup for unwanted cushions, pillows and other declared household items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "textile-recycling-dubai",
+    "bed-bug-infested-furniture-disposal-dubai",
+    "sofa-removal-dubai",
+  ],
 };
 
 export const duvetAndBeddingDisposalDubai: BlogPost = {
   slug: "duvet-and-bedding-disposal-dubai",
   title: "Duvet and Bedding Disposal Dubai: Linen, Quilts and Covers",
-  excerpt: "How to inspect, separate and pack unwanted duvets, quilts, sheets and mattress protectors in Dubai without trapping moisture or mixing reusable linen with worn filling.",
+  excerpt:
+    "How to inspect, separate and pack unwanted duvets, quilts, sheets and mattress protectors in Dubai without trapping moisture or mixing reusable linen with worn filling.",
   seoTitle: "Duvet & Bedding Disposal Dubai | Linen Collection",
-  seoDescription: "Dispose of old duvets and bedding in Dubai safely. Check moisture and hygiene, separate covers from filling, pack dry linen and arrange household collection.",
+  seoDescription:
+    "Dispose of old duvets and bedding in Dubai safely. Check moisture and hygiene, separate covers from filling, pack dry linen and arrange household collection.",
   featuredImage: "/blog/duvet-and-bedding-disposal-dubai-featured.webp",
-  featuredImageAlt: "Folded duvet, quilt, blankets, sheets and a mattress protector sorted into separate groups on a bright bedroom bed",
+  featuredImageAlt:
+    "Folded duvet, quilt, blankets, sheets and a mattress protector sorted into separate groups on a bright bedroom bed",
   category: "Waste Disposal",
   tags: ["duvet disposal Dubai", "bedding disposal Dubai", "old bed linen collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-24",
   updatedAt: "2026-10-24",
-  intro: "Duvets, quilts and spare linen fill bags quickly, but their condition matters more than their volume. This guide explains how to inspect unwanted bedding in a Dubai home, separate washable covers from filled pieces and prepare clean, dry loads for reuse or collection without spreading moisture, dust or loose fibres.",
-  quickAnswer: "For duvet and bedding disposal in Dubai, inspect every item for moisture, odour, stains, pests and torn filling. Separate removable covers and sheets from filled duvets or protectors, wash only reusable pieces, and pack everything dry. Keep contaminated bedding isolated and declare its condition before arranging collection.",
+  intro:
+    "Duvets, quilts and spare linen fill bags quickly, but their condition matters more than their volume. This guide explains how to inspect unwanted bedding in a Dubai home, separate washable covers from filled pieces and prepare clean, dry loads for reuse or collection without spreading moisture, dust or loose fibres.",
+  quickAnswer:
+    "For duvet and bedding disposal in Dubai, inspect every item for moisture, odour, stains, pests and torn filling. Separate removable covers and sheets from filled duvets or protectors, wash only reusable pieces, and pack everything dry. Keep contaminated bedding isolated and declare its condition before arranging collection.",
   body: [
     { kind: "h2", text: "What Belongs in a Bedding Collection?" },
-    { kind: "p", spans: ["Bedding includes more than the top layer on a bed. A household clear-out may include duvet inserts, quilts, blankets, fitted sheets, duvet covers, pillowcases, mattress protectors and fabric bedspreads. Pillows and loose sofa cushions need separate hygiene checks, covered in the ", { text: "cushion and pillow disposal guide", href: "/blog/cushion-and-pillow-disposal-dubai" }, "."] },
-    { kind: "groups", items: [{ label: "Flat linen", text: "Sheets, duvet covers and pillowcases that can be washed, folded and packed compactly." }, { label: "Filled bedding", text: "Duvets, comforters and quilts containing fibre, feather, down or foam layers." }, { label: "Protective layers", text: "Mattress protectors and toppers that need a separate check for stains, crumbling foam or damaged waterproof backing." }, { label: "Decorative layers", text: "Bedspreads and throws that may remain reusable even when the matching filled bedding does not." }] },
+    {
+      kind: "p",
+      spans: [
+        "Bedding includes more than the top layer on a bed. A household clear-out may include duvet inserts, quilts, blankets, fitted sheets, duvet covers, pillowcases, mattress protectors and fabric bedspreads. Pillows and loose sofa cushions need separate hygiene checks, covered in the ",
+        {
+          text: "cushion and pillow disposal guide",
+          href: "/blog/cushion-and-pillow-disposal-dubai",
+        },
+        ".",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Flat linen",
+          text: "Sheets, duvet covers and pillowcases that can be washed, folded and packed compactly.",
+        },
+        {
+          label: "Filled bedding",
+          text: "Duvets, comforters and quilts containing fibre, feather, down or foam layers.",
+        },
+        {
+          label: "Protective layers",
+          text: "Mattress protectors and toppers that need a separate check for stains, crumbling foam or damaged waterproof backing.",
+        },
+        {
+          label: "Decorative layers",
+          text: "Bedspreads and throws that may remain reusable even when the matching filled bedding does not.",
+        },
+      ],
+    },
     { kind: "h2", text: "Inspect Bedding for Moisture, Odour and Pests" },
-    { kind: "p", spans: ["Open each cupboard or storage bag in good light and inspect the seams, corners and filling. Bedding stored under a bed or high in a closed wardrobe can hold humidity after an air-conditioning leak or long summer absence. A dry outer cover does not prove that the filling is dry."] },
-    { kind: "ul", items: ["Smell for mustiness before compressing the item.", "Check seams for loose filling, dark spotting or insect evidence.", "Hold thin linen to the light to find worn areas and small tears.", "Inspect waterproof protectors for peeling or sticky backing.", "Keep suspect items away from clean sheets and upholstered furniture.", "Do not shake damaged filling inside a bedroom or corridor."] },
-    { kind: "p", spans: ["Bedding with suspected pest activity should remain contained and be disclosed before collection. Do not move it through a Dubai tower in an open laundry basket. The ", { text: "infested furniture disposal guide", href: "/blog/bed-bug-infested-furniture-disposal-dubai" }, " explains how isolation protects the route and the rest of the load."] },
+    {
+      kind: "p",
+      spans: [
+        "Open each cupboard or storage bag in good light and inspect the seams, corners and filling. Bedding stored under a bed or high in a closed wardrobe can hold humidity after an air-conditioning leak or long summer absence. A dry outer cover does not prove that the filling is dry.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Smell for mustiness before compressing the item.",
+        "Check seams for loose filling, dark spotting or insect evidence.",
+        "Hold thin linen to the light to find worn areas and small tears.",
+        "Inspect waterproof protectors for peeling or sticky backing.",
+        "Keep suspect items away from clean sheets and upholstered furniture.",
+        "Do not shake damaged filling inside a bedroom or corridor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bedding with suspected pest activity should remain contained and be disclosed before collection. Do not move it through a Dubai tower in an open laundry basket. The ",
+        {
+          text: "infested furniture disposal guide",
+          href: "/blog/bed-bug-infested-furniture-disposal-dubai",
+        },
+        " explains how isolation protects the route and the rest of the load.",
+      ],
+    },
     { kind: "h2", text: "Separate Covers, Fillings and Protectors" },
-    { kind: "table", headers: ["Bedding item", "Main check", "Preparation"], rows: [["Sheet or duvet cover", "Tears, stains and odour", "Wash if reusable, then fold dry"], ["Fibre duvet", "Flattened or clumped filling", "Keep whole and contain torn seams"], ["Feather or down duvet", "Escaping filling and dampness", "Seal tears without shaking"], ["Quilt or bedspread", "Loose stitching and colour transfer", "Fold with a clean layer between pieces"], ["Waterproof protector", "Peeling or sticky backing", "Roll inward and bag separately"], ["Foam topper", "Crumbling or contamination", "Keep intact and declare separately"]], caption: "Flat linen and filled bedding need different checks even when they came from the same bed." },
-    { kind: "p", spans: ["Do not cut a duvet or foam topper to reduce its size. Cutting releases filling, removes any chance of reuse and creates a harder load to control. Remove a cover only when it was designed to come off, then close zips and contain any split seam before the item leaves the room."] },
+    {
+      kind: "table",
+      headers: ["Bedding item", "Main check", "Preparation"],
+      rows: [
+        ["Sheet or duvet cover", "Tears, stains and odour", "Wash if reusable, then fold dry"],
+        ["Fibre duvet", "Flattened or clumped filling", "Keep whole and contain torn seams"],
+        ["Feather or down duvet", "Escaping filling and dampness", "Seal tears without shaking"],
+        [
+          "Quilt or bedspread",
+          "Loose stitching and colour transfer",
+          "Fold with a clean layer between pieces",
+        ],
+        ["Waterproof protector", "Peeling or sticky backing", "Roll inward and bag separately"],
+        ["Foam topper", "Crumbling or contamination", "Keep intact and declare separately"],
+      ],
+      caption:
+        "Flat linen and filled bedding need different checks even when they came from the same bed.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not cut a duvet or foam topper to reduce its size. Cutting releases filling, removes any chance of reuse and creates a harder load to control. Remove a cover only when it was designed to come off, then close zips and contain any split seam before the item leaves the room.",
+      ],
+    },
     { kind: "h2", text: "How to Pack Old Bedding for Collection" },
-    { kind: "ol", items: ["Strip each bed and keep household items separate from hotel or landlord inventory.", "Sort flat linen, filled bedding and protective layers into separate groups.", "Wash only the pieces suitable for reuse and dry them fully.", "Fold sheets and covers into manageable bundles.", "Place torn or shedding filled items in strong sealed bags.", "Keep damp or pest-affected pieces isolated and label the condition.", "Count the bags and photograph the full group for the booking."] },
-    { kind: "image", src: "/blog/duvet-and-bedding-disposal-dubai-seam-check.webp", alt: "Gloved hands checking the seam and filling of a duvet beside its removable cover and a separate fabric collection bag", caption: "Check the inner filling before a duvet is folded or compressed, especially after long storage." },
-    { kind: "p", spans: ["Vacuum bags suit clean bedding that will stay in storage, but they are poor collection packaging for damp or damaged pieces. Compression can hide moisture and make a dense bag split when lifted. Use bags one person can control, and keep every load inside the apartment until the approved service-lift time."] },
+    {
+      kind: "ol",
+      items: [
+        "Strip each bed and keep household items separate from hotel or landlord inventory.",
+        "Sort flat linen, filled bedding and protective layers into separate groups.",
+        "Wash only the pieces suitable for reuse and dry them fully.",
+        "Fold sheets and covers into manageable bundles.",
+        "Place torn or shedding filled items in strong sealed bags.",
+        "Keep damp or pest-affected pieces isolated and label the condition.",
+        "Count the bags and photograph the full group for the booking.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/duvet-and-bedding-disposal-dubai-seam-check.webp",
+      alt: "Gloved hands checking the seam and filling of a duvet beside its removable cover and a separate fabric collection bag",
+      caption:
+        "Check the inner filling before a duvet is folded or compressed, especially after long storage.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Vacuum bags suit clean bedding that will stay in storage, but they are poor collection packaging for damp or damaged pieces. Compression can hide moisture and make a dense bag split when lifted. Use bags one person can control, and keep every load inside the apartment until the approved service-lift time.",
+      ],
+    },
     { kind: "h2", text: "Can Duvets and Bed Linen Be Donated or Recycled?" },
-    { kind: "p", spans: ["Clean flat linen has the best chance of reuse, but acceptance rules vary and should be confirmed before delivery. Used filled bedding and mattress protectors face stricter hygiene checks. Never place stained, damp, odorous or pest-affected material in a donation bag."] },
-    { kind: "p", spans: ["Textile routes do not all accept complete duvets, waterproof layers or foam toppers. Keep materials separate where they detach without cutting, then describe them accurately. The ", { text: "textile recycling guide", href: "/blog/textile-recycling-dubai" }, " explains why clean fabric, mixed filling and contaminated textiles cannot be treated as one stream."] },
+    {
+      kind: "p",
+      spans: [
+        "Clean flat linen has the best chance of reuse, but acceptance rules vary and should be confirmed before delivery. Used filled bedding and mattress protectors face stricter hygiene checks. Never place stained, damp, odorous or pest-affected material in a donation bag.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Textile routes do not all accept complete duvets, waterproof layers or foam toppers. Keep materials separate where they detach without cutting, then describe them accurately. The ",
+        { text: "textile recycling guide", href: "/blog/textile-recycling-dubai" },
+        " explains why clean fabric, mixed filling and contaminated textiles cannot be treated as one stream.",
+      ],
+    },
     { kind: "h2", text: "Plan Bedding Collection From a Dubai Home" },
-    { kind: "p", spans: ["In a Dubai Marina apartment, several light bedding bags can occupy more lift and vehicle space than their weight suggests. Share the bag count, the largest filled item, the floor and service-lift details. Do not leave soft bags in a refuse room where they can absorb spills or block access."] },
-    { kind: "p", spans: ["Villa households in JVC or Dubai Hills Estate may clear guest rooms, domestic staff rooms and seasonal bedding together. Label each group before it reaches the entrance, and keep clean reusable linen apart from anything stored in a humid garage. Bedding can join a wider ", { text: "house clearance collection", href: "/services/house-clearance-dubai" }, " when every bag and condition is declared."] },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai Marina apartment, several light bedding bags can occupy more lift and vehicle space than their weight suggests. Share the bag count, the largest filled item, the floor and service-lift details. Do not leave soft bags in a refuse room where they can absorb spills or block access.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa households in JVC or Dubai Hills Estate may clear guest rooms, domestic staff rooms and seasonal bedding together. Label each group before it reaches the entrance, and keep clean reusable linen apart from anything stored in a humid garage. Bedding can join a wider ",
+        { text: "house clearance collection", href: "/services/house-clearance-dubai" },
+        " when every bag and condition is declared.",
+      ],
+    },
   ],
-  keyTakeaways: ["Inspect flat linen and filled bedding separately.", "Pack only fully dry bedding with clean reusable items.", "Do not cut duvets or foam toppers to reduce volume.", "Declare dampness, pests and loose filling before collection."],
+  keyTakeaways: [
+    "Inspect flat linen and filled bedding separately.",
+    "Pack only fully dry bedding with clean reusable items.",
+    "Do not cut duvets or foam toppers to reduce volume.",
+    "Declare dampness, pests and loose filling before collection.",
+  ],
   faqs: [
-    { q: "Can you collect one old duvet in Dubai?", a: "Yes. Share the duvet size, filling, condition and access details so it can be collected alone or with other declared household items." },
-    { q: "Should I wash a duvet before disposal?", a: "Wash it only if it is hygienic, the care label allows it and you intend to offer it for reuse. Do not wash pest-affected, badly damaged or waterlogged filling at home." },
-    { q: "Can an old duvet go in textile recycling?", a: "It depends on the receiving textile route. Complete duvets contain mixed filling and fabric, so confirm acceptance instead of placing one in a clothing-only bin." },
-    { q: "What should I do with damp bedding?", a: "Keep damp bedding separate, contain it without compressing it and disclose the moisture before collection. Do not mix it with clean sheets or store it in a shared corridor." },
-    { q: "Can mattress protectors leave with the bedding?", a: "Yes. Pack them separately and identify waterproof backing, foam layers, stains or peeling material so they are not mistaken for ordinary flat linen." },
-    { q: "Can hotel or holiday-home bedding be collected in bulk?", a: "Yes, after ownership and inventory are confirmed. Provide counts by item type, condition, bag quantity, loading access and the agreed collection window." },
+    {
+      q: "Can you collect one old duvet in Dubai?",
+      a: "Yes. Share the duvet size, filling, condition and access details so it can be collected alone or with other declared household items.",
+    },
+    {
+      q: "Should I wash a duvet before disposal?",
+      a: "Wash it only if it is hygienic, the care label allows it and you intend to offer it for reuse. Do not wash pest-affected, badly damaged or waterlogged filling at home.",
+    },
+    {
+      q: "Can an old duvet go in textile recycling?",
+      a: "It depends on the receiving textile route. Complete duvets contain mixed filling and fabric, so confirm acceptance instead of placing one in a clothing-only bin.",
+    },
+    {
+      q: "What should I do with damp bedding?",
+      a: "Keep damp bedding separate, contain it without compressing it and disclose the moisture before collection. Do not mix it with clean sheets or store it in a shared corridor.",
+    },
+    {
+      q: "Can mattress protectors leave with the bedding?",
+      a: "Yes. Pack them separately and identify waterproof backing, foam layers, stains or peeling material so they are not mistaken for ordinary flat linen.",
+    },
+    {
+      q: "Can hotel or holiday-home bedding be collected in bulk?",
+      a: "Yes, after ownership and inventory are confirmed. Provide counts by item type, condition, bag quantity, loading access and the agreed collection window.",
+    },
   ],
-  finalThoughts: [["Bedding clears safely when dry flat linen, filled pieces and protective layers stay separate. Inspect first, contain loose or affected material, then book enough space for the real bag volume rather than judging the load by weight."]],
-  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us photos of the bedding groups, bag count, condition and property access to arrange collection from your Dubai home."]] },
-  relatedServices: [{ anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "JVC", slug: "jvc" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "Downtown Dubai", slug: "downtown-dubai" }],
-  relatedArticles: ["cushion-and-pillow-disposal-dubai", "textile-recycling-dubai", "decluttering-a-bedroom-dubai"],
+  finalThoughts: [
+    [
+      "Bedding clears safely when dry flat linen, filled pieces and protective layers stay separate. Inspect first, contain loose or affected material, then book enough space for the real bag volume rather than judging the load by weight.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the bedding groups, bag count, condition and property access to arrange collection from your Dubai home.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "cushion-and-pillow-disposal-dubai",
+    "textile-recycling-dubai",
+    "decluttering-a-bedroom-dubai",
+  ],
 };
 
 export const cutleryAndKitchenUtensilDisposalDubai: BlogPost = {
   slug: "cutlery-and-kitchen-utensil-disposal-dubai",
   title: "Cutlery and Kitchen Utensil Disposal Dubai",
-  excerpt: "How to sort old cutlery, serving tools and cooking utensils in Dubai by condition and material, protect sharp or broken pieces and pack reusable sets.",
+  excerpt:
+    "How to sort old cutlery, serving tools and cooking utensils in Dubai by condition and material, protect sharp or broken pieces and pack reusable sets.",
   seoTitle: "Cutlery & Kitchen Utensil Disposal Dubai | Pickup",
-  seoDescription: "Dispose of old cutlery and kitchen utensils in Dubai safely. Sort metal, wood and silicone tools, contain sharp pieces and pack reusable sets for collection.",
+  seoDescription:
+    "Dispose of old cutlery and kitchen utensils in Dubai safely. Sort metal, wood and silicone tools, contain sharp pieces and pack reusable sets for collection.",
   featuredImage: "/blog/cutlery-and-kitchen-utensil-disposal-dubai-featured.webp",
-  featuredImageAlt: "Stainless-steel cutlery, wooden spoons, silicone spatulas, a ladle, whisk and tongs sorted by material on a kitchen counter",
+  featuredImageAlt:
+    "Stainless-steel cutlery, wooden spoons, silicone spatulas, a ladle, whisk and tongs sorted by material on a kitchen counter",
   category: "Waste Disposal",
-  tags: ["cutlery disposal Dubai", "kitchen utensil disposal Dubai", "old kitchen tools collection"],
+  tags: [
+    "cutlery disposal Dubai",
+    "kitchen utensil disposal Dubai",
+    "old kitchen tools collection",
+  ],
   authorId: "editorial-team",
   publishedAt: "2026-10-24",
   updatedAt: "2026-10-24",
-  intro: "Cutlery drawers hide mixed materials, loose blades and tools that no longer work as a set. This guide explains how to sort unwanted forks, spoons, table knives, serving pieces and cooking utensils in a Dubai kitchen, protect damaged edges and keep useful sets together for reuse or collection.",
-  quickAnswer: "For cutlery and kitchen-utensil disposal in Dubai, empty and clean every drawer, then sort tools by condition and material. Keep complete reusable sets together, separate metal from wood and silicone, and place bent, broken or sharp pieces in a rigid labelled container. Declare knives and damaged tools before collection.",
+  intro:
+    "Cutlery drawers hide mixed materials, loose blades and tools that no longer work as a set. This guide explains how to sort unwanted forks, spoons, table knives, serving pieces and cooking utensils in a Dubai kitchen, protect damaged edges and keep useful sets together for reuse or collection.",
+  quickAnswer:
+    "For cutlery and kitchen-utensil disposal in Dubai, empty and clean every drawer, then sort tools by condition and material. Keep complete reusable sets together, separate metal from wood and silicone, and place bent, broken or sharp pieces in a rigid labelled container. Declare knives and damaged tools before collection.",
   body: [
     { kind: "h2", text: "Which Cutlery and Utensils Need Separate Sorting?" },
-    { kind: "p", spans: ["A kitchen drawer can contain stainless-steel cutlery, plated serving pieces, wooden spoons, silicone spatulas, plastic measures and metal tools with rubber handles. Treat the drawer as a mixed load, not a bag of scrap. Pots, pans and glass lids belong in the separate ", { text: "cookware disposal guide", href: "/blog/cookware-disposal-dubai" }, "."] },
-    { kind: "groups", items: [{ label: "Table cutlery", text: "Forks, spoons and blunt table knives that are easiest to reuse as matching sets." }, { label: "Serving tools", text: "Salad servers, cake slices, tongs and ladles with wide or projecting ends." }, { label: "Cooking tools", text: "Spatulas, whisks, peelers, graters and turners that need a condition and sharp-edge check." }, { label: "Small accessories", text: "Measuring spoons, clips, openers and loose attachments that can escape an open box." }] },
+    {
+      kind: "p",
+      spans: [
+        "A kitchen drawer can contain stainless-steel cutlery, plated serving pieces, wooden spoons, silicone spatulas, plastic measures and metal tools with rubber handles. Treat the drawer as a mixed load, not a bag of scrap. Pots, pans and glass lids belong in the separate ",
+        { text: "cookware disposal guide", href: "/blog/cookware-disposal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Table cutlery",
+          text: "Forks, spoons and blunt table knives that are easiest to reuse as matching sets.",
+        },
+        {
+          label: "Serving tools",
+          text: "Salad servers, cake slices, tongs and ladles with wide or projecting ends.",
+        },
+        {
+          label: "Cooking tools",
+          text: "Spatulas, whisks, peelers, graters and turners that need a condition and sharp-edge check.",
+        },
+        {
+          label: "Small accessories",
+          text: "Measuring spoons, clips, openers and loose attachments that can escape an open box.",
+        },
+      ],
+    },
     { kind: "h2", text: "Check Condition Before Material" },
-    { kind: "p", spans: ["A complete steel set with light surface marks may remain useful, while one cracked plastic handle can make an otherwise sound tool unsafe. Check every joint, rivet, tine and edge. Food residue and oil should be removed before a reuse or recovery decision is made."] },
-    { kind: "ul", items: ["Keep matching forks, spoons and table knives as one counted set.", "Discard utensils with loose heads, split handles or exposed wire.", "Set aside graters, peelers and skewers for rigid containment.", "Check wooden tools for deep cracks, scorching and absorbed odour.", "Keep powered gadgets and their blades outside the utensil box.", "Bag small detachable parts so they cannot fall through the carton." ] },
-    { kind: "p", spans: ["Do not test a loose handle by twisting it hard. A corroded rivet or split moulded grip can fail without warning. Photograph uncertain pieces on the counter and state whether the group includes pointed skewers, graters or cutting tools."] },
+    {
+      kind: "p",
+      spans: [
+        "A complete steel set with light surface marks may remain useful, while one cracked plastic handle can make an otherwise sound tool unsafe. Check every joint, rivet, tine and edge. Food residue and oil should be removed before a reuse or recovery decision is made.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Keep matching forks, spoons and table knives as one counted set.",
+        "Discard utensils with loose heads, split handles or exposed wire.",
+        "Set aside graters, peelers and skewers for rigid containment.",
+        "Check wooden tools for deep cracks, scorching and absorbed odour.",
+        "Keep powered gadgets and their blades outside the utensil box.",
+        "Bag small detachable parts so they cannot fall through the carton.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not test a loose handle by twisting it hard. A corroded rivet or split moulded grip can fail without warning. Photograph uncertain pieces on the counter and state whether the group includes pointed skewers, graters or cutting tools.",
+      ],
+    },
     { kind: "h2", text: "Sort Kitchen Tools by Material" },
-    { kind: "table", headers: ["Material or tool", "Common issue", "Preparation"], rows: [["Stainless-steel cutlery", "Mixed patterns or bent tines", "Group sound sets; contain bent pieces"], ["Plated serving pieces", "Flaking finish or uncertain value", "Keep separate and inspect marks"], ["Wood or bamboo", "Cracks, scorching or odour", "Keep dry; do not mix with metal"], ["Silicone tool", "Torn edge or loose core", "Keep intact for assessment"], ["Grater or peeler", "Exposed cutting edge", "Use a rigid divided container"], ["Whisk or tongs", "Projecting wire or failed spring", "Close or wrap the working end"]], caption: "Condition comes first, then material determines how each utensil is grouped." },
-    { kind: "p", spans: ["Metal recovery may be possible for a larger clean batch, but coated handles, adhesives and mixed heads complicate sorting. Do not burn handles off or cut tools apart at home. Small loose metal can also disappear during mechanical sorting, so a receiver may set different rules from those used for larger scrap pieces."] },
+    {
+      kind: "table",
+      headers: ["Material or tool", "Common issue", "Preparation"],
+      rows: [
+        [
+          "Stainless-steel cutlery",
+          "Mixed patterns or bent tines",
+          "Group sound sets; contain bent pieces",
+        ],
+        [
+          "Plated serving pieces",
+          "Flaking finish or uncertain value",
+          "Keep separate and inspect marks",
+        ],
+        ["Wood or bamboo", "Cracks, scorching or odour", "Keep dry; do not mix with metal"],
+        ["Silicone tool", "Torn edge or loose core", "Keep intact for assessment"],
+        ["Grater or peeler", "Exposed cutting edge", "Use a rigid divided container"],
+        ["Whisk or tongs", "Projecting wire or failed spring", "Close or wrap the working end"],
+      ],
+      caption: "Condition comes first, then material determines how each utensil is grouped.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Metal recovery may be possible for a larger clean batch, but coated handles, adhesives and mixed heads complicate sorting. Do not burn handles off or cut tools apart at home. Small loose metal can also disappear during mechanical sorting, so a receiver may set different rules from those used for larger scrap pieces.",
+      ],
+    },
     { kind: "h2", text: "How to Pack Cutlery and Utensils Safely" },
-    { kind: "ol", items: ["Empty drawers, countertop holders and dishwasher baskets completely.", "Wash away food and grease, then dry every piece.", "Match complete sets and count them before boxing.", "Separate sharp, pointed and broken tools from ordinary cutlery.", "Wrap working ends and place risky pieces in a rigid divided box.", "Bundle long ladles, whisks and tongs so they cannot project.", "Label the box and tell the collection team what it contains."] },
-    { kind: "image", src: "/blog/cutlery-and-kitchen-utensil-disposal-dubai-safe-packing.webp", alt: "Gloved hands wrapping damaged metal utensils while intact cutlery sits in a divided box and wooden tools remain separate", caption: "A shallow rigid box keeps sharp or projecting utensil ends visible and controlled." },
-    { kind: "p", spans: ["Do not put loose utensils in a thin shopping bag. A fork, skewer or broken whisk wire can pierce it during the walk to a service lift. Keep the box light enough for one person to hold level, with the risky pieces unable to shift toward the sides."] },
+    {
+      kind: "ol",
+      items: [
+        "Empty drawers, countertop holders and dishwasher baskets completely.",
+        "Wash away food and grease, then dry every piece.",
+        "Match complete sets and count them before boxing.",
+        "Separate sharp, pointed and broken tools from ordinary cutlery.",
+        "Wrap working ends and place risky pieces in a rigid divided box.",
+        "Bundle long ladles, whisks and tongs so they cannot project.",
+        "Label the box and tell the collection team what it contains.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/cutlery-and-kitchen-utensil-disposal-dubai-safe-packing.webp",
+      alt: "Gloved hands wrapping damaged metal utensils while intact cutlery sits in a divided box and wooden tools remain separate",
+      caption: "A shallow rigid box keeps sharp or projecting utensil ends visible and controlled.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not put loose utensils in a thin shopping bag. A fork, skewer or broken whisk wire can pierce it during the walk to a service lift. Keep the box light enough for one person to hold level, with the risky pieces unable to shift toward the sides.",
+      ],
+    },
     { kind: "h2", text: "Reuse, Donation and Material Recovery" },
-    { kind: "p", spans: ["Reuse suits clean, complete tools that perform their original job safely. Count matching place settings and secure them together so a useful set does not arrive as loose singles. Disclose plating wear, stains or missing pieces instead of hiding them at the bottom of a box."] },
-    { kind: "p", spans: ["Bent steel and damaged all-metal tools may have a recovery route when kept apart from wood, silicone and plastic. A planned ", { text: "scrap metal collection", href: "/blog/scrap-metal-removal-dubai" }, " can assess them as part of a larger declared household metal group. A few mixed utensils should not be presented as clean scrap without checking the receiver's acceptance rules."] },
+    {
+      kind: "p",
+      spans: [
+        "Reuse suits clean, complete tools that perform their original job safely. Count matching place settings and secure them together so a useful set does not arrive as loose singles. Disclose plating wear, stains or missing pieces instead of hiding them at the bottom of a box.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bent steel and damaged all-metal tools may have a recovery route when kept apart from wood, silicone and plastic. A planned ",
+        { text: "scrap metal collection", href: "/blog/scrap-metal-removal-dubai" },
+        " can assess them as part of a larger declared household metal group. A few mixed utensils should not be presented as clean scrap without checking the receiver's acceptance rules.",
+      ],
+    },
     { kind: "h2", text: "Kitchen Clear-Out Collection in Dubai" },
-    { kind: "p", spans: ["Sort drawers before the final day of a Dubai Marina or Business Bay move-out. Keep one working place setting and the tools needed for the last meal, then pack the rest. That avoids boxing wet cutlery straight from the dishwasher or leaving a sharp mixed drawer for the handover morning."] },
-    { kind: "p", spans: ["Cutlery can join a wider ", { text: "junk removal collection", href: "/services/junk-removal-dubai" }, " with cookware, crockery and small household goods when each box is declared. Send photos, the box count, floor level and lift details, and identify any knives or broken metal separately even when they are fully wrapped."] },
+    {
+      kind: "p",
+      spans: [
+        "Sort drawers before the final day of a Dubai Marina or Business Bay move-out. Keep one working place setting and the tools needed for the last meal, then pack the rest. That avoids boxing wet cutlery straight from the dishwasher or leaving a sharp mixed drawer for the handover morning.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cutlery can join a wider ",
+        { text: "junk removal collection", href: "/services/junk-removal-dubai" },
+        " with cookware, crockery and small household goods when each box is declared. Send photos, the box count, floor level and lift details, and identify any knives or broken metal separately even when they are fully wrapped.",
+      ],
+    },
   ],
-  keyTakeaways: ["Sort utensils by condition before material.", "Keep complete reusable cutlery sets together.", "Use a rigid box for graters, skewers and broken tools.", "Declare sharp and powered items separately."],
+  keyTakeaways: [
+    "Sort utensils by condition before material.",
+    "Keep complete reusable cutlery sets together.",
+    "Use a rigid box for graters, skewers and broken tools.",
+    "Declare sharp and powered items separately.",
+  ],
   faqs: [
-    { q: "Can old stainless-steel cutlery be recycled in Dubai?", a: "Some clean all-metal cutlery may suit material recovery, but small pieces and mixed handles affect acceptance. Keep it separate and confirm the receiving route." },
-    { q: "Can kitchen knives go in the same box as cutlery?", a: "No. Wrap each blade, use a rigid container and declare knives separately so nobody reaches into a mixed box without warning." },
-    { q: "Should wooden spoons be donated?", a: "Only if they are clean, odour-free and free from deep cracks, scorching or splinters. Worn porous tools should not be passed to another kitchen." },
-    { q: "Can you collect one box of kitchen utensils?", a: "Yes. Share a photo, the box size, whether it contains sharp pieces and the property access so the pickup can be planned." },
-    { q: "What should I do with a broken metal whisk?", a: "Close or wrap the wire end and place the whisk in a rigid box. A projecting wire can pierce a bag or injure someone handling a mixed load." },
-    { q: "Can cutlery leave with old pots and crockery?", a: "Yes, when the groups are packed separately and declared. Dense metal, fragile glass or ceramic and sharp tools should not move loose in one carton." },
+    {
+      q: "Can old stainless-steel cutlery be recycled in Dubai?",
+      a: "Some clean all-metal cutlery may suit material recovery, but small pieces and mixed handles affect acceptance. Keep it separate and confirm the receiving route.",
+    },
+    {
+      q: "Can kitchen knives go in the same box as cutlery?",
+      a: "No. Wrap each blade, use a rigid container and declare knives separately so nobody reaches into a mixed box without warning.",
+    },
+    {
+      q: "Should wooden spoons be donated?",
+      a: "Only if they are clean, odour-free and free from deep cracks, scorching or splinters. Worn porous tools should not be passed to another kitchen.",
+    },
+    {
+      q: "Can you collect one box of kitchen utensils?",
+      a: "Yes. Share a photo, the box size, whether it contains sharp pieces and the property access so the pickup can be planned.",
+    },
+    {
+      q: "What should I do with a broken metal whisk?",
+      a: "Close or wrap the wire end and place the whisk in a rigid box. A projecting wire can pierce a bag or injure someone handling a mixed load.",
+    },
+    {
+      q: "Can cutlery leave with old pots and crockery?",
+      a: "Yes, when the groups are packed separately and declared. Dense metal, fragile glass or ceramic and sharp tools should not move loose in one carton.",
+    },
   ],
-  finalThoughts: [["A kitchen drawer becomes manageable once reusable sets, mixed-material tools and sharp pieces take separate routes. Clean the items, contain every risky edge and describe the box accurately before it joins the wider household collection."]],
-  cta: { heading: "Schedule a Pickup", paragraphs: [["WhatsApp Us photos of the utensil groups, packed boxes, sharp items and building access to schedule a Dubai household pickup."]] },
-  relatedServices: [{ anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "Business Bay", slug: "business-bay" }, { anchor: "Downtown Dubai", slug: "downtown-dubai" }, { anchor: "JLT", slug: "jlt" }],
-  relatedArticles: ["cookware-disposal-dubai", "crockery-and-glassware-disposal-dubai", "decluttering-a-kitchen-dubai"],
+  finalThoughts: [
+    [
+      "A kitchen drawer becomes manageable once reusable sets, mixed-material tools and sharp pieces take separate routes. Clean the items, contain every risky edge and describe the box accurately before it joins the wider household collection.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the utensil groups, packed boxes, sharp items and building access to schedule a Dubai household pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "cookware-disposal-dubai",
+    "crockery-and-glassware-disposal-dubai",
+    "decluttering-a-kitchen-dubai",
+  ],
 };
 
 export const homeDecorAndOrnamentDisposalDubai: BlogPost = {
   slug: "home-decor-and-ornament-disposal-dubai",
   title: "Home Decor and Ornament Disposal Dubai",
-  excerpt: "How to sort, value, wrap and remove unwanted vases, candleholders, sculptures and decorative objects from a Dubai home without losing keepsakes or breaking fragile pieces.",
+  excerpt:
+    "How to sort, value, wrap and remove unwanted vases, candleholders, sculptures and decorative objects from a Dubai home without losing keepsakes or breaking fragile pieces.",
   seoTitle: "Home Decor & Ornament Disposal Dubai | Safe Pickup",
-  seoDescription: "Dispose of home decor and ornaments in Dubai safely. Check ownership and value, separate fragile materials, protect keepsakes and pack pieces for collection.",
+  seoDescription:
+    "Dispose of home decor and ornaments in Dubai safely. Check ownership and value, separate fragile materials, protect keepsakes and pack pieces for collection.",
   featuredImage: "/blog/home-decor-and-ornament-disposal-dubai-featured.webp",
-  featuredImageAlt: "Ceramic vase, metal candleholder, wooden sculpture, decorative bowl and glass ornament sorted beside padded boxes in a living room",
+  featuredImageAlt:
+    "Ceramic vase, metal candleholder, wooden sculpture, decorative bowl and glass ornament sorted beside padded boxes in a living room",
   category: "House Clearance",
   tags: ["home decor disposal Dubai", "ornament disposal Dubai", "decorative item collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-24",
   updatedAt: "2026-10-24",
-  intro: "Small decorative objects need more checking than their size suggests. This guide explains how to sort unwanted vases, candleholders, bowls, sculptures and ornaments in a Dubai home, confirm ownership and possible value, protect fragile materials and prepare complete boxes for reuse or collection.",
-  quickAnswer: "For home-decor and ornament disposal in Dubai, confirm ownership and possible value before packing anything. Sort pieces by material and condition, keep sentimental or signed objects aside, wrap fragile ceramics and glass individually, and use divided rigid boxes. Declare cracked glazing, sharp edges and unusually heavy stone or metal items.",
+  intro:
+    "Small decorative objects need more checking than their size suggests. This guide explains how to sort unwanted vases, candleholders, bowls, sculptures and ornaments in a Dubai home, confirm ownership and possible value, protect fragile materials and prepare complete boxes for reuse or collection.",
+  quickAnswer:
+    "For home-decor and ornament disposal in Dubai, confirm ownership and possible value before packing anything. Sort pieces by material and condition, keep sentimental or signed objects aside, wrap fragile ceramics and glass individually, and use divided rigid boxes. Declare cracked glazing, sharp edges and unusually heavy stone or metal items.",
   body: [
     { kind: "h2", text: "Which Decorative Items Belong in This Guide?" },
-    { kind: "p", spans: ["This guide covers loose objects that sit on shelves, consoles, tables and window ledges. It includes vases, bowls, candleholders, bookends, small sculptures, artificial arrangements and decorative containers. Framed prints and canvases belong in the ", { text: "picture-frame and wall-art guide", href: "/blog/picture-frame-and-wall-art-disposal-dubai" }, ", while mirrors and glass furniture need their own handling plan."] },
-    { kind: "groups", items: [{ label: "Fragile décor", text: "Ceramic, porcelain and glass pieces that need individual wrapping and upright packing." }, { label: "Dense décor", text: "Stone, cast metal and heavy bookends that can overload a large mixed box." }, { label: "Natural materials", text: "Wood, basketry and shell pieces that may crack, shed or carry dust from storage." }, { label: "Mixed pieces", text: "Objects combining glass, metal, fabric, batteries or glued components that should stay intact for assessment." }] },
+    {
+      kind: "p",
+      spans: [
+        "This guide covers loose objects that sit on shelves, consoles, tables and window ledges. It includes vases, bowls, candleholders, bookends, small sculptures, artificial arrangements and decorative containers. Framed prints and canvases belong in the ",
+        {
+          text: "picture-frame and wall-art guide",
+          href: "/blog/picture-frame-and-wall-art-disposal-dubai",
+        },
+        ", while mirrors and glass furniture need their own handling plan.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Fragile décor",
+          text: "Ceramic, porcelain and glass pieces that need individual wrapping and upright packing.",
+        },
+        {
+          label: "Dense décor",
+          text: "Stone, cast metal and heavy bookends that can overload a large mixed box.",
+        },
+        {
+          label: "Natural materials",
+          text: "Wood, basketry and shell pieces that may crack, shed or carry dust from storage.",
+        },
+        {
+          label: "Mixed pieces",
+          text: "Objects combining glass, metal, fabric, batteries or glued components that should stay intact for assessment.",
+        },
+      ],
+    },
     { kind: "h2", text: "Check Ownership, Meaning and Value First" },
-    { kind: "p", spans: ["A decorative piece can be easy to replace and still matter to someone in the household. Check the underside, base and original box for a maker's mark, signature, edition number, gift note or family label. In a furnished rental, compare every object with the inventory before placing it in a clearance box."] },
-    { kind: "ul", items: ["Set aside family keepsakes and gifts before sorting by material.", "Photograph signatures, labels and maker's marks.", "Keep pairs and complete decorative sets together.", "Check lidded jars, boxes and bowls for jewellery, keys or documents.", "Ask for an appraisal when age, authorship or value is uncertain.", "Do not clean a potentially valuable piece with abrasive products." ] },
-    { kind: "p", spans: ["Do not use a junk collection as an appraisal. A signed, numbered, inherited or apparently handmade object should pause outside the load until its owner decides what happens next. The ", { text: "guide to valuing items before a clearance", href: "/blog/valuing-items-before-house-clearance-dubai" }, " gives a practical record-first process."] },
+    {
+      kind: "p",
+      spans: [
+        "A decorative piece can be easy to replace and still matter to someone in the household. Check the underside, base and original box for a maker's mark, signature, edition number, gift note or family label. In a furnished rental, compare every object with the inventory before placing it in a clearance box.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Set aside family keepsakes and gifts before sorting by material.",
+        "Photograph signatures, labels and maker's marks.",
+        "Keep pairs and complete decorative sets together.",
+        "Check lidded jars, boxes and bowls for jewellery, keys or documents.",
+        "Ask for an appraisal when age, authorship or value is uncertain.",
+        "Do not clean a potentially valuable piece with abrasive products.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not use a junk collection as an appraisal. A signed, numbered, inherited or apparently handmade object should pause outside the load until its owner decides what happens next. The ",
+        {
+          text: "guide to valuing items before a clearance",
+          href: "/blog/valuing-items-before-house-clearance-dubai",
+        },
+        " gives a practical record-first process.",
+      ],
+    },
     { kind: "h2", text: "Sort Ornaments by Material and Risk" },
-    { kind: "table", headers: ["Object", "Main risk", "Preparation"], rows: [["Ceramic vase or bowl", "Chipped rim or hidden hairline crack", "Wrap alone and keep upright"], ["Glass ornament", "Sharp break and pressure damage", "Use a divided rigid box"], ["Metal candleholder", "Weight, wax and projecting arms", "Remove wax and wrap the arms"], ["Stone bookend", "Dense weight in one corner", "Use a small strong box"], ["Wooden sculpture", "Loose joint or fine projection", "Pad the outline without forcing it"], ["Battery-lit décor", "Hidden cells and corrosion", "Remove accessible batteries and bag them separately"]], caption: "The safest box groups compatible materials and weights, not objects from the same shelf." },
-    { kind: "p", spans: ["A large carton full of small ornaments becomes heavy and unstable before it looks full. Dense stone or metal pieces belong in small boxes. Lightweight wood and basketry can share a larger carton only when sharp projections and loose fibres are controlled."] },
+    {
+      kind: "table",
+      headers: ["Object", "Main risk", "Preparation"],
+      rows: [
+        [
+          "Ceramic vase or bowl",
+          "Chipped rim or hidden hairline crack",
+          "Wrap alone and keep upright",
+        ],
+        ["Glass ornament", "Sharp break and pressure damage", "Use a divided rigid box"],
+        ["Metal candleholder", "Weight, wax and projecting arms", "Remove wax and wrap the arms"],
+        ["Stone bookend", "Dense weight in one corner", "Use a small strong box"],
+        [
+          "Wooden sculpture",
+          "Loose joint or fine projection",
+          "Pad the outline without forcing it",
+        ],
+        [
+          "Battery-lit décor",
+          "Hidden cells and corrosion",
+          "Remove accessible batteries and bag them separately",
+        ],
+      ],
+      caption:
+        "The safest box groups compatible materials and weights, not objects from the same shelf.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A large carton full of small ornaments becomes heavy and unstable before it looks full. Dense stone or metal pieces belong in small boxes. Lightweight wood and basketry can share a larger carton only when sharp projections and loose fibres are controlled.",
+      ],
+    },
     { kind: "h2", text: "How to Wrap and Pack Decorative Objects" },
-    { kind: "ol", items: ["Clear one shelf at a time and confirm every object's owner.", "Photograph each fragile or marked piece before wrapping.", "Remove loose lids, accessible batteries and detachable stands.", "Wrap each ceramic or glass item on its own.", "Line a rigid box and add dividers between pieces.", "Put dense objects in small boxes and fill empty movement gaps.", "Label the material, quantity and any existing damage." ] },
-    { kind: "image", src: "/blog/home-decor-and-ornament-disposal-dubai-fragile-packing.webp", alt: "Gloved hands wrapping a ceramic vase and placing it upright in a divided box beside metal and wooden decorative objects", caption: "Individual wrapping and rigid dividers stop one ornament from striking the next during a lift journey." },
-    { kind: "p", spans: ["Do not close a box until you can lift it level without the base flexing. Keep the heaviest pieces low and leave handles or delicate projections free from pressure. If glass is already cracked, support the whole object, identify the damage on the box and keep it separate from reusable décor."] },
+    {
+      kind: "ol",
+      items: [
+        "Clear one shelf at a time and confirm every object's owner.",
+        "Photograph each fragile or marked piece before wrapping.",
+        "Remove loose lids, accessible batteries and detachable stands.",
+        "Wrap each ceramic or glass item on its own.",
+        "Line a rigid box and add dividers between pieces.",
+        "Put dense objects in small boxes and fill empty movement gaps.",
+        "Label the material, quantity and any existing damage.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/home-decor-and-ornament-disposal-dubai-fragile-packing.webp",
+      alt: "Gloved hands wrapping a ceramic vase and placing it upright in a divided box beside metal and wooden decorative objects",
+      caption:
+        "Individual wrapping and rigid dividers stop one ornament from striking the next during a lift journey.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not close a box until you can lift it level without the base flexing. Keep the heaviest pieces low and leave handles or delicate projections free from pressure. If glass is already cracked, support the whole object, identify the damage on the box and keep it separate from reusable décor.",
+      ],
+    },
     { kind: "h2", text: "Reuse, Donation or Collection" },
-    { kind: "p", spans: ["Clean, complete décor with no sharp damage may suit resale, donation or a direct handover. Photograph the object in daylight, state its dimensions and material, and keep any matching stand, lid or packaging with it. A complete set is easier for another household to understand and use."] },
-    { kind: "p", spans: ["Cracked ceramics, damaged glass and glued mixed-material ornaments are poor donation candidates. Keep them intact unless loose shards must be contained. Decorative glass does not automatically belong in a bottle-and-jar stream; the ", { text: "glass recycling guide", href: "/blog/glass-recycling-dubai" }, " explains why composition and form matter."] },
+    {
+      kind: "p",
+      spans: [
+        "Clean, complete décor with no sharp damage may suit resale, donation or a direct handover. Photograph the object in daylight, state its dimensions and material, and keep any matching stand, lid or packaging with it. A complete set is easier for another household to understand and use.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cracked ceramics, damaged glass and glued mixed-material ornaments are poor donation candidates. Keep them intact unless loose shards must be contained. Decorative glass does not automatically belong in a bottle-and-jar stream; the ",
+        { text: "glass recycling guide", href: "/blog/glass-recycling-dubai" },
+        " explains why composition and form matter.",
+      ],
+    },
     { kind: "h2", text: "Plan Decor Collection From a Dubai Property" },
-    { kind: "p", spans: ["In Downtown Dubai and Dubai Marina apartments, pack ornaments before furniture starts moving. Empty shelves reduce the chance of a piece being knocked down while a console or cabinet crosses the room. Keep labelled boxes inside the unit until the service-lift slot, not along a public corridor."] },
-    { kind: "p", spans: ["Villa clearances in Jumeirah or Palm Jumeirah may include décor from several rooms and outdoor areas. Keep sun-heated metal, dusty terrace pieces and clean indoor objects in separate groups. A planned ", { text: "house clearance service", href: "/services/house-clearance-dubai" }, " can collect the packed boxes with declared loose furniture once the keep and appraisal groups are out of the route."] },
+    {
+      kind: "p",
+      spans: [
+        "In Downtown Dubai and Dubai Marina apartments, pack ornaments before furniture starts moving. Empty shelves reduce the chance of a piece being knocked down while a console or cabinet crosses the room. Keep labelled boxes inside the unit until the service-lift slot, not along a public corridor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa clearances in Jumeirah or Palm Jumeirah may include décor from several rooms and outdoor areas. Keep sun-heated metal, dusty terrace pieces and clean indoor objects in separate groups. A planned ",
+        { text: "house clearance service", href: "/services/house-clearance-dubai" },
+        " can collect the packed boxes with declared loose furniture once the keep and appraisal groups are out of the route.",
+      ],
+    },
   ],
-  keyTakeaways: ["Confirm ownership and possible value before packing.", "Keep complete sets, lids and stands together.", "Separate fragile objects from dense stone or metal pieces.", "Use rigid divided boxes and declare existing damage."],
+  keyTakeaways: [
+    "Confirm ownership and possible value before packing.",
+    "Keep complete sets, lids and stands together.",
+    "Separate fragile objects from dense stone or metal pieces.",
+    "Use rigid divided boxes and declare existing damage.",
+  ],
   faqs: [
-    { q: "Can you collect boxes of ornaments from a Dubai apartment?", a: "Yes. Share the box count, materials, damage, floor level and lift access so fragile and dense pieces can be planned into the load." },
-    { q: "Should I throw away an ornament with a signature?", a: "No. Photograph the signature, base and any label, then seek an appraisal or owner decision before the piece enters a collection box." },
-    { q: "Can ceramic ornaments go in glass recycling?", a: "No. Ceramic and porcelain melt differently from bottle and jar glass, so they should be reused or contained for an appropriate collection route." },
-    { q: "How should I pack a heavy stone ornament?", a: "Use a small strong box with padding around the object and no fragile pieces beside it. Keep the box within a weight one person can control." },
-    { q: "What should I do with battery-powered decorations?", a: "Switch them off, remove accessible batteries without forcing the compartment and bag the batteries separately. Declare any corrosion or sealed battery unit." },
-    { q: "Can broken ornaments be collected with reusable decor?", a: "Yes, but they must be wrapped, labelled and boxed separately. Loose shards and sharp chipped edges should never share an open donation box." },
+    {
+      q: "Can you collect boxes of ornaments from a Dubai apartment?",
+      a: "Yes. Share the box count, materials, damage, floor level and lift access so fragile and dense pieces can be planned into the load.",
+    },
+    {
+      q: "Should I throw away an ornament with a signature?",
+      a: "No. Photograph the signature, base and any label, then seek an appraisal or owner decision before the piece enters a collection box.",
+    },
+    {
+      q: "Can ceramic ornaments go in glass recycling?",
+      a: "No. Ceramic and porcelain melt differently from bottle and jar glass, so they should be reused or contained for an appropriate collection route.",
+    },
+    {
+      q: "How should I pack a heavy stone ornament?",
+      a: "Use a small strong box with padding around the object and no fragile pieces beside it. Keep the box within a weight one person can control.",
+    },
+    {
+      q: "What should I do with battery-powered decorations?",
+      a: "Switch them off, remove accessible batteries without forcing the compartment and bag the batteries separately. Declare any corrosion or sealed battery unit.",
+    },
+    {
+      q: "Can broken ornaments be collected with reusable decor?",
+      a: "Yes, but they must be wrapped, labelled and boxed separately. Loose shards and sharp chipped edges should never share an open donation box.",
+    },
   ],
-  finalThoughts: [["Decorative objects deserve one careful pass before they leave. Separate meaning and value from material, keep complete reusable pieces together and give fragile or dense items packaging that matches their real handling risk."]],
-  cta: { heading: "Book a Pickup", paragraphs: [["WhatsApp Us photos of the ornaments, packed boxes, damaged pieces and property access to book a careful household pickup."]] },
-  relatedServices: [{ anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Downtown Dubai", slug: "downtown-dubai" }, { anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Palm Jumeirah", slug: "palm-jumeirah" }],
-  relatedArticles: ["picture-frame-and-wall-art-disposal-dubai", "valuing-items-before-house-clearance-dubai", "glass-recycling-dubai"],
+  finalThoughts: [
+    [
+      "Decorative objects deserve one careful pass before they leave. Separate meaning and value from material, keep complete reusable pieces together and give fragile or dense items packaging that matches their real handling risk.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the ornaments, packed boxes, damaged pieces and property access to book a careful household pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  relatedArticles: [
+    "picture-frame-and-wall-art-disposal-dubai",
+    "valuing-items-before-house-clearance-dubai",
+    "glass-recycling-dubai",
+  ],
 };
 
 export const pedestalAndTowerFanDisposalDubai: BlogPost = {
   slug: "pedestal-and-tower-fan-disposal-dubai",
   title: "Pedestal and Tower Fan Disposal Dubai",
-  excerpt: "How to prepare unwanted pedestal, tower and desk fans for collection in Dubai, from cable control and battery removal to reuse and e-waste sorting.",
+  excerpt:
+    "How to prepare unwanted pedestal, tower and desk fans for collection in Dubai, from cable control and battery removal to reuse and e-waste sorting.",
   seoTitle: "Pedestal & Tower Fan Disposal Dubai | Safe Pickup",
-  seoDescription: "Dispose of pedestal, tower and desk fans in Dubai safely. Unplug, clean, secure cables, remove accessible batteries and arrange appliance collection.",
+  seoDescription:
+    "Dispose of pedestal, tower and desk fans in Dubai safely. Unplug, clean, secure cables, remove accessible batteries and arrange appliance collection.",
   featuredImage: "/blog/pedestal-and-tower-fan-disposal-dubai-featured.webp",
-  featuredImageAlt: "White pedestal fan, black tower fan and compact desk fan grouped beside an open moving carton in a bright apartment",
+  featuredImageAlt:
+    "White pedestal fan, black tower fan and compact desk fan grouped beside an open moving carton in a bright apartment",
   category: "Appliance Removal",
   tags: ["pedestal fan disposal Dubai", "tower fan disposal Dubai", "desk fan collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-26",
   updatedAt: "2026-10-26",
-  intro: "Freestanding fans look simple, but their long stems, unstable bases and hidden electrical parts need a planned route out. This guide explains how to prepare pedestal, tower and desk fans for collection in Dubai, decide whether a working unit can be reused and keep damaged cables or batteries away from general household waste.",
-  quickAnswer: "For pedestal and tower fan disposal in Dubai, unplug the fan, wipe away loose dust, secure the cable and remove accessible remote-control batteries. Keep the grille and base attached unless the model is designed to separate. A working fan may suit reuse; a broken powered unit should follow an electrical-waste collection route.",
+  intro:
+    "Freestanding fans look simple, but their long stems, unstable bases and hidden electrical parts need a planned route out. This guide explains how to prepare pedestal, tower and desk fans for collection in Dubai, decide whether a working unit can be reused and keep damaged cables or batteries away from general household waste.",
+  quickAnswer:
+    "For pedestal and tower fan disposal in Dubai, unplug the fan, wipe away loose dust, secure the cable and remove accessible remote-control batteries. Keep the grille and base attached unless the model is designed to separate. A working fan may suit reuse; a broken powered unit should follow an electrical-waste collection route.",
   body: [
     { kind: "h2", text: "Which Freestanding Fans Can Be Collected?" },
-    { kind: "p", spans: ["Collection can cover pedestal fans, tower fans, table or desk fans, floor circulators and portable misting fans once every water reservoir is empty. Ceiling fans, extractor fans and fixed ventilation equipment need safe disconnection by the appropriate technician before a removal crew can assess the loose unit."] },
-    { kind: "groups", items: [{ label: "Pedestal fan", text: "A tall adjustable stem, wide guard and weighted base create an awkward shape even when the unit is light." }, { label: "Tower fan", text: "A narrow housing may contain oscillation motors, filters, displays and a remote-control receiver." }, { label: "Desk fan", text: "A compact frame still carries a motor, cable and grille that keep it out of ordinary plastic sorting." }, { label: "Misting fan", text: "The tank, hose and pump must be drained and dry before the appliance moves." }] },
+    {
+      kind: "p",
+      spans: [
+        "Collection can cover pedestal fans, tower fans, table or desk fans, floor circulators and portable misting fans once every water reservoir is empty. Ceiling fans, extractor fans and fixed ventilation equipment need safe disconnection by the appropriate technician before a removal crew can assess the loose unit.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Pedestal fan",
+          text: "A tall adjustable stem, wide guard and weighted base create an awkward shape even when the unit is light.",
+        },
+        {
+          label: "Tower fan",
+          text: "A narrow housing may contain oscillation motors, filters, displays and a remote-control receiver.",
+        },
+        {
+          label: "Desk fan",
+          text: "A compact frame still carries a motor, cable and grille that keep it out of ordinary plastic sorting.",
+        },
+        {
+          label: "Misting fan",
+          text: "The tank, hose and pump must be drained and dry before the appliance moves.",
+        },
+      ],
+    },
     { kind: "h2", text: "Check Whether the Fan Is Safe to Reuse" },
-    { kind: "p", spans: ["A fan is a reasonable reuse candidate when it starts reliably, runs without a burning smell or grinding noise, oscillates as designed and has an intact plug, cable and guard. Test it only if the cable and housing show no heat marks, crushed sections or exposed conductors. Keep the remote, base fixings and manual with the unit."] },
-    { kind: "ul", items: ["Check every speed setting and the oscillation control.", "Confirm the front and rear guards are secure.", "Look for cracks around the neck, base and carry handle.", "Listen for scraping blades or a loose motor bearing.", "Inspect the full power cable without opening the plug.", "Remove loose remote batteries before storage or collection."] },
-    { kind: "p", spans: ["Do not donate a fan that cuts out, smells hot, sparks or has a defeated guard. Leave electrical diagnosis to a repair technician. The wider ", { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" }, " explains why powered household items need a separate route from ordinary rubbish."] },
+    {
+      kind: "p",
+      spans: [
+        "A fan is a reasonable reuse candidate when it starts reliably, runs without a burning smell or grinding noise, oscillates as designed and has an intact plug, cable and guard. Test it only if the cable and housing show no heat marks, crushed sections or exposed conductors. Keep the remote, base fixings and manual with the unit.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Check every speed setting and the oscillation control.",
+        "Confirm the front and rear guards are secure.",
+        "Look for cracks around the neck, base and carry handle.",
+        "Listen for scraping blades or a loose motor bearing.",
+        "Inspect the full power cable without opening the plug.",
+        "Remove loose remote batteries before storage or collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not donate a fan that cuts out, smells hot, sparks or has a defeated guard. Leave electrical diagnosis to a repair technician. The wider ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        " explains why powered household items need a separate route from ordinary rubbish.",
+      ],
+    },
     { kind: "h2", text: "How to Prepare a Fan for Collection" },
-    { kind: "ol", items: ["Switch the fan off, unplug it and let the motor cool.", "Empty and dry any accessible misting tank or water tray.", "Wipe loose dust from the grille, base and air slots.", "Remove accessible batteries from the remote and bag them separately.", "Coil the power cable loosely and secure it to the body.", "Detach only parts the manufacturer designed for routine assembly.", "Bag screws and remote controls, then photograph the complete set."] },
-    { kind: "image", src: "/blog/pedestal-and-tower-fan-disposal-dubai-cable-and-parts.webp", alt: "Gloved hands securing the coiled cable of an unplugged pedestal fan beside its removed grille, fan blade and small hardware bag", caption: "Keep removable guards, blades, fixings and controls with the fan so the unit can be assessed as one complete item." },
-    { kind: "p", spans: ["Do not force a brittle grille clip or cut the cable to make the fan smaller. If a pedestal model was designed to come apart, support the motor head while releasing the stem and keep the weighted base flat. Tape should hold the cable, not cover a damaged electrical joint."] },
+    {
+      kind: "ol",
+      items: [
+        "Switch the fan off, unplug it and let the motor cool.",
+        "Empty and dry any accessible misting tank or water tray.",
+        "Wipe loose dust from the grille, base and air slots.",
+        "Remove accessible batteries from the remote and bag them separately.",
+        "Coil the power cable loosely and secure it to the body.",
+        "Detach only parts the manufacturer designed for routine assembly.",
+        "Bag screws and remote controls, then photograph the complete set.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/pedestal-and-tower-fan-disposal-dubai-cable-and-parts.webp",
+      alt: "Gloved hands securing the coiled cable of an unplugged pedestal fan beside its removed grille, fan blade and small hardware bag",
+      caption:
+        "Keep removable guards, blades, fixings and controls with the fan so the unit can be assessed as one complete item.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not force a brittle grille clip or cut the cable to make the fan smaller. If a pedestal model was designed to come apart, support the motor head while releasing the stem and keep the weighted base flat. Tape should hold the cable, not cover a damaged electrical joint.",
+      ],
+    },
     { kind: "h2", text: "What Happens to Working and Broken Fans?" },
-    { kind: "table", headers: ["Condition", "Best first route", "Preparation"], rows: [["Clean and fully working", "Reuse or resale", "Keep controls and fixings together"], ["Working with cosmetic wear", "Declare the wear for reuse assessment", "Photograph cracks and scratches"], ["Failed motor or control board", "Electrical-waste collection", "Keep the housing closed"], ["Damaged cable or plug", "Do not test again", "Secure the cable and label the fault"], ["Misting fan", "Appliance assessment", "Drain and dry the water system"], ["Remote batteries", "Separate battery route", "Remove only if accessible"]], caption: "Condition decides whether the complete fan stays in use or moves into appliance recovery." },
-    { kind: "p", spans: ["Broken fans contain mixed plastic, steel, copper windings and electronic controls. Keeping the appliance intact makes those parts safer to handle and easier to identify. Do not strip copper, smash the housing or place a small desk fan in a tower rubbish chute."] },
+    {
+      kind: "table",
+      headers: ["Condition", "Best first route", "Preparation"],
+      rows: [
+        ["Clean and fully working", "Reuse or resale", "Keep controls and fixings together"],
+        [
+          "Working with cosmetic wear",
+          "Declare the wear for reuse assessment",
+          "Photograph cracks and scratches",
+        ],
+        ["Failed motor or control board", "Electrical-waste collection", "Keep the housing closed"],
+        ["Damaged cable or plug", "Do not test again", "Secure the cable and label the fault"],
+        ["Misting fan", "Appliance assessment", "Drain and dry the water system"],
+        ["Remote batteries", "Separate battery route", "Remove only if accessible"],
+      ],
+      caption:
+        "Condition decides whether the complete fan stays in use or moves into appliance recovery.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Broken fans contain mixed plastic, steel, copper windings and electronic controls. Keeping the appliance intact makes those parts safer to handle and easier to identify. Do not strip copper, smash the housing or place a small desk fan in a tower rubbish chute.",
+      ],
+    },
     { kind: "h2", text: "Plan Fan Removal From a Dubai Property" },
-    { kind: "p", spans: ["In a Dubai Marina or Business Bay tower, keep the fan inside the apartment until the approved service-lift time. A wide pedestal base can catch on door closers, while an unsecured cable becomes a trip point in a corridor. Measure the height only if the fan does not collapse through its normal adjustment."] },
-    { kind: "p", spans: ["Villa collections in The Springs or Arabian Ranches may include fans from bedrooms, a maid's room, a garage and a covered terrace. Bring outdoor units into shade before handling and state whether any fan has a water tank, damaged plug or missing guard. An ", { text: "appliance disposal service", href: "/services/appliance-disposal-dubai" }, " can group the declared fans with other unwanted household appliances in one planned load."] },
+    {
+      kind: "p",
+      spans: [
+        "In a Dubai Marina or Business Bay tower, keep the fan inside the apartment until the approved service-lift time. A wide pedestal base can catch on door closers, while an unsecured cable becomes a trip point in a corridor. Measure the height only if the fan does not collapse through its normal adjustment.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa collections in The Springs or Arabian Ranches may include fans from bedrooms, a maid's room, a garage and a covered terrace. Bring outdoor units into shade before handling and state whether any fan has a water tank, damaged plug or missing guard. An ",
+        { text: "appliance disposal service", href: "/services/appliance-disposal-dubai" },
+        " can group the declared fans with other unwanted household appliances in one planned load.",
+      ],
+    },
   ],
-  keyTakeaways: ["Unplug the fan and let the motor cool before handling.", "Keep guards, bases, controls and fixings together.", "Remove accessible remote batteries as a separate stream.", "Treat a broken powered fan as electrical waste, not general rubbish."],
+  keyTakeaways: [
+    "Unplug the fan and let the motor cool before handling.",
+    "Keep guards, bases, controls and fixings together.",
+    "Remove accessible remote batteries as a separate stream.",
+    "Treat a broken powered fan as electrical waste, not general rubbish.",
+  ],
   faqs: [
-    { q: "Can you collect a single pedestal fan in Dubai?", a: "Yes. Share a photo, the fan type, its condition and the property access so a single-item or combined appliance pickup can be planned." },
-    { q: "Should I dismantle a pedestal fan before collection?", a: "Only separate parts intended for normal assembly, such as a removable base or guard. Do not force brittle clips, open the motor housing or cut the cable." },
-    { q: "Can a broken tower fan go in a rubbish chute?", a: "No. A tower fan is an electrical appliance with a motor, cable and control components, and its long rigid housing can also obstruct a chute." },
-    { q: "What should I do with the fan remote?", a: "Keep the remote with the fan and remove accessible batteries into a separate labelled bag. Do not leave old batteries loose inside a collection box." },
-    { q: "Can a fan with a damaged plug still be donated?", a: "No. Stop testing it, secure the cable and declare the fault. A qualified repair assessment should come before any later reuse." },
-    { q: "Do you collect ceiling fans?", a: "Only after a qualified person has safely disconnected the fixed fan and the loose unit has been assessed. Removal crews should not disconnect hardwired electrical equipment." },
+    {
+      q: "Can you collect a single pedestal fan in Dubai?",
+      a: "Yes. Share a photo, the fan type, its condition and the property access so a single-item or combined appliance pickup can be planned.",
+    },
+    {
+      q: "Should I dismantle a pedestal fan before collection?",
+      a: "Only separate parts intended for normal assembly, such as a removable base or guard. Do not force brittle clips, open the motor housing or cut the cable.",
+    },
+    {
+      q: "Can a broken tower fan go in a rubbish chute?",
+      a: "No. A tower fan is an electrical appliance with a motor, cable and control components, and its long rigid housing can also obstruct a chute.",
+    },
+    {
+      q: "What should I do with the fan remote?",
+      a: "Keep the remote with the fan and remove accessible batteries into a separate labelled bag. Do not leave old batteries loose inside a collection box.",
+    },
+    {
+      q: "Can a fan with a damaged plug still be donated?",
+      a: "No. Stop testing it, secure the cable and declare the fault. A qualified repair assessment should come before any later reuse.",
+    },
+    {
+      q: "Do you collect ceiling fans?",
+      a: "Only after a qualified person has safely disconnected the fixed fan and the loose unit has been assessed. Removal crews should not disconnect hardwired electrical equipment.",
+    },
   ],
-  finalThoughts: [["A freestanding fan is easiest to clear when it stays complete, dry and easy to identify. Secure the cable, keep the controls and designed parts together, and disclose any heat, water or electrical damage before collection."]],
-  cta: { heading: "Book a Pickup", paragraphs: [["WhatsApp Us photos of the fans, cables, controls and building access to book a Dubai appliance pickup."]] },
-  relatedServices: [{ anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "Business Bay", slug: "business-bay" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }],
-  relatedArticles: ["electronics-disposal-dubai", "air-purifier-disposal-dubai", "battery-disposal-dubai"],
+  finalThoughts: [
+    [
+      "A freestanding fan is easiest to clear when it stays complete, dry and easy to identify. Secure the cable, keep the controls and designed parts together, and disclose any heat, water or electrical damage before collection.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the fans, cables, controls and building access to book a Dubai appliance pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "electronics-disposal-dubai",
+    "air-purifier-disposal-dubai",
+    "battery-disposal-dubai",
+  ],
 };
 
 export const plasticStorageBoxDisposalDubai: BlogPost = {
   slug: "plastic-storage-box-disposal-dubai",
   title: "Plastic Storage Box Disposal Dubai: Tubs, Totes and Lids",
-  excerpt: "How to empty, clean, match and remove unwanted plastic storage tubs in Dubai, including cracked boxes, missing lids and durable-plastic recovery limits.",
+  excerpt:
+    "How to empty, clean, match and remove unwanted plastic storage tubs in Dubai, including cracked boxes, missing lids and durable-plastic recovery limits.",
   seoTitle: "Plastic Storage Box Disposal Dubai | Tubs & Totes",
-  seoDescription: "Clear plastic storage tubs and totes in Dubai. Empty, clean and match lids, separate cracked boxes and check the accepted route for durable plastic.",
+  seoDescription:
+    "Clear plastic storage tubs and totes in Dubai. Empty, clean and match lids, separate cracked boxes and check the accepted route for durable plastic.",
   featuredImage: "/blog/plastic-storage-box-disposal-dubai-featured.webp",
-  featuredImageAlt: "Clean clear and grey plastic storage tubs with matching lids beside a separate cracked sun-faded box in a bright storeroom",
+  featuredImageAlt:
+    "Clean clear and grey plastic storage tubs with matching lids beside a separate cracked sun-faded box in a bright storeroom",
   category: "Waste Disposal",
-  tags: ["plastic storage box disposal Dubai", "storage tub removal Dubai", "plastic tote collection"],
+  tags: [
+    "plastic storage box disposal Dubai",
+    "storage tub removal Dubai",
+    "plastic tote collection",
+  ],
   authorId: "editorial-team",
   publishedAt: "2026-10-26",
   updatedAt: "2026-10-26",
-  intro: "Plastic storage tubs create more work when they leave than when they arrive because every box must be emptied, checked and matched with its lid. This guide explains how to prepare unwanted totes, under-bed boxes and rigid organisers in a Dubai home, separate reusable containers from brittle or contaminated ones and arrange collection without wasting vehicle space.",
-  quickAnswer: "For plastic storage box disposal in Dubai, empty every tub, remove labels and residue, match each usable lid and nest compatible boxes without forcing them. Keep cracked or sun-brittle plastic separate and contain sharp edges. Durable tubs are not automatically accepted with bottle recycling, so confirm the collection route before setting them out.",
+  intro:
+    "Plastic storage tubs create more work when they leave than when they arrive because every box must be emptied, checked and matched with its lid. This guide explains how to prepare unwanted totes, under-bed boxes and rigid organisers in a Dubai home, separate reusable containers from brittle or contaminated ones and arrange collection without wasting vehicle space.",
+  quickAnswer:
+    "For plastic storage box disposal in Dubai, empty every tub, remove labels and residue, match each usable lid and nest compatible boxes without forcing them. Keep cracked or sun-brittle plastic separate and contain sharp edges. Durable tubs are not automatically accepted with bottle recycling, so confirm the collection route before setting them out.",
   body: [
     { kind: "h2", text: "Which Storage Containers Does This Guide Cover?" },
-    { kind: "p", spans: ["This guide covers rigid household tubs, lidded totes, under-bed boxes, drawer organisers, stackable crates and small balcony storage containers. Cardboard moving cartons belong in a paper and cardboard stream, while chests, blanket boxes and large outdoor cabinets are furniture rather than loose plastic containers."] },
-    { kind: "groups", items: [{ label: "Clear lidded tubs", text: "Useful for reuse when the body, handles and lid still align without splits." }, { label: "Under-bed boxes", text: "Long shallow tubs that warp easily when packed with dense books or tools." }, { label: "Stacking crates", text: "Open or folding containers with corners that can crack under repeated loads." }, { label: "Small organisers", text: "Drawer trays and compartment boxes that should be bundled so they do not scatter." }] },
+    {
+      kind: "p",
+      spans: [
+        "This guide covers rigid household tubs, lidded totes, under-bed boxes, drawer organisers, stackable crates and small balcony storage containers. Cardboard moving cartons belong in a paper and cardboard stream, while chests, blanket boxes and large outdoor cabinets are furniture rather than loose plastic containers.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Clear lidded tubs",
+          text: "Useful for reuse when the body, handles and lid still align without splits.",
+        },
+        {
+          label: "Under-bed boxes",
+          text: "Long shallow tubs that warp easily when packed with dense books or tools.",
+        },
+        {
+          label: "Stacking crates",
+          text: "Open or folding containers with corners that can crack under repeated loads.",
+        },
+        {
+          label: "Small organisers",
+          text: "Drawer trays and compartment boxes that should be bundled so they do not scatter.",
+        },
+      ],
+    },
     { kind: "h2", text: "Empty the Box Before Judging the Plastic" },
-    { kind: "p", spans: ["Treat every closed tub as occupied until it has been checked. Documents, spare keys, medication, chargers and small valuables disappear into storage boxes during moves and can sit untouched for years. Empty one container at a time and keep the contents out of the removal route until the household has made a decision."] },
-    { kind: "ul", items: ["Check beneath liners and inside clip-on lid compartments.", "Remove old labels without using aggressive solvents.", "Wash out ordinary dust or dry household residue.", "Keep boxes that held paint, oil or chemicals separate.", "Match lids by fit rather than colour alone.", "Photograph large reusable sets before nesting them."] },
-    { kind: "p", spans: ["A tub that held leaking paint, pesticide, fuel or an unknown chemical should not be presented as clean recyclable plastic. Keep the lid closed, do not mix the residue with household wash water and follow the ", { text: "hazardous household waste guide", href: "/blog/hazardous-household-waste-disposal-dubai" }, " for the contents and container."] },
+    {
+      kind: "p",
+      spans: [
+        "Treat every closed tub as occupied until it has been checked. Documents, spare keys, medication, chargers and small valuables disappear into storage boxes during moves and can sit untouched for years. Empty one container at a time and keep the contents out of the removal route until the household has made a decision.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Check beneath liners and inside clip-on lid compartments.",
+        "Remove old labels without using aggressive solvents.",
+        "Wash out ordinary dust or dry household residue.",
+        "Keep boxes that held paint, oil or chemicals separate.",
+        "Match lids by fit rather than colour alone.",
+        "Photograph large reusable sets before nesting them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A tub that held leaking paint, pesticide, fuel or an unknown chemical should not be presented as clean recyclable plastic. Keep the lid closed, do not mix the residue with household wash water and follow the ",
+        {
+          text: "hazardous household waste guide",
+          href: "/blog/hazardous-household-waste-disposal-dubai",
+        },
+        " for the contents and container.",
+      ],
+    },
     { kind: "h2", text: "Reuse, Recycle or Dispose?" },
-    { kind: "table", headers: ["Condition", "Likely route", "What to do"], rows: [["Clean, complete and strong", "Reuse, sell or donate", "Match the lid and show the dimensions"], ["Clean with no lid", "Reuse as open storage", "Bundle only with a willing recipient"], ["Warped but not sharp", "Check durable-plastic acceptance", "Keep it separate from bottles"], ["Cracked or brittle", "Contained collection", "Protect every sharp edge"], ["Chemical residue", "Special assessment", "Keep closed and declare the contents"], ["Mixed plastic and metal", "Manual sorting", "Do not break the fittings off"]], caption: "Condition and previous contents matter more than the colour of the tub." },
-    { kind: "p", spans: ["Rigid household containers may be made from polypropylene, high-density polyethylene or another durable plastic. A plastic recycling bin intended for bottles and packaging may not accept a large tote even when the polymer mark looks familiar. The ", { text: "plastic recycling guide", href: "/blog/plastic-recycling-dubai" }, " explains why shape, cleanliness and the receiver's accepted stream all matter."] },
+    {
+      kind: "table",
+      headers: ["Condition", "Likely route", "What to do"],
+      rows: [
+        [
+          "Clean, complete and strong",
+          "Reuse, sell or donate",
+          "Match the lid and show the dimensions",
+        ],
+        ["Clean with no lid", "Reuse as open storage", "Bundle only with a willing recipient"],
+        [
+          "Warped but not sharp",
+          "Check durable-plastic acceptance",
+          "Keep it separate from bottles",
+        ],
+        ["Cracked or brittle", "Contained collection", "Protect every sharp edge"],
+        ["Chemical residue", "Special assessment", "Keep closed and declare the contents"],
+        ["Mixed plastic and metal", "Manual sorting", "Do not break the fittings off"],
+      ],
+      caption: "Condition and previous contents matter more than the colour of the tub.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Rigid household containers may be made from polypropylene, high-density polyethylene or another durable plastic. A plastic recycling bin intended for bottles and packaging may not accept a large tote even when the polymer mark looks familiar. The ",
+        { text: "plastic recycling guide", href: "/blog/plastic-recycling-dubai" },
+        " explains why shape, cleanliness and the receiver's accepted stream all matter.",
+      ],
+    },
     { kind: "h2", text: "How to Pack Storage Tubs for Collection" },
-    { kind: "ol", items: ["Empty and check every box, tray and lid.", "Clean ordinary residue and let the plastic dry.", "Match sound lids and handles to their original tubs.", "Remove loose wheels or clips and bag them together.", "Nest only boxes that slide together without pressure.", "Put cracked pieces in a rigid outer carton.", "Count the stacks and record the largest dimensions."] },
-    { kind: "image", src: "/blog/plastic-storage-box-disposal-dubai-lid-and-condition-check.webp", alt: "Gloved hands matching a lid to nested clear storage tubs beside stacked blue lids and a carton containing cracked plastic pieces", caption: "Match lids and isolate cracked pieces before nesting clean tubs into compact stacks." },
-    { kind: "p", spans: ["Do not stamp on a box, force one tapered tub into another or build a stack higher than one person can see over. Wedged boxes can split when separated. Keep loose lids vertical in a shallow carton or strap them to their matching nested stack without bending the edges."] },
+    {
+      kind: "ol",
+      items: [
+        "Empty and check every box, tray and lid.",
+        "Clean ordinary residue and let the plastic dry.",
+        "Match sound lids and handles to their original tubs.",
+        "Remove loose wheels or clips and bag them together.",
+        "Nest only boxes that slide together without pressure.",
+        "Put cracked pieces in a rigid outer carton.",
+        "Count the stacks and record the largest dimensions.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/plastic-storage-box-disposal-dubai-lid-and-condition-check.webp",
+      alt: "Gloved hands matching a lid to nested clear storage tubs beside stacked blue lids and a carton containing cracked plastic pieces",
+      caption:
+        "Match lids and isolate cracked pieces before nesting clean tubs into compact stacks.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not stamp on a box, force one tapered tub into another or build a stack higher than one person can see over. Wedged boxes can split when separated. Keep loose lids vertical in a shallow carton or strap them to their matching nested stack without bending the edges.",
+      ],
+    },
     { kind: "h2", text: "Collection From Apartments, Villas and Storerooms" },
-    { kind: "p", spans: ["In a JVC or Dubai Marina apartment, a dozen empty tubs can use more lift space than their weight suggests. Nesting them reduces trips, but keep the stack inside the unit until the approved collection time. Long under-bed boxes should be measured against the lift door and corridor turns."] },
-    { kind: "p", spans: ["Villa garages in Dubai Hills Estate or The Springs often hold sun-faded tubs, tool boxes and seasonal decorations. Sort the contents indoors or in shade, because brittle plastic can fracture when a loaded box is lifted from a hot garage. A planned ", { text: "junk removal collection", href: "/services/junk-removal-dubai" }, " can take the prepared tubs with other declared household items once chemicals and personal contents are out of the load."] },
+    {
+      kind: "p",
+      spans: [
+        "In a JVC or Dubai Marina apartment, a dozen empty tubs can use more lift space than their weight suggests. Nesting them reduces trips, but keep the stack inside the unit until the approved collection time. Long under-bed boxes should be measured against the lift door and corridor turns.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa garages in Dubai Hills Estate or The Springs often hold sun-faded tubs, tool boxes and seasonal decorations. Sort the contents indoors or in shade, because brittle plastic can fracture when a loaded box is lifted from a hot garage. A planned ",
+        { text: "junk removal collection", href: "/services/junk-removal-dubai" },
+        " can take the prepared tubs with other declared household items once chemicals and personal contents are out of the load.",
+      ],
+    },
   ],
-  keyTakeaways: ["Empty every storage tub before assessing it.", "Match sound lids and keep reusable sets complete.", "Confirm whether durable plastic is accepted before recycling.", "Contain cracked edges and declare any chemical residue."],
+  keyTakeaways: [
+    "Empty every storage tub before assessing it.",
+    "Match sound lids and keep reusable sets complete.",
+    "Confirm whether durable plastic is accepted before recycling.",
+    "Contain cracked edges and declare any chemical residue.",
+  ],
   faqs: [
-    { q: "Can large plastic storage boxes be recycled in Dubai?", a: "Sometimes, but acceptance depends on the plastic type, cleanliness, size and the receiver's durable-plastic stream. Do not assume a bottle-recycling bin accepts large tubs." },
-    { q: "Can I donate storage tubs without lids?", a: "Only when they are clean, strong and a recipient wants open containers. Complete boxes with fitting lids are easier to reuse." },
-    { q: "How should I handle a cracked plastic tote?", a: "Empty it, stop loading weight into it and place it in a rigid outer carton so the split edge cannot cut a handler or tear a bag." },
-    { q: "Should storage boxes be nested before pickup?", a: "Yes, when compatible tubs slide together without force. Keep lids and loose fittings bundled separately so the stack stays compact and complete." },
-    { q: "What if a box once held paint or chemicals?", a: "Keep it closed and separate, and declare the former contents. Do not wash unknown or hazardous residue into a household drain or mix the tub with clean plastic." },
-    { q: "Can storage tubs leave with a house-clearance load?", a: "Yes. Empty, dry and count them first, and identify any cracked, contaminated or unusually large containers before the collection is booked." },
+    {
+      q: "Can large plastic storage boxes be recycled in Dubai?",
+      a: "Sometimes, but acceptance depends on the plastic type, cleanliness, size and the receiver's durable-plastic stream. Do not assume a bottle-recycling bin accepts large tubs.",
+    },
+    {
+      q: "Can I donate storage tubs without lids?",
+      a: "Only when they are clean, strong and a recipient wants open containers. Complete boxes with fitting lids are easier to reuse.",
+    },
+    {
+      q: "How should I handle a cracked plastic tote?",
+      a: "Empty it, stop loading weight into it and place it in a rigid outer carton so the split edge cannot cut a handler or tear a bag.",
+    },
+    {
+      q: "Should storage boxes be nested before pickup?",
+      a: "Yes, when compatible tubs slide together without force. Keep lids and loose fittings bundled separately so the stack stays compact and complete.",
+    },
+    {
+      q: "What if a box once held paint or chemicals?",
+      a: "Keep it closed and separate, and declare the former contents. Do not wash unknown or hazardous residue into a household drain or mix the tub with clean plastic.",
+    },
+    {
+      q: "Can storage tubs leave with a house-clearance load?",
+      a: "Yes. Empty, dry and count them first, and identify any cracked, contaminated or unusually large containers before the collection is booked.",
+    },
   ],
-  finalThoughts: [["Storage tubs stop being clutter only after their contents and condition are both resolved. Empty every box, preserve complete reusable sets and keep damaged or contaminated plastic out of the clean stack."]],
-  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us photos of the storage tubs, nested stacks, cracked pieces and property access to arrange collection in Dubai."]] },
-  relatedServices: [{ anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "JVC", slug: "jvc" }, { anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "The Springs", slug: "the-springs" }],
-  relatedArticles: ["plastic-recycling-dubai", "waste-segregation-at-home-dubai", "decluttering-with-limited-storage-dubai"],
+  finalThoughts: [
+    [
+      "Storage tubs stop being clutter only after their contents and condition are both resolved. Empty every box, preserve complete reusable sets and keep damaged or contaminated plastic out of the clean stack.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the storage tubs, nested stacks, cracked pieces and property access to arrange collection in Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "The Springs", slug: "the-springs" },
+  ],
+  relatedArticles: [
+    "plastic-recycling-dubai",
+    "waste-segregation-at-home-dubai",
+    "decluttering-with-limited-storage-dubai",
+  ],
 };
 
 export const mopBroomAndCleaningToolDisposalDubai: BlogPost = {
   slug: "mop-broom-and-cleaning-tool-disposal-dubai",
   title: "Mop, Broom and Cleaning Tool Disposal Dubai",
-  excerpt: "How to dry, separate and remove unwanted mops, brooms, buckets, brushes and squeegees from a Dubai home without mixing tools with cleaning chemicals.",
+  excerpt:
+    "How to dry, separate and remove unwanted mops, brooms, buckets, brushes and squeegees from a Dubai home without mixing tools with cleaning chemicals.",
   seoTitle: "Mop & Broom Disposal Dubai | Cleaning Tool Pickup",
-  seoDescription: "Dispose of mops, brooms, buckets and cleaning tools in Dubai. Dry each item, separate reusable heads and handles, and keep chemicals out of the load.",
+  seoDescription:
+    "Dispose of mops, brooms, buckets and cleaning tools in Dubai. Dry each item, separate reusable heads and handles, and keep chemicals out of the load.",
   featuredImage: "/blog/mop-broom-and-cleaning-tool-disposal-dubai-featured.webp",
-  featuredImageAlt: "Dry mop, broom, dustpan, squeegee, scrub brushes and empty buckets sorted on a bright tiled utility-room floor",
+  featuredImageAlt:
+    "Dry mop, broom, dustpan, squeegee, scrub brushes and empty buckets sorted on a bright tiled utility-room floor",
   category: "House Clearance",
   tags: ["mop disposal Dubai", "broom disposal Dubai", "cleaning tool collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-26",
   updatedAt: "2026-10-26",
-  intro: "Cleaning cupboards mix long handles, wet fibres, cracked buckets and chemical bottles in one tight space. This guide explains how to clear unwanted mops, brooms, brushes, squeegees and non-powered cleaning tools from a Dubai home, dry and separate their parts and keep liquids or contaminated cloths out of an ordinary junk load.",
-  quickAnswer: "For mop, broom and cleaning-tool disposal in Dubai, remove all chemical bottles, rinse only ordinary dirt where safe, and let every tool dry fully. Detach replaceable heads, bundle long handles and nest sound empty buckets. Bag dirty fibres separately, contain sharp cracked plastic and declare any tool exposed to hazardous substances.",
+  intro:
+    "Cleaning cupboards mix long handles, wet fibres, cracked buckets and chemical bottles in one tight space. This guide explains how to clear unwanted mops, brooms, brushes, squeegees and non-powered cleaning tools from a Dubai home, dry and separate their parts and keep liquids or contaminated cloths out of an ordinary junk load.",
+  quickAnswer:
+    "For mop, broom and cleaning-tool disposal in Dubai, remove all chemical bottles, rinse only ordinary dirt where safe, and let every tool dry fully. Detach replaceable heads, bundle long handles and nest sound empty buckets. Bag dirty fibres separately, contain sharp cracked plastic and declare any tool exposed to hazardous substances.",
   body: [
     { kind: "h2", text: "What Counts as a Household Cleaning Tool?" },
-    { kind: "p", spans: ["This guide covers manual mops, brooms, dustpans, brushes, squeegees, dusters, window tools, empty buckets and cleaning caddies. Vacuum cleaners, steam mops, floor polishers and robotic cleaners contain electrical parts and need the appliance or e-waste route instead."] },
-    { kind: "groups", items: [{ label: "Long-handled tools", text: "Brooms, mops, squeegees and dusters that need a stable bundle for corridor and lift movement." }, { label: "Detachable heads", text: "Cotton, microfibre, sponge and brush heads that should be removed only through their normal connector." }, { label: "Containers", text: "Buckets and caddies that must be empty, dry and free from chemical residue." }, { label: "Small tools", text: "Hand brushes, scrapers and dustpans that can be boxed without hiding sharp edges." }] },
+    {
+      kind: "p",
+      spans: [
+        "This guide covers manual mops, brooms, dustpans, brushes, squeegees, dusters, window tools, empty buckets and cleaning caddies. Vacuum cleaners, steam mops, floor polishers and robotic cleaners contain electrical parts and need the appliance or e-waste route instead.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Long-handled tools",
+          text: "Brooms, mops, squeegees and dusters that need a stable bundle for corridor and lift movement.",
+        },
+        {
+          label: "Detachable heads",
+          text: "Cotton, microfibre, sponge and brush heads that should be removed only through their normal connector.",
+        },
+        {
+          label: "Containers",
+          text: "Buckets and caddies that must be empty, dry and free from chemical residue.",
+        },
+        {
+          label: "Small tools",
+          text: "Hand brushes, scrapers and dustpans that can be boxed without hiding sharp edges.",
+        },
+      ],
+    },
     { kind: "h2", text: "Separate Tools From Cleaning Products First" },
-    { kind: "p", spans: ["Take every bottle, aerosol, tablet and refill pouch out of the cupboard before sorting equipment. A removal load for dry household tools should not contain bleach, drain cleaner, solvent, pesticide or an unidentified liquid. Keep each product in its original closed container and assess it through the correct household-waste route."] },
-    { kind: "ul", items: ["Empty buckets and caddies without combining leftover liquids.", "Keep product labels attached to every chemical container.", "Set aside cloths used for oil, solvent or strong chemicals.", "Check handles for splinters, rust and exposed metal.", "Contain snapped plastic edges and worn wire brushes.", "Keep powered cleaners outside the manual-tool group."] },
-    { kind: "p", spans: ["Do not pour unknown products together to clear shelf space. Chemical mixtures can release heat or harmful vapour even when each bottle looks like an ordinary cleaner. The ", { text: "hazardous household waste guide", href: "/blog/hazardous-household-waste-disposal-dubai" }, " covers the separate decision for leftover products and contaminated containers."] },
+    {
+      kind: "p",
+      spans: [
+        "Take every bottle, aerosol, tablet and refill pouch out of the cupboard before sorting equipment. A removal load for dry household tools should not contain bleach, drain cleaner, solvent, pesticide or an unidentified liquid. Keep each product in its original closed container and assess it through the correct household-waste route.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Empty buckets and caddies without combining leftover liquids.",
+        "Keep product labels attached to every chemical container.",
+        "Set aside cloths used for oil, solvent or strong chemicals.",
+        "Check handles for splinters, rust and exposed metal.",
+        "Contain snapped plastic edges and worn wire brushes.",
+        "Keep powered cleaners outside the manual-tool group.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not pour unknown products together to clear shelf space. Chemical mixtures can release heat or harmful vapour even when each bottle looks like an ordinary cleaner. The ",
+        {
+          text: "hazardous household waste guide",
+          href: "/blog/hazardous-household-waste-disposal-dubai",
+        },
+        " covers the separate decision for leftover products and contaminated containers.",
+      ],
+    },
     { kind: "h2", text: "Decide What Can Be Reused" },
-    { kind: "table", headers: ["Item", "Reuse check", "Preparation"], rows: [["Broom or squeegee", "Straight handle and secure head", "Clean, dry and bundle"], ["Detachable mop", "Sound connector and washable head", "Remove and dry the head"], ["Bucket", "No split rim, leak or residue", "Nest only when fully dry"], ["Hand brush", "Firm bristles and unbroken grip", "Box with similar small tools"], ["Metal scraper", "No dangerous burr or contamination", "Cover the edge and label it"], ["Powered cleaner", "Cable, battery and motor present", "Move to the electrical-waste group"]], caption: "A clean working tool may stay in use; a contaminated or structurally failed tool needs a controlled disposal route." },
-    { kind: "p", spans: ["Donation suits tools someone can use immediately, not a bucket with a hairline split or a mop head that still smells after washing. Keep compatible spare heads with the handle and describe wear honestly. A dry complete set is easier to pass on than a mixed sack of poles and loose parts."] },
+    {
+      kind: "table",
+      headers: ["Item", "Reuse check", "Preparation"],
+      rows: [
+        ["Broom or squeegee", "Straight handle and secure head", "Clean, dry and bundle"],
+        ["Detachable mop", "Sound connector and washable head", "Remove and dry the head"],
+        ["Bucket", "No split rim, leak or residue", "Nest only when fully dry"],
+        ["Hand brush", "Firm bristles and unbroken grip", "Box with similar small tools"],
+        ["Metal scraper", "No dangerous burr or contamination", "Cover the edge and label it"],
+        [
+          "Powered cleaner",
+          "Cable, battery and motor present",
+          "Move to the electrical-waste group",
+        ],
+      ],
+      caption:
+        "A clean working tool may stay in use; a contaminated or structurally failed tool needs a controlled disposal route.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Donation suits tools someone can use immediately, not a bucket with a hairline split or a mop head that still smells after washing. Keep compatible spare heads with the handle and describe wear honestly. A dry complete set is easier to pass on than a mixed sack of poles and loose parts.",
+      ],
+    },
     { kind: "h2", text: "How to Prepare Cleaning Tools for Collection" },
-    { kind: "ol", items: ["Remove chemicals, aerosols and powered equipment from the cupboard.", "Wash off ordinary household dirt where it is safe to do so.", "Dry handles, fibres, buckets and caddies completely.", "Detach replaceable heads through their normal fitting.", "Bag worn fibres and small loose parts by material.", "Nest sound buckets and strap long handles together.", "Box sharp or cracked items and describe the damage."] },
-    { kind: "image", src: "/blog/mop-broom-and-cleaning-tool-disposal-dubai-dry-preparation.webp", alt: "Gloved hands removing a dry mop head beside nested empty buckets, grouped brush heads and broom handles secured with a strap", caption: "Dry the equipment, separate designed parts and secure long handles before they enter a lift or shared corridor." },
-    { kind: "p", spans: ["Keep a handle bundle narrow enough to control with one hand and short enough to turn through the route. Do not tape wet mop fibres against wood or metal, because trapped moisture creates odour and corrosion. A cracked bucket should carry no other items; place it inside a sound outer box instead."] },
+    {
+      kind: "ol",
+      items: [
+        "Remove chemicals, aerosols and powered equipment from the cupboard.",
+        "Wash off ordinary household dirt where it is safe to do so.",
+        "Dry handles, fibres, buckets and caddies completely.",
+        "Detach replaceable heads through their normal fitting.",
+        "Bag worn fibres and small loose parts by material.",
+        "Nest sound buckets and strap long handles together.",
+        "Box sharp or cracked items and describe the damage.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/mop-broom-and-cleaning-tool-disposal-dubai-dry-preparation.webp",
+      alt: "Gloved hands removing a dry mop head beside nested empty buckets, grouped brush heads and broom handles secured with a strap",
+      caption:
+        "Dry the equipment, separate designed parts and secure long handles before they enter a lift or shared corridor.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep a handle bundle narrow enough to control with one hand and short enough to turn through the route. Do not tape wet mop fibres against wood or metal, because trapped moisture creates odour and corrosion. A cracked bucket should carry no other items; place it inside a sound outer box instead.",
+      ],
+    },
     { kind: "h2", text: "Plan the Pickup From a Dubai Home" },
-    { kind: "p", spans: ["Apartment utility cupboards in Downtown Dubai or Business Bay are often cleared at the end of a tenancy, when the final floor cleaning is still unfinished. Keep one working set aside until handover, then allow it to dry before the pickup. Long handles should remain inside the unit rather than leaning in a service corridor."] },
-    { kind: "p", spans: ["A villa in Jumeirah or Arabian Ranches may have separate indoor, garage, garden and pool-cleaning tools. Do not combine pool chemicals, fuel-stained brushes or garden products with ordinary dry equipment. A ", { text: "house clearance service", href: "/services/house-clearance-dubai" }, " can collect the prepared manual tools with other declared household contents after liquids and special waste are removed."] },
+    {
+      kind: "p",
+      spans: [
+        "Apartment utility cupboards in Downtown Dubai or Business Bay are often cleared at the end of a tenancy, when the final floor cleaning is still unfinished. Keep one working set aside until handover, then allow it to dry before the pickup. Long handles should remain inside the unit rather than leaning in a service corridor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A villa in Jumeirah or Arabian Ranches may have separate indoor, garage, garden and pool-cleaning tools. Do not combine pool chemicals, fuel-stained brushes or garden products with ordinary dry equipment. A ",
+        { text: "house clearance service", href: "/services/house-clearance-dubai" },
+        " can collect the prepared manual tools with other declared household contents after liquids and special waste are removed.",
+      ],
+    },
   ],
-  keyTakeaways: ["Remove every cleaning product before sorting the tools.", "Dry mop heads, buckets and caddies completely.", "Bundle long handles and contain cracked or sharp parts.", "Keep powered cleaners and contaminated tools on separate routes."],
+  keyTakeaways: [
+    "Remove every cleaning product before sorting the tools.",
+    "Dry mop heads, buckets and caddies completely.",
+    "Bundle long handles and contain cracked or sharp parts.",
+    "Keep powered cleaners and contaminated tools on separate routes.",
+  ],
   faqs: [
-    { q: "Can old mops and brooms be collected from a Dubai apartment?", a: "Yes. Dry them first, bundle the long handles and state whether any tool is broken, sharp or contaminated before the pickup." },
-    { q: "Can cleaning chemicals leave with the tools?", a: "No. Keep chemical products in their original closed containers and arrange the correct separate route rather than hiding liquids in buckets or caddies." },
-    { q: "Should I remove a mop head before disposal?", a: "Remove it only when the connector is designed to release normally. Let the head dry, bag worn fibres and keep reusable heads with their matching handle." },
-    { q: "Can empty buckets be nested for collection?", a: "Yes, if they are clean, dry and slide together without force. Keep cracked buckets separate so their rims do not cut or jam another container." },
-    { q: "Does a steam mop count as a cleaning tool?", a: "A steam mop is an electrical appliance, so it should be declared separately with its cable, water tank and any battery rather than bundled with manual mops." },
-    { q: "What should I do with an oil-stained brush or cloth?", a: "Keep it separate and disclose the contamination. Do not wash solvent or oil into a household drain or mix the item with clean reusable tools." },
+    {
+      q: "Can old mops and brooms be collected from a Dubai apartment?",
+      a: "Yes. Dry them first, bundle the long handles and state whether any tool is broken, sharp or contaminated before the pickup.",
+    },
+    {
+      q: "Can cleaning chemicals leave with the tools?",
+      a: "No. Keep chemical products in their original closed containers and arrange the correct separate route rather than hiding liquids in buckets or caddies.",
+    },
+    {
+      q: "Should I remove a mop head before disposal?",
+      a: "Remove it only when the connector is designed to release normally. Let the head dry, bag worn fibres and keep reusable heads with their matching handle.",
+    },
+    {
+      q: "Can empty buckets be nested for collection?",
+      a: "Yes, if they are clean, dry and slide together without force. Keep cracked buckets separate so their rims do not cut or jam another container.",
+    },
+    {
+      q: "Does a steam mop count as a cleaning tool?",
+      a: "A steam mop is an electrical appliance, so it should be declared separately with its cable, water tank and any battery rather than bundled with manual mops.",
+    },
+    {
+      q: "What should I do with an oil-stained brush or cloth?",
+      a: "Keep it separate and disclose the contamination. Do not wash solvent or oil into a household drain or mix the item with clean reusable tools.",
+    },
   ],
-  finalThoughts: [["A cleaning cupboard becomes safe to clear once products, powered devices and dry manual tools are treated as three different groups. Keep liquids out, let every reusable part dry and control long or broken pieces before they move."]],
-  cta: { heading: "Schedule a Pickup", paragraphs: [["WhatsApp Us photos of the dry cleaning tools, bundled handles, damaged pieces and property access to schedule a household pickup."]] },
-  relatedServices: [{ anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Downtown Dubai", slug: "downtown-dubai" }, { anchor: "Business Bay", slug: "business-bay" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }],
-  relatedArticles: ["hazardous-household-waste-disposal-dubai", "decluttering-a-bathroom-dubai", "waste-segregation-at-home-dubai"],
+  finalThoughts: [
+    [
+      "A cleaning cupboard becomes safe to clear once products, powered devices and dry manual tools are treated as three different groups. Keep liquids out, let every reusable part dry and control long or broken pieces before they move.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the dry cleaning tools, bundled handles, damaged pieces and property access to schedule a household pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "hazardous-household-waste-disposal-dubai",
+    "decluttering-a-bathroom-dubai",
+    "waste-segregation-at-home-dubai",
+  ],
 };
 
 export const toolboxAndHandToolDisposalDubai: BlogPost = {
   slug: "toolbox-and-hand-tool-disposal-dubai",
   title: "Toolbox and Hand Tool Disposal Dubai: Safe Sorting Guide",
-  excerpt: "A practical Dubai guide to sorting old toolboxes and manual tools, containing sharp edges, separating hazards and preparing a safe household collection.",
+  excerpt:
+    "A practical Dubai guide to sorting old toolboxes and manual tools, containing sharp edges, separating hazards and preparing a safe household collection.",
   seoTitle: "Toolbox and Hand Tool Disposal Dubai | Safe Guide",
-  seoDescription: "Prepare old toolboxes and hand tools for disposal in Dubai. Sort reusable pieces, contain sharp edges, remove hazards and arrange safe household collection.",
+  seoDescription:
+    "Prepare old toolboxes and hand tools for disposal in Dubai. Sort reusable pieces, contain sharp edges, remove hazards and arrange safe household collection.",
   featuredImage: "/blog/toolbox-and-hand-tool-disposal-dubai-featured.webp",
-  featuredImageAlt: "Open red metal toolbox with screwdrivers, spanners, pliers, a hammer and hand saw arranged on a tiled garage floor",
+  featuredImageAlt:
+    "Open red metal toolbox with screwdrivers, spanners, pliers, a hammer and hand saw arranged on a tiled garage floor",
   category: "House Clearance",
   tags: ["toolbox disposal Dubai", "hand tool disposal Dubai", "old tool collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-27",
   updatedAt: "2026-10-27",
-  intro: "Old toolboxes need more preparation than an ordinary storage container because their contents may be sharp, oily, powered or still useful. This guide explains how to sort manual tools in a Dubai home, isolate items that need another route and present the safe remainder for collection.",
-  quickAnswer: "Toolbox and hand tool disposal in Dubai starts by emptying every tray, separating reusable tools and containing sharp or broken edges. Remove batteries, chemicals and fuel from the load, then photograph the prepared contents. Dry manual tools and empty toolboxes can join a declared household collection when packed so nothing can shift or project.",
+  intro:
+    "Old toolboxes need more preparation than an ordinary storage container because their contents may be sharp, oily, powered or still useful. This guide explains how to sort manual tools in a Dubai home, isolate items that need another route and present the safe remainder for collection.",
+  quickAnswer:
+    "Toolbox and hand tool disposal in Dubai starts by emptying every tray, separating reusable tools and containing sharp or broken edges. Remove batteries, chemicals and fuel from the load, then photograph the prepared contents. Dry manual tools and empty toolboxes can join a declared household collection when packed so nothing can shift or project.",
   body: [
     { kind: "h2", text: "Empty the Toolbox Before Deciding Its Route" },
-    { kind: "p", spans: ["Lift every tray, open small compartments and check beneath liners before the toolbox moves. Nails, blades, keys and loose fittings collect in corners where they can pierce a bag or fall into a corridor. The owner should remove documents, spare keys and anything that cannot be identified."] },
-    { kind: "p", spans: ["Sort in shade if the box has been stored in a hot villa garage in Arabian Ranches or The Springs. Metal handles and dark cases can become uncomfortable to touch, while brittle plastic latches may fail under a full load. A broader ", { text: "garage clean-out guide", href: "/blog/garage-clean-out-dubai" }, " covers shelving and mixed stored items; this article deals with the toolbox itself."] },
-    { kind: "groups", items: [
-      { label: "Keep", text: "Working tools that fit current household needs and have sound handles, jaws and cutting edges." },
-      { label: "Pass on", text: "Clean complete tools with no cracks, severe rust or missing safety parts." },
-      { label: "Collect", text: "Dry worn manual tools and empty cases that are declared and safely contained." },
-      { label: "Separate", text: "Chemicals, fuel, batteries, gas cartridges and unidentified liquids that cannot travel in the same load." },
-    ] },
+    {
+      kind: "p",
+      spans: [
+        "Lift every tray, open small compartments and check beneath liners before the toolbox moves. Nails, blades, keys and loose fittings collect in corners where they can pierce a bag or fall into a corridor. The owner should remove documents, spare keys and anything that cannot be identified.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Sort in shade if the box has been stored in a hot villa garage in Arabian Ranches or The Springs. Metal handles and dark cases can become uncomfortable to touch, while brittle plastic latches may fail under a full load. A broader ",
+        { text: "garage clean-out guide", href: "/blog/garage-clean-out-dubai" },
+        " covers shelving and mixed stored items; this article deals with the toolbox itself.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep",
+          text: "Working tools that fit current household needs and have sound handles, jaws and cutting edges.",
+        },
+        {
+          label: "Pass on",
+          text: "Clean complete tools with no cracks, severe rust or missing safety parts.",
+        },
+        {
+          label: "Collect",
+          text: "Dry worn manual tools and empty cases that are declared and safely contained.",
+        },
+        {
+          label: "Separate",
+          text: "Chemicals, fuel, batteries, gas cartridges and unidentified liquids that cannot travel in the same load.",
+        },
+      ],
+    },
     { kind: "h2", text: "Separate Manual Tools from Powered and Contaminated Items" },
-    { kind: "table", headers: ["Item", "Check first", "Preparation"], rows: [
-      ["Spanners and sockets", "Oil and loose pieces", "Wipe dry and close in a tray"],
-      ["Hammers and mallets", "Loose or split handle", "Wrap the head and label the defect"],
-      ["Hand saws and chisels", "Exposed cutting edge", "Fit a guard or rigid cardboard cover"],
-      ["Cordless tools", "Removable battery", "Declare separately and follow the battery route"],
-      ["Toolbox or tool bag", "Hidden contents and failed latch", "Empty it and secure the lid"],
-    ], caption: "The safest route depends on the hazard attached to the tool, not the size of the toolbox." },
-    { kind: "p", spans: ["A hand tool is not the same collection risk as a cordless drill, soldering device or powered cutter. Remove an accessible battery without forcing a swollen or damaged pack, then follow the ", { text: "battery disposal guide", href: "/blog/battery-disposal-dubai" }, ". Keep power leads coiled and declare the electrical item rather than hiding it beneath manual tools."] },
-    { kind: "p", spans: ["Paint, solvent, adhesive, lubricating oil and fuel stay outside the toolbox collection even when their tins look nearly empty. Keep each product in its original closed container and use the correct specialist route described in the ", { text: "hazardous household waste guide", href: "/blog/hazardous-household-waste-disposal-dubai" }, ". Do not pour residues away to make the box appear empty."] },
+    {
+      kind: "table",
+      headers: ["Item", "Check first", "Preparation"],
+      rows: [
+        ["Spanners and sockets", "Oil and loose pieces", "Wipe dry and close in a tray"],
+        ["Hammers and mallets", "Loose or split handle", "Wrap the head and label the defect"],
+        ["Hand saws and chisels", "Exposed cutting edge", "Fit a guard or rigid cardboard cover"],
+        ["Cordless tools", "Removable battery", "Declare separately and follow the battery route"],
+        ["Toolbox or tool bag", "Hidden contents and failed latch", "Empty it and secure the lid"],
+      ],
+      caption:
+        "The safest route depends on the hazard attached to the tool, not the size of the toolbox.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A hand tool is not the same collection risk as a cordless drill, soldering device or powered cutter. Remove an accessible battery without forcing a swollen or damaged pack, then follow the ",
+        { text: "battery disposal guide", href: "/blog/battery-disposal-dubai" },
+        ". Keep power leads coiled and declare the electrical item rather than hiding it beneath manual tools.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Paint, solvent, adhesive, lubricating oil and fuel stay outside the toolbox collection even when their tins look nearly empty. Keep each product in its original closed container and use the correct specialist route described in the ",
+        {
+          text: "hazardous household waste guide",
+          href: "/blog/hazardous-household-waste-disposal-dubai",
+        },
+        ". Do not pour residues away to make the box appear empty.",
+      ],
+    },
     { kind: "h2", text: "Contain Sharp Edges and Loose Metal Parts" },
-    { kind: "p", spans: ["A toolbox is safe to carry only when nothing can emerge through a split case or open lid. Fit original blade guards where available. Otherwise, sandwich a cutting edge between rigid cardboard, tape the cover to itself and mark the package so the tape does not touch the blade."] },
-    { kind: "image", src: "/blog/toolbox-and-hand-tool-disposal-dubai-sharp-tool-packing.webp", alt: "Gloved hands covering a hand saw blade and sorting screwdrivers, pliers, spanners and loose bits into a compartmented toolbox", caption: "Rigid edge covers and closed compartments prevent sharp or loose tools from shifting during carrying." },
-    { kind: "ul", items: [
-      "Place screws, nails, sockets and drill bits in a rigid lidded container.",
-      "Wrap broken handles so splinters cannot catch a hand or bag.",
-      "Keep heavy hammers and vices low in the box rather than in a top tray.",
-      "Use a strap around a case only when it cannot crush or release the latch.",
-      "Do not lift a damaged plastic box by its handle; transfer the contents first.",
-    ] },
+    {
+      kind: "p",
+      spans: [
+        "A toolbox is safe to carry only when nothing can emerge through a split case or open lid. Fit original blade guards where available. Otherwise, sandwich a cutting edge between rigid cardboard, tape the cover to itself and mark the package so the tape does not touch the blade.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/toolbox-and-hand-tool-disposal-dubai-sharp-tool-packing.webp",
+      alt: "Gloved hands covering a hand saw blade and sorting screwdrivers, pliers, spanners and loose bits into a compartmented toolbox",
+      caption:
+        "Rigid edge covers and closed compartments prevent sharp or loose tools from shifting during carrying.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Place screws, nails, sockets and drill bits in a rigid lidded container.",
+        "Wrap broken handles so splinters cannot catch a hand or bag.",
+        "Keep heavy hammers and vices low in the box rather than in a top tray.",
+        "Use a strap around a case only when it cannot crush or release the latch.",
+        "Do not lift a damaged plastic box by its handle; transfer the contents first.",
+      ],
+    },
     { kind: "h2", text: "Choose Reuse, Material Recovery or Collection" },
-    { kind: "p", spans: ["Working hand tools often have a longer useful life than the case holding them. Build a complete, clean set before offering tools for reuse, and disclose rust, worn jaws or a loose head. A box of unidentified mixed pieces is harder for another person to assess than several labelled groups."] },
-    { kind: "p", spans: ["Broken steel tools may have a material route, but mixed plastic grips, composite handles and oily residue limit what can be recovered. Do not dismantle a tool to chase a small amount of metal. If the tools are part of a larger household clear-out, a planned ", { text: "junk removal pickup", href: "/services/junk-removal-dubai" }, " can keep the prepared box controlled with the rest of the declared load."] },
+    {
+      kind: "p",
+      spans: [
+        "Working hand tools often have a longer useful life than the case holding them. Build a complete, clean set before offering tools for reuse, and disclose rust, worn jaws or a loose head. A box of unidentified mixed pieces is harder for another person to assess than several labelled groups.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Broken steel tools may have a material route, but mixed plastic grips, composite handles and oily residue limit what can be recovered. Do not dismantle a tool to chase a small amount of metal. If the tools are part of a larger household clear-out, a planned ",
+        { text: "junk removal pickup", href: "/services/junk-removal-dubai" },
+        " can keep the prepared box controlled with the rest of the declared load.",
+      ],
+    },
     { kind: "h2", text: "Prepare the Toolbox for Pickup in a Dubai Building" },
-    { kind: "ol", items: [
-      "Photograph the open box and all tools that will leave.",
-      "Remove personal items, batteries, liquids and gas cartridges.",
-      "Cover sharp edges and close loose metal pieces in rigid containers.",
-      "Wipe oily surfaces and disclose any residue that cannot be removed.",
-      "Close and test the latch, or transfer the contents if the case is weak.",
-      "Keep the box beside the agreed route without blocking a lift lobby or fire door.",
-    ] },
-    { kind: "p", spans: ["In Dubai Marina or Business Bay, include the toolbox in the building-access plan because a dense metal case can be small but heavy. Tell the collection team if the route includes stairs or a long basement walk. Photos of the case, contents and access point help the crew choose safe carrying equipment before arrival."] },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the open box and all tools that will leave.",
+        "Remove personal items, batteries, liquids and gas cartridges.",
+        "Cover sharp edges and close loose metal pieces in rigid containers.",
+        "Wipe oily surfaces and disclose any residue that cannot be removed.",
+        "Close and test the latch, or transfer the contents if the case is weak.",
+        "Keep the box beside the agreed route without blocking a lift lobby or fire door.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In Dubai Marina or Business Bay, include the toolbox in the building-access plan because a dense metal case can be small but heavy. Tell the collection team if the route includes stairs or a long basement walk. Photos of the case, contents and access point help the crew choose safe carrying equipment before arrival.",
+      ],
+    },
   ],
-  keyTakeaways: ["Empty every tray and compartment before the toolbox leaves.", "Keep batteries, chemicals, fuel and powered items separate from dry manual tools.", "Cover sharp edges and close loose metal parts in rigid containers.", "Reuse sound tools as complete, honestly described sets where possible."],
+  keyTakeaways: [
+    "Empty every tray and compartment before the toolbox leaves.",
+    "Keep batteries, chemicals, fuel and powered items separate from dry manual tools.",
+    "Cover sharp edges and close loose metal parts in rigid containers.",
+    "Reuse sound tools as complete, honestly described sets where possible.",
+  ],
   faqs: [
-    { q: "Can old hand tools go in a Dubai junk removal pickup?", a: "Yes, dry manual tools can be included when they are declared, packed securely and free from chemicals or fuel. Cover sharp edges and contain all loose parts before collection." },
-    { q: "How should I pack a rusty hand saw?", a: "Cover the entire blade with a purpose-made guard or rigid cardboard secured to itself. Mark the package and disclose severe rust or a loose handle." },
-    { q: "Can a cordless drill stay inside the toolbox?", a: "Declare it separately rather than hiding it in the case. Remove an accessible sound battery for the correct battery route, but do not force a swollen or damaged pack." },
-    { q: "What happens to loose screws, nails and drill bits?", a: "Put them in a rigid lidded container so they cannot spill or puncture a bag. Do not leave loose sharp metal in a toolbox tray with a failed latch." },
-    { q: "Should I clean oil from tools before collection?", a: "Wipe off surface oil and keep contaminated cloths separate. Do not wash oil or solvent into a drain, and disclose any residue that remains." },
-    { q: "Can a broken plastic toolbox be collected?", a: "Yes, after its contents are transferred or secured so the split case cannot release tools. Do not carry a damaged box by a weak handle." },
+    {
+      q: "Can old hand tools go in a Dubai junk removal pickup?",
+      a: "Yes, dry manual tools can be included when they are declared, packed securely and free from chemicals or fuel. Cover sharp edges and contain all loose parts before collection.",
+    },
+    {
+      q: "How should I pack a rusty hand saw?",
+      a: "Cover the entire blade with a purpose-made guard or rigid cardboard secured to itself. Mark the package and disclose severe rust or a loose handle.",
+    },
+    {
+      q: "Can a cordless drill stay inside the toolbox?",
+      a: "Declare it separately rather than hiding it in the case. Remove an accessible sound battery for the correct battery route, but do not force a swollen or damaged pack.",
+    },
+    {
+      q: "What happens to loose screws, nails and drill bits?",
+      a: "Put them in a rigid lidded container so they cannot spill or puncture a bag. Do not leave loose sharp metal in a toolbox tray with a failed latch.",
+    },
+    {
+      q: "Should I clean oil from tools before collection?",
+      a: "Wipe off surface oil and keep contaminated cloths separate. Do not wash oil or solvent into a drain, and disclose any residue that remains.",
+    },
+    {
+      q: "Can a broken plastic toolbox be collected?",
+      a: "Yes, after its contents are transferred or secured so the split case cannot release tools. Do not carry a damaged box by a weak handle.",
+    },
   ],
-  finalThoughts: [["A toolbox is ready to leave when its contents are known, dry and controlled. Separate the hazards first, protect every sharp edge and keep dense loose pieces inside a container that can survive the route."]],
-  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us photos of the open toolbox, prepared tools and access route to arrange a household collection."]] },
-  relatedServices: [{ anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "Business Bay", slug: "business-bay" }],
-  relatedArticles: ["garage-clean-out-dubai", "garden-shed-clearance-dubai", "hazardous-household-waste-disposal-dubai"],
+  finalThoughts: [
+    [
+      "A toolbox is ready to leave when its contents are known, dry and controlled. Separate the hazards first, protect every sharp edge and keep dense loose pieces inside a container that can survive the route.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the open toolbox, prepared tools and access route to arrange a household collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "garage-clean-out-dubai",
+    "garden-shed-clearance-dubai",
+    "hazardous-household-waste-disposal-dubai",
+  ],
 };
 
 export const stepladderDisposalDubai: BlogPost = {
   slug: "stepladder-disposal-dubai",
   title: "Stepladder Disposal Dubai: Folding Ladder Collection Guide",
-  excerpt: "How to inspect, fold and prepare an old household stepladder in Dubai, from damaged hinges and feet to safe carrying, reuse and collection.",
+  excerpt:
+    "How to inspect, fold and prepare an old household stepladder in Dubai, from damaged hinges and feet to safe carrying, reuse and collection.",
   seoTitle: "Stepladder Disposal Dubai | Folding Ladder Guide",
-  seoDescription: "Prepare an old stepladder for disposal in Dubai. Check hinges, feet and locks, secure folding sections, protect the route and arrange household collection.",
+  seoDescription:
+    "Prepare an old stepladder for disposal in Dubai. Check hinges, feet and locks, secure folding sections, protect the route and arrange household collection.",
   featuredImage: "/blog/stepladder-disposal-dubai-featured.webp",
-  featuredImageAlt: "Four-step aluminium household ladder and compact folding step stool standing on a bright apartment utility-room floor",
+  featuredImageAlt:
+    "Four-step aluminium household ladder and compact folding step stool standing on a bright apartment utility-room floor",
   category: "House Clearance",
   tags: ["stepladder disposal Dubai", "folding ladder collection", "old ladder removal Dubai"],
   authorId: "editorial-team",
   publishedAt: "2026-10-27",
   updatedAt: "2026-10-27",
-  intro: "An old stepladder is long, jointed and often less stable than it looks. Before it leaves a Dubai apartment or villa, inspect the hinges and feet, fold it without forcing damaged parts and secure every moving section. This guide covers safe preparation, route planning and collection.",
-  quickAnswer: "Stepladder disposal in Dubai requires a condition check before the ladder is moved. Close it only if the hinges operate safely, secure folding sections with a strap and cover sharp or damaged feet. Keep telescopic rails locked, measure the lift route and declare the ladder's material and faults when arranging household collection.",
+  intro:
+    "An old stepladder is long, jointed and often less stable than it looks. Before it leaves a Dubai apartment or villa, inspect the hinges and feet, fold it without forcing damaged parts and secure every moving section. This guide covers safe preparation, route planning and collection.",
+  quickAnswer:
+    "Stepladder disposal in Dubai requires a condition check before the ladder is moved. Close it only if the hinges operate safely, secure folding sections with a strap and cover sharp or damaged feet. Keep telescopic rails locked, measure the lift route and declare the ladder's material and faults when arranging household collection.",
   body: [
     { kind: "h2", text: "Check Whether the Stepladder Is Safe to Fold" },
-    { kind: "p", spans: ["Keep everyone off a ladder once a hinge, spreader, tread or foot is damaged. Place it on level ground, inspect it from the side and note any twist in the rails. A ladder that rocks when all feet touch the floor is not safe for one last household job."] },
-    { kind: "groups", items: [
-      { label: "Hinges", text: "Look for bent plates, missing fasteners and joints that bind or open unevenly." },
-      { label: "Treads", text: "Check for cracks, sharp edges and loose anti-slip surfaces." },
-      { label: "Feet", text: "Confirm rubber caps are present and no rail end is exposed." },
-      { label: "Rails", text: "Check aluminium for dents, fibreglass for splits and steel for deep corrosion." },
-    ] },
-    { kind: "p", spans: ["Do not climb onto the ladder to inspect a high section. Lay a small ladder on a clear floor if that can be done without opening a damaged joint. For a tall or jammed unit, photograph the fault where it stands and tell the collection team before moving it."] },
+    {
+      kind: "p",
+      spans: [
+        "Keep everyone off a ladder once a hinge, spreader, tread or foot is damaged. Place it on level ground, inspect it from the side and note any twist in the rails. A ladder that rocks when all feet touch the floor is not safe for one last household job.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Hinges",
+          text: "Look for bent plates, missing fasteners and joints that bind or open unevenly.",
+        },
+        { label: "Treads", text: "Check for cracks, sharp edges and loose anti-slip surfaces." },
+        { label: "Feet", text: "Confirm rubber caps are present and no rail end is exposed." },
+        {
+          label: "Rails",
+          text: "Check aluminium for dents, fibreglass for splits and steel for deep corrosion.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not climb onto the ladder to inspect a high section. Lay a small ladder on a clear floor if that can be done without opening a damaged joint. For a tall or jammed unit, photograph the fault where it stands and tell the collection team before moving it.",
+      ],
+    },
     { kind: "h2", text: "Identify the Ladder Type Before Collection" },
-    { kind: "table", headers: ["Ladder type", "Movement risk", "Preparation"], rows: [
-      ["Two-step stool", "Unexpected fold", "Close and engage its transport lock"],
-      ["Household A-frame", "Spreader arms opening", "Fold only if sound and add a strap"],
-      ["Platform ladder", "Loose tray or handrail", "Remove designed loose parts and bag fittings"],
-      ["Telescopic ladder", "Sections sliding", "Retract in order and confirm every lock"],
-      ["Fixed access ladder", "Part of the property", "Leave in place and consult the owner or manager"],
-    ], caption: "A freestanding household ladder can be collected; a fixed ladder needs property approval and specialist work." },
-    { kind: "p", spans: ["This guide covers portable household ladders and folding step stools. A ladder bolted to a roof hatch, tank platform or building structure is outside ordinary junk collection because removal changes the property. Keep it in place and speak with the owner, building manager or relevant specialist."] },
+    {
+      kind: "table",
+      headers: ["Ladder type", "Movement risk", "Preparation"],
+      rows: [
+        ["Two-step stool", "Unexpected fold", "Close and engage its transport lock"],
+        ["Household A-frame", "Spreader arms opening", "Fold only if sound and add a strap"],
+        [
+          "Platform ladder",
+          "Loose tray or handrail",
+          "Remove designed loose parts and bag fittings",
+        ],
+        ["Telescopic ladder", "Sections sliding", "Retract in order and confirm every lock"],
+        [
+          "Fixed access ladder",
+          "Part of the property",
+          "Leave in place and consult the owner or manager",
+        ],
+      ],
+      caption:
+        "A freestanding household ladder can be collected; a fixed ladder needs property approval and specialist work.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "This guide covers portable household ladders and folding step stools. A ladder bolted to a roof hatch, tank platform or building structure is outside ordinary junk collection because removal changes the property. Keep it in place and speak with the owner, building manager or relevant specialist.",
+      ],
+    },
     { kind: "h2", text: "Secure Hinges, Rails and Damaged Feet" },
-    { kind: "p", spans: ["Fold a sound ladder with hands clear of pinch points. If a bent hinge resists, stop rather than applying body weight or striking it. A jammed ladder can be carried open only after the collection team has seen photos and confirmed a route wide enough for its shape."] },
-    { kind: "image", src: "/blog/stepladder-disposal-dubai-lock-and-strap-check.webp", alt: "Gloved hands checking a folding ladder hinge and tightening a black securing strap around its closed aluminium rails", caption: "A sound hinge and a snug transport strap keep the rails from opening through a doorway or lift." },
-    { kind: "ul", items: [
-      "Use a webbing strap around the closed rails, clear of the hinge mechanism.",
-      "Cover an exposed rail end with a rigid cap or layered cardboard.",
-      "Bag removable trays, feet and fasteners and label them for the ladder.",
-      "Keep telescopic sections fully retracted and locked for transport.",
-      "Do not tape a crack to make the ladder appear safe for reuse.",
-    ] },
+    {
+      kind: "p",
+      spans: [
+        "Fold a sound ladder with hands clear of pinch points. If a bent hinge resists, stop rather than applying body weight or striking it. A jammed ladder can be carried open only after the collection team has seen photos and confirmed a route wide enough for its shape.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/stepladder-disposal-dubai-lock-and-strap-check.webp",
+      alt: "Gloved hands checking a folding ladder hinge and tightening a black securing strap around its closed aluminium rails",
+      caption:
+        "A sound hinge and a snug transport strap keep the rails from opening through a doorway or lift.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Use a webbing strap around the closed rails, clear of the hinge mechanism.",
+        "Cover an exposed rail end with a rigid cap or layered cardboard.",
+        "Bag removable trays, feet and fasteners and label them for the ladder.",
+        "Keep telescopic sections fully retracted and locked for transport.",
+        "Do not tape a crack to make the ladder appear safe for reuse.",
+      ],
+    },
     { kind: "h2", text: "Decide Between Reuse and Material Sorting" },
-    { kind: "p", spans: ["Offer a ladder for reuse only when the frame is straight, every lock works and the feet and treads are complete. State its maximum working height and any wear visible in the photos. A repaired-looking hinge, split fibreglass rail or missing foot rules out casual reuse because the next user cannot judge the remaining strength."] },
-    { kind: "p", spans: ["Aluminium and steel may have a material route, while plastic steps, rubber feet and mixed hinges reduce recovery. Keep the ladder assembled unless a designed part releases without tools. A ", { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" }, " explains why material separation happens after safe collection, not through risky cutting at home."] },
+    {
+      kind: "p",
+      spans: [
+        "Offer a ladder for reuse only when the frame is straight, every lock works and the feet and treads are complete. State its maximum working height and any wear visible in the photos. A repaired-looking hinge, split fibreglass rail or missing foot rules out casual reuse because the next user cannot judge the remaining strength.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Aluminium and steel may have a material route, while plastic steps, rubber feet and mixed hinges reduce recovery. Keep the ladder assembled unless a designed part releases without tools. A ",
+        { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" },
+        " explains why material separation happens after safe collection, not through risky cutting at home.",
+      ],
+    },
     { kind: "h2", text: "Plan the Carrying Route Through a Dubai Property" },
-    { kind: "ol", items: [
-      "Measure the ladder when folded, including projecting trays or handles.",
-      "Photograph the hinge, feet, damaged areas and full side profile.",
-      "Remove loose designed accessories and secure them in a labelled bag.",
-      "Strap sound folding sections and protect exposed metal edges.",
-      "Check turns at the apartment door, service lift and loading area.",
-      "Stage the ladder inside the property until the agreed pickup time.",
-    ] },
-    { kind: "p", spans: ["A folded ladder may fit inside a Dubai Marina service lift but still fail the turn between the apartment corridor and lift lobby. In villas, the problem is often a car or storage shelf blocking the garage exit. Include the full route when arranging ", { text: "household junk removal", href: "/services/junk-removal-dubai" }, " so the crew can plan the carry before arrival."] },
+    {
+      kind: "ol",
+      items: [
+        "Measure the ladder when folded, including projecting trays or handles.",
+        "Photograph the hinge, feet, damaged areas and full side profile.",
+        "Remove loose designed accessories and secure them in a labelled bag.",
+        "Strap sound folding sections and protect exposed metal edges.",
+        "Check turns at the apartment door, service lift and loading area.",
+        "Stage the ladder inside the property until the agreed pickup time.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A folded ladder may fit inside a Dubai Marina service lift but still fail the turn between the apartment corridor and lift lobby. In villas, the problem is often a car or storage shelf blocking the garage exit. Include the full route when arranging ",
+        { text: "household junk removal", href: "/services/junk-removal-dubai" },
+        " so the crew can plan the carry before arrival.",
+      ],
+    },
   ],
-  keyTakeaways: ["Stop using a ladder as soon as a hinge, rail, tread or foot is unsafe.", "Fold only sound mechanisms and secure the closed rails with a suitable strap.", "Fixed access ladders are property infrastructure, not ordinary household junk.", "Share measurements and route photos before collection."],
+  keyTakeaways: [
+    "Stop using a ladder as soon as a hinge, rail, tread or foot is unsafe.",
+    "Fold only sound mechanisms and secure the closed rails with a suitable strap.",
+    "Fixed access ladders are property infrastructure, not ordinary household junk.",
+    "Share measurements and route photos before collection.",
+  ],
   faqs: [
-    { q: "Can a broken stepladder be collected in Dubai?", a: "Yes, if the damage is disclosed and sharp or moving parts are controlled. Send photos before pickup, especially when the ladder cannot be folded safely." },
-    { q: "Should I fold a ladder with a bent hinge?", a: "No. Do not force a bent or jammed hinge because the joint can release without warning. Leave it stable and ask the collection team to assess the carrying shape from photos." },
-    { q: "Can an aluminium ladder be recycled?", a: "Aluminium has material value, but hinges, rubber feet and plastic fittings must be assessed with it. Keep the ladder intact and let the receiving route handle safe separation." },
-    { q: "What should I do with missing rubber ladder feet?", a: "Cover any exposed rail end and bag the loose foot if you still have it. A ladder missing a foot should not be offered for use." },
-    { q: "Does a telescopic ladder need special preparation?", a: "Yes. Retract the sections in the maker's normal sequence, confirm each transport lock and secure any permitted strap without covering the release controls." },
-    { q: "Can a roof-access ladder leave with household junk?", a: "Not when it is fixed to the building. A bolted access ladder is property infrastructure and needs owner or building-management approval plus the correct specialist route." },
+    {
+      q: "Can a broken stepladder be collected in Dubai?",
+      a: "Yes, if the damage is disclosed and sharp or moving parts are controlled. Send photos before pickup, especially when the ladder cannot be folded safely.",
+    },
+    {
+      q: "Should I fold a ladder with a bent hinge?",
+      a: "No. Do not force a bent or jammed hinge because the joint can release without warning. Leave it stable and ask the collection team to assess the carrying shape from photos.",
+    },
+    {
+      q: "Can an aluminium ladder be recycled?",
+      a: "Aluminium has material value, but hinges, rubber feet and plastic fittings must be assessed with it. Keep the ladder intact and let the receiving route handle safe separation.",
+    },
+    {
+      q: "What should I do with missing rubber ladder feet?",
+      a: "Cover any exposed rail end and bag the loose foot if you still have it. A ladder missing a foot should not be offered for use.",
+    },
+    {
+      q: "Does a telescopic ladder need special preparation?",
+      a: "Yes. Retract the sections in the maker's normal sequence, confirm each transport lock and secure any permitted strap without covering the release controls.",
+    },
+    {
+      q: "Can a roof-access ladder leave with household junk?",
+      a: "Not when it is fixed to the building. A bolted access ladder is property infrastructure and needs owner or building-management approval plus the correct specialist route.",
+    },
   ],
-  finalThoughts: [["A ladder should leave as a controlled long item, not as a device somebody might climb once more. Record the faults, secure only sound moving parts and plan every turn between its storage place and the vehicle."]],
-  cta: { heading: "Book a Pickup", paragraphs: [["WhatsApp Us photos of the ladder, its faults, folded dimensions and property access to book a household pickup."]] },
-  relatedServices: [{ anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Dubai Marina", slug: "dubai-marina" }, { anchor: "JLT", slug: "jlt" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }],
-  relatedArticles: ["garage-clean-out-dubai", "heavy-furniture-removal-without-lift-dubai", "scrap-metal-removal-dubai"],
+  finalThoughts: [
+    [
+      "A ladder should leave as a controlled long item, not as a device somebody might climb once more. Record the faults, secure only sound moving parts and plan every turn between its storage place and the vehicle.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the ladder, its faults, folded dimensions and property access to book a household pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "garage-clean-out-dubai",
+    "heavy-furniture-removal-without-lift-dubai",
+    "scrap-metal-removal-dubai",
+  ],
 };
 
 export const gardenHoseAndReelDisposalDubai: BlogPost = {
   slug: "garden-hose-and-reel-disposal-dubai",
   title: "Garden Hose and Reel Disposal Dubai: Drain and Coil Safely",
-  excerpt: "How to drain, disconnect and prepare an old garden hose or portable reel in Dubai, with checks for fittings, trapped water, sun damage and fixed irrigation.",
+  excerpt:
+    "How to drain, disconnect and prepare an old garden hose or portable reel in Dubai, with checks for fittings, trapped water, sun damage and fixed irrigation.",
   seoTitle: "Garden Hose and Reel Disposal Dubai | Safe Guide",
-  seoDescription: "Dispose of an old garden hose and portable reel in Dubai. Drain trapped water, separate fittings, contain cracked sections and prepare a safe household pickup.",
+  seoDescription:
+    "Dispose of an old garden hose and portable reel in Dubai. Drain trapped water, separate fittings, contain cracked sections and prepare a safe household pickup.",
   featuredImage: "/blog/garden-hose-and-reel-disposal-dubai-featured.webp",
-  featuredImageAlt: "Coiled green garden hose, black portable reel, spray nozzle and cracked sun-faded hose section arranged on a villa patio",
+  featuredImageAlt:
+    "Coiled green garden hose, black portable reel, spray nozzle and cracked sun-faded hose section arranged on a villa patio",
   category: "Waste Disposal",
   tags: ["garden hose disposal Dubai", "hose reel disposal Dubai", "old hose collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-27",
   updatedAt: "2026-10-27",
-  intro: "An old garden hose can retain water, sand and pressure long after the tap is closed. Dubai heat also makes exposed hose walls brittle, so a coil that looks manageable may split as soon as it is lifted. This guide covers disconnection, drainage, sorting and collection for loose hoses and portable reels.",
-  quickAnswer: "Garden hose and reel disposal in Dubai starts by closing the supply, releasing pressure and disconnecting only the removable household fitting. Drain the hose downhill, let it dry, remove loose nozzles and coil without forcing brittle sections. Portable reels can join a declared pickup; fixed irrigation pipes and wall-mounted systems need separate approval.",
+  intro:
+    "An old garden hose can retain water, sand and pressure long after the tap is closed. Dubai heat also makes exposed hose walls brittle, so a coil that looks manageable may split as soon as it is lifted. This guide covers disconnection, drainage, sorting and collection for loose hoses and portable reels.",
+  quickAnswer:
+    "Garden hose and reel disposal in Dubai starts by closing the supply, releasing pressure and disconnecting only the removable household fitting. Drain the hose downhill, let it dry, remove loose nozzles and coil without forcing brittle sections. Portable reels can join a declared pickup; fixed irrigation pipes and wall-mounted systems need separate approval.",
   body: [
     { kind: "h2", text: "Confirm the Hose Is Loose Household Equipment" },
-    { kind: "p", spans: ["A removable hose clipped or screwed to an outdoor tap is household equipment. Buried drip lines, irrigation valves, pumps and pipes fixed through a wall are part of a wider system. Leave those components in place and ask the property owner or garden-system specialist before any removal."] },
-    { kind: "groups", items: [
-      { label: "Loose hose", text: "A detachable length with ordinary end connectors can be drained, coiled and collected." },
-      { label: "Portable reel", text: "A freestanding hand-crank reel can leave after its hose and internal drum are dry." },
-      { label: "Wall-mounted reel", text: "Confirm ownership and approved disconnection before removing any bracket or supply link." },
-      { label: "Fixed irrigation", text: "Buried or plumbed lines stay with the property and sit outside household junk collection." },
-    ] },
-    { kind: "p", spans: ["Tenants in Jumeirah or Arabian Ranches should compare outdoor equipment with the move-in inventory before taking it away. A landlord-supplied reel may belong to the villa even when the tenant bought a replacement hose. Settle ownership in writing before a move-out collection."] },
+    {
+      kind: "p",
+      spans: [
+        "A removable hose clipped or screwed to an outdoor tap is household equipment. Buried drip lines, irrigation valves, pumps and pipes fixed through a wall are part of a wider system. Leave those components in place and ask the property owner or garden-system specialist before any removal.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Loose hose",
+          text: "A detachable length with ordinary end connectors can be drained, coiled and collected.",
+        },
+        {
+          label: "Portable reel",
+          text: "A freestanding hand-crank reel can leave after its hose and internal drum are dry.",
+        },
+        {
+          label: "Wall-mounted reel",
+          text: "Confirm ownership and approved disconnection before removing any bracket or supply link.",
+        },
+        {
+          label: "Fixed irrigation",
+          text: "Buried or plumbed lines stay with the property and sit outside household junk collection.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tenants in Jumeirah or Arabian Ranches should compare outdoor equipment with the move-in inventory before taking it away. A landlord-supplied reel may belong to the villa even when the tenant bought a replacement hose. Settle ownership in writing before a move-out collection.",
+      ],
+    },
     { kind: "h2", text: "Release Pressure, Drain Water and Let the Hose Dry" },
-    { kind: "ol", items: [
-      "Close the outdoor tap and stop any pump that normally feeds the loose hose.",
-      "Open the spray nozzle briefly to release remaining pressure.",
-      "Disconnect the removable end without cutting fixed pipework.",
-      "Lay the hose along a gentle slope with both ends open.",
-      "Walk the length loosely toward the lower end to move trapped water out.",
-      "Leave the hose in shade until the inner and outer surfaces are dry.",
-    ] },
-    { kind: "p", spans: ["Drain onto a suitable outdoor surface without sending dirty water into an indoor corridor or lift. A long hose can hold enough water to leak across a vehicle floor even when no water appears at the top of the coil. Keep both ends open during drying rather than sealing moisture inside."] },
+    {
+      kind: "ol",
+      items: [
+        "Close the outdoor tap and stop any pump that normally feeds the loose hose.",
+        "Open the spray nozzle briefly to release remaining pressure.",
+        "Disconnect the removable end without cutting fixed pipework.",
+        "Lay the hose along a gentle slope with both ends open.",
+        "Walk the length loosely toward the lower end to move trapped water out.",
+        "Leave the hose in shade until the inner and outer surfaces are dry.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Drain onto a suitable outdoor surface without sending dirty water into an indoor corridor or lift. A long hose can hold enough water to leak across a vehicle floor even when no water appears at the top of the coil. Keep both ends open during drying rather than sealing moisture inside.",
+      ],
+    },
     { kind: "h2", text: "Inspect Heat Damage Before Coiling" },
-    { kind: "table", headers: ["Condition", "What it means", "Preparation"], rows: [
-      ["Flexible and clean", "Possible reuse", "Coil loosely with fittings attached"],
-      ["Kinked but uncracked", "Reduced flow", "Label the fault before offering it"],
-      ["Sun-faded and stiff", "Likely to split", "Form a wide coil without forcing bends"],
-      ["Cracked or flaking", "Not suitable for reuse", "Contain fragments in a strong bag or box"],
-      ["Oily or chemical residue", "Contaminated item", "Keep separate and disclose the residue"],
-    ], caption: "Condition determines whether the hose can be reused and how tightly it can be handled." },
-    { kind: "p", spans: ["Direct sun and a hot outdoor store can harden a hose long before the connectors fail. Do not pull a stiff hose around a small reel because the wall may crack and throw fragments. Cut nothing merely to make the coil smaller; a wide controlled loop is safer than several sharp-ended pieces."] },
-    { kind: "image", src: "/blog/garden-hose-and-reel-disposal-dubai-drain-and-coil.webp", alt: "Gloved hands draining a disconnected green garden hose beside a portable reel, spray nozzle and separated brass fittings", caption: "Release pressure, drain the full length and keep reusable fittings visible before the hose is coiled." },
+    {
+      kind: "table",
+      headers: ["Condition", "What it means", "Preparation"],
+      rows: [
+        ["Flexible and clean", "Possible reuse", "Coil loosely with fittings attached"],
+        ["Kinked but uncracked", "Reduced flow", "Label the fault before offering it"],
+        ["Sun-faded and stiff", "Likely to split", "Form a wide coil without forcing bends"],
+        [
+          "Cracked or flaking",
+          "Not suitable for reuse",
+          "Contain fragments in a strong bag or box",
+        ],
+        ["Oily or chemical residue", "Contaminated item", "Keep separate and disclose the residue"],
+      ],
+      caption:
+        "Condition determines whether the hose can be reused and how tightly it can be handled.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Direct sun and a hot outdoor store can harden a hose long before the connectors fail. Do not pull a stiff hose around a small reel because the wall may crack and throw fragments. Cut nothing merely to make the coil smaller; a wide controlled loop is safer than several sharp-ended pieces.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garden-hose-and-reel-disposal-dubai-drain-and-coil.webp",
+      alt: "Gloved hands draining a disconnected green garden hose beside a portable reel, spray nozzle and separated brass fittings",
+      caption:
+        "Release pressure, drain the full length and keep reusable fittings visible before the hose is coiled.",
+    },
     { kind: "h2", text: "Separate Fittings Without Creating Loose Hazards" },
-    { kind: "p", spans: ["Remove a nozzle, quick connector or brass adaptor only when it releases by hand in the way it was designed to. Keep matching fittings together in a labelled container. Do not use a blade on a pressurised hose or saw through a metal reel axle to separate materials at home."] },
-    { kind: "ul", items: [
-      "Close adjustable spray nozzles and let their chambers drain.",
-      "Bag small washers, tap adaptors and quick-release fittings.",
-      "Tie the coil with soft cord at two points without crushing the hose.",
-      "Secure a reel handle so it cannot swing during carrying.",
-      "Keep sharp cracked plastic away from the outside of the bundle.",
-    ] },
-    { kind: "p", spans: ["Plastic hose, brass fittings and a mixed-material reel may follow different downstream routes, but safe preparation comes first. The ", { text: "household waste segregation guide", href: "/blog/waste-segregation-at-home-dubai" }, " explains why clean, separate materials are easier to assess than a wet bundle filled with garden residue."] },
+    {
+      kind: "p",
+      spans: [
+        "Remove a nozzle, quick connector or brass adaptor only when it releases by hand in the way it was designed to. Keep matching fittings together in a labelled container. Do not use a blade on a pressurised hose or saw through a metal reel axle to separate materials at home.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Close adjustable spray nozzles and let their chambers drain.",
+        "Bag small washers, tap adaptors and quick-release fittings.",
+        "Tie the coil with soft cord at two points without crushing the hose.",
+        "Secure a reel handle so it cannot swing during carrying.",
+        "Keep sharp cracked plastic away from the outside of the bundle.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Plastic hose, brass fittings and a mixed-material reel may follow different downstream routes, but safe preparation comes first. The ",
+        {
+          text: "household waste segregation guide",
+          href: "/blog/waste-segregation-at-home-dubai",
+        },
+        " explains why clean, separate materials are easier to assess than a wet bundle filled with garden residue.",
+      ],
+    },
     { kind: "h2", text: "Prepare the Hose and Reel for Collection" },
-    { kind: "p", spans: ["Photograph the full coil, reel, fittings and any split sections. Give the approximate hose length and say whether the reel is freestanding or fixed. A portable set can join other declared outdoor items during ", { text: "garden waste removal", href: "/services/garden-waste-removal-dubai" }, ", provided soil, liquids, chemicals and fixed irrigation parts are kept out of the load."] },
-    { kind: "p", spans: ["Stage the dry coil in shade close to the agreed villa exit, but do not leave it across a path where it becomes a trip hazard. In a townhouse community, keep the bundle inside the property until pickup rather than placing it beside communal bins. A neat coil and secured reel are faster and safer to carry than a hose pulled loose from a tangled pile."] },
+    {
+      kind: "p",
+      spans: [
+        "Photograph the full coil, reel, fittings and any split sections. Give the approximate hose length and say whether the reel is freestanding or fixed. A portable set can join other declared outdoor items during ",
+        { text: "garden waste removal", href: "/services/garden-waste-removal-dubai" },
+        ", provided soil, liquids, chemicals and fixed irrigation parts are kept out of the load.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Stage the dry coil in shade close to the agreed villa exit, but do not leave it across a path where it becomes a trip hazard. In a townhouse community, keep the bundle inside the property until pickup rather than placing it beside communal bins. A neat coil and secured reel are faster and safer to carry than a hose pulled loose from a tangled pile.",
+      ],
+    },
   ],
-  keyTakeaways: ["Confirm the hose and reel are removable household items rather than fixed irrigation.", "Release pressure, drain the full length and dry it before coiling.", "Use a wide coil for brittle hose and contain cracked pieces.", "Keep loose fittings together and declare contamination before collection."],
+  keyTakeaways: [
+    "Confirm the hose and reel are removable household items rather than fixed irrigation.",
+    "Release pressure, drain the full length and dry it before coiling.",
+    "Use a wide coil for brittle hose and contain cracked pieces.",
+    "Keep loose fittings together and declare contamination before collection.",
+  ],
   faqs: [
-    { q: "Can an old garden hose be collected with household junk?", a: "Yes, when it is disconnected, fully drained, dry and coiled safely. Declare the hose length, reel and any cracked or contaminated sections before pickup." },
-    { q: "How do I get trapped water out of a long hose?", a: "Open both ends, lay the hose on a gentle slope and work loosely from the high end toward the low end. Leave it open in shade afterward so remaining moisture can escape." },
-    { q: "Should I cut a brittle hose into shorter pieces?", a: "No, not merely to reduce its size. Cutting can create sharp reinforced ends and loose fragments; use a wide coil or contain the damaged length intact." },
-    { q: "Can brass hose connectors be kept separate?", a: "Yes. Remove fittings only when they release normally by hand, then keep adaptors, washers and nozzles together in a labelled rigid container." },
-    { q: "Does a wall-mounted hose reel belong to the tenant?", a: "Ownership depends on the tenancy inventory and installation. Confirm permission before removing a fixed bracket or reel supplied with the property." },
-    { q: "Can buried irrigation pipe go in the same collection?", a: "No. Buried or plumbed irrigation is part of the property system and needs the owner's approval and the correct specialist work, not ordinary household junk collection." },
+    {
+      q: "Can an old garden hose be collected with household junk?",
+      a: "Yes, when it is disconnected, fully drained, dry and coiled safely. Declare the hose length, reel and any cracked or contaminated sections before pickup.",
+    },
+    {
+      q: "How do I get trapped water out of a long hose?",
+      a: "Open both ends, lay the hose on a gentle slope and work loosely from the high end toward the low end. Leave it open in shade afterward so remaining moisture can escape.",
+    },
+    {
+      q: "Should I cut a brittle hose into shorter pieces?",
+      a: "No, not merely to reduce its size. Cutting can create sharp reinforced ends and loose fragments; use a wide coil or contain the damaged length intact.",
+    },
+    {
+      q: "Can brass hose connectors be kept separate?",
+      a: "Yes. Remove fittings only when they release normally by hand, then keep adaptors, washers and nozzles together in a labelled rigid container.",
+    },
+    {
+      q: "Does a wall-mounted hose reel belong to the tenant?",
+      a: "Ownership depends on the tenancy inventory and installation. Confirm permission before removing a fixed bracket or reel supplied with the property.",
+    },
+    {
+      q: "Can buried irrigation pipe go in the same collection?",
+      a: "No. Buried or plumbed irrigation is part of the property system and needs the owner's approval and the correct specialist work, not ordinary household junk collection.",
+    },
   ],
-  finalThoughts: [["A hose is ready for collection when it is confirmed loose, empty, dry and controlled. Protect brittle sections, keep fittings together and leave every fixed irrigation component where it belongs."]],
-  cta: { heading: "Schedule a Pickup", paragraphs: [["WhatsApp Us photos of the drained hose, reel, fittings and villa access to schedule an outdoor household pickup."]] },
-  relatedServices: [{ anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }],
-  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "Jumeirah", slug: "jumeirah" }],
-  relatedArticles: ["garden-shed-clearance-dubai", "garden-waste-removal-dubai", "plant-pot-and-planter-disposal-dubai"],
+  finalThoughts: [
+    [
+      "A hose is ready for collection when it is confirmed loose, empty, dry and controlled. Protect brittle sections, keep fittings together and leave every fixed irrigation component where it belongs.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the drained hose, reel, fittings and villa access to schedule an outdoor household pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "garden-shed-clearance-dubai",
+    "garden-waste-removal-dubai",
+    "plant-pot-and-planter-disposal-dubai",
+  ],
 };
 
 export const barbecueDisposalDubai: BlogPost = {
   slug: "barbecue-disposal-dubai",
   title: "Barbecue Disposal Dubai: Gas and Charcoal Grill Guide",
-  excerpt: "How to cool, empty and prepare an old barbecue for collection in Dubai, including safe handling of grates, grease, ash and separate fuel containers.",
+  excerpt:
+    "How to cool, empty and prepare an old barbecue for collection in Dubai, including safe handling of grates, grease, ash and separate fuel containers.",
   seoTitle: "Barbecue Disposal Dubai | Gas & Charcoal Grill Guide",
-  seoDescription: "Prepare an old barbecue for disposal in Dubai. Cool and clean the grill, secure loose parts, separate fuel containers and arrange outdoor collection.",
+  seoDescription:
+    "Prepare an old barbecue for disposal in Dubai. Cool and clean the grill, secure loose parts, separate fuel containers and arrange outdoor collection.",
   featuredImage: "/blog/barbecue-disposal-dubai-featured.webp",
-  featuredImageAlt: "Used black kettle barbecue and stainless steel gas grill standing open on a sunlit villa patio",
+  featuredImageAlt:
+    "Used black kettle barbecue and stainless steel gas grill standing open on a sunlit villa patio",
   category: "Waste Disposal",
   tags: ["barbecue disposal Dubai", "BBQ removal Dubai", "old grill collection"],
   authorId: "editorial-team",
   publishedAt: "2026-10-28",
   updatedAt: "2026-10-28",
-  intro: "An old barbecue needs more preparation than ordinary outdoor furniture because grease, ash, loose grates and fuel may still be present. This guide explains how to make a gas, charcoal or electric grill safe for household collection in Dubai without mixing fuel containers into the load.",
-  quickAnswer: "Barbecue disposal in Dubai starts only after the grill is cold. Remove food, grease and fully cooled ash, secure grates and side shelves, and photograph corrosion or sharp edges. Disconnect a removable gas bottle without venting it, keep fuel and lighter products separate, and declare the grill type when booking collection.",
+  intro:
+    "An old barbecue needs more preparation than ordinary outdoor furniture because grease, ash, loose grates and fuel may still be present. This guide explains how to make a gas, charcoal or electric grill safe for household collection in Dubai without mixing fuel containers into the load.",
+  quickAnswer:
+    "Barbecue disposal in Dubai starts only after the grill is cold. Remove food, grease and fully cooled ash, secure grates and side shelves, and photograph corrosion or sharp edges. Disconnect a removable gas bottle without venting it, keep fuel and lighter products separate, and declare the grill type when booking collection.",
   body: [
     { kind: "h2", text: "Identify the Barbecue Type and Its Separate Hazards" },
-    { kind: "p", spans: ["The grill body can join a declared household pickup once it is cold, empty and stable. Fuel, pressurised bottles, lighter fluids and unknown chemical cleaners do not travel as ordinary metal furniture. Set those items apart and describe them before the collection is accepted."] },
-    { kind: "groups", items: [
-      { label: "Freestanding grill", text: "Prepare the complete loose appliance after cooling and emptying it." },
-      { label: "Fuel container", text: "Keep every bottle, cartridge and flammable product on a separate approved route." },
-      { label: "Built-in unit", text: "Leave fixed gas, masonry, cabinets and counters with the property." },
-    ] },
-    { kind: "table", headers: ["Barbecue type", "Main preparation issue", "What stays separate"], rows: [
-      ["Charcoal kettle or cart", "Cold ash and loose grates", "Charcoal and fire-lighting products"],
-      ["Gas barbecue", "Grease tray, hose and burners", "Gas bottle or cartridge"],
-      ["Electric grill", "Cable, removable plates and grease", "Damaged battery, if the model has one"],
-      ["Masonry barbecue", "Fixed to the property", "The whole installation stays in place"],
-    ], caption: "A freestanding grill is household equipment; a built-in masonry or plumbed unit is part of the property." },
-    { kind: "p", spans: ["A barbecue built into an outdoor kitchen, connected to a fixed gas line or bonded to a tiled counter sits outside ordinary junk collection. Do not loosen pipework, stone, blockwork or fitted cabinets. Ask the property owner and an appropriate specialist to make the installation safe before any loose appliance section is considered."] },
+    {
+      kind: "p",
+      spans: [
+        "The grill body can join a declared household pickup once it is cold, empty and stable. Fuel, pressurised bottles, lighter fluids and unknown chemical cleaners do not travel as ordinary metal furniture. Set those items apart and describe them before the collection is accepted.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Freestanding grill",
+          text: "Prepare the complete loose appliance after cooling and emptying it.",
+        },
+        {
+          label: "Fuel container",
+          text: "Keep every bottle, cartridge and flammable product on a separate approved route.",
+        },
+        {
+          label: "Built-in unit",
+          text: "Leave fixed gas, masonry, cabinets and counters with the property.",
+        },
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Barbecue type", "Main preparation issue", "What stays separate"],
+      rows: [
+        [
+          "Charcoal kettle or cart",
+          "Cold ash and loose grates",
+          "Charcoal and fire-lighting products",
+        ],
+        ["Gas barbecue", "Grease tray, hose and burners", "Gas bottle or cartridge"],
+        [
+          "Electric grill",
+          "Cable, removable plates and grease",
+          "Damaged battery, if the model has one",
+        ],
+        ["Masonry barbecue", "Fixed to the property", "The whole installation stays in place"],
+      ],
+      caption:
+        "A freestanding grill is household equipment; a built-in masonry or plumbed unit is part of the property.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A barbecue built into an outdoor kitchen, connected to a fixed gas line or bonded to a tiled counter sits outside ordinary junk collection. Do not loosen pipework, stone, blockwork or fitted cabinets. Ask the property owner and an appropriate specialist to make the installation safe before any loose appliance section is considered.",
+      ],
+    },
 
     { kind: "h2", text: "Let the Grill Cool Before Cleaning or Moving It" },
-    { kind: "p", spans: ["Do not prepare a barbecue on the day of its final use. Close the lid, allow every surface and coal to cool completely and check beneath the fire bowl and ash catcher. Heat can remain in compacted ash after the outer shell feels cool."] },
-    { kind: "ul", items: [
-      "Remove leftover food and disposable cooking trays.",
-      "Empty a cool grease cup into the appropriate household waste container without pouring grease into a drain.",
-      "Transfer cold ash into a closed, non-combustible container before following the appropriate waste route.",
-      "Wipe thick grease from handles and carrying points so hands and straps do not slip.",
-      "Leave unknown residues in place, photograph them and disclose them rather than mixing them with other waste.",
-    ] },
-    { kind: "p", spans: ["Dubai patio heat can make a dark metal lid hot even when the barbecue has not been used. Prepare and stage the grill in shade where possible. A sun-heated handle or side shelf can be uncomfortable to hold and may soften old plastic fittings during a long carry."] },
+    {
+      kind: "p",
+      spans: [
+        "Do not prepare a barbecue on the day of its final use. Close the lid, allow every surface and coal to cool completely and check beneath the fire bowl and ash catcher. Heat can remain in compacted ash after the outer shell feels cool.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Remove leftover food and disposable cooking trays.",
+        "Empty a cool grease cup into the appropriate household waste container without pouring grease into a drain.",
+        "Transfer cold ash into a closed, non-combustible container before following the appropriate waste route.",
+        "Wipe thick grease from handles and carrying points so hands and straps do not slip.",
+        "Leave unknown residues in place, photograph them and disclose them rather than mixing them with other waste.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai patio heat can make a dark metal lid hot even when the barbecue has not been used. Prepare and stage the grill in shade where possible. A sun-heated handle or side shelf can be uncomfortable to hold and may soften old plastic fittings during a long carry.",
+      ],
+    },
 
     { kind: "h2", text: "Handle Gas Bottles and Fuel as Separate Items" },
-    { kind: "p", spans: ["Close a removable gas bottle using its normal valve and disconnect it only in the way the appliance instructions allow. Never puncture, vent, burn or hide a bottle inside the barbecue cabinet. Keep the bottle upright in a ventilated outdoor position away from ignition while arranging its approved separate route."] },
-    { kind: "p", spans: ["Do not test a corroded valve or damaged hose for one last use. Photograph the bottle, regulator and connection from a safe distance and report their condition. The broader ", { text: "household hazardous-waste guide", href: "/blog/hazardous-waste-identification-at-home-dubai" }, " explains why pressurised containers and flammable products must stay outside an ordinary mixed load."] },
+    {
+      kind: "p",
+      spans: [
+        "Close a removable gas bottle using its normal valve and disconnect it only in the way the appliance instructions allow. Never puncture, vent, burn or hide a bottle inside the barbecue cabinet. Keep the bottle upright in a ventilated outdoor position away from ignition while arranging its approved separate route.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not test a corroded valve or damaged hose for one last use. Photograph the bottle, regulator and connection from a safe distance and report their condition. The broader ",
+        {
+          text: "household hazardous-waste guide",
+          href: "/blog/hazardous-waste-identification-at-home-dubai",
+        },
+        " explains why pressurised containers and flammable products must stay outside an ordinary mixed load.",
+      ],
+    },
 
     { kind: "h2", text: "Secure Grates, Lids and Folding Shelves" },
-    { kind: "ol", items: [
-      "Remove grates, warming racks and drip trays that lift out without tools.",
-      "Place greasy metal parts in a lined rigid box and keep the box level.",
-      "Close the lid and secure it with a removable strap around the grill body.",
-      "Fold side shelves only when their hinges move normally and lock as designed.",
-      "Bag knobs, hooks and other loose fittings and label them for the barbecue.",
-      "Cover sharp rusted edges with rigid cardboard and tape the cover to itself.",
-    ] },
-    { kind: "image", src: "/blog/barbecue-disposal-dubai-secured-parts.webp", alt: "Gloved hands securing a black kettle barbecue lid while removable grates and drip trays sit in a cardboard box", caption: "Box removable metal parts and restrain the lid so nothing swings or falls during the carry." },
-    { kind: "p", spans: ["Keep wheels fitted if they are sound because they can help over a level patio. If a wheel is cracked or an axle is loose, stop rolling and tell the crew. Do not drag a rusted cabinet across terrace tiles; a failing base can drop burners and metal fragments along the route."] },
+    {
+      kind: "ol",
+      items: [
+        "Remove grates, warming racks and drip trays that lift out without tools.",
+        "Place greasy metal parts in a lined rigid box and keep the box level.",
+        "Close the lid and secure it with a removable strap around the grill body.",
+        "Fold side shelves only when their hinges move normally and lock as designed.",
+        "Bag knobs, hooks and other loose fittings and label them for the barbecue.",
+        "Cover sharp rusted edges with rigid cardboard and tape the cover to itself.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/barbecue-disposal-dubai-secured-parts.webp",
+      alt: "Gloved hands securing a black kettle barbecue lid while removable grates and drip trays sit in a cardboard box",
+      caption:
+        "Box removable metal parts and restrain the lid so nothing swings or falls during the carry.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep wheels fitted if they are sound because they can help over a level patio. If a wheel is cracked or an axle is loose, stop rolling and tell the crew. Do not drag a rusted cabinet across terrace tiles; a failing base can drop burners and metal fragments along the route.",
+      ],
+    },
 
     { kind: "h2", text: "Choose Reuse or Material Recovery Honestly" },
-    { kind: "p", spans: ["A reusable barbecue must stand level, close securely and have sound burners, grates, controls and fuel connections. Clean it well enough for another person to inspect. Disclose rust, uneven heating, a failed igniter or missing parts rather than presenting a fault as cosmetic wear."] },
-    { kind: "p", spans: ["Steel and aluminium sections may have a recovery route after safe collection, but grease, enamel, plastics and mixed fittings limit simple separation. Do not cut up the grill at home. The ", { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" }, " covers why intact collection is safer than creating sharp panels and loose fasteners."] },
+    {
+      kind: "p",
+      spans: [
+        "A reusable barbecue must stand level, close securely and have sound burners, grates, controls and fuel connections. Clean it well enough for another person to inspect. Disclose rust, uneven heating, a failed igniter or missing parts rather than presenting a fault as cosmetic wear.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Steel and aluminium sections may have a recovery route after safe collection, but grease, enamel, plastics and mixed fittings limit simple separation. Do not cut up the grill at home. The ",
+        { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" },
+        " covers why intact collection is safer than creating sharp panels and loose fasteners.",
+      ],
+    },
 
     { kind: "h2", text: "Plan Collection From a Villa, Balcony or Roof Terrace" },
-    { kind: "p", spans: ["Send photos of the grill open and closed, its fuel compartment, wheels, rust and the full carrying route. A barbecue on a Jumeirah villa patio may roll to a side gate, while one on a Dubai Marina balcony needs its width checked against the apartment door and service lift. Keep the grill inside the property until the agreed pickup."] },
-    { kind: "p", spans: ["List the grill separately from loungers, tables and green waste when arranging ", { text: "garden waste removal", href: "/services/garden-waste-removal-dubai" }, ". State whether it is gas, charcoal or electric and confirm that every fuel item has been separated. A precise list prevents a pressurised bottle or leaking grease tray from being discovered only after lifting starts."] },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the grill open and closed, its fuel compartment, wheels, rust and the full carrying route. A barbecue on a Jumeirah villa patio may roll to a side gate, while one on a Dubai Marina balcony needs its width checked against the apartment door and service lift. Keep the grill inside the property until the agreed pickup.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "List the grill separately from loungers, tables and green waste when arranging ",
+        { text: "garden waste removal", href: "/services/garden-waste-removal-dubai" },
+        ". State whether it is gas, charcoal or electric and confirm that every fuel item has been separated. A precise list prevents a pressurised bottle or leaking grease tray from being discovered only after lifting starts.",
+      ],
+    },
   ],
-  keyTakeaways: ["Wait until the barbecue and every residue are cold before preparation.", "Keep gas bottles, cartridges, charcoal and lighter products outside the ordinary mixed load.", "Box removable grates and grease trays, then secure the lid and shelves.", "Leave built-in outdoor kitchens and fixed gas connections to the property owner and appropriate specialists."],
+  keyTakeaways: [
+    "Wait until the barbecue and every residue are cold before preparation.",
+    "Keep gas bottles, cartridges, charcoal and lighter products outside the ordinary mixed load.",
+    "Box removable grates and grease trays, then secure the lid and shelves.",
+    "Leave built-in outdoor kitchens and fixed gas connections to the property owner and appropriate specialists.",
+  ],
   faqs: [
-    { q: "Can an old gas barbecue be collected in Dubai?", a: "Yes, a freestanding gas barbecue can be collected when it is cold, empty, disconnected and declared in advance. The gas bottle and any fuel products need their own approved route." },
-    { q: "Can a gas bottle stay inside the barbecue cabinet?", a: "No. Close and remove a detachable bottle only by its normal connection method, then keep it upright and separate. Never conceal, puncture or vent it." },
-    { q: "What should I do with charcoal ash before pickup?", a: "Let the ash cool completely, check for remaining heat and place it in a closed non-combustible container for the appropriate waste route. Do not leave loose ash in the fire bowl." },
-    { q: "Should I dismantle a rusty barbecue?", a: "No. Home dismantling creates sharp panels and loose greasy parts. Secure the lid and removable pieces, cover exposed edges and send photos of the corrosion before pickup." },
-    { q: "Can an electric barbecue go with appliance disposal?", a: "Yes, a freestanding electric grill can follow an appliance route once it is unplugged, cool, cleaned and its cable is secured. Declare any built-in battery separately." },
-    { q: "Can a built-in barbecue be removed with household junk?", a: "No, not as an intact installation. A barbecue fixed into masonry, cabinets or a gas line is part of the property and needs owner approval plus the correct specialist disconnection." },
+    {
+      q: "Can an old gas barbecue be collected in Dubai?",
+      a: "Yes, a freestanding gas barbecue can be collected when it is cold, empty, disconnected and declared in advance. The gas bottle and any fuel products need their own approved route.",
+    },
+    {
+      q: "Can a gas bottle stay inside the barbecue cabinet?",
+      a: "No. Close and remove a detachable bottle only by its normal connection method, then keep it upright and separate. Never conceal, puncture or vent it.",
+    },
+    {
+      q: "What should I do with charcoal ash before pickup?",
+      a: "Let the ash cool completely, check for remaining heat and place it in a closed non-combustible container for the appropriate waste route. Do not leave loose ash in the fire bowl.",
+    },
+    {
+      q: "Should I dismantle a rusty barbecue?",
+      a: "No. Home dismantling creates sharp panels and loose greasy parts. Secure the lid and removable pieces, cover exposed edges and send photos of the corrosion before pickup.",
+    },
+    {
+      q: "Can an electric barbecue go with appliance disposal?",
+      a: "Yes, a freestanding electric grill can follow an appliance route once it is unplugged, cool, cleaned and its cable is secured. Declare any built-in battery separately.",
+    },
+    {
+      q: "Can a built-in barbecue be removed with household junk?",
+      a: "No, not as an intact installation. A barbecue fixed into masonry, cabinets or a gas line is part of the property and needs owner approval plus the correct specialist disconnection.",
+    },
   ],
-  finalThoughts: [["A barbecue is ready to move when it is cold, empty, stable and free of fuel. Control every removable part, disclose corrosion and keep fixed connections and pressurised containers outside the household pickup."]],
-  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us photos of the grill, loose parts, condition and access route to arrange collection for a freestanding barbecue."]] },
-  relatedServices: [{ anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }, { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Dubai Marina", slug: "dubai-marina" }],
-  relatedArticles: ["outdoor-furniture-removal-dubai", "garden-shed-clearance-dubai", "hazardous-waste-identification-at-home-dubai"],
+  finalThoughts: [
+    [
+      "A barbecue is ready to move when it is cold, empty, stable and free of fuel. Control every removable part, disclose corrosion and keep fixed connections and pressurised containers outside the household pickup.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the grill, loose parts, condition and access route to arrange collection for a freestanding barbecue.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "outdoor-furniture-removal-dubai",
+    "garden-shed-clearance-dubai",
+    "hazardous-waste-identification-at-home-dubai",
+  ],
 };
 
 export const lawnMowerDisposalDubai: BlogPost = {
   slug: "lawn-mower-disposal-dubai",
   title: "Lawn Mower Disposal Dubai: Electric, Battery and Petrol Models",
-  excerpt: "A practical guide to emptying, isolating and preparing an old lawn mower for collection in Dubai, with separate steps for corded, battery and petrol machines.",
+  excerpt:
+    "A practical guide to emptying, isolating and preparing an old lawn mower for collection in Dubai, with separate steps for corded, battery and petrol machines.",
   seoTitle: "Lawn Mower Disposal Dubai | Safe Collection Guide",
-  seoDescription: "Prepare an old lawn mower for disposal in Dubai. Empty grass, isolate power, separate batteries or fuel and secure the handle for safe collection.",
+  seoDescription:
+    "Prepare an old lawn mower for disposal in Dubai. Empty grass, isolate power, separate batteries or fuel and secure the handle for safe collection.",
   featuredImage: "/blog/lawn-mower-disposal-dubai-featured.webp",
-  featuredImageAlt: "Used green electric lawn mower with empty grass box and coiled power cable beside a Dubai villa lawn",
+  featuredImageAlt:
+    "Used green electric lawn mower with empty grass box and coiled power cable beside a Dubai villa lawn",
   category: "Appliance Disposal",
   tags: ["lawn mower disposal Dubai", "old mower collection", "garden machinery removal"],
   authorId: "editorial-team",
   publishedAt: "2026-10-28",
   updatedAt: "2026-10-28",
-  intro: "An unwanted lawn mower combines a sharp cutting deck with grass residue and, depending on the model, a cable, battery or liquid fuel. This Dubai guide shows how to identify the power type, isolate it without risky dismantling and prepare the machine for a controlled household pickup.",
-  quickAnswer: "Lawn mower disposal in Dubai requires the machine to be switched off, cool and free of loose grass. Unplug a corded mower, remove a detachable battery or arrange safe fuel-system handling for a petrol model. Empty the catcher, secure the cable and folding handle, disclose leaks, and keep hands away from the blade deck.",
+  intro:
+    "An unwanted lawn mower combines a sharp cutting deck with grass residue and, depending on the model, a cable, battery or liquid fuel. This Dubai guide shows how to identify the power type, isolate it without risky dismantling and prepare the machine for a controlled household pickup.",
+  quickAnswer:
+    "Lawn mower disposal in Dubai requires the machine to be switched off, cool and free of loose grass. Unplug a corded mower, remove a detachable battery or arrange safe fuel-system handling for a petrol model. Empty the catcher, secure the cable and folding handle, disclose leaks, and keep hands away from the blade deck.",
   body: [
     { kind: "h2", text: "Identify the Mower's Power Source First" },
-    { kind: "p", spans: ["The mower type decides what must be isolated before it moves. Read the rating label or photograph the charging port, cable or engine area if the model is unclear. Do not assume a quiet mower is unpowered because a cordless machine can retain a charged battery."] },
-    { kind: "groups", items: [
-      { label: "Household push mower", text: "Measure it, isolate its power and keep the cutting guards fitted." },
-      { label: "Ride-on mower", text: "Declare its weight, fuel system and gate access for a separate loading plan." },
-      { label: "Contractor machine", text: "Return business-owned landscaping equipment through the contractor's process." },
-    ] },
-    { kind: "table", headers: ["Mower type", "Before collection", "Separate item"], rows: [
-      ["Corded electric", "Unplug and coil the cable", "Damaged extension lead"],
-      ["Battery mower", "Remove the detachable pack", "Battery and charger"],
-      ["Petrol mower", "Keep it off and disclose fuel or oil", "Fuel container and fluids"],
-      ["Manual cylinder mower", "Secure the handle and cutting reel", "No powered component"],
-      ["Ride-on mower", "Special size and access planning", "Battery and fuel system"],
-    ], caption: "Power isolation and size determine whether an old mower can join an ordinary household collection." },
-    { kind: "p", spans: ["This article covers portable domestic push mowers. A ride-on mower is heavier, may not fit through a villa side gate and needs its own loading plan. Landscaping machines owned by a maintenance contractor should return through that contractor's equipment process rather than a resident's household load."] },
+    {
+      kind: "p",
+      spans: [
+        "The mower type decides what must be isolated before it moves. Read the rating label or photograph the charging port, cable or engine area if the model is unclear. Do not assume a quiet mower is unpowered because a cordless machine can retain a charged battery.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Household push mower",
+          text: "Measure it, isolate its power and keep the cutting guards fitted.",
+        },
+        {
+          label: "Ride-on mower",
+          text: "Declare its weight, fuel system and gate access for a separate loading plan.",
+        },
+        {
+          label: "Contractor machine",
+          text: "Return business-owned landscaping equipment through the contractor's process.",
+        },
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Mower type", "Before collection", "Separate item"],
+      rows: [
+        ["Corded electric", "Unplug and coil the cable", "Damaged extension lead"],
+        ["Battery mower", "Remove the detachable pack", "Battery and charger"],
+        ["Petrol mower", "Keep it off and disclose fuel or oil", "Fuel container and fluids"],
+        ["Manual cylinder mower", "Secure the handle and cutting reel", "No powered component"],
+        ["Ride-on mower", "Special size and access planning", "Battery and fuel system"],
+      ],
+      caption:
+        "Power isolation and size determine whether an old mower can join an ordinary household collection.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "This article covers portable domestic push mowers. A ride-on mower is heavier, may not fit through a villa side gate and needs its own loading plan. Landscaping machines owned by a maintenance contractor should return through that contractor's equipment process rather than a resident's household load.",
+      ],
+    },
 
     { kind: "h2", text: "Empty Grass and Let the Mower Dry" },
-    { kind: "ol", items: [
-      "Switch off the mower and isolate its normal power source.",
-      "Remove the grass catcher and empty loose cuttings into the green-waste group.",
-      "Brush dry clippings from the outside of the deck and wheels.",
-      "Let damp grass residue dry in shade with the mower upright.",
-      "Photograph corrosion, cracks, leaks and missing guards.",
-      "Refit or bag the empty catcher once it is dry.",
-    ] },
-    { kind: "p", spans: ["Do not reach beneath the cutting deck or rotate the blade by hand. Packed grass around a blade is a maintenance issue, not a reason to put fingers into the housing before disposal. Leave deep cleaning to someone using the model's service instructions and correct lockout method."] },
-    { kind: "p", spans: ["Grass left inside a catcher becomes wet and heavy in Dubai humidity, while a mower stored in direct sun can have hot plastic and metal surfaces. Stage the machine in shade and keep green waste separate. The ", { text: "garden waste guide", href: "/blog/garden-waste-removal-dubai" }, " covers cuttings, branches and loose plant material."] },
+    {
+      kind: "ol",
+      items: [
+        "Switch off the mower and isolate its normal power source.",
+        "Remove the grass catcher and empty loose cuttings into the green-waste group.",
+        "Brush dry clippings from the outside of the deck and wheels.",
+        "Let damp grass residue dry in shade with the mower upright.",
+        "Photograph corrosion, cracks, leaks and missing guards.",
+        "Refit or bag the empty catcher once it is dry.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not reach beneath the cutting deck or rotate the blade by hand. Packed grass around a blade is a maintenance issue, not a reason to put fingers into the housing before disposal. Leave deep cleaning to someone using the model's service instructions and correct lockout method.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Grass left inside a catcher becomes wet and heavy in Dubai humidity, while a mower stored in direct sun can have hot plastic and metal surfaces. Stage the machine in shade and keep green waste separate. The ",
+        { text: "garden waste guide", href: "/blog/garden-waste-removal-dubai" },
+        " covers cuttings, branches and loose plant material.",
+      ],
+    },
 
     { kind: "h2", text: "Separate Batteries, Cables, Fuel and Oil" },
-    { kind: "p", spans: ["Remove a detachable battery only through the mower's normal release and protect its terminals from loose metal. Keep the charger with the battery, not inside a wet grass catcher. A swollen, cracked, hot or leaking pack needs an approved specialist route and should not be handled as a sound battery."] },
-    { kind: "ul", items: [
-      "Coil a corded mower's cable loosely and tie it to the handle.",
-      "Keep extension leads separate so damaged insulation remains visible.",
-      "Do not drain petrol or oil onto soil, paving or a household drain.",
-      "Do not run a faulty petrol mower merely to empty its tank.",
-      "Declare any fuel smell, wet patch or damaged battery before collection.",
-    ] },
-    { kind: "p", spans: ["Petrol and oil require a route that ordinary mixed junk cannot provide. If a mower contains liquid or leaks, leave it upright in a ventilated outdoor position away from ignition and seek model-appropriate servicing or hazardous-material guidance. Never hide fluid inside the engine housing for transport."] },
+    {
+      kind: "p",
+      spans: [
+        "Remove a detachable battery only through the mower's normal release and protect its terminals from loose metal. Keep the charger with the battery, not inside a wet grass catcher. A swollen, cracked, hot or leaking pack needs an approved specialist route and should not be handled as a sound battery.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Coil a corded mower's cable loosely and tie it to the handle.",
+        "Keep extension leads separate so damaged insulation remains visible.",
+        "Do not drain petrol or oil onto soil, paving or a household drain.",
+        "Do not run a faulty petrol mower merely to empty its tank.",
+        "Declare any fuel smell, wet patch or damaged battery before collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Petrol and oil require a route that ordinary mixed junk cannot provide. If a mower contains liquid or leaks, leave it upright in a ventilated outdoor position away from ignition and seek model-appropriate servicing or hazardous-material guidance. Never hide fluid inside the engine housing for transport.",
+      ],
+    },
 
     { kind: "h2", text: "Fold and Secure the Handle Without Forcing It" },
-    { kind: "p", spans: ["Fold the handle only when the mower has designed release knobs or levers and the control cable stays slack. Stop if corrosion has seized the joint. Forcing the frame can pinch a cable, release a spring or leave the handle unable to lock for carrying."] },
-    { kind: "image", src: "/blog/lawn-mower-disposal-dubai-folded-handle.webp", alt: "Gloved hands strapping the folded handle and coiled cable of an upright electric lawn mower beside its empty grass box", caption: "Keep the mower upright while securing its designed folding handle, cable and empty catcher." },
-    { kind: "p", spans: ["Bag loose knobs, catcher clips and keys and label them for the mower. Keep every guard fitted. A missing discharge flap, cracked deck or exposed wire changes how the crew contains and carries the machine, so show the fault in the booking photos."] },
+    {
+      kind: "p",
+      spans: [
+        "Fold the handle only when the mower has designed release knobs or levers and the control cable stays slack. Stop if corrosion has seized the joint. Forcing the frame can pinch a cable, release a spring or leave the handle unable to lock for carrying.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/lawn-mower-disposal-dubai-folded-handle.webp",
+      alt: "Gloved hands strapping the folded handle and coiled cable of an upright electric lawn mower beside its empty grass box",
+      caption:
+        "Keep the mower upright while securing its designed folding handle, cable and empty catcher.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bag loose knobs, catcher clips and keys and label them for the mower. Keep every guard fitted. A missing discharge flap, cracked deck or exposed wire changes how the crew contains and carries the machine, so show the fault in the booking photos.",
+      ],
+    },
 
     { kind: "h2", text: "Decide Whether Repair or Reuse Is Realistic" },
-    { kind: "p", spans: ["A mower is a reuse candidate only when it starts safely, every guard is present and the deck, wheels, cable and controls are sound. State the battery condition or engine fault honestly. A machine with a bypassed safety control, exposed conductor, leaking engine or cracked blade housing should not be passed on for casual use."] },
-    { kind: "p", spans: ["Mixed plastic, steel, copper cable and electronic controls may follow different downstream routes after collection. Keep the mower intact and let the receiving route assess it. For corded and battery models, the ", { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" }, " explains why batteries are separated from the appliance body."] },
+    {
+      kind: "p",
+      spans: [
+        "A mower is a reuse candidate only when it starts safely, every guard is present and the deck, wheels, cable and controls are sound. State the battery condition or engine fault honestly. A machine with a bypassed safety control, exposed conductor, leaking engine or cracked blade housing should not be passed on for casual use.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Mixed plastic, steel, copper cable and electronic controls may follow different downstream routes after collection. Keep the mower intact and let the receiving route assess it. For corded and battery models, the ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        " explains why batteries are separated from the appliance body.",
+      ],
+    },
 
     { kind: "h2", text: "Plan the Route From Garden to Vehicle" },
-    { kind: "p", spans: ["Measure the mower at its widest wheel position and with the handle in its safe transport setting. Villa side passages in Arabian Ranches and The Springs may contain irrigation pipes, AC units or narrow gate returns. Clear the path without driving the mower through the home or lifting it by a plastic grass catcher."] },
-    { kind: "p", spans: ["Send the model type, dimensions, condition, power source and route photos when arranging ", { text: "appliance disposal", href: "/services/appliance-disposal-dubai" }, ". Mention a ride-on mower, fuel residue or damaged battery at the first contact because each changes the equipment and acceptance check required before arrival."] },
+    {
+      kind: "p",
+      spans: [
+        "Measure the mower at its widest wheel position and with the handle in its safe transport setting. Villa side passages in Arabian Ranches and The Springs may contain irrigation pipes, AC units or narrow gate returns. Clear the path without driving the mower through the home or lifting it by a plastic grass catcher.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send the model type, dimensions, condition, power source and route photos when arranging ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        ". Mention a ride-on mower, fuel residue or damaged battery at the first contact because each changes the equipment and acceptance check required before arrival.",
+      ],
+    },
   ],
-  keyTakeaways: ["Identify whether the mower is corded, battery, petrol or manual before preparing it.", "Empty grass and keep the mower upright; never reach beneath the cutting deck.", "Separate detachable batteries and declare fuel, oil, heat, swelling or leaks.", "Fold only designed handle joints and secure the cable, catcher and loose fittings."],
+  keyTakeaways: [
+    "Identify whether the mower is corded, battery, petrol or manual before preparing it.",
+    "Empty grass and keep the mower upright; never reach beneath the cutting deck.",
+    "Separate detachable batteries and declare fuel, oil, heat, swelling or leaks.",
+    "Fold only designed handle joints and secure the cable, catcher and loose fittings.",
+  ],
   faqs: [
-    { q: "Can an electric lawn mower be collected in Dubai?", a: "Yes, a corded electric mower can be collected when it is unplugged, dry, empty of grass and its cable is secured. Report exposed wires or a cracked deck before pickup." },
-    { q: "Should I remove the battery from a cordless mower?", a: "Yes, remove a detachable pack through its normal release and keep its terminals protected. A damaged, swollen or leaking battery needs a specialist route." },
-    { q: "Can a petrol mower be collected with fuel inside?", a: "Do not place a fuel-containing mower into an ordinary mixed load. Disclose the fuel and oil status first so the correct handling route can be confirmed without unsafe home draining." },
-    { q: "Do I need to clean underneath the mower deck?", a: "No, not if cleaning would put hands near the blade. Remove loose external grass, empty the catcher and leave deep deck cleaning to someone following the mower's service instructions." },
-    { q: "Can a broken lawn mower be donated?", a: "Only if the recipient knowingly accepts a repair project and the machine is safe to transport. A mower with a bypassed control, leaking engine or damaged battery should not be offered for casual reuse." },
-    { q: "Can a ride-on mower use the same collection?", a: "A ride-on mower needs separate assessment because of its size, weight, battery, fuel system and loading access. Send model and gate dimensions before any booking is confirmed." },
+    {
+      q: "Can an electric lawn mower be collected in Dubai?",
+      a: "Yes, a corded electric mower can be collected when it is unplugged, dry, empty of grass and its cable is secured. Report exposed wires or a cracked deck before pickup.",
+    },
+    {
+      q: "Should I remove the battery from a cordless mower?",
+      a: "Yes, remove a detachable pack through its normal release and keep its terminals protected. A damaged, swollen or leaking battery needs a specialist route.",
+    },
+    {
+      q: "Can a petrol mower be collected with fuel inside?",
+      a: "Do not place a fuel-containing mower into an ordinary mixed load. Disclose the fuel and oil status first so the correct handling route can be confirmed without unsafe home draining.",
+    },
+    {
+      q: "Do I need to clean underneath the mower deck?",
+      a: "No, not if cleaning would put hands near the blade. Remove loose external grass, empty the catcher and leave deep deck cleaning to someone following the mower's service instructions.",
+    },
+    {
+      q: "Can a broken lawn mower be donated?",
+      a: "Only if the recipient knowingly accepts a repair project and the machine is safe to transport. A mower with a bypassed control, leaking engine or damaged battery should not be offered for casual reuse.",
+    },
+    {
+      q: "Can a ride-on mower use the same collection?",
+      a: "A ride-on mower needs separate assessment because of its size, weight, battery, fuel system and loading access. Send model and gate dimensions before any booking is confirmed.",
+    },
   ],
-  finalThoughts: [["A mower can leave safely only after its power source, residue and moving parts are controlled. Keep it upright, preserve every guard and disclose any battery or liquid-fuel problem before the crew plans the lift."]],
-  cta: { heading: "Schedule a Pickup", paragraphs: [["WhatsApp Us photos of the mower, rating label, power source, damage and garden access to schedule an appliance pickup."]] },
-  relatedServices: [{ anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" }, { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }],
-  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "Jumeirah", slug: "jumeirah" }],
-  relatedArticles: ["garden-shed-clearance-dubai", "garden-waste-removal-dubai", "electronics-disposal-dubai"],
+  finalThoughts: [
+    [
+      "A mower can leave safely only after its power source, residue and moving parts are controlled. Keep it upright, preserve every guard and disclose any battery or liquid-fuel problem before the crew plans the lift.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the mower, rating label, power source, damage and garden access to schedule an appliance pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "garden-shed-clearance-dubai",
+    "garden-waste-removal-dubai",
+    "electronics-disposal-dubai",
+  ],
 };
 
 export const wheelbarrowDisposalDubai: BlogPost = {
   slug: "wheelbarrow-disposal-dubai",
   title: "Wheelbarrow Disposal Dubai: Empty, Inspect and Collect",
-  excerpt: "How to empty and prepare an old wheelbarrow for collection in Dubai, including tray residue, tyre condition, loose hardware, sharp edges and villa access.",
+  excerpt:
+    "How to empty and prepare an old wheelbarrow for collection in Dubai, including tray residue, tyre condition, loose hardware, sharp edges and villa access.",
   seoTitle: "Wheelbarrow Disposal Dubai | Safe Collection Guide",
-  seoDescription: "Dispose of an old wheelbarrow in Dubai safely. Empty the tray, check the wheel and frame, contain sharp edges and plan collection from your villa.",
+  seoDescription:
+    "Dispose of an old wheelbarrow in Dubai safely. Empty the tray, check the wheel and frame, contain sharp edges and plan collection from your villa.",
   featuredImage: "/blog/wheelbarrow-disposal-dubai-featured.webp",
-  featuredImageAlt: "Empty worn galvanized steel wheelbarrow with a single black tyre on a bright tiled villa side yard",
+  featuredImageAlt:
+    "Empty worn galvanized steel wheelbarrow with a single black tyre on a bright tiled villa side yard",
   category: "Waste Disposal",
-  tags: ["wheelbarrow disposal Dubai", "wheelbarrow removal Dubai", "old garden equipment collection"],
+  tags: [
+    "wheelbarrow disposal Dubai",
+    "wheelbarrow removal Dubai",
+    "old garden equipment collection",
+  ],
   authorId: "editorial-team",
   publishedAt: "2026-10-28",
   updatedAt: "2026-10-28",
-  intro: "A wheelbarrow is awkward household junk because its tray, handles and single wheel occupy space in different directions. Before collection from a Dubai villa, empty every residue, check whether the frame can still support the tray and contain rusted edges or loose hardware. This guide covers the full preparation and carrying route.",
-  quickAnswer: "Wheelbarrow disposal in Dubai starts with a completely empty, dry tray. Remove soil and garden residue, check the tyre, axle, legs and handles, and bag any loose fasteners. Cover sharp rusted edges, do not load other waste into the tray, and share the barrow's dimensions and villa access when arranging collection.",
+  intro:
+    "A wheelbarrow is awkward household junk because its tray, handles and single wheel occupy space in different directions. Before collection from a Dubai villa, empty every residue, check whether the frame can still support the tray and contain rusted edges or loose hardware. This guide covers the full preparation and carrying route.",
+  quickAnswer:
+    "Wheelbarrow disposal in Dubai starts with a completely empty, dry tray. Remove soil and garden residue, check the tyre, axle, legs and handles, and bag any loose fasteners. Cover sharp rusted edges, do not load other waste into the tray, and share the barrow's dimensions and villa access when arranging collection.",
   body: [
     { kind: "h2", text: "Empty the Tray Before Assessing the Wheelbarrow" },
-    { kind: "p", spans: ["Remove soil, leaves, standing water, bags and tools before deciding how the barrow can move. A shallow layer of wet soil adds hidden weight and can conceal holes or sharp corrosion. Sweep the tray, let it dry in shade and inspect both its upper and lower surfaces."] },
-    { kind: "groups", items: [
-      { label: "Steel tray", text: "Check rust holes, folded edges and welds where the tray meets the frame." },
-      { label: "Plastic tray", text: "Look for sun-brittle cracks around bolts and the front lip." },
-      { label: "Garden cart", text: "Check two-wheel stability, tipping latches and the full axle width." },
-    ] },
-    { kind: "ul", items: [
-      "Return clean soil to an appropriate garden area or group it with the declared garden material.",
-      "Keep fertiliser, pesticide, paint and other chemical containers separate.",
-      "Remove stones, broken pots and metal offcuts rather than carrying them in the tray.",
-      "Drain rain or irrigation water onto a suitable outdoor surface.",
-      "Check under stuck liners or sacks without reaching past exposed rust.",
-    ] },
-    { kind: "p", spans: ["Do not use the unwanted wheelbarrow as a bin for the rest of a shed clear-out. Extra contents change the weight, hide defects and can spill when the tray tilts. A ", { text: "garden shed clearance", href: "/blog/garden-shed-clearance-dubai" }, " should list the barrow, tools, chemicals and loose waste as separate groups."] },
+    {
+      kind: "p",
+      spans: [
+        "Remove soil, leaves, standing water, bags and tools before deciding how the barrow can move. A shallow layer of wet soil adds hidden weight and can conceal holes or sharp corrosion. Sweep the tray, let it dry in shade and inspect both its upper and lower surfaces.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Steel tray",
+          text: "Check rust holes, folded edges and welds where the tray meets the frame.",
+        },
+        {
+          label: "Plastic tray",
+          text: "Look for sun-brittle cracks around bolts and the front lip.",
+        },
+        {
+          label: "Garden cart",
+          text: "Check two-wheel stability, tipping latches and the full axle width.",
+        },
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Return clean soil to an appropriate garden area or group it with the declared garden material.",
+        "Keep fertiliser, pesticide, paint and other chemical containers separate.",
+        "Remove stones, broken pots and metal offcuts rather than carrying them in the tray.",
+        "Drain rain or irrigation water onto a suitable outdoor surface.",
+        "Check under stuck liners or sacks without reaching past exposed rust.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not use the unwanted wheelbarrow as a bin for the rest of a shed clear-out. Extra contents change the weight, hide defects and can spill when the tray tilts. A ",
+        { text: "garden shed clearance", href: "/blog/garden-shed-clearance-dubai" },
+        " should list the barrow, tools, chemicals and loose waste as separate groups.",
+      ],
+    },
 
     { kind: "h2", text: "Check Whether the Frame Can Still Carry the Tray" },
-    { kind: "table", headers: ["Part", "Fault to look for", "Safe preparation"], rows: [
-      ["Tray", "Rust holes, cracks or split plastic", "Empty it and cover sharp edges"],
-      ["Wheel and axle", "Flat tyre, wobble or missing nut", "Stop rolling and bag loose hardware"],
-      ["Handles", "Splits, loose grips or sharp tube ends", "Wrap the grip area without hiding damage"],
-      ["Legs and braces", "Bent joints or failed fasteners", "Keep the barrow level and disclose instability"],
-      ["Two-wheel garden cart", "Wide stance and tipping latch", "Measure the full width and secure the bed"],
-    ], caption: "Inspect the complete structure before anybody uses the handles to lift or steer it." },
-    { kind: "p", spans: ["Stand beside the barrow and press each handle lightly without lifting a loaded tray. If the frame twists, a leg separates or the axle shifts, stop the test. Photograph the fault where the barrow rests and let the collection team decide whether it should be rolled, lifted or placed on a dolly."] },
+    {
+      kind: "table",
+      headers: ["Part", "Fault to look for", "Safe preparation"],
+      rows: [
+        ["Tray", "Rust holes, cracks or split plastic", "Empty it and cover sharp edges"],
+        [
+          "Wheel and axle",
+          "Flat tyre, wobble or missing nut",
+          "Stop rolling and bag loose hardware",
+        ],
+        [
+          "Handles",
+          "Splits, loose grips or sharp tube ends",
+          "Wrap the grip area without hiding damage",
+        ],
+        [
+          "Legs and braces",
+          "Bent joints or failed fasteners",
+          "Keep the barrow level and disclose instability",
+        ],
+        [
+          "Two-wheel garden cart",
+          "Wide stance and tipping latch",
+          "Measure the full width and secure the bed",
+        ],
+      ],
+      caption:
+        "Inspect the complete structure before anybody uses the handles to lift or steer it.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Stand beside the barrow and press each handle lightly without lifting a loaded tray. If the frame twists, a leg separates or the axle shifts, stop the test. Photograph the fault where the barrow rests and let the collection team decide whether it should be rolled, lifted or placed on a dolly.",
+      ],
+    },
 
     { kind: "h2", text: "Control the Wheel, Handles and Loose Hardware" },
-    { kind: "ol", items: [
-      "Confirm the tray is empty and dry.",
-      "Photograph the wheel, axle ends, legs, handles and underside.",
-      "Tighten nothing unless it is a normal hand-operated latch or designed knob.",
-      "Place loose nuts, bolts and grips in a labelled bag.",
-      "Cover an exposed tube end or sharp tray edge with rigid protection.",
-      "Tie the handles together only if that does not distort the frame.",
-    ] },
-    { kind: "image", src: "/blog/wheelbarrow-disposal-dubai-wheel-check.webp", alt: "Gloved hands checking a wheelbarrow tyre and handle grips beside a small bag of loose axle hardware", caption: "A wheel and handle check reveals whether the barrow can roll safely or needs a supported lift." },
-    { kind: "p", spans: ["Do not remove a sound wheel merely to shorten the item. The intact wheel can help on a level route, and dismantling may expose a sharp axle. If the tyre is flat or the retaining hardware is missing, leave the wheel in its current position and report it before collection."] },
+    {
+      kind: "ol",
+      items: [
+        "Confirm the tray is empty and dry.",
+        "Photograph the wheel, axle ends, legs, handles and underside.",
+        "Tighten nothing unless it is a normal hand-operated latch or designed knob.",
+        "Place loose nuts, bolts and grips in a labelled bag.",
+        "Cover an exposed tube end or sharp tray edge with rigid protection.",
+        "Tie the handles together only if that does not distort the frame.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/wheelbarrow-disposal-dubai-wheel-check.webp",
+      alt: "Gloved hands checking a wheelbarrow tyre and handle grips beside a small bag of loose axle hardware",
+      caption:
+        "A wheel and handle check reveals whether the barrow can roll safely or needs a supported lift.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not remove a sound wheel merely to shorten the item. The intact wheel can help on a level route, and dismantling may expose a sharp axle. If the tyre is flat or the retaining hardware is missing, leave the wheel in its current position and report it before collection.",
+      ],
+    },
 
     { kind: "h2", text: "Decide Between Reuse and Scrap Assessment" },
-    { kind: "p", spans: ["A reusable wheelbarrow needs a sound tray, straight frame, secure handles and a wheel that turns without shifting on the axle. Surface rust or a worn tyre can be disclosed as a repair need. A perforated tray, fractured plastic bed or spreading frame rules out carrying loads until repaired."] },
-    { kind: "p", spans: ["Steel trays and frames may have a material route, but tyres, grips, bearings and plastic beds create a mixed item. Keep the wheelbarrow intact instead of cutting the tray from the frame. The ", { text: "scrap metal collection guide", href: "/blog/scrap-metal-removal-dubai" }, " explains how complete metal household items are assessed after a safe pickup."] },
+    {
+      kind: "p",
+      spans: [
+        "A reusable wheelbarrow needs a sound tray, straight frame, secure handles and a wheel that turns without shifting on the axle. Surface rust or a worn tyre can be disclosed as a repair need. A perforated tray, fractured plastic bed or spreading frame rules out carrying loads until repaired.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Steel trays and frames may have a material route, but tyres, grips, bearings and plastic beds create a mixed item. Keep the wheelbarrow intact instead of cutting the tray from the frame. The ",
+        { text: "scrap metal collection guide", href: "/blog/scrap-metal-removal-dubai" },
+        " explains how complete metal household items are assessed after a safe pickup.",
+      ],
+    },
 
     { kind: "h2", text: "Measure the Route Through a Dubai Villa" },
-    { kind: "p", spans: ["Measure the widest point across the tray and the full length from wheel to handle ends. A wheelbarrow that works inside a garden can still fail a narrow side gate or the turn past an outdoor AC unit. Check steps, loose gravel and irrigation hoses before moving it toward the pickup point."] },
-    { kind: "p", spans: ["In Arabian Ranches or Dubai Hills Estate, keep the empty barrow inside the plot until the agreed time rather than leaving it beside a community bin. Do not roll an unstable barrow through the villa interior. Send route photos so the crew can bring it out through the safest gate without marking walls or paving."] },
+    {
+      kind: "p",
+      spans: [
+        "Measure the widest point across the tray and the full length from wheel to handle ends. A wheelbarrow that works inside a garden can still fail a narrow side gate or the turn past an outdoor AC unit. Check steps, loose gravel and irrigation hoses before moving it toward the pickup point.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In Arabian Ranches or Dubai Hills Estate, keep the empty barrow inside the plot until the agreed time rather than leaving it beside a community bin. Do not roll an unstable barrow through the villa interior. Send route photos so the crew can bring it out through the safest gate without marking walls or paving.",
+      ],
+    },
 
     { kind: "h2", text: "Book the Wheelbarrow as a Separate Bulky Item" },
-    { kind: "p", spans: ["List one-wheel barrows, two-wheel garden carts and tipping carts accurately when arranging ", { text: "household junk removal", href: "/services/junk-removal-dubai" }, ". Include the dimensions, construction material, tyre condition and anything that cannot be removed from the tray. A photo from the side and another of the underside usually show the carrying shape."] },
-    { kind: "p", spans: ["Mention other garden items separately, including hoses, planters, mowers and hand tools. The barrow must arrive at the vehicle empty; it should not be priced or handled as a container of mixed waste. This keeps the weight visible and prevents loose objects from falling during the tilt."] },
+    {
+      kind: "p",
+      spans: [
+        "List one-wheel barrows, two-wheel garden carts and tipping carts accurately when arranging ",
+        { text: "household junk removal", href: "/services/junk-removal-dubai" },
+        ". Include the dimensions, construction material, tyre condition and anything that cannot be removed from the tray. A photo from the side and another of the underside usually show the carrying shape.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Mention other garden items separately, including hoses, planters, mowers and hand tools. The barrow must arrive at the vehicle empty; it should not be priced or handled as a container of mixed waste. This keeps the weight visible and prevents loose objects from falling during the tilt.",
+      ],
+    },
   ],
-  keyTakeaways: ["Empty and dry the tray before checking the barrow's condition.", "Inspect the wheel, axle, handles, legs and underside before rolling or lifting.", "Bag loose hardware and protect sharp edges without hiding damage.", "Measure the full carrying shape and keep the wheelbarrow inside the property until pickup."],
+  keyTakeaways: [
+    "Empty and dry the tray before checking the barrow's condition.",
+    "Inspect the wheel, axle, handles, legs and underside before rolling or lifting.",
+    "Bag loose hardware and protect sharp edges without hiding damage.",
+    "Measure the full carrying shape and keep the wheelbarrow inside the property until pickup.",
+  ],
   faqs: [
-    { q: "Can an old wheelbarrow be collected in Dubai?", a: "Yes, a wheelbarrow can join a household pickup when its tray is empty, dry and free of chemicals. Share its size and structural condition before collection." },
-    { q: "Should I remove the wheel before disposal?", a: "No, leave a sound wheel attached because it can help on a level route. If the axle or retaining nut is unsafe, stop rolling and disclose the fault rather than dismantling it." },
-    { q: "Can soil stay in the wheelbarrow for pickup?", a: "No. Empty the soil and declare it through the appropriate garden-material route. Hidden wet soil adds weight and can conceal rust holes or other waste." },
-    { q: "What if the wheelbarrow has sharp rust holes?", a: "Keep hands away from the damaged area, cover exposed edges with rigid protection and send close photos. Do not cut the tray into smaller sections at home." },
-    { q: "Is a plastic wheelbarrow recyclable?", a: "It depends on the plastic type, contamination and attached metal frame, wheel and grips. Keep the cart intact so the receiving route can assess its mixed materials safely." },
-    { q: "Can I fill the wheelbarrow with other junk for collection?", a: "No. Book the wheelbarrow and its contents as separate items. A loaded tray hides weight and defects and can spill as soon as the barrow is tilted." },
+    {
+      q: "Can an old wheelbarrow be collected in Dubai?",
+      a: "Yes, a wheelbarrow can join a household pickup when its tray is empty, dry and free of chemicals. Share its size and structural condition before collection.",
+    },
+    {
+      q: "Should I remove the wheel before disposal?",
+      a: "No, leave a sound wheel attached because it can help on a level route. If the axle or retaining nut is unsafe, stop rolling and disclose the fault rather than dismantling it.",
+    },
+    {
+      q: "Can soil stay in the wheelbarrow for pickup?",
+      a: "No. Empty the soil and declare it through the appropriate garden-material route. Hidden wet soil adds weight and can conceal rust holes or other waste.",
+    },
+    {
+      q: "What if the wheelbarrow has sharp rust holes?",
+      a: "Keep hands away from the damaged area, cover exposed edges with rigid protection and send close photos. Do not cut the tray into smaller sections at home.",
+    },
+    {
+      q: "Is a plastic wheelbarrow recyclable?",
+      a: "It depends on the plastic type, contamination and attached metal frame, wheel and grips. Keep the cart intact so the receiving route can assess its mixed materials safely.",
+    },
+    {
+      q: "Can I fill the wheelbarrow with other junk for collection?",
+      a: "No. Book the wheelbarrow and its contents as separate items. A loaded tray hides weight and defects and can spill as soon as the barrow is tilted.",
+    },
   ],
-  finalThoughts: [["An empty wheelbarrow is easier to assess than a loaded one. Dry the tray, expose every fault, control the wheel and hardware, and give the crew a clear picture of the gate and carrying route."]],
-  cta: { heading: "Book a Pickup", paragraphs: [["WhatsApp Us photos of the empty wheelbarrow, underside, wheel and villa access to book a household pickup."]] },
-  relatedServices: [{ anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" }],
-  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Jumeirah", slug: "jumeirah" }],
-  relatedArticles: ["garden-shed-clearance-dubai", "garden-hose-and-reel-disposal-dubai", "scrap-metal-removal-dubai"],
+  finalThoughts: [
+    [
+      "An empty wheelbarrow is easier to assess than a loaded one. Dry the tray, expose every fault, control the wheel and hardware, and give the crew a clear picture of the gate and carrying route.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the empty wheelbarrow, underside, wheel and villa access to book a household pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "garden-shed-clearance-dubai",
+    "garden-hose-and-reel-disposal-dubai",
+    "scrap-metal-removal-dubai",
+  ],
 };
 
 export const leafBlowerDisposalDubai: BlogPost = {
@@ -2055,10 +5429,19 @@ export const chainsawDisposalDubai: BlogPost = {
     {
       kind: "groups",
       items: [
-        { label: "Corded electric", text: "Unplug it, inspect the cable and coil it without tight bends." },
+        {
+          label: "Corded electric",
+          text: "Unplug it, inspect the cable and coil it without tight bends.",
+        },
         { label: "Cordless", text: "Remove the battery and keep its terminals dry and protected." },
-        { label: "Petrol", text: "Declare fuel and chain oil before collection; never hide liquids in the tanks." },
-        { label: "Pole saw", text: "Isolate power and share the full transport length, including the cutting head." },
+        {
+          label: "Petrol",
+          text: "Declare fuel and chain oil before collection; never hide liquids in the tanks.",
+        },
+        {
+          label: "Pole saw",
+          text: "Isolate power and share the full transport length, including the cutting head.",
+        },
       ],
     },
     {
@@ -2094,10 +5477,22 @@ export const chainsawDisposalDubai: BlogPost = {
       kind: "table",
       headers: ["Material", "What to do", "What not to do"],
       rows: [
-        ["Petrol mix", "Declare it and confirm an approved liquid route", "Do not pour it into a drain or bin"],
-        ["Chain oil", "Report the tank level and any leak", "Do not conceal it with absorbent material"],
+        [
+          "Petrol mix",
+          "Declare it and confirm an approved liquid route",
+          "Do not pour it into a drain or bin",
+        ],
+        [
+          "Chain oil",
+          "Report the tank level and any leak",
+          "Do not conceal it with absorbent material",
+        ],
         ["Battery", "Remove it if designed to detach", "Do not tape over damage or swelling"],
-        ["Sawdust and chips", "Brush off dry external residue", "Do not open the clutch or motor housing"],
+        [
+          "Sawdust and chips",
+          "Brush off dry external residue",
+          "Do not open the clutch or motor housing",
+        ],
       ],
       caption: "Liquids and batteries require a separate decision from the chainsaw body.",
     },
@@ -2161,18 +5556,61 @@ export const chainsawDisposalDubai: BlogPost = {
     "Keep the machine intact and measure the complete transport length.",
   ],
   faqs: [
-    { q: "Can an old chainsaw be collected in Dubai?", a: "Yes. An old chainsaw can be collected when its power type, fuel and oil state, chain guard, condition and property access are declared first." },
-    { q: "Must I remove the chain before pickup?", a: "No. Leave the chain assembled, engage the brake and fit a rigid scabbard over the full guide bar. A loose chain is harder to contain safely." },
-    { q: "Can the battery stay inside a cordless chainsaw?", a: "Remove a detachable battery and protect its terminals. Declare any swelling, heat, cracking or leakage so the battery receives the correct separate route." },
-    { q: "What should I do with petrol left in the saw?", a: "Declare the remaining petrol before collection and follow the confirmed liquid-handling route. Never pour fuel into a drain, onto soil or into household waste." },
-    { q: "Can a broken chainsaw be recycled?", a: "Its metal, motor and electrical parts may be recoverable, but the oily chain, plastics and mixed components need assessment. Keep the machine intact rather than stripping it." },
-    { q: "Can a chainsaw leave with other garden tools?", a: "Yes. It can share a planned pickup when each battery, fuel container, sharp tool and long item is listed and prepared separately." },
+    {
+      q: "Can an old chainsaw be collected in Dubai?",
+      a: "Yes. An old chainsaw can be collected when its power type, fuel and oil state, chain guard, condition and property access are declared first.",
+    },
+    {
+      q: "Must I remove the chain before pickup?",
+      a: "No. Leave the chain assembled, engage the brake and fit a rigid scabbard over the full guide bar. A loose chain is harder to contain safely.",
+    },
+    {
+      q: "Can the battery stay inside a cordless chainsaw?",
+      a: "Remove a detachable battery and protect its terminals. Declare any swelling, heat, cracking or leakage so the battery receives the correct separate route.",
+    },
+    {
+      q: "What should I do with petrol left in the saw?",
+      a: "Declare the remaining petrol before collection and follow the confirmed liquid-handling route. Never pour fuel into a drain, onto soil or into household waste.",
+    },
+    {
+      q: "Can a broken chainsaw be recycled?",
+      a: "Its metal, motor and electrical parts may be recoverable, but the oily chain, plastics and mixed components need assessment. Keep the machine intact rather than stripping it.",
+    },
+    {
+      q: "Can a chainsaw leave with other garden tools?",
+      a: "Yes. It can share a planned pickup when each battery, fuel container, sharp tool and long item is listed and prepared separately.",
+    },
   ],
-  finalThoughts: [["A chainsaw is ready to move only when it cannot start and its chain cannot contact anyone. Isolate the energy source, guard the full bar and make every liquid or damaged component visible before collection."]],
-  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us photos of the chainsaw, label, guarded bar, power source and property route to arrange a prepared garden-tool pickup."]] },
-  relatedServices: [{ anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }],
-  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Jumeirah", slug: "jumeirah" }],
-  relatedArticles: ["hedge-trimmer-disposal-dubai", "toolbox-and-hand-tool-disposal-dubai", "garden-shed-clearance-dubai"],
+  finalThoughts: [
+    [
+      "A chainsaw is ready to move only when it cannot start and its chain cannot contact anyone. Isolate the energy source, guard the full bar and make every liquid or damaged component visible before collection.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the chainsaw, label, guarded bar, power source and property route to arrange a prepared garden-tool pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "hedge-trimmer-disposal-dubai",
+    "toolbox-and-hand-tool-disposal-dubai",
+    "garden-shed-clearance-dubai",
+  ],
 };
 
 export const grassTrimmerDisposalDubai: BlogPost = {
@@ -2197,27 +5635,59 @@ export const grassTrimmerDisposalDubai: BlogPost = {
     "Grass trimmer disposal in Dubai starts by unplugging the tool, removing its detachable battery or declaring petrol and oil. Brush dry clippings from the guard, cut loose line back to the spool and secure removable handles or shafts. Keep the motor and cutting head intact, then share the full length and access route.",
   body: [
     { kind: "h2", text: "Identify and Isolate the Trimmer's Power System" },
-    { kind: "p", spans: ["Check the model label before moving the tool. Corded trimmers need an unplugged cable secured to the shaft, cordless trimmers need a detached battery, and petrol brush cutters need their fuel state declared. Do not test a cracked trigger, damaged cable or seized head."] },
+    {
+      kind: "p",
+      spans: [
+        "Check the model label before moving the tool. Corded trimmers need an unplugged cable secured to the shaft, cordless trimmers need a detached battery, and petrol brush cutters need their fuel state declared. Do not test a cracked trigger, damaged cable or seized head.",
+      ],
+    },
     {
       kind: "groups",
       items: [
-        { label: "Corded trimmer", text: "Unplug it and loop the cable loosely against the shaft." },
-        { label: "Cordless trimmer", text: "Remove the battery and keep the charger as a labelled accessory." },
-        { label: "Petrol brush cutter", text: "Declare fuel, oil and any leak before the booking is accepted." },
-        { label: "Split-shaft model", text: "Separate it only at the manufacturer's normal tool-free coupling." },
+        {
+          label: "Corded trimmer",
+          text: "Unplug it and loop the cable loosely against the shaft.",
+        },
+        {
+          label: "Cordless trimmer",
+          text: "Remove the battery and keep the charger as a labelled accessory.",
+        },
+        {
+          label: "Petrol brush cutter",
+          text: "Declare fuel, oil and any leak before the booking is accepted.",
+        },
+        {
+          label: "Split-shaft model",
+          text: "Separate it only at the manufacturer's normal tool-free coupling.",
+        },
       ],
     },
-    { kind: "p", spans: ["A battery that is swollen, split, hot or leaking does not belong in an ordinary equipment load. Keep people away from it and describe the fault when arranging the correct route. Never force a battery out of a distorted mount."] },
+    {
+      kind: "p",
+      spans: [
+        "A battery that is swollen, split, hot or leaking does not belong in an ordinary equipment load. Keep people away from it and describe the fault when arranging the correct route. Never force a battery out of a distorted mount.",
+      ],
+    },
 
     { kind: "h2", text: "Clean the Guard and Control the Cutting Line" },
-    { kind: "p", spans: ["Wait for the head to stop fully, isolate power and wear gloves before working near the spool. Brush away dry grass and soil from the outside of the guard. Do not place fingers inside the head or remove the spool merely to make the machine look clean."] },
+    {
+      kind: "p",
+      spans: [
+        "Wait for the head to stop fully, isolate power and wear gloves before working near the spool. Brush away dry grass and soil from the outside of the guard. Do not place fingers inside the head or remove the spool merely to make the machine look clean.",
+      ],
+    },
     {
       kind: "image",
       src: "/blog/grass-trimmer-disposal-dubai-battery-removal.webp",
       alt: "Gloved hands removing the battery from a used grass trimmer while its guarded cutting head rests on cardboard",
       caption: "Remove a detachable battery before controlling the cutting line and long shaft.",
     },
-    { kind: "p", spans: ["Cut a loose length of nylon line back near the spool so it cannot snag a gate, stair rail or vehicle load. Leave the factory guard attached. A metal brush-cutter blade needs its purpose-made transport cover; cardboard taped over a sharp disc is not enough for a long carry."] },
+    {
+      kind: "p",
+      spans: [
+        "Cut a loose length of nylon line back near the spool so it cannot snag a gate, stair rail or vehicle load. Leave the factory guard attached. A metal brush-cutter blade needs its purpose-made transport cover; cardboard taped over a sharp disc is not enough for a long carry.",
+      ],
+    },
 
     { kind: "h2", text: "Secure the Long Shaft Without Damaging It" },
     {
@@ -2226,13 +5696,22 @@ export const grassTrimmerDisposalDubai: BlogPost = {
       rows: [
         ["Fixed straight shaft", "Long turning radius", "Measure end to end and clear doorways"],
         ["Curved shaft", "Awkward stacking", "Keep the cutting guard facing outward"],
-        ["Split shaft", "Loose coupling and attachments", "Separate at the normal joint and label parts"],
+        [
+          "Split shaft",
+          "Loose coupling and attachments",
+          "Separate at the normal joint and label parts",
+        ],
         ["Brush cutter", "Blade and harness", "Fit the blade cover and bag the harness"],
         ["Telescopic trimmer", "Sliding shaft", "Lock it at the shortest normal setting"],
       ],
       caption: "Transport length and cutting attachment matter more than the tool's weight alone.",
     },
-    { kind: "p", spans: ["Do not bend an aluminium shaft to fit a smaller vehicle. If the auxiliary handle folds or the shaft telescopes through its normal controls, lock it in the shortest stable position. Bag the shoulder harness, spare spool, charger and small fasteners so they do not disappear during loading."] },
+    {
+      kind: "p",
+      spans: [
+        "Do not bend an aluminium shaft to fit a smaller vehicle. If the auxiliary handle folds or the shaft telescopes through its normal controls, lock it in the shortest stable position. Bag the shoulder harness, spare spool, charger and small fasteners so they do not disappear during loading.",
+      ],
+    },
 
     { kind: "h2", text: "How to Prepare a Grass Trimmer for Pickup" },
     {
@@ -2246,7 +5725,14 @@ export const grassTrimmerDisposalDubai: BlogPost = {
         "Measure the transport length and photograph the gate or stairs.",
       ],
     },
-    { kind: "p", spans: ["Keep the trimmer intact for an electrical or equipment assessment. The motor, wiring, metal shaft, spool, guard and mixed plastics do not belong in one household recycling container. An ", { text: "appliance disposal service", href: "/services/appliance-disposal-dubai" }, " can assess the complete unit and its declared battery or charger."] },
+    {
+      kind: "p",
+      spans: [
+        "Keep the trimmer intact for an electrical or equipment assessment. The motor, wiring, metal shaft, spool, guard and mixed plastics do not belong in one household recycling container. An ",
+        { text: "appliance disposal service", href: "/services/appliance-disposal-dubai" },
+        " can assess the complete unit and its declared battery or charger.",
+      ],
+    },
 
     { kind: "h2", text: "Plan Collection From a Dubai Villa" },
     {
@@ -2258,8 +5744,20 @@ export const grassTrimmerDisposalDubai: BlogPost = {
         "Mention a seized head, cracked guard, fuel leak or failed shaft joint.",
       ],
     },
-    { kind: "p", spans: ["Long trimmers catch on narrow side gates, parked bicycles and low storage shelves. In The Springs or Jumeirah, clear the route from the garden store to the driveway and keep the cutting head away from walls and irrigation pipes. Do not stage the tool on a pavement or outside the community gate."] },
-    { kind: "p", spans: ["Send the power type, total length, attachment, condition and access route when booking ", { text: "garden and household collection", href: "/services/junk-removal-dubai" }, ". If a mower, blower or hedge trimmer is leaving too, list every machine separately so batteries, fuel and sharp attachments are not hidden inside a general garden-tools description."] },
+    {
+      kind: "p",
+      spans: [
+        "Long trimmers catch on narrow side gates, parked bicycles and low storage shelves. In The Springs or Jumeirah, clear the route from the garden store to the driveway and keep the cutting head away from walls and irrigation pipes. Do not stage the tool on a pavement or outside the community gate.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send the power type, total length, attachment, condition and access route when booking ",
+        { text: "garden and household collection", href: "/services/junk-removal-dubai" },
+        ". If a mower, blower or hedge trimmer is leaving too, list every machine separately so batteries, fuel and sharp attachments are not hidden inside a general garden-tools description.",
+      ],
+    },
   ],
   keyTakeaways: [
     "Isolate electricity, batteries or fuel before touching the cutting head.",
@@ -2268,18 +5766,61 @@ export const grassTrimmerDisposalDubai: BlogPost = {
     "Share the complete length and villa route before pickup.",
   ],
   faqs: [
-    { q: "Can a grass trimmer be collected in Dubai?", a: "Yes. A grass trimmer can be collected when its power type, cutting attachment, condition, dimensions and property access are shared first." },
-    { q: "Should I remove the trimmer line before pickup?", a: "No. Leave the spool fitted and trim only loose line that could snag. Keep the factory guard attached to the cutting head." },
-    { q: "Can I fold a grass trimmer in half?", a: "Only use a manufacturer's normal split-shaft, folding or telescopic control. Never bend or cut the shaft to reduce its transport length." },
-    { q: "What happens to the battery?", a: "Remove a detachable battery and declare its condition. A damaged or swollen battery needs a separate specialist route from the trimmer body." },
-    { q: "Can a petrol brush cutter join the pickup?", a: "It may be accepted after its fuel and oil state are declared and the handling route is confirmed. Fit the proper cover over any metal blade." },
-    { q: "Can the trimmer leave with garden waste?", a: "List the powered trimmer separately from leaves, branches and grass bags. Equipment, batteries, fuel and green waste require different preparation and assessment." },
+    {
+      q: "Can a grass trimmer be collected in Dubai?",
+      a: "Yes. A grass trimmer can be collected when its power type, cutting attachment, condition, dimensions and property access are shared first.",
+    },
+    {
+      q: "Should I remove the trimmer line before pickup?",
+      a: "No. Leave the spool fitted and trim only loose line that could snag. Keep the factory guard attached to the cutting head.",
+    },
+    {
+      q: "Can I fold a grass trimmer in half?",
+      a: "Only use a manufacturer's normal split-shaft, folding or telescopic control. Never bend or cut the shaft to reduce its transport length.",
+    },
+    {
+      q: "What happens to the battery?",
+      a: "Remove a detachable battery and declare its condition. A damaged or swollen battery needs a separate specialist route from the trimmer body.",
+    },
+    {
+      q: "Can a petrol brush cutter join the pickup?",
+      a: "It may be accepted after its fuel and oil state are declared and the handling route is confirmed. Fit the proper cover over any metal blade.",
+    },
+    {
+      q: "Can the trimmer leave with garden waste?",
+      a: "List the powered trimmer separately from leaves, branches and grass bags. Equipment, batteries, fuel and green waste require different preparation and assessment.",
+    },
   ],
-  finalThoughts: [["A grass trimmer is easiest to collect when its energy source, cutting head and full length are all controlled. Isolate the power, keep the guard in place and use only the tool's normal joints before pickup."]],
-  cta: { heading: "Book a Pickup", paragraphs: [["WhatsApp Us photos of the complete trimmer, power source, cutting head and villa route to book a prepared garden-equipment pickup."]] },
-  relatedServices: [{ anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }],
-  relatedAreas: [{ anchor: "The Springs", slug: "the-springs" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }],
-  relatedArticles: ["lawn-mower-disposal-dubai", "leaf-blower-disposal-dubai", "hedge-trimmer-disposal-dubai"],
+  finalThoughts: [
+    [
+      "A grass trimmer is easiest to collect when its energy source, cutting head and full length are all controlled. Isolate the power, keep the guard in place and use only the tool's normal joints before pickup.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the complete trimmer, power source, cutting head and villa route to book a prepared garden-equipment pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "lawn-mower-disposal-dubai",
+    "leaf-blower-disposal-dubai",
+    "hedge-trimmer-disposal-dubai",
+  ],
 };
 
 export const gardenShredderDisposalDubai: BlogPost = {
@@ -2294,7 +5835,11 @@ export const gardenShredderDisposalDubai: BlogPost = {
   featuredImageAlt:
     "Used green electric garden shredder with coiled cable and empty collection box on a Dubai villa side path",
   category: "Appliance Disposal",
-  tags: ["garden shredder disposal Dubai", "wood chipper collection Dubai", "garden equipment pickup"],
+  tags: [
+    "garden shredder disposal Dubai",
+    "wood chipper collection Dubai",
+    "garden equipment pickup",
+  ],
   authorId: "editorial-team",
   publishedAt: "2026-10-30",
   updatedAt: "2026-10-30",
@@ -2304,26 +5849,61 @@ export const gardenShredderDisposalDubai: BlogPost = {
     "Garden shredder disposal in Dubai starts by unplugging the machine, removing a detachable battery or declaring petrol and oil. Empty the collection box, brush loose chips from external surfaces and report any jam without opening the cutting chamber. Secure the cable and pusher, keep guards fitted and share the machine's weight and route.",
   body: [
     { kind: "h2", text: "Isolate the Shredder and Leave the Cutter Housing Closed" },
-    { kind: "p", spans: ["Disconnect the machine from every energy source before cleaning or moving it. Pull the plug from the socket rather than relying on the switch, remove a detachable battery where the design allows, and declare fuel or oil in a petrol chipper. Wait for all sound and movement to stop."] },
+    {
+      kind: "p",
+      spans: [
+        "Disconnect the machine from every energy source before cleaning or moving it. Pull the plug from the socket rather than relying on the switch, remove a detachable battery where the design allows, and declare fuel or oil in a petrol chipper. Wait for all sound and movement to stop.",
+      ],
+    },
     {
       kind: "groups",
       items: [
-        { label: "Corded electric", text: "Unplug at the wall and inspect the cable before coiling it." },
-        { label: "Battery model", text: "Remove the battery and protect dry, undamaged terminals." },
-        { label: "Petrol chipper", text: "Declare fuel, oil, leaks and the machine's larger weight." },
-        { label: "Jammed machine", text: "Leave the blockage inside and mark the machine as jammed." },
+        {
+          label: "Corded electric",
+          text: "Unplug at the wall and inspect the cable before coiling it.",
+        },
+        {
+          label: "Battery model",
+          text: "Remove the battery and protect dry, undamaged terminals.",
+        },
+        {
+          label: "Petrol chipper",
+          text: "Declare fuel, oil, leaks and the machine's larger weight.",
+        },
+        {
+          label: "Jammed machine",
+          text: "Leave the blockage inside and mark the machine as jammed.",
+        },
       ],
     },
-    { kind: "p", spans: ["Do not put a hand, stick or metal tool into the feed chute to test whether it is clear. A jam can hold spring tension even when the motor is off. If the normal reverse control does not clear the obstruction during ordinary use, stop and report the jam for service or collection."] },
+    {
+      kind: "p",
+      spans: [
+        "Do not put a hand, stick or metal tool into the feed chute to test whether it is clear. A jam can hold spring tension even when the motor is off. If the normal reverse control does not clear the obstruction during ordinary use, stop and report the jam for service or collection.",
+      ],
+    },
 
     { kind: "h2", text: "Empty the Collection Box and Separate Garden Material" },
-    { kind: "p", spans: ["Slide out the collection box through its normal release and tip dry chips into the correct garden-waste container. Damp mulch, mould and compacted leaves add weight and odour, so disclose any material that will not fall out normally. Do not wash water through the motor or cutter housing."] },
-    { kind: "p", spans: ["Branches, palm fronds and bagged clippings are green waste, not accessories. Keep them separate from the machine and arrange ", { text: "garden waste removal", href: "/services/garden-waste-removal-dubai" }, " if the volume exceeds the property's usual route. Stones, soil, wire and plastic plant labels should never be hidden inside the box."] },
+    {
+      kind: "p",
+      spans: [
+        "Slide out the collection box through its normal release and tip dry chips into the correct garden-waste container. Damp mulch, mould and compacted leaves add weight and odour, so disclose any material that will not fall out normally. Do not wash water through the motor or cutter housing.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Branches, palm fronds and bagged clippings are green waste, not accessories. Keep them separate from the machine and arrange ",
+        { text: "garden waste removal", href: "/services/garden-waste-removal-dubai" },
+        " if the volume exceeds the property's usual route. Stones, soil, wire and plastic plant labels should never be hidden inside the box.",
+      ],
+    },
     {
       kind: "image",
       src: "/blog/garden-shredder-disposal-dubai-cable-and-box.webp",
       alt: "Gloved hands securing a garden shredder power cable beside its empty black collection box and wooden pusher",
-      caption: "Keep the empty collection box and pusher visible while securing the unplugged cable.",
+      caption:
+        "Keep the empty collection box and pusher visible while securing the unplugged cable.",
     },
 
     { kind: "h2", text: "Control the Cable, Pusher and Removable Parts" },
@@ -2332,14 +5912,32 @@ export const gardenShredderDisposalDubai: BlogPost = {
       headers: ["Part", "Preparation", "Reason"],
       rows: [
         ["Power cable", "Coil loosely and secure to the handle", "Stops dragging and plug damage"],
-        ["Collection box", "Empty, dry and latch in place", "Prevents hidden weight and loose movement"],
+        [
+          "Collection box",
+          "Empty, dry and latch in place",
+          "Prevents hidden weight and loose movement",
+        ],
         ["Pusher", "Bag or strap beside the handle", "Keeps it out of the feed chute"],
-        ["Hopper or chute", "Leave fitted unless tool-free by design", "Preserves guards and avoids loose panels"],
-        ["Wheels", "Check they roll and report cracks", "Changes how the dense machine can be moved"],
+        [
+          "Hopper or chute",
+          "Leave fitted unless tool-free by design",
+          "Preserves guards and avoids loose panels",
+        ],
+        [
+          "Wheels",
+          "Check they roll and report cracks",
+          "Changes how the dense machine can be moved",
+        ],
       ],
-      caption: "Every removable part should be visible and controlled before the shredder leaves storage.",
+      caption:
+        "Every removable part should be visible and controlled before the shredder leaves storage.",
     },
-    { kind: "p", spans: ["A shredder may be top-heavy even when the collection box is empty. Do not lift it by the feed hopper, cable or plastic lid. Use the designed transport handle and wheels on a clear, level route, or leave it in place for the crew if a wheel or frame has failed."] },
+    {
+      kind: "p",
+      spans: [
+        "A shredder may be top-heavy even when the collection box is empty. Do not lift it by the feed hopper, cable or plastic lid. Use the designed transport handle and wheels on a clear, level route, or leave it in place for the crew if a wheel or frame has failed.",
+      ],
+    },
 
     { kind: "h2", text: "How to Prepare a Garden Shredder for Pickup" },
     {
@@ -2353,7 +5951,14 @@ export const gardenShredderDisposalDubai: BlogPost = {
         "Measure the machine and photograph gates, steps and the driveway route.",
       ],
     },
-    { kind: "p", spans: ["Keep the shredder intact for an equipment assessment. Its motor, cutter, wiring, steel frame, wheels and moulded housing need different material routes. A planned ", { text: "appliance disposal collection", href: "/services/appliance-disposal-dubai" }, " can take the complete domestic machine once its power and residue state are known."] },
+    {
+      kind: "p",
+      spans: [
+        "Keep the shredder intact for an equipment assessment. Its motor, cutter, wiring, steel frame, wheels and moulded housing need different material routes. A planned ",
+        { text: "appliance disposal collection", href: "/services/appliance-disposal-dubai" },
+        " can take the complete domestic machine once its power and residue state are known.",
+      ],
+    },
 
     { kind: "h2", text: "Plan for Weight and Villa Access" },
     {
@@ -2365,8 +5970,20 @@ export const gardenShredderDisposalDubai: BlogPost = {
         "Mention steps, gravel, narrow gates and any wheel that no longer rolls.",
       ],
     },
-    { kind: "p", spans: ["Measure the widest point across the wheels and the highest point of the hopper. Dubai villa side gates often narrow around utility boxes, planters and parked vehicles. In Arabian Ranches or Dubai Hills Estate, clear a dry route to the driveway and mention steps or gravel that stop the wheels rolling."] },
-    { kind: "p", spans: ["Send photos of the machine, empty box, power source, label and route when booking ", { text: "junk removal in Dubai", href: "/services/junk-removal-dubai" }, ". A large petrol chipper, towable machine or commercial branch processor is not the same load as a domestic wheeled shredder and needs a separate intake decision."] },
+    {
+      kind: "p",
+      spans: [
+        "Measure the widest point across the wheels and the highest point of the hopper. Dubai villa side gates often narrow around utility boxes, planters and parked vehicles. In Arabian Ranches or Dubai Hills Estate, clear a dry route to the driveway and mention steps or gravel that stop the wheels rolling.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the machine, empty box, power source, label and route when booking ",
+        { text: "junk removal in Dubai", href: "/services/junk-removal-dubai" },
+        ". A large petrol chipper, towable machine or commercial branch processor is not the same load as a domestic wheeled shredder and needs a separate intake decision.",
+      ],
+    },
   ],
   keyTakeaways: [
     "Disconnect every energy source and leave the cutter housing closed.",
@@ -2375,18 +5992,61 @@ export const gardenShredderDisposalDubai: BlogPost = {
     "Declare jams, fuel, leaks, failed wheels and the full access route.",
   ],
   faqs: [
-    { q: "Can a garden shredder be collected in Dubai?", a: "Yes. A domestic garden shredder can be collected when its power type, residue, condition, dimensions and villa access are shared before pickup." },
-    { q: "Must the collection box be empty?", a: "Yes. Empty the box through its normal release and keep garden chips separate. Report damp or compacted material that cannot be removed without tools." },
-    { q: "What if a branch is jammed inside the shredder?", a: "Leave the blockage in place and mark the machine as jammed. Do not reach into the chute or open the cutter housing for collection preparation." },
-    { q: "Can a petrol wood chipper join the same pickup?", a: "Only after its fuel, oil, weight and dimensions are declared and the correct vehicle and handling route are confirmed. Large or towable machines need separate assessment." },
-    { q: "Is an electric garden shredder recyclable?", a: "Its steel, motor and electrical parts may be recoverable, but the cutter, plastics and mixed assembly need specialist assessment. Keep the machine intact." },
-    { q: "Can branches leave with the shredder?", a: "Yes, if they are listed as a separate garden-waste load. Do not conceal branches, soil, stones or other material inside the shredder's collection box." },
+    {
+      q: "Can a garden shredder be collected in Dubai?",
+      a: "Yes. A domestic garden shredder can be collected when its power type, residue, condition, dimensions and villa access are shared before pickup.",
+    },
+    {
+      q: "Must the collection box be empty?",
+      a: "Yes. Empty the box through its normal release and keep garden chips separate. Report damp or compacted material that cannot be removed without tools.",
+    },
+    {
+      q: "What if a branch is jammed inside the shredder?",
+      a: "Leave the blockage in place and mark the machine as jammed. Do not reach into the chute or open the cutter housing for collection preparation.",
+    },
+    {
+      q: "Can a petrol wood chipper join the same pickup?",
+      a: "Only after its fuel, oil, weight and dimensions are declared and the correct vehicle and handling route are confirmed. Large or towable machines need separate assessment.",
+    },
+    {
+      q: "Is an electric garden shredder recyclable?",
+      a: "Its steel, motor and electrical parts may be recoverable, but the cutter, plastics and mixed assembly need specialist assessment. Keep the machine intact.",
+    },
+    {
+      q: "Can branches leave with the shredder?",
+      a: "Yes, if they are listed as a separate garden-waste load. Do not conceal branches, soil, stones or other material inside the shredder's collection box.",
+    },
   ],
-  finalThoughts: [["A garden shredder is ready for collection when its power is isolated, its box is empty and its cutter remains closed. Control the accessories, disclose any jam and let the crew plan for the machine's real weight and route."]],
-  cta: { heading: "Schedule a Pickup", paragraphs: [["WhatsApp Us photos of the shredder, label, empty collection box, power source and villa route to schedule prepared equipment collection."]] },
-  relatedServices: [{ anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" }, { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }],
-  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Jumeirah", slug: "jumeirah" }],
-  relatedArticles: ["garden-waste-removal-dubai", "lawn-mower-disposal-dubai", "pressure-washer-disposal-dubai"],
+  finalThoughts: [
+    [
+      "A garden shredder is ready for collection when its power is isolated, its box is empty and its cutter remains closed. Control the accessories, disclose any jam and let the crew plan for the machine's real weight and route.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the shredder, label, empty collection box, power source and villa route to schedule prepared equipment collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "garden-waste-removal-dubai",
+    "lawn-mower-disposal-dubai",
+    "pressure-washer-disposal-dubai",
+  ],
 };
 
 export const patioHeaterDisposalDubai: BlogPost = {
@@ -2420,10 +6080,22 @@ export const patioHeaterDisposalDubai: BlogPost = {
     {
       kind: "groups",
       items: [
-        { label: "Gas mushroom heater", text: "Close the cylinder valve, disconnect only at the designed coupling and remove the cylinder." },
-        { label: "Glass-tube pyramid", text: "Cool fully, protect the tube and disclose any crack or missing guard." },
-        { label: "Electric freestanding", text: "Unplug at the socket, inspect the cable and coil it without sharp bends." },
-        { label: "Fixed heater", text: "Leave connected equipment in place for a qualified trade assessment." },
+        {
+          label: "Gas mushroom heater",
+          text: "Close the cylinder valve, disconnect only at the designed coupling and remove the cylinder.",
+        },
+        {
+          label: "Glass-tube pyramid",
+          text: "Cool fully, protect the tube and disclose any crack or missing guard.",
+        },
+        {
+          label: "Electric freestanding",
+          text: "Unplug at the socket, inspect the cable and coil it without sharp bends.",
+        },
+        {
+          label: "Fixed heater",
+          text: "Leave connected equipment in place for a qualified trade assessment.",
+        },
       ],
     },
     {
@@ -2444,7 +6116,8 @@ export const patioHeaterDisposalDubai: BlogPost = {
       kind: "image",
       src: "/blog/patio-heater-disposal-dubai-empty-compartment.webp",
       alt: "Gloved worker checking the open and empty cylinder compartment at the base of a stainless-steel patio heater",
-      caption: "Show the open, empty cylinder compartment in the booking photos and keep the detached cylinder outside the collection load.",
+      caption:
+        "Show the open, empty cylinder compartment in the booking photos and keep the detached cylinder outside the collection load.",
     },
     {
       kind: "table",
@@ -2456,7 +6129,8 @@ export const patioHeaterDisposalDubai: BlogPost = {
         ["Loose glass or broken mesh", "Contain rigidly and label the damage", "Yes"],
         ["Protective cover", "Remove if wet, fold and bag", "Yes"],
       ],
-      caption: "Fuel containers and loose damaged parts need decisions separate from the heater body.",
+      caption:
+        "Fuel containers and loose damaged parts need decisions separate from the heater body.",
     },
     {
       kind: "p",
@@ -2528,18 +6202,61 @@ export const patioHeaterDisposalDubai: BlogPost = {
     "Measure the full heater and disclose fixed connections or damage.",
   ],
   faqs: [
-    { q: "Can a patio heater be collected in Dubai?", a: "Yes. A loose patio heater can be collected after it has cooled, its energy source is isolated and its dimensions, condition and access route are shared." },
-    { q: "Can the gas cylinder stay inside the heater?", a: "No. Remove a detachable cylinder and keep it upright for its supplier or another confirmed cylinder route. Do not hide it inside the heater base." },
-    { q: "What if the heater smells of gas?", a: "Stop handling it, keep people away and seek direction from the cylinder supplier or an appropriate specialist. Do not operate nearby switches or place the unit in a collection vehicle." },
-    { q: "Can a broken glass-tube heater be moved?", a: "It needs a separate damage assessment first. Keep the guard fitted, do not touch loose glass and describe the crack or break so rigid containment can be planned." },
-    { q: "Will a wall-mounted patio heater be removed?", a: "Not as an ordinary loose-item pickup. A fixed gas or electrical heater must be safely disconnected by the appropriate qualified person before collection is considered." },
-    { q: "Can several restaurant patio heaters leave together?", a: "Yes, once the count, dimensions, fuel status, loading access and cylinder-return plan are confirmed. Each unit should be cold, stable and empty of cylinders." },
+    {
+      q: "Can a patio heater be collected in Dubai?",
+      a: "Yes. A loose patio heater can be collected after it has cooled, its energy source is isolated and its dimensions, condition and access route are shared.",
+    },
+    {
+      q: "Can the gas cylinder stay inside the heater?",
+      a: "No. Remove a detachable cylinder and keep it upright for its supplier or another confirmed cylinder route. Do not hide it inside the heater base.",
+    },
+    {
+      q: "What if the heater smells of gas?",
+      a: "Stop handling it, keep people away and seek direction from the cylinder supplier or an appropriate specialist. Do not operate nearby switches or place the unit in a collection vehicle.",
+    },
+    {
+      q: "Can a broken glass-tube heater be moved?",
+      a: "It needs a separate damage assessment first. Keep the guard fitted, do not touch loose glass and describe the crack or break so rigid containment can be planned.",
+    },
+    {
+      q: "Will a wall-mounted patio heater be removed?",
+      a: "Not as an ordinary loose-item pickup. A fixed gas or electrical heater must be safely disconnected by the appropriate qualified person before collection is considered.",
+    },
+    {
+      q: "Can several restaurant patio heaters leave together?",
+      a: "Yes, once the count, dimensions, fuel status, loading access and cylinder-return plan are confirmed. Each unit should be cold, stable and empty of cylinders.",
+    },
   ],
-  finalThoughts: [["A patio heater is ready for collection when it is cold, disconnected and empty of its separate fuel container. Keep the tall frame intact, control every loose part and make any leak, crack or fixed connection known before it moves."]],
-  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us photos of the heater, empty base, power connection, full dimensions and access route to arrange a prepared pickup."]] },
-  relatedServices: [{ anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Palm Jumeirah", slug: "palm-jumeirah" }],
-  relatedArticles: ["barbecue-disposal-dubai", "outdoor-furniture-removal-dubai", "sun-lounger-and-pool-furniture-removal-dubai"],
+  finalThoughts: [
+    [
+      "A patio heater is ready for collection when it is cold, disconnected and empty of its separate fuel container. Keep the tall frame intact, control every loose part and make any leak, crack or fixed connection known before it moves.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the heater, empty base, power connection, full dimensions and access route to arrange a prepared pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  relatedArticles: [
+    "barbecue-disposal-dubai",
+    "outdoor-furniture-removal-dubai",
+    "sun-lounger-and-pool-furniture-removal-dubai",
+  ],
 };
 
 export const gardenParasolDisposalDubai: BlogPost = {
@@ -2554,7 +6271,11 @@ export const gardenParasolDisposalDubai: BlogPost = {
   featuredImageAlt:
     "Folded beige cantilever garden parasol secured with a black tie beside its separate square base on a villa patio",
   category: "Furniture Removal",
-  tags: ["garden parasol disposal Dubai", "patio umbrella removal", "cantilever parasol collection"],
+  tags: [
+    "garden parasol disposal Dubai",
+    "patio umbrella removal",
+    "cantilever parasol collection",
+  ],
   authorId: "editorial-team",
   publishedAt: "2026-11-02",
   updatedAt: "2026-11-02",
@@ -2584,7 +6305,8 @@ export const gardenParasolDisposalDubai: BlogPost = {
       kind: "image",
       src: "/blog/garden-parasol-disposal-dubai-canopy-tie.webp",
       alt: "Gloved hands fastening a wide beige retaining strap around the folded canopy of a cantilever garden parasol",
-      caption: "Restrain the folded fabric with a wide tie and leave the crank and rib mechanism intact.",
+      caption:
+        "Restrain the folded fabric with a wide tie and leave the crank and rib mechanism intact.",
     },
     {
       kind: "p",
@@ -2599,10 +6321,18 @@ export const gardenParasolDisposalDubai: BlogPost = {
       headers: ["Base type", "Preparation", "Main handling issue"],
       rows: [
         ["Water-filled plastic", "Drain through the designed cap", "Hidden liquid weight"],
-        ["Sand-filled plastic", "Disclose the filling and confirm a route", "Sand may not pour out cleanly"],
+        [
+          "Sand-filled plastic",
+          "Disclose the filling and confirm a route",
+          "Sand may not pour out cleanly",
+        ],
         ["Concrete or stone", "Leave intact and share the weight", "Dense lift with fragile edges"],
         ["Steel cross base", "Fold or separate only at designed fixings", "Long loose arms"],
-        ["Bolted deck socket", "Treat as fixed until professionally detached", "Part of the installed surface"],
+        [
+          "Bolted deck socket",
+          "Treat as fixed until professionally detached",
+          "Part of the installed surface",
+        ],
       ],
       caption: "The base often weighs more than the folded canopy and mast together.",
     },
@@ -2623,10 +6353,22 @@ export const gardenParasolDisposalDubai: BlogPost = {
     {
       kind: "groups",
       items: [
-        { label: "Faded canopy", text: "Dry and fold it; colour loss alone does not make the fabric unsafe to handle." },
-        { label: "Torn fabric", text: "Gather loose panels inside the tied canopy so they cannot flap or trail." },
-        { label: "Broken rib", text: "Cover the sharp end with a rigid sleeve and mark its position." },
-        { label: "Corroded mast", text: "Do not force telescoping joints; report any section that may collapse." },
+        {
+          label: "Faded canopy",
+          text: "Dry and fold it; colour loss alone does not make the fabric unsafe to handle.",
+        },
+        {
+          label: "Torn fabric",
+          text: "Gather loose panels inside the tied canopy so they cannot flap or trail.",
+        },
+        {
+          label: "Broken rib",
+          text: "Cover the sharp end with a rigid sleeve and mark its position.",
+        },
+        {
+          label: "Corroded mast",
+          text: "Do not force telescoping joints; report any section that may collapse.",
+        },
       ],
     },
     {
@@ -2681,18 +6423,61 @@ export const gardenParasolDisposalDubai: BlogPost = {
     "Measure the longest collapsed section and route each base separately.",
   ],
   faqs: [
-    { q: "Can an old garden parasol be collected in Dubai?", a: "Yes. A freestanding garden parasol can be collected once the canopy is closed, the base type is declared and all sections and access dimensions are shared." },
-    { q: "Should I remove the fabric canopy from the frame?", a: "No. Keep the canopy fitted and tied around the closed ribs unless it detaches through a normal tool-free release. Cutting it away creates loose fabric and exposed rib tips." },
-    { q: "How do I empty a water-filled parasol base?", a: "Open the designed filling cap, drain the water in a suitable outdoor location and refit the cap. Do not drill or split the reservoir." },
-    { q: "What if the parasol will not close?", a: "Do not force the crank, slider or arm. Keep the parasol anchored, prevent access around it and arrange an assessment that accounts for its open dimensions." },
-    { q: "Can a concrete parasol base be broken up first?", a: "No. Leave the base intact and share its size and estimated weight. Breaking it creates sharp fragments and moves the task into a different material-handling category." },
-    { q: "Can a fixed balcony parasol socket be removed too?", a: "A socket fixed into decking, paving or the building needs separate approval and detachment assessment. Ordinary collection covers loose parasol sections, not installed fittings." },
+    {
+      q: "Can an old garden parasol be collected in Dubai?",
+      a: "Yes. A freestanding garden parasol can be collected once the canopy is closed, the base type is declared and all sections and access dimensions are shared.",
+    },
+    {
+      q: "Should I remove the fabric canopy from the frame?",
+      a: "No. Keep the canopy fitted and tied around the closed ribs unless it detaches through a normal tool-free release. Cutting it away creates loose fabric and exposed rib tips.",
+    },
+    {
+      q: "How do I empty a water-filled parasol base?",
+      a: "Open the designed filling cap, drain the water in a suitable outdoor location and refit the cap. Do not drill or split the reservoir.",
+    },
+    {
+      q: "What if the parasol will not close?",
+      a: "Do not force the crank, slider or arm. Keep the parasol anchored, prevent access around it and arrange an assessment that accounts for its open dimensions.",
+    },
+    {
+      q: "Can a concrete parasol base be broken up first?",
+      a: "No. Leave the base intact and share its size and estimated weight. Breaking it creates sharp fragments and moves the task into a different material-handling category.",
+    },
+    {
+      q: "Can a fixed balcony parasol socket be removed too?",
+      a: "A socket fixed into decking, paving or the building needs separate approval and detachment assessment. Ordinary collection covers loose parasol sections, not installed fittings.",
+    },
   ],
-  finalThoughts: [["A parasol is ready to leave when the canopy cannot catch wind, the arm cannot swing and the base's true weight is known. Close it without force, retain the small fittings and treat fixed sockets as part of the property until assessed."]],
-  cta: { heading: "Book a Pickup", paragraphs: [["WhatsApp Us photos of the closed parasol, base, damage, measurements and route to book a prepared outdoor-item pickup."]] },
-  relatedServices: [{ anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "The Springs", slug: "the-springs" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "Dubai Marina", slug: "dubai-marina" }],
-  relatedArticles: ["outdoor-furniture-removal-dubai", "garden-chair-removal-dubai", "sun-lounger-and-pool-furniture-removal-dubai"],
+  finalThoughts: [
+    [
+      "A parasol is ready to leave when the canopy cannot catch wind, the arm cannot swing and the base's true weight is known. Close it without force, retain the small fittings and treat fixed sockets as part of the property until assessed.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the closed parasol, base, damage, measurements and route to book a prepared outdoor-item pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "outdoor-furniture-removal-dubai",
+    "garden-chair-removal-dubai",
+    "sun-lounger-and-pool-furniture-removal-dubai",
+  ],
 };
 
 export const portableGazeboCanopyDisposalDubai: BlogPost = {
@@ -2733,7 +6518,8 @@ export const portableGazeboCanopyDisposalDubai: BlogPost = {
         ["Bolted pergola", "Fixed structure", "Arrange a separate property assessment"],
         ["Wall-mounted awning", "Fixed equipment", "Leave installed for qualified detachment"],
       ],
-      caption: "Attachment to the property, not the word gazebo, decides whether the item is ready for collection.",
+      caption:
+        "Attachment to the property, not the word gazebo, decides whether the item is ready for collection.",
     },
     {
       kind: "p",
@@ -2776,10 +6562,22 @@ export const portableGazeboCanopyDisposalDubai: BlogPost = {
     {
       kind: "groups",
       items: [
-        { label: "Frame moves freely", text: "Release the corner locks in sequence and bring the legs together evenly." },
-        { label: "One joint is seized", text: "Stop before the scissor bars twist or spring; mark and photograph the joint." },
-        { label: "Tube is bent", text: "Cover sharp edges and keep the damaged side facing away from the carrying grip." },
-        { label: "Frame is already loose", text: "Bundle matching poles and contain small connectors in a labelled bag." },
+        {
+          label: "Frame moves freely",
+          text: "Release the corner locks in sequence and bring the legs together evenly.",
+        },
+        {
+          label: "One joint is seized",
+          text: "Stop before the scissor bars twist or spring; mark and photograph the joint.",
+        },
+        {
+          label: "Tube is bent",
+          text: "Cover sharp edges and keep the damaged side facing away from the carrying grip.",
+        },
+        {
+          label: "Frame is already loose",
+          text: "Bundle matching poles and contain small connectors in a labelled bag.",
+        },
       ],
     },
     {
@@ -2834,18 +6632,716 @@ export const portableGazeboCanopyDisposalDubai: BlogPost = {
     "Do not force seized scissor joints or dismantle fixed pergolas.",
   ],
   faqs: [
-    { q: "Can a pop-up gazebo be collected in Dubai?", a: "Yes. A portable pop-up gazebo can be collected when its canopy is dry, its frame is controlled and all pegs, lines, weights and access details are declared." },
-    { q: "Must I collapse the gazebo before pickup?", a: "Collapse it only if the normal releases move safely. If a joint is seized or bent, stop and share the partly open dimensions so the collection can be planned around the damage." },
-    { q: "Can the fabric canopy stay on the frame?", a: "Remove the canopy first when the design allows. Dry, fold and bag it separately so the frame can collapse without pinching or tearing the fabric." },
-    { q: "What should I do with gazebo pegs and guy lines?", a: "Brush soil from the pegs, cover their points and place them with coiled guy lines in a sealed labelled bag. Do not leave sharp stakes loose inside folded fabric." },
-    { q: "Will a fixed pergola be removed as a gazebo?", a: "No. A pergola bolted to paving, set into concrete or attached to the building needs a separate property-work assessment before collection." },
-    { q: "Can event gazebos and furniture leave in one collection?", a: "Yes, when the number and folded size of every frame, canopy, weight, table and chair are listed. Separate counts help allocate safe loading space." },
+    {
+      q: "Can a pop-up gazebo be collected in Dubai?",
+      a: "Yes. A portable pop-up gazebo can be collected when its canopy is dry, its frame is controlled and all pegs, lines, weights and access details are declared.",
+    },
+    {
+      q: "Must I collapse the gazebo before pickup?",
+      a: "Collapse it only if the normal releases move safely. If a joint is seized or bent, stop and share the partly open dimensions so the collection can be planned around the damage.",
+    },
+    {
+      q: "Can the fabric canopy stay on the frame?",
+      a: "Remove the canopy first when the design allows. Dry, fold and bag it separately so the frame can collapse without pinching or tearing the fabric.",
+    },
+    {
+      q: "What should I do with gazebo pegs and guy lines?",
+      a: "Brush soil from the pegs, cover their points and place them with coiled guy lines in a sealed labelled bag. Do not leave sharp stakes loose inside folded fabric.",
+    },
+    {
+      q: "Will a fixed pergola be removed as a gazebo?",
+      a: "No. A pergola bolted to paving, set into concrete or attached to the building needs a separate property-work assessment before collection.",
+    },
+    {
+      q: "Can event gazebos and furniture leave in one collection?",
+      a: "Yes, when the number and folded size of every frame, canopy, weight, table and chair are listed. Separate counts help allocate safe loading space.",
+    },
   ],
-  finalThoughts: [["A portable gazebo is ready to move when fabric, anchors and loose hardware are controlled and the folding frame cannot spring open. The key boundary is attachment: temporary weights belong to the set, while fixed posts and building-mounted shade remain property work."]],
-  cta: { heading: "Schedule a Pickup", paragraphs: [["WhatsApp Us photos of the folded frame, dry canopy, parts bag, weights and access route to schedule a prepared outdoor-item collection."]] },
-  relatedServices: [{ anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" }, { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" }, { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" }, { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" }],
-  relatedAreas: [{ anchor: "Arabian Ranches", slug: "arabian-ranches" }, { anchor: "The Springs", slug: "the-springs" }, { anchor: "Jumeirah", slug: "jumeirah" }, { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" }],
-  relatedArticles: ["trampoline-and-play-equipment-removal-dubai", "garden-shed-clearance-dubai", "event-waste-cleanup-dubai"],
+  finalThoughts: [
+    [
+      "A portable gazebo is ready to move when fabric, anchors and loose hardware are controlled and the folding frame cannot spring open. The key boundary is attachment: temporary weights belong to the set, while fixed posts and building-mounted shade remain property work.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the folded frame, dry canopy, parts bag, weights and access route to schedule a prepared outdoor-item collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "trampoline-and-play-equipment-removal-dubai",
+    "garden-shed-clearance-dubai",
+    "event-waste-cleanup-dubai",
+  ],
+};
+
+export const gardenSwingRemovalDubai: BlogPost = {
+  slug: "garden-swing-removal-dubai",
+  title: "Garden Swing Removal Dubai: Safe Swing Bench Collection",
+  excerpt:
+    "How to secure, dismantle and remove an old freestanding garden swing from a Dubai villa without uncontrolled movement or loose canopy parts.",
+  seoTitle: "Garden Swing Removal Dubai | Swing Bench Pickup",
+  seoDescription:
+    "Remove an old garden swing in Dubai safely. Secure the moving seat, separate cushions and canopy, check rust, and plan collection from a villa patio.",
+  featuredImage: "/blog/garden-swing-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Weathered metal garden swing with its beige canopy tied, cushions stacked separately and seat secured on a villa patio",
+  category: "Furniture Removal",
+  tags: ["garden swing removal Dubai", "swing bench disposal Dubai", "outdoor swing collection"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-03",
+  updatedAt: "2026-11-03",
+  intro:
+    "A freestanding garden swing must be made stationary before anyone carries or dismantles it. Dubai heat can weaken canopy fabric, corrode fasteners and hide damage at the feet of the frame. This guide explains how to separate the soft parts, control the suspended seat and prepare a swing bench for collection from a villa or terrace.",
+  quickAnswer:
+    "Garden swing removal in Dubai starts by taking off dry cushions and the canopy, then securing the suspended seat so it cannot move. Check the A-frame, chains, springs and feet for rust or cracks. Photograph the assembled swing, measure the route and dismantle only through the manufacturer's ordinary bolted joints.",
+  body: [
+    { kind: "h2", text: "Confirm the Swing Is Freestanding and Safe to Approach" },
+    {
+      kind: "p",
+      spans: [
+        "A loose A-frame swing can join an outdoor furniture collection. A swing fixed to concrete, decking, a pergola or a building needs a separate property-work assessment before detachment. Check all four feet for anchors, electrical cables and improvised ties before touching the frame.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Swing type", "Collection status", "First preparation"],
+      rows: [
+        ["Freestanding metal A-frame", "Loose furniture", "Secure the seat and inspect the feet"],
+        ["Freestanding timber swing", "Loose furniture", "Check joints, rot and canopy fittings"],
+        ["Hanging egg chair with stand", "Loose furniture", "Separate the basket from the stand"],
+        ["Ceiling-hung swing", "Fixed item", "Leave the ceiling fittings in place"],
+        ["Concrete-anchored play swing", "Fixed structure", "Arrange a separate assessment"],
+      ],
+      caption:
+        "The attachment point decides whether a swing is loose furniture or part of the property.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not sit on a weathered swing to test it. Inspect from ground level for failed welds, split timber, stretched chains and rust around the spring hooks. If one leg has sunk into soil or paving, keep the frame supported and disclose the uneven base before collection.",
+      ],
+    },
+
+    { kind: "h2", text: "Remove Cushions, Canopy and Loose Accessories" },
+    {
+      kind: "p",
+      spans: [
+        "Take off every cushion, cover, mosquito net and clip-on accessory before the frame moves. Dry textiles can be assessed for reuse, while damp foam and torn canopy fabric should be contained separately. Keep screws, end caps and canopy rods in a labelled bag rather than inside a cushion cover.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Photograph the cushion and canopy arrangement before removal.",
+        "Release fabric from its normal sleeves, ties or clips without cutting the frame.",
+        "Fold dry fabric and contain brittle pieces that may shed.",
+        "Remove cup holders, side trays and battery lights as separate items.",
+        "Keep original bolts, washers and plastic caps together in one labelled bag.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A sun-faded canopy may tear as soon as it is tensioned. Support the fabric while releasing each corner instead of pulling from one side. The same separation principle applies to other ",
+        { text: "outdoor furniture removal", href: "/blog/outdoor-furniture-removal-dubai" },
+        ", where clean reusable textiles should not travel beneath corroded frames.",
+      ],
+    },
+
+    { kind: "h2", text: "Control the Suspended Seat Before Dismantling" },
+    {
+      kind: "p",
+      spans: [
+        "Restrain the seat to the A-frame with a wide removable strap before loosening any joint. The strap prevents the bench from swinging into hands, walls or glass doors while the crew checks the route. Never rely on a person holding the seat still throughout dismantling.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garden-swing-removal-dubai-seat-strap.webp",
+      alt: "Gloved hands fastening a wide black transport strap around a suspended metal swing seat beside stacked beige cushions and bagged bolts",
+      caption:
+        "A wide strap keeps the suspended bench from moving while the frame and route are assessed.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Bolted crossbar",
+          text: "Support both ends before removing the manufacturer's bolts.",
+        },
+        {
+          label: "Spring hooks",
+          text: "Release them only after the seat is supported and restrained.",
+        },
+        {
+          label: "Seized fastener",
+          text: "Stop and share a close photo instead of forcing a rusted joint.",
+        },
+        {
+          label: "Cracked frame",
+          text: "Mark the weak point and keep weight away from that section.",
+        },
+      ],
+    },
+
+    { kind: "h2", text: "How to Prepare a Garden Swing for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Confirm the frame is freestanding and disconnected from any electrical accessory.",
+        "Remove dry cushions, canopy fabric, nets and clip-on accessories.",
+        "Secure the suspended seat to the frame with a wide strap.",
+        "Photograph rust, cracks, seized bolts and every attachment point.",
+        "Dismantle only through ordinary bolted joints when the frame remains supported.",
+        "Bag and label hardware, springs, caps and canopy rods.",
+        "Measure the largest remaining frame section and clear the route to the vehicle.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep long frame sections intact if cutting would be needed to shorten them. A planned ",
+        { text: "furniture removal collection", href: "/services/furniture-removal-dubai" },
+        " can account for the complete swing, its separated textiles and the safe carrying length. Do not place chains, springs or pointed bolts loose in a general rubbish bag.",
+      ],
+    },
+
+    { kind: "h2", text: "Plan the Route Through a Dubai Villa or Terrace" },
+    {
+      kind: "p",
+      spans: [
+        "Villa access in Arabian Ranches, The Springs and Dubai Hills Estate often includes side gates, pool fencing, irrigation lines and parked vehicles. Measure the widest frame section against every turn. Protect tiles from rusty feet and keep the dismantling area away from children, pets and pool edges.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For a rooftop or large apartment terrace, confirm the service-lift length and the approved collection window. List any chairs, parasol, heater or gazebo separately rather than describing everything as one garden set. A complete inventory helps the crew isolate fabric, long metal sections and reusable furniture during loading.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Confirm the swing is freestanding before preparing it for collection.",
+    "Remove dry cushions, canopy fabric and accessories first.",
+    "Secure the suspended seat before any bolted joint is released.",
+    "Keep long frame sections and labelled hardware under control.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect one old garden swing in Dubai?",
+      a: "Yes. A freestanding garden swing can be collected when its dimensions, condition, separated parts and access route are shared in advance.",
+    },
+    {
+      q: "Do I need to dismantle a garden swing before pickup?",
+      a: "Not always. Remove the soft parts and secure the seat, then dismantle only through normal bolted joints if the frame stays supported and the route requires it.",
+    },
+    {
+      q: "Can a rusty swing frame be recycled?",
+      a: "The metal may be recoverable after fabric, plastic caps and other mixed parts are separated. Mark severe corrosion and sharp failed sections before collection.",
+    },
+    {
+      q: "What happens to the swing cushions and canopy?",
+      a: "Clean, dry and intact textiles may be reusable. Damp foam, mould-marked cushions and torn canopy fabric should be contained and declared separately from the frame.",
+    },
+    {
+      q: "Will you remove a swing fixed into concrete?",
+      a: "Not as ordinary loose furniture. A frame anchored to concrete, decking or the building needs a separate assessment before any detachment work.",
+    },
+    {
+      q: "Can the swing leave with other garden furniture?",
+      a: "Yes. List every chair, table, parasol and loose outdoor item so the complete load and its long frame sections can be planned safely.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A garden swing is ready to move when its soft parts are dry and separate, the seat cannot swing, and every long frame section has a clear route. Stop at fixed anchors or seized joints rather than turning furniture collection into unplanned property work.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the full swing, feet, joints, separated cushions and access route to arrange a prepared pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "outdoor-furniture-removal-dubai",
+    "garden-chair-removal-dubai",
+    "garden-parasol-disposal-dubai",
+  ],
+};
+
+export const portableFirePitDisposalDubai: BlogPost = {
+  slug: "portable-fire-pit-disposal-dubai",
+  title: "Portable Fire Pit Disposal Dubai: Cool, Empty and Collect",
+  excerpt:
+    "How to cool, empty and prepare a loose metal fire pit for collection from a Dubai villa while keeping ash, fuel and fixed installations separate.",
+  seoTitle: "Portable Fire Pit Disposal Dubai | Safe Collection",
+  seoDescription:
+    "Dispose of a portable fire pit in Dubai safely. Confirm it is cold, contain ash, separate fuel, secure loose grates and plan villa collection.",
+  featuredImage: "/blog/portable-fire-pit-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty weathered steel fire bowl with its lid and removable cooking grate set separately on a Dubai villa patio",
+  category: "Waste Disposal",
+  tags: [
+    "portable fire pit disposal Dubai",
+    "fire bowl removal Dubai",
+    "outdoor heater collection",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-03",
+  updatedAt: "2026-11-03",
+  intro:
+    "A portable fire pit is not ready for collection when the metal merely looks cold. Ash can insulate heat, while gas bottles, liquid fuel and fixed connections follow different routes from the fire bowl itself. This guide covers loose charcoal, wood-burning and self-contained gas fire pits, with a firm boundary around built-in fireplaces and property connections.",
+  quickAnswer:
+    "Portable fire pit disposal in Dubai requires a completely cold, empty unit with ash and fuel removed through their proper routes. Bag or contain loose grates and tools, disclose corrosion, and never place a gas cylinder inside the bowl. Built-in fire features and fixed gas connections need qualified assessment before collection.",
+  body: [
+    { kind: "h2", text: "Confirm the Fire Pit Is Portable and Completely Cold" },
+    {
+      kind: "p",
+      spans: [
+        "A portable fire pit stands on its own feet and can move without disconnecting masonry, decking, pipework or wiring. Built-in burners, stone fire tables and fixed gas lines are part of the property. Leave those installations untouched and arrange the appropriate qualified assessment before any loose-item pickup.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Fire feature", "Collection status", "Critical first step"],
+      rows: [
+        ["Loose wood-burning bowl", "Portable item", "Confirm cold ash and empty the bowl"],
+        ["Portable charcoal fire pit", "Portable item", "Remove cold ash and loose grate"],
+        [
+          "Self-contained gas fire pit",
+          "Portable after fuel separation",
+          "Remove the cylinder through its return route",
+        ],
+        [
+          "Tabletop liquid-fuel burner",
+          "Separate assessment",
+          "Remove all fuel through an approved route",
+        ],
+        [
+          "Built-in fire table or gas line",
+          "Fixed equipment",
+          "Leave connected for qualified work",
+        ],
+      ],
+      caption: "Fuel and attachment determine the safe preparation route.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Allow the unit to cool for a conservative period after its last use, then stir the ash with a metal tool and check beneath the grate. Do not use water to create a heavy ash slurry inside a corroded bowl. If there is any doubt about heat, postpone preparation and collection.",
+      ],
+    },
+
+    { kind: "h2", text: "Remove Ash, Fuel and Cooking Residue Separately" },
+    {
+      kind: "p",
+      spans: [
+        "Cold ash should leave the bowl before the metal frame moves. Transfer it without raising dust, close it in a rigid non-combustible container and keep it away from dry garden waste. Grease, food residue and charcoal pieces also need to be cleared from removable cooking grates.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/portable-fire-pit-disposal-dubai-cold-ash.webp",
+      alt: "Gloved worker closing a metal container of cold grey ash beside an empty steel fire bowl, removable grate and fire tool",
+      caption:
+        "Cold ash belongs in a closed rigid container, not loose inside the fire bowl during transport.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Treat every gas cylinder as a separate fuel container, never as part of the scrap bowl.",
+        "Do not pour liquid fuel, lighter fluid or contaminated water into drains or soil.",
+        "Remove batteries from electronic igniters when the design allows normal access.",
+        "Contain cold ash without mixing it with leaves, cardboard or textiles.",
+        "Wipe heavy grease from removable grates before wrapping them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A gas bottle does not become harmless because it feels empty. Use the supplier or another accepted cylinder return route, and tell the collector if a cylinder is still attached. The ",
+        { text: "barbecue disposal guide", href: "/blog/barbecue-disposal-dubai" },
+        " applies the same separation rule to grills and outdoor cookers.",
+      ],
+    },
+
+    { kind: "h2", text: "Secure Loose Metal and Check the Frame" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Lid and spark screen",
+          text: "Wrap the edge and tie it to the empty bowl or carry it separately.",
+        },
+        { label: "Cooking grate", text: "Clean, wrap and keep it flat so it cannot slide." },
+        { label: "Rusted leg", text: "Mark the weak point and avoid lifting from that side." },
+        {
+          label: "Glass fire beads",
+          text: "Remove and contain them separately rather than leaving loose material in the tray.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Inspect the underside because heat and irrigation can corrode legs where they meet the bowl. A weak foot can fail when the unit crosses a threshold. Cover sharp edges, keep tools together and disclose any section that flexes or sheds rust.",
+      ],
+    },
+
+    { kind: "h2", text: "How to Prepare a Portable Fire Pit for Pickup" },
+    {
+      kind: "ol",
+      items: [
+        "Confirm the unit is freestanding and has no fixed gas, electrical or masonry connection.",
+        "Wait until the bowl, grate and all ash are completely cold.",
+        "Transfer cold ash into a closed non-combustible container.",
+        "Remove fuel cylinders, liquid fuel and ignition batteries through separate routes.",
+        "Clean and secure the lid, screen, grate and loose tools.",
+        "Photograph corrosion, damaged legs and the underside of the bowl.",
+        "Measure the unit and clear a dry route to the collection point.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not hide residue beneath a fitted cover. A planned ",
+        { text: "junk removal collection", href: "/services/junk-removal-dubai" },
+        " can take the declared empty fire pit with other loose outdoor items, but fuel, hot material and fixed installations remain outside an ordinary load.",
+      ],
+    },
+
+    { kind: "h2", text: "Plan Outdoor Access and the Recovery Route" },
+    {
+      kind: "p",
+      spans: [
+        "Move the empty unit across a dry route away from artificial grass, pool edges and irrigation water. In villas in Jumeirah, Arabian Ranches or The Springs, check side-gate width and the distance to the vehicle. Dense cast-iron bowls may need two-person handling even when they look compact.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Steel and cast iron may have a recovery route once ash, glass, ceramics, plastics and fuel parts are removed. Mixed fire tables need assessment because stone tops, burners and metal frames do not share one stream. Keep the unit assembled unless its loose parts lift out without cutting or fixed-service work.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Prepare a fire pit only after the bowl and ash are fully cold.",
+    "Remove ash, fuel and ignition parts through separate routes.",
+    "Secure grates, screens, lids and tools before carrying.",
+    "Leave fixed gas lines and built-in fire features untouched.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect a portable fire pit in Dubai?",
+      a: "Yes. A freestanding fire pit can be collected when it is completely cold, empty of ash and fuel, and free from fixed gas, electrical or masonry connections.",
+    },
+    {
+      q: "How long should a fire pit cool before disposal?",
+      a: "Wait until the bowl, grate and the full depth of ash are cold with no residual heat. If you cannot confirm that safely, delay the collection rather than relying on a fixed number of hours.",
+    },
+    {
+      q: "Can ash stay inside the fire bowl during pickup?",
+      a: "No. Remove completely cold ash and close it in a rigid non-combustible container so dust and hidden embers cannot escape during transport.",
+    },
+    {
+      q: "Will you take the gas cylinder with the fire pit?",
+      a: "A gas cylinder needs its own accepted return route and must never be concealed inside the fire pit. Disclose any cylinder that remains attached.",
+    },
+    {
+      q: "Can a rusty fire pit be recycled?",
+      a: "The steel or cast-iron body may be recoverable after ash, glass, stone, plastic and fuel components are separated. Mark weak legs and sharp corroded edges first.",
+    },
+    {
+      q: "Can a built-in fire table be removed as junk?",
+      a: "Not as an ordinary loose item. A fire table connected to gas, electricity, masonry or decking needs qualified assessment before it can enter a collection route.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The safe disposal boundary is simple: the loose metal unit can move only after heat, ash and fuel are gone. Fixed connections and uncertain embers are reasons to stop, not details to solve during collection.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the cold empty fire pit, underside, loose parts and access route to schedule collection of the prepared unit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "barbecue-disposal-dubai",
+    "patio-heater-disposal-dubai",
+    "outdoor-furniture-removal-dubai",
+  ],
+};
+
+export const inflatablePoolDisposalDubai: BlogPost = {
+  slug: "inflatable-pool-disposal-dubai",
+  title: "Inflatable Pool Disposal Dubai: Drain, Dry and Fold",
+  excerpt:
+    "How to drain, clean, dry and prepare an old inflatable or frame pool for collection from a Dubai villa without leaving trapped water or loose parts.",
+  seoTitle: "Inflatable Pool Disposal Dubai | Drain and Collect",
+  seoDescription:
+    "Dispose of an inflatable pool in Dubai safely. Drain water responsibly, dry the liner, separate pumps and frames, contain patches and arrange collection.",
+  featuredImage: "/blog/inflatable-pool-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Dry folded blue inflatable pool liner beside a detached black air pump and valve adaptors on a Dubai villa patio",
+  category: "Waste Disposal",
+  tags: [
+    "inflatable pool disposal Dubai",
+    "paddling pool removal Dubai",
+    "above ground pool collection",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-03",
+  updatedAt: "2026-11-03",
+  intro:
+    "An inflatable pool can hold water inside valves and folded vinyl long after the garden looks dry. Before collection, the pool needs controlled drainage, a complete air-dry and separation of pumps, hoses, filters and frame sections. This guide covers loose paddling pools and demountable above-ground pools, not built-in swimming pools or fixed plumbing.",
+  quickAnswer:
+    "Inflatable pool disposal in Dubai starts with responsible drainage, followed by full deflation, cleaning and drying. Separate the electric pump, filter, hoses, ladder and frame, then contain small valves and repair pieces. Built-in pools, fixed plumbing and chemical containers require their own qualified or accepted disposal routes.",
+  body: [
+    { kind: "h2", text: "Confirm the Pool Is a Loose Seasonal Item" },
+    {
+      kind: "p",
+      spans: [
+        "A paddling pool, inflatable family pool or demountable frame pool is a loose item when it can be emptied and packed without altering paving, drains or fixed plumbing. A built-in swimming pool, bonded liner or permanently connected circulation system is property infrastructure. Leave fixed components in place for a suitable specialist.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Pool type", "Ordinary collection status", "Preparation"],
+      rows: [
+        ["Small inflatable paddling pool", "Loose item", "Drain, deflate, wash and dry"],
+        ["Large inflatable family pool", "Loose item", "Use the drain valve and fold when dry"],
+        [
+          "Demountable frame pool",
+          "Loose when fully disassembled",
+          "Separate liner, poles, pump and ladder",
+        ],
+        [
+          "Rigid portable spa",
+          "Separate assessment",
+          "Drain and disconnect through normal fittings",
+        ],
+        ["Built-in swimming pool", "Fixed property feature", "Use qualified pool services"],
+      ],
+      caption:
+        "A collection can handle loose pool parts, not fixed plumbing or built-in pool fabric.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Photograph the pool before taking it apart. The assembled view shows its real size, frame design and accessories, which a folded blue bundle cannot reveal. Note repairs, brittle seams and any part that still contains water.",
+      ],
+    },
+
+    { kind: "h2", text: "Drain the Water Without Flooding the Property" },
+    {
+      kind: "p",
+      spans: [
+        "Use the pool's normal drain valve and a hose long enough to control where the water goes. Keep discharge away from neighbours, public paths, basement ramps, electrical equipment and areas where sudden flow can erode soil. Follow the property manager's or community's approved drainage arrangement when one applies.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Disconnect electric pumps before touching water or opening the liner.",
+        "Remove floating toys, covers and loose debris before draining.",
+        "Use the designed drain valve rather than cutting the vinyl.",
+        "Guide water slowly so it does not cross a neighbour's plot or shared walkway.",
+        "Scoop the final shallow water instead of folding it into the liner.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not add chemicals just before disposal. Pool chemicals, containers and concentrated treatment water are not ordinary junk and should not be hidden inside the folded liner. Keep every chemical product in its original labelled container and use an accepted separate route.",
+      ],
+    },
+
+    { kind: "h2", text: "Clean, Dry and Fold the Liner" },
+    {
+      kind: "p",
+      spans: [
+        "Rinse loose dirt from the empty liner, wipe both sides and leave the material open until seams and valve pockets are dry. Trapped water adds weight, causes odour and can leak through a vehicle. Dubai sun dries vinyl quickly, but prolonged midday heat can also soften or distort it, so use a shaded ventilated area where possible.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/inflatable-pool-disposal-dubai-dry-folding.webp",
+      alt: "Gloved hands wiping and folding a dry blue inflatable pool liner beside an open valve, repair patches and detached grey hose",
+      caption:
+        "Dry valve pockets and both sides of the liner before making a controlled folded bundle.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Open each air valve and press air toward it without walking on the liner. Fold broad panels toward the centre and keep hard valve bodies at the outside of the bundle so they do not puncture neighbouring layers. A loose strap can hold the dry roll without crushing fittings.",
+      ],
+    },
+
+    { kind: "h2", text: "Separate Pumps, Frames and Small Accessories" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Air pump",
+          text: "Keep the dry electric unit and adaptors together as an electrical item.",
+        },
+        {
+          label: "Filter pump",
+          text: "Drain the housing and hoses, then remove the used filter separately.",
+        },
+        {
+          label: "Metal frame",
+          text: "Bundle dry poles by length and bag pins, feet and connectors.",
+        },
+        {
+          label: "Ladder",
+          text: "Dry the steps, secure folding sections and declare rust or damaged feet.",
+        },
+        {
+          label: "Cover and groundsheet",
+          text: "Clean, dry and fold them separately from the liner.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not pack a wet filter cartridge inside the pump or liner. Keep cables dry and do not cut them from a pump to make the bundle smaller. Electrical parts can follow the guidance in the ",
+        { text: "electronics disposal article", href: "/blog/electronics-disposal-dubai" },
+        ", while the vinyl liner remains a separate mixed-material item.",
+      ],
+    },
+
+    { kind: "h2", text: "How to Prepare an Inflatable Pool for Pickup" },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the assembled pool, accessories and access route.",
+        "Disconnect all electrical equipment before drainage begins.",
+        "Drain water through the normal valve to the property's approved route.",
+        "Remove debris, rinse the liner and dry both sides and every valve pocket.",
+        "Deflate and fold the liner without crushing hard fittings.",
+        "Drain hoses and pumps, bundle frame poles and bag small connectors.",
+        "List the liner, pump, filter, ladder, cover and frame as separate pieces.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A prepared pool can join a planned ",
+        { text: "junk removal pickup", href: "/services/junk-removal-dubai" },
+        " with other declared loose garden items. In Arabian Ranches, The Springs or Dubai Hills Estate, keep the dry bundles away from irrigation and clear the route through side gates. Large frame pools may create more long poles and dense fittings than the folded liner suggests.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Drain water through the normal valve and an approved property route.",
+    "Dry both sides of the liner and every valve pocket.",
+    "Separate pumps, filters, hoses, frames and ladders.",
+    "Keep pool chemicals and fixed plumbing outside ordinary collection.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect an old inflatable pool in Dubai?",
+      a: "Yes. A loose inflatable or demountable pool can be collected when it is empty, clean, dry, folded and listed with all pumps, hoses, frames and accessories.",
+    },
+    {
+      q: "Must the pool be completely dry before pickup?",
+      a: "Yes. Dry both sides, seams and valve pockets so the bundle does not leak, grow mould or become unexpectedly heavy during transport.",
+    },
+    {
+      q: "Can I cut the pool to drain it faster?",
+      a: "No. Use the designed drain valve and control the discharge with a hose. Cutting the liner releases water unpredictably and creates sharp, awkward vinyl edges.",
+    },
+    {
+      q: "What should I do with the pool pump?",
+      a: "Disconnect it from power, drain and dry the housing and hoses, then list it as a separate electrical item. Do not seal a wet filter inside it.",
+    },
+    {
+      q: "Can pool chemicals leave with the folded liner?",
+      a: "No. Keep pool chemicals in their original labelled containers and use an accepted separate route. Never hide chemical products inside the pool bundle.",
+    },
+    {
+      q: "Will you remove a built-in swimming pool liner?",
+      a: "Not as ordinary junk collection. Built-in liners, fixed plumbing and permanent circulation equipment need qualified pool or property work before any loose materials can be collected.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Most of the work is water control, not lifting. Once the liner and accessories are empty, dry and separated, the pool becomes a predictable set of bundles instead of a leaking mixed load.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the pool before dismantling, the dry folded liner, accessories and access route to book a prepared collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+  ],
+  relatedArticles: [
+    "trampoline-and-play-equipment-removal-dubai",
+    "garden-hose-and-reel-disposal-dubai",
+    "outdoor-furniture-removal-dubai",
+  ],
 };
 
 export const nextBlogPosts: BlogPost[] = [
@@ -2879,4 +7375,7 @@ export const nextBlogPosts: BlogPost[] = [
   patioHeaterDisposalDubai,
   gardenParasolDisposalDubai,
   portableGazeboCanopyDisposalDubai,
+  gardenSwingRemovalDubai,
+  portableFirePitDisposalDubai,
+  inflatablePoolDisposalDubai,
 ];

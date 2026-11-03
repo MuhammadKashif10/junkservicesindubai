@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 587                                                                                                |
-| Published                                                | 329                                                                                                |
+| Total tracked keywords                                   | 590                                                                                                |
+| Published                                                | 332                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 56.0%                                                                                              |
+| Completion percentage                                    | 56.3%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 329 ÷ 587. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-02.
+Completion % = Published ÷ (Published + Remaining) = 332 ÷ 590. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-03.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2784,6 +2784,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 584→587, published 326→329, remaining unchanged at 258, completion 55.8%→56.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-11-03** — Published supplementary ART-330 `garden-swing-removal-dubai`, ART-331 `portable-fire-pit-disposal-dubai` and ART-332 `inflatable-pool-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #88–#90.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so the supplementary outdoor-item sequence continues. Exact keywords and removal, pickup, collection and disposal variants were checked across blog, service and area content. The garden swing guide is restricted to adult freestanding swing furniture so ART-271 keeps children's swing sets and play structures. Fire pits and inflatable pools had no prior title, slug, tag or heading ownership.
+  - **Distinct intent:** ART-330 owns seat restraint, soft-part separation and freestanding swing-frame control. ART-331 owns cold-ash, fuel and loose fire-bowl preparation while excluding fixed connections. ART-332 owns controlled drainage, liner drying, pump and frame separation and the built-in-pool boundary.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1400×788 WebPs at quality 82.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 587→590, published 329→332, remaining unchanged at 258, completion 56.0%→56.3%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -2995,6 +3002,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 85  | patio heater disposal dubai | Cluster 03 | Published (added 2026-11-02 as ART-327 `patio-heater-disposal-dubai`; owns freestanding gas and electric patio heaters, cooling, separate cylinder return, fixed-connection boundaries, tall-frame restraint and hospitality access) |
 | 86  | garden parasol disposal dubai | Cluster 02 | Published (added 2026-11-02 as ART-328 `garden-parasol-disposal-dubai`; owns complete freestanding and cantilever parasols, canopy restraint, base emptying, rib damage, long-section access and fixed-socket boundaries) |
 | 87  | portable gazebo disposal dubai | Cluster 06 | Published (added 2026-11-02 as ART-329 `portable-gazebo-canopy-disposal-dubai`; owns portable pop-up frames and demountable canopies, dry fabric, temporary anchors, seized joints and the fixed-pergola boundary) |
+| 88  | garden swing removal dubai | Cluster 02 | Published (added 2026-11-03 as ART-330 `garden-swing-removal-dubai`; owns freestanding adult swing benches and hanging chairs, soft-part separation, seat restraint, frame joints and the fixed-anchor boundary; children's swing sets remain with ART-271) |
+| 89  | portable fire pit disposal dubai | Cluster 06 | Published (added 2026-11-03 as ART-331 `portable-fire-pit-disposal-dubai`; owns cold-ash and fuel separation, loose bowl and grate preparation, corrosion checks and the fixed gas or masonry boundary) |
+| 90  | inflatable pool disposal dubai | Cluster 06 | Published (added 2026-11-03 as ART-332 `inflatable-pool-disposal-dubai`; owns loose paddling and frame pools, controlled drainage, drying, folding, pump separation and the fixed-pool boundary) |
 
 ---
 

@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 329               |
-| Published Articles                                         | 329               |
+| Total Articles                                             | 332               |
+| Published Articles                                         | 332               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 326 published articles: **22** target keywords that predate the roadmap entirely (the original "Published" audit — excluded from the 500 by the roadmap's own design), **242** target keywords that are inside the 500-article roadmap (now correctly flipped to `Published` there too — see [sync log](KEYWORD_ROADMAP.md#sync-log)), and **62** target keywords that were untracked by either list until they were published (added to `KEYWORD_ROADMAP.md` as supplementary entries). Use 242/500 as the honest "roadmap progress" figure; use 326 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 332 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **68** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 332 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -379,6 +379,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-327 | patio heater disposal dubai | patio-heater-disposal-dubai | C03 (supplementary) | Published | 2026-11-02 | 2026-11-02 | 917 |
 | ART-328 | garden parasol disposal dubai | garden-parasol-disposal-dubai | C02 (supplementary) | Published | 2026-11-02 | 2026-11-02 | 903 |
 | ART-329 | portable gazebo disposal dubai | portable-gazebo-canopy-disposal-dubai | C06 (supplementary) | Published | 2026-11-02 | 2026-11-02 | 877 |
+| ART-330 | garden swing removal dubai | garden-swing-removal-dubai | C02 (supplementary) | Published | 2026-11-03 | 2026-11-03 | 863 |
+| ART-331 | portable fire pit disposal dubai | portable-fire-pit-disposal-dubai | C06 (supplementary) | Published | 2026-11-03 | 2026-11-03 | 874 |
+| ART-332 | inflatable pool disposal dubai | inflatable-pool-disposal-dubai | C06 (supplementary) | Published | 2026-11-03 | 2026-11-03 | 877 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11445,6 +11448,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Featured Image | `/blog/portable-gazebo-canopy-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
 | Notes | Owns portable pop-up gazebos and demountable canopies: temporary-versus-fixed classification, dry fabric removal, weight and peg separation, controlled scissor-frame collapse, damaged-joint handling and event-site access. Fixed pergolas, installed awnings and anchored posts remain outside loose-item collection. |
+
+### ART-330 — garden-swing-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | garden swing removal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/garden-swing-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-03 |
+| Last Updated Date | 2026-11-03 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/garden-swing-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns freestanding adult garden swing benches and hanging chairs: loose-versus-fixed classification, cushion and canopy separation, seat restraint, spring and joint control, retained hardware and villa access. ART-271 owns children's swing sets and play equipment; this article stays with outdoor furniture and excludes concrete-anchored play structures. |
+
+### ART-331 — portable-fire-pit-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | portable fire pit disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/portable-fire-pit-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-03 |
+| Last Updated Date | 2026-11-03 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/portable-fire-pit-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns loose wood, charcoal and self-contained gas fire-pit preparation: full cooling, rigid cold-ash containment, fuel separation, loose grate and screen control, corrosion checks and the fixed gas or masonry boundary. ART-318 remains the cooking-grill guide and ART-327 remains the patio-heater guide. |
+
+### ART-332 — inflatable-pool-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | inflatable pool disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/inflatable-pool-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-03 |
+| Last Updated Date | 2026-11-03 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/inflatable-pool-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns loose inflatable paddling pools and demountable frame pools: controlled drainage, full liner drying, valve-safe folding, pump and filter separation, bundled frame parts and the fixed-pool boundary. ART-271 mentions deflated paddling pools once but does not own their drainage or disposal process. |
+
+**QA Gate Result (section 42), ART-330/331/332:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (section 40, requirement 15), ART-330/331/332:** Exactly 2 images per article, 6 files total. All six are original assets generated with the built-in OpenAI image-generation tool (Priority 1), visually inspected, then converted through `sharp` to 1400x788 WebP at quality 82. No stock image or existing site image was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-330 Featured | Secured freestanding garden swing with canopy tied and cushions removed | Priority 1, built-in OpenAI image generation; original asset | `public/blog/garden-swing-removal-dubai-featured.webp` | Weathered metal garden swing with its beige canopy tied, cushions stacked separately and seat secured on a villa patio | `garden-swing-removal-dubai-featured.webp` |
+| ART-330 Inline | Wide transport strap fastened around the suspended swing seat | Priority 1, built-in OpenAI image generation; original asset | `public/blog/garden-swing-removal-dubai-seat-strap.webp` | Gloved hands fastening a wide black transport strap around a suspended metal swing seat beside stacked beige cushions and bagged bolts | `garden-swing-removal-dubai-seat-strap.webp` |
+| ART-331 Featured | Empty portable steel fire bowl with separate lid and grate | Priority 1, built-in OpenAI image generation; original asset | `public/blog/portable-fire-pit-disposal-dubai-featured.webp` | Empty weathered steel fire bowl with its lid and removable cooking grate set separately on a Dubai villa patio | `portable-fire-pit-disposal-dubai-featured.webp` |
+| ART-331 Inline | Cold grey ash closed inside a rigid metal container | Priority 1, built-in OpenAI image generation; original asset | `public/blog/portable-fire-pit-disposal-dubai-cold-ash.webp` | Gloved worker closing a metal container of cold grey ash beside an empty steel fire bowl, removable grate and fire tool | `portable-fire-pit-disposal-dubai-cold-ash.webp` |
+| ART-332 Featured | Dry folded inflatable pool liner with detached pump and adaptors | Priority 1, built-in OpenAI image generation; original asset | `public/blog/inflatable-pool-disposal-dubai-featured.webp` | Dry folded blue inflatable pool liner beside a detached black air pump and valve adaptors on a Dubai villa patio | `inflatable-pool-disposal-dubai-featured.webp` |
+| ART-332 Inline | Pool liner wiped and folded beside open valve and hose | Priority 1, built-in OpenAI image generation; original asset | `public/blog/inflatable-pool-disposal-dubai-dry-folding.webp` | Gloved hands wiping and folding a dry blue inflatable pool liner beside an open valve, repair patches and detached grey hose | `inflatable-pool-disposal-dubai-dry-folding.webp` |
 
 **QA Gate Result (§42) — ART-327/328/329:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
 
