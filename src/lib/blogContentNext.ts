@@ -7344,6 +7344,695 @@ export const inflatablePoolDisposalDubai: BlogPost = {
   ],
 };
 
+export const childrensPlayhouseRemovalDubai: BlogPost = {
+  slug: "childrens-playhouse-removal-dubai",
+  title: "Children's Playhouse Removal Dubai: Outdoor Toy Collection",
+  excerpt:
+    "How to empty, check and prepare a plastic children's playhouse for removal from a Dubai villa without losing fittings or damaging the garden route.",
+  seoTitle: "Children's Playhouse Removal Dubai | Collection Guide",
+  seoDescription:
+    "Remove an outdoor children's playhouse in Dubai safely. Empty hidden spaces, check anchors, retain fittings and arrange collection from your villa garden.",
+  featuredImage: "/blog/childrens-playhouse-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Weathered plastic children's playhouse standing empty beside a clear path in a Dubai villa garden",
+  category: "Furniture Removal",
+  tags: [
+    "children's playhouse removal Dubai",
+    "plastic playhouse disposal Dubai",
+    "outdoor toy collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-04",
+  updatedAt: "2026-11-04",
+  intro:
+    "A plastic playhouse can look lightweight until its roof, wall panels and trapped sand have to pass through a side gate. Before an outdoor playhouse leaves a Dubai villa, it needs a complete contents check, an anchor inspection and a dismantling plan that preserves the original fittings. This guide explains the safe route from garden to collection.",
+  quickAnswer:
+    "For children's playhouse removal in Dubai, remove toys and loose accessories, check whether the unit is anchored, and photograph it before separating only the intended panel joints. Clean and dry every section, bag the original fasteners and keep cracked plastic contained. A fixed timber play structure or concreted anchor needs separate specialist assessment.",
+  body: [
+    { kind: "h2", text: "Empty and Inspect the Playhouse First" },
+    {
+      kind: "p",
+      spans: [
+        "Open every door, shutter, storage shelf and pretend-play compartment before moving the structure. Small toys, batteries, chalk, garden tools and insects can remain hidden beneath a counter or inside a moulded seat. The owner should remove personal items and decide what stays; a collection crew should receive an empty structure.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Check beneath the floor edge for irrigation tubes, landscape lighting cables and accumulated sand. If the playhouse sits beside a slide or trampoline, list each item separately rather than treating the whole play area as one piece. The ",
+        {
+          text: "play-equipment removal guide",
+          href: "/blog/trampoline-and-play-equipment-removal-dubai",
+        },
+        " covers larger frames, nets and spring systems.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Remove toys, batteries, fabric curtains and loose kitchen accessories.",
+        "Look beneath the base for insects, standing water and hidden services.",
+        "Photograph cracks, faded panels and missing connectors.",
+        "Keep the product label visible if it remains attached.",
+        "Confirm that no child can enter the work area during preparation.",
+      ],
+    },
+
+    { kind: "h2", text: "Confirm Whether It Is Loose or Anchored" },
+    {
+      kind: "table",
+      headers: ["Playhouse type", "Main check", "Collection preparation"],
+      rows: [
+        [
+          "Moulded plastic house",
+          "Interlocking panels",
+          "Use intended joints and retain fasteners",
+        ],
+        [
+          "Plastic house with floor",
+          "Sand and water beneath base",
+          "Lift only after the area is checked",
+        ],
+        [
+          "Lightweight fabric tent",
+          "Poles and flexible connectors",
+          "Dry, collapse and bag the complete set",
+        ],
+        [
+          "Timber playhouse",
+          "Fixings, rot and structural weight",
+          "Request an assessment before dismantling",
+        ],
+        [
+          "Anchored play structure",
+          "Ground or concrete fixings",
+          "Arrange approved specialist detachment first",
+        ],
+      ],
+      caption:
+        "The collection plan depends on the structure and its connection to the property, not only its outside dimensions.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not pull a structure to test whether it is fixed. Look for ground pegs, brackets, bolts and sealant at the base. A loose plastic shell is an item; a timber house attached to paving, a wall or a concrete footing can become property work outside ordinary junk collection.",
+      ],
+    },
+
+    { kind: "h2", text: "Dismantle Only at the Designed Connections" },
+    {
+      kind: "p",
+      spans: [
+        "Take reference photographs from all four sides and inside the roof before releasing a panel. Many plastic houses use moulded tabs, plastic screws or push pins in a specific order. Forcing a sun-brittle joint can turn a manageable panel into sharp fragments.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/childrens-playhouse-removal-dubai-dismantled-panels.webp",
+      alt: "Plastic playhouse roof, door and wall panels arranged on a protective blanket with fasteners bagged separately",
+      caption:
+        "Keep panels flat and place every original connector in one plain bag so reusable sets remain complete.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the complete playhouse and every connection point.",
+        "Remove loose doors, shutters and accessories where their clips release normally.",
+        "Support the roof while approved fasteners are removed.",
+        "Separate wall panels in the manufacturer's intended sequence.",
+        "Bag fasteners, caps and small accessories together.",
+        "Lay panels flat and contain any cracked edge with thick wrapping.",
+        "Measure the largest panel and the narrowest point on the route.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If a connection will not release, stop rather than cutting the panel. The collection provider may be able to carry the house whole or divide it with a different plan. An intact awkward item is safer than an uncontrolled set of sharp plastic edges.",
+      ],
+    },
+
+    { kind: "h2", text: "Clean, Dry and Assess the Plastic" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Reuse",
+          text: "Complete, stable panels with working doors, no sharp cracks and all connectors retained.",
+        },
+        {
+          label: "Parts reuse",
+          text: "Sound roof, door or accessory pieces from an otherwise incomplete compatible set.",
+        },
+        {
+          label: "Material assessment",
+          text: "Faded or cracked moulded plastic that is clean but no longer safe for play.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Brush away loose soil, rinse only when necessary and let both sides dry. Do not hide a crack beneath tape if the playhouse might be reused. Dubai heat and ultraviolet exposure can make old plastic brittle even where the colour still looks strong, so press no panel beyond its normal movement.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Large moulded panels may carry a resin mark, but contamination, mixed fittings and weathering affect the accepted route. Keep metal brackets and electronics from sound panels separate where they remove without destructive cutting, then let the receiving facility assess the material.",
+      ],
+    },
+
+    { kind: "h2", text: "Plan the Route Out of a Dubai Villa" },
+    {
+      kind: "p",
+      spans: [
+        "Measure the side gate, path turns and distance to the vehicle before dismantling begins. In Arabian Ranches, The Springs and Dubai Hills Estate, a playhouse may sit behind planters, irrigation lines or pool fencing. Move loose obstructions, protect paving and keep panels away from sprinklers once they are dry.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not stack panels against a community wall or leave them at the kerb. Keep the set inside the property until its approved window. A prepared ",
+        { text: "junk removal pickup", href: "/services/junk-removal-dubai" },
+        " can combine the playhouse with declared garden chairs, a sandpit or other loose outdoor items.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Empty every compartment and inspect beneath the base.",
+    "Confirm whether the structure is loose or anchored before moving it.",
+    "Separate panels only at designed joints and keep all fasteners.",
+    "Clean, dry and disclose brittle or cracked plastic before collection.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect a plastic children's playhouse in Dubai?",
+      a: "Yes. A loose plastic playhouse can be collected whole or in prepared panels after it is emptied, checked for anchors, cleaned and shown in the booking photos.",
+    },
+    {
+      q: "Do I need to dismantle the playhouse first?",
+      a: "Not always. Share its dimensions and route first. If separation is needed, use only the intended panel joints and keep every connector in a bag.",
+    },
+    {
+      q: "Can a cracked plastic playhouse be donated?",
+      a: "A play item with sharp cracks, unstable joints or brittle panels should not be passed to another child. Disclose the damage so a material or disposal route can be assessed.",
+    },
+    {
+      q: "What happens to the small toys inside it?",
+      a: "Remove and sort all toys before collection. Keep, donate or route them separately by condition, and take batteries out of electronic accessories.",
+    },
+    {
+      q: "Can you remove a timber playhouse fixed to the garden?",
+      a: "A fixed timber structure needs assessment before collection. Anchors, concrete footings and structural dismantling are not ordinary loose-item removal.",
+    },
+    {
+      q: "Can the playhouse leave with a trampoline or sandpit?",
+      a: "Yes, when every item and accessory is declared. Empty sand separately, dismantle approved structures safely and provide photos of the full garden route.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The safest playhouse removal preserves the structure until its connections are understood. Empty it, confirm the base is free, retain every fitting and prepare a clear garden route before collection day.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the complete playhouse, base, largest panel and garden access to arrange collection with other approved outdoor items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+  ],
+  relatedArticles: [
+    "trampoline-and-play-equipment-removal-dubai",
+    "inflatable-pool-disposal-dubai",
+    "toy-recycling-and-donation-dubai",
+  ],
+};
+
+export const outdoorStorageBoxRemovalDubai: BlogPost = {
+  slug: "outdoor-storage-box-removal-dubai",
+  title: "Outdoor Storage Box Removal Dubai: Deck Boxes and Garden Chests",
+  excerpt:
+    "How to empty and remove a weathered outdoor storage box from a Dubai balcony or villa without trapped liquids, loose lids or hidden hazardous products.",
+  seoTitle: "Outdoor Storage Box Removal Dubai | Deck Box Guide",
+  seoDescription:
+    "Remove an outdoor storage box in Dubai safely. Empty every compartment, control the lid, check hidden liquids and arrange collection from a balcony or villa.",
+  featuredImage: "/blog/outdoor-storage-box-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Open empty grey resin outdoor storage box with cushion and fittings beside it on a Dubai villa patio",
+  category: "Furniture Removal",
+  tags: [
+    "outdoor storage box removal Dubai",
+    "deck box disposal Dubai",
+    "garden chest collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-04",
+  updatedAt: "2026-11-04",
+  intro:
+    "An outdoor storage box often holds more risk than the box itself: leaking garden products, wet cushions, sharp tools and a lid that can drop while it is carried. Before a deck box or garden chest leaves a Dubai balcony, terrace or villa, it needs to be completely emptied, dried and checked for floor fixings. This guide covers the full preparation process.",
+  quickAnswer:
+    "Outdoor storage box removal in Dubai starts by emptying every item, checking the base for trapped water and confirming whether the box is freestanding. Secure or remove the lid at its designed hinges, bag loose hardware and declare brittle panels. Chemicals, fuel, paint, pesticides and gas cylinders need separate accepted routes and must never be hidden inside the box.",
+  body: [
+    { kind: "h2", text: "Treat the Storage Box as Full Until Checked" },
+    {
+      kind: "p",
+      spans: [
+        "Empty the box in daylight and sort its contents before the collection is booked. Cushions can conceal damp and mould, while a low compartment may hold tools, extension leads, charcoal, pool accessories or garden chemicals. The box is furniture; its contents are separate items with separate decisions.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Remove cushions and let damp covers dry before deciding their route.",
+        "Take out hand tools and contain every blade or sharp point.",
+        "Separate batteries from lights, pumps and small electrical equipment.",
+        "Keep paint, pesticides, fuel and gas containers outside the collection load.",
+        "Check beneath removable trays and false floors for small fittings.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the box forms part of a wider terrace clear-out, use the ",
+        { text: "balcony junk removal guide", href: "/blog/balcony-junk-removal-dubai" },
+        " to plan the shared route. Do not move unknown containers simply to make the chest appear empty in a photograph.",
+      ],
+    },
+
+    { kind: "h2", text: "Check the Material, Base and Lid Mechanism" },
+    {
+      kind: "table",
+      headers: ["Box type", "Common issue", "Preparation"],
+      rows: [
+        ["Resin deck box", "Brittle corners and warped lid", "Empty, dry and support panels"],
+        [
+          "Timber garden chest",
+          "Rotten base and swollen boards",
+          "Report weak sections before lifting",
+        ],
+        [
+          "Metal storage chest",
+          "Rust and sharp lower edges",
+          "Wrap damaged edges and retain the key",
+        ],
+        [
+          "Cushion bench box",
+          "Hinged seat and mixed materials",
+          "Remove contents and restrain the seat",
+        ],
+        ["Balcony cabinet", "Possible wall restraint", "Confirm it is loose before collection"],
+      ],
+      caption:
+        "Weather damage changes how an outdoor box can be lifted even when the lid still closes.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Look behind and beneath the box for anti-tip straps, wall screws or brackets. Some balcony cabinets are restrained for safety and are not loose furniture until an approved person releases them. Do not lever a box away from tiles or render to discover how it is attached.",
+      ],
+    },
+
+    { kind: "h2", text: "Control the Lid Before Anyone Lifts" },
+    {
+      kind: "p",
+      spans: [
+        "Large lids catch wind and can close on hands. Gas struts also lose pressure with age, especially after long heat exposure. If the manufacturer provides a normal release point, remove the lid with support and keep the hinges and fasteners together. Otherwise close it and use a removable strap around the box.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/outdoor-storage-box-removal-dubai-lid-hardware.webp",
+      alt: "Empty grey resin outdoor storage box with its lid laid on a moving blanket and hardware bagged beside it",
+      caption:
+        "A supported removable lid and grouped hardware make the box safer to carry and keep a reusable unit complete.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Never tape a wet lid shut. First drain the hollow channels, wipe the interior and leave the chest open in a shaded ventilated position. Trapped water adds weight and can run across corridors, service lifts or polished patio surfaces during the carry.",
+      ],
+    },
+
+    { kind: "h2", text: "How to Prepare a Deck Box for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Photograph the box in position before contents are moved.",
+        "Empty every item and sort restricted products separately.",
+        "Check beneath the base for water, pests and hidden fixings.",
+        "Clean loose dirt and dry the interior, lid channels and feet.",
+        "Remove a designed detachable lid or secure it closed with a strap.",
+        "Bag keys, hinges, struts and loose fasteners.",
+        "Measure the box, gate or lift and every turn on the route.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not fill the empty box with other unwanted goods for transport. Hidden weight can break a resin base, and undeclared sharp or restricted items place handlers at risk. List loose garden items separately even if they will share the same vehicle.",
+      ],
+    },
+
+    { kind: "h2", text: "Reuse, Repair or Material Separation" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Reuse",
+          text: "Dry, stable box with a closing lid, sound base and complete hardware.",
+        },
+        {
+          label: "Repair",
+          text: "Replaceable hinge, strut or latch with no structural cracking around its mount.",
+        },
+        {
+          label: "Separate",
+          text: "Failed structure whose plastic, metal or timber parts need assessment after collection.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A faded resin box may remain usable, while one clean-looking crack beside a hinge can make the lid unsafe. Retain the key, latch and shelf components for reuse. Mixed cushion benches can contain resin, steel hardware, foam and fabric, so the whole item may need controlled separation rather than one recycling stream.",
+      ],
+    },
+
+    { kind: "h2", text: "Balcony and Villa Collection Logistics" },
+    {
+      kind: "p",
+      spans: [
+        "For an apartment balcony, measure the doorway with the lid and handles included. Keep the route through the home clear and protect the threshold. In a villa, check narrow side gates, pool fences and irrigation lines, then keep the dry box under cover until the pickup window.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A deck box can join an ",
+        { text: "outdoor furniture collection", href: "/blog/outdoor-furniture-removal-dubai" },
+        " with declared chairs, loungers or a parasol. Send separate photos of the empty interior, damaged base, lid mechanism and complete access route so the load and handling plan are clear.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Empty and sort every stored item before booking collection.",
+    "Keep chemicals, fuel, paint and gas containers on separate accepted routes.",
+    "Dry the box and secure or safely detach its lid.",
+    "Confirm that balcony cabinets and chests are not fixed to the property.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect an outdoor storage box in Dubai?",
+      a: "Yes. Freestanding resin, timber or metal boxes can be collected after they are empty, dry and shown with their dimensions, condition and access route.",
+    },
+    {
+      q: "Can I leave old tools and cushions inside the box?",
+      a: "No. Empty and list the contents separately. Hidden tools can be sharp, wet cushions add weight and unknown items can break the base during lifting.",
+    },
+    {
+      q: "Should I remove the deck-box lid?",
+      a: "Only if it releases through the designed hinges and can be supported safely. Otherwise close it and secure it with a removable strap after the box is dry.",
+    },
+    {
+      q: "What should I do with garden chemicals stored inside?",
+      a: "Keep them in original labelled containers and use an accepted separate route. Never hide chemicals, fuel, paint, pesticides or gas containers in the collection box.",
+    },
+    {
+      q: "Can a cracked resin storage box be recycled?",
+      a: "Its plastic may need assessment by resin type, cleanliness and local acceptance. Keep metal hardware separate where it removes normally and contain sharp cracked edges.",
+    },
+    {
+      q: "Can you remove a storage cabinet fixed to a balcony wall?",
+      a: "It must first be assessed and safely detached with property approval. Ordinary collection begins once the cabinet is a loose, stable item.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The box is only one part of the job. Emptying unknown contents, controlling the lid and drying trapped water turns a risky garden chest into a predictable item that can move safely through the property.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the empty storage box, lid, base and access route to book collection with other approved balcony or garden items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "balcony-junk-removal-dubai",
+    "outdoor-furniture-removal-dubai",
+    "storage-trunk-removal-dubai",
+  ],
+};
+
+export const sandpitDisposalDubai: BlogPost = {
+  slug: "sandpit-disposal-dubai",
+  title: "Sandpit Disposal Dubai: Emptying Sand and Removing the Shell",
+  excerpt:
+    "How to empty, clean and remove a portable children's sandpit from a Dubai garden without creating an overweight load or spreading contaminated play sand.",
+  seoTitle: "Sandpit Disposal Dubai | Sand & Shell Removal Guide",
+  seoDescription:
+    "Dispose of a portable sandpit in Dubai safely. Check the play sand, empty the shell in controlled batches, dry every part and arrange garden collection.",
+  featuredImage: "/blog/sandpit-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty blue plastic sandpit shell with lid and sealed bag of play sand in a Dubai villa garden",
+  category: "Garden Waste",
+  tags: ["sandpit disposal Dubai", "play sand removal Dubai", "children's sandpit collection"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-04",
+  updatedAt: "2026-11-04",
+  intro:
+    "A portable sandpit becomes an unexpectedly heavy garden item when the shell is still full. Rain, irrigation, insects and animal waste can also change clean play sand into material that should not be reused. This guide explains how to assess the contents, empty the shell in controlled batches and prepare both parts for collection from a Dubai villa.",
+  quickAnswer:
+    "For sandpit disposal in Dubai, inspect the sand for contamination, remove toys and debris, then transfer dry clean material into manageable sealed bags without overfilling them. Do not ask a crew to lift a loaded shell. Brush, wash only if needed and fully dry the plastic base and lid before arranging collection. Contaminated sand needs a suitable separate disposal route.",
+  body: [
+    { kind: "h2", text: "Separate the Sandpit Into Contents and Shell" },
+    {
+      kind: "p",
+      spans: [
+        "Treat the sand and the container as two different materials. The shell may be a light moulded plastic item, but its contents can weigh far more than handlers expect. Remove buckets, broken toys, stones, leaves and any hidden sharp object before deciding what can be reused.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Never drag a filled sandpit across grass, tile or artificial turf. The base can split, release the entire load and damage irrigation below. Emptying first also reveals cracks, drain holes and fixings that were hidden beneath the sand.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Remove all toys and sort broken plastic separately.",
+        "Wear gloves and inspect for glass, metal, animal waste and insects.",
+        "Check whether irrigation or rain has saturated the lower layers.",
+        "Keep the lid and any removable seat sections with the shell.",
+        "Prevent children and pets from entering the work area.",
+      ],
+    },
+
+    { kind: "h2", text: "Decide Whether the Play Sand Is Reusable" },
+    {
+      kind: "table",
+      headers: ["Sand condition", "Likely decision", "Preparation"],
+      rows: [
+        [
+          "Dry, clean and known play sand",
+          "Reuse in another sandpit",
+          "Sieve and store in sound sealed bags",
+        ],
+        [
+          "Wet from clean rainwater",
+          "Dry and reassess",
+          "Spread only in a controlled approved area",
+        ],
+        [
+          "Mixed with soil or leaves",
+          "No longer suitable for play",
+          "Contain separately for an accepted route",
+        ],
+        [
+          "Animal waste or strong odour",
+          "Do not reuse",
+          "Avoid dust and arrange controlled disposal",
+        ],
+        ["Unknown sharp debris", "Stop and assess", "Do not reach through it by hand"],
+      ],
+      caption:
+        "Sand that is unsuitable for children's play should not be passed on merely because it can be bagged.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not mix contaminated play sand into planting soil or spread it across a communal verge. The correct route depends on what contaminated it and what the property or receiving facility accepts. Keep the material contained and describe its condition honestly when arranging disposal.",
+      ],
+    },
+
+    { kind: "h2", text: "Empty the Sand in Controlled Batches" },
+    {
+      kind: "ol",
+      items: [
+        "Choose a dry, calm time and close the garden route to children and pets.",
+        "Remove toys, leaves and visible debris with a scoop rather than bare hands.",
+        "Transfer sand into small sound bags or lidded containers.",
+        "Keep each bag light enough for safe manual handling.",
+        "Seal and count every container, then state whether the sand is clean or contaminated.",
+        "Brush the empty shell and inspect the base for cracks or retained water.",
+        "Clean only as needed and leave the shell and lid fully open to dry.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/sandpit-disposal-dubai-empty-shell.webp",
+      alt: "Empty green turtle-shaped sandpit with lid, brush and sealed sand bags on a small trolley",
+      caption:
+        "Separate the dry shell from manageable sealed sand bags and disclose the number and condition of every bag.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not use thin household bags for dense material. They split when lifted and allow fine sand to escape into a vehicle. Double containment may be useful, but it does not make an overloaded bag safe; smaller units are the better control.",
+      ],
+    },
+
+    { kind: "h2", text: "Clean and Check the Portable Shell" },
+    {
+      kind: "p",
+      spans: [
+        "Once empty, turn the shell only if it can be handled safely and check the underside for insects, standing water and damaged ribs. Rinse loose residue only where the water can follow the property's normal approved drainage route, then dry both sides before stacking the lid.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Reusable shell",
+          text: "Clean, stable base with a fitting lid and no sharp crack or severe fading.",
+        },
+        {
+          label: "Parts set",
+          text: "Sound lid, seats or toy accessories retained with a compatible incomplete shell.",
+        },
+        {
+          label: "Material route",
+          text: "Brittle, split or contaminated plastic kept dry and contained for assessment.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A plastic resin mark can help identify the material, but age, ultraviolet damage and embedded dirt affect acceptance. Do not cut a large shell into pieces merely to make it fit a bin. Cutting creates sharp edges and makes the item harder to handle safely.",
+      ],
+    },
+
+    { kind: "h2", text: "Plan Sandpit Collection From a Dubai Garden" },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the full sandpit before emptying, the dry shell, every sealed sand container and the route through the garden. State whether the path crosses lawn, steps, a pool gate or a narrow side passage. Keep the prepared shell under cover so irrigation does not refill it before pickup.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A portable sandpit can join a planned ",
+        { text: "garden item collection", href: "/services/junk-removal-dubai" },
+        " with a playhouse, garden chairs or a folded inflatable pool. Fixed timber borders, built-in landscape features and any excavation remain outside ordinary loose-item collection.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Never ask anyone to lift a sandpit while it is still loaded.",
+    "Inspect sand for contamination before considering reuse.",
+    "Use small sound containers and declare their count and condition.",
+    "Clean and fully dry the shell and lid before collection.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect a portable sandpit in Dubai?",
+      a: "Yes. The shell must be empty, clean and dry, while any bagged sand must be declared separately by quantity, condition and approximate handling weight.",
+    },
+    {
+      q: "Will a crew lift the sandpit with sand inside?",
+      a: "No. A loaded shell can be extremely heavy and may split during lifting. Remove all sand and retained water before collection.",
+    },
+    {
+      q: "Can clean play sand be reused?",
+      a: "Dry known play sand may be reusable when it has no animal waste, odour, sharp debris, soil or other contamination. Sieve it and store it in sound sealed bags.",
+    },
+    {
+      q: "How should I bag old sand?",
+      a: "Use strong bags or lidded containers in small manageable units. Seal them, count them and disclose whether the material is dry, wet or contaminated.",
+    },
+    {
+      q: "Can I cut up a cracked plastic sandpit?",
+      a: "Avoid cutting it. New sharp edges make handling harder. Keep the empty shell intact, contain an existing cracked edge and show the damage in booking photos.",
+    },
+    {
+      q: "Can a built-in timber sandpit be removed in the same way?",
+      a: "No. Fixed borders, ground anchors and excavation require a separate property-work assessment. Ordinary collection covers loose prepared shells and declared contents.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The shell is easy to move only after the dense contents have been controlled. Assess the sand, use small secure containers, dry the empty plastic and keep the garden route clear for a predictable collection.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the sandpit before emptying, the dry shell, sealed sand containers and garden access to schedule collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+  ],
+  relatedArticles: [
+    "childrens-playhouse-removal-dubai",
+    "inflatable-pool-disposal-dubai",
+    "trampoline-and-play-equipment-removal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
   storageTrunkRemovalDubai,
   gardenChairRemovalDubai,
@@ -7378,4 +8067,7 @@ export const nextBlogPosts: BlogPost[] = [
   gardenSwingRemovalDubai,
   portableFirePitDisposalDubai,
   inflatablePoolDisposalDubai,
+  childrensPlayhouseRemovalDubai,
+  outdoorStorageBoxRemovalDubai,
+  sandpitDisposalDubai,
 ];
