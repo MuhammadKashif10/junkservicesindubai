@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 332               |
-| Published Articles                                         | 332               |
+| Total Articles                                             | 338               |
+| Published Articles                                         | 338               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 332 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **68** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 332 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 338 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **74** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 338 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -382,6 +382,12 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-330 | garden swing removal dubai | garden-swing-removal-dubai | C02 (supplementary) | Published | 2026-11-03 | 2026-11-03 | 863 |
 | ART-331 | portable fire pit disposal dubai | portable-fire-pit-disposal-dubai | C06 (supplementary) | Published | 2026-11-03 | 2026-11-03 | 874 |
 | ART-332 | inflatable pool disposal dubai | inflatable-pool-disposal-dubai | C06 (supplementary) | Published | 2026-11-03 | 2026-11-03 | 877 |
+| ART-333 | children's playhouse removal dubai | childrens-playhouse-removal-dubai | C02 (supplementary) | Published | 2026-11-04 | 2026-11-04 | 892 |
+| ART-334 | outdoor storage box removal dubai | outdoor-storage-box-removal-dubai | C02 (supplementary) | Published | 2026-11-04 | 2026-11-04 | 907 |
+| ART-335 | sandpit disposal dubai | sandpit-disposal-dubai | C06 (supplementary) | Published | 2026-11-04 | 2026-11-04 | 863 |
+| ART-336 | compost bin disposal dubai | compost-bin-disposal-dubai | C06 (supplementary) | Published | 2026-11-05 | 2026-11-05 | 923 |
+| ART-337 | portable garden fountain removal dubai | portable-garden-fountain-removal-dubai | C06 (supplementary) | Published | 2026-11-05 | 2026-11-05 | 895 |
+| ART-338 | garden sprayer disposal dubai | garden-sprayer-disposal-dubai | C06 (supplementary) | Published | 2026-11-05 | 2026-11-05 | 980 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11496,6 +11502,128 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Featured Image | `/blog/inflatable-pool-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
 | Notes | Owns loose inflatable paddling pools and demountable frame pools: controlled drainage, full liner drying, valve-safe folding, pump and filter separation, bundled frame parts and the fixed-pool boundary. ART-271 mentions deflated paddling pools once but does not own their drainage or disposal process. |
+
+### ART-333 — childrens-playhouse-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | children's playhouse removal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/childrens-playhouse-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-04 |
+| Last Updated Date | 2026-11-04 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/childrens-playhouse-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns freestanding plastic and demountable timber children's playhouses: full contents checks, loose-versus-fixed classification, designed panel dismantling, bagged fasteners, brittle sun-damaged plastic and villa-garden access. Anchored structures and groundworks remain outside loose-item collection. |
+
+### ART-334 — outdoor-storage-box-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | outdoor storage box removal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/outdoor-storage-box-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-04 |
+| Last Updated Date | 2026-11-04 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/outdoor-storage-box-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns deck boxes and outdoor garden chests: complete emptying, unknown-container separation, lid and gas-strut control, sun-brittle resin, retained hardware and balcony or villa access. Indoor blanket boxes remain with ART-300. |
+
+### ART-335 — sandpit-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | sandpit disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/sandpit-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-04 |
+| Last Updated Date | 2026-11-04 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/sandpit-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns portable children's sandpits: contamination checks, controlled sand emptying, manageable containment, dry shell preparation, cracked-plastic handling and garden-route planning. Built timber pits and excavation remain outside loose-item collection. |
+
+### ART-336 — compost-bin-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | compost bin disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/compost-bin-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-05 |
+| Last Updated Date | 2026-11-05 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/compost-bin-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns empty compost-bin and tumbler collection: finished-versus-active contents, wet or contaminated residue, full emptying, dry shell preparation, loose-part control and the fixed timber-bay boundary. ART-147 remains the guide to operating a live home compost system. |
+
+### ART-337 — portable-garden-fountain-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | portable garden fountain removal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/portable-garden-fountain-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-05 |
+| Last Updated Date | 2026-11-05 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/portable-garden-fountain-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns freestanding recirculating garden fountains: portable-versus-fixed checks, power isolation, full draining and drying, pump and cable separation, fragile material control and villa access. Plumbed, hardwired and masonry features require specialists first. |
+
+### ART-338 — garden-sprayer-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | garden sprayer disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/garden-sprayer-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-05 |
+| Last Updated Date | 2026-11-05 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/garden-sprayer-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns hand, shoulder, backpack and battery garden sprayers: previous-content identification, pressure release, residue boundaries, empty dry tank preparation, wand restraint and detachable-battery separation. Chemicals and unknown residue stay outside general collection. |
+
+**QA Gate Result (§42) — ART-333/334/335:** `.qagate.cjs` passed with 0 failures after two banned filler words in the existing drafts were removed, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-333/334/335:** Exactly 2 images per article, 6 files total. All six are original generated assets stored as article-specific WebPs. No stock image or existing site image was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-333 Featured | Empty weathered plastic playhouse beside a clear garden path | Priority 1, generated original asset | `public/blog/childrens-playhouse-removal-dubai-featured.webp` | Weathered plastic children's playhouse standing empty beside a clear path in a Dubai villa garden | `childrens-playhouse-removal-dubai-featured.webp` |
+| ART-333 Inline | Dismantled plastic playhouse panels and bagged fasteners | Priority 1, generated original asset | `public/blog/childrens-playhouse-removal-dubai-dismantled-panels.webp` | Plastic playhouse roof, door and wall panels arranged on a protective blanket with fasteners bagged separately | `childrens-playhouse-removal-dubai-dismantled-panels.webp` |
+| ART-334 Featured | Empty grey resin deck box with contents and fittings separated | Priority 1, generated original asset | `public/blog/outdoor-storage-box-removal-dubai-featured.webp` | Open empty grey resin outdoor storage box with cushion and fittings beside it on a Dubai villa patio | `outdoor-storage-box-removal-dubai-featured.webp` |
+| ART-334 Inline | Empty deck box with detached lid and bagged hardware | Priority 1, generated original asset | `public/blog/outdoor-storage-box-removal-dubai-lid-hardware.webp` | Empty grey resin outdoor storage box with its lid laid on a moving blanket and hardware bagged beside it | `outdoor-storage-box-removal-dubai-lid-hardware.webp` |
+| ART-335 Featured | Empty blue sandpit shell with lid and sealed play-sand bag | Priority 1, generated original asset | `public/blog/sandpit-disposal-dubai-featured.webp` | Empty blue plastic sandpit shell with lid and sealed bag of play sand in a Dubai villa garden | `sandpit-disposal-dubai-featured.webp` |
+| ART-335 Inline | Empty turtle sandpit beside brush and sealed sand bags | Priority 1, generated original asset | `public/blog/sandpit-disposal-dubai-empty-shell.webp` | Empty green turtle-shaped sandpit with lid, brush and sealed sand bags on a small trolley | `sandpit-disposal-dubai-empty-shell.webp` |
+
+**QA Gate Result (§42) — ART-336/337/338:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-336/337/338:** Exactly 2 images per article, 6 files total. All six are original assets generated with the built-in OpenAI image-generation tool (Priority 1), visually inspected, then converted through `sharp` to 1400×788 WebP at quality 82. No stock image or existing site image was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-336 Featured | Empty weathered compost bin with lid, base and compost sack separated | Priority 1, built-in OpenAI image generation; original asset | `public/blog/compost-bin-disposal-dubai-featured.webp` | Empty weathered black compost bin with detached lid, base ring, garden fork and closed compost sack on a villa path | `compost-bin-disposal-dubai-featured.webp` |
+| ART-336 Inline | Dry empty compost-bin interior being brushed out | Priority 1, built-in OpenAI image generation; original asset | `public/blog/compost-bin-disposal-dubai-dry-interior.webp` | Gloved hands brushing the dry interior of an empty black compost bin beside its lid, base ring and closed compost sack | `compost-bin-disposal-dubai-dry-interior.webp` |
+| ART-337 Featured | Drained portable two-tier fountain beside pump and cable | Priority 1, built-in OpenAI image generation; original asset | `public/blog/portable-garden-fountain-removal-dubai-featured.webp` | Drained two-tier portable garden fountain beside a separated submersible pump and coiled cable in a villa courtyard | `portable-garden-fountain-removal-dubai-featured.webp` |
+| ART-337 Inline | Submersible pump lifted from a dry fountain basin | Priority 1, built-in OpenAI image generation; original asset | `public/blog/portable-garden-fountain-removal-dubai-pump-and-cable.webp` | Gloved worker lifting a small black submersible pump from the dry basin of a portable fountain beside a coiled cable and parts tray | `portable-garden-fountain-removal-dubai-pump-and-cable.webp` |
+| ART-338 Featured | Empty shoulder and backpack garden sprayers with secured hoses | Priority 1, built-in OpenAI image generation; original asset | `public/blog/garden-sprayer-disposal-dubai-featured.webp` | Empty translucent shoulder and backpack garden sprayers with dry tanks and secured black hoses on a villa patio | `garden-sprayer-disposal-dubai-featured.webp` |
+| ART-338 Inline | Empty sprayer tank opened after pressure release | Priority 1, built-in OpenAI image generation; original asset | `public/blog/garden-sprayer-disposal-dubai-empty-tank-check.webp` | Gloved hands opening a dry translucent pump sprayer beside its released red pressure valve and secured hose and wand | `garden-sprayer-disposal-dubai-empty-tank-check.webp` |
 
 **QA Gate Result (section 42), ART-330/331/332:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
 

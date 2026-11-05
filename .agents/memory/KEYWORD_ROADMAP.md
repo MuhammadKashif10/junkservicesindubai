@@ -32,21 +32,21 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 590                                                                                                |
-| Published                                                | 332                                                                                                |
+| Total tracked keywords                                   | 596                                                                                                |
+| Published                                                | 338                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 56.3%                                                                                              |
+| Completion percentage                                    | 56.7%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 332 ÷ 590. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-03.
+Completion % = Published ÷ (Published + Remaining) = 338 ÷ 596. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-05.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
 tracks a stricter "roadmap progress" metric (242/500 = 48.4%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions: this file's 56.0% is "how much of everything we've
+set. Both numbers are correct; they answer different questions: this file's 56.7% is "how much of everything we've
 ever identified is live," while the registry's 48.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
@@ -2791,6 +2791,19 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 587→590, published 329→332, remaining unchanged at 258, completion 56.0%→56.3%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-11-04** — Published supplementary ART-333 `childrens-playhouse-removal-dubai`, ART-334 `outdoor-storage-box-removal-dubai` and ART-335 `sandpit-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #91–#93.
+  - **Distinct intent:** ART-333 owns freestanding playhouse emptying, designed panel separation and brittle-plastic handling. ART-334 owns deck-box contents checks, lid and gas-strut control and sun-damaged resin. ART-335 owns play-sand contamination, controlled emptying, dense containment and dry portable shells.
+  - **Images:** exactly 2 per article, 6 total. All are original article-specific generated assets saved as WebPs; no stock or existing site image was reused.
+  - **QA:** the full `.qagate.cjs` run passed with 0 failures after two banned filler words in the existing drafts were corrected, followed by a clean production build.
+  - Updated Summary: tracked 590→593, published 332→335, remaining unchanged at 258, completion 56.3%→56.5%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
+- **2026-11-05** — Published supplementary ART-336 `compost-bin-disposal-dubai`, ART-337 `portable-garden-fountain-removal-dubai` and ART-338 `garden-sprayer-disposal-dubai`, all dated on the authoring date and added as Published Keywords rows #94–#96.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so the supplementary outdoor-item sequence continues. Exact keywords plus removal, pickup, collection and disposal variants were checked across blog, service and area content before drafting. The live composting guide owns operation of an active system, not empty-bin removal; portable fountains and garden sprayers had no prior title, slug, tag or heading ownership.
+  - **Distinct intent:** ART-336 owns content separation, emptying, drying and composter-part control. ART-337 owns loose-versus-fixed classification, draining, pump separation and fragile fountain handling. ART-338 owns previous-content identification, pressure release, residue boundaries and empty equipment preparation.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1400×788 WebPs at quality 82.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 593→596, published 335→338, remaining unchanged at 258, completion 56.5%→56.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -3005,6 +3018,12 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 88  | garden swing removal dubai | Cluster 02 | Published (added 2026-11-03 as ART-330 `garden-swing-removal-dubai`; owns freestanding adult swing benches and hanging chairs, soft-part separation, seat restraint, frame joints and the fixed-anchor boundary; children's swing sets remain with ART-271) |
 | 89  | portable fire pit disposal dubai | Cluster 06 | Published (added 2026-11-03 as ART-331 `portable-fire-pit-disposal-dubai`; owns cold-ash and fuel separation, loose bowl and grate preparation, corrosion checks and the fixed gas or masonry boundary) |
 | 90  | inflatable pool disposal dubai | Cluster 06 | Published (added 2026-11-03 as ART-332 `inflatable-pool-disposal-dubai`; owns loose paddling and frame pools, controlled drainage, drying, folding, pump separation and the fixed-pool boundary) |
+| 91  | children's playhouse removal dubai | Cluster 02 | Published (added 2026-11-04 as ART-333 `childrens-playhouse-removal-dubai`; owns freestanding playhouses, contents checks, designed panel separation, brittle plastic and the fixed-anchor boundary) |
+| 92  | outdoor storage box removal dubai | Cluster 02 | Published (added 2026-11-04 as ART-334 `outdoor-storage-box-removal-dubai`; owns deck boxes, emptying, lid and gas-strut control, retained hardware and balcony or villa access) |
+| 93  | sandpit disposal dubai | Cluster 06 | Published (added 2026-11-04 as ART-335 `sandpit-disposal-dubai`; owns portable sandpits, play-sand contamination checks, controlled emptying, dense containment and dry shell collection) |
+| 94  | compost bin disposal dubai | Cluster 06 | Published (added 2026-11-05 as ART-336 `compost-bin-disposal-dubai`; owns finished-versus-active contents, full emptying, dry shell preparation, loose parts and the fixed compost-bay boundary) |
+| 95  | portable garden fountain removal dubai | Cluster 06 | Published (added 2026-11-05 as ART-337 `portable-garden-fountain-removal-dubai`; owns loose recirculating fountains, draining, pump and cable separation, fragile materials and the fixed-service boundary) |
+| 96  | garden sprayer disposal dubai | Cluster 06 | Published (added 2026-11-05 as ART-338 `garden-sprayer-disposal-dubai`; owns previous-content identification, pressure release, residue separation, empty tank preparation and detachable batteries) |
 
 ---
 

@@ -7630,7 +7630,7 @@ export const outdoorStorageBoxRemovalDubai: BlogPost = {
       spans: [
         "If the box forms part of a wider terrace clear-out, use the ",
         { text: "balcony junk removal guide", href: "/blog/balcony-junk-removal-dubai" },
-        " to plan the shared route. Do not move unknown containers simply to make the chest appear empty in a photograph.",
+        " to plan the shared route. Do not move unknown containers only to make the chest appear empty in a photograph.",
       ],
     },
 
@@ -7982,7 +7982,7 @@ export const sandpitDisposalDubai: BlogPost = {
     },
     {
       q: "Will a crew lift the sandpit with sand inside?",
-      a: "No. A loaded shell can be extremely heavy and may split during lifting. Remove all sand and retained water before collection.",
+      a: "No. A loaded shell can be too heavy to handle safely and may split during lifting. Remove all sand and retained water before collection.",
     },
     {
       q: "Can clean play sand be reused?",
@@ -8033,6 +8033,715 @@ export const sandpitDisposalDubai: BlogPost = {
   ],
 };
 
+export const compostBinDisposalDubai: BlogPost = {
+  slug: "compost-bin-disposal-dubai",
+  title: "Compost Bin Disposal Dubai: Emptying and Collection Guide",
+  excerpt:
+    "How to empty, dry and prepare an old compost bin or tumbler for collection from a Dubai villa without moving active organic waste as general junk.",
+  seoTitle: "Compost Bin Disposal Dubai | Emptying & Collection",
+  seoDescription:
+    "Dispose of an old compost bin in Dubai safely. Sort usable compost, control wet residue, dry the empty shell and prepare loose parts for collection.",
+  featuredImage: "/blog/compost-bin-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty weathered black compost bin with detached lid, base ring, garden fork and closed compost sack on a villa path",
+  category: "Waste Disposal",
+  tags: ["compost bin disposal Dubai", "composter removal Dubai", "garden bin collection"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-05",
+  updatedAt: "2026-11-05",
+  intro:
+    "An old compost bin is ready for collection only after its organic contents have been dealt with. In a Dubai villa garden, heat can leave the pile dry and compacted while irrigation can keep the bottom layer wet. This guide explains how to separate useful compost, manage unsuitable residue and prepare the empty shell for removal.",
+  quickAnswer:
+    "For compost bin disposal in Dubai, remove finished compost for garden use, separate active or contaminated contents, and empty the unit completely. Brush out the shell, wash it only when appropriate, let every part dry and secure lids or panels. Collection should cover the empty bin, not a container still loaded with organic waste.",
+  body: [
+    { kind: "h2", text: "What Must Leave the Compost Bin First" },
+    {
+      kind: "p",
+      spans: [
+        "Start by identifying what is inside rather than tipping the entire bin into bags. Dark, earthy material with no recognisable food scraps may be mature compost that can stay in the garden. Fresh scraps, foul wet material, plastic labels and pet waste need separate decisions before the shell can be collected.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Contents", "Best next step", "Do not do"],
+      rows: [
+        [
+          "Finished compost",
+          "Use around suitable garden plants or share it",
+          "Discard it only because the bin is leaving",
+        ],
+        [
+          "Dry unfinished material",
+          "Move it to another active compost system",
+          "Overfill thin household bags",
+        ],
+        [
+          "Wet or foul residue",
+          "Contain it and confirm an appropriate waste route",
+          "Mix it into clean garden trimmings",
+        ],
+        [
+          "Plastic, glass or metal contamination",
+          "Remove and sort each item separately",
+          "Leave sharp pieces hidden in the pile",
+        ],
+        [
+          "Unknown chemicals or treated material",
+          "Stop and seek specialist disposal advice",
+          "Rinse it into a drain or soil",
+        ],
+      ],
+      caption:
+        "The condition of the contents determines the route; the empty plastic shell is a separate collection item.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the contents are mostly leaves and plant cuttings, the ",
+        { text: "garden waste guide", href: "/blog/garden-waste-removal-dubai" },
+        " explains how clean green material differs from mixed household waste. Do not present decomposing food residue as garden waste merely because it came from an outdoor bin.",
+      ],
+    },
+    { kind: "h2", text: "How to Empty an Old Composter Safely" },
+    {
+      kind: "ol",
+      items: [
+        "Wear gloves, closed shoes and a dust mask if the contents are dry and dusty.",
+        "Remove the lid and inspect for insects, sharp contamination and pooled liquid.",
+        "Lift out usable finished compost into a sound tub or sack.",
+        "Transfer unfinished material in small loads so each container remains manageable.",
+        "Brush the base and ventilation slots after the organic material is gone.",
+        "Leave the shell open in shade until it is dry, then refit or secure loose parts.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A loaded composter can be far heavier than it looks, especially when the bottom layer has absorbed irrigation water. Do not drag a full bin across paving or artificial turf. The body can split at the access hatch and release dense material across the route.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/compost-bin-disposal-dubai-dry-interior.webp",
+      alt: "Gloved hands brushing the dry interior of an empty black compost bin beside its lid, base ring and closed compost sack",
+      caption:
+        "Brush out a fully empty shell and keep the lid, base ring and hatch together for collection.",
+    },
+    { kind: "h2", text: "Prepare Each Type of Compost Bin" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Plastic cone bin",
+          text: "Lift it only after the base is clear, then secure the lid and access hatch so they cannot separate in transit.",
+        },
+        {
+          label: "Tumbling composter",
+          text: "Empty both chambers, lock the drum and declare the frame, handle and any corrosion around the axle.",
+        },
+        {
+          label: "Worm bin",
+          text: "Rehome the live worms and active bedding before cleaning the empty trays; living contents are not collection material.",
+        },
+        {
+          label: "Timber compost bay",
+          text: "Confirm that it is freestanding and designed to come apart. Fixed posts or built structures need separate assessment.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep original clips, rods and panels together even when the plastic is cracked. Do not cut the body into sharp strips just to reduce its size. Photos of the empty unit, the loose parts and the damaged area let the collection team plan space and safe handling.",
+      ],
+    },
+    { kind: "h2", text: "Reuse, Recycle or Dispose of the Empty Shell" },
+    {
+      kind: "p",
+      spans: [
+        "A complete bin with a sound lid and ventilation system can be cleaned and passed to another gardener. The article on ",
+        { text: "composting at home in Dubai", href: "/blog/composting-at-home-in-dubai" },
+        " can help a new owner decide whether the design suits a balcony, shaded side yard or villa garden. Cracked, brittle or incomplete bins are poor reuse candidates.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Large composters are usually moulded from one plastic type, but dirt, labels, metal axles and mixed panels can affect recovery. Keep easily removable metal hardware separate without breaking the shell into unsafe pieces. The receiving route can then assess the clean material honestly.",
+      ],
+    },
+    { kind: "h2", text: "Arrange Collection From a Dubai Villa" },
+    {
+      kind: "p",
+      spans: [
+        "Move the empty bin to a shaded, accessible point only when the collection window is confirmed. In communities such as Arabian Ranches, The Springs and Dubai Hills Estate, check side gates, pool gates and irrigation lines along the route. A wide tumbler frame may need more clearance than the drum itself.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Send a photo of the empty interior and every loose component.",
+        "State the bin type, approximate dimensions and material.",
+        "Show the side-gate width, steps and distance to vehicle access.",
+        "Disclose cracks, sharp edges, insects or strong odour before pickup.",
+        "List bags of residue separately rather than hiding them inside the shell.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "An empty composter can join a planned ",
+        { text: "junk removal collection", href: "/services/junk-removal-dubai" },
+        " with other declared loose garden items. Active organic material, chemicals and fixed garden structures remain separate from that ordinary collection.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Separate finished compost from active, contaminated or unknown contents.",
+    "Never ask a crew to lift a composter while it is still loaded.",
+    "Brush and dry the empty shell, then secure every lid and panel.",
+    "Declare residue, damage and garden access before collection.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect an old compost bin in Dubai?",
+      a: "Yes. An old compost bin can be collected once it is completely empty, reasonably clean, dry and described accurately with photos and access details.",
+    },
+    {
+      q: "Will the crew remove compost still inside the bin?",
+      a: "No. The organic contents must be assessed and removed before ordinary loose-item collection. Wet or contaminated residue may need a separate suitable waste route.",
+    },
+    {
+      q: "What should I do with finished compost?",
+      a: "Use sound finished compost around suitable plants, blend it into garden soil or offer it to another gardener. Keep it only when it is free from plastics, glass, chemicals and pet waste.",
+    },
+    {
+      q: "Can a compost tumbler be collected without dismantling it?",
+      a: "Often yes. Empty and lock the drum, secure the handle and share the overall dimensions. Remove the frame only if it has designed fasteners and the parts can be labelled safely.",
+    },
+    {
+      q: "Should I wash the compost bin before collection?",
+      a: "Brush it out first. Wash it only when the residue is known and safe, then let it dry fully. Never rinse unknown chemicals, foul liquid or contaminated material into a drain or garden.",
+    },
+    {
+      q: "Can you remove a fixed timber compost bay?",
+      a: "A fixed timber bay needs a separate assessment. Loose designed panels may be collectable, but posts set into the ground or a built enclosure are outside standard loose-item pickup.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The contents and the container are two different jobs. Preserve useful compost, isolate unsuitable residue, and present a dry empty shell with all of its parts secured. That preparation makes the garden route cleaner and the collection predictable.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the empty compost bin, its loose parts and the route from the garden to arrange collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+  ],
+  relatedArticles: [
+    "composting-at-home-in-dubai",
+    "garden-waste-removal-dubai",
+    "garden-shredder-disposal-dubai",
+  ],
+};
+
+export const portableGardenFountainRemovalDubai: BlogPost = {
+  slug: "portable-garden-fountain-removal-dubai",
+  title: "Portable Garden Fountain Removal Dubai: Drain and Collect",
+  excerpt:
+    "How to unplug, drain and prepare a freestanding garden fountain for removal from a Dubai villa while separating the pump, cable and loose decorative parts.",
+  seoTitle: "Portable Garden Fountain Removal Dubai | Collection",
+  seoDescription:
+    "Remove a portable garden fountain in Dubai safely. Isolate power, drain and dry each basin, secure the pump and plan the route through your villa.",
+  featuredImage: "/blog/portable-garden-fountain-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Drained two-tier portable garden fountain beside a separated submersible pump and coiled cable in a villa courtyard",
+  category: "Garden Clearance",
+  tags: [
+    "portable garden fountain removal Dubai",
+    "water feature disposal Dubai",
+    "fountain collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-05",
+  updatedAt: "2026-11-05",
+  intro:
+    "A portable garden fountain combines trapped water, an electrical pump and a tall or fragile body. Before it leaves a Dubai villa courtyard, the unit must be confirmed as freestanding, isolated from power, drained and dry. This guide covers the preparation, material checks and access details that make collection safer.",
+  quickAnswer:
+    "To remove a portable garden fountain in Dubai, unplug it at a dry point, drain every basin and let the unit dry. Remove the submersible pump only if it disconnects normally, coil the cable and secure loose tiers or ornaments. Fixed plumbing, hardwired power and masonry water features require specialist assessment before any collection.",
+  body: [
+    { kind: "h2", text: "Confirm the Fountain Is Portable" },
+    {
+      kind: "p",
+      spans: [
+        "A portable fountain stands on the finished surface, uses a normal plug and recirculates water from its own basin. It may be resin, fibreglass, ceramic, light concrete or metal. Its own weight keeps it stable, but no pipe, cable or anchor should disappear into the building or ground.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Fountain setup", "Collection position", "Who checks first"],
+      rows: [
+        [
+          "Plug-in resin fountain",
+          "Usually a loose item after draining",
+          "Owner confirms normal disconnection",
+        ],
+        [
+          "Ceramic bowl fountain",
+          "Loose but fragile and dense",
+          "Collection team reviews photos and weight",
+        ],
+        [
+          "Hardwired water feature",
+          "Not ready for loose-item collection",
+          "Qualified electrical specialist",
+        ],
+        [
+          "Plumbed fountain",
+          "Not ready for loose-item collection",
+          "Qualified plumbing specialist",
+        ],
+        ["Built masonry feature", "Fixed property element", "Appropriate property contractor"],
+      ],
+      caption:
+        "Collection begins only after fixed services and built structures have been ruled out.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not pull a cable from a wall penetration or cut a pipe because the fountain looks small. Photograph the rear, base, plug and any hose connection before moving it. If the installation is unclear, leave it in place until the correct specialist identifies the boundary.",
+      ],
+    },
+    { kind: "h2", text: "How to Drain and Dry a Portable Fountain" },
+    {
+      kind: "ol",
+      items: [
+        "Switch the fountain off and unplug it with dry hands at a dry socket.",
+        "Remove leaves, stones and loose decorative objects from every basin.",
+        "Use the designed drain point or a small container to control the water.",
+        "Direct clean water to an appropriate garden location without flooding paving or neighbours.",
+        "Wipe sediment from the empty basins and allow every recess to dry.",
+        "Check the hollow base and pump chamber for trapped water before collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai fountains collect dust, leaves and mineral residue quickly, especially beside irrigation lines. A basin that appears empty can still hold water inside a pedestal or pump recess. Tip only a small portable component according to its design; never wrestle a tall assembled unit just to find the last water.",
+      ],
+    },
+    { kind: "h2", text: "Separate the Pump, Cable and Loose Parts" },
+    {
+      kind: "image",
+      src: "/blog/portable-garden-fountain-removal-dubai-pump-and-cable.webp",
+      alt: "Gloved worker lifting a small black submersible pump from the dry basin of a portable fountain beside a coiled cable and parts tray",
+      caption:
+        "Disconnect a submersible pump only through its normal fitting, then keep the cable, filters and adaptors together.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A small submersible pump is electrical equipment even when the fountain body is decorative. Disconnect it only at its designed hose or coupling, never by cutting the cable. Coil the dry cable loosely and place filters, adaptors, lights and transformer parts in one labelled tray or box.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Pump",
+          text: "Drain it, retain its fittings and keep it separate for electrical-equipment assessment.",
+        },
+        {
+          label: "Tiers and bowls",
+          text: "Lift off only parts designed to separate, then pad contact edges and mark heavy pieces.",
+        },
+        {
+          label: "Pebbles and décor",
+          text: "Remove loose stones and ornaments so they cannot shift, spill or hide sharp damage.",
+        },
+        {
+          label: "Lighting",
+          text: "Keep plug-in lights and transformers dry and together; hardwired lighting needs specialist isolation.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        " explains why pumps, transformers and integrated lights should not disappear inside a mixed decorative load. Declare those components even if the fountain body is cracked beyond reuse.",
+      ],
+    },
+    { kind: "h2", text: "Protect Fragile and Heavy Fountain Materials" },
+    {
+      kind: "ul",
+      items: [
+        "Resin and fibreglass can become brittle after years of direct summer sun.",
+        "Ceramic bowls may crack around drain holes and hidden repair lines.",
+        "Cast stone and concrete-look pieces can be much heavier than their size suggests.",
+        "Metal basins may have sharp corrosion at seams and beneath the rim.",
+        "Glass ornaments and light covers need separate wrapping and a marked container.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not lift a fountain by the top ornament, pipe or bowl edge. Send close photos of existing cracks, repairs and the underside. A two-tier unit may separate safely at a designed joint, while a glued or one-piece model should remain intact and travel upright where possible.",
+      ],
+    },
+    { kind: "h2", text: "Plan the Villa Route and Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Measure the widest bowl, total height and narrowest side gate. Pool fences, planted corners and steps often create tighter turns than the main villa entrance. Protect paving from mineral residue and keep the dry fountain under cover so irrigation does not refill it before pickup.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A freestanding dry fountain can join a declared ",
+        { text: "garden clearance collection", href: "/services/garden-waste-removal-dubai" },
+        " when its material, weight and components are known. List plant pots, loose stones and other garden items separately so dense pieces are not hidden in one general count.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Photograph the fountain before and after draining.",
+        "Show the plug, pump, base and any designed joints.",
+        "Give overall dimensions and the number of loose pieces.",
+        "Disclose cracks, repairs, sharp edges and estimated heavy sections.",
+        "Show the complete route from courtyard to vehicle access.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Confirm the fountain is freestanding and uses normal plug-in power.",
+    "Drain and dry every basin, pedestal and pump chamber.",
+    "Keep the pump, cable, filters and adaptors together.",
+    "Fixed plumbing, hardwiring and masonry need specialists first.",
+  ],
+  faqs: [
+    {
+      q: "Can you remove a portable garden fountain in Dubai?",
+      a: "Yes. A freestanding fountain can be collected after it is unplugged, fully drained, dry and accurately described with dimensions, material and access photos.",
+    },
+    {
+      q: "Do I need to remove the pump before collection?",
+      a: "Remove the pump only when it disconnects through a normal fitting. Drain it, coil the cable and keep its filters and adaptors together. Never cut a cable to separate it.",
+    },
+    {
+      q: "Will you dismantle a built-in water feature?",
+      a: "No. Masonry, plumbed, hardwired or anchored water features need the appropriate property specialist before any loose components can be assessed for collection.",
+    },
+    {
+      q: "Can a cracked resin fountain still be collected?",
+      a: "Yes, if it is freestanding, empty and safe to handle. Photograph every crack and contain sharp or loose edges without cutting the body into smaller pieces.",
+    },
+    {
+      q: "What happens to the electric fountain pump?",
+      a: "The pump should be declared as a separate electrical component. Its condition, cable and material mix determine whether reuse or an electrical-equipment recovery route is suitable.",
+    },
+    {
+      q: "Can the decorative stones stay in the fountain?",
+      a: "No. Remove loose stones, pebbles and ornaments before collection. Pack them in manageable containers and list them separately so they do not shift or add hidden weight.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A portable fountain becomes a normal collection item only after water and fixed-service questions are resolved. Confirm the installation, isolate power, dry the unit and control every loose electrical or decorative part before it moves through the garden.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the drained fountain, plug, pump, dimensions and villa access to schedule collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+  ],
+  relatedArticles: [
+    "plant-pot-and-planter-disposal-dubai",
+    "garden-parasol-disposal-dubai",
+    "pressure-washer-disposal-dubai",
+  ],
+};
+
+export const gardenSprayerDisposalDubai: BlogPost = {
+  slug: "garden-sprayer-disposal-dubai",
+  title: "Garden Sprayer Disposal Dubai: Empty Tank Safety Guide",
+  excerpt:
+    "How to identify residue, release pressure and prepare an empty hand, shoulder or backpack garden sprayer for collection from a Dubai property.",
+  seoTitle: "Garden Sprayer Disposal Dubai | Empty Tank Safety",
+  seoDescription:
+    "Dispose of an empty garden sprayer in Dubai safely. Identify residue, release pressure, secure the wand and keep chemical contents out of general collection.",
+  featuredImage: "/blog/garden-sprayer-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty translucent shoulder and backpack garden sprayers with dry tanks and secured black hoses on a villa patio",
+  category: "Waste Disposal",
+  tags: ["garden sprayer disposal Dubai", "pump sprayer collection", "backpack sprayer disposal"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-05",
+  updatedAt: "2026-11-05",
+  intro:
+    "A garden sprayer is not ready for general collection until its former contents are known and the tank is empty. Even a small pump unit can retain pressure or liquid inside the hose and wand. This guide shows Dubai residents how to separate the empty equipment from chemical residue and prepare it without unsafe pouring or mixing.",
+  quickAnswer:
+    "Garden sprayer disposal in Dubai starts with identifying the last liquid used. Follow the product label for leftover contents, never pour unknown residue into soil or drains, and use a specialist route when needed. Only a dry empty sprayer should enter ordinary collection after pressure is released and the hose, wand and lid are secured.",
+  body: [
+    { kind: "h2", text: "Identify What the Sprayer Previously Held" },
+    {
+      kind: "p",
+      spans: [
+        "Do not open, rinse or combine an unknown sprayer just to make the container look empty. Check the original label, storage shelf and any written mixing record. Water-only misting equipment is a different item from a tank used for pesticides, herbicides, solvents or other garden chemicals.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Previous contents", "Preparation position", "Collection route"],
+      rows: [
+        [
+          "Clean water",
+          "Drain, release pressure and dry",
+          "Empty equipment collection may be suitable",
+        ],
+        [
+          "Known garden product",
+          "Follow its label and retain identification",
+          "Confirm the correct residue route first",
+        ],
+        ["Unknown liquid", "Keep closed and do not rinse", "Specialist advice is required"],
+        [
+          "Oil, solvent or fuel",
+          "Do not mix, pour or evaporate",
+          "Hazardous-material route is required",
+        ],
+        [
+          "Empty dry tank with no residue",
+          "Secure all parts",
+          "Declare the equipment for collection",
+        ],
+      ],
+      caption: "The empty sprayer and its leftover contents are separate disposal questions.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The ",
+        {
+          text: "hazardous household waste guide",
+          href: "/blog/hazardous-household-waste-disposal-dubai",
+        },
+        " explains why chemicals stay out of a normal mixed junk load. Keep the product name available and use the disposal instructions supplied with that product rather than improvising a rinse or transfer.",
+      ],
+    },
+    { kind: "h2", text: "Release Pressure Without Creating a Spill" },
+    {
+      kind: "p",
+      spans: [
+        "Work outdoors in a ventilated area away from children, pets, drains and irrigation. Follow the sprayer maker's normal pressure-release method while the unit stands upright. Do not loosen the main lid against pressure or point the wand at your face to test whether the tank is empty.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Confirm the previous contents and read the equipment instructions.",
+        "Place the upright sprayer on a stable surface in a controlled area.",
+        "Use the designed relief valve or normal release method.",
+        "Check the hose and lance for trapped liquid without spraying it into the environment.",
+        "Open the tank only after pressure is fully released.",
+        "Keep any remaining liquid in its known approved container and route.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Heat can raise pressure inside a closed tank, so do not leave the sprayer in direct Dubai sun or a hot vehicle. A brittle hose may split as pressure changes. If the tank is swollen, leaking or strongly odorous, stop handling it and seek specialist advice.",
+      ],
+    },
+    { kind: "h2", text: "Prepare a Confirmed Empty Sprayer" },
+    {
+      kind: "image",
+      src: "/blog/garden-sprayer-disposal-dubai-empty-tank-check.webp",
+      alt: "Gloved hands opening a dry translucent pump sprayer beside its released red pressure valve and secured hose and wand",
+      caption:
+        "Open the tank only after the designed pressure valve has been released and the previous contents are known.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Once the contents are correctly dealt with, let the tank and hose dry according to the equipment instructions. Keep the lid loose during drying but refit it for transport. Fasten the wand to its holder or tie it alongside the tank with a removable strap so the nozzle cannot snag a gate, vehicle or another item.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Hand sprayer",
+          text: "Release the small pump, dry the bottle and keep the trigger head attached or bagged with it.",
+        },
+        {
+          label: "Shoulder sprayer",
+          text: "Secure the strap, hose and lance against the tank and check the base for cracks.",
+        },
+        {
+          label: "Backpack sprayer",
+          text: "Fasten both straps, collapse the lance only as designed and declare the larger tank dimensions.",
+        },
+        {
+          label: "Battery sprayer",
+          text: "Switch it off, remove a detachable battery and keep the battery in its correct separate route.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not puncture or cut the tank to prove it is empty. A puncture creates sharp plastic and can release residue trapped around seams. A clear photo through the opening, along with the product history, gives the collection team better information without damaging the equipment.",
+      ],
+    },
+    { kind: "h2", text: "Reuse and Material Recovery Decisions" },
+    {
+      kind: "p",
+      spans: [
+        "A sprayer used only for water may be reusable if the seals, hose and pressure vessel remain sound. Do not pass on equipment that leaks, cannot hold pressure predictably or has an unknown chemical history. The new owner needs truthful information about what the tank held.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Keep pumps, caps, valves and wands with a reusable unit.",
+        "Separate a detachable battery without opening its casing.",
+        "Declare cracked plastic, corroded metal and damaged seals.",
+        "Do not put a chemical-stained tank into a clean plastic recycling batch.",
+        "Let the receiving route assess mixed plastic, rubber and metal parts.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Battery-powered units have both an equipment body and an electrical component. The ",
+        { text: "battery disposal guide", href: "/blog/battery-disposal-dubai" },
+        " covers detachable household packs and damaged-battery warning signs. Keep any battery terminals protected during storage and transport.",
+      ],
+    },
+    { kind: "h2", text: "Book Collection for Empty Equipment" },
+    {
+      kind: "p",
+      spans: [
+        "Share photos of the open dry tank, label area, hose, wand and any detachable battery. State the previous contents in writing, even when the unit has been empty for months. This is more useful than describing it only as a plastic garden item.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "An empty verified sprayer can join a planned ",
+        { text: "waste removal collection", href: "/services/waste-removal-dubai" },
+        " with other declared loose equipment. Leftover chemicals, leaking tanks and unknown residue do not belong in that general load and must be resolved through a suitable specialist route first.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Confirm the tank is empty, dry and no longer pressurised.",
+        "Name the last product used or state that the history is unknown.",
+        "Secure the lid, hose, wand, straps and loose fittings.",
+        "List detachable batteries or chargers separately.",
+        "Keep the unit shaded until the collection window.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Identify the previous contents before opening or rinsing a sprayer.",
+    "Use only the designed pressure-release method.",
+    "General collection is for verified empty, dry equipment, not chemicals.",
+    "Secure the wand, hose, lid, straps and detachable battery separately.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect an old garden sprayer in Dubai?",
+      a: "Yes, when the sprayer is verified empty, dry, depressurised and free from leaking or unknown residue. Share its previous contents and clear photos before collection.",
+    },
+    {
+      q: "What should I do with leftover pesticide in a sprayer?",
+      a: "Keep it identified and follow the product label and an appropriate specialist disposal route. Do not pour it into a drain, soil, another bottle or a mixed junk load.",
+    },
+    {
+      q: "Should I rinse an unknown garden sprayer?",
+      a: "No. Keep an unknown liquid contained and seek specialist advice. Rinsing can spread the material, create more contaminated water and expose you to a substance you have not identified.",
+    },
+    {
+      q: "How do I know the sprayer is depressurised?",
+      a: "Use the manufacturer's designed relief method and instructions. Never judge pressure by loosening the main lid. If the valve is damaged or the tank is swollen, stop and seek specialist help.",
+    },
+    {
+      q: "Can a battery garden sprayer go in the same collection?",
+      a: "The empty sprayer body may be collectable, but a detachable battery should be removed, terminals protected and declared separately for the correct electrical or battery route.",
+    },
+    {
+      q: "Can I cut the plastic tank into smaller pieces?",
+      a: "No. Cutting creates sharp edges and may release residue from seams or hoses. Keep the empty tank intact and provide dimensions so its collection can be planned safely.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The difficult part is not the plastic tank; it is the uncertainty around pressure and residue. Identify the contents, keep unsuitable liquid in its proper route and present only dry depressurised equipment for general collection.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the empty sprayer, tank opening, wand and label area, plus the previous contents, to discuss collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+  ],
+  relatedArticles: [
+    "hazardous-household-waste-disposal-dubai",
+    "battery-disposal-dubai",
+    "pressure-washer-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
   storageTrunkRemovalDubai,
   gardenChairRemovalDubai,
@@ -8070,4 +8779,7 @@ export const nextBlogPosts: BlogPost[] = [
   childrensPlayhouseRemovalDubai,
   outdoorStorageBoxRemovalDubai,
   sandpitDisposalDubai,
+  compostBinDisposalDubai,
+  portableGardenFountainRemovalDubai,
+  gardenSprayerDisposalDubai,
 ];
