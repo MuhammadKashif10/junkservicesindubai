@@ -32,21 +32,21 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 596                                                                                                |
-| Published                                                | 338                                                                                                |
+| Total tracked keywords                                   | 599                                                                                                |
+| Published                                                | 341                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 56.7%                                                                                              |
+| Completion percentage                                    | 56.9%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 338 ÷ 596. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-05.
+Completion % = Published ÷ (Published + Remaining) = 341 ÷ 599. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-06.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
 tracks a stricter "roadmap progress" metric (242/500 = 48.4%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions: this file's 56.7% is "how much of everything we've
+set. Both numbers are correct; they answer different questions: this file's 56.9% is "how much of everything we've
 ever identified is live," while the registry's 48.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
@@ -2804,6 +2804,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 593→596, published 335→338, remaining unchanged at 258, completion 56.5%→56.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-11-06** — Published supplementary ART-339 `garden-bench-removal-dubai`, ART-340 `outdoor-rug-disposal-dubai` and ART-341 `garden-statue-removal-dubai`, all dated on the authoring date and added as Published Keywords rows #97–#99.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so the supplementary outdoor-item sequence continues. Exact keywords and removal, disposal, pickup and collection variants were checked across blog, service and area content. Garden benches appeared only in one FAQ, outdoor rugs only in broad inventory lists, and garden statues had no prior occurrence; none had title, slug, tag or heading ownership.
+  - **Distinct intent:** ART-339 owns loose-bench fixings, weather damage, cushion separation and long-frame access. ART-340 owns rug underside checks, dry sand removal, moisture and contamination boundaries and restrained rolls. ART-341 owns portable-ornament bases, hidden weight, fragile projections and trolley routes while excluding bonded landscape features.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1400×788 WebPs at quality 82.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 596→599, published 338→341, remaining unchanged at 258, completion 56.7%→56.9%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -3024,6 +3031,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 94  | compost bin disposal dubai | Cluster 06 | Published (added 2026-11-05 as ART-336 `compost-bin-disposal-dubai`; owns finished-versus-active contents, full emptying, dry shell preparation, loose parts and the fixed compost-bay boundary) |
 | 95  | portable garden fountain removal dubai | Cluster 06 | Published (added 2026-11-05 as ART-337 `portable-garden-fountain-removal-dubai`; owns loose recirculating fountains, draining, pump and cable separation, fragile materials and the fixed-service boundary) |
 | 96  | garden sprayer disposal dubai | Cluster 06 | Published (added 2026-11-05 as ART-338 `garden-sprayer-disposal-dubai`; owns previous-content identification, pressure release, residue separation, empty tank preparation and detachable batteries) |
+| 97  | garden bench removal dubai | Cluster 02 | Published (added 2026-11-06 as ART-339 `garden-bench-removal-dubai`; owns freestanding outdoor benches, anchor checks, weather damage, cushion separation, designed-part dismantling and long-frame access) |
+| 98  | outdoor rug disposal dubai | Cluster 06 | Published (added 2026-11-06 as ART-340 `outdoor-rug-disposal-dubai`; owns patio and balcony rug underside checks, sand removal, dry rolling, contamination boundaries and long-roll access) |
+| 99  | garden statue removal dubai | Cluster 06 | Published (added 2026-11-06 as ART-341 `garden-statue-removal-dubai`; owns portable outdoor ornaments, fixed-base checks, hidden weight, fragile projections and padded trolley handling) |
 
 ---
 

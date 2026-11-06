@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 338               |
-| Published Articles                                         | 338               |
+| Total Articles                                             | 341               |
+| Published Articles                                         | 341               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 338 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **74** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 338 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 341 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **77** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 341 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -388,6 +388,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-336 | compost bin disposal dubai | compost-bin-disposal-dubai | C06 (supplementary) | Published | 2026-11-05 | 2026-11-05 | 923 |
 | ART-337 | portable garden fountain removal dubai | portable-garden-fountain-removal-dubai | C06 (supplementary) | Published | 2026-11-05 | 2026-11-05 | 895 |
 | ART-338 | garden sprayer disposal dubai | garden-sprayer-disposal-dubai | C06 (supplementary) | Published | 2026-11-05 | 2026-11-05 | 980 |
+| ART-339 | garden bench removal dubai | garden-bench-removal-dubai | C02 (supplementary) | Published | 2026-11-06 | 2026-11-06 | 935 |
+| ART-340 | outdoor rug disposal dubai | outdoor-rug-disposal-dubai | C06 (supplementary) | Published | 2026-11-06 | 2026-11-06 | 897 |
+| ART-341 | garden statue removal dubai | garden-statue-removal-dubai | C06 (supplementary) | Published | 2026-11-06 | 2026-11-06 | 939 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11598,6 +11601,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | Featured Image | `/blog/garden-sprayer-disposal-dubai-featured.webp` |
 | Author | The Junk Services Dubai Team (`editorial-team`) |
 | Notes | Owns hand, shoulder, backpack and battery garden sprayers: previous-content identification, pressure release, residue boundaries, empty dry tank preparation, wand restraint and detachable-battery separation. Chemicals and unknown residue stay outside general collection. |
+
+### ART-339 — garden-bench-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | garden bench removal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/garden-bench-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-06 |
+| Last Updated Date | 2026-11-06 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/garden-bench-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns loose freestanding garden benches: anchor checks, weather damage, cushion separation, safe designed-part dismantling and long-frame route planning. Built-in masonry seating and benches attached to paving, walls, decks or planters require the appropriate contractor first. |
+
+### ART-340 — outdoor-rug-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | outdoor rug disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/outdoor-rug-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-06 |
+| Last Updated Date | 2026-11-06 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/outdoor-rug-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns loose patio and balcony rugs: underside checks, sand removal, moisture and mould screening, dry rolling, strap restraint and long-roll access. Unknown contamination stays outside general collection until identified. |
+
+### ART-341 — garden-statue-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | garden statue removal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/garden-statue-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-06 |
+| Last Updated Date | 2026-11-06 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/garden-statue-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owns loose portable garden statues and ornaments: fixed-base checks, hidden weight, fragile projections, padded handling and trolley routes. Bonded masonry, powered fountains and plumbed features require the relevant contractor first. |
+
+**QA Gate Result (§42) — ART-339/340/341:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-339/340/341:** Exactly 2 images per article, 6 files total. All six are original assets generated with the built-in OpenAI image-generation tool (Priority 1), visually inspected, then converted through `sharp` to 1400×788 WebP at quality 82. No stock image or existing site image was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-339 Featured | Weathered freestanding teak garden bench with cushions removed | Priority 1, built-in OpenAI image generation; original asset | `public/blog/garden-bench-removal-dubai-featured.webp` | Weathered freestanding wooden garden bench with beige cushions stacked beside it on a Dubai villa patio | `garden-bench-removal-dubai-featured.webp` |
+| ART-339 Inline | Bench hardware and detached slats arranged on a padded blanket | Priority 1, built-in OpenAI image generation; original asset | `public/blog/garden-bench-removal-dubai-hardware-check.webp` | Gloved worker bagging bolts beside two detached wooden bench slats on a padded blanket | `garden-bench-removal-dubai-hardware-check.webp` |
+| ART-340 Featured | Dry balcony rug rolled and secured with two straps | Priority 1, built-in OpenAI image generation; original asset | `public/blog/outdoor-rug-disposal-dubai-featured.webp` | Large beige and blue outdoor rug rolled and strapped beside a dustpan and closed debris bag on a Dubai balcony | `outdoor-rug-disposal-dubai-featured.webp` |
+| ART-340 Inline | Dry sand-dusted outdoor rug being rolled after vacuuming | Priority 1, built-in OpenAI image generation; original asset | `public/blog/outdoor-rug-disposal-dubai-clean-and-roll.webp` | Gloved worker rolling a dry sand-dusted outdoor rug beside a vacuum nozzle and two wide straps | `outdoor-rug-disposal-dubai-clean-and-roll.webp` |
+| ART-341 Featured | Loose resin crane and cast-stone lantern on padded blankets | Priority 1, built-in OpenAI image generation; original asset | `public/blog/garden-statue-removal-dubai-featured.webp` | Weathered resin crane statue and small cast-stone garden lantern standing on padded blankets in a Dubai courtyard | `garden-statue-removal-dubai-featured.webp` |
+| ART-341 Inline | Fragile crane ornament padded around its neck and base | Priority 1, built-in OpenAI image generation; original asset | `public/blog/garden-statue-removal-dubai-protect-weak-points.webp` | Gloved worker wrapping the neck and base of a weathered crane garden statue with padded blankets and straps | `garden-statue-removal-dubai-protect-weak-points.webp` |
 
 **QA Gate Result (§42) — ART-333/334/335:** `.qagate.cjs` passed with 0 failures after two banned filler words in the existing drafts were removed, followed by a clean production build. All three static article routes were generated and included in the sitemap.
 

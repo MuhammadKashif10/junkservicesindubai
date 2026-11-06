@@ -8742,7 +8742,508 @@ export const gardenSprayerDisposalDubai: BlogPost = {
   ],
 };
 
+export const gardenBenchRemovalDubai: BlogPost = {
+  slug: "garden-bench-removal-dubai",
+  title: "Garden Bench Removal Dubai: Freestanding Outdoor Seats",
+  excerpt:
+    "Prepare and remove an old freestanding garden bench in Dubai by checking fixings, separating cushions and planning for sun-damaged wood or heavy metal frames.",
+  seoTitle: "Garden Bench Removal Dubai | Outdoor Seat Collection",
+  seoDescription:
+    "Remove a freestanding garden bench in Dubai safely. Check anchors, loose slats, frame weight and access before arranging outdoor furniture collection.",
+  featuredImage: "/blog/garden-bench-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Weathered freestanding wooden garden bench with beige cushions stacked beside it on a Dubai villa patio",
+  category: "Furniture Removal",
+  tags: ["garden bench removal Dubai", "outdoor bench disposal", "patio furniture collection"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-06",
+  updatedAt: "2026-11-06",
+  intro:
+    "An old garden bench is often heavier and less stable than it looks after years of Dubai sun, irrigation and humidity. Safe removal starts by proving the seat is freestanding, checking weak joints and planning a route that keeps rust, splinters and loose slats away from floors and walls. This guide covers the bench from first inspection to collection.",
+  quickAnswer:
+    "Garden bench removal in Dubai covers loose, freestanding outdoor seats made from wood, metal, resin or mixed materials. Remove cushions, check for ground anchors, photograph damage and measure the complete frame. A crew can carry the bench whole or separate safe bolted sections, while built-in masonry seating needs a different contractor.",
+  body: [
+    { kind: "h2", text: "First Confirm the Bench Is Freestanding" },
+    {
+      kind: "p",
+      spans: [
+        "A removable garden bench rests on its own feet and can leave without cutting paving, walls or concrete. Look beneath every leg for anchor plates, screws, grout or brackets. A bench attached to a planter, deck, wall or poured base is part of the property and falls outside a normal furniture collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not judge from the seat alone. Sand can hide foot plates, climbing plants can cover wall ties and paint can conceal old fixings. If the attachment is unclear, send close photographs before booking rather than testing it with force.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Bench type", "Likely handling issue", "Preparation"],
+      rows: [
+        ["Teak or hardwood", "Dense frame and loose joints", "Remove cushions and flag splits"],
+        ["Cast iron and timber", "Heavy ends and rusted bolts", "Photograph feet and slats"],
+        ["Steel tube", "Sharp corrosion and trapped water", "Let it drain and cover edges"],
+        ["Resin bench", "Sun-brittle back and arms", "Carry from the base"],
+        ["Storage bench", "Hidden contents and hinged lid", "Empty it and secure the lid"],
+      ],
+      caption: "Material and condition matter more than the number of seats.",
+    },
+    { kind: "h2", text: "Inspect Heat, Water and Corrosion Damage" },
+    {
+      kind: "p",
+      spans: [
+        "Dubai heat can dry timber until slats split around their screws, while irrigation and washing water can corrode metal feet from below. Resin may turn brittle even when its colour still looks sound. Press lightly at structural joints, not decorative rails, and stop if the frame moves independently from the seat.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        { label: "Wood", text: "Report rot, long splits, projecting screws and any slat that lifts from the frame." },
+        { label: "Metal", text: "Flag rust holes, flaking edges, seized bolts and hollow sections that may hold water." },
+        { label: "Resin", text: "Mark chalky, cracked or sun-brittle areas so nobody grips them during the lift." },
+        { label: "Mixed frame", text: "Describe both materials because the ends may carry far more weight than the seat." },
+      ],
+    },
+    { kind: "h2", text: "How to Prepare a Garden Bench for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Remove cushions, covers and anything stored beneath the seat.",
+        "Check all feet and the rear rail for anchors or property attachments.",
+        "Brush away dry leaves, sand and loose dirt without soaking the frame.",
+        "Measure the full length, depth and height, including curved arms.",
+        "Photograph the bench, weak joints, feet and the complete carrying route.",
+        "Secure a hinged lid or loose slat with a removable strap.",
+        "Keep pets and irrigation switched away from the collection path.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garden-bench-removal-dubai-hardware-check.webp",
+      alt: "Gloved worker bagging bolts beside two detached wooden bench slats on a padded blanket",
+      caption:
+        "Bag reusable bolts and small fittings so dismantled bench sections stay identifiable and safe to carry.",
+    },
+    { kind: "h2", text: "Should the Bench Be Dismantled?" },
+    {
+      kind: "p",
+      spans: [
+        "Leave a sound bench assembled when it fits the gate, corridor and vehicle. Its complete frame often carries more safely than separate weathered pieces. Dismantling helps only when the route is narrow and the bench has clear, accessible bolts that release without tearing weakened material.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not use an angle grinder, cut corroded legs or strike seized cast-iron parts before collection. Sharp fragments create a different handling risk. Share the obstruction and let the removal plan account for a two-person lift or controlled separation.",
+      ],
+    },
+    { kind: "h2", text: "Plan the Route From Garden to Vehicle" },
+    {
+      kind: "p",
+      spans: [
+        "Villa side passages often narrow around outdoor AC units, planters and hose points. Measure the bench against the tightest gate, then clear toys, pots and loose irrigation lines. A long bench needs turning space at both ends, not just a doorway wider than its seat.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Protect polished thresholds from metal feet and trapped grit.",
+        "Prop self-closing gates only while the carry is in progress.",
+        "Keep lift walls protected if the bench leaves an apartment terrace.",
+        "Tell the crew about steps, gravel, soft lawn or a long carry from the rear garden.",
+        "Arrange building access before arrival in communities that control service entry.",
+      ],
+    },
+    { kind: "h2", text: "Reuse, Repair or Furniture Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A dry, stable bench with intact joints may suit reuse after cleaning. Repair can make sense when hardwood remains sound and only replaceable slats or fittings have failed. A frame with deep rot, perforated metal or widespread brittle resin is better declared as damaged outdoor furniture before collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep cushions separate because clean textile covers, foam and the rigid bench frame follow different decisions. For a wider patio clear-out, combine the bench with a planned ",
+        { text: "outdoor furniture removal", href: "/blog/outdoor-furniture-removal-dubai" },
+        " instead of mixing loose parts into garden cuttings.",
+      ],
+    },
+    { kind: "h2", text: "What to Send Before Booking" },
+    {
+      kind: "p",
+      spans: [
+        "Send one full view, close views of the feet and damage, the bench dimensions and a route photo. State the material, floor level, lift availability and whether the seat is loose. Accurate details let a ",
+        { text: "furniture removal team", href: "/services/furniture-removal-dubai" },
+        " plan people, protection and vehicle space before reaching the property.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Confirm the bench is loose furniture, not fixed to paving, a wall or a planter.",
+    "Remove cushions and flag sun damage, corrosion, loose slats and trapped water.",
+    "Measure the tightest gate and allow turning room for the full bench length.",
+    "Keep a sound bench assembled unless accessible bolts and a narrow route justify separation.",
+  ],
+  faqs: [
+    { q: "Can you remove a garden bench from a Dubai villa?", a: "Yes. A loose freestanding garden bench can be collected when its size, material, condition and access route are declared in advance." },
+    { q: "Can a bench bolted to the patio be collected?", a: "Not as ordinary furniture. A bench fixed to paving, concrete, decking, a wall or a planter needs to be professionally detached before a removal crew assesses the loose item." },
+    { q: "Do I need to dismantle a wooden bench first?", a: "No. Leave it assembled when it fits the route and remains stable. Separate only accessible bolted sections when this is safe and needed for access." },
+    { q: "What happens to the bench cushions?", a: "Remove and declare cushions separately. Dry reusable covers may have another use, while wet, mouldy or torn foam should not be hidden inside the bench frame." },
+    { q: "Can a rusty metal bench still be removed?", a: "Yes, if its condition is disclosed. Cover projecting edges, avoid cutting it yourself and send close photos so safe handling can be planned." },
+    { q: "Can a garden bench be reused instead of discarded?", a: "Yes. A dry bench with a stable frame and repairable surface may suit reuse, but deep rot, structural cracks or perforated metal can make it unsafe." },
+  ],
+  finalThoughts: [["A bench is ready to leave when its ownership, fixings, condition and route are known. A five-minute inspection prevents loose slats, hidden anchors and tight garden gates from turning a routine furniture carry into a risky one."]],
+  cta: { heading: "Arrange Collection", paragraphs: [["WhatsApp Us clear photos of the bench, its feet, any damage and the route, plus the full dimensions, to plan removal."]] },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+  ],
+  relatedArticles: ["outdoor-furniture-removal-dubai", "garden-chair-removal-dubai", "sun-lounger-and-pool-furniture-removal-dubai"],
+};
+
+export const outdoorRugDisposalDubai: BlogPost = {
+  slug: "outdoor-rug-disposal-dubai",
+  title: "Outdoor Rug Disposal Dubai: Patio and Balcony Rugs",
+  excerpt:
+    "Prepare a worn outdoor rug for disposal in Dubai by removing sand, drying trapped moisture and rolling it into a clean, manageable load.",
+  seoTitle: "Outdoor Rug Disposal Dubai | Patio Rug Collection",
+  seoDescription:
+    "Dispose of an outdoor rug in Dubai after checking moisture, sand, mould and size. Learn how to clean, roll, strap and declare patio rugs for collection.",
+  featuredImage: "/blog/outdoor-rug-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Large beige and blue outdoor rug rolled and strapped beside a dustpan and closed debris bag on a Dubai balcony",
+  category: "Waste Disposal",
+  tags: ["outdoor rug disposal Dubai", "patio rug collection", "balcony rug removal"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-06",
+  updatedAt: "2026-11-06",
+  intro:
+    "An outdoor rug can hold a surprising load of sand, dust and irrigation water, even when its surface feels dry. Before a patio or balcony rug leaves a Dubai property, it should be checked underneath, cleaned without spreading debris and rolled to a size that clears the route. This guide explains the complete preparation and disposal decision.",
+  quickAnswer:
+    "Outdoor rug disposal in Dubai starts with lifting the corners, checking for trapped water, sand and pests, then drying both faces. Vacuum or sweep loose debris, roll the rug with the dirty face inward and secure it with two straps. Declare mould, contamination or excess weight before arranging collection.",
+  body: [
+    { kind: "h2", text: "Check What Is Trapped Under the Rug" },
+    {
+      kind: "p",
+      spans: [
+        "Lift each corner before moving the whole rug. Balcony drains, irrigation overspray and condensation can leave the underside damp while the top dries in the heat. Sand beneath a rug also acts like abrasive paper on tile and can scatter through an apartment when the roll is carried inside.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Look for standing water near drains and low points.",
+        "Check the backing for mildew, delamination or a sticky rubber layer.",
+        "Inspect folded edges for insects, droppings or nesting material.",
+        "Remove furniture only after deciding where each item will stand safely.",
+        "Photograph staining or unknown residue before cleaning it.",
+      ],
+    },
+    { kind: "h2", text: "Identify the Rug Material and Condition" },
+    {
+      kind: "table",
+      headers: ["Outdoor rug", "Common issue", "Removal approach"],
+      rows: [
+        ["Polypropylene flatweave", "Sand held in the weave", "Vacuum both faces and roll"],
+        ["Rubber-backed mat", "Backing sticks or cracks", "Lift slowly and contain flakes"],
+        ["Natural fibre rug", "Moisture, odour and fibre shedding", "Dry fully and wrap loosely"],
+        ["Artificial-grass mat", "Dense grit and drain water", "Drain, brush and roll tightly"],
+        ["Large bound carpet offcut", "Bulk and uncertain backing", "Measure and declare its origin"],
+      ],
+      caption: "The backing often decides the weight and handling method.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Check labels where they remain readable, but let the physical condition guide the decision. UV exposure can weaken synthetic fibres, and a rubber backing may break into small pieces as soon as it bends. Do not shake a failing rug over a balcony or communal corridor.",
+      ],
+    },
+    { kind: "h2", text: "How to Prepare an Outdoor Rug for Disposal" },
+    {
+      kind: "ol",
+      items: [
+        "Move loose furniture and photograph the rug in place.",
+        "Lift the edges and remove any objects trapped underneath.",
+        "Vacuum or sweep the top, then turn it and clean the underside.",
+        "Let both faces dry in a ventilated shaded area.",
+        "Fold only enough to start a firm roll without cracking the backing.",
+        "Roll with the dirtiest face inward and secure two wide straps.",
+        "Measure the finished roll and clear the route to the collection point.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/outdoor-rug-disposal-dubai-clean-and-roll.webp",
+      alt: "Gloved worker rolling a dry sand-dusted outdoor rug beside a vacuum nozzle and two wide straps",
+      caption:
+        "Remove loose grit before rolling so the rug does not shed sand through the property or scratch finished floors.",
+    },
+    { kind: "h2", text: "Do Not Roll a Wet or Contaminated Rug" },
+    {
+      kind: "p",
+      spans: [
+        "A wet roll becomes much heavier, leaks during the carry and traps odour. Let clean rainwater or irrigation moisture drain and dry before collection. If the rug contains sewage, chemicals, oil, animal waste or an unknown liquid, keep people away and seek the correct specialist route rather than placing it in a general junk load.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        { label: "Dry dust and sand", text: "Vacuum or sweep it into a closed bag before rolling." },
+        { label: "Clean water", text: "Drain the rug and dry both faces completely in a ventilated place." },
+        { label: "Mould or strong odour", text: "Declare the condition and keep the roll isolated from clean textiles." },
+        { label: "Unknown contamination", text: "Do not wash or move it through occupied rooms until the material is identified." },
+      ],
+    },
+    { kind: "h2", text: "Measure the Rolled Rug and the Route" },
+    {
+      kind: "p",
+      spans: [
+        "Record the rug's flat dimensions and the finished roll length and diameter. A three-metre roll may fit a balcony door yet fail at a lift corner or fire door. In towers, protect lift walls and arrange service access before carrying a dusty roll through shared spaces.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For villas, check stairs, side gates and the distance from the terrace to the vehicle. Do not drag the roll across stone, decking or lobby floors. A second person may be needed to control both ends even when the dry rug is light.",
+      ],
+    },
+    { kind: "h2", text: "Can an Outdoor Rug Be Reused?" },
+    {
+      kind: "p",
+      spans: [
+        "Reuse is reasonable when the rug is dry, odour-free, structurally sound and clean enough for another setting. Deep mildew, crumbling backing, permanent contamination or extensive UV damage usually removes that option. Do not donate a rug whose underside hides a problem that the next owner cannot see.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A clean smaller rug may be repurposed in a utility or protected storage area, provided its backing still grips safely. When several balcony items are leaving together, include the roll in an ",
+        { text: "outdoor furniture clearance", href: "/blog/outdoor-furniture-removal-dubai" },
+        " so the vehicle space and access window are planned as one job.",
+      ],
+    },
+    { kind: "h2", text: "Arrange Collection With Accurate Details" },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of both faces, the label or backing, visible damage and the rolled size. State whether it is dry, where it sits, and whether the route uses a lift or stairs. A ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " can then decide how to isolate the rug from clean furniture and other reusable items.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Lift the corners and inspect the backing before moving the entire rug.",
+    "Remove loose sand and dry both faces before rolling.",
+    "Keep mouldy or contaminated rugs separate and declare their condition.",
+    "Measure the finished roll because lifts and corners may be tighter than the balcony door.",
+  ],
+  faqs: [
+    { q: "Can you collect a large outdoor rug in Dubai?", a: "Yes. A dry rolled outdoor rug can be collected when its dimensions, material, condition and access route are provided in advance." },
+    { q: "Should I wash an outdoor rug before disposal?", a: "No full wash is needed for ordinary dust. Vacuum or sweep it, and use water only if the rug can dry completely before collection." },
+    { q: "Can a wet balcony rug be collected?", a: "It should be drained and dried first. A wet roll is heavier, can leak through shared areas and traps odour during transport." },
+    { q: "How should I roll an outdoor rug?", a: "Roll the dry rug with its dirtiest face inward, keep the roll even and secure it with two wide straps rather than thin cord." },
+    { q: "What if the rubber backing is crumbling?", a: "Lift it slowly, contain loose flakes and declare the damage. Do not shake the rug over a balcony, corridor or garden." },
+    { q: "Can a mouldy outdoor rug be donated?", a: "No. A rug with active mould, persistent odour or a failing backing is not suitable for donation and should be kept away from clean textiles." },
+  ],
+  finalThoughts: [["The cleanest outdoor-rug removal happens before the roll is made. Check the underside, remove grit, dry the material and size the route; the secured roll can then leave without spreading sand, water or damaged backing through the property."]],
+  cta: { heading: "Book a Pickup", paragraphs: [["WhatsApp Us photos of the rug, backing and route, plus its flat and rolled dimensions, to discuss collection."]] },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: ["outdoor-furniture-removal-dubai", "carpet-removal-dubai", "balcony-junk-removal-dubai"],
+};
+
+export const gardenStatueRemovalDubai: BlogPost = {
+  slug: "garden-statue-removal-dubai",
+  title: "Garden Statue Removal Dubai: Portable Outdoor Ornaments",
+  excerpt:
+    "Remove portable garden statues and outdoor ornaments in Dubai by checking their base, material, weight, weak points and route before lifting.",
+  seoTitle: "Garden Statue Removal Dubai | Outdoor Ornament Pickup",
+  seoDescription:
+    "Prepare a portable garden statue for removal in Dubai. Check fixed bases, hidden weight, fragile sections and access before arranging ornament collection.",
+  featuredImage: "/blog/garden-statue-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Weathered resin crane statue and small cast-stone garden lantern standing on padded blankets in a Dubai courtyard",
+  category: "Junk Removal",
+  tags: ["garden statue removal Dubai", "outdoor ornament disposal", "garden sculpture collection"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-06",
+  updatedAt: "2026-11-06",
+  intro:
+    "A portable garden statue may be hollow resin, solid stone, cast metal or a mixture that hides its true balance. Removal in Dubai starts by separating loose ornaments from fixed landscape features, then checking weight, cracks and a route that can support the load. This guide explains how to prepare decorative outdoor pieces without damaging them or the property.",
+  quickAnswer:
+    "Garden statue removal in Dubai is suitable for loose, portable outdoor ornaments whose material, dimensions and condition are known. Check that the base is not anchored, drain hollow pieces, protect narrow necks and projecting details, and plan a stable two-person or trolley route. Fixed masonry features require a different contractor.",
+  body: [
+    { kind: "h2", text: "Confirm the Ornament Is Portable" },
+    {
+      kind: "p",
+      spans: [
+        "A portable ornament stands loose on paving, soil or its own separate plinth. Check around the full base for grout, anchor rods, adhesive, cables, water pipes or a base built into the landscaping. Do not twist or lever a piece to discover whether it is fixed because the base may crack before the attachment becomes visible.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fountains connected to water or power, statues bonded to masonry and ornaments integrated into walls fall outside ordinary junk collection. A loose pump-free ornament can be assessed once the owner confirms it is theirs to remove and no service runs through it.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Material", "Hidden risk", "Handling clue"],
+      rows: [
+        ["Resin or fibreglass", "Hollow shell and brittle projections", "Lift from the broad base"],
+        ["Cast stone or concrete", "High weight in a small footprint", "Use a rated trolley"],
+        ["Ceramic or terracotta", "Hairline cracks and sharp breakage", "Pad every contact point"],
+        ["Cast metal", "Dense base and corrosion", "Declare weight and loose parts"],
+        ["Mixed-material ornament", "Uneven balance and hidden fasteners", "Photograph every side"],
+      ],
+      caption: "A statue's appearance gives only a rough idea of its weight and weak points.",
+    },
+    { kind: "h2", text: "Work Out the Weight Without a Test Lift" },
+    {
+      kind: "p",
+      spans: [
+        "Look for a maker's label, hollow access hole or separate base, then ask how the piece was installed. A small cast-stone lantern can outweigh a much taller resin bird. Soil packed inside a hollow base and rain or irrigation water can add more weight than the original product specification suggests.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        { label: "Hollow shell", text: "Listen for trapped water and check whether the drain opening is clear." },
+        { label: "Solid casting", text: "Assume dense weight and arrange equipment rather than testing it by hand." },
+        { label: "Separate plinth", text: "Treat the statue and plinth as two loads only if they detach without force." },
+        { label: "Unknown construction", text: "Send dimensions and four-sided photos so the lift can be planned conservatively." },
+      ],
+    },
+    { kind: "h2", text: "Inspect Cracks and Protect Weak Details" },
+    {
+      kind: "p",
+      spans: [
+        "Examine necks, wings, arms, fins, lamp roofs and the join between the figure and its base. Dubai heat and repeated wetting can open old repairs or make resin brittle. Mark cracks with removable tape nearby, but do not tape directly across flaking paint or a delicate finish.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/garden-statue-removal-dubai-protect-weak-points.webp",
+      alt: "Gloved worker wrapping the neck and base of a weathered crane garden statue with padded blankets and straps",
+      caption:
+        "Support the broad base and pad narrow projections; decorative necks and wings are not carrying handles.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Remove loose hats, trays, lantern tops or detachable ornaments.",
+        "Bag small pins and fittings with a label for the matching piece.",
+        "Wrap projecting details without using them as strap anchors.",
+        "Keep each statue upright when its design is top-heavy.",
+        "Photograph existing chips so they are not mistaken for transit damage.",
+      ],
+    },
+    { kind: "h2", text: "How to Prepare a Garden Statue for Removal" },
+    {
+      kind: "ol",
+      items: [
+        "Confirm ownership and that the entire base is loose.",
+        "Disconnect nothing; fixed power, lighting or water needs the relevant contractor.",
+        "Remove soil, nesting material and loose decorative parts by hand.",
+        "Drain clean trapped water through the designed opening and let the piece dry.",
+        "Record height, widest point, base footprint and known weight.",
+        "Pad fragile sections and place small pieces in a labelled container.",
+        "Clear a level route before any lift begins.",
+      ],
+    },
+    { kind: "h2", text: "Plan a Stable Route and Trolley Position" },
+    {
+      kind: "p",
+      spans: [
+        "A trolley needs firm, level ground and enough room to sit beside the broadest face. Gravel, lawn, stepping stones and thresholds can make a short garden carry harder than a longer paved route. Protect tiles from grit beneath a dense base and avoid rolling a heavy ornament over irrigation covers.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Measure side gates and turns as well as the ornament. In townhouse and villa communities, keep shared paths open and confirm service access before arrival. Apartment balconies add lift dimensions, corridor corners and building booking windows to the plan.",
+      ],
+    },
+    { kind: "h2", text: "Reuse, Repair or Material Sorting" },
+    {
+      kind: "p",
+      spans: [
+        "An intact ornament may suit reuse when its finish, stability and subject still appeal to another owner. Repair is a specialist decision for valuable, sentimental or fragile pieces; a removal crew should not attempt cosmetic restoration. Broken resin, ceramic, metal and cast-stone items need to be declared accurately because they are not one interchangeable material.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep soil, plants, pumps, lamps and cables separate from the decorative body. If an entire courtyard is being cleared, list each ornament alongside planters and ",
+        { text: "portable garden furniture", href: "/blog/outdoor-furniture-removal-dubai" },
+        " rather than describing the job as one pile of garden waste.",
+      ],
+    },
+    { kind: "h2", text: "Details a Collection Team Needs" },
+    {
+      kind: "p",
+      spans: [
+        "Send full views from four sides, close views of the base and cracks, dimensions and a route video or photos. State the material, whether the piece sounds hollow, the floor level and any steps or soft ground. These details help a ",
+        { text: "junk removal team", href: "/services/junk-removal-dubai" },
+        " plan padding, people and moving equipment.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Confirm the statue is loose and free from power, water, grout and anchor rods.",
+    "Do not estimate weight from height; small solid castings can be the heaviest pieces.",
+    "Protect narrow details and lift from the broad structural base.",
+    "Plan trolley access across firm ground and declare every step or threshold.",
+  ],
+  faqs: [
+    { q: "Can you remove a heavy garden statue in Dubai?", a: "Yes, when it is fully detached and its material, dimensions, condition and access are known. Dense pieces may need extra people or a suitable trolley." },
+    { q: "Can a statue cemented to the ground be collected?", a: "Not as a loose junk item. A bonded or anchored statue must be detached by the appropriate contractor before collection is assessed." },
+    { q: "How can I tell whether a statue is solid or hollow?", a: "Check labels, access holes and installation records, and compare the sound across the shell. Do not drill, strike or test-lift an unknown piece." },
+    { q: "Should I wrap a fragile garden ornament myself?", a: "You may loosely pad delicate projections, but do not hide cracks or use narrow parts as strap points. Send unwrapped condition photos first." },
+    { q: "Can a garden fountain statue go in the same collection?", a: "Only if it is a loose decorative piece with no fixed water or electrical connection. A connected fountain needs proper disconnection before removal." },
+    { q: "Can broken garden statues be recycled?", a: "It depends on the material and contamination. Keep resin, metal, ceramic and cast-stone pieces identified rather than mixing fragments into one unlabelled load." },
+  ],
+  finalThoughts: [["A safe statue removal begins at the base, not the most convenient-looking handhold. Confirm it is portable, understand the material, protect weak details and build the route around the true weight of the piece."]],
+  cta: { heading: "Speak With Our Team", paragraphs: [["WhatsApp Us four-sided photos, base details, measurements and route images to plan collection of loose outdoor ornaments."]] },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: ["portable-garden-fountain-removal-dubai", "plant-pot-and-planter-disposal-dubai", "outdoor-furniture-removal-dubai"],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  gardenBenchRemovalDubai,
+  outdoorRugDisposalDubai,
+  gardenStatueRemovalDubai,
   storageTrunkRemovalDubai,
   gardenChairRemovalDubai,
   clothesRailDisposalDubai,

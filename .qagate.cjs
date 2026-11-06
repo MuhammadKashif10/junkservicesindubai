@@ -13,6 +13,9 @@ const SLUGS = [
   "compost-bin-disposal-dubai",
   "portable-garden-fountain-removal-dubai",
   "garden-sprayer-disposal-dubai",
+  "garden-bench-removal-dubai",
+  "outdoor-rug-disposal-dubai",
+  "garden-statue-removal-dubai",
 ];
 
 const SOURCE_IDS = {};
