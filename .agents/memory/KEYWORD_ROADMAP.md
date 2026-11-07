@@ -32,10 +32,10 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 599                                                                                                |
-| Published                                                | 341                                                                                                |
+| Total tracked keywords                                   | 602                                                                                                |
+| Published                                                | 344                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 56.9%                                                                                              |
+| Completion percentage                                    | 57.1%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
@@ -2811,6 +2811,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 596→599, published 338→341, remaining unchanged at 258, completion 56.7%→56.9%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-11-07** — Published supplementary ART-342 `freestanding-hammock-disposal-dubai`, ART-343 `garden-trellis-and-arch-removal-dubai` and ART-344 `bird-bath-removal-dubai`, all dated on the authoring date and added as Published Keywords rows #100–#102.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so the supplementary outdoor-item sequence continues. Exact keywords plus removal, disposal, collection and pickup variants were checked across blog, service and area content. Hammocks appeared only as incidental items attached to play structures, while garden trellises, arches and bird baths had no prior title, slug, tag or heading ownership.
+  - **Distinct intent:** ART-342 owns loose freestanding hammock fabric and stand preparation. ART-343 owns loose trellis panels and portable arches after plant and service separation. ART-344 owns dry portable bird baths and designed bowl-and-pedestal separation. Fixed anchors, fences, pergolas, plumbing, powered fountains and masonry work remain outside loose-item collection.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1400×788 WebPs at quality 82.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 599→602, published 341→344, remaining unchanged at 258, completion 56.9%→57.1%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -3034,6 +3041,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 97  | garden bench removal dubai | Cluster 02 | Published (added 2026-11-06 as ART-339 `garden-bench-removal-dubai`; owns freestanding outdoor benches, anchor checks, weather damage, cushion separation, designed-part dismantling and long-frame access) |
 | 98  | outdoor rug disposal dubai | Cluster 06 | Published (added 2026-11-06 as ART-340 `outdoor-rug-disposal-dubai`; owns patio and balcony rug underside checks, sand removal, dry rolling, contamination boundaries and long-roll access) |
 | 99  | garden statue removal dubai | Cluster 06 | Published (added 2026-11-06 as ART-341 `garden-statue-removal-dubai`; owns portable outdoor ornaments, fixed-base checks, hidden weight, fragile projections and padded trolley handling) |
+| 100 | freestanding hammock disposal dubai | Cluster 02 | Published (added 2026-11-07 as ART-342 `freestanding-hammock-disposal-dubai`; owns loose hammock beds and stands, tension release, dry textile preparation, hook containment, designed joints and long-frame access) |
+| 101 | garden trellis removal dubai | Cluster 02 | Published (added 2026-11-07 as ART-343 `garden-trellis-and-arch-removal-dubai`; owns loose lattice panels and portable arches, plant separation, anchor checks, retained hardware and long-section access) |
+| 102 | bird bath removal dubai | Cluster 06 | Published (added 2026-11-07 as ART-344 `bird-bath-removal-dubai`; owns portable bird baths, controlled emptying, hidden-anchor checks, dense material handling and designed bowl-and-pedestal separation) |
 
 ---
 

@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 341               |
-| Published Articles                                         | 341               |
+| Total Articles                                             | 344               |
+| Published Articles                                         | 344               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -391,6 +391,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-339 | garden bench removal dubai | garden-bench-removal-dubai | C02 (supplementary) | Published | 2026-11-06 | 2026-11-06 | 935 |
 | ART-340 | outdoor rug disposal dubai | outdoor-rug-disposal-dubai | C06 (supplementary) | Published | 2026-11-06 | 2026-11-06 | 897 |
 | ART-341 | garden statue removal dubai | garden-statue-removal-dubai | C06 (supplementary) | Published | 2026-11-06 | 2026-11-06 | 939 |
+| ART-342 | freestanding hammock disposal dubai | freestanding-hammock-disposal-dubai | C02 (supplementary) | Published | 2026-11-07 | 2026-11-07 | 909 |
+| ART-343 | garden trellis removal dubai | garden-trellis-and-arch-removal-dubai | C02 (supplementary) | Published | 2026-11-07 | 2026-11-07 | 864 |
+| ART-344 | bird bath removal dubai | bird-bath-removal-dubai | C06 (supplementary) | Published | 2026-11-07 | 2026-11-07 | 958 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11779,6 +11782,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-313 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/plastic-storage-box-disposal-dubai-lid-and-condition-check.webp` | Gloved hands matching a lid to nested clear storage tubs beside stacked blue lids and a carton containing cracked plastic pieces |
 | ART-314 Featured | Priority 1 — built-in OpenAI image generation | `public/blog/mop-broom-and-cleaning-tool-disposal-dubai-featured.webp` | Dry mop, broom, dustpan, squeegee, scrub brushes and empty buckets sorted on a bright tiled utility-room floor |
 | ART-314 Inline | Priority 1 — built-in OpenAI image generation | `public/blog/mop-broom-and-cleaning-tool-disposal-dubai-dry-preparation.webp` | Gloved hands removing a dry mop head beside nested empty buckets, grouped brush heads and broom handles secured with a strap |
+
+### ART-342 — freestanding-hammock-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | freestanding hammock disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/freestanding-hammock-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-07 |
+| Last Updated Date | 2026-11-07 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/freestanding-hammock-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary item topic with no prior title, slug, tag or heading ownership. Owns loose freestanding hammock beds and stands: safe tension release, dry textile preparation, hook containment, designed-joint separation, corrosion checks and long-frame access. Fixed wall, ceiling, tree, pergola and ground anchors require separate removal first. |
+
+### ART-343 — garden-trellis-and-arch-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | garden trellis removal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/garden-trellis-and-arch-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-07 |
+| Last Updated Date | 2026-11-07 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/garden-trellis-and-arch-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary outdoor topic with no prior title, slug, tag or heading ownership. Owns loose lattice panels and portable arches: plant and irrigation separation, anchor checks, designed-fastener retention, weathered-material handling and long-section access. Fixed fencing, wall trellis, pergolas and concreted posts remain outside loose-item removal. |
+
+### ART-344 — bird-bath-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | bird bath removal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/bird-bath-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-07 |
+| Last Updated Date | 2026-11-07 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/bird-bath-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary outdoor topic with no prior title, slug, tag or heading ownership. Owns portable bird baths: controlled emptying, dry-bowl preparation, hidden-anchor checks, material and weight assessment, designed bowl-and-pedestal separation and padded access. Powered, plumbed, bonded or masonry features require proper disconnection or structural work first. |
+
+**QA Gate Result (§42) — ART-342/343/344:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-342/343/344:** Exactly 2 images per article, 6 files total. All six are original assets generated with the built-in OpenAI image-generation tool (Priority 1), visually inspected, then converted through `sharp` to 1400×788 WebP at quality 82. No stock image or existing site image was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-342 Featured | Empty freestanding hammock frame with dry folded fabric | Priority 1, built-in OpenAI image generation; original asset | `public/blog/freestanding-hammock-disposal-dubai-featured.webp` | Empty curved black hammock stand with folded beige fabric and loose hooks on a Dubai villa patio | `freestanding-hammock-disposal-dubai-featured.webp` |
+| ART-342 Inline | Hammock hooks and chain placed into a parts pouch | Priority 1, built-in OpenAI image generation; original asset | `public/blog/freestanding-hammock-disposal-dubai-hardware-and-fabric.webp` | Gloved hands placing hammock hooks and chain into a clear pouch beside dry folded fabric secured with a strap | `freestanding-hammock-disposal-dubai-hardware-and-fabric.webp` |
+| ART-343 Featured | Disassembled portable arch and loose timber trellis panels | Priority 1, built-in OpenAI image generation; original asset | `public/blog/garden-trellis-and-arch-removal-dubai-featured.webp` | Disassembled black metal garden arch and two loose wooden trellis panels with bagged hardware on a Dubai villa path | `garden-trellis-and-arch-removal-dubai-featured.webp` |
+| ART-343 Inline | Designed trellis and arch fasteners retained in a pouch | Priority 1, built-in OpenAI image generation; original asset | `public/blog/garden-trellis-and-arch-removal-dubai-hardware.webp` | Gloved hands sealing bolts and nuts in a clear pouch beside weathered timber lattice and black metal garden arch sections | `garden-trellis-and-arch-removal-dubai-hardware.webp` |
+| ART-344 Featured | Dry two-piece cast-stone bird bath on padding | Priority 1, built-in OpenAI image generation; original asset | `public/blog/bird-bath-removal-dubai-featured.webp` | Empty weathered cast-stone bird bath bowl on a moving blanket beside its detached pedestal in a Dubai courtyard | `bird-bath-removal-dubai-featured.webp` |
+| ART-344 Inline | Underside locating socket checked beside the pedestal | Priority 1, built-in OpenAI image generation; original asset | `public/blog/bird-bath-removal-dubai-underside-check.webp` | Gloved worker checking the dry underside socket of a weathered bird bath bowl beside its pedestal on a padded blanket | `bird-bath-removal-dubai-underside-check.webp` |
 
 ## Notable Findings
 

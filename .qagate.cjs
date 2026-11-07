@@ -7,15 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "childrens-playhouse-removal-dubai",
-  "outdoor-storage-box-removal-dubai",
-  "sandpit-disposal-dubai",
-  "compost-bin-disposal-dubai",
-  "portable-garden-fountain-removal-dubai",
-  "garden-sprayer-disposal-dubai",
-  "garden-bench-removal-dubai",
-  "outdoor-rug-disposal-dubai",
-  "garden-statue-removal-dubai",
+  "freestanding-hammock-disposal-dubai",
+  "garden-trellis-and-arch-removal-dubai",
+  "bird-bath-removal-dubai",
 ];
 
 const SOURCE_IDS = {};
