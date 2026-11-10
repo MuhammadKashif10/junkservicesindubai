@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 602                                                                                                |
-| Published                                                | 344                                                                                                |
+| Total tracked keywords                                   | 605                                                                                                |
+| Published                                                | 347                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 57.1%                                                                                              |
+| Completion percentage                                    | 57.4%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 341 ÷ 599. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-06.
+Completion % = Published ÷ (Published + Remaining) = 347 ÷ 605. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-10.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2817,6 +2817,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total. All were generated as original assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1400×788 WebPs at quality 82.
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 599→602, published 341→344, remaining unchanged at 258, completion 56.9%→57.1%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-11-10** — Published supplementary ART-345 `clothes-hanger-disposal-dubai`, ART-346 `laundry-basket-and-hamper-disposal-dubai` and ART-347 `food-storage-container-disposal-dubai`, all dated **2026-11-09** at the owner's instruction (recorded as a §35 exception in `ARTICLE_REGISTRY.md`), and added as Published Keywords rows #103–#105.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, and the owner ruled out outsourced images with no generation tool in session, so topics were chosen to fit the existing image pool. Exact keywords plus removal, disposal, collection and recycling variants were checked across blog, service and area content. Hangers and laundry baskets appeared only as list items in ART-294 and as steps in the clothes-rail and wardrobe articles; food containers appeared only in passing in recycling and decluttering articles. None had title, slug, tag or heading ownership.
+  - **Distinct intent:** ART-345 owns hangers as objects, not the rail or wardrobe. ART-346 owns laundry baskets and hampers, not rigid storage tubs (ART-313). ART-347 owns food containers, not cookware (ART-306), crockery (ART-305) or non-food storage tubs.
+  - **Images:** exactly 2 per article, 6 total, re-encoded from unused local pool files under the owner's reuse override. Provenance under ART-345/346/347 in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 602→605, published 344→347, remaining unchanged at 258, completion 57.1%→57.4%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3044,6 +3050,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 100 | freestanding hammock disposal dubai | Cluster 02 | Published (added 2026-11-07 as ART-342 `freestanding-hammock-disposal-dubai`; owns loose hammock beds and stands, tension release, dry textile preparation, hook containment, designed joints and long-frame access) |
 | 101 | garden trellis removal dubai | Cluster 02 | Published (added 2026-11-07 as ART-343 `garden-trellis-and-arch-removal-dubai`; owns loose lattice panels and portable arches, plant separation, anchor checks, retained hardware and long-section access) |
 | 102 | bird bath removal dubai | Cluster 06 | Published (added 2026-11-07 as ART-344 `bird-bath-removal-dubai`; owns portable bird baths, controlled emptying, hidden-anchor checks, dense material handling and designed bowl-and-pedestal separation) |
+| 103 | clothes hanger disposal dubai | Cluster 06 | Published (added 2026-11-10 as ART-345 `clothes-hanger-disposal-dubai`, owner-dated 2026-11-09; owns hangers as objects: material sorting, laundry returns, reuse sets and bundling for collection) |
+| 104 | laundry basket disposal dubai | Cluster 06 | Published (added 2026-11-10 as ART-346 `laundry-basket-and-hamper-disposal-dubai`, owner-dated 2026-11-09; owns laundry baskets, wicker hampers, fabric bins and sorters: drying, mould checks, liners and nesting) |
+| 105 | food storage container disposal dubai | Cluster 06 | Published (added 2026-11-10 as ART-347 `food-storage-container-disposal-dubai`, owner-dated 2026-11-09; owns food containers: lid matching, material sorting, heat-resistant glass, steel tiffins and residue cleaning) |
 
 ---
 

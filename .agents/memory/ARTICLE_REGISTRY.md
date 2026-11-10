@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 344               |
-| Published Articles                                         | 344               |
+| Total Articles                                             | 347               |
+| Published Articles                                         | 347               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 341 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **77** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 341 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 347 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **83** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 341 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -394,6 +394,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-342 | freestanding hammock disposal dubai | freestanding-hammock-disposal-dubai | C02 (supplementary) | Published | 2026-11-07 | 2026-11-07 | 909 |
 | ART-343 | garden trellis removal dubai | garden-trellis-and-arch-removal-dubai | C02 (supplementary) | Published | 2026-11-07 | 2026-11-07 | 864 |
 | ART-344 | bird bath removal dubai | bird-bath-removal-dubai | C06 (supplementary) | Published | 2026-11-07 | 2026-11-07 | 958 |
+| ART-345 | clothes hanger disposal dubai | clothes-hanger-disposal-dubai | C06 (supplementary) | Published | 2026-11-09 | 2026-11-09 | 1,052 |
+| ART-346 | laundry basket disposal dubai | laundry-basket-and-hamper-disposal-dubai | C06 (supplementary) | Published | 2026-11-09 | 2026-11-09 | 890 |
+| ART-347 | food storage container disposal dubai | food-storage-container-disposal-dubai | C06 (supplementary) | Published | 2026-11-09 | 2026-11-09 | 957 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11843,6 +11846,69 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-343 Inline | Designed trellis and arch fasteners retained in a pouch | Priority 1, built-in OpenAI image generation; original asset | `public/blog/garden-trellis-and-arch-removal-dubai-hardware.webp` | Gloved hands sealing bolts and nuts in a clear pouch beside weathered timber lattice and black metal garden arch sections | `garden-trellis-and-arch-removal-dubai-hardware.webp` |
 | ART-344 Featured | Dry two-piece cast-stone bird bath on padding | Priority 1, built-in OpenAI image generation; original asset | `public/blog/bird-bath-removal-dubai-featured.webp` | Empty weathered cast-stone bird bath bowl on a moving blanket beside its detached pedestal in a Dubai courtyard | `bird-bath-removal-dubai-featured.webp` |
 | ART-344 Inline | Underside locating socket checked beside the pedestal | Priority 1, built-in OpenAI image generation; original asset | `public/blog/bird-bath-removal-dubai-underside-check.webp` | Gloved worker checking the dry underside socket of a weathered bird bath bowl beside its pedestal on a padded blanket | `bird-bath-removal-dubai-underside-check.webp` |
+
+### ART-345 — clothes-hanger-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | clothes hanger disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/clothes-hanger-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-09 |
+| Last Updated Date | 2026-11-09 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/clothes-hanger-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary household-item topic with no prior title, slug, tag or heading ownership (hangers appeared only as list items in ART-294 and as a removal step in the clothes-rail and wardrobe articles). Owns hangers as the object: material sorting (wire, plastic, wood, velvet, mixed), laundry returns, reuse sets, bundling hooks for collection and move-out timing. The rail or wardrobe itself stays with `clothes-rail-disposal-dubai` and `wardrobe-removal-dubai`. |
+
+### ART-346 — laundry-basket-and-hamper-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | laundry basket disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/laundry-basket-and-hamper-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-09 |
+| Last Updated Date | 2026-11-09 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/laundry-basket-and-hamper-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary household-item topic with no prior title, slug, tag or heading ownership (laundry baskets appeared only as a list item in ART-294). Owns freestanding laundry baskets, wicker hampers, fabric bins and sorters: forgotten-item checks, drying in humidity, mould checks, liner separation, rubbish-chute warning and nesting for collection. Rigid storage tubs stay with ART-313 `plastic-storage-box-disposal-dubai`. |
+
+### ART-347 — food-storage-container-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | food storage container disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/food-storage-container-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-09 |
+| Last Updated Date | 2026-11-09 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/food-storage-container-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary kitchen-item topic with no prior title, slug, tag or heading ownership (food containers appeared only in passing in recycling and decluttering articles). Owns food containers: lid matching, material sorting, heat-resistant glass kept out of the jar stream, steel tiffin recovery, residue cleaning and volume clear-outs. Pots and pans stay with ART-306 `cookware-disposal-dubai`, plates and glasses with ART-305 `crockery-and-glassware-disposal-dubai`, and non-food storage tubs with ART-313. |
+
+**Publication date exception — ART-345/346/347:** these three carry an owner-specified `publishedAt`/`updatedAt` of **2026-11-09** ("date should be ; 09/11/26", read as DD/MM/YY in line with the owner's earlier 25/07/2026 instruction). The authoring session ran on **2026-11-10**. This is a recorded owner exception to `ARTICLE_STANDARDS.md` §35, not a precedent, in the same way as Notable Finding #10.
+
+**QA Gate Result (§42) — ART-345/346/347:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-345/346/347:** Exactly 2 images per article, 6 files total. **Owner image-reuse override** ("do not outsource the images ,use the images from available resources"): no image-generation tool was available in this session and the owner ruled out external sourcing, so all six were **re-encoded** from existing `public/blog/` files via `sharp` (16:9 crop, resized to 1280×720, WebP q84) to new slug-based filenames, with fresh alt text describing what each image literally shows. Each local source was checked against this registry first and had not been used as an override source before. `hoarder-house-clearance-dubai-overflowing-laundry.webp` was rejected because ART-294 had already reused it, and `clothes-rail-disposal-dubai-wardrobe-sort.webp` / `bedroom-clearance-dubai-clothes-and-hangers.webp` were rejected as the same photograph. Note for later batches: `wardrobe-removal-dubai-wardrobe-contents.webp` shows a man painting a wall, so its alt text is wrong. These six assets bring the outstanding override count to **ninety**; replace them when image generation is available.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-345 Featured | Black wire hangers bunched on an emptied wardrobe rail | Owner override, local re-encode (no generation tool; outsourcing ruled out) | `house-clearance-checklist-dubai-featured.webp` | `public/blog/clothes-hanger-disposal-dubai-featured.webp` | Row of empty black wire coat hangers bunched on a wardrobe rail with one patterned dress still hanging below | `clothes-hanger-disposal-dubai-featured.webp` |
+| ART-345 Inline | Close-up of wooden hangers holding garments | Owner override, local re-encode | `decluttering-a-small-apartment-dubai-organized-closet.webp` | `public/blog/clothes-hanger-disposal-dubai-wooden-hangers.webp` | Close-up of light wooden hangers on a wardrobe rail holding dark striped and denim garments | `clothes-hanger-disposal-dubai-wooden-hangers.webp` |
+| ART-346 Featured | Garment being placed into a wicker basket on a coffee table | Owner override, local re-encode | `hoarding-vs-clutter-difference-ordinary-clutter.webp` | `public/blog/laundry-basket-and-hamper-disposal-dubai-featured.webp` | Person placing a grey knit garment into a rectangular wicker basket on a living-room coffee table beside a pile of letters | `laundry-basket-and-hamper-disposal-dubai-featured.webp` |
+| ART-346 Inline | Two grey fabric bins with blocks and clothes | Owner override, local re-encode | `how-to-declutter-with-kids-at-home-dubai-sorting.webp` | `public/blog/laundry-basket-and-hamper-disposal-dubai-fabric-hampers.webp` | Two open grey fabric storage bins on a light wooden floor, one holding wooden blocks and the other folded clothes and a soft toy | `laundry-basket-and-hamper-disposal-dubai-fabric-hampers.webp` |
+| ART-347 Featured | Stacked labelled glass meal containers on a counter | Owner override, local re-encode | `ramadan-and-eid-waste-disposal-tips-storage.webp` | `public/blog/food-storage-container-disposal-dubai-featured.webp` | Stacked glass meal containers with handwritten labels on a bright kitchen counter beside cloth tote bags and a compost caddy | `food-storage-container-disposal-dubai-featured.webp` |
+| ART-347 Inline | Plastic container rinsed under a tap | Owner override, local re-encode | `recycling-contamination-how-to-avoid-preparation.webp` | `public/blog/food-storage-container-disposal-dubai-rinse-and-dry.webp` | Hands rinsing a clear plastic food container under a running tap beside drying containers, a steel can and flattened cardboard | `food-storage-container-disposal-dubai-rinse-and-dry.webp` |
 
 ## Notable Findings
 
