@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 605                                                                                                |
-| Published                                                | 347                                                                                                |
+| Total tracked keywords                                   | 608                                                                                                |
+| Published                                                | 350                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 57.4%                                                                                              |
+| Completion percentage                                    | 57.6%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 347 ÷ 605. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-10.
+Completion % = Published ÷ (Published + Remaining) = 350 ÷ 608. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-10.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2823,6 +2823,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, re-encoded from unused local pool files under the owner's reuse override. Provenance under ART-345/346/347 in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 602→605, published 344→347, remaining unchanged at 258, completion 57.1%→57.4%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-11-10 (second batch)** — Published supplementary ART-348 `ring-binder-and-lever-arch-file-disposal-dubai`, ART-349 `wheelie-bin-and-dustbin-disposal-dubai` and ART-350 `massage-table-disposal-dubai`, dated on the authoring date (owner-specified 10/11/26, which matches the session date), and added as Published Keywords rows #106–#108.
+  - **Selection reasoning:** the tracked roadmap remains exhausted and the owner again ruled out outsourced images with no generation tool in session, so topics were chosen to fit unused images in the local pool. Exact keywords plus removal, disposal, collection and recycling variants were checked across blog, service and area content: binders had 14 passing mentions, wheelie bins appeared only in bin-usage articles, and "massage table" had zero mentions. None had title, slug, tag or heading ownership.
+  - **Distinct intent:** ART-348 owns the binder object, not document retention or shredding (paperwork and data-destruction articles). ART-349 owns disposing of a household bin, not how to use bins (ART-165 and the bin-explainer articles). ART-350 owns single tables and couches from homes and small studios, not salon or clinic fit-outs (ART-118, ART-119) or massage chairs (ART-275).
+  - **Images:** exactly 2 per article, 6 total, re-encoded from unused local pool files under the owner's reuse override. Provenance under ART-348/349/350 in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 605→608, published 347→350, remaining unchanged at 258, completion 57.4%→57.6%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3053,6 +3059,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 103 | clothes hanger disposal dubai | Cluster 06 | Published (added 2026-11-10 as ART-345 `clothes-hanger-disposal-dubai`, owner-dated 2026-11-09; owns hangers as objects: material sorting, laundry returns, reuse sets and bundling for collection) |
 | 104 | laundry basket disposal dubai | Cluster 06 | Published (added 2026-11-10 as ART-346 `laundry-basket-and-hamper-disposal-dubai`, owner-dated 2026-11-09; owns laundry baskets, wicker hampers, fabric bins and sorters: drying, mould checks, liners and nesting) |
 | 105 | food storage container disposal dubai | Cluster 06 | Published (added 2026-11-10 as ART-347 `food-storage-container-disposal-dubai`, owner-dated 2026-11-09; owns food containers: lid matching, material sorting, heat-resistant glass, steel tiffins and residue cleaning) |
+| 106 | ring binder disposal dubai | Cluster 06 | Published (added 2026-11-10 as ART-348 `ring-binder-and-lever-arch-file-disposal-dubai`; owns binders and lever arch files: emptying, confidential paper, mixed-material handling and reuse) |
+| 107 | wheelie bin disposal dubai | Cluster 06 | Published (added 2026-11-10 as ART-349 `wheelie-bin-and-dustbin-disposal-dubai`; owns disposing of the bin itself: provider-bin ownership check, sensor-bin batteries, cleaning and collection) |
+| 108 | massage table disposal dubai | Cluster 02 | Published (added 2026-11-10 as ART-350 `massage-table-disposal-dubai`; owns portable folding tables and electric treatment couches leaving homes and small studios) |
 
 ---
 

@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 347               |
-| Published Articles                                         | 347               |
+| Total Articles                                             | 350               |
+| Published Articles                                         | 350               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 347 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **83** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 341 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 350 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **86** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 341 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -397,6 +397,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-345 | clothes hanger disposal dubai | clothes-hanger-disposal-dubai | C06 (supplementary) | Published | 2026-11-09 | 2026-11-09 | 1,052 |
 | ART-346 | laundry basket disposal dubai | laundry-basket-and-hamper-disposal-dubai | C06 (supplementary) | Published | 2026-11-09 | 2026-11-09 | 890 |
 | ART-347 | food storage container disposal dubai | food-storage-container-disposal-dubai | C06 (supplementary) | Published | 2026-11-09 | 2026-11-09 | 957 |
+| ART-348 | ring binder disposal dubai | ring-binder-and-lever-arch-file-disposal-dubai | C06 (supplementary) | Published | 2026-11-10 | 2026-11-10 | 864 |
+| ART-349 | wheelie bin disposal dubai | wheelie-bin-and-dustbin-disposal-dubai | C06 (supplementary) | Published | 2026-11-10 | 2026-11-10 | 897 |
+| ART-350 | massage table disposal dubai | massage-table-disposal-dubai | C02 (supplementary) | Published | 2026-11-10 | 2026-11-10 | 920 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11909,6 +11912,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-346 Inline | Two grey fabric bins with blocks and clothes | Owner override, local re-encode | `how-to-declutter-with-kids-at-home-dubai-sorting.webp` | `public/blog/laundry-basket-and-hamper-disposal-dubai-fabric-hampers.webp` | Two open grey fabric storage bins on a light wooden floor, one holding wooden blocks and the other folded clothes and a soft toy | `laundry-basket-and-hamper-disposal-dubai-fabric-hampers.webp` |
 | ART-347 Featured | Stacked labelled glass meal containers on a counter | Owner override, local re-encode | `ramadan-and-eid-waste-disposal-tips-storage.webp` | `public/blog/food-storage-container-disposal-dubai-featured.webp` | Stacked glass meal containers with handwritten labels on a bright kitchen counter beside cloth tote bags and a compost caddy | `food-storage-container-disposal-dubai-featured.webp` |
 | ART-347 Inline | Plastic container rinsed under a tap | Owner override, local re-encode | `recycling-contamination-how-to-avoid-preparation.webp` | `public/blog/food-storage-container-disposal-dubai-rinse-and-dry.webp` | Hands rinsing a clear plastic food container under a running tap beside drying containers, a steel can and flattened cardboard | `food-storage-container-disposal-dubai-rinse-and-dry.webp` |
+
+### ART-348 — ring-binder-and-lever-arch-file-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | ring binder disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/ring-binder-and-lever-arch-file-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-10 |
+| Last Updated Date | 2026-11-10 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/ring-binder-and-lever-arch-file-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary item topic with no prior title, slug, tag or heading ownership (binders appeared only in passing in paperwork and office articles). Owns binders and lever arch files as objects: emptying and original-document checks, confidential paper routed to shredding, mixed-material construction, reuse criteria and boxed collection. Document retention and secure destruction stay with `decluttering-paperwork-and-documents-dubai` and `data-destruction-office-electronics-dubai`; filing cabinets with ART-114; loose paper with `paper-recycling-dubai`. |
+
+### ART-349 — wheelie-bin-and-dustbin-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | wheelie bin disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/wheelie-bin-and-dustbin-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-10 |
+| Last Updated Date | 2026-11-10 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/wheelie-bin-and-dustbin-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary item topic with no prior title, slug, tag or heading ownership. Existing bin articles (ART-165 villa collection guide, colour-coded bins, apartment recycling bins, bin-room etiquette) cover using bins; this one owns disposing of the bin itself: provider-bin ownership check, bin types and materials, sensor-bin batteries, cleaning without building drains, reuse and collection instead of leaving it at the bin point. No authority or contractor is named and no ownership rule is stated as law. |
+
+### ART-350 — massage-table-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | massage table disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/massage-table-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-10 |
+| Last Updated Date | 2026-11-10 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/massage-table-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary furniture topic with zero prior mentions of "massage table". Owns single portable folding tables and electric or hydraulic treatment couches leaving homes and small studios: hygiene and oil cleaning, accessory separation, hinge and tension-cable securing, lowering and unplugging electric couches, weight and access. Commercial fit-outs stay with ART-118 salon/spa and ART-119 clinic articles; massage chairs with ART-275. |
+
+**QA Gate Result (§42) — ART-348/349/350:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-348/349/350:** Exactly 2 images per article, 6 files total. **Owner image-reuse override** ("do not outsource the images ,use the images from available resources"): no image-generation tool was available and the owner ruled out external sourcing, so all six were **re-encoded** from existing `public/blog/` files via `sharp` (16:9 crop, resized to 1280×720, WebP q84) to new slug-based filenames, with fresh alt text describing what each image literally shows. Each source filename was grepped across this whole registry first and had not been reused by any other article. These six bring the outstanding override count to **ninety-six**; replace them when image generation is available.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-348 Featured | Calculator and notebook resting on a yellow lever arch file | Owner override, local re-encode (no generation tool; outsourcing ruled out) | `end-of-tenancy-clearance-cost-dubai-calculator-notebook.webp` (portrait, lower band cropped) | `public/blog/ring-binder-and-lever-arch-file-disposal-dubai-featured.webp` | Hand holding a black desk calculator over an open grid notebook resting on a yellow lever arch file with its metal ring visible | `ring-binder-and-lever-arch-file-disposal-dubai-featured.webp` |
+| ART-348 Inline | Woman sorting pages into a tray beside green binders | Owner override, local re-encode | `decluttering-paperwork-and-documents-dubai-featured.webp` | `public/blog/ring-binder-and-lever-arch-file-disposal-dubai-empty-and-sort.webp` | Woman reading a printed page while sorting paper into a wooden tray at a dining table beside a stack of green binders | `ring-binder-and-lever-arch-file-disposal-dubai-empty-and-sort.webp` |
+| ART-349 Featured | Four coloured wheelie bins against a grey wall | Owner override, local re-encode | `garbage-collection-dubai-featured.webp` | `public/blog/wheelie-bin-and-dustbin-disposal-dubai-featured.webp` | Yellow, blue, red and green wheelie bins with closed lids standing in a row against a grey wall on a paved pavement | `wheelie-bin-and-dustbin-disposal-dubai-featured.webp` |
+| ART-349 Inline | Kerbside wheelie bins on a residential street | Owner override, local re-encode | `dubai-villa-waste-collection-guide-featured.webp` | `public/blog/wheelie-bin-and-dustbin-disposal-dubai-kerbside-bins.webp` | Black and blue wheelie bins lined up on a pavement beside a hedge and fence on a quiet tree-lined residential street | `wheelie-bin-and-dustbin-disposal-dubai-kerbside-bins.webp` |
+| ART-350 Featured | Portable massage table with face cradle and folded blanket | Owner override, local re-encode | `salon-and-spa-clearance-dubai-treatment-room.webp` | `public/blog/massage-table-disposal-dubai-featured.webp` | Portable massage table with a face cradle and white cover, a folded tan blanket on top, standing in a wood-floored treatment room | `massage-table-disposal-dubai-featured.webp` |
+| ART-350 Inline | Electric treatment couch on a pedestal base | Owner override, local re-encode | `clinic-furniture-disposal-dubai-treatment-couch.webp` | `public/blog/massage-table-disposal-dubai-electric-couch.webp` | Electric treatment couch with a cream padded top on a black pedestal base, its control cable trailing across a tiled floor | `massage-table-disposal-dubai-electric-couch.webp` |
 
 ## Notable Findings
 

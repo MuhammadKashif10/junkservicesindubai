@@ -10774,7 +10774,694 @@ export const foodStorageContainerDisposalDubai: BlogPost = {
   ],
 };
 
+export const ringBinderAndLeverArchFileDisposalDubai: BlogPost = {
+  slug: "ring-binder-and-lever-arch-file-disposal-dubai",
+  title: "Ring Binder and Lever Arch File Disposal Dubai: A Guide",
+  excerpt:
+    "How to empty, sort and clear old ring binders and lever arch files in a Dubai home or office, including confidential paper, metal mechanisms and reuse.",
+  seoTitle: "Ring Binder Disposal Dubai | Lever Arch File Clear-Out",
+  seoDescription:
+    "Clear old ring binders and lever arch files in Dubai. Empty and shred confidential paper, keep metal mechanisms intact, reuse sound files and book collection.",
+  featuredImage: "/blog/ring-binder-and-lever-arch-file-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Hand holding a black desk calculator over an open grid notebook resting on a yellow lever arch file with its metal ring visible",
+  category: "Waste Disposal",
+  tags: ["ring binder disposal Dubai", "lever arch file recycling", "office file clear-out"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-10",
+  updatedAt: "2026-11-10",
+  intro:
+    "Old ring binders and lever arch files fill shelves in Dubai homes and offices long after their contents stop mattering, and they are awkward to throw away because each one combines paper, board, plastic and steel. This guide explains how to empty them safely, deal with confidential pages, decide which files are worth reusing and prepare the rest for collection.",
+  quickAnswer:
+    "For ring binder and lever arch file disposal in Dubai, remove every page first and send confidential paper to shredding rather than the bin. Reuse sound binders, keep the metal mechanism attached to its board, and bundle damaged files flat for collection. Empty binders are mixed-material items, so check before placing them in paper recycling.",
+  body: [
+    { kind: "h2", text: "Why Binders Are Harder to Dispose of Than Paper" },
+    {
+      kind: "p",
+      spans: [
+        "A binder looks like stationery, but it is a composite item. Most have a board core wrapped in polypropylene or printed paper, with a steel ring or lever mechanism riveted through the spine. Paper recycling expects loose paper and card, so a whole binder is usually a contaminant there.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Volume is the other problem. A lever arch file full of paper can weigh two to three kilograms, and a shelf of thirty becomes a heavy, slippery load. Offices in Business Bay, DIFC and JLT often find hundreds during a move, alongside archive boxes and ",
+        { text: "filing cabinets", href: "/blog/filing-cabinet-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Empty Every File and Check the Paper" },
+    {
+      kind: "p",
+      spans: [
+        "Open each binder and take out every sheet, divider and plastic pocket before deciding anything else. Files from a home office, a closed business or a family member's papers can hold passports, tenancy contracts, bank statements, salary slips and medical reports. Nothing confidential should leave in a binder bound for disposal.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Open the ring or lever mechanism and lift out the full stack of pages.",
+        "Flick through for originals such as certificates, contracts and passports.",
+        "Separate confidential pages for shredding or secure destruction.",
+        "Pull out plastic punched pockets, which do not belong with paper.",
+        "Put ordinary, non-sensitive paper into a paper recycling bag.",
+        "Close the empty mechanism so the rings or lever cannot snap shut on fingers.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/ring-binder-and-lever-arch-file-disposal-dubai-empty-and-sort.webp",
+      alt: "Woman reading a printed page while sorting paper into a wooden tray at a dining table beside a stack of green binders",
+      caption:
+        "Sorting pages out of a file before it leaves is where original documents and confidential records get caught.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Business records may carry legal retention periods, so check with your accountant or company owner before clearing an office archive. The ",
+        {
+          text: "paperwork decluttering guide",
+          href: "/blog/decluttering-paperwork-and-documents-dubai",
+        },
+        " covers what households usually keep, and the ",
+        {
+          text: "office data destruction guide",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " covers secure handling for business information.",
+      ],
+    },
+    { kind: "h2", text: "Which Files Can Be Reused" },
+    {
+      kind: "p",
+      spans: [
+        "An empty lever arch file with a working mechanism and an intact spine is still a useful office item. Schools, small businesses, community groups and new residents setting up a home office will often take matched sets, especially when old labels are removed.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Rings that close evenly and do not cross over each other.",
+        "A lever that clamps the compressor bar firmly.",
+        "Covers without splits, water damage or peeling plastic.",
+        "Spine labels removed or covered with a blank label.",
+        "Files grouped by size and colour in tied bundles.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Files with bent rings, broken levers or swollen board from damp storage are not worth passing on. Storerooms and villa garages in Dubai summers can soften board covers and make old binders smell musty, and those belong in the disposal group.",
+      ],
+    },
+    { kind: "h2", text: "Sort Files by Construction" },
+    {
+      kind: "table",
+      headers: ["File type", "Materials", "Preparation"],
+      rows: [
+        [
+          "Board lever arch file",
+          "Board, paper or plastic cover, steel lever",
+          "Keep whole and bundle flat",
+        ],
+        ["Polypropylene ring binder", "Plastic sheet, steel rings", "Keep whole, reuse if sound"],
+        [
+          "Display book with pockets",
+          "Plastic cover and pockets",
+          "Empty pockets, treat as plastic waste",
+        ],
+        [
+          "Card folders and wallets",
+          "Card only, sometimes elastic",
+          "Paper recycling once empty and dry",
+        ],
+        ["Archive boxes", "Corrugated card", "Flatten for cardboard recycling"],
+      ],
+      caption: "Only all-card items belong in paper recycling once they are empty.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not pry the metal mechanism off the board to separate it. The rivets leave sharp edges, the springs can snap, and the time spent rarely changes the outcome. Keep the binder whole and let the receiving point handle it. Plain card folders and boxes can go with ",
+        { text: "paper and cardboard recycling", href: "/blog/paper-recycling-dubai" },
+        " once they are empty.",
+      ],
+    },
+    { kind: "h2", text: "Preparing Binders for Collection" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Home office",
+          text: "A few empty binders can go out with other household junk in one bag or box.",
+        },
+        {
+          label: "Small office",
+          text: "Stack empty files flat in boxes of fifteen to twenty so each box stays liftable.",
+        },
+        {
+          label: "Full archive clear-out",
+          text: "Keep shredding sacks, recycling bags and empty binders in separate labelled groups.",
+        },
+        {
+          label: "Business closure",
+          text: "Confirm who authorises disposal of company records before anything is boxed.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Office towers usually need a service lift booking and a loading bay slot for larger clear-outs, so share the box count when booking. Empty binders fit easily alongside desks, chairs and storage in an ",
+        { text: "office clearance", href: "/blog/office-clearance-dubai" },
+        " or a smaller ",
+        { text: "junk removal collection", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Empty every binder and check for original documents first.",
+    "Shred confidential pages instead of binning them.",
+    "Reuse files with working mechanisms and intact covers.",
+    "Keep mechanisms attached and bundle damaged files flat.",
+  ],
+  faqs: [
+    {
+      q: "Can ring binders go in paper recycling in Dubai?",
+      a: "Not as a whole. Most binders combine board, plastic and a steel mechanism, which makes them a contaminant in paper recycling. Empty them and handle the binder as a mixed-material item.",
+    },
+    {
+      q: "Should I remove the metal rings from a binder before disposal?",
+      a: "No. Prying the mechanism off leaves sharp rivets and can release the springs. Keep the binder whole and let the collection route deal with the metal.",
+    },
+    {
+      q: "What should I do with the papers inside old lever arch files?",
+      a: "Check them for originals, shred anything confidential and put ordinary paper into paper recycling. Remove plastic punched pockets first, because they do not belong with paper.",
+    },
+    {
+      q: "Can I donate used lever arch files?",
+      a: "Yes, when the mechanism works, the cover is intact and old labels are removed. Schools, small businesses and community groups often take matched sets.",
+    },
+    {
+      q: "How many binders fit in one box for collection?",
+      a: "Around fifteen to twenty empty binders stacked flat keeps a standard box liftable. Full binders are much heavier, so empty them before boxing.",
+    },
+    {
+      q: "Do you collect binders during an office clearance?",
+      a: "Yes. Empty binders, archive boxes and storage furniture can leave together in one planned collection once confidential paper has been dealt with separately.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A binder becomes easy to clear once its pages are out and checked. Protect anything confidential, pass on the files that still work and keep the rest whole and boxed so they leave in one trip with the rest of the office or home clear-out.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "WhatsApp Us the number of boxes and any furniture leaving with your old files, and we will plan the collection around your building's access.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+  ],
+  relatedArticles: [
+    "decluttering-paperwork-and-documents-dubai",
+    "filing-cabinet-disposal-dubai",
+    "paper-recycling-dubai",
+  ],
+};
+
+export const wheelieBinAndDustbinDisposalDubai: BlogPost = {
+  slug: "wheelie-bin-and-dustbin-disposal-dubai",
+  title: "Wheelie Bin and Dustbin Disposal Dubai: Old Bins Explained",
+  excerpt:
+    "How to get rid of an old wheelie bin, kitchen pedal bin or outdoor dustbin in Dubai, starting with who owns it and how to clean it before collection.",
+  seoTitle: "Wheelie Bin Disposal Dubai | Old Dustbins and Pedal Bins",
+  seoDescription:
+    "Dispose of an old wheelie bin or dustbin in Dubai. Confirm the bin is yours, empty and clean it, remove sensor batteries and add it to a planned collection.",
+  featuredImage: "/blog/wheelie-bin-and-dustbin-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Yellow, blue, red and green wheelie bins with closed lids standing in a row against a grey wall on a paved pavement",
+  category: "Waste Disposal",
+  tags: ["wheelie bin disposal Dubai", "old dustbin removal", "pedal bin disposal"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-10",
+  updatedAt: "2026-11-10",
+  intro:
+    "Replacing a bin is easy; getting rid of the old one is less obvious, because the rubbish truck takes what is inside it, not the bin itself. This guide explains how Dubai residents can confirm an old bin is theirs to remove, clean it so it does not smell in the heat, deal with sensor bins and hard plastic, and arrange collection.",
+  quickAnswer:
+    "For wheelie bin and dustbin disposal in Dubai, first confirm the bin belongs to you rather than your building, community or waste contractor. Empty, rinse and dry it, remove batteries from sensor bins and liners from pedal bins, then nest smaller bins together. Add old bins to a planned collection rather than leaving them beside communal containers.",
+  body: [
+    { kind: "h2", text: "Check Who Owns the Bin First" },
+    {
+      kind: "p",
+      spans: [
+        "Many outdoor bins in Dubai villa communities are supplied and serviced by the community, the developer or a waste contractor, and they stay with the property. Removing one can leave the house without collection and may be treated as taking someone else's equipment. Check before an old wheelie bin goes anywhere.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Look for a contractor logo, serial number, house number or barcode on the body or lid.",
+        "Check the tenancy inventory or handover notes for listed bins.",
+        "Ask the community management office if the bin was there when you moved in.",
+        "Report a cracked provider bin for replacement rather than disposing of it.",
+        "Treat bins you bought yourself, such as kitchen, bathroom and extra garden bins, as yours to clear.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tenants in Arabian Ranches, The Springs, DAMAC Hills or Mudon should be especially careful at move-out, because a missing provider bin can show up on the final inspection. The ",
+        { text: "villa waste collection guide", href: "/blog/dubai-villa-waste-collection-guide" },
+        " explains how kerbside bins are normally used.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/wheelie-bin-and-dustbin-disposal-dubai-kerbside-bins.webp",
+      alt: "Black and blue wheelie bins lined up on a pavement beside a hedge and fence on a quiet tree-lined residential street",
+      caption:
+        "Kerbside bins that carry a provider's marking usually stay with the house, even when they look worn.",
+    },
+    { kind: "h2", text: "Types of Household Bin and What They Are Made Of" },
+    {
+      kind: "table",
+      headers: ["Bin type", "Typical material", "What to remove first"],
+      rows: [
+        [
+          "Wheelie bin",
+          "Rigid moulded plastic with axle and wheels",
+          "All waste and loose residue",
+        ],
+        [
+          "Kitchen pedal bin",
+          "Steel or plastic body, plastic inner bucket",
+          "Inner bucket and liner",
+        ],
+        [
+          "Sensor or touchless bin",
+          "Steel or plastic body with motorised lid",
+          "Batteries or charging unit",
+        ],
+        [
+          "Recycling sorter bin",
+          "Plastic compartments in a frame",
+          "Each compartment and its contents",
+        ],
+        [
+          "Bathroom or office bin",
+          "Small plastic, wire mesh or steel",
+          "Liner and any sharp waste",
+        ],
+      ],
+      caption: "The material and any electronics decide how a bin is handled after collection.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Sensor bins contain a small motor, circuit board and batteries, so they belong with small electrical waste once the batteries are out. Take loose batteries to a ",
+        { text: "battery drop-off point", href: "/blog/battery-disposal-dubai" },
+        " rather than leaving them in the bin. Steel pedal bins can go to metal recovery, while cracked plastic wheelie bins are bulky rigid plastic and need a route that accepts them.",
+      ],
+    },
+    { kind: "h2", text: "Empty, Clean and Dry the Bin" },
+    {
+      kind: "p",
+      spans: [
+        "An old bin always holds more than it appears to. Liquid collects under the inner bucket, food residue sticks to the base, and in Dubai heat a bin that has sat closed for a few days draws flies and ants. Clean it before it shares a vehicle with other items.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Empty any remaining waste into a sealed bag for normal collection.",
+        "Take out inner buckets, liners, deodoriser pads and filters.",
+        "Rinse the inside with water and a little detergent, then drain it fully.",
+        "Leave the bin upside down in shade to dry.",
+        "Wipe the lid hinges and pedal so nothing drips during the carry.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Avoid hosing out a wheelie bin over a balcony or into a building drain. Use a villa garden drain or the area your community allows for washing. If the bin held paint, oil or chemicals, read the ",
+        {
+          text: "household hazardous waste guide",
+          href: "/blog/hazardous-household-waste-disposal-dubai",
+        },
+        " before rinsing it.",
+      ],
+    },
+    { kind: "h2", text: "Can an Old Bin Be Reused?" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Garden storage",
+          text: "A sound wheelie bin can hold potting soil, sand or garden tools in a villa yard.",
+        },
+        {
+          label: "Second room bin",
+          text: "A clean pedal bin often moves to a store room, garage or maid's room.",
+        },
+        {
+          label: "Neighbours and community groups",
+          text: "Clean bins in working order are easy to give away during move-out season.",
+        },
+        {
+          label: "Not reusable",
+          text: "Cracked bodies, broken axles, lids that will not close and bins that still smell.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bins used for nappies, pet waste or medical waste should not be offered on, even after cleaning. Bag them and declare them when booking.",
+      ],
+    },
+    { kind: "h2", text: "Arrange Collection Instead of Leaving It Out" },
+    {
+      kind: "p",
+      spans: [
+        "An old bin left beside the communal containers is often ignored by the regular rubbish round because it looks like part of the collection point, and it can sit there for weeks. The guide on ",
+        {
+          text: "leaving items by the bin",
+          href: "/blog/can-i-leave-furniture-by-the-bin-dubai",
+        },
+        " explains why that causes problems in Dubai communities.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Nest smaller bins inside each other, tape any loose lids shut, and add them to a planned ",
+        { text: "junk removal collection", href: "/services/junk-removal-dubai" },
+        " with garage, garden or kitchen items. Mention whether any bin is a provider bin you are returning rather than disposing of, so it is not loaded by mistake.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Confirm the bin is yours, not the community's or contractor's.",
+    "Empty, rinse and dry every bin before collection.",
+    "Take batteries out of sensor bins and drop them off separately.",
+    "Book a collection instead of leaving old bins at the bin point.",
+  ],
+  faqs: [
+    {
+      q: "Can I throw away the wheelie bin that came with my villa?",
+      a: "Usually not. Bins supplied by the community, developer or waste contractor normally stay with the property. Report a damaged one for replacement instead of disposing of it.",
+    },
+    {
+      q: "Will the rubbish truck take my old dustbin?",
+      a: "Not reliably. Regular rounds empty bins rather than collect them, so an old bin left out tends to stay put. Book a collection or use an accepted bulky-item route.",
+    },
+    {
+      q: "How do I dispose of a sensor bin?",
+      a: "Remove the batteries or charging unit first and drop the batteries at a collection point. The bin itself contains a small motor and circuit board, so it goes with small electrical waste.",
+    },
+    {
+      q: "Do I need to clean a bin before it is collected?",
+      a: "Yes. Empty it, rinse out residue and let it dry fully in shade. A dirty bin smells quickly in Dubai heat and can contaminate other items in the load.",
+    },
+    {
+      q: "Can a cracked wheelie bin be recycled?",
+      a: "Sometimes, as rigid plastic, but it is not accepted in household recycling bins. Clean it and ask the collector about the route for bulky hard plastic.",
+    },
+    {
+      q: "What should I do with a pedal bin's inner bucket?",
+      a: "Take it out, clean it and keep it with the outer bin if both are leaving. If the steel body is going to metal recovery, the plastic bucket is separated from it.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An old bin is only yours to throw away if you bought it, so start with ownership. After that, a clean, dry, empty bin with its batteries removed is a quick addition to any planned pickup.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us a photo of the bins you are replacing and any garage or garden items leaving with them, and we will add them to a planned collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "DAMAC Hills", slug: "damac-hills" },
+    { anchor: "Mudon", slug: "mudon" },
+  ],
+  relatedArticles: [
+    "dubai-villa-waste-collection-guide",
+    "can-i-leave-furniture-by-the-bin-dubai",
+    "colour-coded-bins-in-dubai-explained",
+  ],
+};
+
+export const massageTableDisposalDubai: BlogPost = {
+  slug: "massage-table-disposal-dubai",
+  title: "Massage Table Disposal Dubai: Portable and Electric Couches",
+  excerpt:
+    "How to prepare a folding massage table or electric treatment couch for removal from a Dubai home or small studio, with hygiene, hinge and motor checks.",
+  seoTitle: "Massage Table Disposal Dubai | Folding & Electric Couches",
+  seoDescription:
+    "Remove an old massage table in Dubai safely. Clean the vinyl, lock folding hinges, lower and unplug electric couches, separate the face cradle and book pickup.",
+  featuredImage: "/blog/massage-table-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Portable massage table with a face cradle and white cover, a folded tan blanket on top, standing in a wood-floored treatment room",
+  category: "Furniture Removal",
+  tags: [
+    "massage table disposal Dubai",
+    "treatment couch removal",
+    "folding massage bed collection",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-10",
+  updatedAt: "2026-11-10",
+  intro:
+    "A massage table is longer and heavier than it looks, and the two main types need different preparation: portable tables fold on spring-loaded hinges, while electric treatment couches carry motors, control cables and a heavy steel base. This guide explains how mobile therapists, home studios and households in Dubai can clean, secure and arrange collection for either type.",
+  quickAnswer:
+    "For massage table disposal in Dubai, strip and clean the table, then remove the face cradle, armrests and accessories. Fold a portable table and fasten its locking straps. For an electric couch, lower it fully, unplug it and coil the cable and foot control. Share the length, weight and access route when booking collection.",
+  body: [
+    { kind: "h2", text: "Portable Table or Electric Couch?" },
+    {
+      kind: "p",
+      spans: [
+        "Portable massage tables fold in half and usually weigh 10 to 18 kilograms, with wooden or aluminium legs and cable supports underneath. Electric treatment couches do not fold, use one or more motors to change height and back angle, and can weigh well over 80 kilograms on a steel pedestal base.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Folding wooden table",
+          text: "Light but long, with hinges and tension cables that can snap open if unsecured.",
+        },
+        {
+          label: "Folding aluminium table",
+          text: "Lighter still, with telescopic legs that must be locked or retracted.",
+        },
+        {
+          label: "Hydraulic couch",
+          text: "Pump-operated height with a heavy base and possible fluid in the pump.",
+        },
+        {
+          label: "Electric couch",
+          text: "Motors, control box, mains cable and hand or foot control.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Commercial spa and clinic fit-outs are covered in the ",
+        { text: "salon and spa clearance guide", href: "/blog/salon-and-spa-clearance-dubai" },
+        " and the ",
+        { text: "clinic furniture guide", href: "/blog/clinic-furniture-disposal-dubai" },
+        ". This guide focuses on single tables leaving a home, a villa studio or a small therapy room. Massage chairs are covered separately in the ",
+        { text: "massage chair removal guide", href: "/blog/massage-chair-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Clean and Strip the Table" },
+    {
+      kind: "p",
+      spans: [
+        "Treatment tables come into close contact with skin and oils, so hygiene matters before collection and before any reuse. Remove every textile, then clean the vinyl or PU surface so it is dry and not sticky from massage oil.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Take off sheets, towels, fitted covers and fleece pads for washing or textile disposal.",
+        "Remove the face cradle, cushion, armrest sling and side extensions.",
+        "Wipe the upholstery with a suitable cleaner to remove oil residue.",
+        "Check for tears, cracked vinyl and exposed foam, and photograph them.",
+        "Bag small accessories together and tape the bag to the table frame.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Massage oil on vinyl makes a table slippery to grip and can stain other items in a vehicle. In Dubai heat, oil residue also turns tacky inside a closed storeroom. A dry, clean surface is safer to carry and makes reuse possible.",
+      ],
+    },
+    { kind: "h2", text: "Secure a Folding Table for Carrying" },
+    {
+      kind: "p",
+      spans: [
+        "Fold the table along its centre hinge with the upholstery facing inward. Retract or lock any adjustable legs, then fasten the built-in latch and carry straps. If the latch is broken, wrap two straps around the folded table so the halves cannot swing open in a lift or stairwell.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Check the tension cables underneath are not frayed before folding.",
+        "Keep fingers clear of the hinge as the halves close.",
+        "Store the face cradle in the carry case or a separate bag.",
+        "Carry the folded table on its edge, not flat, through doorways.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/massage-table-disposal-dubai-electric-couch.webp",
+      alt: "Electric treatment couch with a cream padded top on a black pedestal base, its control cable trailing across a tiled floor",
+      caption:
+        "An electric couch needs lowering, unplugging and a cable tidy before it is moved, and its pedestal base sets the real weight.",
+    },
+    { kind: "h2", text: "Prepare an Electric or Hydraulic Couch" },
+    {
+      kind: "p",
+      spans: [
+        "Lower the couch to its minimum height and flatten the backrest while it still has power, then switch off and unplug it at the wall. Coil the mains cable and the foot or hand control and tape them to the base so they do not trail under a trolley wheel.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Part", "Check", "Why it matters"],
+      rows: [
+        ["Motors and control box", "Note make and voltage", "Electrical parts change the route"],
+        ["Hand or foot control", "Coil and tape to the base", "Prevents tripping and cable damage"],
+        ["Hydraulic pump", "Look for leaks under the base", "Fluid can stain floors and vehicles"],
+        [
+          "Castors or levelling feet",
+          "Lock castors before lifting",
+          "Stops the couch rolling on slopes",
+        ],
+        ["Total weight", "Check the maker's label or manual", "Sets crew size and lift use"],
+      ],
+      caption: "An electric couch is part furniture and part electrical equipment.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not try to unbolt the base or open the motor housing to reduce weight. Electric couches are built as one unit, and partial dismantling leaves sharp edges and loose wiring. The crew plans for the full weight instead.",
+      ],
+    },
+    { kind: "h2", text: "Reuse, Access and Collection in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "A clean portable table with sound hinges and intact upholstery often finds a buyer among students, mobile therapists and home fitness users. Electric couches in working order may suit a new clinic or studio. Tables with torn vinyl, failed motors or broken hinges are better treated as furniture and electrical waste.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Access shapes the job. A folding table fits most lifts in Dubai Marina towers, but an electric couch may need the service lift and a booked slot. Villa studios in Jumeirah and Umm Suqeim often sit in an annex or upstairs room, so send photos of the route as well as the table. Collection can then be planned as part of a wider ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " or a single-item pickup.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Strip, clean and dry the upholstery before collection.",
+    "Fold and strap portable tables so the hinges stay shut.",
+    "Lower, unplug and tidy the cables on electric couches.",
+    "Share weight, length and the access route when booking.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect a folding massage table from an apartment?",
+      a: "Yes. A folded portable table fits most passenger lifts once it is strapped shut. Share the folded size and the building's lift rules when booking.",
+    },
+    {
+      q: "How heavy is an electric massage couch?",
+      a: "Many electric treatment couches weigh well over 80 kilograms because of the steel base and motors. Check the maker's label or manual and include the figure when booking.",
+    },
+    {
+      q: "Should I clean a massage table before it is collected?",
+      a: "Yes. Remove all textiles and wipe oil from the vinyl so the surface is dry. A clean table is safer to grip and can be considered for reuse.",
+    },
+    {
+      q: "Can I sell or donate an old massage table in Dubai?",
+      a: "A clean table with working hinges and intact upholstery often sells or rehomes easily. Torn vinyl, frayed tension cables or failed motors usually mean disposal.",
+    },
+    {
+      q: "Do I need to dismantle an electric treatment couch?",
+      a: "No. Lower it, unplug it and secure the cables, but leave the base and motor housing intact. Partial dismantling creates sharp edges and loose wiring.",
+    },
+    {
+      q: "What happens to the motors in an electric couch?",
+      a: "They are handled as electrical waste, separate from the upholstery and frame where the receiving facility can do so. That is why the couch should be declared as electric when booking.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The type of table decides the preparation. A portable table needs cleaning and a secure fold, while an electric couch needs lowering, unplugging and an honest weight. Either way, a clean table with its accessories bagged leaves quickly and safely.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us a photo of the table, its folded or lowered size and the route out of your home or studio, and we will plan the pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Umm Suqeim", slug: "umm-suqeim" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "massage-chair-removal-dubai",
+    "salon-and-spa-clearance-dubai",
+    "clinic-furniture-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  ringBinderAndLeverArchFileDisposalDubai,
+  wheelieBinAndDustbinDisposalDubai,
+  massageTableDisposalDubai,
   clothesHangerDisposalDubai,
   laundryBasketAndHamperDisposalDubai,
   foodStorageContainerDisposalDubai,
