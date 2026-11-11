@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 608                                                                                                |
-| Published                                                | 350                                                                                                |
+| Total tracked keywords                                   | 611                                                                                                |
+| Published                                                | 353                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 57.6%                                                                                              |
+| Completion percentage                                    | 57.8%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 350 ÷ 608. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-10.
+Completion % = Published ÷ (Published + Remaining) = 353 ÷ 611. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-11.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2829,6 +2829,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, re-encoded from unused local pool files under the owner's reuse override. Provenance under ART-348/349/350 in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 605→608, published 347→350, remaining unchanged at 258, completion 57.4%→57.6%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-11-11** — Published supplementary ART-351 `desk-phone-and-landline-disposal-dubai`, ART-352 `decluttering-when-moving-in-together-dubai` and ART-353 `empty-nest-decluttering-dubai`, all dated on the authoring date, and added as Published Keywords rows #109–#111.
+  - **Selection reasoning:** the tracked roadmap remains exhausted and the owner again ruled out outsourced images with no generation tool in session, so the image pool was searched first and topics were fitted to it. A scripted ownership check (title, slug, tags, H2/H3, FAQ questions, group labels and first table column across all 350 posts) found zero ownership for "telephone", "desk phone", "moving in together", "two households" and "empty nest".
+  - **Rejected in the same sweep:** printer disposal (C03 #24, already blocked against ART-027/032) and photocopiers (H3s in the electronics articles); office pedestals (verbatim tag on `filing-cabinet-disposal-dubai`); armchairs and recliners (H3s in `sofa-removal-dubai`); headboards (title of `bed-removal-dubai`); office chairs (H2 in `chair-disposal-dubai`); kettles and toasters (`air-fryer-and-kitchen-gadget-disposal-dubai`); CRT screens (H3 in `tv-disposal-dubai`); move-in clearance (`dubai-disposal-guide-for-new-residents`); home safes and cables (no second usable image in the pool).
+  - **Distinct intent:** ART-351 owns handsets as objects: provider ownership, phone-system reset, cordless battery packs and the boundary with fixed wall jacks; mobiles stay with ART-146 and mixed office electronics with ART-027. ART-352 owns combining two households: two inventories, measuring, duplicate tests and two-lease timing; `downsizing-house-clearance-dubai` keeps one household moving smaller. ART-353 owns a grown child's room after they leave home: agreeing the plan with the child, send-on versus keep, school items and the room's next use; `decluttering-a-kids-room-dubai` keeps rooms still in daily use and `decluttering-sentimental-items-dubai` keeps the curation method.
+  - **Images:** exactly 2 per article, 6 total, re-encoded from unused local pool files under the owner's reuse override. Provenance under ART-351/352/353 in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 608→611, published 350→353, remaining unchanged at 258, completion 57.6%→57.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3062,6 +3069,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 106 | ring binder disposal dubai | Cluster 06 | Published (added 2026-11-10 as ART-348 `ring-binder-and-lever-arch-file-disposal-dubai`; owns binders and lever arch files: emptying, confidential paper, mixed-material handling and reuse) |
 | 107 | wheelie bin disposal dubai | Cluster 06 | Published (added 2026-11-10 as ART-349 `wheelie-bin-and-dustbin-disposal-dubai`; owns disposing of the bin itself: provider-bin ownership check, sensor-bin batteries, cleaning and collection) |
 | 108 | massage table disposal dubai | Cluster 02 | Published (added 2026-11-10 as ART-350 `massage-table-disposal-dubai`; owns portable folding tables and electric treatment couches leaving homes and small studios) |
+| 109 | desk phone disposal dubai | Cluster 03 | Published (added 2026-11-11 as ART-351 `desk-phone-and-landline-disposal-dubai`; owns IP, system, cordless and conference handsets: provider ownership, reset, battery packs and fixed-wiring boundary) |
+| 110 | decluttering when moving in together dubai | Cluster 08 | Published (added 2026-11-11 as ART-352 `decluttering-when-moving-in-together-dubai`; owns combining two households: inventories, measuring, duplicate tests and two-lease timing) |
+| 111 | empty nest decluttering dubai | Cluster 08 | Published (added 2026-11-11 as ART-353 `empty-nest-decluttering-dubai`; owns clearing a grown child's room after they leave home: agreed plan, send-on decisions, school items and next use) |
 
 ---
 

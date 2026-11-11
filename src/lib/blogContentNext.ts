@@ -11458,7 +11458,723 @@ export const massageTableDisposalDubai: BlogPost = {
   ],
 };
 
+export const deskPhoneAndLandlineDisposalDubai: BlogPost = {
+  slug: "desk-phone-and-landline-disposal-dubai",
+  title: "Desk Phone and Landline Disposal Dubai: Handsets and Bases",
+  excerpt:
+    "How Dubai offices and households can check ownership, clear stored settings and separate batteries before old desk phones and landline handsets are collected.",
+  seoTitle: "Desk Phone Disposal Dubai | IP, Cordless & Landline Handsets",
+  seoDescription:
+    "Dispose of old desk phones and landline handsets in Dubai properly. Check who owns them, reset stored settings, bag cordless batteries and book a collection.",
+  featuredImage: "/blog/desk-phone-and-landline-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Gloved clearance worker holding a black desk phone above labelled donation and recycle bins while colleagues sort office items beside a tower window",
+  category: "Guides",
+  tags: ["desk phone disposal Dubai", "landline phone disposal", "IP phone recycling"],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-11",
+  updatedAt: "2026-11-11",
+  intro:
+    "Old desk phones and home landline handsets are small, but they raise three questions that bigger items do not: who owns them, what they still store and which batteries sit inside. This guide explains how Dubai offices and households can answer each one, prepare the handsets and send them to an electronics recovery route instead of the bin.",
+  quickAnswer:
+    "For desk phone disposal in Dubai, first confirm the handsets are yours and not rented from a telecom or phone-system provider. Ask IT to remove each phone from the system and factory reset it. Take battery packs out of cordless handsets, bundle cables and power adapters, then book collection as electronic waste.",
+  body: [
+    { kind: "h2", text: "Which Phones This Guide Covers" },
+    {
+      kind: "p",
+      spans: [
+        "Most phones that turn up in a clear-out fall into four groups. Each one has different parts to separate and a different chance of reuse.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "IP desk phone",
+          text: "Network handset with a screen, often powered through the data cable from the office network switch.",
+        },
+        {
+          label: "Digital or analogue desk phone",
+          text: "Older system handset tied to a phone exchange, with a coiled cord and sometimes a separate power adapter.",
+        },
+        {
+          label: "Cordless home phone",
+          text: "Base station plus one or more handsets, each with a rechargeable battery pack.",
+        },
+        {
+          label: "Conference phone",
+          text: "Flat speakerphone for meeting rooms, sometimes with extension microphones and its own power supply.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Mobile phones are covered in the ",
+        { text: "mobile phone recycling guide", href: "/blog/mobile-phone-recycling-dubai" },
+        ". Computers, screens and the wider mix of office equipment sit in the ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        ". This guide stays with the handsets, bases and speakerphones themselves.",
+      ],
+    },
+    { kind: "h2", text: "Check Who Owns the Handsets" },
+    {
+      kind: "p",
+      spans: [
+        "Many Dubai businesses rent their handsets as part of a hosted phone system or a telecom package, so the phones on the desks may not be the company's to dispose of. Check the contract or ask the provider before anything leaves the office. Provider-owned equipment usually has to be returned, and missing hardware can be charged for.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Home landlines raise the same question on a smaller scale. The cordless phone is normally the household's own, but the router or fibre box it plugs into often belongs to the internet provider. Keep that box aside for return and send only the phone set for collection.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Look for an asset tag or provider label on the base of each handset.",
+        "Check the phone-system contract for rental or return terms.",
+        "Count handsets against the provider's equipment list.",
+        "Set aside routers, fibre boxes and set-top boxes that belong to a provider.",
+      ],
+    },
+    { kind: "h2", text: "Clear Stored Settings and Data" },
+    {
+      kind: "p",
+      spans: [
+        "A desk phone stores far less than a laptop, but it is not empty. Handsets can hold a local contact directory, recent call lists and the login details that connect them to the phone system. Voicemail and call recordings usually live on the system or the provider's platform rather than the handset.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Ask IT or the provider to remove each extension from the phone system first.",
+        "Run the factory reset from the handset menu or the system's admin panel.",
+        "Delete local contacts and call history on cordless home handsets.",
+        "Close or transfer the phone-system account so recordings follow your own retention policy.",
+        "Peel off labels showing extension numbers, names or direct lines.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "When drives, call recorders or servers are leaving at the same time, the ",
+        {
+          text: "data destruction guide for office electronics",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " explains the wider process and the records worth keeping.",
+      ],
+    },
+    { kind: "h2", text: "Separate Batteries, Cords and Power Adapters" },
+    {
+      kind: "p",
+      spans: [
+        "Cordless handsets run on rechargeable battery packs, usually small nickel-metal hydride packs that clip in behind a cover. Take them out, tape the terminals and route them with other household batteries, as set out in the ",
+        { text: "battery disposal guide", href: "/blog/battery-disposal-dubai" },
+        ". A swollen or leaking pack goes into its own bag and should be mentioned when booking.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/desk-phone-and-landline-disposal-dubai-corded-handset.webp",
+      alt: "Cream corded telephone on an empty wooden shelf, its cord hanging down beside pulled-out drawers and a white wooden chair",
+      caption:
+        "An old corded phone left in an emptied cupboard: the coiled cord and line lead should travel with the base, not be cut off.",
+    },
+    {
+      kind: "table",
+      headers: ["Part", "What to do", "Why"],
+      rows: [
+        [
+          "Cordless battery pack",
+          "Remove, tape the terminals, bag separately",
+          "Batteries follow their own recovery route",
+        ],
+        [
+          "Handset cord and line lead",
+          "Coil and keep with the phone",
+          "Loose cords tangle other electronics in transit",
+        ],
+        ["Power adapter", "Bundle with its own handset", "A matched set has a better chance of reuse"],
+        [
+          "Expansion modules and headsets",
+          "Pack with the handset they came from",
+          "Small parts get lost in a mixed bag",
+        ],
+        ["Wall jacks and building cabling", "Leave in place", "Fixed wiring is part of the building"],
+      ],
+      caption: "Keep matched parts together and leave anything fixed to the wall alone.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "IP phones powered from the network often have no adapter at all, which is normal. Do not cut cords off to save space. A complete handset with its own lead is easier to test, reuse or recycle.",
+      ],
+    },
+    { kind: "h2", text: "Reuse, Recycling and Office Moves in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "Working IP phones of a current model can find a second life with a small business on the same type of system. Many handsets are locked to one platform, though, and have little value elsewhere. Old analogue sets, cordless phones with worn batteries and conference units with failed microphones are better treated as electronic waste, where the plastics, circuit boards and copper can be recovered.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Timing matters in a tower. In Business Bay, DIFC and JLT, phones usually leave alongside desks and screens during a move or downsizing, boxed by floor and taken down in the same service-lift slot. Plan them into an ",
+        { text: "office relocation clearance", href: "/blog/office-relocation-junk-removal-dubai" },
+        " rather than a separate trip. Households can add a cordless set to any ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " pickup.",
+      ],
+    },
+    { kind: "h2", text: "Packing Phones for Collection" },
+    {
+      kind: "ul",
+      items: [
+        "Pack handsets upright in a carton with their cords coiled beside them.",
+        "Label each carton with the floor or room it came from.",
+        "Keep provider-owned equipment in a separate, marked box.",
+        "Note the number of handsets, bases and conference units when booking.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A carton of handsets is light but fragile. Screens crack when phones are stacked loose under heavier items. A tidy, counted box lets the crew load it last and keep it on top.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Confirm the handsets are yours before disposal, because many are rented.",
+    "Remove each phone from the system and factory reset it.",
+    "Bag cordless battery packs separately with taped terminals.",
+    "Keep cords and adapters with their handsets and leave wall jacks in place.",
+  ],
+  faqs: [
+    {
+      q: "Can old office desk phones be recycled in Dubai?",
+      a: "Yes. Desk phones are electronic waste, and their plastics, circuit boards and copper can be recovered. Remove them from the phone system, reset them and book them as electronics rather than general waste.",
+    },
+    {
+      q: "Do I need to return rented desk phones to the provider?",
+      a: "Usually, yes. Handsets supplied under a hosted phone system or telecom package often remain the provider's property. Check the contract before disposal, because unreturned equipment can be charged for.",
+    },
+    {
+      q: "Do desk phones store personal data?",
+      a: "They can hold contacts, call lists and system login details, while voicemail and recordings usually sit on the phone system. Remove each extension from the system and factory reset the handset before it leaves.",
+    },
+    {
+      q: "What should I do with cordless phone batteries?",
+      a: "Remove the rechargeable pack, tape its terminals and keep it in a separate bag for battery recycling. Mention any swollen or leaking pack when booking the collection.",
+    },
+    {
+      q: "Will the crew remove phone sockets and cabling?",
+      a: "No. Wall jacks, floor boxes and building cabling are part of the property and stay in place. The collection covers loose handsets, bases, adapters and conference units.",
+    },
+    {
+      q: "Can a few home phones be collected with other household items?",
+      a: "Yes. A cordless set or an old corded phone can join any household junk pickup, as long as the batteries are bagged separately and any provider-owned router is kept aside.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An old phone is quick to collect once three checks are done: ownership, stored settings and batteries. Settle those, keep each handset with its own cord and adapter, and the whole batch can go to electronic recovery in one trip.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us the number of handsets, bases and conference units, plus the floor and access details, and we will plan the collection alongside any other office or household items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+  ],
+  relatedArticles: [
+    "electronics-disposal-dubai",
+    "data-destruction-office-electronics-dubai",
+    "mobile-phone-recycling-dubai",
+  ],
+};
+
+export const declutteringWhenMovingInTogetherDubai: BlogPost = {
+  slug: "decluttering-when-moving-in-together-dubai",
+  title: "Decluttering When Moving In Together in Dubai: Two Homes, One Lease",
+  excerpt:
+    "A practical way for couples and friends combining two Dubai homes to sort duplicates, measure the shared space and clear what neither of them will keep.",
+  seoTitle: "Moving In Together Dubai | Decluttering Two Households",
+  seoDescription:
+    "Combine two Dubai homes without paying to move duplicates. Compare furniture, measure the new space, time the sale around both leases and arrange collection.",
+  featuredImage: "/blog/decluttering-when-moving-in-together-dubai-featured.webp",
+  featuredImageAlt:
+    "Couple unpacking moving boxes in a new apartment kitchen, one writing on a box while the other unwraps an item from bubble wrap",
+  category: "Guides",
+  tags: [
+    "decluttering when moving in together",
+    "merging two households Dubai",
+    "combining furniture",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-11",
+  updatedAt: "2026-11-11",
+  intro:
+    "When two people combine homes in Dubai, the new apartment or villa rarely has room for two sofas, two beds and two sets of kitchen kit. This guide shows how to compare duplicates fairly, measure the shared space and clear what neither of you will keep before the movers are booked. It also covers timing the clear-out around two leases that end on different dates.",
+  quickAnswer:
+    "When moving in together in Dubai, list both households' furniture and kitchen items, then measure the new home before deciding. Keep the better piece of each duplicate by condition and fit, not by owner. Sell or donate the rest early, and book collection for what remains before the earlier lease ends, so nothing is moved twice.",
+  body: [
+    { kind: "h2", text: "Start With Two Inventories, Not One Pile" },
+    {
+      kind: "p",
+      spans: [
+        "Each person lists what they own before anything is packed. A shared spreadsheet or notes app with three columns is enough: item, size and condition. The list turns a vague sense of having too much into a clear count of duplicates.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Large furniture",
+          text: "Beds, sofas, wardrobes, dining sets and desks, where only one of each usually fits.",
+        },
+        {
+          label: "Appliances",
+          text: "Washing machines, fridges, microwaves and kettles, which a landlord may already supply.",
+        },
+        {
+          label: "Kitchen kit",
+          text: "Cookware, crockery, cutlery and small gadgets, the biggest source of duplicates.",
+        },
+        {
+          label: "Personal items",
+          text: "Books, clothes, sports kit and keepsakes, which each person decides on alone.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Check whether the new place is furnished or part-furnished before comparing anything. Many Dubai rentals come with fitted wardrobes, built-in kitchen appliances or a full furniture set, which removes whole categories from the decision. The ",
+        { text: "disposal guide for new residents", href: "/blog/dubai-disposal-guide-for-new-residents" },
+        " explains how furnished, part-furnished and empty handovers differ.",
+      ],
+    },
+    { kind: "h2", text: "Measure the New Home Before Choosing" },
+    {
+      kind: "p",
+      spans: [
+        "Listing floor plans often round room sizes, and towers built in different years have widely different lift and doorway widths. A three-seater that suited a villa in Arabian Ranches can block the balcony door in a JLT one-bedroom.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Measure the length and depth of each wall where furniture will stand.",
+        "Note door widths, corridor turns and the service-lift depth.",
+        "Measure both versions of every duplicate piece.",
+        "Mark which piece fits each space, and which fits neither.",
+        "Photograph anything that fits neither, ready for selling or donation.",
+      ],
+    },
+    { kind: "h2", text: "How to Choose Between Duplicates" },
+    {
+      kind: "p",
+      spans: [
+        "The fairest rule is to judge the item, not the owner. Agree a short set of tests before you start, so the decision does not become a negotiation over every lamp.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Test", "Keep the piece that", "Why it matters"],
+      rows: [
+        ["Condition", "Has fewer stains, wobbles or repairs", "Damage worsens with another move"],
+        ["Fit", "Suits the measured space", "Oversized pieces block routes and balconies"],
+        ["Age and material", "Is newer or easier to clean", "Upholstery and mattresses wear fastest"],
+        ["Moving cost", "Is lighter or dismantles cleanly", "Heavy pieces raise the moving bill"],
+        ["Shared use", "Both people will use daily", "Personal favourites can stay as personal items"],
+      ],
+      caption: "Agree the tests once, then apply them to every duplicate.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Mattresses deserve a separate conversation. Many couples want a bed size neither of them owns, so both old mattresses may leave. Personal and sentimental items sit outside these tests, and each person decides on their own.",
+      ],
+    },
+    { kind: "h2", text: "Time the Clear-Out Around Both Leases" },
+    {
+      kind: "p",
+      spans: [
+        "Two people rarely leave their old homes on the same day. One lease often ends weeks before the other, which creates a useful window: the first home can be cleared of its duplicates while the second still has room for what is kept.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-when-moving-in-together-dubai-carrying-boxes.webp",
+      alt: "Two people in jeans carrying tall stacks of cardboard boxes that hide their faces, beside a leafy potted plant against a white wall",
+      caption:
+        "Clearing duplicates first means fewer boxes to carry into the shared home on moving day.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Book the service lift in both old buildings and in the new one.",
+        "Sell duplicates while they are still in place and easy to view.",
+        "Arrange collection at the first property before its handover.",
+        "Move kept items from the first home straight to the new one, not into the second home.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Furniture left behind at handover can lead to deposit deductions, so each old home should be empty on its last day. The ",
+        { text: "move-out timeline planner", href: "/blog/move-out-timeline-planner-dubai" },
+        " sets out what to book and when.",
+      ],
+    },
+    { kind: "h2", text: "Sell, Donate or Collect What Neither of You Keeps" },
+    {
+      kind: "p",
+      spans: [
+        "Furniture in good condition can be sold or donated, but listings take time, so start as soon as the duplicate list is agreed. The guides to ",
+        { text: "selling decluttered items", href: "/blog/selling-decluttered-items-dubai" },
+        " and ",
+        { text: "donating decluttered items", href: "/blog/donating-decluttered-items-dubai" },
+        " cover pricing, photos and what charities accept.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Anything unsold a week before the handover is best collected in one visit. A single ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " pickup can take the spare sofa, the second bed and boxed kitchen kit together, instead of leaving pieces in a store room or on a balcony.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "List both households before packing, and check what the new rental already includes.",
+    "Measure the new home and both versions of each duplicate.",
+    "Judge each piece on condition, fit and moving cost, not on who owns it.",
+    "Clear duplicates from the home whose lease ends first.",
+  ],
+  faqs: [
+    {
+      q: "How do we decide whose furniture to keep when moving in together?",
+      a: "Judge each piece, not its owner. Agree a few tests such as condition, fit in the new space and moving cost, then keep whichever piece of each duplicate passes them better.",
+    },
+    {
+      q: "Should we sell duplicate furniture before or after the move?",
+      a: "Before, wherever possible. Selling from the old home avoids paying to move items you will not keep, and buyers can view them in place.",
+    },
+    {
+      q: "What if one of our leases ends earlier than the other?",
+      a: "Use the gap. Clear the duplicates from the home with the earlier end date first, then move the kept items straight to the new property.",
+    },
+    {
+      q: "Is it worth keeping both of our old mattresses?",
+      a: "Usually not. Couples often choose a larger bed than either owned, and mattresses wear quickly, so both old ones may be donated if clean or collected for disposal.",
+    },
+    {
+      q: "Can items be collected from two different addresses on one booking?",
+      a: "Yes. A collection can be planned with two stops, as long as each building's access rules and lift booking are confirmed in advance.",
+    },
+    {
+      q: "What should we do with duplicate appliances when the new rental is furnished?",
+      a: "Check what the landlord supplies first. If the new home already has a washing machine or fridge, your own unit can be sold, donated or collected before you move.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Combining two homes goes smoothly when the decisions are made on paper first. Two inventories, a tape measure and a few agreed tests settle most duplicates, and clearing early means paying to move only what both of you want in the new place.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the pieces neither of you is keeping, with both addresses and lease end dates, and we will plan one collection or two.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "downsizing-house-clearance-dubai",
+    "selling-decluttered-items-dubai",
+    "move-out-timeline-planner-dubai",
+  ],
+};
+
+export const emptyNestDeclutteringDubai: BlogPost = {
+  slug: "empty-nest-decluttering-dubai",
+  title: "Empty Nest Decluttering in Dubai: Clearing a Grown Child's Room",
+  excerpt:
+    "How Dubai parents can clear a grown child's bedroom after they leave home, agreeing what stays, what travels and what is collected, without losing what matters.",
+  seoTitle: "Empty Nest Decluttering Dubai | A Grown Child's Bedroom",
+  seoDescription:
+    "Clear a grown child's room in Dubai once they leave for university or work. Agree what they keep, limit storage, donate school items and book furniture pickup.",
+  featuredImage: "/blog/empty-nest-decluttering-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty bedroom with dark wooden flooring, white walls, three shuttered windows, a black ceiling fan and an open white door",
+  category: "Guides",
+  tags: [
+    "empty nest decluttering Dubai",
+    "clearing a child's bedroom",
+    "university move decluttering",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-11",
+  updatedAt: "2026-11-11",
+  intro:
+    "When a child leaves a Dubai home for university or a first job, their bedroom often stays untouched for months. This guide explains how to agree with them what to keep, what to send on and what can go, then turn the room into a guest room, study or hobby space without filling the villa or apartment with boxes.",
+  quickAnswer:
+    "For empty nest decluttering in Dubai, agree a plan with your child before clearing anything. Sort the room into keep, send, donate and dispose, and cap keepsakes at one or two boxes. Donate uniforms and books, wipe old devices, then book a pickup for outgrown furniture such as bunk beds and desks.",
+  body: [
+    { kind: "h2", text: "Agree the Plan With Your Child First" },
+    {
+      kind: "p",
+      spans: [
+        "The room belongs to someone who is no longer there, so the first step is a conversation, not a bin bag. A video call once they have settled, or a sorting session during a visit home, gives them a voice in every decision.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Many Dubai families see children leave for universities in the UK, Canada, Australia or elsewhere in the region, usually at the end of summer. The first trip back often falls in the December break, which makes it a natural deadline for a first pass through the room.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Agree which items they want kept at home, sent on or left to you.",
+        "Set a limit on keepsakes, such as one or two boxes.",
+        "Ask before touching diaries, letters and personal devices.",
+        "Decide what the room will become, because that sets what can stay.",
+      ],
+    },
+    { kind: "h2", text: "Sort the Room Into Four Groups" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep at home",
+          text: "Items your child will use on visits, plus a limited keepsake box.",
+        },
+        {
+          label: "Send on",
+          text: "Things they need in their new home that are worth the shipping cost.",
+        },
+        {
+          label: "Donate or sell",
+          text: "Clothes, books, sports kit and furniture in good condition.",
+        },
+        {
+          label: "Dispose",
+          text: "Broken furniture, worn mattresses and anything nobody wants.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Shipping from Dubai is priced by weight and volume, so sending bulky items abroad rarely makes sense. Bedding, desk lamps and storage boxes are usually cheaper to buy in the new city. Keep the send-on group to documents, a few personal items and anything hard to replace.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/empty-nest-decluttering-dubai-keepsake-box.webp",
+      alt: "Hand reaching into an open cardboard box holding a soft toy, white plastic hangers and a framed photograph",
+      caption:
+        "One keepsake box with agreed contents is easier to store, and to hand over later, than a whole room left as it was.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "For the keepsake box itself, the ",
+        { text: "guide to decluttering sentimental items", href: "/blog/decluttering-sentimental-items-dubai" },
+        " explains how to choose what earns a place.",
+      ],
+    },
+    { kind: "h2", text: "School Items, Clothes and Devices" },
+    {
+      kind: "p",
+      spans: [
+        "A teenager's room collects years of school life. Dubai schools teach British, American, IB, Indian and other curricula, so textbooks often suit only students on the same course. Offer them to the school or to families in the year below before recycling them.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "Before it goes"],
+      rows: [
+        [
+          "School uniforms",
+          "Donate to the school or other families",
+          "Wash, fold and remove name labels",
+        ],
+        [
+          "Textbooks and revision guides",
+          "Pass on within the same curriculum, then paper recycling",
+          "Remove loose notes and exam papers",
+        ],
+        ["Sports and hobby kit", "Sell or donate", "Check for wear, cracks and missing parts"],
+        [
+          "Old laptops, tablets and phones",
+          "Wipe, then reuse or e-waste",
+          "Back up anything your child wants",
+        ],
+        [
+          "Trophies, certificates and artwork",
+          "Photograph, keep a few",
+          "Agree the selection with your child",
+        ],
+      ],
+      caption: "School-life items each have a better route than the general bin.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Devices need care. Ask your child to back up and sign out of every account, then wipe the device before it is sold or recycled. The ",
+        { text: "computer disposal guide", href: "/blog/computer-disposal-dubai" },
+        " covers old laptops and desktops in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Outgrown Furniture and the Room's Next Use" },
+    {
+      kind: "p",
+      spans: [
+        "Bunk beds, single beds, small desks and gaming chairs are the large pieces most often left behind. Decide what the room will become first. A guest room for relatives visiting in the cooler months needs a double bed and clear wardrobe space, while a home office needs a desk and good storage.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Empty drawers, wardrobes and under-bed storage completely.",
+        "Photograph furniture you plan to sell or donate.",
+        "Dismantle bunk beds and loft beds, keeping bolts in a labelled bag.",
+        "List what is left for collection, with sizes and floor level.",
+        "Book the pickup before new furniture is delivered.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa bedrooms in communities such as Arabian Ranches and The Springs are often upstairs, so a bunk bed may need to come down a turning staircase. In apartment towers, the service lift has to be booked. A ",
+        { text: "bedroom clearance", href: "/blog/bedroom-clearance-dubai" },
+        " or a single ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " pickup handles either.",
+      ],
+    },
+    { kind: "h2", text: "Store Less Than You Think You Need" },
+    {
+      kind: "p",
+      spans: [
+        "A storage unit rented for a child's belongings can run for years with nobody opening it. Keep only what has an agreed purpose and a date, such as items your child will collect after graduation. The comparison of ",
+        { text: "renting storage versus disposing", href: "/blog/renting-storage-vs-disposing-dubai" },
+        " sets out when a unit is worth paying for.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you plan to move to a smaller home later, the room you clear now is a head start. The ",
+        { text: "downsizing house clearance guide", href: "/blog/downsizing-house-clearance-dubai" },
+        " explains how to decide what comes with you.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Agree the plan with your child before anything leaves the room.",
+    "Sort into keep, send, donate and dispose, with a fixed keepsake limit.",
+    "Pass uniforms and textbooks on, and wipe devices before reuse.",
+    "Decide the room's next use, then book collection for outgrown furniture.",
+  ],
+  faqs: [
+    {
+      q: "When is the right time to clear a child's room after they leave home?",
+      a: "After you have agreed a plan with them, often before or during their first visit back. Waiting a few months lets them settle, but leaving the room untouched for years makes the job harder.",
+    },
+    {
+      q: "Should I clear my child's room without asking them?",
+      a: "No. Agree what they want kept, sent on or let go first, and leave personal items such as diaries, letters and devices for them to decide on.",
+    },
+    {
+      q: "Is it worth shipping my child's belongings abroad from Dubai?",
+      a: "Only for documents, personal items and things that are hard to replace. Shipping is charged by weight and volume, so bedding, lamps and storage are usually cheaper to buy in the new city.",
+    },
+    {
+      q: "What can I do with old school uniforms and textbooks?",
+      a: "Offer uniforms to the school or to families in younger year groups after washing them and removing name labels. Pass textbooks on within the same curriculum, then recycle the rest as paper.",
+    },
+    {
+      q: "Can you collect a bunk bed from an upstairs villa bedroom?",
+      a: "Yes. Dismantle it if you can, or tell us it is still assembled, and share photos of the staircase so the crew can plan the carry.",
+    },
+    {
+      q: "How many keepsakes should I keep for my grown child?",
+      a: "Agree a fixed limit together, such as one or two boxes. A limit keeps the most meaningful items and stops the rest of the house from becoming storage.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An empty room is easier to clear when your child helps decide what it holds. Agree the plan, keep a limited keepsake box, pass school items on and let outgrown furniture go, and the room can start its next use before their first visit home.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the furniture and boxes leaving the room, with the floor level and access details, and we will arrange a collection time that suits you.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "decluttering-sentimental-items-dubai",
+    "decluttering-a-kids-room-dubai",
+    "renting-storage-vs-disposing-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  deskPhoneAndLandlineDisposalDubai,
+  declutteringWhenMovingInTogetherDubai,
+  emptyNestDeclutteringDubai,
   ringBinderAndLeverArchFileDisposalDubai,
   wheelieBinAndDustbinDisposalDubai,
   massageTableDisposalDubai,

@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 350               |
-| Published Articles                                         | 350               |
+| Total Articles                                             | 353               |
+| Published Articles                                         | 353               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 350 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **86** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 341 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 353 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **89** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 341 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -400,6 +400,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-348 | ring binder disposal dubai | ring-binder-and-lever-arch-file-disposal-dubai | C06 (supplementary) | Published | 2026-11-10 | 2026-11-10 | 864 |
 | ART-349 | wheelie bin disposal dubai | wheelie-bin-and-dustbin-disposal-dubai | C06 (supplementary) | Published | 2026-11-10 | 2026-11-10 | 897 |
 | ART-350 | massage table disposal dubai | massage-table-disposal-dubai | C02 (supplementary) | Published | 2026-11-10 | 2026-11-10 | 920 |
+| ART-351 | desk phone disposal dubai | desk-phone-and-landline-disposal-dubai | C03 (supplementary) | Published | 2026-11-11 | 2026-11-11 | 1,061 |
+| ART-352 | decluttering when moving in together dubai | decluttering-when-moving-in-together-dubai | C08 (supplementary) | Published | 2026-11-11 | 2026-11-11 | 847 |
+| ART-353 | empty nest decluttering dubai | empty-nest-decluttering-dubai | C08 (supplementary) | Published | 2026-11-11 | 2026-11-11 | 910 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -11973,6 +11976,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-349 Inline | Kerbside wheelie bins on a residential street | Owner override, local re-encode | `dubai-villa-waste-collection-guide-featured.webp` | `public/blog/wheelie-bin-and-dustbin-disposal-dubai-kerbside-bins.webp` | Black and blue wheelie bins lined up on a pavement beside a hedge and fence on a quiet tree-lined residential street | `wheelie-bin-and-dustbin-disposal-dubai-kerbside-bins.webp` |
 | ART-350 Featured | Portable massage table with face cradle and folded blanket | Owner override, local re-encode | `salon-and-spa-clearance-dubai-treatment-room.webp` | `public/blog/massage-table-disposal-dubai-featured.webp` | Portable massage table with a face cradle and white cover, a folded tan blanket on top, standing in a wood-floored treatment room | `massage-table-disposal-dubai-featured.webp` |
 | ART-350 Inline | Electric treatment couch on a pedestal base | Owner override, local re-encode | `clinic-furniture-disposal-dubai-treatment-couch.webp` | `public/blog/massage-table-disposal-dubai-electric-couch.webp` | Electric treatment couch with a cream padded top on a black pedestal base, its control cable trailing across a tiled floor | `massage-table-disposal-dubai-electric-couch.webp` |
+
+### ART-351 — desk-phone-and-landline-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | desk phone disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Transactional-adjacent |
+| URL / Slug | `/blog/desk-phone-and-landline-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-11 |
+| Last Updated Date | 2026-11-11 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/desk-phone-and-landline-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary electronics item with zero title, slug, tag, heading or FAQ ownership of "telephone" or "desk phone" (five passing mentions in office-clearance lists). Owns IP, digital/analogue, cordless and conference handsets: provider-owned and rented equipment, removal from the phone system and factory reset, cordless battery packs, keeping cords and adapters matched, and leaving wall jacks and building cabling in place. Mobiles stay with ART-146; mixed office electronics with ART-027; drives and recorders with ART-137. No telecom operator is named and no return rule is stated as law. |
+
+### ART-352 — decluttering-when-moving-in-together-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering when moving in together dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-when-moving-in-together-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-11 |
+| Last Updated Date | 2026-11-11 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-when-moving-in-together-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary decluttering life-event topic with zero ownership of "moving in together" or "two households". Owns combining two homes into one: two inventories, checking what a furnished rental already supplies, measuring the new home and lifts, owner-neutral duplicate tests (table), mattresses, and clearing the home whose lease ends first. One household moving smaller stays with ART-080 `downsizing-house-clearance-dubai`; selling and donating mechanics with their own guides. |
+
+### ART-353 — empty-nest-decluttering-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | empty nest decluttering dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/empty-nest-decluttering-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-11 |
+| Last Updated Date | 2026-11-11 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/empty-nest-decluttering-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary decluttering life-event topic with zero ownership of "empty nest". Owns clearing a grown child's bedroom after they leave for university or work: agreeing the plan with the child, keep/send/donate/dispose with a keepsake cap, shipping-cost reasoning, school uniforms and curriculum-specific textbooks, device wiping, outgrown bunk beds and desks, and the room's next use. Rooms still in daily use stay with ART-217 `decluttering-a-kids-room-dubai`; the curation method with ART-226 `decluttering-sentimental-items-dubai`. No statistics on student departures are claimed. |
+
+**QA Gate Result (§42) — ART-351/352/353:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-351/352/353:** Exactly 2 images per article, 6 files total. **Owner image-reuse override** ("do not outsource the images ,use the images from available resources"): no image-generation tool was available and the owner ruled out external sourcing, so all six were **re-encoded** from existing `public/blog/` files via `sharp` (16:9 crop, resized to 1280×720, WebP q84) to new slug-based filenames, with fresh alt text describing what each image literally shows. Each source filename was grepped across this whole registry first and appeared only in its own article's rows. Avoid in future: `office-junk-removal-dubai-ewaste` and `electronics-disposal-dubai-office-computers` are the same photograph; `student-move-out-clearance-dubai-study-desk` and `decluttering-a-home-office-dubai-cable-check` are themselves override copies; `battery-disposal-dubai-rechargeable-cells` shows no charger despite its alt text; the "small safe" in `office-clearance-dubai-fitted-joinery-and-chairs` is a lockable pedestal. These six bring the outstanding override count to **one hundred and two**; replace them when image generation is available.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-351 Featured | Clearance worker holding a desk phone above sorting bins | Owner override, local re-encode (no generation tool; outsourcing ruled out) | `office-clearance-after-business-closure-dubai-sorted-assets.webp` (tighter crop) | `public/blog/desk-phone-and-landline-disposal-dubai-featured.webp` | Gloved clearance worker holding a black desk phone above labelled donation and recycle bins while colleagues sort office items beside a tower window | `desk-phone-and-landline-disposal-dubai-featured.webp` |
+| ART-351 Inline | Old corded phone on an emptied shelf | Owner override, local re-encode | `abandoned-tenant-belongings-dubai-emptied-drawers.webp` (right-hand crop) | `public/blog/desk-phone-and-landline-disposal-dubai-corded-handset.webp` | Cream corded telephone on an empty wooden shelf, its cord hanging down beside pulled-out drawers and a white wooden chair | `desk-phone-and-landline-disposal-dubai-corded-handset.webp` |
+| ART-352 Featured | Couple unpacking boxes in a new apartment kitchen | Owner override, local re-encode | `downsizing-house-clearance-dubai-new-apartment.webp` | `public/blog/decluttering-when-moving-in-together-dubai-featured.webp` | Couple unpacking moving boxes in a new apartment kitchen, one writing on a box while the other unwraps an item from bubble wrap | `decluttering-when-moving-in-together-dubai-featured.webp` |
+| ART-352 Inline | Two people carrying stacked boxes | Owner override, local re-encode | `full-house-clearance-dubai-sorting-boxes.webp` | `public/blog/decluttering-when-moving-in-together-dubai-carrying-boxes.webp` | Two people in jeans carrying tall stacks of cardboard boxes that hide their faces, beside a leafy potted plant against a white wall | `decluttering-when-moving-in-together-dubai-carrying-boxes.webp` |
+| ART-353 Featured | Empty bedroom with ceiling fan and open door | Owner override, local re-encode | `full-house-clearance-dubai-cleared-room.webp` | `public/blog/empty-nest-decluttering-dubai-featured.webp` | Empty bedroom with dark wooden flooring, white walls, three shuttered windows, a black ceiling fan and an open white door | `empty-nest-decluttering-dubai-featured.webp` |
+| ART-353 Inline | Keepsake box with soft toy and framed photo | Owner override, local re-encode | `deceased-estate-clearance-dubai-keepsakes-box.webp` (portrait, lower band cropped) | `public/blog/empty-nest-decluttering-dubai-keepsake-box.webp` | Hand reaching into an open cardboard box holding a soft toy, white plastic hangers and a framed photograph | `empty-nest-decluttering-dubai-keepsake-box.webp` |
 
 ## Notable Findings
 
