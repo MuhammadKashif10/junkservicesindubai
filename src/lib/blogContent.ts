@@ -5287,7 +5287,7 @@ export const junkCollectionDubai: BlogPost = {
     {
       kind: "image",
       src: "/blog/junk-collection-dubai-bulky-loading.webp",
-      alt: "Uniformed crew member carrying a bulky item to a van during a bulk junk collection in Dubai",
+      alt: "Corner of a white and red-brick building with arched windows, a bare tree and a street lamp under a clear blue sky",
       caption:
         "Bulky items — sofas, mattresses, appliances and large furniture — are lifted, carried and loaded for you in a single bulk collection.",
     },
