@@ -12171,7 +12171,872 @@ export const emptyNestDeclutteringDubai: BlogPost = {
   ],
 };
 
+export const declutteringALivingRoomDubai: BlogPost = {
+  slug: "decluttering-a-living-room-dubai",
+  title: "Decluttering a Living Room in Dubai: Surfaces, Storage and Furniture",
+  excerpt:
+    "How to declutter a Dubai living room zone by zone, from coffee tables and media units to cushions, rugs and the furniture that no longer fits the space.",
+  seoTitle: "Decluttering a Living Room Dubai | Surfaces to Sofas",
+  seoDescription:
+    "Declutter a Dubai living room by zone: clear surfaces, sort the media unit and cables, cut back cushions and throws, then book a pickup for an old sofa or rug.",
+  featuredImage: "/blog/decluttering-a-living-room-dubai-featured.webp",
+  featuredImageAlt:
+    "High-floor apartment living room crowded with cardboard boxes, bags and piled clothing on the sofa and coffee table, a packed shelving unit, and a sail-shaped tower visible through the windows",
+  category: "Guides",
+  tags: [
+    "decluttering a living room",
+    "living room decluttering Dubai",
+    "media unit and cable clutter",
+    "sofa and rug disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-12",
+  updatedAt: "2026-11-12",
+  intro:
+    "A living room collects clutter from everyone in the home, because it is where post, chargers, toys and shopping bags land first. This guide shows how to declutter a Dubai living room zone by zone, decide what happens to cushions, throws and ornaments, and plan collection for a sofa, rug or cabinet that no longer fits.",
+  quickAnswer:
+    "To declutter a living room in Dubai, work in zones: clear the coffee table and side tables, sort the media unit and cables, then cut cushions, throws and ornaments to what the room uses. Give every remaining item a home, and book one collection for any sofa, rug or cabinet leaving the apartment or villa.",
+  body: [
+    { kind: "h2", text: "Why the Living Room Fills Up First" },
+    {
+      kind: "p",
+      spans: [
+        "In many Dubai apartments the front door opens straight into the living area, so it becomes the drop zone for keys, deliveries and bags. Open-plan layouts add to the problem, because the dining table and kitchen counter share the same space and the same clutter.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Online orders arrive several times a week in many households. The boxes, bags and packing paper often stay in the living room until someone moves them, so decluttering this room means fixing its landing points, not only removing things.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Post, receipts and delivery packaging on the coffee table.",
+        "Chargers, remotes and old cables around the media unit.",
+        "Extra cushions and throws that nobody uses.",
+        "Toys, school bags and sports kit that belong in other rooms.",
+        "Ornaments, candles and frames covering every shelf.",
+      ],
+    },
+    { kind: "h2", text: "Work Through the Room in Five Zones" },
+    {
+      kind: "p",
+      spans: [
+        "Working by zone keeps the job contained. Finish one area before starting the next, and keep a basket for items that belong elsewhere so you are not leaving the room every few minutes.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Coffee table and side tables: clear everything, wipe them and return only what is used daily.",
+        "Media unit: sort remotes, consoles, games and cables, and remove anything not connected.",
+        "Shelves and display units: take everything down, then put back fewer pieces.",
+        "Sofa and seating: remove spare cushions, throws, bags and items pushed down the sides.",
+        "Floor and corners: check under the sofa, behind curtains and beside the balcony door.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Most living rooms take an afternoon this way. A room that has also stored boxes during a move can take a full day, so split it across a weekend rather than rushing the last zones.",
+      ],
+    },
+    { kind: "h2", text: "Media Units, Cables and Old Electronics" },
+    {
+      kind: "p",
+      spans: [
+        "The media unit is where living room clutter turns into electronic waste. Old set-top boxes, DVD players, broken speakers and tangled cables build up behind the TV because nobody is sure what each one does.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Unplug one device at a time and check whether anything stops working. If nothing changes, that device can go. Keep one cable for each device you still use, plus the remote that matches it.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep",
+          text: "Devices in daily use, with their matching remotes, power cables and one spare HDMI cable.",
+        },
+        {
+          label: "Sell or donate",
+          text: "Working consoles, speakers and streaming sticks, with chargers and controllers included.",
+        },
+        {
+          label: "E-waste",
+          text: "Broken electronics, dead remotes and cables with damaged plugs or split insulation.",
+        },
+        {
+          label: "Check first",
+          text: "Routers and TV boxes, which may belong to your internet or TV provider and need returning.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Take the batteries out of old remotes and keep them for battery recycling. If the television or its stand is being replaced, the guides to ",
+        { text: "TV disposal", href: "/blog/tv-disposal-dubai" },
+        " and ",
+        {
+          text: "TV unit and media console disposal",
+          href: "/blog/tv-unit-and-media-console-disposal-dubai",
+        },
+        " cover preparation and collection.",
+      ],
+    },
+    { kind: "h2", text: "Cushions, Throws, Rugs and Ornaments" },
+    {
+      kind: "p",
+      spans: [
+        "Soft furnishings multiply without anyone noticing. A three-seater sofa rarely needs more than four or five cushions, and one or two throws cover air-conditioned evenings. Keep the ones in good condition and let the flattened or faded ones go.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-a-living-room-dubai-ornament-boxes.webp",
+      alt: "Vases, a small wooden figure, a decorative bowl and potted plants sorted into open cardboard boxes on a living room rug, with a city skyline beyond the window",
+      caption:
+        "Sorting ornaments into boxes on the floor makes the final choice easier than deciding on a crowded shelf.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Strong sun through floor-to-ceiling glass fades fabrics and rugs, especially in high-floor apartments with west-facing windows. Check rugs for faded patches, curling edges and pet damage before deciding whether one is worth cleaning, donating or collecting.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Keep if", "Let go if"],
+      rows: [
+        ["Cushions", "Firm, clean and suited to the sofa", "Flattened, stained or missing a cover"],
+        ["Throws and blankets", "Used most evenings", "Folded in a basket and never opened"],
+        [
+          "Rugs",
+          "Clean, flat and the right size for the room",
+          "Faded, curling at the edges or worn through",
+        ],
+        ["Ornaments and frames", "You would choose them again", "Kept out of habit or duty"],
+        ["Books and magazines", "Read or used for reference", "Finished and unlikely to be reopened"],
+      ],
+      caption: "A quick test for each soft furnishing and display item.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The guides to ",
+        { text: "cushion and pillow disposal", href: "/blog/cushion-and-pillow-disposal-dubai" },
+        " and ",
+        {
+          text: "home decor and ornament disposal",
+          href: "/blog/home-decor-and-ornament-disposal-dubai",
+        },
+        " explain what can be donated and how fragile pieces should be packed.",
+      ],
+    },
+    { kind: "h2", text: "When the Furniture Itself Is the Clutter" },
+    {
+      kind: "p",
+      spans: [
+        "Sometimes the problem is the furniture, not what sits on it. A sectional bought for a villa can overwhelm a two-bedroom apartment in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " or JLT, and a bulky coffee table can block the route to the balcony.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A sofa that is sagging, torn or too large for the room.",
+        "A second armchair that holds laundry rather than people.",
+        "Side tables and nesting tables that mainly collect clutter.",
+        "A display cabinet or bookshelf left half empty after decluttering.",
+        "A rug that no longer fits after the furniture has changed.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Measure the piece and the route out before booking. Large sofas often need their legs removed to pass through apartment doors, and tower service lifts usually have to be reserved with building management. A single ",
+        { text: "sofa removal", href: "/services/sofa-removal-dubai" },
+        " or a wider ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " collection takes everything leaving in one visit.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For glass, marble and solid wood tables, the ",
+        { text: "coffee table removal guide", href: "/blog/coffee-table-removal-dubai" },
+        " explains how heavy tops are handled.",
+      ],
+    },
+    { kind: "h2", text: "Keep the Living Room From Filling Up Again" },
+    {
+      kind: "p",
+      spans: [
+        "A decluttered living room stays clear when each incoming item has a set place. Fix the landing point by the door first, because that is where most clutter enters.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Put a tray or bowl by the door for keys, sunglasses and access cards.",
+        "Open deliveries at the door and flatten boxes for recycling the same day.",
+        "Give each family member a basket for items that belong in their room.",
+        "Do a five-minute reset each evening before switching off the lights.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Once this room is done, the ",
+        { text: "room-by-room decluttering guide", href: "/blog/room-by-room-decluttering-guide-dubai" },
+        " shows which space to tackle next, and the ",
+        { text: "guide to decluttering a bedroom", href: "/blog/decluttering-a-bedroom-dubai" },
+        " applies the same surface-first approach.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Work through the living room one zone at a time, starting with the coffee table.",
+    "Keep one cable and remote per device you use, and send the rest to e-waste.",
+    "Test cushions, throws, rugs and ornaments against how the room is used.",
+    "Let oversized or worn furniture go in one planned collection.",
+  ],
+  faqs: [
+    {
+      q: "How long does it take to declutter a living room?",
+      a: "Most living rooms take an afternoon if you work through one zone at a time. A room that has been used to store boxes or items from other rooms can take a full day.",
+    },
+    {
+      q: "What should I declutter first in a living room?",
+      a: "Start with the coffee table and side tables, because they collect the most daily clutter and clearing them shows progress quickly. Then move on to the media unit, shelves, seating and floor.",
+    },
+    {
+      q: "How many cushions does a sofa need?",
+      a: "Four or five cushions are usually enough for a three-seater sofa. Keep the firm, clean ones that suit the room and let flattened or stained cushions go.",
+    },
+    {
+      q: "What should I do with old cables and remotes?",
+      a: "Keep one cable and one remote for each device you still use. Remove batteries for recycling, and send broken electronics and damaged cables to e-waste rather than the household bin.",
+    },
+    {
+      q: "Can a sofa and a rug be collected from an apartment in the same pickup?",
+      a: "Yes. Send photos of both with the floor level and lift details, and they can leave in one collection along with any other living room furniture.",
+    },
+    {
+      q: "Should I donate or throw away a sun-faded rug?",
+      a: "Donate it only if it is clean, flat and undamaged apart from light fading. A rug that is worn through, curling or stained is better collected for disposal.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A living room stays clear when its surfaces hold only what is used every day. Work zone by zone, test cables, cushions and ornaments against how the room is used, and let oversized or worn furniture go in one planned collection.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the sofa, rug, cabinet or boxes leaving your living room, with the floor level and lift access, and we will arrange a collection time that suits you.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "room-by-room-decluttering-guide-dubai",
+    "coffee-table-removal-dubai",
+    "home-decor-and-ornament-disposal-dubai",
+  ],
+};
+
+export const declutteringALaundryRoomDubai: BlogPost = {
+  slug: "decluttering-a-laundry-room-dubai",
+  title: "Decluttering a Laundry Room in Dubai: Utility Rooms and Laundry Alcoves",
+  excerpt:
+    "How to clear a Dubai laundry room, utility room or kitchen laundry alcove, from expired products and stored chemicals to broken racks, baskets and appliances.",
+  seoTitle: "Decluttering a Laundry Room Dubai | Utility Room Guide",
+  seoDescription:
+    "Clear a Dubai laundry or utility room safely: sort detergents and chemicals, check behind the washer and dryer, let broken racks go and plan appliance pickup.",
+  featuredImage: "/blog/decluttering-a-laundry-room-dubai-featured.webp",
+  featuredImageAlt:
+    "Laundry room with a front-load washing machine and matching dryer on raised pedestals, a white sink cabinet and a window beside an open door",
+  category: "Guides",
+  tags: [
+    "decluttering a laundry room",
+    "utility room decluttering Dubai",
+    "laundry alcove storage",
+    "household chemical sorting",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-12",
+  updatedAt: "2026-11-12",
+  intro:
+    "In Dubai homes the laundry often lives in a small utility room, a balcony corner or an alcove in the kitchen, and that space fills fast with half-used products and broken laundry items. This guide shows how to declutter a laundry room safely, what to do with old chemicals, and when a rack, basket or appliance should leave the home.",
+  quickAnswer:
+    "To declutter a laundry room in Dubai, empty every shelf, then sort products by date and condition. Keep one open bottle of each product you use, set hazardous chemicals aside for proper disposal, and let broken drying racks, cracked baskets and unused gadgets go. Check behind the washer and dryer before booking any appliance pickup.",
+  body: [
+    { kind: "h2", text: "Where Laundry Clutter Builds Up in Dubai Homes" },
+    {
+      kind: "p",
+      spans: [
+        "Laundry space varies widely by property type. Many apartments fit the washer into a kitchen cabinet or a cupboard by the entrance, while villas in communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or Mudon often have a separate utility room near the kitchen.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The smaller the space, the faster it fills. Spare detergent bought on promotion, cleaning tools and empty boxes end up stacked on top of the machine, which blocks access and makes the area harder to clean.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Kitchen laundry alcove",
+          text: "A washer or washer-dryer under the counter, with storage limited to one cabinet.",
+        },
+        {
+          label: "Utility room",
+          text: "A separate room with space for a washer, dryer, sink and shelving, common in villas.",
+        },
+        {
+          label: "Balcony laundry corner",
+          text: "A drying rack, and sometimes a machine, exposed to heat, dust and humidity.",
+        },
+        {
+          label: "Shared cupboard",
+          text: "A tall cupboard holding the water heater, cleaning tools and laundry supplies together.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Empty and Sort Every Shelf" },
+    {
+      kind: "p",
+      spans: [
+        "Take everything off the shelves and out of the cabinets, and lay it on a cleared floor or table. Seeing it all at once is the only way to know how many bottles of the same product the household owns.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Group items by type: detergents, softeners, stain removers, cleaning products and tools.",
+        "Check dates and condition, and set aside anything that has separated, hardened or leaked.",
+        "Combine part-used bottles of the same product where the labels match.",
+        "Keep one open bottle of each product in use, plus one spare.",
+        "Wipe the shelves and the top of the machine before anything goes back.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Heat matters here. A utility room or balcony corner without air conditioning gets hot through the summer, and liquid products can separate or thicken after months in that heat. Keep fewer bottles, and store them out of direct sun.",
+      ],
+    },
+    { kind: "h2", text: "Handle Old Chemicals and Cleaning Products Safely" },
+    {
+      kind: "p",
+      spans: [
+        "Laundry rooms often double as the home's chemical store. Bleach, drain cleaner, oven cleaner, paint, solvents and insect sprays can all end up on the same shelf as the detergent.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-a-laundry-room-dubai-chemicals-shelf.webp",
+      alt: "Wooden shelf unit beside a kitchen counter holding a paint tin, a mineral solvent bottle, a pack of batteries, stain remover and a lubricant spray, with folded cloths on the shelf above",
+      caption:
+        "A shelf that holds laundry products often hides paint, solvents, sprays and batteries that need separate handling.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Keep every product in its original, labelled container.",
+        "Never pour leftover chemicals together, and keep bleach away from other cleaners.",
+        "Tighten caps and stand any leaking container in a tray or bucket.",
+        "Store aerosols away from the water heater and other heat sources.",
+        "Keep chemicals out of reach of children while they wait for disposal.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Hazardous products should not go in the general bin or down the drain. The guide to ",
+        {
+          text: "identifying hazardous waste at home",
+          href: "/blog/hazardous-waste-identification-at-home-dubai",
+        },
+        " explains how to read warning symbols and which items to separate.",
+      ],
+    },
+    { kind: "h2", text: "Racks, Baskets, Tools and Small Gadgets" },
+    {
+      kind: "p",
+      spans: [
+        "Laundry items wear out faster in Dubai's humidity and heat. Metal drying racks rust at the joints, plastic baskets crack in the sun on balconies, and ironing board covers scorch and fray.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Signs it should go", "Usual route"],
+      rows: [
+        [
+          "Drying rack or clothes airer",
+          "Rusted joints, bent legs, wings that will not lock",
+          "Metal recovery if mostly metal, otherwise collection",
+        ],
+        [
+          "Ironing board",
+          "Wobbly legs, broken height lock, scorched cover",
+          "Donate if sound, otherwise collection",
+        ],
+        [
+          "Laundry baskets and hampers",
+          "Cracks, or mould in wicker or fabric",
+          "Plastic recycling if clean, otherwise disposal",
+        ],
+        [
+          "Mops, brooms and buckets",
+          "Worn heads, split handles, cracked buckets",
+          "Replace heads, dispose of the rest",
+        ],
+        [
+          "Irons and garment steamers",
+          "Leaks, heavy scale, damaged cable",
+          "E-waste, not the household bin",
+        ],
+      ],
+      caption: "Common laundry room items and the usual route for each.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Separate guides cover ",
+        {
+          text: "drying racks and ironing boards",
+          href: "/blog/drying-rack-and-ironing-board-disposal-dubai",
+        },
+        ", ",
+        {
+          text: "laundry baskets and hampers",
+          href: "/blog/laundry-basket-and-hamper-disposal-dubai",
+        },
+        " and ",
+        {
+          text: "mops, brooms and cleaning tools",
+          href: "/blog/mop-broom-and-cleaning-tool-disposal-dubai",
+        },
+        " in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Check the Washer, Dryer and the Space Around Them" },
+    {
+      kind: "p",
+      spans: [
+        "Decluttering is a good moment to look behind the machines. If the hoses have enough slack, ease each machine forward and clear the lint, lost socks, dropped caps and dust that collect in the gap.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "A washer that leaks, smells after cleaning or no longer spins properly.",
+        "A dryer that needs two cycles to dry a normal load.",
+        "A second machine bought as a backup and never connected.",
+        "A dehumidifier or fan stored in the room and forgotten.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If a machine is leaving, have it disconnected and drained before collection day. Towers usually need the service lift booked, and villa utility rooms often have narrow doorways worth measuring. Our ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        " service collects washers and dryers, and the guides to ",
+        { text: "washing machine removal", href: "/blog/washing-machine-removal-dubai" },
+        " and ",
+        { text: "dryer removal", href: "/blog/dryer-removal-dubai" },
+        " explain the preparation.",
+      ],
+    },
+    { kind: "h2", text: "Set Up the Room So It Stays Clear" },
+    {
+      kind: "p",
+      spans: [
+        "A small laundry room works best with fewer items, each in a set place. Give each category one shelf and keep the top of the machine empty.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Use one tray or caddy beside the machine for daily products.",
+        "Hang the ironing board and mop on wall hooks instead of leaning them in a corner.",
+        "Keep a single spare of each product rather than bulk packs.",
+        "Leave clear space around the dryer vent and the water heater.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the laundry area sits inside a maid's room or a wider storeroom, the ",
+        { text: "maid's room clearance guide", href: "/blog/maid-room-clearance-dubai" },
+        " covers clearing the whole space.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Empty every shelf and sort products by type, date and condition.",
+    "Keep chemicals in labelled original containers and never combine them.",
+    "Let rusted racks, cracked baskets and faulty irons go by the right route.",
+    "Check behind the machines, and drain and disconnect any that are leaving.",
+  ],
+  faqs: [
+    {
+      q: "What should I do with old laundry detergent?",
+      a: "Use up liquid detergent that is still usable in normal washes, and give unopened packs to friends or neighbours. Powder that has set hard can be bagged and put in general waste.",
+    },
+    {
+      q: "Can cleaning chemicals share a cupboard with laundry products?",
+      a: "Yes, if every product stays in its original labelled container, caps are tight and bleach is kept apart from other cleaners. Keep the cupboard out of reach of children.",
+    },
+    {
+      q: "What should never be stored on top of a washing machine?",
+      a: "Heavy items, open bottles and anything that blocks the controls or vents. Vibration can tip bottles over, and spills can reach the controls or the power socket.",
+    },
+    {
+      q: "How often should a laundry room be decluttered?",
+      a: "Every three to six months, or at the start of summer when heat can spoil stored products. Once the room has been fully cleared, a check takes less than an hour.",
+    },
+    {
+      q: "Can a washing machine and a dryer leave in the same collection?",
+      a: "Yes. Send photos of both with the floor level and access details, and have them disconnected and drained so they can leave in one pickup.",
+    },
+    {
+      q: "Where can an ironing board go in a small Dubai apartment?",
+      a: "Hang it on wall hooks or over a door, or switch to a tabletop board. A full-size board with no fixed place usually ends up blocking the laundry area.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A laundry room stays usable when it holds only what the household washes and cleans with each week. Sort products by date, keep chemicals labelled and apart, let worn racks and baskets go, and check the machines before deciding whether they stay.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the appliances, racks and other items leaving your laundry or utility room, with the floor level and access details, and we will arrange a pickup time that suits you.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "hazardous-waste-identification-at-home-dubai",
+    "drying-rack-and-ironing-board-disposal-dubai",
+    "washing-machine-removal-dubai",
+  ],
+};
+
+export const declutteringWhenAParentMovesInDubai: BlogPost = {
+  slug: "decluttering-when-a-parent-moves-in-dubai",
+  title: "Decluttering When a Parent Moves In: Making Room in a Dubai Home",
+  excerpt:
+    "How Dubai families can make space when an older parent moves in, from choosing and clearing the right room to combining furniture and keeping walkways safe.",
+  seoTitle: "Decluttering When a Parent Moves In | Dubai Family Guide",
+  seoDescription:
+    "Make room for a parent moving into your Dubai home. Choose and clear the right room, merge their furniture with yours, keep walkways safe and book one pickup.",
+  featuredImage: "/blog/decluttering-when-a-parent-moves-in-dubai-featured.webp",
+  featuredImageAlt:
+    "Two older women packing cardboard boxes in a living room, one crouching over a bag on the floor and the other leaning into a box beside a white fireplace",
+  category: "Guides",
+  tags: [
+    "decluttering when a parent moves in",
+    "elderly parent moving in Dubai",
+    "making room for family",
+    "combining household furniture",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-12",
+  updatedAt: "2026-11-12",
+  intro:
+    "When a parent moves into a Dubai home, the family has to make room for a person, their furniture and their routines at the same time. This guide covers choosing the right room, clearing it, agreeing which of their belongings come with them, and making the home safer to move around before moving day.",
+  quickAnswer:
+    "When a parent moves into your Dubai home, start by choosing their room, ideally on the ground floor or near a bathroom, and clear it fully. Ask what they want to bring, measure it against the space, and remove duplicate furniture from both homes. Clear walkways and loose rugs, then book one collection for everything leaving.",
+  body: [
+    { kind: "h2", text: "Choose the Room Before You Clear Anything" },
+    {
+      kind: "p",
+      spans: [
+        "The room decides everything else, so pick it first. For an older parent, a ground-floor bedroom in a villa or a room close to a bathroom in an apartment avoids daily stairs and long walks at night.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In many Dubai villas the downstairs bedroom is the guest room or the maid's room, and in apartments it is often the study. Whichever room you choose, its current contents need somewhere to go, so plan that before your parent's things arrive.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Room option", "Works well when", "What usually has to move"],
+      rows: [
+        [
+          "Ground-floor guest room",
+          "Your parent finds stairs difficult",
+          "Guest bed, stored luggage and seasonal items",
+        ],
+        ["Home office or study", "It is close to a bathroom", "Desk, office chair, files and equipment"],
+        [
+          "Maid's room",
+          "It is not in use and has a window and an en-suite",
+          "Storage boxes and anything kept there for years",
+        ],
+        [
+          "A child's room",
+          "Two children can share for now",
+          "A bed, a desk and toys combined into one room",
+        ],
+      ],
+      caption: "The room you choose sets what has to be cleared first.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the chosen room is a study, the ",
+        { text: "home office decluttering guide", href: "/blog/decluttering-a-home-office-dubai" },
+        " covers files and equipment, and the ",
+        { text: "maid's room clearance guide", href: "/blog/maid-room-clearance-dubai" },
+        " covers that smaller space.",
+      ],
+    },
+    { kind: "h2", text: "Agree What Your Parent Brings" },
+    {
+      kind: "p",
+      spans: [
+        "A parent moving in is often giving up a whole home, so deciding what comes with them is sensitive. Talk it through before anything is packed, and give them real choices about what they keep.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Start with what they use every day and what they would miss, not with what fits. A favourite armchair, their own bedding, photographs and a familiar bedside lamp help a new room feel like theirs.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Measure the new room and sketch where their bed, wardrobe and chair will go.",
+        "List the furniture they want to bring and check each piece against the sketch.",
+        "Ask which personal items matter most, and pack those separately.",
+        "Agree what happens to the rest: family, donation, sale or collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A parent moving from abroad usually brings far less, because international shipping is charged by volume. Documents, personal items and a few small pieces are worth sending, while large furniture is often cheaper to replace once they arrive.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If they are leaving another home in Dubai, that home needs clearing too. The guide to ",
+        { text: "decluttering for elderly parents", href: "/blog/decluttering-for-elderly-parents-dubai" },
+        " covers the conversation, and the ",
+        { text: "downsizing house clearance guide", href: "/blog/downsizing-house-clearance-dubai" },
+        " explains how to empty the home they leave.",
+      ],
+    },
+    { kind: "h2", text: "Combine Two Households Without Doubling Up" },
+    {
+      kind: "p",
+      spans: [
+        "Your parent's belongings will overlap with what your home already has. Two dining sets, extra kitchen equipment and spare beds are common, and keeping both fills storage the family needs.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Their room",
+          text: "Their bed, wardrobe, chair and bedside items, chosen by them.",
+        },
+        {
+          label: "Shared spaces",
+          text: "Pick the better of each duplicate, such as a sofa or dining table, and let the other go.",
+        },
+        {
+          label: "Kitchen",
+          text: "Keep the pots and utensils your parent cooks familiar dishes with, and pass on true duplicates.",
+        },
+        {
+          label: "Storage",
+          text: "Agree a limit, such as one cupboard or a set number of boxes, for items not in daily use.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Mattresses need their own decision. An older mattress that has sagged is rarely worth moving, and a new one sized for the room is often more comfortable. The ",
+        { text: "mattress removal guide", href: "/blog/mattress-removal-dubai" },
+        " explains how old ones are collected.",
+      ],
+    },
+    { kind: "h2", text: "Make the Home Safer to Move Around" },
+    {
+      kind: "p",
+      spans: [
+        "Decluttering for an older parent is also about safety. Clear floors and wide routes cut the risk of trips, especially at night when the lights are off.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-when-a-parent-moves-in-dubai-clear-walkway.webp",
+      alt: "Uncluttered living room seen through a doorway, with a grey sofa, a yellow armchair and a small desk against an exposed brick wall and open wooden floor between them",
+      caption:
+        "Open floor between the seating and the doorway gives an older parent a clear route through the room.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Clear a straight route from their bed to the bathroom and to the living area.",
+        "Remove loose rugs, or replace them with rugs that have a non-slip backing.",
+        "Move low tables, footstools and plant pots out of walkways.",
+        "Run cables along the wall rather than across the floor.",
+        "Put the items they use daily between waist and shoulder height.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Polished marble and tiled floors, common in Dubai homes, can be slippery near bathrooms and balcony doors. Leave room for a walking aid if one is needed, and keep the hallway and the route to the car free of stored items.",
+      ],
+    },
+    { kind: "h2", text: "Plan One Collection for Everything Leaving" },
+    {
+      kind: "p",
+      spans: [
+        "Once the room is chosen and the duplicates are decided, everything leaving can go in one collection. That usually includes the furniture moved out of the chosen room, duplicates from both homes and boxes of items nobody wants.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Photograph each piece and note its size, the floor level and lift access.",
+        "Keep items for donation apart from those for disposal.",
+        "Book the service lift if you live in a tower.",
+        "Time the collection before your parent's furniture arrives, so the room is empty for the delivery.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " pickup handles single pieces such as a guest bed or desk, while ",
+        { text: "house clearance", href: "/services/house-clearance-dubai" },
+        " suits emptying your parent's previous home. Villas in ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " or Arabian Ranches often have room for a phased move, while towers in Dubai Marina and JLT usually need the service lift booked for each visit.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Choose your parent's room first, ideally on the ground floor or near a bathroom.",
+    "Let your parent decide what comes, starting with what they use every day.",
+    "Keep the better of each duplicate and set a storage limit for the rest.",
+    "Clear walkways and loose rugs, then book one collection for everything leaving.",
+  ],
+  faqs: [
+    {
+      q: "Which room is best for a parent moving in?",
+      a: "A room on the ground floor or close to a bathroom, so they avoid daily stairs and long walks at night. In a villa this is often the downstairs guest room, and in an apartment the bedroom nearest a bathroom.",
+    },
+    {
+      q: "How do I help my parent decide what to bring?",
+      a: "Measure their new room, sketch where their bed, wardrobe and chair will go, then go through their furniture together. Start with what they use daily and the items that make a room feel like theirs.",
+    },
+    {
+      q: "Should my parent bring their own furniture?",
+      a: "Yes, for a few pieces they use every day, such as a favourite chair, a bedside table or a wardrobe that fits. Large furniture that duplicates what you already own is usually better sold, donated or collected.",
+    },
+    {
+      q: "What should I do with duplicate household items when a parent moves in?",
+      a: "Keep the better of each pair, agree the choice with your parent, and donate or sell the other. Set a storage limit for anything not in daily use so cupboards do not fill up.",
+    },
+    {
+      q: "What trip hazards should I clear before my parent moves in?",
+      a: "Loose rugs, trailing cables, low tables and items stored on the floor along walkways. Clear the route from their bed to the bathroom first, because it is often used at night.",
+    },
+    {
+      q: "Can furniture be collected from both my home and my parent's old home?",
+      a: "Yes. Share both addresses, photos of the items and access details for each, and the collections can be planned together or on separate days.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Making room for a parent works best when the room is chosen first and they help decide what comes with them. Clear that room, combine the two households without keeping every duplicate, make the walkways safe, and let everything leaving go in one planned collection.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the furniture leaving your home or your parent's previous home, with floor levels and access details, and we will plan a collection around their moving day.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "decluttering-for-elderly-parents-dubai",
+    "downsizing-house-clearance-dubai",
+    "decluttering-when-moving-in-together-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  declutteringALivingRoomDubai,
+  declutteringALaundryRoomDubai,
+  declutteringWhenAParentMovesInDubai,
   deskPhoneAndLandlineDisposalDubai,
   declutteringWhenMovingInTogetherDubai,
   emptyNestDeclutteringDubai,

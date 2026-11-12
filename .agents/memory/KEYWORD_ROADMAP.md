@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 611                                                                                                |
-| Published                                                | 353                                                                                                |
+| Total tracked keywords                                   | 614                                                                                                |
+| Published                                                | 356                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 57.8%                                                                                              |
+| Completion percentage                                    | 58.0%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 353 ÷ 611. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-11.
+Completion % = Published ÷ (Published + Remaining) = 356 ÷ 614. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-12.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2836,6 +2836,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, re-encoded from unused local pool files under the owner's reuse override. Provenance under ART-351/352/353 in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 608→611, published 350→353, remaining unchanged at 258, completion 57.6%→57.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-11-12** — Published supplementary ART-354 `decluttering-a-living-room-dubai`, ART-355 `decluttering-a-laundry-room-dubai` and ART-356 `decluttering-when-a-parent-moves-in-dubai`, all dated on the authoring date, and added as Published Keywords rows #112–#114.
+  - **Selection reasoning:** the tracked roadmap remains exhausted and the owner again ruled out outsourced images with no generation tool in session, so the unused image pool was searched first and topics were fitted to it. A scripted ownership check (title, slug, tags, H2/H3 and FAQ questions across all 353 posts) found zero ownership for "laundry room", "utility room", "parent moves in" and "multigenerational", and only one H2-level hit for "living room" (the room-by-room guide's Zone 4 overview).
+  - **Rejected in the same sweep:** new year decluttering (no fitting image pair); a guest room guide (overlaps an H2 in `decluttering-for-a-new-baby-dubai` and the `hotel-furniture-removal-dubai` title); hallway and entryway decluttering (`console-table-removal-dubai` and room-by-room Zone 1); balcony and garage decluttering (49 and 26 owned headings already); retirement decluttering (no Dubai-specific angle clear of `house-clearance-expats-leaving-uae` and downsizing).
+  - **Distinct intent:** ART-354 owns the living room as one room: landing points, five zones, media-unit and cable triage, soft furnishings and oversized furniture; single items stay with their disposal guides. ART-355 owns the laundry or utility room as one space and acts as the hub for the rack, hamper, mop, washer and dryer guides. ART-356 owns making room in the adult child's home; helping a parent declutter their own home stays with `decluttering-for-elderly-parents-dubai` and couples combining homes with ART-352.
+  - **Images:** exactly 2 per article, 6 total, re-encoded from unused local pool files under the owner's reuse override. Provenance under ART-354/355/356 in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 611→614, published 353→356, remaining unchanged at 258, completion 57.8%→58.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3072,6 +3079,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 109 | desk phone disposal dubai | Cluster 03 | Published (added 2026-11-11 as ART-351 `desk-phone-and-landline-disposal-dubai`; owns IP, system, cordless and conference handsets: provider ownership, reset, battery packs and fixed-wiring boundary) |
 | 110 | decluttering when moving in together dubai | Cluster 08 | Published (added 2026-11-11 as ART-352 `decluttering-when-moving-in-together-dubai`; owns combining two households: inventories, measuring, duplicate tests and two-lease timing) |
 | 111 | empty nest decluttering dubai | Cluster 08 | Published (added 2026-11-11 as ART-353 `empty-nest-decluttering-dubai`; owns clearing a grown child's room after they leave home: agreed plan, send-on decisions, school items and next use) |
+| 112 | decluttering a living room dubai | Cluster 08 | Published (added 2026-11-12 as ART-354 `decluttering-a-living-room-dubai`; owns the living room as one room: landing points, five zones, media unit and cables, soft furnishings and oversized furniture) |
+| 113 | decluttering a laundry room dubai | Cluster 08 | Published (added 2026-11-12 as ART-355 `decluttering-a-laundry-room-dubai`; owns laundry and utility rooms: shelf sort, chemical safety, worn laundry items and the space around the machines) |
+| 114 | decluttering when a parent moves in dubai | Cluster 08 | Published (added 2026-11-12 as ART-356 `decluttering-when-a-parent-moves-in-dubai`; owns making room in the adult child's home: room choice, what the parent brings, duplicates, trip hazards and one collection) |
 
 ---
 

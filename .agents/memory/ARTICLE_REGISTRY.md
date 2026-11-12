@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 353               |
-| Published Articles                                         | 353               |
+| Total Articles                                             | 356               |
+| Published Articles                                         | 356               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 353 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **89** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 341 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 356 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **92** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 341 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -403,6 +403,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-351 | desk phone disposal dubai | desk-phone-and-landline-disposal-dubai | C03 (supplementary) | Published | 2026-11-11 | 2026-11-11 | 1,061 |
 | ART-352 | decluttering when moving in together dubai | decluttering-when-moving-in-together-dubai | C08 (supplementary) | Published | 2026-11-11 | 2026-11-11 | 847 |
 | ART-353 | empty nest decluttering dubai | empty-nest-decluttering-dubai | C08 (supplementary) | Published | 2026-11-11 | 2026-11-11 | 910 |
+| ART-354 | decluttering a living room dubai | decluttering-a-living-room-dubai | C08 (supplementary) | Published | 2026-11-12 | 2026-11-12 | 1,147 |
+| ART-355 | decluttering a laundry room dubai | decluttering-a-laundry-room-dubai | C08 (supplementary) | Published | 2026-11-12 | 2026-11-12 | 1,043 |
+| ART-356 | decluttering when a parent moves in dubai | decluttering-when-a-parent-moves-in-dubai | C08 (supplementary) | Published | 2026-11-12 | 2026-11-12 | 1,051 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12037,6 +12040,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-352 Inline | Two people carrying stacked boxes | Owner override, local re-encode | `full-house-clearance-dubai-sorting-boxes.webp` | `public/blog/decluttering-when-moving-in-together-dubai-carrying-boxes.webp` | Two people in jeans carrying tall stacks of cardboard boxes that hide their faces, beside a leafy potted plant against a white wall | `decluttering-when-moving-in-together-dubai-carrying-boxes.webp` |
 | ART-353 Featured | Empty bedroom with ceiling fan and open door | Owner override, local re-encode | `full-house-clearance-dubai-cleared-room.webp` | `public/blog/empty-nest-decluttering-dubai-featured.webp` | Empty bedroom with dark wooden flooring, white walls, three shuttered windows, a black ceiling fan and an open white door | `empty-nest-decluttering-dubai-featured.webp` |
 | ART-353 Inline | Keepsake box with soft toy and framed photo | Owner override, local re-encode | `deceased-estate-clearance-dubai-keepsakes-box.webp` (portrait, lower band cropped) | `public/blog/empty-nest-decluttering-dubai-keepsake-box.webp` | Hand reaching into an open cardboard box holding a soft toy, white plastic hangers and a framed photograph | `empty-nest-decluttering-dubai-keepsake-box.webp` |
+
+### ART-354 — decluttering-a-living-room-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering a living room dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-a-living-room-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-12 |
+| Last Updated Date | 2026-11-12 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-a-living-room-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary room-series decluttering topic (sibling of the bedroom, kitchen, bathroom, wardrobe, home office and kids' room guides). Zero title, slug or tag ownership of "decluttering a living room"; the only heading-level overlap is the room-by-room guide's "Zone 4: Living Rooms and Family Spaces" H2, which stays the sequencing overview. Owns the living room as a single-room method: entrance landing points and deliveries, five-zone order, media unit and cable triage (provider-owned routers flagged), a cushion/throw/rug/ornament keep-or-go table, and furniture that is itself the clutter. Item disposal stays with `coffee-table-removal-dubai`, `tv-disposal-dubai`, `tv-unit-and-media-console-disposal-dubai`, `cushion-and-pillow-disposal-dubai` and `home-decor-and-ornament-disposal-dubai`. |
+
+### ART-355 — decluttering-a-laundry-room-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering a laundry room dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-a-laundry-room-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-12 |
+| Last Updated Date | 2026-11-12 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-a-laundry-room-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary room-series decluttering topic with zero title, slug, tag, heading or FAQ ownership of "laundry room" or "utility room" (19 passing body mentions). Owns the room as a whole: Dubai laundry-space types (kitchen alcove, villa utility room, balcony corner, water-heater cupboard), shelf sort by date and condition, summer heat on stored products, chemical-safety handling, a racks/baskets/tools/irons route table, and checking behind the washer and dryer. Acts as a hub linking out to the single-item guides (drying racks, hampers, mops, washer, dryer) rather than repeating them. Does not claim the business collects household chemicals; routes readers to `hazardous-waste-identification-at-home-dubai`. |
+
+### ART-356 — decluttering-when-a-parent-moves-in-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering when a parent moves in dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-when-a-parent-moves-in-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-12 |
+| Last Updated Date | 2026-11-12 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-when-a-parent-moves-in-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary decluttering life-event topic with zero ownership of "parent moves in", "moving in with" or "multigenerational". Owns making room in the adult child's home: choosing the room (guest room, study, unused maid's room, children sharing) in a table, agreeing what the parent brings, shipping-by-volume reasoning for parents arriving from abroad, combining duplicates, the mattress decision, trip-hazard clearing, and one collection timed before the parent's furniture arrives. Helping parents declutter their own home stays with `decluttering-for-elderly-parents-dubai`; emptying the home they leave with `downsizing-house-clearance-dubai`; couples combining homes with ART-352. No visa or sponsorship rules are stated. |
+
+**QA Gate Result (§42) — ART-354/355/356:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-354/355/356:** Exactly 2 images per article, 6 files total. **Owner image-reuse override** ("do not outsource the images ,use the relevant images from available"): no image-generation tool was available and the owner ruled out external sourcing, so all six were **re-encoded** from existing `public/blog/` files via `sharp` (16:9 centre crop at 94% of the frame, resized to 1280×720, WebP q84) to new slug-based filenames, with fresh alt text describing what each image literally shows. Each source filename was checked against every registry line first and had not appeared in a row belonging to another article. Crops were reviewed on a contact sheet. These six bring the outstanding override count to **one hundred and eight**; replace them when image generation is available.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-354 Featured | Cluttered high-floor living room with boxes and piled clothes | Owner override, local re-encode (no generation tool; outsourcing ruled out) | `how-much-clutter-costs-you-dubai-featured.webp` | `public/blog/decluttering-a-living-room-dubai-featured.webp` | High-floor apartment living room crowded with cardboard boxes, bags and piled clothing on the sofa and coffee table, a packed shelving unit, and a sail-shaped tower visible through the windows | `decluttering-a-living-room-dubai-featured.webp` |
+| ART-354 Inline | Ornaments sorted into open boxes on a rug | Owner override, local re-encode | `home-decor-and-ornament-disposal-dubai-featured.webp` | `public/blog/decluttering-a-living-room-dubai-ornament-boxes.webp` | Vases, a small wooden figure, a decorative bowl and potted plants sorted into open cardboard boxes on a living room rug, with a city skyline beyond the window | `decluttering-a-living-room-dubai-ornament-boxes.webp` |
+| ART-355 Featured | Laundry room with washer and dryer on pedestals | Owner override, local re-encode | `household-appliance-pickup-dubai-washing-machine.webp` | `public/blog/decluttering-a-laundry-room-dubai-featured.webp` | Laundry room with a front-load washing machine and matching dryer on raised pedestals, a white sink cabinet and a window beside an open door | `decluttering-a-laundry-room-dubai-featured.webp` |
+| ART-355 Inline | Utility shelf holding paint, solvent, batteries and sprays | Owner override, local re-encode | `hazardous-waste-identification-at-home-dubai-featured.webp` | `public/blog/decluttering-a-laundry-room-dubai-chemicals-shelf.webp` | Wooden shelf unit beside a kitchen counter holding a paint tin, a mineral solvent bottle, a pack of batteries, stain remover and a lubricant spray, with folded cloths on the shelf above | `decluttering-a-laundry-room-dubai-chemicals-shelf.webp` |
+| ART-356 Featured | Two older women packing boxes in a living room | Owner override, local re-encode | `downsizing-house-clearance-dubai-featured.webp` | `public/blog/decluttering-when-a-parent-moves-in-dubai-featured.webp` | Two older women packing cardboard boxes in a living room, one crouching over a bag on the floor and the other leaning into a box beside a white fireplace | `decluttering-when-a-parent-moves-in-dubai-featured.webp` |
+| ART-356 Inline | Uncluttered living room with open floor | Owner override, local re-encode | `decluttering-for-elderly-parents-dubai-tidy-living-room.webp` (960×640 source, upscaled) | `public/blog/decluttering-when-a-parent-moves-in-dubai-clear-walkway.webp` | Uncluttered living room seen through a doorway, with a grey sofa, a yellow armchair and a small desk against an exposed brick wall and open wooden floor between them | `decluttering-when-a-parent-moves-in-dubai-clear-walkway.webp` |
 
 ## Notable Findings
 
