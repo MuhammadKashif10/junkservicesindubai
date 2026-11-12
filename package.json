@@ -7,7 +7,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "images:migrate:dry": "node --env-file-if-exists=.env.local scripts/cloudflare/migrate-images.mjs --dry-run",
+    "images:migrate": "node --env-file-if-exists=.env.local scripts/cloudflare/migrate-images.mjs",
+    "images:verify": "node --env-file-if-exists=.env.local scripts/cloudflare/verify-site-images.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
@@ -67,6 +70,7 @@
     "@types/nodemailer": "^8.0.0",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
+    "aws4fetch": "1.0.20",
     "eslint": "^9.32.0",
     "eslint-config-next": "^15.5.4",
     "eslint-config-prettier": "^10.1.1",

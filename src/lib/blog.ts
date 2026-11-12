@@ -2,6 +2,7 @@ import type { StaticImageData } from "next/image";
 import type { ContentBlock, Inline, FAQ, LinkRef, CTAContent } from "./site";
 import { SITE } from "./site";
 import { blogPosts } from "./blogContent";
+import { cdnSrc } from "./imageCdn";
 
 // ─── Blog data model ─────────────────────────────────────────────────────────
 // Single source of truth for the blog system's types, registries and helpers.
@@ -88,11 +89,22 @@ export const AUTHORS: Author[] = [
   },
 ];
 
-export const getAuthor = (id: string): Author =>
-  AUTHORS.find((a) => a.id === id) ?? AUTHORS[0];
+export const getAuthor = (id: string): Author => {
+  const author = AUTHORS.find((a) => a.id === id) ?? AUTHORS[0];
+  return author.avatar ? { ...author, avatar: cdnSrc(author.avatar) } : author;
+};
 
 // ─── Post collection (sorted newest-first, the canonical order everywhere) ────
-export const BLOG_POSTS: BlogPost[] = [...blogPosts].sort(
+// Image paths are resolved through cdnSrc() here — once, at assembly time — so
+// every consumer (cards, article body, LCP preload, Open Graph, BlogPosting
+// JSON-LD) emits the same URL. Authored content keeps plain "/blog/x.webp".
+const withCdnImages = (post: BlogPost): BlogPost => ({
+  ...post,
+  featuredImage: cdnSrc(post.featuredImage),
+  body: post.body.map((b) => (b.kind === "image" ? { ...b, src: cdnSrc(b.src) } : b)),
+});
+
+export const BLOG_POSTS: BlogPost[] = [...blogPosts].map(withCdnImages).sort(
   (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt),
 );
 

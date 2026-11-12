@@ -5,6 +5,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { StickyCTA } from "@/components/StickyCTA";
 import { SITE, SERVICES, AREAS } from "@/lib/site";
+import { IMAGE_CDN_URL } from "@/lib/imageCdn";
 import { BUSINESS_ADDRESS, BUSINESS_COORDS, GOOGLE_MAPS_URL } from "@/lib/location";
 import { GOOGLE_REVIEWS, GOOGLE_REVIEW_COUNT, GOOGLE_AVERAGE_RATING } from "@/lib/googleReviews";
 import { ORGANIZATION_ID, LOCALBUSINESS_ID, serviceEntityId, websiteJsonLd } from "@/lib/schema";
@@ -181,6 +182,9 @@ export default function RootLayout({
         {/* Maps iframes are lazy; warm the DNS so the embed resolves faster. */}
         <link rel="dns-prefetch" href="https://maps.googleapis.com" />
         <link rel="dns-prefetch" href="https://maps.gstatic.com" />
+        {/* Blog images are served from Cloudflare R2 when enabled; open the
+            connection early so the LCP featured image isn't delayed. */}
+        {IMAGE_CDN_URL && <link rel="preconnect" href={IMAGE_CDN_URL} />}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

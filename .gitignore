@@ -40,3 +40,11 @@ next-env.d.ts
 # Internal planning/tracking docs — not part of the shipped site
 
 .imgwork/
+
+# Cloudflare R2 image migration — credentials and local Worker state
+.env
+.env*.local
+.dev.vars
+cloudflare/image-worker/node_modules/
+cloudflare/image-worker/.wrangler/
+cloudflare/image-worker/dist/

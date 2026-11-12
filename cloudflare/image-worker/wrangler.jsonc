@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Public URL after deploy: https://jsd-images.<your-account-subdomain>.workers.dev
+  "name": "jsd-images",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true, "head_sampling_rate": 0.05 },
+  "vars": {
+    "ALLOWED_PREFIXES": "blog/",
+    // 7 days in the browser keeps Worker request counts low on the Free plan.
+    // If an image is replaced under the same filename, repeat visitors may see
+    // the old copy for up to 7 days.
+    "CACHE_CONTROL": "public, max-age=604800, stale-while-revalidate=86400"
+  },
+  "r2_buckets": [
+    // Must match R2_BUCKET used by scripts/cloudflare/migrate-images.mjs.
+    { "binding": "IMAGES", "bucket_name": "junkserviceindubai" }
+  ]
+}
