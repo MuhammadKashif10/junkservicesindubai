@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Poppins } from "next/font/google";
+import localFont from "next/font/local";
 
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
@@ -13,18 +13,30 @@ import "@/styles.css";
 
 // Self-hosted, preloaded, zero render-blocking fonts. next/font generates a
 // size-adjusted fallback automatically, which keeps CLS near zero during swap.
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+// Fonts are self-hosted from src/fonts (latin subset, same files Google Fonts
+// serves; SIL Open Font License) so production builds never depend on a
+// network fetch to fonts.googleapis.com — a bad response there failed a
+// Vercel build. Output is identical: next/font still emits hashed, preloaded
+// files with size-adjusted fallbacks under the same CSS variables.
+const inter = localFont({
+  src: "../fonts/inter-latin-variable.woff2",
+  weight: "400 700",
+  style: "normal",
   variable: "--font-inter",
   display: "swap",
+  fallback: ["Arial"],
 });
 
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
+const poppins = localFont({
+  src: [
+    { path: "../fonts/poppins-latin-500.woff2", weight: "500", style: "normal" },
+    { path: "../fonts/poppins-latin-600.woff2", weight: "600", style: "normal" },
+    { path: "../fonts/poppins-latin-700.woff2", weight: "700", style: "normal" },
+    { path: "../fonts/poppins-latin-800.woff2", weight: "800", style: "normal" },
+  ],
   variable: "--font-poppins",
   display: "swap",
+  fallback: ["Arial"],
 });
 
 export const metadata: Metadata = {
