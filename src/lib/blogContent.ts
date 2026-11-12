@@ -61,7 +61,7 @@ export const completeGuideJunkRemovalDubai: BlogPost = {
   seoDescription:
     "Your complete 2026 guide to junk removal in Dubai: how it works, what it costs, where your junk goes, and how to choose a reliable, insured same-day crew.",
   featuredImage: "/blog/junk-removal-dubai-complete-guide-featured.webp",
-  featuredImageAlt: "Junk removal crew in Dubai loading old furniture and appliances into a truck",
+  featuredImageAlt: "Junk removal worker loading cardboard boxes into the open rear doors of a white van, with a loaded hand truck beside it outside a building in Dubai",
   category: "Guides",
   tags: [
     "junk removal in Dubai",
