@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 356               |
-| Published Articles                                         | 356               |
+| Total Articles                                             | 359               |
+| Published Articles                                         | 359               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 356 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **92** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 341 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 359 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **95** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 341 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -406,6 +406,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-354 | decluttering a living room dubai | decluttering-a-living-room-dubai | C08 (supplementary) | Published | 2026-11-12 | 2026-11-12 | 1,147 |
 | ART-355 | decluttering a laundry room dubai | decluttering-a-laundry-room-dubai | C08 (supplementary) | Published | 2026-11-12 | 2026-11-12 | 1,043 |
 | ART-356 | decluttering when a parent moves in dubai | decluttering-when-a-parent-moves-in-dubai | C08 (supplementary) | Published | 2026-11-12 | 2026-11-12 | 1,051 |
+| ART-357 | decluttering a dining room dubai | decluttering-a-dining-room-dubai | C08 (supplementary) | Published | 2026-11-13 | 2026-11-13 | 1,056 |
+| ART-358 | decluttering a teenager's room dubai | decluttering-a-teenagers-room-dubai | C08 (supplementary) | Published | 2026-11-13 | 2026-11-13 | 1,017 |
+| ART-359 | decluttering while unpacking dubai | decluttering-while-unpacking-dubai | C08 (supplementary) | Published | 2026-11-13 | 2026-11-13 | 1,024 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12101,6 +12104,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-355 Inline | Utility shelf holding paint, solvent, batteries and sprays | Owner override, local re-encode | `hazardous-waste-identification-at-home-dubai-featured.webp` | `public/blog/decluttering-a-laundry-room-dubai-chemicals-shelf.webp` | Wooden shelf unit beside a kitchen counter holding a paint tin, a mineral solvent bottle, a pack of batteries, stain remover and a lubricant spray, with folded cloths on the shelf above | `decluttering-a-laundry-room-dubai-chemicals-shelf.webp` |
 | ART-356 Featured | Two older women packing boxes in a living room | Owner override, local re-encode | `downsizing-house-clearance-dubai-featured.webp` | `public/blog/decluttering-when-a-parent-moves-in-dubai-featured.webp` | Two older women packing cardboard boxes in a living room, one crouching over a bag on the floor and the other leaning into a box beside a white fireplace | `decluttering-when-a-parent-moves-in-dubai-featured.webp` |
 | ART-356 Inline | Uncluttered living room with open floor | Owner override, local re-encode | `decluttering-for-elderly-parents-dubai-tidy-living-room.webp` (960×640 source, upscaled) | `public/blog/decluttering-when-a-parent-moves-in-dubai-clear-walkway.webp` | Uncluttered living room seen through a doorway, with a grey sofa, a yellow armchair and a small desk against an exposed brick wall and open wooden floor between them | `decluttering-when-a-parent-moves-in-dubai-clear-walkway.webp` |
+
+### ART-357 — decluttering-a-dining-room-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering a dining room dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-a-dining-room-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-13 |
+| Last Updated Date | 2026-11-13 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-a-dining-room-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary room-series decluttering topic with zero title, slug, tag, heading or FAQ ownership of "dining room" (the only hit was the `restaurant-equipment-removal-dubai` title). Owns the dining room as one room: why the table becomes a drop zone (open-plan apartments vs. unused formal villa dining rooms), table-surface clearing steps, a sideboard keep-or-go table sized to the largest gathering hosted in a typical year (iftar, Eid), chair count against daily use, linens and decor groups, and when the table or sideboard itself should go. Item disposal stays with `dining-table-removal-dubai`, `chair-disposal-dubai`, `crockery-and-glassware-disposal-dubai` and `cutlery-and-kitchen-utensil-disposal-dubai`. |
+
+### ART-358 — decluttering-a-teenagers-room-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering a teenager's room dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-a-teenagers-room-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-13 |
+| Last Updated Date | 2026-11-13 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-a-teenagers-room-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary room-series decluttering topic with zero ownership of "teen", "teenager" or "teenage" anywhere in titles, slugs, tags, headings or FAQs. Owns a teenager's bedroom still in use: teenager-led decisions with parent limits, school books sorted by curriculum and edition (British, American, IB, Indian), outgrown clothes and sports kit with summer-heat perishing, a sign-out and factory-reset sequence for old devices, an outgrown-furniture table (cabin bed, child's desk, toy unit, small wardrobe), and timing before the late-August/September school start. Younger children stay with `decluttering-a-kids-room-dubai`; a grown child's room after they leave stays with `empty-nest-decluttering-dubai`. |
+
+### ART-359 — decluttering-while-unpacking-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering while unpacking dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-while-unpacking-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-13 |
+| Last Updated Date | 2026-11-13 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-while-unpacking-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary life-event decluttering topic with zero ownership of "unpack" (one passing FAQ in `office-relocation-junk-removal-dubai`). Owns decluttering after arrival in the new home: unpacking by daily need, a single holding area with sell/donate/remove/decide-later groups, a mismatch table (oversized villa furniture in an apartment, duplicates in a furnished rental, curtains, 110V appliances against UAE 220 to 240V type G sockets, duplicate washers), a 30-day deadline for sealed boxes, and one collection once rooms settle. Sorting before the move stays with `packing-vs-purging-before-a-move-dubai` (linked in-body; its "before or after moving" FAQ was deliberately not repeated); packing waste stays with `moving-day-waste-disposal-dubai`; couples combining homes with ART-352. |
+
+**QA Gate Result (§42) — ART-357/358/359:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-357/358/359:** Exactly 2 images per article, 6 files total. **Owner image-reuse override** ("do not outsource the images ,use the images from relevant available resources"): no image-generation tool was available and the owner ruled out external sourcing, so all six were **re-encoded** from existing `public/blog/` files via `sharp` (16:9 crop at 94% of the frame with per-image anchors, resized to 1280×720, WebP q84) to new slug-based filenames, with fresh alt text describing what each image literally shows. Each source filename was grepped across this whole registry first and appeared only in its own article's rows. Crops were reviewed on a contact sheet. These six bring the outstanding override count to **one hundred and fifteen**; replace them when image generation is available.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-357 Featured | Dining table laid with plates, containers and lanterns at dusk | Owner override, local re-encode (no generation tool; outsourcing ruled out) | `ramadan-and-eid-waste-disposal-tips-featured.webp` | `public/blog/decluttering-a-dining-room-dubai-featured.webp` | Long wooden dining table laid with plates, lidded food containers and glowing lanterns beside a sideboard holding paper bags, with city lights showing through glass doors at dusk | `decluttering-a-dining-room-dubai-featured.webp` |
+| ART-357 Inline | Glass dining table with place settings in an open-plan room | Owner override, local re-encode | `dining-table-removal-dubai-glass-table.webp` (1200×675 source, upscaled) | `public/blog/decluttering-a-dining-room-dubai-table-settings.webp` | Glass-topped dining table set with white bowls, plates and wine glasses on dark placemats, with cream upholstered chairs and a beige sofa in the open-plan room behind | `decluttering-a-dining-room-dubai-table-settings.webp` |
+| ART-358 Featured | Study table with boxed books and a stack of worn paperbacks | Owner override, local re-encode | `book-recycling-and-donation-dubai-featured.webp` | `public/blog/decluttering-a-teenagers-room-dubai-featured.webp` | Wooden study table holding a cardboard box of books, a tall stack of worn paperbacks and a damaged book on a tray, beside a bookcase and a window with a city skyline | `decluttering-a-teenagers-room-dubai-featured.webp` |
+| ART-358 Inline | Two game controllers under blue light | Owner override, local re-encode | `game-console-and-gaming-pc-disposal-dubai-featured.webp` (bottom-anchored crop) | `public/blog/decluttering-a-teenagers-room-dubai-gaming-controllers.webp` | Two wireless game controllers on a dark surface lit by blue and green light, one with a glowing light bar | `decluttering-a-teenagers-room-dubai-gaming-controllers.webp` |
+| ART-359 Featured | Family kneeling among open boxes in a kitchen and dining area | Owner override, local re-encode | `house-clearance-expats-leaving-uae-family-sorting.webp` | `public/blog/decluttering-while-unpacking-dubai-featured.webp` | Man, woman and young child kneeling on a wooden floor beside open cardboard boxes in a kitchen and dining area with a steel fridge and grey curtains | `decluttering-while-unpacking-dubai-featured.webp` |
+| ART-359 Inline | Box labelled Kitchen beside a dust-sheeted armchair | Owner override, local re-encode | `relocation-clearance-dubai-labeled-boxes.webp` | `public/blog/decluttering-while-unpacking-dubai-kitchen-box.webp` | Cardboard box hand-labelled Kitchen and sealed with tape beside taller boxes, a suitcase, a roll of packing tape and an armchair under a white dust sheet | `decluttering-while-unpacking-dubai-kitchen-box.webp` |
 
 ## Notable Findings
 

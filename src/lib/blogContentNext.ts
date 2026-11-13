@@ -13033,7 +13033,811 @@ export const declutteringWhenAParentMovesInDubai: BlogPost = {
   ],
 };
 
+export const declutteringADiningRoomDubai: BlogPost = {
+  slug: "decluttering-a-dining-room-dubai",
+  title: "Decluttering a Dining Room in Dubai: A Table You Can Eat At",
+  excerpt:
+    "How to clear a Dubai dining room that has turned into a drop zone, from the table surface and sideboard to spare chairs, linens and furniture that no longer fits.",
+  seoTitle: "Decluttering a Dining Room in Dubai | Table to Sideboard",
+  seoDescription:
+    "Declutter a dining room in Dubai. Clear the table, sort serving ware around real gatherings, match chairs to how you eat and remove what no longer fits.",
+  featuredImage: "/blog/decluttering-a-dining-room-dubai-featured.webp",
+  featuredImageAlt:
+    "Long wooden dining table laid with plates, lidded food containers and glowing lanterns beside a sideboard holding paper bags, with city lights showing through glass doors at dusk",
+  category: "Guides",
+  tags: [
+    "decluttering a dining room",
+    "dining room decluttering Dubai",
+    "sideboard and serving ware",
+    "spare dining chairs",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-13",
+  updatedAt: "2026-11-13",
+  intro:
+    "This guide shows how to turn a cluttered Dubai dining room back into a place where the family eats together. It covers clearing the table surface, sorting the sideboard around the gatherings you host, matching chairs to daily use, and deciding when the furniture itself should leave.",
+  quickAnswer:
+    "To declutter a dining room, clear everything off the table first and give post, bags and laptops a home elsewhere. Then sort the sideboard by keeping serving ware for the largest gathering you host each year. Match chairs to how many people eat daily, store or remove the rest, and book collection for furniture that no longer fits.",
+  body: [
+    { kind: "h2", text: "Why the Dining Table Becomes a Drop Zone" },
+    {
+      kind: "p",
+      spans: [
+        "A dining table is the largest flat surface in most homes, so it collects whatever has no other place. School bags, shopping, post, laptops and laundry waiting to be folded all end up there.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In Dubai apartments the dining area is usually part of an open-plan living space, often next to the front door or the kitchen. That makes it the first surface people pass when they come home, and the easiest place to put things down.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villas often have a formal dining room used only for guests, which creates the opposite problem. A room nobody eats in every day slowly fills with boxes, spare chairs and items waiting to be dealt with.",
+      ],
+    },
+    { kind: "h2", text: "Clear the Table Surface First" },
+    {
+      kind: "p",
+      spans: [
+        "Start with the table, because it gives you a clean working surface for sorting everything else. Take every item off, then deal with each one before anything goes back.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Remove everything from the table and the chairs around it.",
+        "Return items that belong in another room straight away, such as bags, shoes and laundry.",
+        "Open the post, file what you need and recycle the envelopes and flyers.",
+        "Give laptops, chargers and school work a fixed spot away from the table.",
+        "Put back only a centrepiece or nothing at all.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-a-dining-room-dubai-table-settings.webp",
+      alt: "Glass-topped dining table set with white bowls, plates and wine glasses on dark placemats, with cream upholstered chairs and a beige sofa in the open-plan room behind",
+      caption:
+        "A cleared table needs nothing on it between meals except what is laid for eating.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the table doubles as a desk, decide where work goes at the end of each day. A basket or a shelf nearby keeps the table clear for dinner, and the ",
+        { text: "home office decluttering guide", href: "/blog/decluttering-a-home-office-dubai" },
+        " helps when a separate work corner is possible.",
+      ],
+    },
+    { kind: "h2", text: "Sort the Sideboard Around Real Gatherings" },
+    {
+      kind: "p",
+      spans: [
+        "The sideboard or buffet usually holds serving dishes, extra glassware and table linen. Many Dubai households keep large sets for iftar, Eid or holiday gatherings, and that is a good reason to keep some of it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The useful test is the largest gathering you host in a typical year, not the largest one you can imagine. Keep enough for that number, then let the extra go.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Keep it if", "Let it go if"],
+      rows: [
+        ["Serving platters and bowls", "You use them at your yearly gatherings", "They are duplicates or chipped"],
+        ["Glassware sets", "There are enough for your usual guests", "The set is incomplete or cloudy"],
+        ["Fine china", "It is used or treasured", "It has stayed boxed for years"],
+        ["Candles and table decor", "You use them each season", "They have melted, faded or broken"],
+        ["Tablecloths and runners", "They fit your current table", "They were bought for a table you no longer own"],
+      ],
+      caption: "Sort sideboard contents against the gatherings you host, not the ones you might.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Chipped plates and odd glasses should not go to donation. The guide to ",
+        { text: "crockery and glassware disposal", href: "/blog/crockery-and-glassware-disposal-dubai" },
+        " explains how to wrap breakables safely, and ",
+        { text: "cutlery and kitchen utensil disposal", href: "/blog/cutlery-and-kitchen-utensil-disposal-dubai" },
+        " covers mismatched sets.",
+      ],
+    },
+    { kind: "h2", text: "Match the Chairs to How You Eat" },
+    {
+      kind: "p",
+      spans: [
+        "Count how many people eat at the table on a normal day, then count the chairs. Extra chairs around the table narrow the walkway and make the room feel crowded.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep the daily number at the table and store a few for guests if you have space. Folding chairs or stools stored in a cupboard take up far less room than full dining chairs pushed against a wall.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Check the chairs themselves as well. Strong sun through floor-to-ceiling windows fades fabric seats, and wobbly joints rarely improve. Chairs that are stained, broken or no longer match can go through ",
+        { text: "chair disposal", href: "/blog/chair-disposal-dubai" },
+        " instead of being kept as spares nobody uses.",
+      ],
+    },
+    { kind: "h2", text: "Linens, Decor and the Walls" },
+    {
+      kind: "p",
+      spans: [
+        "Smaller items make a dining room feel cluttered even when the table is clear. Go through them by group.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Table linen",
+          text: "Keep two or three sets that fit the current table and pass on the rest.",
+        },
+        {
+          label: "Placemats and coasters",
+          text: "Keep one matching set and recycle or bin warped or stained ones.",
+        },
+        {
+          label: "Ornaments and plants",
+          text: "Keep a few pieces on the sideboard and clear dead plants and dusty artificial ones.",
+        },
+        {
+          label: "Wall art and mirrors",
+          text: "Keep what suits the room and move heavy frames that crowd a small wall.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Decor that is leaving can be sorted with the ",
+        { text: "home decor and ornament disposal guide", href: "/blog/home-decor-and-ornament-disposal-dubai" },
+        ", and framed pieces through ",
+        { text: "picture frame and wall art disposal", href: "/blog/picture-frame-and-wall-art-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "When the Table or Sideboard Should Go" },
+    {
+      kind: "p",
+      spans: [
+        "Sometimes the furniture is the problem. An eight-seater bought for a villa can crowd a two-bedroom apartment after a move, and a deep sideboard can block a walkway in an open-plan room.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Measure the space you want to keep clear around the table, about a metre on the busy sides.",
+        "Photograph the table, chairs and sideboard you plan to remove, with their sizes.",
+        "Note the floor level, lift access and whether a glass or marble top comes off.",
+        "Book the service lift if you live in a tower.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Glass and marble tops are heavy and need careful handling, which the ",
+        { text: "dining table removal guide", href: "/blog/dining-table-removal-dubai" },
+        " explains. Our ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " service collects tables, chairs and sideboards together. Villas in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " usually allow a direct route to the van, while towers in Downtown Dubai need the service lift booked.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Clear the table completely first and give everyday items a home elsewhere.",
+    "Keep serving ware for the largest gathering you host in a typical year.",
+    "Match the chairs at the table to how many people eat there daily.",
+    "Remove furniture that is too large for the room in one planned collection.",
+  ],
+  faqs: [
+    {
+      q: "How do I stop the dining table from collecting clutter?",
+      a: "Give every item that lands on it a home elsewhere, such as a hook for bags, a tray for post and a shelf for laptops. Clear the table fully after each meal so nothing builds up.",
+    },
+    {
+      q: "How many dining chairs should I keep?",
+      a: "Keep enough for the people who eat at the table daily, plus a few folding chairs for guests if you have storage. Extra full-size chairs crowd the room and the walkway.",
+    },
+    {
+      q: "What should I do with a dinner set we never use?",
+      a: "If it is complete and in good condition, offer it to family, sell it or donate it. Chipped or incomplete sets should be wrapped and disposed of rather than donated.",
+    },
+    {
+      q: "Is a sideboard worth keeping in a small apartment?",
+      a: "Only if it holds things you use often and does not block a walkway. A slim cabinet or wall shelf often does the same job in less floor space.",
+    },
+    {
+      q: "Can a dining table, chairs and sideboard leave in one pickup?",
+      a: "Yes. Send photos of each piece with sizes, the floor level and lift access, and they can be collected together in a single visit.",
+    },
+    {
+      q: "How long does it take to declutter a dining room?",
+      a: "Most dining rooms take two to four hours, with the table and sideboard taking the longest. Removing large furniture adds a separate collection visit.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A dining room works when the table is free for meals and the sideboard holds only what your gatherings need. Clear the surface first, sort serving ware against the guests you host, match the chairs to daily use, and let oversized furniture go in one collection.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the dining table, chairs, sideboard or boxed tableware leaving your home, with the floor level and access details, and we will arrange a collection time that suits you.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "dining-table-removal-dubai",
+    "crockery-and-glassware-disposal-dubai",
+    "decluttering-a-living-room-dubai",
+  ],
+};
+
+export const declutteringATeenagersRoomDubai: BlogPost = {
+  slug: "decluttering-a-teenagers-room-dubai",
+  title: "Decluttering a Teenager's Room in Dubai: A Plan They Will Agree To",
+  excerpt:
+    "How Dubai families can help a teenager clear their room, from outgrown school books and sports kit to old gaming gear and childhood furniture, without a fight.",
+  seoTitle: "Decluttering a Teenager's Room in Dubai | Family Guide",
+  seoDescription:
+    "Help a teenager declutter their Dubai bedroom. Let them lead, sort school books by curriculum, clear outgrown kit and old devices, update childhood furniture.",
+  featuredImage: "/blog/decluttering-a-teenagers-room-dubai-featured.webp",
+  featuredImageAlt:
+    "Wooden study table holding a cardboard box of books, a tall stack of worn paperbacks and a damaged book on a tray, beside a bookcase and a window with a city skyline",
+  category: "Guides",
+  tags: [
+    "decluttering a teenager's room",
+    "teen bedroom decluttering Dubai",
+    "outgrown school books",
+    "old gaming gear and devices",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-13",
+  updatedAt: "2026-11-13",
+  intro:
+    "This guide helps Dubai parents and teenagers clear a bedroom together, with the teenager making most of the decisions. It covers school books from past years, outgrown clothes and sports kit, old devices and gaming gear, and childhood furniture that no longer suits a student who needs space to study.",
+  quickAnswer:
+    "To declutter a teenager's room, agree the goal together and let the teenager decide what stays. Sort past school books by curriculum and pass usable ones to younger students. Clear outgrown clothes and sports kit, wipe and sign out of old devices before they leave, and replace childhood furniture with a proper desk and storage.",
+  body: [
+    { kind: "h2", text: "Let the Teenager Lead the Decisions" },
+    {
+      kind: "p",
+      spans: [
+        "A teenager's room is their own space, and a clear-out done to them rarely lasts. Agree on the goal first, such as room for a bigger desk or space for friends, and let them decide what stays.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Parents can set the limits that matter to the household. Food and dirty dishes leave, anything broken goes, and the floor stays clear enough to clean. Inside those limits, the choices belong to the teenager.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Book a time that suits them, not a surprise Saturday morning.",
+        "Work one category at a time, starting with something easy such as old school work.",
+        "Give them the final say on keepsakes, posters and collections.",
+        "Agree in advance where the bags for donation and disposal will go.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If younger children share the home, the ",
+        { text: "guide to decluttering a kids' room", href: "/blog/decluttering-a-kids-room-dubai" },
+        " covers their space, which needs a different approach.",
+      ],
+    },
+    { kind: "h2", text: "Sort School Books and Study Materials by Curriculum" },
+    {
+      kind: "p",
+      spans: [
+        "Past school books are often the biggest pile in a teenager's room. Dubai schools teach British, American, IB, Indian and other curricula, so a textbook is only useful to a student on the same curriculum and often the same edition.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Ask the school or parents in younger year groups before giving books away. Many families pass textbooks down within the same school, which gives them a second year of use.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep",
+          text: "Books and notes for subjects the teenager is still studying or will sit exams in.",
+        },
+        {
+          label: "Pass on",
+          text: "Clean textbooks on the same curriculum and edition as a younger student.",
+        },
+        {
+          label: "Recycle",
+          text: "Used workbooks, old notes and printed worksheets with no further use.",
+        },
+        {
+          label: "Bin",
+          text: "Books damaged by water, mould or broken bindings.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The ",
+        { text: "book recycling and donation guide", href: "/blog/book-recycling-and-donation-dubai" },
+        " explains where clean books and paper go once they leave the house.",
+      ],
+    },
+    { kind: "h2", text: "Clothes, Shoes and Sports Kit They Have Outgrown" },
+    {
+      kind: "p",
+      spans: [
+        "Teenagers grow quickly, so drawers fill with clothes that no longer fit. Ask them to try on anything they are unsure about rather than guessing.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Sports kit takes up the most room. Football boots, swimming gear, cricket bats and rackets from activities they have stopped usually sit at the back of the wardrobe. Dubai's summer heat also perishes rubber soles and foam padding left in hot cupboards, so check the condition before passing anything on.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Wearable clothes can be donated, and worn items go through ",
+        { text: "clothing waste disposal", href: "/blog/clothing-waste-disposal-dubai" },
+        ". Old trainers and boots are covered in the guide to ",
+        { text: "shoe recycling", href: "/blog/shoe-recycling-dubai" },
+        ", and bikes that have been outgrown in ",
+        { text: "bicycle disposal", href: "/blog/bicycle-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Gaming Gear, Chargers and Old Devices" },
+    {
+      kind: "p",
+      spans: [
+        "Old consoles, controllers, headsets, phones and tablets collect in drawers once they are replaced. Each one may still hold personal accounts, photos and saved passwords.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-a-teenagers-room-dubai-gaming-controllers.webp",
+      alt: "Two wireless game controllers on a dark surface lit by blue and green light, one with a glowing light bar",
+      caption:
+        "Spare controllers and old consoles often outnumber the ones still in use.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Gather every device, controller and charger into one box.",
+        "Test which ones still work and match each charger to its device.",
+        "Sign out of game, app and cloud accounts on each device.",
+        "Factory reset phones, tablets and consoles, and remove memory cards.",
+        "Sell or pass on working devices and send the rest for electronics recycling.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Electronics should not go in the household bin. The guides to ",
+        { text: "game console and gaming PC disposal", href: "/blog/game-console-and-gaming-pc-disposal-dubai" },
+        " and ",
+        { text: "electronics disposal", href: "/blog/electronics-disposal-dubai" },
+        " explain how old devices are collected and recycled.",
+      ],
+    },
+    { kind: "h2", text: "Swap Childhood Furniture for a Study-Ready Layout" },
+    {
+      kind: "p",
+      spans: [
+        "Furniture bought for a younger child often stays long after it fits. A cabin bed, a small desk or a toy unit can leave little room for a proper study area.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Furniture", "Sign it has been outgrown", "Next step"],
+      rows: [
+        ["Cabin or bunk bed", "A sibling has moved out or the teenager has to stoop", "Replace with a standard single or double bed"],
+        ["Child's desk and chair", "Knees touch the desk or the screen sits too low", "Replace with an adult-height desk and chair"],
+        ["Toy storage unit", "It holds old toys nobody plays with", "Empty it and remove it or reuse it for books"],
+        ["Small wardrobe", "Clothes no longer fit on the rail", "Replace with a full-height wardrobe"],
+      ],
+      caption: "Furniture that suited a ten-year-old rarely suits a student preparing for exams.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Plan any new furniture before the old pieces leave so the room is never without a bed or a desk. The ",
+        { text: "bed removal guide", href: "/blog/bed-removal-dubai" },
+        " covers dismantling bunk and cabin beds, and our ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " service collects several pieces in one visit.",
+      ],
+    },
+    { kind: "h2", text: "Time the Reset Around the School Year" },
+    {
+      kind: "p",
+      spans: [
+        "The best time to clear a teenager's room is just before a new school year. Most Dubai schools start in late August or early September, so the last weeks of summer give time to sort books and set up the desk.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Avoid exam periods, when a room change adds stress. If a family travels for the summer, a short session before leaving and a collection on return keeps the plan on track. Villas in ",
+        { text: "Mudon", href: "/areas/mudon" },
+        " and The Springs can usually stage bags in the garage, while apartments in Dubai Hills Estate are easier with a booked pickup soon after the sort.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Agree the goal together and let the teenager make most of the choices.",
+    "Pass on textbooks only to students on the same curriculum and edition.",
+    "Sign out of accounts and reset old devices before they leave the house.",
+    "Replace childhood furniture with an adult-height desk, bed and wardrobe.",
+  ],
+  faqs: [
+    {
+      q: "How do I get my teenager to declutter their room?",
+      a: "Agree a goal they care about, such as a better desk or more space for friends, and let them make the decisions. Set only the limits that matter, such as no food and nothing broken.",
+    },
+    {
+      q: "Should parents declutter a teenager's room without them?",
+      a: "No, apart from clear hazards such as food waste or broken items. Throwing things away without asking damages trust and the room usually fills up again.",
+    },
+    {
+      q: "Can old school textbooks be reused in Dubai?",
+      a: "Yes, if a younger student is on the same curriculum and edition. Ask the school or families in lower year groups, and recycle used workbooks and notes.",
+    },
+    {
+      q: "What should we do before giving away an old phone or console?",
+      a: "Sign out of all accounts, factory reset the device and remove any memory card. Keep the charger with it so the next user can test it.",
+    },
+    {
+      q: "When should a cabin bed be replaced?",
+      a: "When the teenager has to stoop, the bed creaks or the space underneath is no longer used. A standard bed with drawers often gives more usable storage.",
+    },
+    {
+      q: "What is the best time of year to clear a teenager's room?",
+      a: "The last weeks of the summer holiday, before the new school year begins. Avoid exam periods, when changing the room adds stress.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A teenager's room stays clear when the teenager owns the decisions. Sort school books by curriculum, clear outgrown clothes and sports kit, wipe old devices before they go, and update childhood furniture so the room supports study and rest.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the bed, desk, bags of outgrown items or old electronics leaving your teenager's room, with the floor level and access details, and we will plan a collection that suits the family.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Motor City", slug: "motor-city" },
+  ],
+  relatedArticles: [
+    "decluttering-a-kids-room-dubai",
+    "game-console-and-gaming-pc-disposal-dubai",
+    "book-recycling-and-donation-dubai",
+  ],
+};
+
+export const declutteringWhileUnpackingDubai: BlogPost = {
+  slug: "decluttering-while-unpacking-dubai",
+  title: "Decluttering While Unpacking: Settling Into a New Dubai Home",
+  excerpt:
+    "How to declutter as you unpack in a new Dubai home, from unpacking in order of need to dealing with furniture, curtains and appliances that do not suit the new space.",
+  seoTitle: "Decluttering While Unpacking in Dubai | New Home Guide",
+  seoDescription:
+    "Declutter as you unpack in a new Dubai home. Unpack by daily need, set aside what does not fit, handle mismatched appliances and clear unopened boxes in time.",
+  featuredImage: "/blog/decluttering-while-unpacking-dubai-featured.webp",
+  featuredImageAlt:
+    "Man, woman and young child kneeling on a wooden floor beside open cardboard boxes in a kitchen and dining area with a steel fridge and grey curtains",
+  category: "Guides",
+  tags: [
+    "decluttering while unpacking",
+    "unpacking after a move Dubai",
+    "new home decluttering",
+    "furniture that does not fit",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-13",
+  updatedAt: "2026-11-13",
+  intro:
+    "Unpacking is the best chance to declutter after a move, because every item has to be handled once more before it finds a place. This guide covers unpacking a new Dubai home in order of need, setting aside what does not suit the new space, and clearing it in one collection before it settles in.",
+  quickAnswer:
+    "To declutter while unpacking, open boxes in order of daily need, starting with the kitchen, beds and bathroom. Set up a holding area for items that do not fit the new home, such as oversized furniture or curtains for different windows. Give sealed boxes a 30-day deadline, then remove everything unwanted in one collection.",
+  body: [
+    { kind: "h2", text: "Unpack in Order of Daily Need" },
+    {
+      kind: "p",
+      spans: [
+        "Unpacking by daily need gets the home working fast and leaves the less useful boxes until last. Those last boxes are where most of the clutter hides.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-while-unpacking-dubai-kitchen-box.webp",
+      alt: "Cardboard box hand-labelled Kitchen and sealed with tape beside taller boxes, a suitcase, a roll of packing tape and an armchair under a white dust sheet",
+      caption:
+        "Boxes labelled by room make it easy to open the essentials first and leave the rest for later.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Kitchen basics: kettle, a few plates, cups, cutlery and one pan.",
+        "Beds and bedding for every person in the home.",
+        "Bathroom items, towels and medicines.",
+        "Work and school items needed in the first week.",
+        "Everything else, one room at a time.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "As each box opens, ask whether the item has a place in the new home. If it does, put it there straight away. If it does not, it goes to the holding area rather than back into a cupboard.",
+      ],
+    },
+    { kind: "h2", text: "Set Up a Holding Area for Items That Do Not Fit" },
+    {
+      kind: "p",
+      spans: [
+        "Pick one corner, a spare room or the maid's room as a holding area. Everything that does not suit the new home goes there until you decide whether to keep, sell, donate or remove it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep the area to one spot so it does not spread across the home. Put a sheet of paper on the wall and list each item as it arrives, which makes booking a collection easier later.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell",
+          text: "Furniture and appliances in good condition that the new home has no space for.",
+        },
+        {
+          label: "Donate",
+          text: "Clean, working household items, clothes and books that you no longer need.",
+        },
+        {
+          label: "Remove",
+          text: "Broken items and bulky pieces that cannot be sold or donated.",
+        },
+        {
+          label: "Decide later",
+          text: "A small number of items you need to live without for a few weeks before choosing.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The guides to ",
+        { text: "selling decluttered items", href: "/blog/selling-decluttered-items-dubai" },
+        " and ",
+        { text: "donating decluttered items", href: "/blog/donating-decluttered-items-dubai" },
+        " explain the options for the first two groups.",
+      ],
+    },
+    { kind: "h2", text: "Furniture and Appliances That Do Not Suit the New Home" },
+    {
+      kind: "p",
+      spans: [
+        "Moves within Dubai often mean a change of layout, such as a villa to an apartment or an unfurnished flat to a furnished one. Items that worked well in the old home can be the wrong size or type for the new one.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Mismatch", "Common Dubai example", "What to do"],
+      rows: [
+        [
+          "Furniture too large",
+          "A villa sofa or eight-seat table moved into an apartment",
+          "Measure the room and remove what crowds it",
+        ],
+        [
+          "Duplicate furniture",
+          "Your own beds and sofas moved into a furnished rental",
+          "Agree with the landlord what stays and remove the extras",
+        ],
+        [
+          "Curtains that do not fit",
+          "Curtains made for different window sizes",
+          "Alter, sell or remove them once new ones are up",
+        ],
+        [
+          "Wrong appliance voltage",
+          "110V appliances shipped from North America",
+          "Check the label, since UAE sockets supply 220 to 240V",
+        ],
+        [
+          "Duplicate appliances",
+          "A washer brought into a flat that already has one",
+          "Sell or remove the one you do not need",
+        ],
+      ],
+      caption: "The new home's layout decides what fits, not what you owned before.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "UAE sockets use the three-pin type G plug, so appliances from other countries may also need adapters. A large appliance that will not work safely here is better sold or collected than kept in a cupboard. Our ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        " service collects washers, fridges and other large units, and ",
+        { text: "sofa removal", href: "/services/sofa-removal-dubai" },
+        " handles seating that does not fit.",
+      ],
+    },
+    { kind: "h2", text: "Give Sealed Boxes a 30-Day Deadline" },
+    {
+      kind: "p",
+      spans: [
+        "Boxes that stay sealed a month after a move usually hold things the household can live without. Write the move date on each one and check them again after 30 days.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Open every sealed box at the 30-day mark, even if you think you know what is inside.",
+        "Keep documents, keepsakes and seasonal items you will use again.",
+        "Send the rest to the holding area to be sold, donated or removed.",
+        "Avoid moving sealed boxes into a storeroom or garage without opening them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Garages and storerooms in Dubai villas get hot in summer, which damages paper, electronics and anything made of rubber or foam. A box left there unopened often becomes waste by the next move, which is why the ",
+        { text: "packing vs purging guide", href: "/blog/packing-vs-purging-before-a-move-dubai" },
+        " recommends sorting before the boxes are sealed.",
+      ],
+    },
+    { kind: "h2", text: "Keep Packing Waste Apart From Unwanted Items" },
+    {
+      kind: "p",
+      spans: [
+        "Unpacking creates two different piles: packing waste and items you no longer want. Keep them apart so each can go the right way.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Flattened cardboard, bubble wrap and paper can be recycled, as the guide to ",
+        { text: "moving day waste disposal", href: "/blog/moving-day-waste-disposal-dubai" },
+        " explains. Unwanted furniture and household items need a separate decision about sale, donation or removal.",
+      ],
+    },
+    { kind: "h2", text: "Book One Collection Once the Rooms Have Settled" },
+    {
+      kind: "p",
+      spans: [
+        "Wait until most rooms are set up, often two to four weeks after moving in, then book one collection for everything in the holding area. Earlier than that, you may remove something you later need.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the items with the floor level and lift access. Towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and JVC usually need the service lift booked, while villas in Damac Hills often have a driveway the van can use. A ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " pickup clears mixed items, and the ",
+        { text: "guide for new residents", href: "/blog/dubai-disposal-guide-for-new-residents" },
+        " covers everyday waste in your new area.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Unpack the kitchen, beds and bathroom first, and leave other boxes for later.",
+    "Keep one holding area for items that do not suit the new home.",
+    "Open every sealed box after 30 days and decide what stays.",
+    "Book one collection once the rooms have settled, not on moving day.",
+  ],
+  faqs: [
+    {
+      q: "What should I unpack first in a new home?",
+      a: "Unpack kitchen basics, beds and bedding, and bathroom items first. These let the household eat, sleep and wash while the rest is sorted.",
+    },
+    {
+      q: "Why is unpacking a good time to declutter?",
+      a: "Every item has to be handled again before it finds a place, and the new rooms show what fits in a way packing cannot. Anything without a place can be set aside on the spot.",
+    },
+    {
+      q: "What should I do with boxes I have not opened since moving?",
+      a: "Open them after about 30 days, keep documents, keepsakes and seasonal items, and sell, donate or remove the rest. Avoid moving sealed boxes into storage without checking them.",
+    },
+    {
+      q: "Can I use a 110V appliance in Dubai?",
+      a: "Not directly, because UAE sockets supply 220 to 240V. Check the rating label, and only use the appliance if it is dual-voltage or with a suitable transformer.",
+    },
+    {
+      q: "What do I do with my furniture if I move into a furnished apartment?",
+      a: "Agree with the landlord which of their pieces stay, then decide whether to sell, store or remove your own duplicates. Keeping both usually leaves the apartment overcrowded.",
+    },
+    {
+      q: "Where should unwanted items wait while I unpack?",
+      a: "Keep them in one holding area, such as a spare room, the maid's room or a single corner. Listing each item as it arrives makes the later collection easier to book.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Unpacking gives every item one more check before it settles into the new home. Open the essentials first, keep unsuitable items in one holding area, give sealed boxes a deadline, and clear what does not fit in a single collection once the rooms have taken shape.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the furniture, appliances and boxes in your holding area, with the floor level and access details, and we will arrange a pickup that fits around settling in.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+    { anchor: "Town Square", slug: "town-square" },
+  ],
+  relatedArticles: [
+    "moving-day-waste-disposal-dubai",
+    "decluttering-when-moving-in-together-dubai",
+    "dubai-disposal-guide-for-new-residents",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  declutteringADiningRoomDubai,
+  declutteringATeenagersRoomDubai,
+  declutteringWhileUnpackingDubai,
   declutteringALivingRoomDubai,
   declutteringALaundryRoomDubai,
   declutteringWhenAParentMovesInDubai,

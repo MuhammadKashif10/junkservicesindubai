@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 614                                                                                                |
-| Published                                                | 356                                                                                                |
+| Total tracked keywords                                   | 617                                                                                                |
+| Published                                                | 359                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 58.0%                                                                                              |
+| Completion percentage                                    | 58.2%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 356 ÷ 614. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-12.
+Completion % = Published ÷ (Published + Remaining) = 359 ÷ 617. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-13.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2843,6 +2843,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, re-encoded from unused local pool files under the owner's reuse override. Provenance under ART-354/355/356 in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 611→614, published 353→356, remaining unchanged at 258, completion 57.8%→58.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-11-13** — Published supplementary ART-357 `decluttering-a-dining-room-dubai`, ART-358 `decluttering-a-teenagers-room-dubai` and ART-359 `decluttering-while-unpacking-dubai`, all dated on the authoring date, and added as Published Keywords rows #115–#117.
+  - **Selection reasoning:** the tracked roadmap remains exhausted and the owner again ruled out outsourced images with no generation tool in session, so the unused image pool was searched first and topics were fitted to it. A scripted ownership check (title, slug, tags, H2/H3 and FAQ questions across all 356 posts) found zero ownership for "dining room" outside one restaurant title, zero for "teen"/"teenager", and one passing office FAQ for "unpack".
+  - **Rejected in the same sweep:** divorce decluttering (`divorce-house-clearance-dubai` exists); decluttering books (`book-recycling-and-donation-dubai` and `bookshelf-removal-dubai`); pantry decluttering (an H2 in `decluttering-before-ramadan-dubai` plus the office pantry article); sentimental items, self-storage, spring cleaning and hobby rooms (all already owned).
+  - **Distinct intent:** ART-357 owns the dining room as one room; table, chair and tableware disposal stay with their item guides. ART-358 owns a teenager's room still in use; younger children stay with `decluttering-a-kids-room-dubai` and a vacated room with `empty-nest-decluttering-dubai`. ART-359 owns decluttering after arrival; pre-move sorting stays with `packing-vs-purging-before-a-move-dubai` and packing waste with `moving-day-waste-disposal-dubai`.
+  - **Images:** exactly 2 per article, 6 total, re-encoded from unused local pool files under the owner's reuse override. Provenance under ART-357/358/359 in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 614→617, published 356→359, remaining unchanged at 258, completion 58.0%→58.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3082,6 +3089,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 112 | decluttering a living room dubai | Cluster 08 | Published (added 2026-11-12 as ART-354 `decluttering-a-living-room-dubai`; owns the living room as one room: landing points, five zones, media unit and cables, soft furnishings and oversized furniture) |
 | 113 | decluttering a laundry room dubai | Cluster 08 | Published (added 2026-11-12 as ART-355 `decluttering-a-laundry-room-dubai`; owns laundry and utility rooms: shelf sort, chemical safety, worn laundry items and the space around the machines) |
 | 114 | decluttering when a parent moves in dubai | Cluster 08 | Published (added 2026-11-12 as ART-356 `decluttering-when-a-parent-moves-in-dubai`; owns making room in the adult child's home: room choice, what the parent brings, duplicates, trip hazards and one collection) |
+| 115 | decluttering a dining room dubai | Cluster 08 | Published (added 2026-11-13 as ART-357 `decluttering-a-dining-room-dubai`; owns the dining room as one room: drop-zone table, sideboard sized to real gatherings, chair count, linens and decor, oversized furniture) |
+| 116 | decluttering a teenager's room dubai | Cluster 08 | Published (added 2026-11-13 as ART-358 `decluttering-a-teenagers-room-dubai`; owns a teenager's room in use: teen-led decisions, books by curriculum, outgrown kit, device wipe, study-ready furniture) |
+| 117 | decluttering while unpacking dubai | Cluster 08 | Published (added 2026-11-13 as ART-359 `decluttering-while-unpacking-dubai`; owns decluttering after arrival: unpack by need, holding area, mismatched furniture and appliances, 30-day sealed-box rule) |
 
 ---
 
