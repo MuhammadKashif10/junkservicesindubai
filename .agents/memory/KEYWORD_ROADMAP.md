@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 617                                                                                                |
-| Published                                                | 359                                                                                                |
+| Total tracked keywords                                   | 620                                                                                                |
+| Published                                                | 362                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 58.2%                                                                                              |
+| Completion percentage                                    | 58.4%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 359 ÷ 617. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-13.
+Completion % = Published ÷ (Published + Remaining) = 362 ÷ 620. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-14.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2850,6 +2850,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, re-encoded from unused local pool files under the owner's reuse override. Provenance under ART-357/358/359 in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
   - Updated Summary: tracked 614→617, published 356→359, remaining unchanged at 258, completion 58.0%→58.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-11-14** — Published supplementary ART-360 `decluttering-before-pest-control-dubai`, ART-361 `decluttering-before-getting-a-pet-dubai` and ART-362 `decluttering-before-renting-out-your-apartment-dubai`, all dated on the authoring date, and added as Published Keywords rows #118–#120.
+  - **Selection reasoning:** the tracked roadmap remains exhausted and the owner again ruled out outsourced images with no generation tool in session, so the unused image pool was searched alongside a scripted ownership check (title, slug, tags, H2/H3 and FAQ questions across all 359 posts, plus `serviceContent.ts`/`areaContent.ts`). Zero ownership was found for "pest control" (only in-body mentions), "new pet"/"puppy"/"kitten"/"adopt", and "rent out"/"renting out".
+  - **Rejected in the same sweep:** maid's room (`maid-room-clearance-dubai`), home gym (`gym-equipment-removal-dubai`), summer travel (H2 in `dubai-summer-waste-collection-changes`), studio decluttering (`decluttering-a-small-apartment-dubai`, `studio-apartment-clearance-dubai`), guests (`how-to-declutter-fast-before-guests-dubai`), playroom (no image pair), Christmas decluttering and water-damage clear-outs (no matching image in the pool).
+  - **Distinct intent:** ART-360 owns preparing a home for a pest treatment; infested furniture stays with `bed-bug-infested-furniture-disposal-dubai`. ART-361 owns preparing a home before a pet arrives; pet furniture disposal stays with `pet-furniture-disposal-dubai`. ART-362 owns the owner-occupier turning a home into a rental; tenant handover stays with `landlord-inspection-preparation-guide-dubai` and short lets with `holiday-home-waste-removal-dubai`.
+  - **Images:** exactly 2 per article, 6 total, re-encoded from unused local pool files under the owner's reuse override. Provenance under ART-360/361/362 in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap.
+  - Updated Summary: tracked 617→620, published 359→362, remaining unchanged at 258, completion 58.2%→58.4%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3092,6 +3099,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 115 | decluttering a dining room dubai | Cluster 08 | Published (added 2026-11-13 as ART-357 `decluttering-a-dining-room-dubai`; owns the dining room as one room: drop-zone table, sideboard sized to real gatherings, chair count, linens and decor, oversized furniture) |
 | 116 | decluttering a teenager's room dubai | Cluster 08 | Published (added 2026-11-13 as ART-358 `decluttering-a-teenagers-room-dubai`; owns a teenager's room in use: teen-led decisions, books by curriculum, outgrown kit, device wipe, study-ready furniture) |
 | 117 | decluttering while unpacking dubai | Cluster 08 | Published (added 2026-11-13 as ART-359 `decluttering-while-unpacking-dubai`; owns decluttering after arrival: unpack by need, holding area, mismatched furniture and appliances, 30-day sealed-box rule) |
+| 118 | decluttering before pest control dubai | Cluster 08 | Published (added 2026-11-14 as ART-360 `decluttering-before-pest-control-dubai`; owns clearing a home before a pest treatment: cardboard first, kitchen and under-sink, wall edges, what leaves before the visit) |
+| 119 | decluttering before getting a pet dubai | Cluster 08 | Published (added 2026-11-14 as ART-361 `decluttering-before-getting-a-pet-dubai`; owns preparing a home for a new cat or dog: floor hazards, rugs, space for pet items, balconies and gardens) |
+| 120 | decluttering before renting out your apartment dubai | Cluster 08 | Published (added 2026-11-14 as ART-362 `decluttering-before-renting-out-your-apartment-dubai`; owns an owner turning a home into a rental: furnished vs unfurnished, personal belongings, inventory, clearing before photos) |
 
 ---
 

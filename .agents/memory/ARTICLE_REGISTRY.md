@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 359               |
-| Published Articles                                         | 359               |
+| Total Articles                                             | 362               |
+| Published Articles                                         | 362               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 359 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **95** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 341 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 362 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **98** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 362 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -409,6 +409,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-357 | decluttering a dining room dubai | decluttering-a-dining-room-dubai | C08 (supplementary) | Published | 2026-11-13 | 2026-11-13 | 1,056 |
 | ART-358 | decluttering a teenager's room dubai | decluttering-a-teenagers-room-dubai | C08 (supplementary) | Published | 2026-11-13 | 2026-11-13 | 1,017 |
 | ART-359 | decluttering while unpacking dubai | decluttering-while-unpacking-dubai | C08 (supplementary) | Published | 2026-11-13 | 2026-11-13 | 1,024 |
+| ART-360 | decluttering before pest control dubai | decluttering-before-pest-control-dubai | C08 (supplementary) | Published | 2026-11-14 | 2026-11-14 | 1,025 |
+| ART-361 | decluttering before getting a pet dubai | decluttering-before-getting-a-pet-dubai | C08 (supplementary) | Published | 2026-11-14 | 2026-11-14 | 1,033 |
+| ART-362 | decluttering before renting out your apartment dubai | decluttering-before-renting-out-your-apartment-dubai | C08 (supplementary) | Published | 2026-11-14 | 2026-11-14 | 943 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12165,6 +12168,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-358 Inline | Two game controllers under blue light | Owner override, local re-encode | `game-console-and-gaming-pc-disposal-dubai-featured.webp` (bottom-anchored crop) | `public/blog/decluttering-a-teenagers-room-dubai-gaming-controllers.webp` | Two wireless game controllers on a dark surface lit by blue and green light, one with a glowing light bar | `decluttering-a-teenagers-room-dubai-gaming-controllers.webp` |
 | ART-359 Featured | Family kneeling among open boxes in a kitchen and dining area | Owner override, local re-encode | `house-clearance-expats-leaving-uae-family-sorting.webp` | `public/blog/decluttering-while-unpacking-dubai-featured.webp` | Man, woman and young child kneeling on a wooden floor beside open cardboard boxes in a kitchen and dining area with a steel fridge and grey curtains | `decluttering-while-unpacking-dubai-featured.webp` |
 | ART-359 Inline | Box labelled Kitchen beside a dust-sheeted armchair | Owner override, local re-encode | `relocation-clearance-dubai-labeled-boxes.webp` | `public/blog/decluttering-while-unpacking-dubai-kitchen-box.webp` | Cardboard box hand-labelled Kitchen and sealed with tape beside taller boxes, a suitcase, a roll of packing tape and an armchair under a white dust sheet | `decluttering-while-unpacking-dubai-kitchen-box.webp` |
+
+### ART-360 — decluttering-before-pest-control-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering before pest control dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-before-pest-control-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-14 |
+| Last Updated Date | 2026-11-14 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-before-pest-control-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary life-event decluttering topic with zero title, slug, tag, heading or FAQ ownership of "pest control" across all 359 prior posts and no hit in `serviceContent.ts`/`areaContent.ts`. Owns clearing a home before a pest treatment: why clutter defeats treatment, cardboard and paper first (online-delivery boxes), kitchen cupboard and under-sink steps, a wall-edge clearance table (fridge motor heat, wardrobe floors, villa store and maid's rooms), keep/recycle/remove/ask-first groups, and a one-to-three-day collection window. Defers to the pest control company's instructions throughout and repeats the site's standing line that a removal crew handles disposal, never treatment or diagnosis. Infested furniture stays with `bed-bug-infested-furniture-disposal-dubai` (linked in-body). |
+
+### ART-361 — decluttering-before-getting-a-pet-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering before getting a pet dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-before-getting-a-pet-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-14 |
+| Last Updated Date | 2026-11-14 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-before-getting-a-pet-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary life-event decluttering topic with zero ownership of "new pet", "puppy", "kitten" or "adopt" anywhere in titles, slugs, tags, headings or FAQs. Owns preparing a home before a cat or dog arrives: building and tenancy pet-rule check, floor-level hazard list (cables, button batteries, bags, lilies for cats), rugs and soft furnishings with keep/store/remove groups, a placement table for litter tray, crate, cat tree and bowls, high-floor balcony netting, villa garden chemicals, and a pre-arrival collection sequence. Replacing worn pet furniture stays with `pet-furniture-disposal-dubai`; rug disposal with `carpet-removal-dubai`. Avoids veterinary claims beyond widely established hazards. |
+
+### ART-362 — decluttering-before-renting-out-your-apartment-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering before renting out your apartment dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-before-renting-out-your-apartment-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-14 |
+| Last Updated Date | 2026-11-14 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-before-renting-out-your-apartment-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary landlord-side decluttering topic with zero ownership of "rent out"/"renting out" (only two furnished-rental FAQs from the tenant side in ART-352 and ART-359). Owns an owner-occupier turning their apartment into a rental: furnished vs unfurnished table, removing every personal belonging (storage agreed in writing in the Ejari-registered contract, not locked cupboards), what a furnished let should keep, take/sell/donate/collect groups for an unfurnished let, appliance testing and photo inventory, and clearing before listing photos with service-lift and move-out-permit timing. Tenant handover stays with `landlord-inspection-preparation-guide-dubai`, short lets with `holiday-home-waste-removal-dubai`, left-behind items with `abandoned-tenant-belongings-dubai`. |
+
+**QA Gate Result (§42) — ART-360/361/362:** `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static article routes were generated and included in the sitemap.
+
+**Image Sourcing Report (§40, requirement 15) — ART-360/361/362:** Exactly 2 images per article, 6 files total. **Owner image-reuse override** ("do not outsource the images ,use the available relevant"): no image-generation tool was available and the owner ruled out external sourcing, so all six were **re-encoded** from existing `public/blog/` files via `sharp` (16:9 centre crop at 94% of the frame, resized to 1280×720, WebP q84) to new slug-based filenames, with fresh alt text describing what each image literally shows. Each source filename was grepped across this whole registry first and appeared only in its own article's rows. Crops were reviewed on a contact sheet. These six bring the outstanding override count to **one hundred and twenty-one**; replace them when image generation is available.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-360 Featured | Compact kitchenette with under-counter fridge and small sink | Owner override, local re-encode (no generation tool; outsourcing ruled out) | `studio-apartment-clearance-dubai-kitchenette.webp` | `public/blog/decluttering-before-pest-control-dubai-featured.webp` | Compact white kitchenette with an under-counter fridge, a toaster oven and kettle on the worktop, a microwave on a shelf and a small steel sink, with a large leafy plant in the foreground | `decluttering-before-pest-control-dubai-featured.webp` |
+| ART-360 Inline | Cardboard box crammed with loose papers | Owner override, local re-encode | `do-you-need-a-permit-to-remove-junk-in-dubai-paperwork.webp` (1023×681 source, upscaled) | `public/blog/decluttering-before-pest-control-dubai-paper-and-cardboard.webp` | Open cardboard box crammed with loose papers, folded printouts, magazines and a cardboard tube | `decluttering-before-pest-control-dubai-paper-and-cardboard.webp` |
+| ART-361 Featured | Cat tree beside the front door of a high-floor apartment | Owner override, local re-encode | `pet-furniture-disposal-dubai-featured.webp` (originally generated for ART-286) | `public/blog/decluttering-before-getting-a-pet-dubai-featured.webp` | Tall grey cat tree with sisal scratching posts and a hideaway box beside the front door of a bright high-floor apartment, with a sofa and city towers visible through the windows | `decluttering-before-getting-a-pet-dubai-featured.webp` |
+| ART-361 Inline | Person rolling up a jute rug beside a sofa | Owner override, local re-encode | `carpet-removal-dubai-rolling-rug.webp` (1200×675 source, upscaled) | `public/blog/decluttering-before-getting-a-pet-dubai-rolling-rug.webp` | Person in a green T-shirt kneeling on a wooden floor and rolling up a woven jute rug from beside a grey sofa | `decluttering-before-getting-a-pet-dubai-rolling-rug.webp` |
+| ART-362 Featured | Furnished living room with corner sofa, TV and split AC | Owner override, local re-encode | `selling-everything-before-leaving-dubai-featured.webp` | `public/blog/decluttering-before-renting-out-your-apartment-dubai-featured.webp` | Furnished apartment living room with a cream corner sofa and orange cushions, a television on a low wooden unit, a wall-mounted split air conditioner and a colourful abstract painting | `decluttering-before-renting-out-your-apartment-dubai-featured.webp` |
+| ART-362 Inline | Empty marble-floored apartment with sea-view windows | Owner override, local re-encode | `landlord-inspection-preparation-guide-dubai-featured.webp` | `public/blog/decluttering-before-renting-out-your-apartment-dubai-unfurnished-unit.webp` | Empty apartment with polished marble-look floor tiles, recessed ceiling lights, an open kitchen at the far end and floor-to-ceiling windows overlooking towers and the sea | `decluttering-before-renting-out-your-apartment-dubai-unfurnished-unit.webp` |
 
 ## Notable Findings
 

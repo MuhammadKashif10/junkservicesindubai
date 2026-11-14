@@ -13834,7 +13834,850 @@ export const declutteringWhileUnpackingDubai: BlogPost = {
   ],
 };
 
+export const declutteringBeforePestControlDubai: BlogPost = {
+  slug: "decluttering-before-pest-control-dubai",
+  title: "Decluttering Before Pest Control in Dubai: Preparing Your Home",
+  excerpt:
+    "How to declutter a Dubai apartment or villa before a pest control visit, from clearing cardboard and kitchen cupboards to deciding what leaves before the treatment.",
+  seoTitle: "Decluttering Before Pest Control in Dubai | Prep Guide",
+  seoDescription:
+    "Prepare a Dubai home for pest control by clearing cardboard, emptying kitchen cupboards and removing clutter so the treatment reaches where pests hide.",
+  featuredImage: "/blog/decluttering-before-pest-control-dubai-featured.webp",
+  featuredImageAlt:
+    "Compact white kitchenette with an under-counter fridge, a toaster oven and kettle on the worktop, a microwave on a shelf and a small steel sink, with a large leafy plant in the foreground",
+  category: "Guides",
+  tags: [
+    "decluttering before pest control",
+    "pest control preparation Dubai",
+    "cockroach treatment prep",
+    "cardboard and paper clutter",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-14",
+  updatedAt: "2026-11-14",
+  intro:
+    "A pest control treatment only works on the surfaces it can reach, and clutter hides exactly the places pests live. This guide covers what to clear before a pest control visit in a Dubai apartment or villa, which rooms to start with, and how to time the removal of anything you no longer want.",
+  quickAnswer:
+    "Before pest control, clear cardboard, paper bags and old newspapers first, since they give cockroaches shelter. Empty kitchen cupboards and the space under the sink, pull clutter away from floor edges and appliances, and remove unwanted items one to three days before the visit. Always follow the pest control company's own preparation instructions.",
+  body: [
+    { kind: "h2", text: "Why Clutter Matters Before a Pest Treatment" },
+    {
+      kind: "p",
+      spans: [
+        "Cockroaches, ants and silverfish hide in dark, undisturbed spaces: behind stacked boxes, inside paper piles and at the back of full cupboards. A treatment applied around clutter misses those spaces, and pests come back from them within weeks.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Clearing first also lets the technician see where activity is heaviest. Droppings, egg cases and entry points along pipes are far easier to spot along a clear wall than behind a pile of shopping bags.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Preparation rules differ between gel baits, sprays and other methods, so the instructions from your licensed pest control company come first. The steps below cover the decluttering that almost every treatment needs.",
+      ],
+    },
+    { kind: "h2", text: "Start With Cardboard and Paper" },
+    {
+      kind: "p",
+      spans: [
+        "Cardboard is the first thing to go. Corrugated boxes hold warmth and moisture in their folds, and cockroaches shelter and lay eggs in them. Dubai apartments collect a steady supply from online deliveries, and the boxes often end up stacked on top of wardrobes or behind the fridge.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-before-pest-control-dubai-paper-and-cardboard.webp",
+      alt: "Open cardboard box crammed with loose papers, folded printouts, magazines and a cardboard tube",
+      caption:
+        "A box of old paper is an ideal hiding place for pests and should leave before the treatment, not after.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Flatten and remove delivery boxes, including ones kept for a future move.",
+        "Clear stacks of newspapers, magazines and junk mail.",
+        "Empty paper shopping bags stored between cupboards and appliances.",
+        "Move paperwork you need to keep into sealed plastic boxes.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Clean cardboard and paper can go to recycling, as the guide to ",
+        { text: "paper recycling in Dubai", href: "/blog/paper-recycling-dubai" },
+        " explains. Boxes with droppings or egg cases should be bagged and thrown away rather than recycled.",
+      ],
+    },
+    { kind: "h2", text: "Empty the Kitchen Cupboards and Under the Sink" },
+    {
+      kind: "p",
+      spans: [
+        "The kitchen is where most treatments focus, because it offers food, water and warmth. Technicians usually need the cupboard interiors, the sink unit and the gaps around appliances clear.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Throw out expired food, open packets and anything with signs of pests.",
+        "Move remaining dry food into sealed containers and keep them out of the kitchen during the visit.",
+        "Empty the cupboard under the sink, which is often the busiest pest area in the home.",
+        "Take crockery, pans and utensils out of the cupboards being treated and cover them.",
+        "Wipe out crumbs and spills so bait or spray is not competing with food.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The under-sink cupboard often holds old cleaning products and half-used chemicals. Check the guide to ",
+        {
+          text: "identifying hazardous waste at home",
+          href: "/blog/hazardous-waste-identification-at-home-dubai",
+        },
+        " before mixing them with general rubbish. A wider kitchen sort can follow later with the guide to ",
+        { text: "decluttering a kitchen", href: "/blog/decluttering-a-kitchen-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Clear Floors, Wall Edges and Hidden Corners" },
+    {
+      kind: "p",
+      spans: [
+        "Most treatments target the edges of rooms, where walls meet floors and pipes enter the building. Items pushed against those edges block the treatment and give pests a route around it.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Area", "What to clear", "Why it matters"],
+      rows: [
+        [
+          "Kitchen floor edges",
+          "Bins, bags of bottles and stored drinks",
+          "Pests travel along skirting and pipe runs",
+        ],
+        [
+          "Behind the fridge and washer",
+          "Dropped items, bags and boxes",
+          "Motor heat attracts cockroaches",
+        ],
+        [
+          "Under beds and sofas",
+          "Storage boxes, suitcases and loose items",
+          "Dark, rarely disturbed space",
+        ],
+        [
+          "Wardrobe floors",
+          "Shoes, bags and old clothes",
+          "Fabric and paper attract silverfish",
+        ],
+        [
+          "Store room or maid's room",
+          "Boxes, old furniture and paint tins",
+          "Often the most cluttered room in a villa",
+        ],
+      ],
+      caption: "Clear a strip along every wall in the rooms being treated.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa store rooms and maid's rooms need particular attention, because they are rarely opened. The guide to ",
+        { text: "maid's room clearance", href: "/blog/maid-room-clearance-dubai" },
+        " covers what usually builds up there.",
+      ],
+    },
+    { kind: "h2", text: "Decide What Leaves Before the Visit" },
+    {
+      kind: "p",
+      spans: [
+        "Anything unwanted should leave the home before the treatment, not after it. Moving furniture and boxes once the treatment is down disturbs the treated surfaces and can spread pests into the corridor or lift.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep and seal",
+          text: "Documents, clothes and keepsakes in clean, lidded plastic boxes.",
+        },
+        {
+          label: "Recycle",
+          text: "Clean cardboard, paper and empty bottles with no sign of pests.",
+        },
+        {
+          label: "Remove",
+          text: "Broken furniture, old boxes of belongings and anything you would not miss.",
+        },
+        {
+          label: "Ask first",
+          text: "Upholstered furniture or mattresses that may be infested.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Infested sofas and mattresses are wrapped or bagged in the room before they move, and they go for disposal rather than donation. The guide to ",
+        {
+          text: "bed bug infested furniture disposal",
+          href: "/blog/bed-bug-infested-furniture-disposal-dubai",
+        },
+        " explains how that works. A removal crew handles the lifting and disposal only; the treatment itself is the pest control company's job.",
+      ],
+    },
+    { kind: "h2", text: "Time the Clear-Out Around the Treatment" },
+    {
+      kind: "p",
+      spans: [
+        "Book the collection one to three days before the treatment. That leaves time to wipe down the cleared spaces without letting new clutter settle in.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In towers in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and JLT, building management usually needs the service lift booked for bulky items, and some buildings schedule pest treatments across every unit on the same day. Villas in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and The Springs often need the garage and store room cleared too. A ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " pickup handles mixed items, and ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " covers larger pieces.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "After the treatment, follow the company's advice on re-entry and cleaning before putting anything back. Return only what you need, and keep cardboard out of the home from then on.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Clear cardboard, paper bags and newspapers first, because pests shelter in them.",
+    "Empty kitchen cupboards and the space under the sink before the visit.",
+    "Clear a strip along the walls and behind appliances in every treated room.",
+    "Remove unwanted items one to three days before the treatment, not after it.",
+  ],
+  faqs: [
+    {
+      q: "Do I need to empty my kitchen cupboards before pest control?",
+      a: "Usually yes. Most kitchen treatments need cupboard interiors and the space under the sink clear, with food sealed and moved away. Check the pest control company's instructions, since some gel bait treatments need less preparation.",
+    },
+    {
+      q: "Should I throw away cardboard boxes before a cockroach treatment?",
+      a: "Yes. Cockroaches shelter and lay eggs in corrugated cardboard, so stored boxes should be flattened and removed before the visit. Recycle clean boxes and bag any with droppings or egg cases as general waste.",
+    },
+    {
+      q: "Can I leave clutter in a room that is not being treated?",
+      a: "It is better not to. Pests move between rooms, and a cluttered store room or maid's room next to a treated kitchen can shelter enough of them to start the problem again.",
+    },
+    {
+      q: "Will a junk removal crew take items that have pests in them?",
+      a: "Yes, if the items are wrapped or bagged before they move. They go for disposal rather than donation, and the crew handles removal only, not treatment or diagnosis.",
+    },
+    {
+      q: "How long before pest control should I declutter?",
+      a: "Start sorting about a week before and have unwanted items collected one to three days before the treatment. That leaves time to clean the cleared spaces without clutter building up again.",
+    },
+    {
+      q: "Where should I put things I am keeping during the treatment?",
+      a: "Pack them in clean, lidded plastic boxes and keep them in a room that is not being treated, or follow the company's advice. Avoid cardboard boxes, which can carry pests back into the home.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Pest control works best in a home with fewer places to hide. Clear the cardboard and paper, empty the kitchen cupboards, open up the wall edges, and have anything unwanted collected before the technician arrives, so the treatment reaches every surface it needs.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the boxes, furniture and clutter you want gone before your pest control visit, with your floor and lift details, and we will collect it in the days before the treatment.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+  ],
+  relatedArticles: [
+    "bed-bug-infested-furniture-disposal-dubai",
+    "decluttering-a-kitchen-dubai",
+    "paper-recycling-dubai",
+  ],
+};
+
+export const declutteringBeforeGettingAPetDubai: BlogPost = {
+  slug: "decluttering-before-getting-a-pet-dubai",
+  title: "Decluttering Before Getting a Pet in Dubai: Making Room for a Cat or Dog",
+  excerpt:
+    "How to declutter a Dubai apartment or villa before a cat or dog arrives, from clearing floors and cables to making space for a litter tray, crate and bed.",
+  seoTitle: "Decluttering Before Getting a Pet in Dubai | Home Prep",
+  seoDescription:
+    "Get a Dubai home ready for a new cat or dog. Clear floors and cables, deal with rugs and soft furnishings, and make space for the pet's bed, crate and tray.",
+  featuredImage: "/blog/decluttering-before-getting-a-pet-dubai-featured.webp",
+  featuredImageAlt:
+    "Tall grey cat tree with sisal scratching posts and a hideaway box beside the front door of a bright high-floor apartment, with a sofa and city towers visible through the windows",
+  category: "Guides",
+  tags: [
+    "decluttering before getting a pet",
+    "pet-proofing a home Dubai",
+    "making room for a cat or dog",
+    "new pet home preparation",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-14",
+  updatedAt: "2026-11-14",
+  intro:
+    "A new cat or dog explores every corner of a home at floor level, so the clutter that never bothered you becomes a hazard on the first day. This guide covers what to clear in a Dubai apartment or villa before a pet arrives, how to make room for its things, and what to remove before move-in day.",
+  quickAnswer:
+    "Before getting a pet, clear the floor and low surfaces of cables, small objects, plastic bags and shoes. Roll up valuable or worn rugs, remove toxic plants, and free one spot each for the bed, food bowls and litter tray or crate. Have unwanted furniture collected before the pet arrives so the home stays calm.",
+  body: [
+    { kind: "h2", text: "Why Declutter Before the Pet Arrives" },
+    {
+      kind: "p",
+      spans: [
+        "Puppies and kittens learn about a home by chewing, climbing and squeezing into gaps. Anything left on the floor, under the sofa or on a low shelf will be tested in the first week.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Space matters too. A one-bedroom apartment in JVC or Dubai Marina has little spare room for a crate, a cat tree and a litter tray. Clearing first means each item gets a sensible spot instead of being squeezed in around existing clutter.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Check that your building rules and tenancy contract allow pets before you plan any of this. Policies vary between buildings and communities, and some limit the type or size of animal.",
+      ],
+    },
+    { kind: "h2", text: "Clear the Floor and Low Surfaces First" },
+    {
+      kind: "p",
+      spans: [
+        "Get down to the pet's eye level and look along each room. Most hazards sit in the bottom metre of the home.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Phone chargers, lamp leads and loose cables behind the sofa or TV unit.",
+        "Small items such as hair ties, coins, earrings and toy parts.",
+        "Button batteries in remotes, scales and old gadgets.",
+        "Plastic bags, packaging and string.",
+        "Shoes, slippers and bags left by the door.",
+        "Plants that are toxic to pets, such as lilies for cats.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cables that stay should be tidied into covers or run behind furniture. Old chargers and spare leads you never use are better recycled with other e-waste, and loose batteries need their own route, as the guide to ",
+        { text: "battery disposal", href: "/blog/battery-disposal-dubai" },
+        " explains.",
+      ],
+    },
+    { kind: "h2", text: "Rugs, Cushions and Soft Furnishings" },
+    {
+      kind: "p",
+      spans: [
+        "Rugs take the most punishment from a new pet. Toilet-training accidents, claws and chewing can ruin a good rug in a few weeks.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-before-getting-a-pet-dubai-rolling-rug.webp",
+      alt: "Person in a green T-shirt kneeling on a wooden floor and rolling up a woven jute rug from beside a grey sofa",
+      caption:
+        "Rolling up a rug you want to keep protects it during the first months of toilet training.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Roll up valuable or delicate rugs and store them until the pet is settled. Worn rugs that were close to the end of their life anyway can go now, and the guide to ",
+        { text: "carpet and rug removal", href: "/blog/carpet-removal-dubai" },
+        " covers the options.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Floor cushions, bean bags and throws on low sofas attract chewing and scratching. Keep a few washable ones and clear the rest, using the guide to ",
+        { text: "cushion and pillow disposal", href: "/blog/cushion-and-pillow-disposal-dubai" },
+        " for anything worn out.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep",
+          text: "Washable throws, covers and a few cushions you are happy to see chewed or scratched.",
+        },
+        {
+          label: "Store",
+          text: "Valuable rugs and delicate cushions, rolled or bagged until the pet is settled.",
+        },
+        {
+          label: "Remove",
+          text: "Worn rugs, flat floor cushions and bean bags that will not survive a puppy or kitten.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Make Room for the Pet's Things" },
+    {
+      kind: "p",
+      spans: [
+        "Plan a fixed place for each of the pet's items before they arrive. Animals settle faster when their bed, food and toilet stay in the same spot.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "What it needs", "Common spot in a Dubai home"],
+      rows: [
+        [
+          "Litter tray",
+          "A quiet corner away from food",
+          "Laundry room or a spare bathroom",
+        ],
+        [
+          "Dog crate or bed",
+          "Floor space near the family",
+          "A cleared living room corner",
+        ],
+        [
+          "Cat tree",
+          "Height and a view out",
+          "Beside a closed window, not on the balcony",
+        ],
+        [
+          "Food and water bowls",
+          "Easy-clean floor",
+          "A kitchen corner away from the bin",
+        ],
+        [
+          "Food, leads and toys",
+          "One dry storage place",
+          "A single cleared cupboard shelf",
+        ],
+      ],
+      caption: "Clear the spot for each item before the pet comes home.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Pet food bags should be kept sealed in a cool cupboard rather than a hot store room, especially through the Dubai summer. If an older pet's cat tree or crate is already worn out, the guide to ",
+        { text: "pet furniture disposal", href: "/blog/pet-furniture-disposal-dubai" },
+        " covers replacing it.",
+      ],
+    },
+    { kind: "h2", text: "Balconies, Store Rooms and Villa Gardens" },
+    {
+      kind: "p",
+      spans: [
+        "High-floor balconies need care with cats, which can jump onto railings or squeeze through gaps. Clear balcony clutter that a cat could climb on, and keep the balcony door closed unless it has been fully netted. The guide to ",
+        { text: "balcony junk removal", href: "/blog/balcony-junk-removal-dubai" },
+        " helps if the balcony has turned into storage.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa store rooms and gardens often hold garden chemicals, fertiliser, paint and broken pots. In communities such as ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " and Arabian Ranches, clear these before a dog has access to the garden. Our ",
+        { text: "garden waste removal", href: "/services/garden-waste-removal-dubai" },
+        " service collects old pots, dead plants and garden clutter.",
+      ],
+    },
+    { kind: "h2", text: "Remove What Has to Go Before Move-In Day" },
+    {
+      kind: "p",
+      spans: [
+        "Book any collection a few days before the pet arrives. A van crew, open doors and furniture being carried out make a stressful first day for a new animal.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Walk each room at floor level and list what has to go.",
+        "Sell or donate furniture in good condition.",
+        "Book one collection for the rest, a few days before arrival day.",
+        "Set up the bed, bowls and tray or crate in their cleared spots.",
+        "Do a final floor check for cables and small items the evening before.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Furniture that blocks the floor plan, a spare sofa you were already planning to replace, or a glass coffee table at tail height can all go in one visit. A ",
+        { text: "sofa removal", href: "/services/sofa-removal-dubai" },
+        " or general ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " pickup clears them, with the service lift booked in advance for towers in JLT and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Clear cables, small objects, bags and shoes from the floor and low shelves.",
+    "Roll up rugs you want to keep and remove ones that are already worn.",
+    "Give the bed, bowls and litter tray or crate a fixed, cleared spot.",
+    "Have unwanted furniture collected a few days before the pet arrives.",
+  ],
+  faqs: [
+    {
+      q: "What should I remove from my home before getting a cat?",
+      a: "Remove loose cables, small objects, plastic bags, string and toxic plants such as lilies. Clear climbable clutter from balconies and high shelves, and free a quiet corner for the litter tray.",
+    },
+    {
+      q: "How do I stop a new puppy chewing cables?",
+      a: "Unplug and remove cables you do not need, and run the rest behind furniture or through cable covers. Keep chargers off the floor and give the puppy its own chew toys from the first day.",
+    },
+    {
+      q: "Should I get rid of my rugs before getting a dog?",
+      a: "Not necessarily. Roll up and store valuable rugs during toilet training, and only remove rugs that are already worn. Washable mats are a good stand-in for the first few months.",
+    },
+    {
+      q: "Where should a litter tray go in a Dubai apartment?",
+      a: "Put it in a quiet corner away from the cat's food, such as the laundry room or a spare bathroom. Avoid the balcony, where summer heat makes it unpleasant and the cat may feel exposed.",
+    },
+    {
+      q: "Is it safe to let a cat onto a high-floor balcony?",
+      a: "Only if the balcony is fully netted. Cats can jump onto railings or slip through gaps, so keep the balcony door closed and clear anything the cat could climb on.",
+    },
+    {
+      q: "When should I book a collection for furniture I am clearing for a pet?",
+      a: "Book it a few days before the pet arrives. That keeps the first days quiet, with no crew or open doors while the animal is settling in.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A new pet settles best into a home with a clear floor and a fixed place for its things. Clear the small hazards, protect or remove the rugs, plan the spots for the bed and tray, and have unwanted pieces collected before the pet comes through the door.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the furniture, rugs and clutter you are clearing before your new pet arrives, with the floor and access details, and we will collect it in the days before move-in.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "pet-furniture-disposal-dubai",
+    "carpet-removal-dubai",
+    "decluttering-a-living-room-dubai",
+  ],
+};
+
+export const declutteringBeforeRentingOutYourApartmentDubai: BlogPost = {
+  slug: "decluttering-before-renting-out-your-apartment-dubai",
+  title: "Decluttering Before Renting Out Your Apartment in Dubai",
+  excerpt:
+    "How to prepare a Dubai apartment for tenants, from choosing furnished or unfurnished to removing personal belongings, checking appliances and clearing before photos.",
+  seoTitle: "Decluttering Before Renting Out Your Dubai Apartment",
+  seoDescription:
+    "Prepare your Dubai apartment for tenants. Decide furnished or unfurnished, clear personal belongings, check appliances and empty the unit before photos.",
+  featuredImage: "/blog/decluttering-before-renting-out-your-apartment-dubai-featured.webp",
+  featuredImageAlt:
+    "Furnished apartment living room with a cream corner sofa and orange cushions, a television on a low wooden unit, a wall-mounted split air conditioner and a colourful abstract painting",
+  category: "Guides",
+  tags: [
+    "decluttering before renting out",
+    "preparing an apartment for tenants Dubai",
+    "furnished vs unfurnished rental",
+    "landlord clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-14",
+  updatedAt: "2026-11-14",
+  intro:
+    "Renting out an apartment you have lived in means turning a home into a rental unit, and most of that work is decluttering. This guide covers how owners in Dubai decide what stays for a furnished or unfurnished let, what has to leave, and how to time the clearance around photos and viewings.",
+  quickAnswer:
+    "Before renting out your Dubai apartment, decide whether it will be furnished or unfurnished, because that decides what stays. Remove every personal belonging, keep only clean, working furniture and appliances, and list what remains in a photo inventory. Clear the unit before listing photos are taken, with the service lift booked for bulky items.",
+  body: [
+    { kind: "h2", text: "Decide Furnished or Unfurnished First" },
+    {
+      kind: "p",
+      spans: [
+        "The furnished or unfurnished decision shapes every other step. A furnished let keeps a full set of working furniture; an unfurnished let removes nearly everything except fitted items.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["What stays", "Furnished let", "Unfurnished let"],
+      rows: [
+        [
+          "Furniture",
+          "Beds, sofa, dining set, wardrobes and storage stay",
+          "Freestanding furniture leaves",
+        ],
+        [
+          "Appliances",
+          "Full set, including washer and microwave",
+          "Often the fitted kitchen appliances only",
+        ],
+        [
+          "Soft furnishings",
+          "Curtains, and sometimes clean bedding",
+          "Curtains or blinds only, if any",
+        ],
+        [
+          "Personal items",
+          "Removed",
+          "Removed",
+        ],
+      ],
+      caption: "Personal belongings leave in both cases.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Your agent can tell you which type rents faster in your building. In parts of ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " furnished units are common, while family tenants in JVC often bring their own furniture.",
+      ],
+    },
+    { kind: "h2", text: "Remove Every Personal Belonging" },
+    {
+      kind: "p",
+      spans: [
+        "A tenant expects full use of the apartment, so personal items have to go even in a furnished let. That includes clothes, documents, photos, ornaments, toiletries and anything in the store cupboard.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Check every wardrobe, drawer, kitchen cupboard and the space above fitted wardrobes.",
+        "Take documents, keepsakes and valuables with you or into storage.",
+        "Clear the balcony of plants, pots and old furniture you are not leaving.",
+        "Remove spare keys, access cards and remotes you will hand over separately.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Avoid locking a cupboard full of your belongings inside the unit. If you need to keep anything there, agree it in writing in the tenancy contract before it is registered through Ejari. Most owners find it simpler to clear the unit completely, as the guide on ",
+        { text: "renting storage or disposing", href: "/blog/renting-storage-vs-disposing-dubai" },
+        " explains.",
+      ],
+    },
+    { kind: "h2", text: "What a Furnished Apartment Should Keep" },
+    {
+      kind: "p",
+      spans: [
+        "A furnished let needs a full, matching set of furniture in good condition, not everything you happened to own. Items that are worn, stained or broken make the unit look tired in photos and are likely to come back as complaints.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Beds with clean, sound mattresses for every bedroom.",
+        "One sofa and coffee table sized to the living room.",
+        "A dining table with enough chairs for the bedrooms.",
+        "Wardrobes or chests of drawers in each bedroom.",
+        "Working appliances: fridge, washer, cooker and microwave.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Replace stained or sagging mattresses before a furnished let. The old ones can go with a ",
+        { text: "mattress removal", href: "/blog/mattress-removal-dubai" },
+        " collection, and extra pieces such as a second sofa or a home gym go through ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Clearing Fully for an Unfurnished Let" },
+    {
+      kind: "p",
+      spans: [
+        "An unfurnished unit should be empty apart from fitted wardrobes, kitchen cabinets, air conditioning and any appliances you have agreed to include. Tenants and agents judge the space on how open it looks.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-before-renting-out-your-apartment-dubai-unfurnished-unit.webp",
+      alt: "Empty apartment with polished marble-look floor tiles, recessed ceiling lights, an open kitchen at the far end and floor-to-ceiling windows overlooking towers and the sea",
+      caption:
+        "An unfurnished unit shows best fully empty, with only fitted items and agreed appliances left in place.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Take with you",
+          text: "Furniture and appliances you will use in your next home.",
+        },
+        {
+          label: "Sell",
+          text: "Good pieces that do not suit your next home, listed before the unit is photographed.",
+        },
+        {
+          label: "Donate",
+          text: "Clean, working household items, clothes and books.",
+        },
+        {
+          label: "Collect",
+          text: "Worn, broken or unsold furniture, rugs and curtains, cleared in one visit.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Sell good furniture you do not need in your next home, and have the rest collected in one visit. A ",
+        { text: "house clearance", href: "/services/house-clearance-dubai" },
+        " covers a full unit, including wall shelves, rugs and curtains you are not leaving.",
+      ],
+    },
+    { kind: "h2", text: "Check Appliances and Make an Inventory" },
+    {
+      kind: "p",
+      spans: [
+        "Test every appliance you are leaving. A washer that leaks or a fridge that will not hold temperature becomes a maintenance call in the first month, so repair or remove it now.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Broken appliances can go with an ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        " pickup. Then photograph each room and list every item that stays, with its condition. The inventory protects both sides at move-out, and the tenant-side view of that handover is covered in the ",
+        {
+          text: "landlord inspection guide",
+          href: "/blog/landlord-inspection-preparation-guide-dubai",
+        },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Time the Clearance Before Photos and Viewings" },
+    {
+      kind: "p",
+      spans: [
+        "Clear the apartment before the listing photos are taken. Photos of a cleared, furnished or empty unit stay online for the whole marketing period, and viewings go better when the space matches them.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Decide furnished or unfurnished with your agent.",
+        "Pack and move out personal belongings.",
+        "Sell, donate or book collection for what is not staying.",
+        "Book the service lift with building management for collection day.",
+        "Deep clean, then take photos and record the inventory.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and JLT usually need the service lift booked a day or more ahead, and some ask for a move-out permit before furniture leaves. If you plan to let the unit short term instead, the guide to ",
+        { text: "holiday home waste removal", href: "/blog/holiday-home-waste-removal-dubai" },
+        " covers changeovers between guests.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Decide furnished or unfurnished first, since it decides what stays.",
+    "Remove every personal belonging, even in a furnished let.",
+    "Keep only clean, working furniture and appliances, and list them in a photo inventory.",
+    "Clear the unit before listing photos are taken.",
+  ],
+  faqs: [
+    {
+      q: "Can I leave some of my belongings in the apartment when I rent it out?",
+      a: "Only if it is agreed in writing in the tenancy contract. Tenants expect full use of the unit, so most owners remove all personal belongings and keep anything they need in storage elsewhere.",
+    },
+    {
+      q: "What furniture should a furnished apartment in Dubai include?",
+      a: "A furnished apartment usually includes beds and mattresses, a sofa, a coffee table, a dining set, wardrobes and the main appliances. Everything should be clean, working and in matching condition.",
+    },
+    {
+      q: "Do I have to remove the appliances for an unfurnished let?",
+      a: "Not always. Many unfurnished Dubai apartments are let with fitted kitchen appliances, and some include a washer. Agree with your agent which appliances stay and list them in the tenancy contract.",
+    },
+    {
+      q: "Should I replace the mattresses before renting out a furnished apartment?",
+      a: "Yes, if they are stained, sagging or more than a few years old. Tenants notice mattress condition quickly, and a worn mattress is a common early complaint in furnished lets.",
+    },
+    {
+      q: "When should I clear the apartment before listing it for rent?",
+      a: "Clear it before the listing photos are taken. The photos stay online for the whole marketing period, so they should show the unit exactly as a tenant will receive it.",
+    },
+    {
+      q: "What should I do with belongings a previous tenant left behind?",
+      a: "Check the tenancy contract and any handover notes first, and give the former tenant a chance to collect them. The guide to abandoned tenant belongings in Dubai covers the steps before anything is removed.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A rental unit sells itself through space and condition. Decide furnished or unfurnished, clear every personal belonging, keep only what works and looks right, and finish the clearance before the photos, so the apartment you advertise is the one the tenant moves into. If a previous tenant has left items behind, read the guide to ",
+      { text: "abandoned tenant belongings", href: "/blog/abandoned-tenant-belongings-dubai" },
+      " before clearing them.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the furniture, appliances and belongings leaving your apartment, with the building name and lift booking details, and we will arrange a collection before your listing photos.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "landlord-inspection-preparation-guide-dubai",
+    "junk-removal-for-property-managers-dubai",
+    "abandoned-tenant-belongings-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  declutteringBeforePestControlDubai,
+  declutteringBeforeGettingAPetDubai,
+  declutteringBeforeRentingOutYourApartmentDubai,
   declutteringADiningRoomDubai,
   declutteringATeenagersRoomDubai,
   declutteringWhileUnpackingDubai,

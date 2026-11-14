@@ -7,9 +7,9 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "decluttering-a-dining-room-dubai",
-  "decluttering-a-teenagers-room-dubai",
-  "decluttering-while-unpacking-dubai",
+  "decluttering-before-pest-control-dubai",
+  "decluttering-before-getting-a-pet-dubai",
+  "decluttering-before-renting-out-your-apartment-dubai",
 ];
 
 const SOURCE_IDS = {};
