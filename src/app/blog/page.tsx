@@ -9,8 +9,11 @@ import { BlogCard } from "@/components/blog/BlogCard";
 import { pageMeta } from "@/lib/seo";
 import { blogListingJsonLd, webPageJsonLd, breadcrumbId, BLOG_ID } from "@/lib/schema";
 import { SITE, waLink } from "@/lib/site";
-import { BLOG_POSTS, blogUrl } from "@/lib/blog";
+import { getAllPosts, blogUrl } from "@/lib/blog";
 import dubai from "@/assets/dubai.webp";
+
+// ISR: re-render hourly so scheduled posts go live without a redeploy.
+export const revalidate = 3600;
 
 const TITLE = `Blog | Junk Removal Tips & Guides for Dubai — ${SITE.name}`;
 const DESCRIPTION =
@@ -26,7 +29,7 @@ export const metadata: Metadata = pageMeta({
 });
 
 export default function BlogPage() {
-  const posts = BLOG_POSTS;
+  const posts = getAllPosts();
   const listingJsonLd = blogListingJsonLd(
     posts.map((p) => ({ title: p.title, url: `${SITE.url}${blogUrl(p.slug)}` })),
   );

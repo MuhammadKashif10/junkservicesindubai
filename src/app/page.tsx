@@ -4,6 +4,9 @@ import { faqPageJsonLd, webPageJsonLd, LOCALBUSINESS_ID } from "@/lib/schema";
 import { FAQS, SITE } from "@/lib/site";
 import { HomePage } from "./home-page";
 
+// ISR: re-render hourly so scheduled posts go live without a redeploy.
+export const revalidate = 3600;
+
 const TITLE = `${SITE.name} | Junk Removal Dubai – Same-Day Pickup`;
 const DESCRIPTION =
   "Book a trusted junk removal service dubai for same-day junk pickup, garbage removal, furniture removal, appliance removal, garden waste, and house clearance.";

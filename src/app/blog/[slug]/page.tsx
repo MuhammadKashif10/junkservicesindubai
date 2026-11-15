@@ -23,7 +23,7 @@ import { pageMeta } from "@/lib/seo";
 import { blogPostingJsonLd, faqPageJsonLd, webPageJsonLd, breadcrumbId } from "@/lib/schema";
 import { SITE } from "@/lib/site";
 import {
-  BLOG_POSTS,
+  getAllPosts,
   getPost,
   getAuthor,
   buildToc,
@@ -36,11 +36,14 @@ import {
   readingTimeIso,
 } from "@/lib/blog";
 
-// Pre-render every article as static HTML at build time; 404 unknown slugs.
+// Pre-render every PUBLISHED article at build time. Scheduled (future-dated)
+// posts are not prebuilt; dynamicParams = true lets them render on demand once
+// their date arrives (getPost() 404s them until then). ISR revalidates hourly.
 export function generateStaticParams() {
-  return BLOG_POSTS.map((p) => ({ slug: p.slug }));
+  return getAllPosts().map((p) => ({ slug: p.slug }));
 }
-export const dynamicParams = false;
+export const dynamicParams = true;
+export const revalidate = 3600;
 
 export async function generateMetadata({
   params,

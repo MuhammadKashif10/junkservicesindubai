@@ -394,6 +394,7 @@ Governs _wording_ of alt text. See §40 for the full image sourcing/processing/r
 - If set, `updatedAt` must likewise reflect a genuine revision date.
 - Never hardcode a specific date example in this standards document itself.
 - Ordering, "latest articles," and schema `datePublished`/`dateModified` all depend on this field being accurate.
+- **Scheduling (deliberate exception):** Set the publish date to a future date to schedule an article; it is deployed but stays hidden (404, not in listings/sitemap/feed) until that date (Asia/Dubai), then goes live automatically within ~1 hour. (Logic: `isPublished()` in `src/lib/blog.ts`.) Don't link to a scheduled article from live articles until it is live.
 
 ---
 

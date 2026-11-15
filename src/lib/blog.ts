@@ -7,7 +7,7 @@ import { cdnSrc } from "./imageCdn";
 // ─── Blog data model ─────────────────────────────────────────────────────────
 // Single source of truth for the blog system's types, registries and helpers.
 // Authored article records live in ./blogContent.ts (copy only) and are merged
-// into BLOG_POSTS here, exactly mirroring how SERVICES/AREAS are assembled in
+// into ALL_BLOG_POSTS_UNFILTERED here (public access via getAllPosts), exactly mirroring how SERVICES/AREAS are assembled in
 // ./site.ts. Everything is data-driven so adding a 500th article is just one
 // more object in ./blogContent.ts — no template, route or component changes.
 
@@ -104,33 +104,102 @@ const withCdnImages = (post: BlogPost): BlogPost => ({
   body: post.body.map((b) => (b.kind === "image" ? { ...b, src: cdnSrc(b.src) } : b)),
 });
 
-export const BLOG_POSTS: BlogPost[] = [...blogPosts].map(withCdnImages).sort(
+// RAW, UNFILTERED collection — includes scheduled (future-dated) posts. For
+// internal tooling only. Every public surface must use getAllPosts()/getPost()
+// below so scheduled posts stay hidden until their publish date.
+export const ALL_BLOG_POSTS_UNFILTERED: BlogPost[] = [...blogPosts].map(withCdnImages).sort(
   (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt),
 );
 
+// ─── Scheduled publishing ────────────────────────────────────────────────────
+// A post is live once the current calendar date in Asia/Dubai is >= its
+// publishedAt date (full timestamp comparison if publishedAt includes a time).
+// Future-dated posts are deployed but hidden (404, absent from listings and
+// sitemap); ISR (`revalidate`) on the routes makes them go live automatically
+// without a redeploy. Missing/unparseable dates are treated as published.
+export const PUBLISH_TIME_ZONE = "Asia/Dubai";
+
+/** Today's calendar date in Asia/Dubai as "YYYY-MM-DD". */
+export function todayInDubai(now: Date = new Date()): string {
+  // en-CA formats as YYYY-MM-DD.
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: PUBLISH_TIME_ZONE,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(now);
+}
+
+const pad2 = (n: number) => String(n).padStart(2, "0");
+
+/** True when a post with this publish date should be publicly visible. */
+export function isPublished(dateStr: string | undefined | null, now: Date = new Date()): boolean {
+  if (!dateStr || typeof dateStr !== "string") return true;
+  const s = dateStr.trim();
+  if (!s) return true;
+
+  // ISO date + time → compare full timestamps. A time with no explicit offset
+  // is interpreted as Asia/Dubai local time (UTC+4, no DST).
+  const isoDateTime =
+    /^\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(Z|[+-]\d{2}:?\d{2})?$/.exec(s);
+  if (isoDateTime) {
+    const normalized = s.replace(" ", "T");
+    const t = Date.parse(isoDateTime[1] ? normalized : `${normalized}+04:00`);
+    return Number.isNaN(t) ? true : now.getTime() >= t;
+  }
+
+  let ymd: string | null = null;
+  const isoDate = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(s);
+  if (isoDate) {
+    ymd = `${isoDate[1]}-${pad2(+isoDate[2])}-${pad2(+isoDate[3])}`;
+  } else {
+    // dd/mm/yy or dd/mm/yyyy (also "-" or "." separators).
+    const dmy = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{2}|\d{4})$/.exec(s);
+    if (dmy) {
+      const year = dmy[3].length === 2 ? 2000 + +dmy[3] : +dmy[3];
+      ymd = `${year}-${pad2(+dmy[2])}-${pad2(+dmy[1])}`;
+    }
+  }
+  if (!ymd) {
+    // Any other format Date can parse → compare timestamps; else treat as live.
+    const t = Date.parse(s);
+    return Number.isNaN(t) ? true : now.getTime() >= t;
+  }
+  return todayInDubai(now) >= ymd;
+}
+
+/**
+ * All PUBLISHED posts, newest-first. Evaluated per call (not a module-level
+ * constant) so ISR regenerations pick up posts whose date has arrived.
+ */
+export const getAllPosts = (now: Date = new Date()): BlogPost[] =>
+  ALL_BLOG_POSTS_UNFILTERED.filter((p) => isPublished(p.publishedAt, now));
+
+/** A published post by slug; scheduled (future) posts return undefined → 404. */
 export const getPost = (slug: string): BlogPost | undefined =>
-  BLOG_POSTS.find((p) => p.slug === slug);
+  getAllPosts().find((p) => p.slug === slug);
 
 /** Latest N posts for the homepage "Latest Articles" strip. */
-export const latestPosts = (count = 3): BlogPost[] => BLOG_POSTS.slice(0, count);
+export const latestPosts = (count = 3): BlogPost[] => getAllPosts().slice(0, count);
 
 /** Distinct categories in publish order — ready for future category filters. */
 export const blogCategories = (): string[] =>
-  Array.from(new Set(BLOG_POSTS.map((p) => p.category)));
+  Array.from(new Set(getAllPosts().map((p) => p.category)));
 
 /**
- * Previous/next navigation in reading order. BLOG_POSTS is newest-first, so the
+ * Previous/next navigation in reading order. Posts are newest-first, so the
  * chronologically *older* post is "previous" and the *newer* post is "next".
  */
 export function prevNextPosts(slug: string): {
   prev?: BlogPost;
   next?: BlogPost;
 } {
-  const i = BLOG_POSTS.findIndex((p) => p.slug === slug);
+  const posts = getAllPosts();
+  const i = posts.findIndex((p) => p.slug === slug);
   if (i === -1) return {};
   return {
-    next: i > 0 ? BLOG_POSTS[i - 1] : undefined,
-    prev: i < BLOG_POSTS.length - 1 ? BLOG_POSTS[i + 1] : undefined,
+    next: i > 0 ? posts[i - 1] : undefined,
+    prev: i < posts.length - 1 ? posts[i + 1] : undefined,
   };
 }
 
@@ -147,9 +216,10 @@ export function relatedPosts(post: BlogPost, count = 3): BlogPost[] {
     }
   };
 
-  (post.relatedArticles ?? []).forEach((slug) => push(getPost(slug)));
-  BLOG_POSTS.filter((p) => p.category === post.category).forEach(push);
-  BLOG_POSTS.forEach(push);
+  const posts = getAllPosts();
+  (post.relatedArticles ?? []).forEach((slug) => push(posts.find((p) => p.slug === slug)));
+  posts.filter((p) => p.category === post.category).forEach(push);
+  posts.forEach(push);
 
   return ordered.slice(0, count);
 }

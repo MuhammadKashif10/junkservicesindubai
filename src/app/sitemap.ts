@@ -1,6 +1,9 @@
 import type { MetadataRoute } from "next";
 import { SITE, SERVICES, AREAS, serviceUrl, areaUrl } from "@/lib/site";
-import { BLOG_POSTS, blogUrl } from "@/lib/blog";
+import { getAllPosts, blogUrl } from "@/lib/blog";
+
+// ISR: regenerate hourly so scheduled posts appear once their date arrives.
+export const revalidate = 3600;
 
 type Entry = {
   path: string;
@@ -35,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // Blog articles (none in Phase 1; every future article lands here automatically).
-  const blogRoutes: Entry[] = BLOG_POSTS.map((p) => ({
+  const blogRoutes: Entry[] = getAllPosts().map((p) => ({
     path: blogUrl(p.slug),
     changeFrequency: "monthly",
     priority: 0.6,
