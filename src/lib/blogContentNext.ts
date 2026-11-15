@@ -14674,7 +14674,810 @@ export const declutteringBeforeRentingOutYourApartmentDubai: BlogPost = {
   ],
 };
 
+export const makingRoomForNewFurnitureDubai: BlogPost = {
+  slug: "making-room-for-new-furniture-dubai",
+  title: "Making Room for New Furniture in Dubai: Clearing the Old Before Delivery",
+  excerpt:
+    "How to clear an old sofa, bed or wardrobe before new furniture arrives in a Dubai home, from measuring the route to timing collection around delivery day.",
+  seoTitle: "Making Room for New Furniture in Dubai | Before Delivery",
+  seoDescription:
+    "New furniture on the way? Measure the route, decide what leaves, dismantle the old pieces and time collection around delivery and the service lift in Dubai.",
+  featuredImage: "/blog/making-room-for-new-furniture-dubai-featured.webp",
+  featuredImageAlt:
+    "Two people lifting a sofa wrapped in clear plastic sheeting across a wooden floor towards an open apartment front door",
+  category: "Guides",
+  tags: [
+    "making room for new furniture",
+    "replacing old furniture Dubai",
+    "furniture delivery preparation",
+    "old furniture collection Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-16",
+  updatedAt: "2026-11-16",
+  intro:
+    "This guide explains how to clear old furniture before a new piece is delivered, so the delivery team finds an empty spot and a clear route. It covers measuring, deciding what leaves, dismantling, and booking the service lift in a Dubai tower or planning access at a villa.",
+  quickAnswer:
+    "To make room for new furniture in Dubai, measure the space and the route first, then decide whether the old piece will be sold, donated or collected. Dismantle it and have it removed a day before delivery, or the same morning, with the service lift booked. Leave the new spot empty and the corridor clear.",
+  body: [
+    { kind: "h2", text: "Clear the Old Piece Before the New One Arrives" },
+    {
+      kind: "p",
+      spans: [
+        "The old furniture should leave before the new furniture comes through the door. Delivery crews work to a schedule, and most will not wait while a wardrobe is emptied or a bed frame is taken apart in the room they need.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "There are three realistic ways to time it. Each one works, but they suit different households and buildings.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Timing", "Works well when", "Watch out for"],
+      rows: [
+        [
+          "Collection one or two days before delivery",
+          "You can manage a short gap without the item",
+          "A night without a bed or sofa, unless you plan for it",
+        ],
+        [
+          "Collection the same morning",
+          "The building allows two lift bookings in one day",
+          "A late collection can overlap the delivery window",
+        ],
+        [
+          "Retailer takes the old piece on delivery",
+          "The store offers it and the item meets its conditions",
+          "Fees, size limits and items the store will not accept",
+        ],
+      ],
+      caption: "Ask the retailer about removal of the old piece at the time of purchase, not on delivery day.",
+    },
+    { kind: "h2", text: "Measure the Space and the Route" },
+    {
+      kind: "p",
+      spans: [
+        "A new sofa that fits the room can still fail at the lift door. Measure the whole route before the old piece goes, because the old one may have arrived in parts or through a door that has since changed.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Measure the floor space the new piece needs, including room to open drawers or recline.",
+        "Measure the width and height of the front door and every internal door on the route.",
+        "Check the inside depth and height of the service lift, not just the door opening.",
+        "Note tight turns in the corridor, the stairwell or a villa staircase landing.",
+        "Compare the numbers with the packed dimensions the retailer lists for delivery.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Older towers in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        " can have compact service lifts, so a long corner sofa may need to travel in sections. In villas, the turn at the top of the stairs is the usual pinch point for wardrobes and king-size bed bases.",
+      ],
+    },
+    { kind: "h2", text: "Decide What Leaves: Sell, Donate or Collect" },
+    {
+      kind: "p",
+      spans: [
+        "Decide the route for each old piece as soon as the new order is confirmed. Selling takes the longest, so start there if the item has value, and switch to collection if it has not sold a week before delivery.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell",
+          text: "Solid wood, branded or recent pieces in good condition, listed with photos and measurements.",
+        },
+        {
+          label: "Donate",
+          text: "Clean, working furniture that will not sell in time but still has years of use left.",
+        },
+        {
+          label: "Collect",
+          text: "Sagging sofas, stained mattresses, chipped flat-pack and anything broken or unsold.",
+        },
+        {
+          label: "Move elsewhere",
+          text: "A piece that still works in another room, a maid's room or a villa store, if that space needs it.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The guides to ",
+        { text: "selling decluttered items", href: "/blog/selling-decluttered-items-dubai" },
+        " and ",
+        { text: "donating decluttered items", href: "/blog/donating-decluttered-items-dubai" },
+        " cover both routes. For anything left over, a ",
+        { text: "sofa removal", href: "/services/sofa-removal-dubai" },
+        " or general ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " collection clears it in one visit.",
+      ],
+    },
+    { kind: "h2", text: "Dismantle and Stage the Old Furniture" },
+    {
+      kind: "p",
+      spans: [
+        "Taking the old piece apart makes it lighter to carry and easier to fit in the lift. Bed frames, wardrobes, dining tables and most flat-pack units come apart with a screwdriver and an Allen key.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/making-room-for-new-furniture-dubai-dismantled-panels.webp",
+      alt: "Stack of dismantled wood-effect and white furniture panels against a wall in a tiled apartment corridor, beside an open cardboard box full of metal fittings",
+      caption:
+        "Dismantled panels stacked flat take up a fraction of the floor space of the assembled unit.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Empty drawers, shelves and storage beds completely before anything is unscrewed.",
+        "Stack panels flat against a wall inside the apartment, not in the shared corridor.",
+        "Keep fittings in one box or bag so they do not scatter on the floor.",
+        "Leave the spot for the new piece empty and swept, with sockets and skirting visible.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fitted wardrobes and built-in units are part of the property, so they stay unless the landlord agrees otherwise. The step-by-step guide on ",
+        {
+          text: "dismantling furniture before disposal",
+          href: "/blog/how-to-disassemble-furniture-before-disposal-dubai",
+        },
+        " covers tools and the pieces that are better left whole.",
+      ],
+    },
+    { kind: "h2", text: "Coordinate Delivery Day With Your Building" },
+    {
+      kind: "p",
+      spans: [
+        "Most Dubai towers need the service lift booked for large items, and some ask for a delivery or move permit through building management or the community app. Book the slot for the collection and for the delivery, even if they fall on the same day.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Give security the names of both the collection crew and the delivery company.",
+        "Check permitted hours, since many buildings stop lift bookings in the evening.",
+        "Ask whether the loading bay needs a separate booking for the vehicle.",
+        "In a gated villa community, register both vehicles at the gate the day before.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villas in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and similar communities rarely need lift bookings, but long driveways and narrow side gates still affect where the old piece waits. Place it in the garage or by the front door, not on the pavement, so it is not left out in the heat or flagged by the community.",
+      ],
+    },
+    { kind: "h2", text: "Deal With the Packaging Afterwards" },
+    {
+      kind: "p",
+      spans: [
+        "New furniture arrives with a surprising volume of cardboard, foam corners and plastic wrap. A single sofa can fill a building's bin room on its own, so flatten the cardboard and check what your building expects before carrying it down.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The guide to ",
+        { text: "apartment bin room etiquette", href: "/blog/dubai-apartment-bin-room-etiquette" },
+        " explains what most buildings allow. If the packaging is too much for the bin room, it can go with the old furniture or in a ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " pickup booked a day after delivery.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Clear the old piece before the new one arrives, ideally a day ahead or the same morning.",
+    "Measure the room, every door and the inside of the service lift before ordering.",
+    "Choose sell, donate, collect or move elsewhere for each old piece as soon as the order is confirmed.",
+    "Book the service lift for both the collection and the delivery, and plan for the packaging.",
+  ],
+  faqs: [
+    {
+      q: "Will a furniture store take away my old sofa when it delivers the new one?",
+      a: "Some Dubai retailers offer to take the old piece on delivery, often for a fee and only for similar items. Ask at the time of purchase, because the delivery crew can only take what was booked.",
+    },
+    {
+      q: "How long before a furniture delivery should the old furniture be removed?",
+      a: "One or two days before delivery is the safest window. A same-morning collection also works if the building allows two service lift bookings on the same day.",
+    },
+    {
+      q: "What if my new bed arrives before the old one has been collected?",
+      a: "Dismantle the old bed and stack the frame flat against a wall in another room. The delivery team can then assemble the new bed, and the old parts leave on the next collection.",
+    },
+    {
+      q: "Do I need a separate service lift booking for collection and delivery?",
+      a: "Usually yes. Most Dubai towers book the service lift by time slot, so the collection and the delivery each need their own slot unless management agrees one longer booking.",
+    },
+    {
+      q: "Can I reuse old flat-pack furniture after taking it apart?",
+      a: "Sometimes. Solid units that come apart cleanly can be rebuilt, but chipboard often weakens at the screw holes after one or two assemblies, so damaged pieces are better collected.",
+    },
+    {
+      q: "What should I do with the old mattress when a new one is delivered?",
+      a: "Book a mattress collection for the day before delivery, or ask whether the retailer takes the old one. Mattresses are bulky and should not be left in the corridor or bin room.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "New furniture goes in smoothly when the old furniture has already gone. Measure first, choose a route for every old piece, dismantle what comes apart, and book the lift for both visits. For a mattress swap, the guide to ",
+      { text: "mattress removal", href: "/blog/mattress-removal-dubai" },
+      " covers the timing in more detail.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup Before Your Delivery",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the old furniture, your delivery date and the building name, and we will arrange a collection that leaves the space clear before the new pieces arrive.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "old-furniture-removal-dubai",
+    "how-to-disassemble-furniture-before-disposal-dubai",
+    "flat-pack-furniture-disposal-dubai",
+  ],
+};
+
+export const declutteringBeforeMovingToABiggerHomeDubai: BlogPost = {
+  slug: "decluttering-before-moving-to-a-bigger-home-dubai",
+  title: "Decluttering Before Moving to a Bigger Home in Dubai",
+  excerpt:
+    "Why it pays to declutter before moving from an apartment to a larger villa or townhouse in Dubai, and how to decide what to bring, sell, donate or leave behind.",
+  seoTitle: "Decluttering Before Moving to a Bigger Home in Dubai",
+  seoDescription:
+    "Moving from an apartment to a villa or larger home in Dubai? Learn what to leave behind, which furniture will not suit the new space and when to clear out.",
+  featuredImage: "/blog/decluttering-before-moving-to-a-bigger-home-dubai-featured.webp",
+  featuredImageAlt:
+    "Modern two-storey house with grey stone and timber cladding behind a dark slatted fence, with a gravel path, two young trees and lawn in front",
+  category: "Guides",
+  tags: [
+    "decluttering before moving to a bigger home",
+    "upsizing Dubai",
+    "apartment to villa move",
+    "moving house clear-out Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-16",
+  updatedAt: "2026-11-16",
+  intro:
+    "Moving to a bigger home feels like a reason to bring everything, but it is the best time to leave clutter behind. This guide covers how Dubai households upsizing from an apartment to a villa or townhouse decide what to move, which furniture will not suit the new space, and how to clear the rest around two leases.",
+  quickAnswer:
+    "Before moving to a bigger home in Dubai, sort everything before the movers quote, since you pay to move volume. Leave behind worn furniture, items sized for the old apartment and anything you kept only because storage was short. Plan the new home's real needs, such as garden furniture, then clear the old unit before handover.",
+  body: [
+    { kind: "h2", text: "Why Declutter When You Are Moving to More Space" },
+    {
+      kind: "p",
+      spans: [
+        "Extra rooms do not make old clutter useful. Every box you move costs packing time, truck space and handling, and most of it ends up in the new garage or spare room unopened.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Upsizing is also when furniture stops fitting the space in the other direction. A two-seater sofa bought for a one-bedroom apartment in ",
+        { text: "JVC", href: "/areas/jvc" },
+        " can look lost in a villa living room, and replacing it later means moving it twice.",
+      ],
+    },
+    { kind: "h2", text: "Furniture That Will Not Suit a Larger Home" },
+    {
+      kind: "p",
+      spans: [
+        "Look at each large piece and ask whether it suits the new layout, not just whether it still works. Measure the main rooms of the new home first, or ask the agent for a floor plan.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Why it worked in the apartment", "Question for the new home"],
+      rows: [
+        [
+          "Compact sofa or sofa bed",
+          "Saved space and doubled as a guest bed",
+          "Will a larger sofa replace it within a year?",
+        ],
+        [
+          "Small dining table",
+          "Fitted an open-plan corner",
+          "Does the new dining room need seating for more people?",
+        ],
+        [
+          "Freestanding wardrobes",
+          "The apartment had few built-in cupboards",
+          "Does the new home have fitted wardrobes in every bedroom?",
+        ],
+        [
+          "Balcony furniture",
+          "Sized for a narrow balcony",
+          "Will it suit a garden or terrace, or look out of place?",
+        ],
+        [
+          "Storage boxes and shelving",
+          "Made up for missing storage",
+          "Is it still needed once there is a store room or garage?",
+        ],
+      ],
+      caption: "If the answer is a replacement within a year, sell or donate the piece before the move.",
+    },
+    { kind: "h2", text: "Sort Before the Movers Quote" },
+    {
+      kind: "p",
+      spans: [
+        "Moving companies in Dubai usually price by volume, survey or truck size. Sorting before the survey means the quote reflects what you are keeping, not what you are about to throw away.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Walk through the apartment with the new floor plan and mark furniture that will not suit it.",
+        "Empty storage cupboards, the space under beds and the top of wardrobes.",
+        "List large pieces for sale four to six weeks before the move.",
+        "Donate clean, working items that have not sold two weeks before the move.",
+        "Book the survey or quote once the keep pile is final.",
+        "Book collection for everything left, timed before the old unit's handover.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The guide to ",
+        { text: "packing versus purging before a move", href: "/blog/packing-vs-purging-before-a-move-dubai" },
+        " covers the sorting method itself. Movers also refuse some items, and the list of ",
+        { text: "what movers will not take", href: "/blog/what-movers-wont-take-dubai" },
+        " is worth checking before the survey.",
+      ],
+    },
+    { kind: "h2", text: "Plan for What the New Home Needs" },
+    {
+      kind: "p",
+      spans: [
+        "A villa or townhouse brings spaces an apartment never had: a garden, a garage, a maid's room or a store under the stairs. Plan what those spaces need before deciding what to keep, so you do not fill them with apartment leftovers.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-before-moving-to-a-bigger-home-dubai-storage-shelving.webp",
+      alt: "Garage wall lined with grey metal shelving holding labelled clear plastic storage boxes, with a utility sink, a stepladder and cleaning tools hung on the wall",
+      caption:
+        "A garage or store room works best when it is planned for the things the new home needs, not filled with boxes from the old one.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Garden: outdoor seating, shade and hose storage suited to Dubai sun.",
+        "Garage: tools, bikes and sports kit, with room left for the car if you need it.",
+        "Store room: seasonal items, luggage and spares, on shelving rather than the floor.",
+        "Extra bedrooms: decide each room's use before buying or keeping furniture for it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Communities such as ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        ", ",
+        { text: "Damac Hills", href: "/areas/damac-hills" },
+        " and ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " are common first villa moves. Their garages often end up as overflow storage within months, which the guide to a ",
+        { text: "garage clean-out", href: "/blog/garage-clean-out-dubai" },
+        " explains how to avoid.",
+      ],
+    },
+    { kind: "h2", text: "Decide Each Item's Route" },
+    {
+      kind: "p",
+      spans: [
+        "Give every item one of four routes and stick to it. A fifth route, keeping something to decide later, is how a new garage fills with boxes.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Move",
+          text: "Furniture that suits the new layout and items you use at least every few months.",
+        },
+        {
+          label: "Sell",
+          text: "Good furniture sized for the apartment, such as compact sofas, small dining sets and narrow wardrobes.",
+        },
+        {
+          label: "Donate",
+          text: "Clean, working household items, clothes, toys and books you have outgrown.",
+        },
+        {
+          label: "Collect",
+          text: "Worn, broken or unsold furniture, old mattresses and anything movers will not take.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Time the Clear-Out Around Two Homes" },
+    {
+      kind: "p",
+      spans: [
+        "Most upsizing moves in Dubai involve two leases or a lease and a purchase that overlap by a few days or weeks. Use the overlap to move what you are keeping first, then clear the old unit in one visit.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Leaving furniture behind in the old apartment can delay the handover and the return of the security deposit. A ",
+        { text: "house clearance", href: "/services/house-clearance-dubai" },
+        " removes what is left after the movers, and the guide to ",
+        { text: "move-out furniture disposal", href: "/blog/move-out-furniture-disposal-dubai" },
+        " covers the handover side.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "More space is not a reason to move clutter; you pay to move every box.",
+    "Check large furniture against the new floor plan, not just whether it still works.",
+    "Sort before the movers survey so the quote reflects only what you keep.",
+    "Plan the garden, garage and store room before filling them, and clear the old unit before handover.",
+  ],
+  faqs: [
+    {
+      q: "Should I keep my apartment furniture when moving to a villa?",
+      a: "Keep pieces that suit the villa's room sizes and that you would buy again. Compact furniture bought for an apartment often looks small in a villa and is replaced within a year, so selling it before the move saves moving it twice.",
+    },
+    {
+      q: "Is it cheaper to declutter before moving to a bigger house?",
+      a: "Usually yes. Dubai movers generally price by volume, truck size or survey, so every item removed before the survey reduces the packing, loading and unloading you pay for.",
+    },
+    {
+      q: "When should I start decluttering before an upsizing move?",
+      a: "Start four to six weeks before the move. That leaves time to sell larger pieces, donate what does not sell and book a collection before the old home's handover.",
+    },
+    {
+      q: "What should I buy new rather than move to a bigger home?",
+      a: "Items sized for the old space are often better replaced, such as rugs, curtains, compact sofas and small dining sets. Curtains in particular rarely fit the windows of a different property.",
+    },
+    {
+      q: "Can I leave unwanted furniture in the old apartment for the landlord?",
+      a: "Not without written agreement. Furniture left behind is usually treated as the tenant's responsibility and can delay the handover or reduce the deposit returned.",
+    },
+    {
+      q: "How do I stop a new garage filling up with boxes?",
+      a: "Decide what the garage is for before moving in, put shelving up first and only move in boxes with a clear purpose. Anything labelled to sort later is usually clutter that was moved instead of cleared.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A bigger home works best when it starts with less, not more. Sort against the new floor plan, sell what was sized for the apartment, and clear the old unit before handover so the move starts clean. If the move is part of a wider relocation, the guide to ",
+      { text: "ship, sell or dispose decisions", href: "/blog/ship-sell-or-dispose-when-relocating-dubai" },
+      " covers longer-distance moves.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup Before You Move",
+    paragraphs: [
+      [
+        "Contact Us with photos of the furniture and boxes you are not taking, plus your move and handover dates, and we will arrange a collection that leaves the old home ready to hand back.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Damac Hills", slug: "damac-hills" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "packing-vs-purging-before-a-move-dubai",
+    "decluttering-while-unpacking-dubai",
+    "downsizing-house-clearance-dubai",
+  ],
+};
+
+export const newYearDeclutteringDubai: BlogPost = {
+  slug: "new-year-decluttering-dubai",
+  title: "New Year Decluttering in Dubai: A Reset Plan for the Cooler Months",
+  excerpt:
+    "A practical New Year decluttering plan for Dubai homes: why the cooler months suit a reset, what to clear room by room, and how to handle holiday leftovers and winter sales.",
+  seoTitle: "New Year Decluttering in Dubai: A Practical Reset Plan",
+  seoDescription:
+    "Plan a New Year declutter in Dubai: use the cooler months, clear holiday leftovers, reset each room before the winter sales and book collection in January.",
+  featuredImage: "/blog/new-year-decluttering-dubai-featured.webp",
+  featuredImageAlt:
+    "Three fabric storage boxes labelled keep, donate and discard on a wooden floor, filled with folded clothes, shoes, books, papers and toys",
+  category: "Guides",
+  tags: [
+    "new year decluttering",
+    "new year declutter Dubai",
+    "January clear-out",
+    "winter decluttering Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-16",
+  updatedAt: "2026-11-16",
+  intro:
+    "New Year is one of the easiest times to declutter a Dubai home, because the weather is mild and many households have time off. This guide gives a reset plan for the weeks around 1 January, covering what to clear in each room, how to deal with holiday leftovers and when to book collection.",
+  quickAnswer:
+    "For a New Year declutter in Dubai, use the cooler weather and the December break to clear one area at a time, starting with the rooms you use most. Deal with holiday packaging, decorations and duplicate gifts first, sort everything into keep, sell, donate or collect, and book any collection early in January.",
+  body: [
+    { kind: "h2", text: "Why the New Year Suits a Dubai Declutter" },
+    {
+      kind: "p",
+      spans: [
+        "The weeks around New Year line up several things that make decluttering easier in Dubai. The weather is cool enough to work on balconies, gardens and garages, and many schools and offices close for part of December.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Mild temperatures make carrying boxes and clearing outdoor spaces practical.",
+        "School holidays and leave give families whole days at home.",
+        "Holiday gifts and winter sales bring new items that need space.",
+        "A reset now leaves the home clear before Ramadan and the spring visitors arrive.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Many residents also travel over the break. If you are away for part of it, plan the declutter for the days after you return, when the suitcases and shopping from the trip add to the pile anyway.",
+      ],
+    },
+    { kind: "h2", text: "Start With Holiday Leftovers" },
+    {
+      kind: "p",
+      spans: [
+        "Clear what the holidays left behind before touching the rest of the home. Packaging, decorations and duplicate gifts are quick wins, and they free floor space for sorting.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Flatten gift boxes and delivery cartons, and recycle clean cardboard.",
+        "Check decorations as you pack them, and drop broken lights and faded ornaments.",
+        "Put duplicate or unwanted gifts aside to return, regift or donate in January.",
+        "Remove a real Christmas tree before the needles dry out in the air conditioning.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A real tree needs its own plan, and the guide to ",
+        { text: "Christmas tree disposal", href: "/blog/christmas-tree-disposal-dubai" },
+        " covers it. Large amounts of cardboard should not be left in a tower's bin room, so check the building rules before carrying it down.",
+      ],
+    },
+    { kind: "h2", text: "A Room-by-Room New Year Reset" },
+    {
+      kind: "p",
+      spans: [
+        "Work through one area per session, in the order you use them. A short session that finishes a room is better than a long one that leaves three rooms half done.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Area", "What to check", "Where it usually goes"],
+      rows: [
+        [
+          "Kitchen",
+          "Expired food, duplicate gadgets, chipped crockery",
+          "Bin, donation or collection",
+        ],
+        [
+          "Wardrobes",
+          "Clothes not worn in the past year, shoes past repair",
+          "Donation, textile recycling or bin",
+        ],
+        [
+          "Living room",
+          "Old cables and devices, worn cushions, unused furniture",
+          "E-waste, donation or collection",
+        ],
+        [
+          "Children's rooms",
+          "Outgrown toys, clothes and school items from last term",
+          "Donation or sale",
+        ],
+        [
+          "Balcony, garden and garage",
+          "Sun-damaged furniture, broken tools, empty pots",
+          "Collection or recycling",
+        ],
+      ],
+      caption: "Outdoor spaces are best done between December and February, before the heat returns.",
+    },
+    {
+      kind: "image",
+      src: "/blog/new-year-decluttering-dubai-sorted-boxes.webp",
+      alt: "Four cardboard boxes on a tiled floor in front of a bookcase, holding books, a patterned scarf, white mugs and packaging, with a sofa and a balcony overlooking city towers to the side",
+      caption:
+        "Sort as you go, with one box per route, so nothing waits in a pile to be decided later.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The ",
+        { text: "four-box decluttering method", href: "/blog/four-box-decluttering-method-dubai" },
+        " keeps each session moving, and the ",
+        { text: "room-by-room decluttering guide", href: "/blog/room-by-room-decluttering-guide-dubai" },
+        " goes deeper on each space.",
+      ],
+    },
+    { kind: "h2", text: "Make Room Before the Winter Sales" },
+    {
+      kind: "p",
+      spans: [
+        "The Dubai Shopping Festival and the January sales bring a wave of new purchases into most homes. Decide what each new item replaces before you buy it, and remove the old one when the new one arrives.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This matters most for bulky items such as sofas, mattresses, televisions and appliances. A new sofa delivered while the old one is still in the living room leaves two in the home, and the old one often ends up on the balcony for months.",
+      ],
+    },
+    { kind: "h2", text: "Sort Everything Into Four Routes" },
+    {
+      kind: "p",
+      spans: [
+        "Every item you remove should leave by a clear route within a week or two. Bags of donations kept in the car boot through February are clutter that has only moved.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep",
+          text: "Items you used in the past year or will use this year, put back in a set place.",
+        },
+        {
+          label: "Sell",
+          text: "Furniture, electronics and branded items in good condition, listed in the first week of January.",
+        },
+        {
+          label: "Donate",
+          text: "Clean clothes, toys, books and household items that still work.",
+        },
+        {
+          label: "Collect",
+          text: "Broken furniture, worn mattresses, old appliances and anything that did not sell.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Book Collection Early in January" },
+    {
+      kind: "p",
+      spans: [
+        "Collection slots fill quickly in the first weeks of January, when many households clear out at once. Book once your sort is done, and give the crew a list or photos so they bring the right vehicle.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Finish sorting and group everything leaving in one room or the garage.",
+        "Photograph bulky items and note the floor and building access.",
+        "Book the service lift for the collection slot if you live in a tower.",
+        "Book one collection for furniture, appliances and bagged items together.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Old appliances can go with an ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        " pickup, and a mixed load of furniture and bags with general ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        ". Households in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " towers should book the lift first, while villas in ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " can stage items in the garage ahead of the visit.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Use the cooler weather and the December break for outdoor spaces and whole-room sessions.",
+    "Clear holiday packaging, decorations and duplicate gifts first.",
+    "Decide what each new purchase replaces before the winter sales.",
+    "Sort into keep, sell, donate or collect, and book collection early in January.",
+  ],
+  faqs: [
+    {
+      q: "When is the best time to declutter in Dubai?",
+      a: "The cooler months from November to March are the easiest time to declutter in Dubai, especially for balconies, gardens and garages. The weeks around New Year suit many families because schools and offices close for part of December.",
+    },
+    {
+      q: "How long does a New Year declutter take?",
+      a: "Most apartments take three to five sessions of two to three hours, one area per session. A villa with a garage and garden usually needs a full weekend for the outdoor spaces alone.",
+    },
+    {
+      q: "What should I declutter first in the New Year?",
+      a: "Start with holiday leftovers such as packaging, decorations and unwanted gifts, then the kitchen and wardrobes. These areas give quick results and free floor space for sorting the rest of the home.",
+    },
+    {
+      q: "What can I do with unwanted Christmas or New Year gifts?",
+      a: "Return them if you have a gift receipt, regift them to someone who will use them, or donate them in their original packaging. Unopened items are the easiest to donate.",
+    },
+    {
+      q: "How do I stop clutter coming back after the Dubai Shopping Festival?",
+      a: "Decide what each new purchase replaces before you buy it, and remove the old item when the new one arrives. A one-in, one-out rule matters most for furniture, electronics and clothes.",
+    },
+    {
+      q: "Should I book junk collection before or after New Year?",
+      a: "Book once your sorting is finished, ideally for the first two weeks of January. Slots fill quickly at that time, so booking a few days ahead makes it easier to get a convenient time.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A New Year declutter works when it is short, planned and finished. Use the mild weather, clear holiday leftovers first, reset one room at a time and get every unwanted item out of the home in January. To keep the result, the guide to ",
+      {
+        text: "clutter-free home habits",
+        href: "/blog/clutter-free-home-maintenance-habits-dubai",
+      },
+      " sets out simple checks for the rest of the year.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection for Your New Year Clear-Out",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the furniture, appliances and bags from your New Year declutter, with your area and access details, and we will arrange one collection to clear the lot.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "clutter-free-home-maintenance-habits-dubai",
+    "four-box-decluttering-method-dubai",
+    "christmas-tree-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  makingRoomForNewFurnitureDubai,
+  declutteringBeforeMovingToABiggerHomeDubai,
+  newYearDeclutteringDubai,
   declutteringBeforePestControlDubai,
   declutteringBeforeGettingAPetDubai,
   declutteringBeforeRentingOutYourApartmentDubai,

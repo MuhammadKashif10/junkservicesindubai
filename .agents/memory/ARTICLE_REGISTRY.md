@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 362               |
-| Published Articles                                         | 362               |
+| Total Articles                                             | 365               |
+| Published Articles                                         | 365               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 362 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **98** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 362 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 365 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **101** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 365 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -412,6 +412,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-360 | decluttering before pest control dubai | decluttering-before-pest-control-dubai | C08 (supplementary) | Published | 2026-11-14 | 2026-11-14 | 1,025 |
 | ART-361 | decluttering before getting a pet dubai | decluttering-before-getting-a-pet-dubai | C08 (supplementary) | Published | 2026-11-14 | 2026-11-14 | 1,033 |
 | ART-362 | decluttering before renting out your apartment dubai | decluttering-before-renting-out-your-apartment-dubai | C08 (supplementary) | Published | 2026-11-14 | 2026-11-14 | 943 |
+| ART-363 | making room for new furniture dubai | making-room-for-new-furniture-dubai | C02 (supplementary) | Published | 2026-11-16 | 2026-11-16 | 1,075 |
+| ART-364 | decluttering before moving to a bigger home dubai | decluttering-before-moving-to-a-bigger-home-dubai | C08 (supplementary) | Published | 2026-11-16 | 2026-11-16 | 975 |
+| ART-365 | new year decluttering dubai | new-year-decluttering-dubai | C08 (supplementary) | Published | 2026-11-16 | 2026-11-16 | 950 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12229,6 +12232,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-361 Inline | Person rolling up a jute rug beside a sofa | Owner override, local re-encode | `carpet-removal-dubai-rolling-rug.webp` (1200×675 source, upscaled) | `public/blog/decluttering-before-getting-a-pet-dubai-rolling-rug.webp` | Person in a green T-shirt kneeling on a wooden floor and rolling up a woven jute rug from beside a grey sofa | `decluttering-before-getting-a-pet-dubai-rolling-rug.webp` |
 | ART-362 Featured | Furnished living room with corner sofa, TV and split AC | Owner override, local re-encode | `selling-everything-before-leaving-dubai-featured.webp` | `public/blog/decluttering-before-renting-out-your-apartment-dubai-featured.webp` | Furnished apartment living room with a cream corner sofa and orange cushions, a television on a low wooden unit, a wall-mounted split air conditioner and a colourful abstract painting | `decluttering-before-renting-out-your-apartment-dubai-featured.webp` |
 | ART-362 Inline | Empty marble-floored apartment with sea-view windows | Owner override, local re-encode | `landlord-inspection-preparation-guide-dubai-featured.webp` | `public/blog/decluttering-before-renting-out-your-apartment-dubai-unfurnished-unit.webp` | Empty apartment with polished marble-look floor tiles, recessed ceiling lights, an open kitchen at the far end and floor-to-ceiling windows overlooking towers and the sea | `decluttering-before-renting-out-your-apartment-dubai-unfurnished-unit.webp` |
+
+### ART-363 — making-room-for-new-furniture-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | making room for new furniture dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/making-room-for-new-furniture-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-16 |
+| Last Updated Date | 2026-11-16 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/making-room-for-new-furniture-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary topic with zero title, slug, tag, heading or FAQ ownership of "new furniture" or "furniture delivery" (only one packaging FAQ and one appliance H3, "Replacing an Old Appliance on Delivery Day", elsewhere). Owns clearing old furniture before a new piece is delivered: a timing table (day before, same morning, retailer take-back), route measuring including service-lift internal depth, sell/donate/collect/move-elsewhere groups, dismantling and staging inside the unit, double lift booking and gate registration, and post-delivery packaging. Fitted wardrobes stated as staying with the property. Dismantling method stays with `how-to-disassemble-furniture-before-disposal-dubai`; flat-pack disposal with `flat-pack-furniture-disposal-dubai`; packaging waste with `moving-day-waste-disposal-dubai`. Owner-dated 16/11/26 (session date 2026-11-15; recorded as a §35 exception at the owner's instruction). |
+
+### ART-364 — decluttering-before-moving-to-a-bigger-home-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering before moving to a bigger home dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-before-moving-to-a-bigger-home-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-16 |
+| Last Updated Date | 2026-11-16 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-before-moving-to-a-bigger-home-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary life-event topic with zero ownership of "upsizing", "bigger home" or "larger home" anywhere in titles, slugs, tags, headings or FAQs. Owns the apartment-to-villa or townhouse move: why more space is not a reason to move clutter, a table of apartment-sized furniture to test against the new floor plan, sorting before the movers' survey, planning garden/garage/store room use before filling them, move/sell/donate/collect groups, and clearing the old unit around overlapping leases. Downsizing stays with `downsizing-house-clearance-dubai`, generic pre-move sorting with `packing-vs-purging-before-a-move-dubai`, post-arrival sorting with `decluttering-while-unpacking-dubai`. Owner-dated 16/11/26 (§35 exception, as ART-363). |
+
+### ART-365 — new-year-decluttering-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | new year decluttering dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/new-year-decluttering-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-16 |
+| Last Updated Date | 2026-11-16 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/new-year-decluttering-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Seasonal decluttering topic with zero ownership of "new year" across all prior posts; the only adjacent content is one bullet in `clutter-free-home-maintenance-habits-dubai` (winter sales and the Dubai Shopping Festival), which this article links to. Owns the reset around 1 January: why the cooler months and December break suit it, holiday leftovers first (packaging, decorations, duplicate gifts), a room-by-room table, one-in-one-out before the winter sales, keep/sell/donate/collect groups and booking collection in early January. Real-tree disposal stays with `christmas-tree-disposal-dubai` (linked; its "first two weeks of January" timing is repeated, not contradicted). Owner-dated 16/11/26 (§35 exception, as ART-363). |
+
+**QA Gate Result (§42) — ART-363/364/365:** Node.js 26.13.1 was not on the shell PATH at authoring time, so the gate was first reproduced by shell grep; Node was then located at `C:\Program Files\nodejs`, dependencies installed with `npm ci`, and `.qagate.cjs` passed with 0 failures (word counts 1,076 / 969 / 938). A clean production build followed (432/432 static pages); all three static routes were generated and all three slugs are present in the generated sitemap. `npm run images:migrate` was not run: there is no `.env.local` with R2 credentials on this machine (dry run plans 943 images), so the six new images fall back to `/public` until it is run.
+
+**Image Sourcing Report (§40, requirement 15) — ART-363/364/365:** Exactly 2 images per article, 6 files total. **Owner image-reuse override** ("do not outsource the images ,use the images from available resources"): no image-generation tool was available and the owner ruled out external sourcing. Unlike earlier override batches, these six are **byte-for-byte copies** of existing `public/blog/` files, not `sharp` re-encodes, because Node/`sharp` was unavailable this session; no crop or resize was applied. Each source filename was checked against every earlier override row in this registry and had not been used as a re-encode source before. Each image was viewed before selection and given fresh alt text describing what it literally shows. These six bring the outstanding override count to **one hundred and twenty-seven**; replace them (or at minimum re-encode them with a fresh crop) when tooling is available.
+
+| Image | What it shows | Priority/source | Local source copied | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-363 Featured | Two people lifting a plastic-wrapped sofa towards an apartment door | Owner override, local byte copy (no generation tool; outsourcing ruled out; no Node for re-encode) | `can-i-leave-furniture-by-the-bin-dubai-carrying-sofa-out.webp` | `public/blog/making-room-for-new-furniture-dubai-featured.webp` | Two people lifting a sofa wrapped in clear plastic sheeting across a wooden floor towards an open apartment front door | `making-room-for-new-furniture-dubai-featured.webp` |
+| ART-363 Inline | Stacked dismantled furniture panels in a tiled corridor | Owner override, local byte copy | `flat-pack-furniture-disposal-dubai-featured.webp` (originally generated for the flat-pack article) | `public/blog/making-room-for-new-furniture-dubai-dismantled-panels.webp` | Stack of dismantled wood-effect and white furniture panels against a wall in a tiled apartment corridor, beside an open cardboard box full of metal fittings | `making-room-for-new-furniture-dubai-dismantled-panels.webp` |
+| ART-364 Featured | Modern two-storey house behind a slatted fence | Owner override, local byte copy | `residential-junk-removal-dubai-villa.webp` | `public/blog/decluttering-before-moving-to-a-bigger-home-dubai-featured.webp` | Modern two-storey house with grey stone and timber cladding behind a dark slatted fence, with a gravel path, two young trees and lawn in front | `decluttering-before-moving-to-a-bigger-home-dubai-featured.webp` |
+| ART-364 Inline | Garage shelving with labelled clear storage boxes | Owner override, local byte copy | `room-by-room-decluttering-guide-dubai-storeroom-shelves.webp` | `public/blog/decluttering-before-moving-to-a-bigger-home-dubai-storage-shelving.webp` | Garage wall lined with grey metal shelving holding labelled clear plastic storage boxes, with a utility sink, a stepladder and cleaning tools hung on the wall | `decluttering-before-moving-to-a-bigger-home-dubai-storage-shelving.webp` |
+| ART-365 Featured | Keep, donate and discard fabric boxes on a wooden floor | Owner override, local byte copy | `how-to-declutter-your-home-dubai-sorting-boxes.webp` | `public/blog/new-year-decluttering-dubai-featured.webp` | Three fabric storage boxes labelled keep, donate and discard on a wooden floor, filled with folded clothes, shoes, books, papers and toys | `new-year-decluttering-dubai-featured.webp` |
+| ART-365 Inline | Four sorting boxes in front of a bookcase with a city-view balcony | Owner override, local byte copy | `four-box-decluttering-method-dubai-featured.webp` | `public/blog/new-year-decluttering-dubai-sorted-boxes.webp` | Four cardboard boxes on a tiled floor in front of a bookcase, holding books, a patterned scarf, white mugs and packaging, with a sofa and a balcony overlooking city towers to the side | `new-year-decluttering-dubai-sorted-boxes.webp` |
 
 ## Notable Findings
 
