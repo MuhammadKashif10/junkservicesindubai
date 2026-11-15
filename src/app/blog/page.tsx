@@ -12,8 +12,9 @@ import { SITE, waLink } from "@/lib/site";
 import { getAllPosts, blogUrl } from "@/lib/blog";
 import dubai from "@/assets/dubai.webp";
 
-// ISR: re-render hourly so scheduled posts go live without a redeploy.
-export const revalidate = 3600;
+// ISR: daily fallback re-render. Scheduled posts go live just after midnight (Asia/Dubai) via
+// the daily cron in vercel.json -> /api/revalidate, which revalidates the blog routes.
+export const revalidate = 86400;
 
 const TITLE = `Blog | Junk Removal Tips & Guides for Dubai — ${SITE.name}`;
 const DESCRIPTION =

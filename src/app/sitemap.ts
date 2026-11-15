@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 import { SITE, SERVICES, AREAS, serviceUrl, areaUrl } from "@/lib/site";
 import { getAllPosts, blogUrl } from "@/lib/blog";
 
-// ISR: regenerate hourly so scheduled posts appear once their date arrives.
-export const revalidate = 3600;
+// ISR: daily fallback regeneration; the daily cron (/api/revalidate) refreshes it at Dubai midnight.
+export const revalidate = 86400;
 
 type Entry = {
   path: string;

@@ -38,12 +38,12 @@ import {
 
 // Pre-render every PUBLISHED article at build time. Scheduled (future-dated)
 // posts are not prebuilt; dynamicParams = true lets them render on demand once
-// their date arrives (getPost() 404s them until then). ISR revalidates hourly.
+// their date arrives (getPost() 404s them until then). ISR revalidates daily (+ the daily /api/revalidate cron at Dubai midnight).
 export function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));
 }
 export const dynamicParams = true;
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export async function generateMetadata({
   params,
