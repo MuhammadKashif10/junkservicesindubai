@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 365               |
-| Published Articles                                         | 365               |
+| Total Articles                                             | 368               |
+| Published Articles                                         | 368               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 365 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **101** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 365 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 368 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **104** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 368 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -415,6 +415,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-363 | making room for new furniture dubai | making-room-for-new-furniture-dubai | C02 (supplementary) | Published | 2026-11-16 | 2026-11-16 | 1,075 |
 | ART-364 | decluttering before moving to a bigger home dubai | decluttering-before-moving-to-a-bigger-home-dubai | C08 (supplementary) | Published | 2026-11-16 | 2026-11-16 | 975 |
 | ART-365 | new year decluttering dubai | new-year-decluttering-dubai | C08 (supplementary) | Published | 2026-11-16 | 2026-11-16 | 950 |
+| ART-366 | diwali decluttering dubai | diwali-decluttering-dubai | C08 (supplementary) | Published | 2026-11-17 | 2026-11-17 | 1,124 |
+| ART-367 | decluttering before lease renewal dubai | decluttering-before-lease-renewal-dubai | C08 (supplementary) | Published | 2026-11-17 | 2026-11-17 | 1,041 |
+| ART-368 | decluttering to reduce dust dubai | decluttering-to-reduce-dust-dubai | C08 (supplementary) | Published | 2026-11-17 | 2026-11-17 | 1,022 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12293,6 +12296,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-364 Inline | Garage shelving with labelled clear storage boxes | Owner override, local byte copy | `room-by-room-decluttering-guide-dubai-storeroom-shelves.webp` | `public/blog/decluttering-before-moving-to-a-bigger-home-dubai-storage-shelving.webp` | Garage wall lined with grey metal shelving holding labelled clear plastic storage boxes, with a utility sink, a stepladder and cleaning tools hung on the wall | `decluttering-before-moving-to-a-bigger-home-dubai-storage-shelving.webp` |
 | ART-365 Featured | Keep, donate and discard fabric boxes on a wooden floor | Owner override, local byte copy | `how-to-declutter-your-home-dubai-sorting-boxes.webp` | `public/blog/new-year-decluttering-dubai-featured.webp` | Three fabric storage boxes labelled keep, donate and discard on a wooden floor, filled with folded clothes, shoes, books, papers and toys | `new-year-decluttering-dubai-featured.webp` |
 | ART-365 Inline | Four sorting boxes in front of a bookcase with a city-view balcony | Owner override, local byte copy | `four-box-decluttering-method-dubai-featured.webp` | `public/blog/new-year-decluttering-dubai-sorted-boxes.webp` | Four cardboard boxes on a tiled floor in front of a bookcase, holding books, a patterned scarf, white mugs and packaging, with a sofa and a balcony overlooking city towers to the side | `new-year-decluttering-dubai-sorted-boxes.webp` |
+
+### ART-366 — diwali-decluttering-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | diwali decluttering dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/diwali-decluttering-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-17 |
+| Last Updated Date | 2026-11-17 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/diwali-decluttering-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Seasonal decluttering topic with zero occurrences of "Diwali" or "Deepavali" anywhere in `blogContent.ts`, `blogContentNext.ts`, `serviceContent.ts` or `areaContent.ts` before this article. Owns the pre-Diwali clear-out: a three-week timeline table, kitchen and puja corner first (religious items deferred to family or temple practice, never advised into the bin), keep/repair/e-waste/bin groups for lights, lanterns and diyas, one-in-one-out for Dhanteras and Diwali purchases, guest-ready living areas and pre-festival collection. Sibling festival article is `decluttering-before-ramadan-dubai`; decor disposal stays with `home-decor-and-ornament-disposal-dubai`, kitchenware with `crockery-and-glassware-disposal-dubai`/`cookware-disposal-dubai`, delivery-day timing with `making-room-for-new-furniture-dubai`. |
+
+### ART-367 — decluttering-before-lease-renewal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering before lease renewal dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-before-lease-renewal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-17 |
+| Last Updated Date | 2026-11-17 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-before-lease-renewal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary tenant life-event topic. "Lease renewal" previously appeared only as passing mentions (a review point in `clutter-free-home-maintenance-habits-dubai`, seasonality lines elsewhere); no title, slug, H2 or FAQ owned it. Owns sorting before the renew-or-move decision: a notice-period timeline table (90-day notice to change terms stated as the tenancy-law expectation, 60 or 90-day leaving notice stated as a common contract term, reader told to check their own contract), the "would you pay to move this?" test, renew-path storage reset groups, move-path clearing, and landlord-owned inventory staying behind. Upsizing stays with `decluttering-before-moving-to-a-bigger-home-dubai`, move-out sequencing with `move-out-timeline-planner-dubai`, deposits with `how-to-get-your-security-deposit-back-dubai`. |
+
+### ART-368 — decluttering-to-reduce-dust-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering to reduce dust dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-to-reduce-dust-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-17 |
+| Last Updated Date | 2026-11-17 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-to-reduce-dust-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary decluttering topic with no title, slug, tag or FAQ ownership of household dust (earlier "dust" headings are appliance- or warehouse-specific). Owns decluttering as dust control: why desert dust plus clutter multiplies cleaning, a six-row dust-trap table, soft-furnishing groups, closed-storage steps, cooler-month timing and bulky-item collection. Health line limited to "can help, not a treatment; follow your doctor's advice". Cleaning routine stays with `spring-cleaning-checklist-dubai`, decor and cushions with their disposal articles, rugs with `carpet-removal-dubai`, curtains with `curtain-and-blind-disposal-dubai`. |
+
+**QA Gate Result (§42) — ART-366/367/368:** `.qagate.cjs` passed with 0 failures (word counts 1,124 / 1,041 / 1,022; 6 H2s and 6 FAQs each; quickAnswer 57 / 57 / 54 words; no em dashes), followed by a clean production build; all three static routes were generated and are present in the sitemap. `npm run images:migrate` then uploaded 12 files to R2 (these six plus the six ART-363/364/365 files that had been left out last session); 937 skipped as unchanged, 0 failed, and `imageCdnManifest.json` now lists 949 objects.
+
+**Image Sourcing Report (§40, requirement 15) — ART-366/367/368:** Exactly 2 images per article, 6 files total. **Owner image-reuse override** ("do not outsource the images ,use the relevant images from available resource"): no image-generation tool was available and the owner ruled out external sourcing, so all six were **re-encoded** from existing `public/blog/` files via `sharp` (16:9 centre crop at 94% of the frame, resized to 1280×720, WebP q84) to new slug-based filenames, with fresh alt text describing what each image literally shows. Each source filename was grepped across this whole registry first and appeared only in its own article's rows. Crops were reviewed on a contact sheet. These six bring the outstanding override count to **one hundred and thirty-three**; replace them when image generation is available.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-366 Featured | Gloved hands wrapping a ceramic jug beside a brass lantern | Owner override, local re-encode (no generation tool; outsourcing ruled out) | `home-decor-and-ornament-disposal-dubai-fragile-packing.webp` (originally generated for ART-311) | `public/blog/diwali-decluttering-dubai-featured.webp` | Gloved hands wrapping a blue and white ceramic jug in tissue paper above a divided cardboard box, beside a brass lantern and a carved wooden bowl on a blue cloth | `diwali-decluttering-dubai-featured.webp` |
+| ART-366 Inline | Bright living room mid-clean, cloths and spray on the table | Owner override, local re-encode | `spring-cleaning-checklist-dubai-featured.webp` | `public/blog/diwali-decluttering-dubai-living-room-clean.webp` | Bright apartment living room with a grey sofa, a bookcase and a potted plant, while a person wipes a tall window and folded cleaning cloths and a spray bottle sit on a wooden table | `diwali-decluttering-dubai-living-room-clean.webp` |
+| ART-367 Featured | Keys and fob beside a clipboard form on a kitchen counter | Owner override, local re-encode | `common-end-of-tenancy-disputes-dubai-featured.webp` | `public/blog/decluttering-before-lease-renewal-dubai-featured.webp` | Apartment keys and a black key fob on a white kitchen counter beside a clipboard holding a printed form and a pen, with a built-in oven and a window overlooking towers and a marina | `decluttering-before-lease-renewal-dubai-featured.webp` |
+| ART-367 Inline | Yellow sofa partly hidden by stacked boxes | Owner override, local re-encode | `partial-house-clearance-dubai-living-room-boxes.webp` (933×1400 portrait source, centre 16:9 crop, upscaled) | `public/blog/decluttering-before-lease-renewal-dubai-living-room-boxes.webp` | Mustard yellow sofa with a dark backpack on its cushions, partly hidden behind stacked cardboard boxes, beside a white floor lamp and a potted plant | `decluttering-before-lease-renewal-dubai-living-room-boxes.webp` |
+| ART-368 Featured | Woman dusting a ceiling AC slot vent | Owner override, local re-encode | `spring-cleaning-checklist-dubai-dusting-ac-vents.webp` | `public/blog/decluttering-to-reduce-dust-dubai-featured.webp` | Woman on a stepladder dusting a ceiling air conditioning slot vent with a blue microfibre duster in a bright open-plan apartment | `decluttering-to-reduce-dust-dubai-featured.webp` |
+| ART-368 Inline | Wall of open shelves full of ornaments above a seating area | Owner override, local re-encode | `mirror-and-glass-furniture-disposal-dubai-featured.webp` | `public/blog/decluttering-to-reduce-dust-dubai-open-shelving.webp` | Living room with a wall of open white shelves holding vases, figurines and framed photos, above cream tufted seating, a beige sofa and a glass coffee table lined with ornaments | `decluttering-to-reduce-dust-dubai-open-shelving.webp` |
 
 ## Notable Findings
 

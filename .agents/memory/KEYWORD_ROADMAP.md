@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 623                                                                                                |
-| Published                                                | 365                                                                                                |
+| Total tracked keywords                                   | 626                                                                                                |
+| Published                                                | 368                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 58.6%                                                                                              |
+| Completion percentage                                    | 58.8%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 365 ÷ 623. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-15.
+Completion % = Published ÷ (Published + Remaining) = 368 ÷ 626. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-17.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2864,6 +2864,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, **byte-for-byte copies** of unused local pool files under the owner's reuse override. Node/`sharp` was not installed on this machine, so no re-encode or fresh crop was possible. Provenance under ART-363/364/365 in `ARTICLE_REGISTRY.md`.
   - **QA:** Node.js was found at `C:\Program Files\nodejs` (not on the shell PATH); after `npm ci`, `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three static routes were generated and included in the sitemap. `images:migrate` not run (no R2 credentials in `.env.local`).
   - Updated Summary: tracked 620→623, published 362→365, remaining unchanged at 258, completion 58.4%→58.6%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-11-17** — Published supplementary ART-366 `diwali-decluttering-dubai`, ART-367 `decluttering-before-lease-renewal-dubai` and ART-368 `decluttering-to-reduce-dust-dubai`, added as Published Keywords rows #124–#126.
+  - **Selection reasoning:** the tracked roadmap remains exhausted and the owner again ruled out outsourced images with no generation tool in session, so topics were checked for ownership across all 365 posts plus `serviceContent.ts`/`areaContent.ts` and fitted to unused pool images. "Diwali"/"Deepavali" had zero occurrences; "lease renewal" appeared only as passing mentions (no title, slug, H2 or FAQ); household dust had no owning title, slug, tag or FAQ.
+  - **Rejected in the same sweep:** decluttering before a summer trip (`dubai-summer-waste-collection-changes` and `waste-disposal-during-summer-dubai` already answer what to do before flying out for summer).
+  - **Distinct intent:** ART-366 owns the pre-Diwali clear-out; Ramadan stays with `decluttering-before-ramadan-dubai` and the January reset with `new-year-decluttering-dubai`. ART-367 owns sorting before the renew-or-move decision; upsizing stays with `decluttering-before-moving-to-a-bigger-home-dubai` and move-out sequencing with `move-out-timeline-planner-dubai`. ART-368 owns decluttering as dust control; cleaning routines stay with `spring-cleaning-checklist-dubai`.
+  - **Images:** exactly 2 per article, 6 total, re-encoded via `sharp` from unused local pool files under the owner's reuse override. Provenance under ART-366/367/368 in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build; all three static routes generated and present in the sitemap. `images:migrate` uploaded these six images plus the six ART-363/364/365 files left out last session (12 uploaded, 0 failed).
+  - Updated Summary: tracked 623→626, published 365→368, remaining unchanged at 258, completion 58.6%→58.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3112,6 +3119,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 121 | making room for new furniture dubai | Cluster 02 | Published (added 2026-11-15 as ART-363 `making-room-for-new-furniture-dubai`, owner-dated 2026-11-16; owns clearing old furniture before a new delivery: timing options, route and lift measuring, sell/donate/collect, dismantling and staging, double lift booking, packaging) |
 | 122 | decluttering before moving to a bigger home dubai | Cluster 08 | Published (added 2026-11-15 as ART-364 `decluttering-before-moving-to-a-bigger-home-dubai`, owner-dated 2026-11-16; owns upsizing from an apartment to a villa or townhouse: apartment-sized furniture, sorting before the movers' survey, planning garden/garage/store room, two-lease timing) |
 | 123 | new year decluttering dubai | Cluster 08 | Published (added 2026-11-15 as ART-365 `new-year-decluttering-dubai`, owner-dated 2026-11-16; owns the reset around 1 January: cooler months, holiday leftovers, room-by-room table, one in one out before the winter sales, early-January collection) |
+| 124 | diwali decluttering dubai | Cluster 08 | Published (added 2026-11-17 as ART-366 `diwali-decluttering-dubai`; owns the pre-Diwali clear-out: three-week timeline, kitchen and puja corner, lights and diyas, new purchases, guests, pre-festival collection) |
+| 125 | decluttering before lease renewal dubai | Cluster 08 | Published (added 2026-11-17 as ART-367 `decluttering-before-lease-renewal-dubai`; owns sorting before the renew-or-move decision: notice-period timeline, pay-to-move test, renew-path reset, move-path clearing) |
+| 126 | decluttering to reduce dust dubai | Cluster 08 | Published (added 2026-11-17 as ART-368 `decluttering-to-reduce-dust-dubai`; owns decluttering as dust control: dust-trap table, soft furnishings, closed storage, cooler-month timing) |
 
 ---
 
