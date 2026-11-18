@@ -1,5 +1,658 @@
 import type { BlogPost } from "./blog";
 
+export const coatRackAndHallTreeDisposalDubai: BlogPost = {
+  slug: "coat-rack-and-hall-tree-disposal-dubai",
+  title: "Coat Rack and Hall Tree Disposal Dubai: Safe Collection",
+  excerpt:
+    "How to empty, inspect and prepare a freestanding coat rack or hall tree for collection from a Dubai apartment or villa.",
+  seoTitle: "Coat Rack Disposal Dubai | Hall Tree Collection Guide",
+  seoDescription:
+    "Prepare a coat rack or hall tree for disposal in Dubai. Empty pockets, secure hooks, check the base, measure the route and arrange furniture collection.",
+  featuredImage: "/blog/coat-rack-and-hall-tree-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Worker measuring a freestanding wooden coat stand beside an empty hall tree bench in a bright Dubai apartment entrance",
+  category: "Furniture Removal",
+  tags: [
+    "coat rack disposal Dubai",
+    "hall tree removal Dubai",
+    "coat stand collection",
+    "entryway furniture removal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-18",
+  updatedAt: "2026-11-18",
+  intro:
+    "A freestanding coat rack is easy to overlook until its wide hooks, weighted base or attached bench has to pass through a Dubai apartment corridor. Emptying it properly and controlling loose parts prevents lost belongings, scratches and sudden instability. This guide covers the complete preparation and collection process for coat stands and hall trees.",
+  quickAnswer:
+    "Coat rack disposal in Dubai starts by removing every coat, bag and loose item, checking pockets and emptying any hall-tree bench storage. Tighten or remove loose hooks, secure designed detachable parts and measure the widest point. Freestanding units can join a furniture collection, while wall-mounted racks need authorised removal first.",
+  body: [
+    { kind: "h2", text: "Confirm That the Coat Rack Is Freestanding" },
+    {
+      kind: "p",
+      spans: [
+        "A floor-standing coat tree, garment stand or hall tree is a loose furniture item. A hook rail screwed to a wall, a fitted entry cabinet or a rack tied into joinery is part of the property until it has been removed by an authorised person. The collection team should receive a safe, loose unit without exposed wall fixings.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Photograph the whole piece before moving it. Include the feet, base, hooks, any mirror and the route to the front door. This shows whether the item is a light metal stand, a dense timber tree or a hall bench that needs two-person handling.",
+      ],
+    },
+    { kind: "h2", text: "Empty the Rack Before Anyone Lifts It" },
+    {
+      kind: "p",
+      spans: [
+        "Remove coats, hats, handbags, umbrellas and hangers one group at a time. Check every pocket and every bag rather than assuming the rack holds only clothing. Keys, access cards, receipts and earbuds often remain in outerwear kept near the door.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Empty drawers, baskets and lift-up bench compartments.",
+        "Remove shoes from lower shelves and check behind the back panel.",
+        "Take detachable hangers and umbrella trays off the frame.",
+        "Bag loose hooks, finials, screws and shelf pins together.",
+        "Keep a mirror or glass insert protected and declare any crack.",
+      ],
+    },
+    { kind: "h2", text: "Check the Type, Weight and Weak Points" },
+    {
+      kind: "table",
+      headers: ["Type", "Main risk", "Preparation"],
+      rows: [
+        [
+          "Wooden coat tree",
+          "Wide crown and loose threaded joints",
+          "Tighten or separate only at designed joints",
+        ],
+        [
+          "Metal garment stand",
+          "Extending rails and castors",
+          "Lower the rails and lock or remove castors",
+        ],
+        [
+          "Hall tree with bench",
+          "Hidden contents and uneven weight",
+          "Empty storage and measure as one unit",
+        ],
+        ["Stand with mirror", "Glass breakage", "Protect the mirror and keep pressure off it"],
+        [
+          "Weighted stone-base stand",
+          "Unexpected base weight",
+          "Declare the base material before collection",
+        ],
+      ],
+      caption: "The shape and base matter more than the number of hooks when planning the carry.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Test stability with the rack empty. Sun and humidity can loosen glued timber joints, while corrosion weakens thin metal around screws and castors. Report wobbling legs, sharp snapped hooks, swollen board or a base that is separating from the upright.",
+      ],
+    },
+    { kind: "h2", text: "How to Prepare a Coat Rack for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Confirm ownership and empty every pocket, shelf and compartment.",
+        "Photograph the assembled rack from the front, side and base.",
+        "Remove loose hangers, trays and designed detachable accessories.",
+        "Tighten loose hooks or take them off and bag the fittings.",
+        "Separate the frame only at its intended threaded or bolted joints.",
+        "Bundle long sections with a removable strap and protect the ends.",
+        "Measure the longest and widest parts, then clear the route out.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/coat-rack-and-hall-tree-disposal-dubai-separated-parts.webp",
+      alt: "Wooden coat stand separated at its threaded joints on a blue moving blanket with hooks and screws stored in a clear parts bag",
+      caption:
+        "Keep designed detachable sections together and bag every hook and fitting before collection.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not carry an assembled coat tree by its hooks. Grip the central structure and control the base, or move the separated sections together when the design permits dismantling. Do not force glued joints merely to make the item shorter.",
+      ],
+    },
+    { kind: "h2", text: "Choose Reuse, Repair or Material Recovery" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Reuse",
+          text: "Stable frame, complete hooks, clean storage and a base that sits flat.",
+        },
+        {
+          label: "Repair",
+          text: "Replaceable hook, castor, screw or finish damage with a sound main structure.",
+        },
+        {
+          label: "Recover",
+          text: "Split timber, severe rust, failed board, broken mirror or an unstable base.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A hall tree can combine timber, metal hooks, foam upholstery, fabric and mirror glass. These materials do not belong in one recycling stream. Keep the unit intact apart from safe designed removals so the receiving route can assess reuse and separation.",
+      ],
+    },
+    { kind: "h2", text: "Plan the Route Through a Dubai Property" },
+    {
+      kind: "p",
+      spans: [
+        "Measure the hook crown, bench depth and longest dismantled section against the doorway and service lift. In Dubai Marina and JLT towers, reserve the required lift or collection window. In villas, clear shoes, planters and consoles from the entrance path before the crew arrives.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A prepared rack can join a ",
+        { text: "furniture removal collection", href: "/services/furniture-removal-dubai" },
+        " with a console, chair or other loose entryway furniture. For a larger move, include it in the inventory for ",
+        { text: "house clearance in Dubai", href: "/services/house-clearance-dubai" },
+        " so the vehicle and labour match the whole load.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Collect personal belongings from every pocket and compartment.",
+    "Confirm the item is freestanding before booking collection.",
+    "Secure hooks and separate only at designed joints.",
+    "Measure the widest point and declare glass or a weighted base.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect one old coat rack in Dubai?",
+      a: "Yes. A freestanding coat rack can be collected as a single item when you share photos, dimensions, material, condition and access details.",
+    },
+    {
+      q: "Do I need to dismantle a coat stand before collection?",
+      a: "Not always. Separate it only at designed threaded or bolted joints when that makes the route safer. Do not force glued timber sections apart.",
+    },
+    {
+      q: "Can a hall tree with a mirror be removed?",
+      a: "Yes. Empty the storage, protect the mirror and declare any crack or loose frame before collection so the glass can be controlled during the carry.",
+    },
+    {
+      q: "What happens to a wall-mounted coat rack?",
+      a: "A wall-mounted rack must be safely detached by an authorised person first. Collection covers the loose rack, not drilling, wall repair or fitted joinery removal.",
+    },
+    {
+      q: "Can a wooden coat rack be donated?",
+      a: "It may be reusable when the base is stable, the hooks are complete and the frame is clean and safe. A rack with split timber or dangerous hooks should not be passed on unchanged.",
+    },
+    {
+      q: "Can a coat rack leave with other furniture?",
+      a: "Yes. Include it in the booking photos and inventory so it can share a planned furniture collection with other prepared loose items.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A coat rack becomes straightforward to move once the personal items, loose hooks and hidden storage are handled. Confirm it is freestanding, prepare its designed sections and protect the route before collection day.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the coat rack or hall tree, including its base, dimensions, condition and access route, to arrange furniture collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "console-table-removal-dubai",
+    "clothes-rail-disposal-dubai",
+    "storage-trunk-removal-dubai",
+  ],
+};
+
+export const freestandingRoomDividerRemovalDubai: BlogPost = {
+  slug: "freestanding-room-divider-removal-dubai",
+  title: "Freestanding Room Divider Removal Dubai: Folding Screens",
+  excerpt:
+    "How to inspect, fold and protect a freestanding room divider for collection from a Dubai home without damaging hinges, panels or lift interiors.",
+  seoTitle: "Room Divider Removal Dubai | Folding Screen Collection",
+  seoDescription:
+    "Prepare a freestanding room divider for removal in Dubai. Check hinges, fold panels safely, protect fragile inserts and plan the lift or stair route.",
+  featuredImage: "/blog/freestanding-room-divider-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Worker measuring a four-panel wooden and woven-cane room divider in a bright Dubai apartment living room",
+  category: "Furniture Removal",
+  tags: [
+    "room divider removal Dubai",
+    "folding screen disposal Dubai",
+    "privacy screen collection",
+    "freestanding partition removal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-18",
+  updatedAt: "2026-11-18",
+  intro:
+    "A folding room divider is light enough to shift but tall, hinged and awkward enough to damage itself or a service lift. Dubai homes use screens to divide studios, work corners and shared rooms, and their panels may contain cane, fabric, glass or mirrors. This guide explains how to confirm the screen is loose, protect it and plan collection.",
+  quickAnswer:
+    "Freestanding room divider removal in Dubai requires checking every hinge and panel, removing hanging decorations and folding the screen without forcing it flat. Use soft corner protection and removable straps, then measure the folded height, width and depth. Fixed partitions, tracks and built-in screens need specialist disconnection before collection.",
+  body: [
+    { kind: "h2", text: "First Separate Loose Screens From Fixed Partitions" },
+    {
+      kind: "p",
+      spans: [
+        "A folding screen that stands in a zigzag on its own is loose furniture. A partition fixed to the ceiling, floor or wall, a sliding panel on a track or a screen wired for lighting is part of the property until a suitable contractor makes it loose and safe. Ordinary collection does not include removing tracks, anchors or fitted joinery.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Check for hidden fixings before assuming the divider is portable. Some tall screens are tethered to a wall for stability, while office-style panels may clip into feet or neighbouring sections. Photograph the full screen, base, top edge and every connection.",
+      ],
+    },
+    { kind: "h2", text: "Inspect the Panels and Hinges" },
+    {
+      kind: "table",
+      headers: ["Panel material", "Main concern", "Preparation"],
+      rows: [
+        [
+          "Timber slats",
+          "Split frames and loose joints",
+          "Protect corners and keep panels supported",
+        ],
+        [
+          "Woven cane or rattan",
+          "Brittle punctures and broken strands",
+          "Keep pressure off the weave",
+        ],
+        ["Fabric", "Dust, tears and loose staples", "Vacuum lightly and contain damaged edges"],
+        ["Mirror or glass", "Cracking and hidden weight", "Declare it and use rigid protection"],
+        ["Paper-style insert", "Tearing and moisture", "Keep dry and avoid tape on the surface"],
+      ],
+      caption: "Panel material determines how the folded screen should be protected.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Open the screen only far enough to inspect both sides. Look for missing hinge screws, bent pins, frames pulling apart and panels that sag. If a hinge is already failing, do not keep folding it back and forth to test it.",
+      ],
+    },
+    { kind: "h2", text: "How to Prepare a Folding Screen for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Remove photographs, lights, hooks and decorations from the divider.",
+        "Vacuum dust from solid frames and fabric without wetting delicate inserts.",
+        "Photograph both faces, the feet and every hinge.",
+        "Fold one panel at a time while supporting the next panel upright.",
+        "Stop if a hinge binds or a frame begins to split.",
+        "Add soft corner protectors and a clean blanket around fragile panels.",
+        "Use removable fabric straps, then measure the folded package and route.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/freestanding-room-divider-removal-dubai-folded-protection.webp",
+      alt: "Four-panel cane room divider folded upright on a moving blanket with padded corners and two removable blue straps",
+      caption:
+        "Fold panels in their designed direction, protect the frame and use removable straps that do not touch delicate inserts.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Never bind a cane, paper or fabric panel with adhesive tape. Tape can pull fibres, finishes and weave away when removed. Strap around the solid outer frame with padding between the buckle and the furniture.",
+      ],
+    },
+    { kind: "h2", text: "Carry the Divider Without Twisting the Hinges" },
+    {
+      kind: "p",
+      spans: [
+        "A folded divider should stay upright with the panels supported together. One person controls the upper frame while another controls the lower edge on a tall or heavy screen. Carrying it open allows each panel to swing independently and puts the full load through small hinge screws.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Keep hands on the structural frame, not cane, fabric or paper inserts.",
+        "Do not drag panel feet across marble, tile or timber flooring.",
+        "Keep mirror and glass faces vertical and protected from point pressure.",
+        "Use a clean blanket beneath the folded edge during staging.",
+        "Tell the crew if the divider cannot fold because of hinge damage.",
+      ],
+    },
+    { kind: "h2", text: "Decide Whether the Screen Can Be Reused" },
+    {
+      kind: "groups",
+      items: [
+        { label: "Reuse", text: "Straight frames, secure hinges, clean panels and stable feet." },
+        {
+          label: "Repair",
+          text: "Replaceable hinge screws, small fabric damage or a loose decorative strip.",
+        },
+        {
+          label: "Recover",
+          text: "Split frames, shattered inserts, mould, severe rust or multiple failed hinges.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A divider often combines timber, steel hinges, woven fibre, fabric and coatings. Reuse preserves the whole object when it is safe. If it is beyond repair, the mixed construction needs assessment rather than being placed loose beside a communal bin.",
+      ],
+    },
+    { kind: "h2", text: "Plan Collection in a Dubai Tower or Villa" },
+    {
+      kind: "p",
+      spans: [
+        "Compare the folded height and depth with the service lift, corridor turns and front door. A screen used in a studio may be taller than the lift door even though it occupies little floor space. Book building access where required and keep the folded piece inside until the approved collection time.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A loose divider can leave with a planned ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        ". Mixed household items can join a broader ",
+        { text: "junk removal collection", href: "/services/junk-removal-dubai" },
+        ", provided the booking shows the screen open and folded, its material, condition and access route.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Confirm the screen is loose and freestanding before collection.",
+    "Inspect hinges and support each panel while folding.",
+    "Keep tape away from cane, fabric and paper inserts.",
+    "Measure the folded screen against the full route out.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect one folding room divider in Dubai?",
+      a: "Yes. Share photos of both sides, the hinges, folded dimensions, material, condition and property access before collection.",
+    },
+    {
+      q: "Should I fold the screen before pickup?",
+      a: "Yes, if the hinges move freely in their designed direction. Stop and leave it open if a hinge binds or the frame starts to split, then report the damage.",
+    },
+    {
+      q: "Can you remove a divider fixed to the ceiling or floor?",
+      a: "No. Fixed partitions, tracks and anchored screens need authorised specialist removal first. The collection service can take the loose, safe panels afterwards.",
+    },
+    {
+      q: "How should I protect a mirrored room divider?",
+      a: "Declare the mirror, protect it with a rigid flat layer and padded corners, and keep the folded screen upright. Do not place point pressure against the glass.",
+    },
+    {
+      q: "Can a damaged cane divider be donated?",
+      a: "Only if the frame and hinges are stable and broken cane cannot cut or snag the next user. A brittle or collapsing panel needs repair or material assessment first.",
+    },
+    {
+      q: "Will a folded divider fit in a service lift?",
+      a: "It depends on the folded height, depth and lift-door opening. Measure all three and include corridor turns when sharing access details.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The safest room divider is a loose screen with known materials, supported hinges and protected panels. Fold it only as designed, measure the resulting package and keep it controlled from the room to the vehicle.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the room divider open and folded, including its hinges, materials, dimensions and access route, to schedule a pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  relatedArticles: [
+    "mirror-and-glass-furniture-disposal-dubai",
+    "curtain-and-blind-disposal-dubai",
+    "how-to-disassemble-furniture-before-disposal-dubai",
+  ],
+};
+
+export const umbrellaStandDisposalDubai: BlogPost = {
+  slug: "umbrella-stand-disposal-dubai",
+  title: "Umbrella Stand Disposal Dubai: Empty, Dry and Collect",
+  excerpt:
+    "How to empty, dry and prepare a ceramic, metal or plastic umbrella stand for collection from a Dubai home or workplace.",
+  seoTitle: "Umbrella Stand Disposal Dubai | Safe Collection Guide",
+  seoDescription:
+    "Dispose of an umbrella stand in Dubai safely. Remove umbrellas, empty the drip tray, dry the interior, protect ceramic and sort reusable or damaged stands.",
+  featuredImage: "/blog/umbrella-stand-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Worker checking a hairline crack in an empty blue and white ceramic umbrella stand beside four folded umbrellas in a Dubai apartment foyer",
+  category: "Waste Removal",
+  tags: [
+    "umbrella stand disposal Dubai",
+    "umbrella holder removal",
+    "ceramic stand collection",
+    "entryway item disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-18",
+  updatedAt: "2026-11-18",
+  intro:
+    "An umbrella stand may contain more than umbrellas: trapped water, sand, loose tips and forgotten walking sticks all change how it should be handled. Ceramic models can be heavy and cracked, while metal stands may hide rust around the base. This guide explains how to empty, dry and prepare a freestanding umbrella holder for collection in Dubai.",
+  quickAnswer:
+    "Umbrella stand disposal in Dubai starts by removing every umbrella and walking stick, lifting out the drip tray and drying the interior. Check ceramic for cracks, metal for sharp rust and plastic for splits. Wrap fragile stands, bag loose parts and include the empty item in a household or furniture collection.",
+  body: [
+    { kind: "h2", text: "Empty the Stand Completely" },
+    {
+      kind: "p",
+      spans: [
+        "Take out umbrellas, walking sticks, shoehorns and loose handles one at a time. Decide which belong to household members before the stand leaves. Check the bottom for detached umbrella tips, coins, keys and small pieces hidden beneath a removable tray.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "An umbrella should not be discarded merely because its stand is unwanted. Open each one in a safe clear space, let it dry and check the ribs, locking mechanism and fabric. Keep working umbrellas separate from the empty holder.",
+      ],
+    },
+    { kind: "h2", text: "Remove Water, Sand and Residue" },
+    {
+      kind: "ol",
+      items: [
+        "Lift out the drip tray or absorbent insert if the design has one.",
+        "Pour clean standing water into a suitable drain without tipping loose parts away.",
+        "Brush dry sand and grit into a small bag.",
+        "Wipe the interior with a damp cloth and mild household cleaner.",
+        "Let the stand and tray dry fully before wrapping or collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not seal a damp ceramic or metal stand in plastic. Moisture hides cracks, encourages odour and speeds corrosion around steel seams. If the contents include an unknown chemical or oily residue, stop and describe it to the collector rather than washing it into a drain.",
+      ],
+    },
+    { kind: "h2", text: "Identify the Material and Its Main Risk" },
+    {
+      kind: "table",
+      headers: ["Stand type", "Main risk", "Preparation"],
+      rows: [
+        ["Glazed ceramic", "Hidden crack and heavy base", "Dry it and wrap the sides and base"],
+        [
+          "Metal mesh",
+          "Rust, bent wire and sharp edges",
+          "Contain sharp points and keep the tray separate",
+        ],
+        [
+          "Solid steel",
+          "Corrosion beneath the drip tray",
+          "Inspect the base and declare heavy weight",
+        ],
+        ["Plastic", "Brittle splits from heat", "Do not compress or stack weight on it"],
+        [
+          "Wood or rattan",
+          "Moisture staining and loose weave",
+          "Dry fully and keep straps off weak sections",
+        ],
+      ],
+      caption:
+        "The material determines whether the stand needs padding, containment or simple parts control.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Run gloved hands near, not along, metal edges to spot protruding wire or rust. Shine a light into ceramic stands and check the base for a line that continues through the glaze. A cracked vessel may separate when lifted even if it still stands upright.",
+      ],
+    },
+    { kind: "h2", text: "Prepare the Stand for Collection" },
+    {
+      kind: "ul",
+      items: [
+        "Place the dry drip tray, rubber feet and loose dividers in a parts box.",
+        "Wrap ceramic around the sides and beneath the base, leaving the top visible for inspection.",
+        "Cover sharp metal mesh or bent wire with rigid card and secure it without reaching through the mesh.",
+        "Keep brittle plastic upright and free from stacked weight.",
+        "Photograph the empty interior, base, damage and full access route.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/umbrella-stand-disposal-dubai-material-sorting.webp",
+      alt: "Empty black metal, blue and white ceramic, and grey plastic umbrella stands sorted by material with the ceramic stand wrapped in a padded blanket",
+      caption:
+        "Separate loose trays and tips, then protect each stand according to its material and condition.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not fill the stand with other small items to save space. Hidden contents can shift, break the base or fall out during carrying. An empty stand is easier to assess and safer to lift from underneath.",
+      ],
+    },
+    { kind: "h2", text: "Choose Reuse or Material Sorting" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Reuse",
+          text: "Clean, dry, stable stand with no sharp edges and a complete drip tray.",
+        },
+        {
+          label: "Repair",
+          text: "Replaceable tray, rubber foot or surface finish with a sound structure.",
+        },
+        {
+          label: "Sort",
+          text: "Cracked ceramic, perforated metal, brittle plastic or contamination that prevents reuse.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Ceramic is not ordinary bottle glass, and a mixed stand with rubber feet, coatings and a plastic tray cannot be assumed to fit one recycling stream. Keep the materials visible and loose parts together so the receiving route can make the correct assessment.",
+      ],
+    },
+    { kind: "h2", text: "Add It to a Dubai Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A single empty stand can be included with other prepared household items. In an apartment tower, keep it inside until the booked collection window and use a box or trolley for a fragile model. In a villa, do not leave ceramic on a hot driveway where it can be knocked over before loading.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Use a general ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " for a mixed load, or include a decorative stand with a planned ",
+        { text: "furniture removal collection", href: "/services/furniture-removal-dubai" },
+        ". Share the material, height, condition, floor and lift or stair access in advance.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Remove umbrellas, walking sticks and every loose part.",
+    "Empty the drip tray and let the stand dry fully.",
+    "Check ceramic for cracks and metal for sharp corrosion.",
+    "Keep fragile stands padded, upright and visibly empty.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect one unwanted umbrella stand in Dubai?",
+      a: "Yes. An empty, dry umbrella stand can join a single-item or mixed household collection when its material, size, condition and access are declared.",
+    },
+    {
+      q: "Should the umbrellas stay inside during pickup?",
+      a: "No. Remove and assess every umbrella separately. The stand should be empty so hidden water, loose tips and personal belongings cannot shift during carrying.",
+    },
+    {
+      q: "How do I prepare a cracked ceramic umbrella stand?",
+      a: "Empty and dry it, photograph the crack, wrap the sides and base, and keep it upright. Do not lift it by the rim or place objects inside it.",
+    },
+    {
+      q: "Can a metal umbrella holder be recycled?",
+      a: "Metal may be recoverable after plastic trays, rubber feet and other parts are assessed. Keep sharp rust contained and do not dismantle weakened mesh by hand.",
+    },
+    {
+      q: "What should I do with the removable drip tray?",
+      a: "Empty, clean and dry the tray, then place it in a small parts box with rubber feet or dividers. Keeping it with the stand helps reuse and material sorting.",
+    },
+    {
+      q: "Can umbrella stands leave with entryway furniture?",
+      a: "Yes. Include the stand in the booking inventory with coat racks, consoles or other loose entryway items, and identify fragile ceramic or sharp metal in the photos.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An umbrella stand is ready for collection when it is empty, dry and honest about its condition. Control the tray and loose parts, protect fragile or sharp materials, then keep the stand upright until loading.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the empty umbrella stand, its material, base, damage and access details to book a pickup with other approved household items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "coat-rack-and-hall-tree-disposal-dubai",
+    "home-decor-and-ornament-disposal-dubai",
+    "picture-frame-and-wall-art-disposal-dubai",
+  ],
+};
+
 export const storageTrunkRemovalDubai: BlogPost = {
   slug: "storage-trunk-removal-dubai",
   title: "Storage Trunk Removal Dubai: Chests and Blanket Boxes",
@@ -11597,13 +12250,21 @@ export const deskPhoneAndLandlineDisposalDubai: BlogPost = {
           "Coil and keep with the phone",
           "Loose cords tangle other electronics in transit",
         ],
-        ["Power adapter", "Bundle with its own handset", "A matched set has a better chance of reuse"],
+        [
+          "Power adapter",
+          "Bundle with its own handset",
+          "A matched set has a better chance of reuse",
+        ],
         [
           "Expansion modules and headsets",
           "Pack with the handset they came from",
           "Small parts get lost in a mixed bag",
         ],
-        ["Wall jacks and building cabling", "Leave in place", "Fixed wiring is part of the building"],
+        [
+          "Wall jacks and building cabling",
+          "Leave in place",
+          "Fixed wiring is part of the building",
+        ],
       ],
       caption: "Keep matched parts together and leave anything fixed to the wall alone.",
     },
@@ -11768,7 +12429,10 @@ export const declutteringWhenMovingInTogetherDubai: BlogPost = {
       kind: "p",
       spans: [
         "Check whether the new place is furnished or part-furnished before comparing anything. Many Dubai rentals come with fitted wardrobes, built-in kitchen appliances or a full furniture set, which removes whole categories from the decision. The ",
-        { text: "disposal guide for new residents", href: "/blog/dubai-disposal-guide-for-new-residents" },
+        {
+          text: "disposal guide for new residents",
+          href: "/blog/dubai-disposal-guide-for-new-residents",
+        },
         " explains how furnished, part-furnished and empty handovers differ.",
       ],
     },
@@ -11802,9 +12466,17 @@ export const declutteringWhenMovingInTogetherDubai: BlogPost = {
       rows: [
         ["Condition", "Has fewer stains, wobbles or repairs", "Damage worsens with another move"],
         ["Fit", "Suits the measured space", "Oversized pieces block routes and balconies"],
-        ["Age and material", "Is newer or easier to clean", "Upholstery and mattresses wear fastest"],
+        [
+          "Age and material",
+          "Is newer or easier to clean",
+          "Upholstery and mattresses wear fastest",
+        ],
         ["Moving cost", "Is lighter or dismantles cleanly", "Heavy pieces raise the moving bill"],
-        ["Shared use", "Both people will use daily", "Personal favourites can stay as personal items"],
+        [
+          "Shared use",
+          "Both people will use daily",
+          "Personal favourites can stay as personal items",
+        ],
       ],
       caption: "Agree the tests once, then apply them to every duplicate.",
     },
@@ -12015,7 +12687,10 @@ export const emptyNestDeclutteringDubai: BlogPost = {
       kind: "p",
       spans: [
         "For the keepsake box itself, the ",
-        { text: "guide to decluttering sentimental items", href: "/blog/decluttering-sentimental-items-dubai" },
+        {
+          text: "guide to decluttering sentimental items",
+          href: "/blog/decluttering-sentimental-items-dubai",
+        },
         " explains how to choose what earns a place.",
       ],
     },
@@ -12094,7 +12769,10 @@ export const emptyNestDeclutteringDubai: BlogPost = {
       kind: "p",
       spans: [
         "A storage unit rented for a child's belongings can run for years with nobody opening it. Keep only what has an agreed purpose and a date, such as items your child will collect after graduation. The comparison of ",
-        { text: "renting storage versus disposing", href: "/blog/renting-storage-vs-disposing-dubai" },
+        {
+          text: "renting storage versus disposing",
+          href: "/blog/renting-storage-vs-disposing-dubai",
+        },
         " sets out when a unit is worth paying for.",
       ],
     },
@@ -12102,7 +12780,10 @@ export const emptyNestDeclutteringDubai: BlogPost = {
       kind: "p",
       spans: [
         "If you plan to move to a smaller home later, the room you clear now is a head start. The ",
-        { text: "downsizing house clearance guide", href: "/blog/downsizing-house-clearance-dubai" },
+        {
+          text: "downsizing house clearance guide",
+          href: "/blog/downsizing-house-clearance-dubai",
+        },
         " explains how to decide what comes with you.",
       ],
     },
@@ -12322,7 +13003,11 @@ export const declutteringALivingRoomDubai: BlogPost = {
           "Faded, curling at the edges or worn through",
         ],
         ["Ornaments and frames", "You would choose them again", "Kept out of habit or duty"],
-        ["Books and magazines", "Read or used for reference", "Finished and unlikely to be reopened"],
+        [
+          "Books and magazines",
+          "Read or used for reference",
+          "Finished and unlikely to be reopened",
+        ],
       ],
       caption: "A quick test for each soft furnishing and display item.",
     },
@@ -12396,7 +13081,10 @@ export const declutteringALivingRoomDubai: BlogPost = {
       kind: "p",
       spans: [
         "Once this room is done, the ",
-        { text: "room-by-room decluttering guide", href: "/blog/room-by-room-decluttering-guide-dubai" },
+        {
+          text: "room-by-room decluttering guide",
+          href: "/blog/room-by-room-decluttering-guide-dubai",
+        },
         " shows which space to tackle next, and the ",
         { text: "guide to decluttering a bedroom", href: "/blog/decluttering-a-bedroom-dubai" },
         " applies the same surface-first approach.",
@@ -12812,7 +13500,11 @@ export const declutteringWhenAParentMovesInDubai: BlogPost = {
           "Your parent finds stairs difficult",
           "Guest bed, stored luggage and seasonal items",
         ],
-        ["Home office or study", "It is close to a bathroom", "Desk, office chair, files and equipment"],
+        [
+          "Home office or study",
+          "It is close to a bathroom",
+          "Desk, office chair, files and equipment",
+        ],
         [
           "Maid's room",
           "It is not in use and has a window and an en-suite",
@@ -12868,9 +13560,15 @@ export const declutteringWhenAParentMovesInDubai: BlogPost = {
       kind: "p",
       spans: [
         "If they are leaving another home in Dubai, that home needs clearing too. The guide to ",
-        { text: "decluttering for elderly parents", href: "/blog/decluttering-for-elderly-parents-dubai" },
+        {
+          text: "decluttering for elderly parents",
+          href: "/blog/decluttering-for-elderly-parents-dubai",
+        },
         " covers the conversation, and the ",
-        { text: "downsizing house clearance guide", href: "/blog/downsizing-house-clearance-dubai" },
+        {
+          text: "downsizing house clearance guide",
+          href: "/blog/downsizing-house-clearance-dubai",
+        },
         " explains how to empty the home they leave.",
       ],
     },
@@ -13099,8 +13797,7 @@ export const declutteringADiningRoomDubai: BlogPost = {
       kind: "image",
       src: "/blog/decluttering-a-dining-room-dubai-table-settings.webp",
       alt: "Glass-topped dining table set with white bowls, plates and wine glasses on dark placemats, with cream upholstered chairs and a beige sofa in the open-plan room behind",
-      caption:
-        "A cleared table needs nothing on it between meals except what is laid for eating.",
+      caption: "A cleared table needs nothing on it between meals except what is laid for eating.",
     },
     {
       kind: "p",
@@ -13127,11 +13824,27 @@ export const declutteringADiningRoomDubai: BlogPost = {
       kind: "table",
       headers: ["Item", "Keep it if", "Let it go if"],
       rows: [
-        ["Serving platters and bowls", "You use them at your yearly gatherings", "They are duplicates or chipped"],
-        ["Glassware sets", "There are enough for your usual guests", "The set is incomplete or cloudy"],
+        [
+          "Serving platters and bowls",
+          "You use them at your yearly gatherings",
+          "They are duplicates or chipped",
+        ],
+        [
+          "Glassware sets",
+          "There are enough for your usual guests",
+          "The set is incomplete or cloudy",
+        ],
         ["Fine china", "It is used or treasured", "It has stayed boxed for years"],
-        ["Candles and table decor", "You use them each season", "They have melted, faded or broken"],
-        ["Tablecloths and runners", "They fit your current table", "They were bought for a table you no longer own"],
+        [
+          "Candles and table decor",
+          "You use them each season",
+          "They have melted, faded or broken",
+        ],
+        [
+          "Tablecloths and runners",
+          "They fit your current table",
+          "They were bought for a table you no longer own",
+        ],
       ],
       caption: "Sort sideboard contents against the gatherings you host, not the ones you might.",
     },
@@ -13139,9 +13852,15 @@ export const declutteringADiningRoomDubai: BlogPost = {
       kind: "p",
       spans: [
         "Chipped plates and odd glasses should not go to donation. The guide to ",
-        { text: "crockery and glassware disposal", href: "/blog/crockery-and-glassware-disposal-dubai" },
+        {
+          text: "crockery and glassware disposal",
+          href: "/blog/crockery-and-glassware-disposal-dubai",
+        },
         " explains how to wrap breakables safely, and ",
-        { text: "cutlery and kitchen utensil disposal", href: "/blog/cutlery-and-kitchen-utensil-disposal-dubai" },
+        {
+          text: "cutlery and kitchen utensil disposal",
+          href: "/blog/cutlery-and-kitchen-utensil-disposal-dubai",
+        },
         " covers mismatched sets.",
       ],
     },
@@ -13198,9 +13917,15 @@ export const declutteringADiningRoomDubai: BlogPost = {
       kind: "p",
       spans: [
         "Decor that is leaving can be sorted with the ",
-        { text: "home decor and ornament disposal guide", href: "/blog/home-decor-and-ornament-disposal-dubai" },
+        {
+          text: "home decor and ornament disposal guide",
+          href: "/blog/home-decor-and-ornament-disposal-dubai",
+        },
         ", and framed pieces through ",
-        { text: "picture frame and wall art disposal", href: "/blog/picture-frame-and-wall-art-disposal-dubai" },
+        {
+          text: "picture frame and wall art disposal",
+          href: "/blog/picture-frame-and-wall-art-disposal-dubai",
+        },
         ".",
       ],
     },
@@ -13349,7 +14074,10 @@ export const declutteringATeenagersRoomDubai: BlogPost = {
       kind: "p",
       spans: [
         "If younger children share the home, the ",
-        { text: "guide to decluttering a kids' room", href: "/blog/decluttering-a-kids-room-dubai" },
+        {
+          text: "guide to decluttering a kids' room",
+          href: "/blog/decluttering-a-kids-room-dubai",
+        },
         " covers their space, which needs a different approach.",
       ],
     },
@@ -13391,7 +14119,10 @@ export const declutteringATeenagersRoomDubai: BlogPost = {
       kind: "p",
       spans: [
         "The ",
-        { text: "book recycling and donation guide", href: "/blog/book-recycling-and-donation-dubai" },
+        {
+          text: "book recycling and donation guide",
+          href: "/blog/book-recycling-and-donation-dubai",
+        },
         " explains where clean books and paper go once they leave the house.",
       ],
     },
@@ -13431,8 +14162,7 @@ export const declutteringATeenagersRoomDubai: BlogPost = {
       kind: "image",
       src: "/blog/decluttering-a-teenagers-room-dubai-gaming-controllers.webp",
       alt: "Two wireless game controllers on a dark surface lit by blue and green light, one with a glowing light bar",
-      caption:
-        "Spare controllers and old consoles often outnumber the ones still in use.",
+      caption: "Spare controllers and old consoles often outnumber the ones still in use.",
     },
     {
       kind: "ol",
@@ -13448,7 +14178,10 @@ export const declutteringATeenagersRoomDubai: BlogPost = {
       kind: "p",
       spans: [
         "Electronics should not go in the household bin. The guides to ",
-        { text: "game console and gaming PC disposal", href: "/blog/game-console-and-gaming-pc-disposal-dubai" },
+        {
+          text: "game console and gaming PC disposal",
+          href: "/blog/game-console-and-gaming-pc-disposal-dubai",
+        },
         " and ",
         { text: "electronics disposal", href: "/blog/electronics-disposal-dubai" },
         " explain how old devices are collected and recycled.",
@@ -13465,10 +14198,26 @@ export const declutteringATeenagersRoomDubai: BlogPost = {
       kind: "table",
       headers: ["Furniture", "Sign it has been outgrown", "Next step"],
       rows: [
-        ["Cabin or bunk bed", "A sibling has moved out or the teenager has to stoop", "Replace with a standard single or double bed"],
-        ["Child's desk and chair", "Knees touch the desk or the screen sits too low", "Replace with an adult-height desk and chair"],
-        ["Toy storage unit", "It holds old toys nobody plays with", "Empty it and remove it or reuse it for books"],
-        ["Small wardrobe", "Clothes no longer fit on the rail", "Replace with a full-height wardrobe"],
+        [
+          "Cabin or bunk bed",
+          "A sibling has moved out or the teenager has to stoop",
+          "Replace with a standard single or double bed",
+        ],
+        [
+          "Child's desk and chair",
+          "Knees touch the desk or the screen sits too low",
+          "Replace with an adult-height desk and chair",
+        ],
+        [
+          "Toy storage unit",
+          "It holds old toys nobody plays with",
+          "Empty it and remove it or reuse it for books",
+        ],
+        [
+          "Small wardrobe",
+          "Clothes no longer fit on the rail",
+          "Replace with a full-height wardrobe",
+        ],
       ],
       caption: "Furniture that suited a ten-year-old rarely suits a student preparing for exams.",
     },
@@ -13966,11 +14715,7 @@ export const declutteringBeforePestControlDubai: BlogPost = {
           "Storage boxes, suitcases and loose items",
           "Dark, rarely disturbed space",
         ],
-        [
-          "Wardrobe floors",
-          "Shoes, bags and old clothes",
-          "Fabric and paper attract silverfish",
-        ],
+        ["Wardrobe floors", "Shoes, bags and old clothes", "Fabric and paper attract silverfish"],
         [
           "Store room or maid's room",
           "Boxes, old furniture and paint tins",
@@ -14247,31 +14992,11 @@ export const declutteringBeforeGettingAPetDubai: BlogPost = {
       kind: "table",
       headers: ["Item", "What it needs", "Common spot in a Dubai home"],
       rows: [
-        [
-          "Litter tray",
-          "A quiet corner away from food",
-          "Laundry room or a spare bathroom",
-        ],
-        [
-          "Dog crate or bed",
-          "Floor space near the family",
-          "A cleared living room corner",
-        ],
-        [
-          "Cat tree",
-          "Height and a view out",
-          "Beside a closed window, not on the balcony",
-        ],
-        [
-          "Food and water bowls",
-          "Easy-clean floor",
-          "A kitchen corner away from the bin",
-        ],
-        [
-          "Food, leads and toys",
-          "One dry storage place",
-          "A single cleared cupboard shelf",
-        ],
+        ["Litter tray", "A quiet corner away from food", "Laundry room or a spare bathroom"],
+        ["Dog crate or bed", "Floor space near the family", "A cleared living room corner"],
+        ["Cat tree", "Height and a view out", "Beside a closed window, not on the balcony"],
+        ["Food and water bowls", "Easy-clean floor", "A kitchen corner away from the bin"],
+        ["Food, leads and toys", "One dry storage place", "A single cleared cupboard shelf"],
       ],
       caption: "Clear the spot for each item before the pet comes home.",
     },
@@ -14448,11 +15173,7 @@ export const declutteringBeforeRentingOutYourApartmentDubai: BlogPost = {
           "Curtains, and sometimes clean bedding",
           "Curtains or blinds only, if any",
         ],
-        [
-          "Personal items",
-          "Removed",
-          "Removed",
-        ],
+        ["Personal items", "Removed", "Removed"],
       ],
       caption: "Personal belongings leave in both cases.",
     },
@@ -14733,7 +15454,8 @@ export const makingRoomForNewFurnitureDubai: BlogPost = {
           "Fees, size limits and items the store will not accept",
         ],
       ],
-      caption: "Ask the retailer about removal of the old piece at the time of purchase, not on delivery day.",
+      caption:
+        "Ask the retailer about removal of the old piece at the time of purchase, not on delivery day.",
     },
     { kind: "h2", text: "Measure the Space and the Route" },
     {
@@ -15024,7 +15746,8 @@ export const declutteringBeforeMovingToABiggerHomeDubai: BlogPost = {
           "Is it still needed once there is a store room or garage?",
         ],
       ],
-      caption: "If the answer is a replacement within a year, sell or donate the piece before the move.",
+      caption:
+        "If the answer is a replacement within a year, sell or donate the piece before the move.",
     },
     { kind: "h2", text: "Sort Before the Movers Quote" },
     {
@@ -15048,7 +15771,10 @@ export const declutteringBeforeMovingToABiggerHomeDubai: BlogPost = {
       kind: "p",
       spans: [
         "The guide to ",
-        { text: "packing versus purging before a move", href: "/blog/packing-vs-purging-before-a-move-dubai" },
+        {
+          text: "packing versus purging before a move",
+          href: "/blog/packing-vs-purging-before-a-move-dubai",
+        },
         " covers the sorting method itself. Movers also refuse some items, and the list of ",
         { text: "what movers will not take", href: "/blog/what-movers-wont-take-dubai" },
         " is worth checking before the survey.",
@@ -15172,7 +15898,10 @@ export const declutteringBeforeMovingToABiggerHomeDubai: BlogPost = {
   finalThoughts: [
     [
       "A bigger home works best when it starts with less, not more. Sort against the new floor plan, sell what was sized for the apartment, and clear the old unit before handover so the move starts clean. If the move is part of a wider relocation, the guide to ",
-      { text: "ship, sell or dispose decisions", href: "/blog/ship-sell-or-dispose-when-relocating-dubai" },
+      {
+        text: "ship, sell or dispose decisions",
+        href: "/blog/ship-sell-or-dispose-when-relocating-dubai",
+      },
       " covers longer-distance moves.",
     ],
   ],
@@ -15312,7 +16041,8 @@ export const newYearDeclutteringDubai: BlogPost = {
           "Collection or recycling",
         ],
       ],
-      caption: "Outdoor spaces are best done between December and February, before the heat returns.",
+      caption:
+        "Outdoor spaces are best done between December and February, before the heat returns.",
     },
     {
       kind: "image",
@@ -15327,7 +16057,10 @@ export const newYearDeclutteringDubai: BlogPost = {
         "The ",
         { text: "four-box decluttering method", href: "/blog/four-box-decluttering-method-dubai" },
         " keeps each session moving, and the ",
-        { text: "room-by-room decluttering guide", href: "/blog/room-by-room-decluttering-guide-dubai" },
+        {
+          text: "room-by-room decluttering guide",
+          href: "/blog/room-by-room-decluttering-guide-dubai",
+        },
         " goes deeper on each space.",
       ],
     },
@@ -15631,7 +16364,10 @@ export const diwaliDeclutteringDubai: BlogPost = {
       kind: "p",
       spans: [
         "Large deliveries in Dubai towers need the service lift, and many buildings ask for advance booking. If the new piece arrives and the old one leaves on the same day, ask the building to cover both. The guide to ",
-        { text: "making room for new furniture", href: "/blog/making-room-for-new-furniture-dubai" },
+        {
+          text: "making room for new furniture",
+          href: "/blog/making-room-for-new-furniture-dubai",
+        },
         " covers that timing in more detail.",
       ],
     },
@@ -15825,7 +16561,10 @@ export const declutteringBeforeLeaseRenewalDubai: BlogPost = {
       rows: [
         ["About four months", "Read the renewal and notice clauses and note the deadline"],
         ["Three to four months", "Declutter room by room and decide whether to stay or move"],
-        ["About three months", "Confirm renewal or give notice in writing, as the contract requires"],
+        [
+          "About three months",
+          "Confirm renewal or give notice in writing, as the contract requires",
+        ],
         ["Final two months", "If moving, sell and donate, then book collection for the rest"],
       ],
       caption: "Check these dates against your own contract, since notice periods vary.",
@@ -16134,7 +16873,10 @@ export const declutteringToReduceDustDubai: BlogPost = {
       kind: "p",
       spans: [
         "The guides to ",
-        { text: "home decor and ornament disposal", href: "/blog/home-decor-and-ornament-disposal-dubai" },
+        {
+          text: "home decor and ornament disposal",
+          href: "/blog/home-decor-and-ornament-disposal-dubai",
+        },
         " and ",
         { text: "cushion and pillow disposal", href: "/blog/cushion-and-pillow-disposal-dubai" },
         " cover what to do with the pieces you take down.",
@@ -16319,6 +17061,9 @@ export const declutteringToReduceDustDubai: BlogPost = {
 };
 
 export const nextBlogPosts: BlogPost[] = [
+  coatRackAndHallTreeDisposalDubai,
+  freestandingRoomDividerRemovalDubai,
+  umbrellaStandDisposalDubai,
   diwaliDeclutteringDubai,
   declutteringBeforeLeaseRenewalDubai,
   declutteringToReduceDustDubai,

@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 368               |
-| Published Articles                                         | 368               |
+| Total Articles                                             | 371               |
+| Published Articles                                         | 371               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 368 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **104** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 368 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 371 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **107** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 371 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -418,6 +418,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-366 | diwali decluttering dubai | diwali-decluttering-dubai | C08 (supplementary) | Published | 2026-11-17 | 2026-11-17 | 1,124 |
 | ART-367 | decluttering before lease renewal dubai | decluttering-before-lease-renewal-dubai | C08 (supplementary) | Published | 2026-11-17 | 2026-11-17 | 1,041 |
 | ART-368 | decluttering to reduce dust dubai | decluttering-to-reduce-dust-dubai | C08 (supplementary) | Published | 2026-11-17 | 2026-11-17 | 1,022 |
+| ART-369 | coat rack disposal dubai | coat-rack-and-hall-tree-disposal-dubai | C02 (supplementary) | Published | 2026-11-18 | 2026-11-18 | 822 |
+| ART-370 | room divider removal dubai | freestanding-room-divider-removal-dubai | C02 (supplementary) | Published | 2026-11-18 | 2026-11-18 | 834 |
+| ART-371 | umbrella stand disposal dubai | umbrella-stand-disposal-dubai | C06 (supplementary) | Published | 2026-11-18 | 2026-11-18 | 816 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12357,6 +12360,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-367 Inline | Yellow sofa partly hidden by stacked boxes | Owner override, local re-encode | `partial-house-clearance-dubai-living-room-boxes.webp` (933×1400 portrait source, centre 16:9 crop, upscaled) | `public/blog/decluttering-before-lease-renewal-dubai-living-room-boxes.webp` | Mustard yellow sofa with a dark backpack on its cushions, partly hidden behind stacked cardboard boxes, beside a white floor lamp and a potted plant | `decluttering-before-lease-renewal-dubai-living-room-boxes.webp` |
 | ART-368 Featured | Woman dusting a ceiling AC slot vent | Owner override, local re-encode | `spring-cleaning-checklist-dubai-dusting-ac-vents.webp` | `public/blog/decluttering-to-reduce-dust-dubai-featured.webp` | Woman on a stepladder dusting a ceiling air conditioning slot vent with a blue microfibre duster in a bright open-plan apartment | `decluttering-to-reduce-dust-dubai-featured.webp` |
 | ART-368 Inline | Wall of open shelves full of ornaments above a seating area | Owner override, local re-encode | `mirror-and-glass-furniture-disposal-dubai-featured.webp` | `public/blog/decluttering-to-reduce-dust-dubai-open-shelving.webp` | Living room with a wall of open white shelves holding vases, figurines and framed photos, above cream tufted seating, a beige sofa and a glass coffee table lined with ornaments | `decluttering-to-reduce-dust-dubai-open-shelving.webp` |
+
+### ART-369 — coat-rack-and-hall-tree-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | coat rack disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/coat-rack-and-hall-tree-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-18 |
+| Last Updated Date | 2026-11-18 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/coat-rack-and-hall-tree-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary loose-furniture topic with zero prior occurrences of "coat rack", "coat stand" or "hall tree" in the three content sources or registry. Owns pocket and compartment checks, hook and fitting control, designed-joint separation, weighted bases, hall-tree mirrors and entry-route planning. Clothes rails stay with `clothes-rail-disposal-dubai`; consoles with `console-table-removal-dubai`; wall-mounted and fitted racks must be detached by an authorised person before collection. |
+
+### ART-370 — freestanding-room-divider-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | room divider removal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/freestanding-room-divider-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-18 |
+| Last Updated Date | 2026-11-18 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/freestanding-room-divider-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary furniture topic with zero prior occurrences of "room divider" or "folding screen" across blog, service and area content or the registry. Owns loose-screen classification, panel-material risks, hinge inspection, supported folding, tape-free protection, upright carrying and folded-route measurement. Fixed partitions, ceiling/floor tracks and anchored screens are outside ordinary collection until made loose and safe by a suitable contractor. |
+
+### ART-371 — umbrella-stand-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | umbrella stand disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/umbrella-stand-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-18 |
+| Last Updated Date | 2026-11-18 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/umbrella-stand-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary household-item topic with zero prior occurrences of "umbrella stand" in the three content sources or registry. Owns umbrella and walking-stick separation, drip-tray emptying, full drying, ceramic crack checks, metal corrosion, loose-part control and material-specific wrapping. Umbrellas remain separate personal items and are not discarded merely because the stand is unwanted. |
+
+**QA Gate Result (§42) — ART-369/370/371:** Targeted `.qagate.cjs` run passed with 0 failures (word counts 822 / 834 / 816; 6 H2s and 6 FAQs each; quickAnswer 50 / 49 / 51 words; one inline image each; 0 em dashes; unique metadata, FAQ questions and image paths). The production build then passed with all 438 static pages generated; all three new routes appeared first in the `/blog/[slug]` SSG output and the sitemap route built successfully. The first default-concurrency build exhausted sandbox memory while rendering older routes, so the successful verification run temporarily used one static-generation worker; that temporary setting was removed afterward. `npm run images:migrate` uploaded all 6 new WebPs to R2, skipped 949 unchanged objects, failed 0 and updated `imageCdnManifest.json` to 955 verified objects.
+
+**Image Sourcing Report (§40, requirement 15) — ART-369/370/371:** Exactly 2 images per article, 6 files total. All six are original article-specific assets generated with the built-in OpenAI image-generation tool (Priority 1), visually inspected in the generation output, then centre-cropped and converted with `sharp` to 1400×788 WebP at quality 82. No stock image or existing site asset was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-369 Featured | Worker measuring a wooden coat stand beside an empty hall tree bench | Priority 1, built-in OpenAI image generation | `public/blog/coat-rack-and-hall-tree-disposal-dubai-featured.webp` | Worker measuring a freestanding wooden coat stand beside an empty hall tree bench in a bright Dubai apartment entrance | `coat-rack-and-hall-tree-disposal-dubai-featured.webp` |
+| ART-369 Inline | Coat-stand sections, base and hardware arranged on a moving blanket | Priority 1, built-in OpenAI image generation | `public/blog/coat-rack-and-hall-tree-disposal-dubai-separated-parts.webp` | Wooden coat stand separated at its threaded joints on a blue moving blanket with hooks and screws stored in a clear parts bag | `coat-rack-and-hall-tree-disposal-dubai-separated-parts.webp` |
+| ART-370 Featured | Worker measuring an open four-panel cane room divider | Priority 1, built-in OpenAI image generation | `public/blog/freestanding-room-divider-removal-dubai-featured.webp` | Worker measuring a four-panel wooden and woven-cane room divider in a bright Dubai apartment living room | `freestanding-room-divider-removal-dubai-featured.webp` |
+| ART-370 Inline | Folded cane screen with padded corners and removable straps | Priority 1, built-in OpenAI image generation | `public/blog/freestanding-room-divider-removal-dubai-folded-protection.webp` | Four-panel cane room divider folded upright on a moving blanket with padded corners and two removable blue straps | `freestanding-room-divider-removal-dubai-folded-protection.webp` |
+| ART-371 Featured | Empty ceramic umbrella stand checked beside four folded umbrellas | Priority 1, built-in OpenAI image generation | `public/blog/umbrella-stand-disposal-dubai-featured.webp` | Worker checking a hairline crack in an empty blue and white ceramic umbrella stand beside four folded umbrellas in a Dubai apartment foyer | `umbrella-stand-disposal-dubai-featured.webp` |
+| ART-371 Inline | Empty metal, ceramic and plastic stands sorted by material | Priority 1, built-in OpenAI image generation | `public/blog/umbrella-stand-disposal-dubai-material-sorting.webp` | Empty black metal, blue and white ceramic, and grey plastic umbrella stands sorted by material with the ceramic stand wrapped in a padded blanket | `umbrella-stand-disposal-dubai-material-sorting.webp` |
 
 ## Notable Findings
 

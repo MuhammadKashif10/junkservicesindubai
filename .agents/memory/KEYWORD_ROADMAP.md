@@ -32,21 +32,21 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 626                                                                                                |
-| Published                                                | 368                                                                                                |
+| Total tracked keywords                                   | 629                                                                                                |
+| Published                                                | 371                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 58.8%                                                                                              |
+| Completion percentage                                    | 59.0%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 368 ÷ 626. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-17.
+Completion % = Published ÷ (Published + Remaining) = 371 ÷ 629. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-18.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
 tracks a stricter "roadmap progress" metric (242/500 = 48.4%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions: this file's 56.9% is "how much of everything we've
+set. Both numbers are correct; they answer different questions: this file's 59.0% is "how much of everything we've
 ever identified is live," while the registry's 48.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
@@ -2871,6 +2871,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, re-encoded via `sharp` from unused local pool files under the owner's reuse override. Provenance under ART-366/367/368 in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` passed with 0 failures, followed by a clean production build; all three static routes generated and present in the sitemap. `images:migrate` uploaded these six images plus the six ART-363/364/365 files left out last session (12 uploaded, 0 failed).
   - Updated Summary: tracked 623→626, published 365→368, remaining unchanged at 258, completion 58.6%→58.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-11-18** — Published supplementary ART-369 `coat-rack-and-hall-tree-disposal-dubai`, ART-370 `freestanding-room-divider-removal-dubai` and ART-371 `umbrella-stand-disposal-dubai`, added as Published Keywords rows #127–#129.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so a fresh ownership sweep covered exact terms and removal, disposal, pickup and collection variants across all 368 posts plus `serviceContent.ts`, `areaContent.ts` and the registry. "Coat rack", "coat stand", "hall tree", "room divider", "folding screen" and "umbrella stand" had zero prior occurrences at any ownership level.
+  - **Distinct intent:** ART-369 owns freestanding coat trees and hall benches; clothes rails and consoles remain with their dedicated articles. ART-370 owns loose folding screens and excludes fixed tracks or partitions. ART-371 owns the stand itself, including drip trays, cracks and material sorting; umbrellas remain separate personal items.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original article-specific assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1400×788 WebPs at quality 82.
+  - **QA:** targeted `.qagate.cjs` article checks passed with 0 failures. The production build generated all 438 static pages and surfaced all three new routes in the SSG output; the sitemap contains all three URLs. `npm run images:migrate` uploaded 6, skipped 949 unchanged, failed 0 and updated the manifest to 955 verified objects.
+  - Updated Summary: tracked 626→629, published 368→371, remaining unchanged at 258, completion 58.8%→59.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3122,6 +3128,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 124 | diwali decluttering dubai | Cluster 08 | Published (added 2026-11-17 as ART-366 `diwali-decluttering-dubai`; owns the pre-Diwali clear-out: three-week timeline, kitchen and puja corner, lights and diyas, new purchases, guests, pre-festival collection) |
 | 125 | decluttering before lease renewal dubai | Cluster 08 | Published (added 2026-11-17 as ART-367 `decluttering-before-lease-renewal-dubai`; owns sorting before the renew-or-move decision: notice-period timeline, pay-to-move test, renew-path reset, move-path clearing) |
 | 126 | decluttering to reduce dust dubai | Cluster 08 | Published (added 2026-11-17 as ART-368 `decluttering-to-reduce-dust-dubai`; owns decluttering as dust control: dust-trap table, soft furnishings, closed storage, cooler-month timing) |
+| 127 | coat rack disposal dubai | Cluster 02 | Published (added 2026-11-18 as ART-369 `coat-rack-and-hall-tree-disposal-dubai`; owns freestanding coat trees and hall trees: belongings checks, hooks, designed joints, weighted bases and entry-route planning) |
+| 128 | room divider removal dubai | Cluster 02 | Published (added 2026-11-18 as ART-370 `freestanding-room-divider-removal-dubai`; owns loose folding screens: fixed-partition boundary, panel materials, hinges, protected folding and route measurement) |
+| 129 | umbrella stand disposal dubai | Cluster 06 | Published (added 2026-11-18 as ART-371 `umbrella-stand-disposal-dubai`; owns the stand itself: umbrella separation, drip trays, drying, ceramic cracks, metal rust and material-specific preparation) |
 
 ---
 

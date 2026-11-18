@@ -2,8 +2,10 @@
 
 ## 1. Git Version Control Policy
 
-- **NEVER** run `git commit` or `git push` under any circumstances.
-- All code, content, and file changes must remain in the working tree for the user to review and commit manually.
+- Do not run `git commit` or `git push` by default.
+- When the user explicitly asks to commit, push, or commit and push, that request grants permission to perform the requested Git operation directly.
+- Before an explicitly requested commit, review the working tree and avoid including unrelated user changes unless the user clearly asks to include them.
+- Never rewrite published history, force-push, or use destructive Git operations unless the user explicitly requests that exact operation.
 
 ## 2. Autonomous Execution & Full Pre-Approved Permissions
 
