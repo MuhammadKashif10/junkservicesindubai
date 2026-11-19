@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 371               |
-| Published Articles                                         | 371               |
+| Total Articles                                             | 374               |
+| Published Articles                                         | 374               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -421,6 +421,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-369 | coat rack disposal dubai | coat-rack-and-hall-tree-disposal-dubai | C02 (supplementary) | Published | 2026-11-18 | 2026-11-18 | 822 |
 | ART-370 | room divider removal dubai | freestanding-room-divider-removal-dubai | C02 (supplementary) | Published | 2026-11-18 | 2026-11-18 | 834 |
 | ART-371 | umbrella stand disposal dubai | umbrella-stand-disposal-dubai | C06 (supplementary) | Published | 2026-11-18 | 2026-11-18 | 816 |
+| ART-372 | grandfather clock removal dubai | grandfather-clock-removal-dubai | C02 (supplementary) | Published | 2026-11-19 | 2026-11-19 | 874 |
+| ART-373 | luggage rack disposal dubai | luggage-rack-disposal-dubai | C02 (supplementary) | Published | 2026-11-19 | 2026-11-19 | 864 |
+| ART-374 | magazine rack disposal dubai | magazine-rack-disposal-dubai | C02 (supplementary) | Published | 2026-11-19 | 2026-11-19 | 840 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12421,6 +12424,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-370 Inline | Folded cane screen with padded corners and removable straps | Priority 1, built-in OpenAI image generation | `public/blog/freestanding-room-divider-removal-dubai-folded-protection.webp` | Four-panel cane room divider folded upright on a moving blanket with padded corners and two removable blue straps | `freestanding-room-divider-removal-dubai-folded-protection.webp` |
 | ART-371 Featured | Empty ceramic umbrella stand checked beside four folded umbrellas | Priority 1, built-in OpenAI image generation | `public/blog/umbrella-stand-disposal-dubai-featured.webp` | Worker checking a hairline crack in an empty blue and white ceramic umbrella stand beside four folded umbrellas in a Dubai apartment foyer | `umbrella-stand-disposal-dubai-featured.webp` |
 | ART-371 Inline | Empty metal, ceramic and plastic stands sorted by material | Priority 1, built-in OpenAI image generation | `public/blog/umbrella-stand-disposal-dubai-material-sorting.webp` | Empty black metal, blue and white ceramic, and grey plastic umbrella stands sorted by material with the ceramic stand wrapped in a padded blanket | `umbrella-stand-disposal-dubai-material-sorting.webp` |
+
+### ART-372 — grandfather-clock-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | grandfather clock removal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/grandfather-clock-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-19 |
+| Last Updated Date | 2026-11-19 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/grandfather-clock-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary specialist-furniture topic with zero prior occurrences of "grandfather clock", "longcase clock", "tallcase clock", "floor clock" or "pendulum clock" across blog, service and area content or the registry. Owns the appraisal pause, movement photographs, pendulum and weight control, upright case handling, fragile-glass preparation and full-height access check. General valuation stays with `antique-furniture-disposal-and-valuation-dubai`; ordinary clock or battery disposal is outside this article's scope. |
+
+### ART-373 — luggage-rack-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | luggage rack disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/luggage-rack-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-19 |
+| Last Updated Date | 2026-11-19 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/luggage-rack-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary loose-furniture topic with zero prior occurrences of "luggage rack", "suitcase rack", "suitcase stand", "baggage stand" or "folding luggage stand" across the ownership sources. Owns the rack itself: bag separation, webbing inspection, scissor-hinge safety, folded restraint, hospitality counts and guest-route planning. Suitcase contents and bag disposal stay with `suitcase-and-luggage-disposal-dubai`; full hotel inventories stay with `hotel-furniture-removal-dubai`. |
+
+### ART-374 — magazine-rack-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | magazine rack disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/magazine-rack-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-19 |
+| Last Updated Date | 2026-11-19 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/magazine-rack-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary household-furniture topic. The only earlier "magazine rack" occurrence was a passing item in ART-084's broad office-clearance list; no title, slug, tag, H2 or FAQ owned the item. Owns the freestanding holder: paper and privacy sorting, sharp-wire containment, fabric and plastic condition, reuse test and mixed-material collection. Paper recycling stays with `paper-recycling-dubai`; document triage with `decluttering-paperwork-and-documents-dubai`. |
+
+**QA Gate Result (§42) — ART-372/373/374:** The registry-aware `.qagate.cjs` run passed with 0 failures (word counts 874 / 864 / 840; 6 H2s and 6 FAQs each; quickAnswer 52 / 56 / 56 words; one inline image each; 0 em dashes; unique metadata, FAQ questions and image paths). The default-concurrency build compiled and type-checked but exhausted sandbox memory while rendering an older route. The verification rerun used one temporary static-generation worker, generated all 441 static pages and listed all three new routes first in the `/blog/[slug]` output; the temporary setting was removed afterward. `npm run images:migrate` uploaded all 6 new WebPs, skipped 955 unchanged, failed 0 and updated the manifest to 961 verified objects.
+
+**Image Sourcing Report (§40, requirement 15) — ART-372/373/374:** Exactly 2 images per article, 6 files total. All six are original article-specific assets generated with the built-in OpenAI image-generation tool (Priority 1), visually inspected in the generation output, then centre-cropped and converted with `sharp` to 1400×788 WebP at quality 82. No stock image or existing site asset was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-372 Featured | Worker measuring a full-height wooden grandfather clock | Priority 1, built-in OpenAI image generation | `public/blog/grandfather-clock-removal-dubai-featured.webp` | Worker measuring a full-height wooden grandfather clock in a bright Dubai apartment living room | `grandfather-clock-removal-dubai-featured.webp` |
+| ART-372 Inline | Pendulum and three brass weights wrapped separately beside the clock | Priority 1, built-in OpenAI image generation | `public/blog/grandfather-clock-removal-dubai-protected-parts.webp` | Grandfather clock pendulum and three brass weights wrapped separately on a blue moving blanket beside the open clock case | `grandfather-clock-removal-dubai-protected-parts.webp` |
+| ART-373 Featured | Worker measuring an empty wooden folding luggage rack | Priority 1, built-in OpenAI image generation | `public/blog/luggage-rack-disposal-dubai-featured.webp` | Worker measuring an empty wooden folding luggage rack in a bright Dubai guest bedroom | `luggage-rack-disposal-dubai-featured.webp` |
+| ART-373 Inline | Folded wooden and chrome racks with damaged webbing contained | Priority 1, built-in OpenAI image generation | `public/blog/luggage-rack-disposal-dubai-folded-racks.webp` | Folded wooden and chrome luggage racks on a blue moving blanket with the wooden rack strapped and damaged webbing contained | `luggage-rack-disposal-dubai-folded-racks.webp` |
+| ART-374 Featured | Worker emptying magazines from a wooden and canvas rack | Priority 1, built-in OpenAI image generation | `public/blog/magazine-rack-disposal-dubai-featured.webp` | Worker emptying magazines from a wooden and canvas rack in a bright Dubai apartment reading corner | `magazine-rack-disposal-dubai-featured.webp` |
+| ART-374 Inline | Empty wooden canvas, wire and split plastic racks by material | Priority 1, built-in OpenAI image generation | `public/blog/magazine-rack-disposal-dubai-materials.webp` | Empty wooden canvas, black wire and split plastic magazine racks arranged on a blue moving blanket for material assessment | `magazine-rack-disposal-dubai-materials.webp` |
 
 ## Notable Findings
 

@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 629                                                                                                |
-| Published                                                | 371                                                                                                |
+| Total tracked keywords                                   | 632                                                                                                |
+| Published                                                | 374                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 59.0%                                                                                              |
+| Completion percentage                                    | 59.2%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 371 ÷ 629. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-18.
+Completion % = Published ÷ (Published + Remaining) = 374 ÷ 632. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-19.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2877,6 +2877,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total. All were generated as original article-specific assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1400×788 WebPs at quality 82.
   - **QA:** targeted `.qagate.cjs` article checks passed with 0 failures. The production build generated all 438 static pages and surfaced all three new routes in the SSG output; the sitemap contains all three URLs. `npm run images:migrate` uploaded 6, skipped 949 unchanged, failed 0 and updated the manifest to 955 verified objects.
   - Updated Summary: tracked 626→629, published 368→371, remaining unchanged at 258, completion 58.8%→59.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-11-19** — Published supplementary ART-372 `grandfather-clock-removal-dubai`, ART-373 `luggage-rack-disposal-dubai` and ART-374 `magazine-rack-disposal-dubai`, added as Published Keywords rows #130–#132.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact terms and close item synonyms across all 371 posts plus service content, area content and the registry. Grandfather/longcase/tallcase/floor clocks and luggage/suitcase/baggage stands had zero occurrences. "Magazine rack" appeared once in a broad office-clearance item list, with no title, slug, tag, heading or FAQ ownership.
+  - **Distinct intent:** ART-372 owns preparation and removal of a mechanical longcase clock, while appraisal stays with the antique-furniture guide. ART-373 owns the folding rack, while suitcases stay with the luggage-disposal guide and full hospitality inventories with the hotel-furniture article. ART-374 owns the empty freestanding holder, while paper recycling and confidential-document sorting remain with their existing guides.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original article-specific assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1400×788 WebPs at quality 82.
+  - **QA:** registry-aware `.qagate.cjs` passed with 0 failures. The production build generated all 441 static pages and listed all three new routes; `images:migrate` uploaded 6, skipped 955 unchanged, failed 0 and updated the manifest to 961 verified objects.
+  - Updated Summary: tracked 629→632, published 371→374, remaining unchanged at 258, completion 59.0%→59.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3131,6 +3137,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 127 | coat rack disposal dubai | Cluster 02 | Published (added 2026-11-18 as ART-369 `coat-rack-and-hall-tree-disposal-dubai`; owns freestanding coat trees and hall trees: belongings checks, hooks, designed joints, weighted bases and entry-route planning) |
 | 128 | room divider removal dubai | Cluster 02 | Published (added 2026-11-18 as ART-370 `freestanding-room-divider-removal-dubai`; owns loose folding screens: fixed-partition boundary, panel materials, hinges, protected folding and route measurement) |
 | 129 | umbrella stand disposal dubai | Cluster 06 | Published (added 2026-11-18 as ART-371 `umbrella-stand-disposal-dubai`; owns the stand itself: umbrella separation, drip trays, drying, ceramic cracks, metal rust and material-specific preparation) |
+| 130 | grandfather clock removal dubai | Cluster 02 | Published (added 2026-11-19 as ART-372 `grandfather-clock-removal-dubai`; owns longcase-clock appraisal checks, movement preparation, pendulum and weight control, upright case handling and full-height access planning) |
+| 131 | luggage rack disposal dubai | Cluster 02 | Published (added 2026-11-19 as ART-373 `luggage-rack-disposal-dubai`; owns folding suitcase stands: luggage separation, webbing and hinge checks, pinch-point-safe folding, damage containment and hospitality counts) |
+| 132 | magazine rack disposal dubai | Cluster 02 | Published (added 2026-11-19 as ART-374 `magazine-rack-disposal-dubai`; owns freestanding holders: paper and privacy sorting, frame materials, sharp-damage containment, reuse and collection) |
 
 ---
 
