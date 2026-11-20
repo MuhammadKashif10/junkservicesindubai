@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 632                                                                                                |
-| Published                                                | 374                                                                                                |
+| Total tracked keywords                                   | 635                                                                                                |
+| Published                                                | 377                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 59.2%                                                                                              |
+| Completion percentage                                    | 59.4%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 374 ÷ 632. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-19.
+Completion % = Published ÷ (Published + Remaining) = 377 ÷ 635. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-20.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2884,6 +2884,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** registry-aware `.qagate.cjs` passed with 0 failures. The production build generated all 441 static pages and listed all three new routes; `images:migrate` uploaded 6, skipped 955 unchanged, failed 0 and updated the manifest to 961 verified objects.
   - Updated Summary: tracked 629→632, published 371→374, remaining unchanged at 258, completion 59.0%→59.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-11-20** — Published supplementary ART-375 `pouffe-and-footstool-disposal-dubai`, ART-376 `serving-trolley-and-bar-cart-disposal-dubai` and ART-377 `plant-stand-removal-dubai`, added as Published Keywords rows #133–#135.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact terms and close object synonyms across all 374 existing posts plus service content, area content and the registry. "Pouffe" had zero occurrences; "footstool" had two incidental mentions. "Serving trolley" and "bar cart" appeared once each in broad inventory prose. "Plant stand" appeared once as an upcycling example. None had title, slug, tag, heading or FAQ ownership.
+  - **Distinct intent:** ART-375 owns small loose upholstered seats and storage stools, while bean bags, sofas and ottoman bed bases keep their existing guides. ART-376 owns the movable cart, its trays, glass, castors and folding joints, while contents and full room clearances stay with their existing articles. ART-377 owns the empty freestanding support after plants, pots and soil are separated; planter disposal and fixed garden structures remain separate.
+  - **Images:** exactly 2 per article, 6 total. All were generated as original article-specific assets with the built-in OpenAI image-generation tool, visually inspected and converted through `sharp` to unique 1400×788 WebPs at quality 82.
+  - **QA:** registry-aware `.qagate.cjs` passed with 0 failures, followed by a clean production build. All three routes were generated and included in the sitemap. `npm run images:migrate` uploaded the six new WebPs and updated the manifest.
+  - Updated Summary: tracked 632→635, published 374→377, remaining unchanged at 258, completion 59.2%→59.4%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -3140,6 +3147,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 130 | grandfather clock removal dubai | Cluster 02 | Published (added 2026-11-19 as ART-372 `grandfather-clock-removal-dubai`; owns longcase-clock appraisal checks, movement preparation, pendulum and weight control, upright case handling and full-height access planning) |
 | 131 | luggage rack disposal dubai | Cluster 02 | Published (added 2026-11-19 as ART-373 `luggage-rack-disposal-dubai`; owns folding suitcase stands: luggage separation, webbing and hinge checks, pinch-point-safe folding, damage containment and hospitality counts) |
 | 132 | magazine rack disposal dubai | Cluster 02 | Published (added 2026-11-19 as ART-374 `magazine-rack-disposal-dubai`; owns freestanding holders: paper and privacy sorting, frame materials, sharp-damage containment, reuse and collection) |
+| 133 | pouffe disposal dubai | Cluster 02 | Published (added 2026-11-20 as ART-375 `pouffe-and-footstool-disposal-dubai`; owns small upholstered seats and stools: contents checks, seams, feet, storage lids, exposed filling and collection preparation) |
+| 134 | serving trolley disposal dubai | Cluster 02 | Published (added 2026-11-20 as ART-376 `serving-trolley-and-bar-cart-disposal-dubai`; owns movable tea trolleys and bar carts: contents removal, trays, glass, castors, folding joints and access planning) |
+| 135 | plant stand removal dubai | Cluster 02 | Published (added 2026-11-20 as ART-377 `plant-stand-removal-dubai`; owns empty freestanding plant supports: plant and soil separation, weather damage, material checks, fragile parts and route planning) |
 
 ---
 

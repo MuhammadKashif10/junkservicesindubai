@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 374               |
-| Published Articles                                         | 374               |
+| Total Articles                                             | 377               |
+| Published Articles                                         | 377               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 371 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **107** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 371 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 377 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **113** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 377 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -424,6 +424,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-372 | grandfather clock removal dubai | grandfather-clock-removal-dubai | C02 (supplementary) | Published | 2026-11-19 | 2026-11-19 | 874 |
 | ART-373 | luggage rack disposal dubai | luggage-rack-disposal-dubai | C02 (supplementary) | Published | 2026-11-19 | 2026-11-19 | 864 |
 | ART-374 | magazine rack disposal dubai | magazine-rack-disposal-dubai | C02 (supplementary) | Published | 2026-11-19 | 2026-11-19 | 840 |
+| ART-375 | pouffe disposal dubai | pouffe-and-footstool-disposal-dubai | C02 (supplementary) | Published | 2026-11-20 | 2026-11-20 | 827 |
+| ART-376 | serving trolley disposal dubai | serving-trolley-and-bar-cart-disposal-dubai | C02 (supplementary) | Published | 2026-11-20 | 2026-11-20 | 786 |
+| ART-377 | plant stand removal dubai | plant-stand-removal-dubai | C02 (supplementary) | Published | 2026-11-20 | 2026-11-20 | 808 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12485,6 +12488,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-373 Inline | Folded wooden and chrome racks with damaged webbing contained | Priority 1, built-in OpenAI image generation | `public/blog/luggage-rack-disposal-dubai-folded-racks.webp` | Folded wooden and chrome luggage racks on a blue moving blanket with the wooden rack strapped and damaged webbing contained | `luggage-rack-disposal-dubai-folded-racks.webp` |
 | ART-374 Featured | Worker emptying magazines from a wooden and canvas rack | Priority 1, built-in OpenAI image generation | `public/blog/magazine-rack-disposal-dubai-featured.webp` | Worker emptying magazines from a wooden and canvas rack in a bright Dubai apartment reading corner | `magazine-rack-disposal-dubai-featured.webp` |
 | ART-374 Inline | Empty wooden canvas, wire and split plastic racks by material | Priority 1, built-in OpenAI image generation | `public/blog/magazine-rack-disposal-dubai-materials.webp` | Empty wooden canvas, black wire and split plastic magazine racks arranged on a blue moving blanket for material assessment | `magazine-rack-disposal-dubai-materials.webp` |
+
+### ART-375 — pouffe-and-footstool-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | pouffe disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/pouffe-and-footstool-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-20 |
+| Last Updated Date | 2026-11-20 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/pouffe-and-footstool-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary small-furniture topic with zero prior occurrences of "pouffe" and only two incidental "footstool" mentions across the ownership sources. Owns emptying storage compartments, checking seams, feet, lids and exposed filling, and preparing a small upholstered piece for collection. Bean bags remain with `bean-bag-disposal-dubai`; full sofas and recliners remain with `sofa-removal-dubai`; ottoman bed bases remain with the bed-removal guides. |
+
+### ART-376 — serving-trolley-and-bar-cart-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | serving trolley disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/serving-trolley-and-bar-cart-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-20 |
+| Last Updated Date | 2026-11-20 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/serving-trolley-and-bar-cart-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary loose-furniture topic. "Serving trolley" and "bar cart" each appeared once in broad inventory prose, with no title, slug, tag, heading or FAQ ownership. Owns content removal, removable trays and glass, castors, folding joints and safe route planning for the cart itself. Crockery and glassware stay with `crockery-and-glassware-disposal-dubai`; office pantry contents with `office-kitchen-and-pantry-clearance-dubai`; full majlis sets with `majlis-furniture-removal-dubai`. |
+
+### ART-377 — plant-stand-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | plant stand removal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/plant-stand-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-20 |
+| Last Updated Date | 2026-11-20 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/plant-stand-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary balcony and household-furniture topic with one prior incidental "plant stand" mention and no ownership-level occurrence. Owns the empty freestanding support after plants, pots and soil are separated: rust, cracks, weather damage, designed joints, fragile ceramic and route planning. Pots and planters stay with `plant-pot-and-planter-disposal-dubai`; loose garden structures with `garden-trellis-and-arch-removal-dubai`; living plants remain outside the furniture collection plan. |
+
+**QA Gate Result (§42) — ART-375/376/377:** The registry-aware `.qagate.cjs` run passed with 0 failures (word counts 827 / 786 / 808; 6 H2s and 6 FAQs each; quickAnswer 51 / 48 / 49 words; one inline image each; 0 em dashes; unique metadata, FAQ questions and image paths). The production build generated all new static routes and included them in the sitemap. `npm run images:migrate` uploaded all 6 new WebPs and updated the image manifest.
+
+**Image Sourcing Report (§40, requirement 15) — ART-375/376/377:** Exactly 2 images per article, 6 files total. All six are original article-specific assets generated with the built-in OpenAI image-generation tool (Priority 1), visually inspected, then centre-cropped and converted with `sharp` to 1400×788 WebP at quality 82. No stock image or existing site asset was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-375 Featured | Worker measuring a round pouffe beside a rectangular footstool | Priority 1, built-in OpenAI image generation | `public/blog/pouffe-and-footstool-disposal-dubai-featured.webp` | Worker measuring a round upholstered pouffe beside a rectangular footstool in a bright Dubai apartment living room | `pouffe-and-footstool-disposal-dubai-featured.webp` |
+| ART-375 Inline | Damaged pouffe, legged footstool and empty storage ottoman on a moving blanket | Priority 1, built-in OpenAI image generation | `public/blog/pouffe-and-footstool-disposal-dubai-condition-check.webp` | Damaged fabric pouffe, wooden-legged footstool and empty storage ottoman arranged on a blue moving blanket for inspection | `pouffe-and-footstool-disposal-dubai-condition-check.webp` |
+| ART-376 Featured | Worker removing glassware from a brass trolley beside a wooden trolley | Priority 1, built-in OpenAI image generation | `public/blog/serving-trolley-and-bar-cart-disposal-dubai-featured.webp` | Worker removing glassware from a brass and glass serving trolley beside an empty wooden tea trolley in a Dubai apartment dining room | `serving-trolley-and-bar-cart-disposal-dubai-featured.webp` |
+| ART-376 Inline | Folded metal trolley and wooden trolley with removable tray and fittings | Priority 1, built-in OpenAI image generation | `public/blog/serving-trolley-and-bar-cart-disposal-dubai-prepared-parts.webp` | Folded metal serving trolley and wooden tea trolley with a removable tray and fittings arranged on a blue moving blanket | `serving-trolley-and-bar-cart-disposal-dubai-prepared-parts.webp` |
+| ART-377 Featured | Worker measuring empty metal and wooden plant stands | Priority 1, built-in OpenAI image generation | `public/blog/plant-stand-removal-dubai-featured.webp` | Worker measuring empty black metal and wooden pedestal plant stands beside a Dubai apartment balcony doorway | `plant-stand-removal-dubai-featured.webp` |
+| ART-377 Inline | Rusted metal, cracked wooden and chipped ceramic plant stands | Priority 1, built-in OpenAI image generation | `public/blog/plant-stand-removal-dubai-material-check.webp` | Rusted metal tier stand, cracked wooden pedestal and chipped ceramic plant stand arranged on a blue moving blanket | `plant-stand-removal-dubai-material-check.webp` |
 
 ## Notable Findings
 
