@@ -18362,7 +18362,693 @@ export const plantStandRemovalDubai: BlogPost = {
   ],
 };
 
+const valetStandDisposalDubai: BlogPost = {
+  slug: "valet-stand-disposal-dubai",
+  title: "Valet Stand Disposal Dubai: Empty and Prepare It",
+  excerpt:
+    "How to prepare an unwanted bedroom valet stand for collection in Dubai by checking trays, removable rails, stability, hardware and the route out.",
+  seoTitle: "Valet Stand Disposal Dubai | Bedroom Collection",
+  seoDescription:
+    "Prepare a bedroom valet stand for disposal in Dubai. Empty trays, remove clothing, check rails and joints, bag fittings and arrange furniture collection.",
+  featuredImage: "/blog/valet-stand-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty wooden valet stand with hanger top, accessory tray and trouser rail beside a clear doorway in a bright Dubai bedroom",
+  category: "Furniture Removal",
+  tags: [
+    "valet stand disposal Dubai",
+    "gentleman's valet removal Dubai",
+    "clothes valet collection",
+    "bedroom furniture disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-21",
+  updatedAt: "2026-11-21",
+  intro:
+    "A bedroom valet stand can hide cufflinks, keys and documents in a small tray while its hanger, trouser rail and narrow base make it awkward to lift as one piece. This guide explains how to empty, inspect and prepare a freestanding clothes valet for collection in Dubai.",
+  quickAnswer:
+    "Valet stand disposal in Dubai starts by removing clothing and emptying every tray, drawer and pocket. Photograph the complete stand, test the base and rails, and detach only parts made to unscrew. Bag the fittings, pad projecting hanger ends and list any mirror or powered press separately before arranging furniture collection.",
+  body: [
+    { kind: "h2", text: "Empty the Stand and Check Personal Items" },
+    {
+      kind: "p",
+      spans: [
+        "Remove jackets, trousers, belts, shoes and hangers before the stand is moved. Empty the coin tray and check beneath removable inserts for keys, watches, cufflinks, receipts or access cards. A narrow valet is easy to mistake for empty when a small drawer or lidded compartment sits below the hanger rail.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a hotel, serviced residence or furnished rental, confirm ownership against the room inventory. A stand that matches the wardrobe or dressing table may belong to the property even though it is freestanding. Record the approval with the other items scheduled to leave rather than relying on an assumption during collection.",
+      ],
+    },
+    { kind: "h2", text: "Identify the Type of Clothes Valet" },
+    {
+      kind: "table",
+      headers: ["Valet type", "Main check", "Preparation"],
+      rows: [
+        [
+          "Wooden gentleman's valet",
+          "Hanger top, trouser rail and tray joints",
+          "Empty it and test each connection",
+        ],
+        [
+          "Metal clothes valet",
+          "Welds, chrome flaking and narrow feet",
+          "Pad sharp areas and secure loose rails",
+        ],
+        ["Valet chair", "Seat frame and rear hanger", "Treat it as a chair with projecting parts"],
+        ["Valet with mirror", "Loose or bonded glass", "Protect the mirror and disclose cracks"],
+        [
+          "Powered trouser press",
+          "Cable, plug and electrical mechanism",
+          "Unplug it and list it as an appliance",
+        ],
+      ],
+      caption:
+        "A manual freestanding valet is furniture; a powered press needs appliance handling details.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "This guide covers freestanding manual stands. Wall-fixed wardrobe fittings should be detached before collection, while an electric trouser press must be unplugged and declared with its cable and electrical condition. Do not cut a powered unit away from a fixed connection or hide its plug inside the frame.",
+      ],
+    },
+    { kind: "h2", text: "Inspect the Base, Rails and Hanger" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Wide wooden base",
+          text: "Check feet, glue joints and any weighted insert for looseness or moisture damage.",
+        },
+        {
+          label: "Trouser rail",
+          text: "Test whether it is fixed, hinged or designed to unscrew without twisting the uprights.",
+        },
+        {
+          label: "Hanger top",
+          text: "Pad projecting ends and look for a split where the hanger meets the centre post.",
+        },
+        {
+          label: "Accessory tray",
+          text: "Empty removable liners and secure a hinged lid or loose tray before carrying.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Valet stands carry light clothing but often rely on a small base and tall uprights. A stand can feel stable until it is tilted, when a loose tray or weighted base shifts. Test it empty on level flooring, and stop if the base opens, a rail rotates freely or a cracked hanger can detach.",
+      ],
+    },
+    { kind: "h2", text: "How to Prepare a Valet Stand for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Remove all clothes, hangers, footwear and personal belongings.",
+        "Open every tray, drawer and lidded compartment.",
+        "Photograph the complete stand and the underside of its base.",
+        "Measure its full height, width and the deepest projecting part.",
+        "Unscrew only rails or uprights made to detach.",
+        "Bag bolts, washers and caps together, then pad projecting ends.",
+        "Keep mirror glass upright and secure the remaining frame for carrying.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/valet-stand-disposal-dubai-disassembled.webp",
+      alt: "Wooden valet stand hanger, uprights, trouser rail, accessory tray and base arranged on a blue moving blanket with bolts and washers in a clear bag",
+      caption:
+        "Separate only designed joints and keep every fitting with the stand so reuse remains possible.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Avoid carrying the stand by its hanger top or trouser rail. Lift from the main uprights and base, with a second hand controlling the tall frame. If joints are glued or concealed, leave them intact rather than turning a stable item into loose pieces that are harder to account for.",
+      ],
+    },
+    { kind: "h2", text: "Choose Reuse, Repair or Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A complete stand with a stable base and working rails may be useful in another bedroom, hotel room or dressing area. Clean it, keep all fittings together and show its actual condition in photos. A loose standard bolt may be repairable, while a split central post or unstable weighted base makes reuse less responsible.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "After collection, timber, steel, glass, plastic caps and composite inserts may need separation. Their condition and construction decide what can be recovered. Do not break a mirrored tray or snap metal rails to fit the stand into a general bin, because loose sharp parts create a new handling risk.",
+      ],
+    },
+    { kind: "h2", text: "Plan the Bedroom-to-Vehicle Route" },
+    {
+      kind: "ul",
+      items: [
+        "Clear bedding, luggage and shoes from the bedroom floor.",
+        "Measure the stand against the door and any tight corridor turn.",
+        "Protect polished tile from a metal or weighted base.",
+        "Book the building service lift or loading slot where needed.",
+        "Mention stairs and distant parking before the crew arrives.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " apartment, the bedroom doorway and lift schedule may shape the collection. A villa in ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " may offer wider doors but include an upstairs dressing room. Share the room level and route when arranging ",
+        { text: "furniture removal in Dubai", href: "/services/furniture-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Remove clothing and search every tray before collection.",
+    "Distinguish a manual stand from a powered trouser press.",
+    "Detach only designed joints and keep all fittings together.",
+    "Protect hanger ends, mirrors and unstable bases during carrying.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect one bedroom valet stand in Dubai?",
+      a: "Yes. Share complete photos, dimensions, material, condition and access details after removing all clothing and personal belongings.",
+    },
+    {
+      q: "What should I check before the valet stand leaves?",
+      a: "Check every tray, drawer, liner and shelf for keys, jewelry, cards and documents. Confirm ownership as well if the stand came with a furnished property.",
+    },
+    {
+      q: "Should I dismantle a wooden valet stand?",
+      a: "Dismantle only rails and posts made to unscrew. Bag the fittings and leave glued, concealed or cracked joints intact for safe assessment.",
+    },
+    {
+      q: "Can a valet stand with a mirror be collected?",
+      a: "Yes, when the mirror is disclosed, stable and protected. Show any crack or loose panel in advance and keep the glass upright during preparation.",
+    },
+    {
+      q: "Is an electric trouser press handled as furniture?",
+      a: "A powered trouser press should be listed as an electrical appliance, not only as furniture. Unplug it, secure the cable and report any damaged plug or mechanism.",
+    },
+    {
+      q: "Can the stand leave with a wardrobe or dressing table?",
+      a: "Yes. An empty prepared valet stand can join a bedroom-furniture collection when the full item list, photos and access route are provided in advance.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The most important part of clearing a valet stand is the search before it moves. Once personal items are out, a careful check of the base, rails and fittings makes the route safer and preserves any honest reuse option.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the empty valet stand, including its base, trays, rails, damage, measurements and bedroom access, to arrange collection with other approved furniture.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "clothes-rail-disposal-dubai",
+    "clothes-hanger-disposal-dubai",
+    "wardrobe-removal-dubai",
+  ],
+};
+
+const artistEaselDisposalDubai: BlogPost = {
+  slug: "artist-easel-disposal-dubai",
+  title: "Artist Easel Disposal Dubai: Fold, Protect and Collect",
+  excerpt:
+    "How to prepare an unwanted artist easel for collection in Dubai, including folding hardware, dry paint residue, canvas separation and studio access.",
+  seoTitle: "Artist Easel Disposal Dubai | Collection Guide",
+  seoDescription:
+    "Prepare an artist easel for disposal in Dubai. Remove artwork, dry paint residue, secure folding legs and separate canvases, hardware and studio supplies.",
+  featuredImage: "/blog/artist-easel-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Used wooden artist easel folded and tied in a bright apartment art corner with the Dubai skyline visible through the window",
+  category: "Furniture Removal",
+  tags: [
+    "artist easel disposal Dubai",
+    "painting easel removal Dubai",
+    "studio easel collection",
+    "wooden easel disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-21",
+  updatedAt: "2026-11-21",
+  intro:
+    "An unwanted easel is light compared with most furniture, but long sliding parts, folding legs and paint residue can make it awkward to carry. This guide covers artwork removal, condition checks, safe folding and collection from a Dubai home, school or small studio.",
+  quickAnswer:
+    "Artist easel disposal in Dubai starts by removing the canvas, brushes, palette and every loose clamp. Let water-based paint residue dry, close the legs only as designed, lower the mast and secure moving parts without forcing them. List wet paint, solvents and aerosols separately because they do not belong inside a furniture collection.",
+  body: [
+    { kind: "h2", text: "Separate the Artwork and Studio Supplies" },
+    {
+      kind: "p",
+      spans: [
+        "Take the canvas or drawing board off the easel before touching its adjustments. Artwork is a separate decision: keep it, offer it to its owner, store it flat or arrange an appropriate route based on its material. A collection booking for the easel does not imply permission to discard work resting on it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Empty trays and ledges of brushes, palette knives, clips, charcoal, tape and small tubes. Paint, solvent, aerosol and cleaning containers need their own assessment, even when nearly empty. Do not hide liquids in a drawer or tie them to the frame, because a leak can spread across the lift, vehicle and other reusable items.",
+      ],
+    },
+    { kind: "h2", text: "Identify the Easel and Its Moving Parts" },
+    {
+      kind: "table",
+      headers: ["Easel type", "Movement to control", "Preparation"],
+      rows: [
+        [
+          "A-frame easel",
+          "Rear leg and chain or strap",
+          "Close it as designed and restrain the frame",
+        ],
+        [
+          "H-frame studio easel",
+          "Sliding mast and canvas carriers",
+          "Lower the mast and lock both carriers",
+        ],
+        ["Tabletop easel", "Small hinges and loose pegs", "Fold it and box detachable hardware"],
+        [
+          "Metal display easel",
+          "Telescopic legs and sharp feet",
+          "Collapse each section and cover the ends",
+        ],
+        [
+          "Box easel",
+          "Drawer, palette and tripod legs",
+          "Empty the box and latch it before folding",
+        ],
+      ],
+      caption: "Use the easel's intended adjustments rather than forcing painted or seized joints.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Photograph the open easel before changing it, especially if several knobs look alike. Years of dried paint can hide threads, stops and locking pins. If a control will not turn with light hand pressure, leave it in place; a forced knob can release suddenly or split the timber around its insert.",
+      ],
+    },
+    { kind: "h2", text: "Check Paint Residue and Structural Damage" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Dry surface marks",
+          text: "Stable dried paint can remain when it does not flake, smear or hide a dangerous crack.",
+        },
+        {
+          label: "Wet water-based paint",
+          text: "Keep the easel still in a ventilated suitable area until the residue is fully dry.",
+        },
+        {
+          label: "Unknown liquid or solvent",
+          text: "Do not move it with ordinary furniture; identify and handle the material separately.",
+        },
+        {
+          label: "Split frame or bent leg",
+          text: "Pad the failed point and stop using the easel as a support or carrying handle.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai balcony heat can dry and open timber joints, while air-conditioned storage may make old glue brittle. Metal easels can also corrode where wet cleaning cloths sit around telescopic legs. Test the empty frame on level ground and disclose wobble, splinters, missing stops or a mast that can slide without warning.",
+      ],
+    },
+    { kind: "h2", text: "How to Fold and Prepare an Easel" },
+    {
+      kind: "ol",
+      items: [
+        "Remove the artwork and every item from trays, drawers and ledges.",
+        "Photograph the open frame, controls and any damage.",
+        "Let safe water-based residue dry without adding heat.",
+        "Lower sliding carriers and the mast using their intended knobs.",
+        "Close folding legs slowly while keeping fingers away from hinges.",
+        "Bag only knobs, pegs or fittings designed to detach.",
+        "Restrain the closed frame with a soft strap and cover sharp feet or splinters.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/artist-easel-disposal-dubai-folded.webp",
+      alt: "Folded wooden artist easel on a blue moving blanket with adjustment knobs in a clear pouch, dry brushes in a pot and a blank canvas set aside",
+      caption:
+        "Lower and fold designed moving parts, then keep detachable controls together for reuse or assessment.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not bind an easel so tightly that a thin mast bows, and do not use wire that can cut into the timber. Keep one hand on the frame while adjusting the last leg. Large H-frame easels may be safer carried in their working shape if seized controls make folding unreliable.",
+      ],
+    },
+    { kind: "h2", text: "Decide Between Reuse, Repair and Collection" },
+    {
+      kind: "p",
+      spans: [
+        "An easel can be reusable with cosmetic paint marks if it stands securely, locks correctly and holds the intended canvas size. Keep complete clamps and knobs with it. A replacement strap, rubber foot or standard hand knob may make repair worthwhile, while cracked load-bearing rails or missing safety stops can make the frame unsuitable for another artist.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Material recovery depends on construction and contamination. Clean timber, aluminium or steel may be separable after collection, but glued joints, plastic controls and paint-coated sections complicate the route. Do not scrape or sand old residue merely to make the easel look cleaner; that creates loose dust without improving safe handling.",
+      ],
+    },
+    { kind: "h2", text: "Plan Collection From a Home, School or Studio" },
+    {
+      kind: "ul",
+      items: [
+        "Measure the easel both open and safely folded.",
+        "Count several easels individually and note wood or metal frames.",
+        "Clear canvases, stools and supply boxes from the route.",
+        "Protect lift walls from projecting masts and metal feet.",
+        "State whether access uses stairs, a service lift or a loading bay.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A single tabletop easel from a ",
+        { text: "JVC", href: "/areas/jvc" },
+        " apartment can join other small household items, while a class set or tall studio frames in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " needs an item count and building access plan. Share photos through the ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " and list paints or liquids separately from the furniture.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Remove artwork and studio supplies before adjusting the easel.",
+    "Do not place paint, solvents or aerosols inside the furniture load.",
+    "Fold only through designed controls and never force seized joints.",
+    "Protect long masts, sharp feet and damaged frame sections.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect one unwanted artist easel in Dubai?",
+      a: "Yes. Share photos, dimensions, material, condition and access details after removing the artwork and all studio supplies from the easel.",
+    },
+    {
+      q: "Does an easel need to be folded before collection?",
+      a: "Fold it only when the design closes safely and every control moves normally. Leave seized, cracked or uncertain mechanisms intact and show them in the booking photos.",
+    },
+    {
+      q: "Can dried paint stay on a wooden easel?",
+      a: "Stable dry surface marks can remain when they do not flake, smear or conceal damage. Wet or unknown residue must be identified and handled before ordinary furniture collection.",
+    },
+    {
+      q: "Can paint tins and solvents leave with the easel?",
+      a: "No, not as hidden or attached furniture contents. List every paint, solvent, aerosol and cleaning container separately so an appropriate route can be confirmed.",
+    },
+    {
+      q: "What happens to the canvas on the easel?",
+      a: "Remove the canvas before pickup and decide on it separately. Keep, return, store, donate or dispose of it only with the owner's permission and according to its materials and condition.",
+    },
+    {
+      q: "Can several school or studio easels be collected together?",
+      a: "Yes. Provide a count, open and folded dimensions, frame materials, condition and loading access so the group can be planned as one collection.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Treat the easel as an adjustable frame, not a stick of scrap timber. Removing artwork and liquids first, then controlling its mast, legs and hardware, protects both a possible second use and the route out.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of each empty easel in its open and folded positions, including damage, dimensions, loose hardware and access details, to arrange collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "home-decor-and-ornament-disposal-dubai",
+    "school-furniture-removal-dubai",
+    "toolbox-and-hand-tool-disposal-dubai",
+  ],
+};
+
+const wineRackDisposalDubai: BlogPost = {
+  slug: "wine-rack-disposal-dubai",
+  title: "Wine Rack Disposal Dubai: Empty, Secure and Collect",
+  excerpt:
+    "How to prepare an unwanted wine rack for collection in Dubai, from removing bottles and checking fixings to protecting glass, timber and metal parts.",
+  seoTitle: "Wine Rack Disposal Dubai | Safe Collection Guide",
+  seoDescription:
+    "Prepare an unwanted wine rack for disposal in Dubai. Remove bottles, check wall fixings, secure shelves and protect timber, metal or glass parts.",
+  featuredImage: "/blog/wine-rack-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty freestanding wooden wine rack beside a clear apartment hallway with the Dubai skyline visible through a window",
+  category: "Furniture Removal",
+  tags: [
+    "wine rack disposal Dubai",
+    "bottle rack removal Dubai",
+    "freestanding wine storage collection",
+    "wooden wine rack disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-21",
+  updatedAt: "2026-11-21",
+  intro:
+    "Wine rack disposal in Dubai starts with the contents, not the frame. This guide explains how to empty the rack, identify freestanding and fixed designs, control loose shelves and prepare timber, metal or glass parts for collection without risking bottles, floors or doorways.",
+  quickAnswer:
+    "To dispose of a wine rack in Dubai, remove every bottle and accessory, photograph the empty unit and check whether it is freestanding or fixed. Secure loose shelves, bag designed fittings and protect glass or sharp metal. A collection crew can take a prepared freestanding rack; fixed joinery must be detached first.",
+  body: [
+    { kind: "h2", text: "Empty the Rack Before Moving It" },
+    {
+      kind: "p",
+      spans: [
+        "Remove every bottle, glass, opener, label and drip tray before the rack is measured or lifted. Bottles add concentrated weight and can slide out when a tall rack tilts around a corner. Store them upright in divided cartons or another stable cabinet; they should never travel inside furniture being collected.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Check the top, base and spaces behind the bottle rails for keys, receipts or small accessories. In a rented Dubai apartment, confirm whether a matching rack came with the inventory. A freestanding unit may look built in when it sits tightly between kitchen cabinets, so photograph the sides and base rather than pulling it immediately.",
+      ],
+    },
+    { kind: "h2", text: "Is the Wine Rack Freestanding or Fixed?" },
+    {
+      kind: "table",
+      headers: ["Rack type", "What to check", "Collection boundary"],
+      rows: [
+        [
+          "Freestanding floor rack",
+          "Feet, stability and removable shelves",
+          "Prepare and collect as furniture",
+        ],
+        ["Countertop rack", "Loose pegs and sharp metal ends", "Box or bundle as a small item"],
+        [
+          "Wall-mounted rack",
+          "Visible screws, brackets and loaded weight",
+          "Have it safely detached first",
+        ],
+        [
+          "Cabinet insert",
+          "Whether it slides out without altering cabinetry",
+          "Collect only after clean removal",
+        ],
+        [
+          "Built-in cellar joinery",
+          "Bonded panels, wiring or structural fixings",
+          "Use the appropriate specialist",
+        ],
+      ],
+      caption:
+        "The fixing method determines whether the rack is loose furniture or part of the property.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A collection crew handles loose household items, not alterations to kitchen units or walls. Do not lever out bonded inserts, cut fitted cabinetry or disconnect powered cooling equipment as part of a furniture pickup. Once an authorised person has left a fixed rack safely detached, it can be assessed with the rest of the load.",
+      ],
+    },
+    { kind: "h2", text: "Check the Material and Condition" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Solid timber",
+          text: "Look for split rails, loose dowels and joints weakened by repeated loading.",
+        },
+        {
+          label: "Composite board",
+          text: "Check the base for swelling caused by mopping water, leaks or balcony humidity.",
+        },
+        {
+          label: "Metal frame",
+          text: "Pad bent wire ends, failed welds and rusted feet before anyone carries it.",
+        },
+        {
+          label: "Glass shelves",
+          text: "Remove only designed loose shelves and wrap each one separately in a rigid layer.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai heat can dry timber joints near a sunny window, while coastal humidity can mark metal frames and swell board at floor level. Test an empty rack gently on level ground. If it leans, opens at a joint or drops a shelf, stop moving it and photograph the failure point for the collection team.",
+      ],
+    },
+    { kind: "h2", text: "How to Prepare a Wine Rack for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Remove bottles, glasses and every loose accessory.",
+        "Photograph the complete rack, its base and any damage.",
+        "Measure the height, width and deepest bottle rail.",
+        "Lift out only shelves or pegs designed to release without force.",
+        "Wrap glass shelves separately and keep them upright in a rigid container.",
+        "Bag screws, shelf pins and brackets that belong to the rack.",
+        "Restrain folding or removable sections and clear the route to the lift or vehicle.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/wine-rack-disposal-dubai-disassembled.webp",
+      alt: "Wooden wine rack side frames and bottle rails arranged on a blue moving blanket with screws sealed in a clear bag and a black carrying strap",
+      caption:
+        "Keep designed fittings together and protect the rails rather than breaking a reusable rack apart.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not smash shelves or saw a frame into irregular pieces inside the home. Controlled dismantling preserves a reuse option and prevents sharp screws or splinters from entering the carrying route. If the joints are glued, hidden or already failing, leave the rack intact and disclose its condition.",
+      ],
+    },
+    { kind: "h2", text: "Choose Reuse, Repair or Material Recovery" },
+    {
+      kind: "p",
+      spans: [
+        "A clean, stable rack with complete hardware may suit reuse even if its finish is marked. Photograph it empty so another person can see the number of bottle positions and the true condition. A loose surface screw or replaceable foot may justify repair, while split load-bearing rails or swollen board usually make reuse less practical.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Mixed racks require assessment after collection because timber, steel, glass, plastic caps and composite board do not follow one route. Keeping removable parts separate helps, but do not promise that the whole object is recyclable. Clean material can be recovered only where condition and local processing options allow it.",
+      ],
+    },
+    { kind: "h2", text: "Plan Access in a Dubai Apartment or Villa" },
+    {
+      kind: "ul",
+      items: [
+        "Measure tall racks against door height and service-lift depth.",
+        "Protect marble or tiled floors from metal feet and loose grit.",
+        "Reserve the building collection slot where management requires one.",
+        "Clear dining chairs, cartons and consoles from the carrying route.",
+        "Mention villa stairs, basement parking or a long walk from the lift.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A narrow tower lift in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " can be more restrictive than the rack's weight, while a villa in ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " may have a simple ground-floor route but a distant parking point. Share one full photo and the measured exit path so the rack can join a planned ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Remove every bottle and accessory before the rack moves.",
+    "Confirm whether the rack is freestanding, detachable or built in.",
+    "Protect glass, sharp metal and failed joints separately.",
+    "Share dimensions, condition and access details before collection.",
+  ],
+  faqs: [
+    {
+      q: "Can you collect one freestanding wine rack in Dubai?",
+      a: "Yes. Share photos, dimensions, material, condition and access details so the empty rack can join a suitable single-item or mixed furniture collection.",
+    },
+    {
+      q: "Do all bottles need to be removed first?",
+      a: "Yes. Remove every bottle, glass and accessory before collection because contents add weight and can fall when the rack tilts during carrying.",
+    },
+    {
+      q: "Can you remove a wall-mounted wine rack?",
+      a: "A wall-mounted rack must be safely detached before collection. Use an appropriate person where fixings are concealed, bonded or likely to damage the wall or nearby cabinetry.",
+    },
+    {
+      q: "Should I dismantle a wooden bottle rack?",
+      a: "Dismantle only joints made to separate with ordinary fittings. Bag the hardware and leave glued, hidden or weakened joints intact for assessment.",
+    },
+    {
+      q: "What should I do with glass wine-rack shelves?",
+      a: "Remove only loose designed shelves, wrap each one separately and keep the glass upright in a rigid protective layer. Do not place loose glass against the frame.",
+    },
+    {
+      q: "Can a wine rack leave with dining furniture?",
+      a: "Yes. An empty prepared rack can share a collection with tables, chairs and other approved furniture when every item is listed with photos and access details.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An empty rack is easier to assess, safer to carry and more likely to retain a reuse option. Confirm the fixing method, control every loose part and plan the route before the furniture starts moving.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the empty wine rack, including its base, material, damage, measurements and route out, to arrange collection with other approved household items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "serving-trolley-and-bar-cart-disposal-dubai",
+    "cabinet-removal-dubai",
+    "crockery-and-glassware-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  valetStandDisposalDubai,
+  artistEaselDisposalDubai,
+  wineRackDisposalDubai,
   pouffeAndFootstoolDisposalDubai,
   servingTrolleyAndBarCartDisposalDubai,
   plantStandRemovalDubai,

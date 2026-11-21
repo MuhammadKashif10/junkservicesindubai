@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 377               |
-| Published Articles                                         | 377               |
+| Total Articles                                             | 380               |
+| Published Articles                                         | 380               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 377 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **113** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 377 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 380 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **116** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 380 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -427,6 +427,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-375 | pouffe disposal dubai | pouffe-and-footstool-disposal-dubai | C02 (supplementary) | Published | 2026-11-20 | 2026-11-20 | 827 |
 | ART-376 | serving trolley disposal dubai | serving-trolley-and-bar-cart-disposal-dubai | C02 (supplementary) | Published | 2026-11-20 | 2026-11-20 | 786 |
 | ART-377 | plant stand removal dubai | plant-stand-removal-dubai | C02 (supplementary) | Published | 2026-11-20 | 2026-11-20 | 808 |
+| ART-378 | valet stand disposal dubai | valet-stand-disposal-dubai | C02 (supplementary) | Published | 2026-11-21 | 2026-11-21 | 893 |
+| ART-379 | artist easel disposal dubai | artist-easel-disposal-dubai | C02 (supplementary) | Published | 2026-11-21 | 2026-11-21 | 925 |
+| ART-380 | wine rack disposal dubai | wine-rack-disposal-dubai | C02 (supplementary) | Published | 2026-11-21 | 2026-11-21 | 910 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12549,6 +12552,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-376 Inline | Folded metal trolley and wooden trolley with removable tray and fittings | Priority 1, built-in OpenAI image generation | `public/blog/serving-trolley-and-bar-cart-disposal-dubai-prepared-parts.webp` | Folded metal serving trolley and wooden tea trolley with a removable tray and fittings arranged on a blue moving blanket | `serving-trolley-and-bar-cart-disposal-dubai-prepared-parts.webp` |
 | ART-377 Featured | Worker measuring empty metal and wooden plant stands | Priority 1, built-in OpenAI image generation | `public/blog/plant-stand-removal-dubai-featured.webp` | Worker measuring empty black metal and wooden pedestal plant stands beside a Dubai apartment balcony doorway | `plant-stand-removal-dubai-featured.webp` |
 | ART-377 Inline | Rusted metal, cracked wooden and chipped ceramic plant stands | Priority 1, built-in OpenAI image generation | `public/blog/plant-stand-removal-dubai-material-check.webp` | Rusted metal tier stand, cracked wooden pedestal and chipped ceramic plant stand arranged on a blue moving blanket | `plant-stand-removal-dubai-material-check.webp` |
+
+### ART-378 — valet-stand-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | valet stand disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/valet-stand-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-21 |
+| Last Updated Date | 2026-11-21 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/valet-stand-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary bedroom-furniture topic with zero prior occurrences of "valet stand", "clothes valet" or "gentleman's valet" across blog, service and area content. Owns personal-item checks, manual versus powered-unit identification, base and rail inspection, designed joints and bedroom access. Clothes rails, hangers and wardrobes remain with their dedicated guides. |
+
+### ART-379 — artist-easel-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | artist easel disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/artist-easel-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-21 |
+| Last Updated Date | 2026-11-21 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/artist-easel-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary loose-furniture topic with zero prior ownership for "artist easel", "painting easel" or easel-disposal variants. Owns separating artwork and studio supplies, controlling folding legs and sliding masts, handling dry paint residue and planning home, school or studio access. Paint and solvent containers remain separate from furniture collection; school inventories stay with the school-furniture guide. |
+
+### ART-380 — wine-rack-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | wine rack disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/wine-rack-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-21 |
+| Last Updated Date | 2026-11-21 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/wine-rack-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary dining-furniture topic with zero prior occurrences of "wine rack" across the ownership sources. Owns bottle and accessory separation, freestanding-versus-fixed identification, timber, metal and glass preparation, designed dismantling and access planning. Bar carts, cabinets and glassware retain their existing guides; built-in joinery and cooling equipment are outside a loose-furniture collection. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-378/379/380:** Exactly 2 images per article, 6 files total. All six are original article-specific assets generated with the built-in OpenAI image-generation tool (Priority 1), visually inspected, then centre-cropped and converted with `sharp` to 1400×788 WebP at quality 82. No stock image or existing site asset was reused.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-378 Featured | Empty wooden valet stand in a bedroom beside a clear route | Priority 1, built-in OpenAI image generation | `public/blog/valet-stand-disposal-dubai-featured.webp` | Empty wooden valet stand with hanger top, accessory tray and trouser rail beside a clear doorway in a bright Dubai bedroom | `valet-stand-disposal-dubai-featured.webp` |
+| ART-378 Inline | Valet stand parts and bagged hardware on a moving blanket | Priority 1, built-in OpenAI image generation | `public/blog/valet-stand-disposal-dubai-disassembled.webp` | Wooden valet stand hanger, uprights, trouser rail, accessory tray and base arranged on a blue moving blanket with bolts and washers in a clear bag | `valet-stand-disposal-dubai-disassembled.webp` |
+| ART-379 Featured | Folded used wooden easel in an apartment art corner | Priority 1, built-in OpenAI image generation | `public/blog/artist-easel-disposal-dubai-featured.webp` | Used wooden artist easel folded and tied in a bright apartment art corner with the Dubai skyline visible through the window | `artist-easel-disposal-dubai-featured.webp` |
+| ART-379 Inline | Folded easel with bagged adjustment controls and separated canvas | Priority 1, built-in OpenAI image generation | `public/blog/artist-easel-disposal-dubai-folded.webp` | Folded wooden artist easel on a blue moving blanket with adjustment knobs in a clear pouch, dry brushes in a pot and a blank canvas set aside | `artist-easel-disposal-dubai-folded.webp` |
+| ART-380 Featured | Empty freestanding wooden wine rack beside an apartment hallway | Priority 1, built-in OpenAI image generation | `public/blog/wine-rack-disposal-dubai-featured.webp` | Empty freestanding wooden wine rack beside a clear apartment hallway with the Dubai skyline visible through a window | `wine-rack-disposal-dubai-featured.webp` |
+| ART-380 Inline | Disassembled wooden wine rack with fittings and carrying strap | Priority 1, built-in OpenAI image generation | `public/blog/wine-rack-disposal-dubai-disassembled.webp` | Wooden wine rack side frames and bottle rails arranged on a blue moving blanket with screws sealed in a clear bag and a black carrying strap | `wine-rack-disposal-dubai-disassembled.webp` |
+
+**QA Gate Result (§42) — ART-378/379/380:** The registry-aware `.qagate.cjs` run passed with 0 failures (word counts 893 / 925 / 910; 6 H2s and 6 FAQs each; quickAnswer 51 / 53 / 52 words; one inline image each; 0 em dashes; unique metadata, FAQ questions and image paths). The production build compiled and type-checked cleanly, generated all 447 static pages and listed all three new routes. The first parallel export hit an environment `ENOMEM` error on an older route; a verification run with one temporary worker completed successfully, after which the config was restored. `npm run images:migrate` uploaded 6, skipped 967 unchanged, failed 0 and updated the manifest to 973 verified objects.
 
 ## Notable Findings
 
