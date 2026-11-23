@@ -32,21 +32,21 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 638                                                                                                |
-| Published                                                | 380                                                                                                |
+| Total tracked keywords                                   | 641                                                                                                |
+| Published                                                | 383                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 59.6%                                                                                              |
+| Completion percentage                                    | 59.7%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 380 ÷ 638. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-21.
+Completion % = Published ÷ (Published + Remaining) = 383 ÷ 641. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-23.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
 tracks a stricter "roadmap progress" metric (242/500 = 48.4%) that counts only articles inside that original 500-keyword
-set. Both numbers are correct; they answer different questions: this file's 59.6% is "how much of everything we've
+set. Both numbers are correct; they answer different questions: this file's 59.7% is "how much of everything we've
 ever identified is live," while the registry's 48.4% is "how much of the net-new 500 specifically is live." Don't average them.
 
 ---
@@ -2898,6 +2898,14 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** registry-aware `.qagate.cjs` passed with 0 failures. The production build compiled and type-checked cleanly and generated all 447 static pages, explicitly listing the three new routes. The first parallel export hit an environment memory limit on an older route; a single-worker verification run completed, and the temporary config change was restored. `images:migrate` uploaded 6, skipped 967 unchanged, failed 0 and updated the manifest to 973 verified objects.
   - Updated Summary: tracked 635→638, published 377→380, remaining unchanged at 258, completion 59.4%→59.6%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-11-23** — Published supplementary ART-381 `decluttering-before-ac-servicing-dubai`, ART-382 `moving-from-dubai-to-another-emirate` and ART-383 `decluttering-before-black-friday-dubai`, added as Published Keywords rows #139–#141.
+  - **Selection reasoning:** the tracked roadmap remains exhausted and the owner again asked for images from existing resources, so topics were chosen to fit unused pool images. Ownership checks across all 380 posts found zero occurrences of "AC servicing", "AC maintenance", "duct cleaning", "Sharjah", "Abu Dhabi", "another emirate", "Black Friday" and "White Friday".
+  - **Distinct intent:** ART-381 owns access preparation for an AC visit (hatches, grilles, condensers, duct-clean room prep); dust control and AC unit disposal keep their own guides. ART-382 owns the Dubai side of an inter-emirate move; international departures and the full move-out sequence stay with their existing articles. ART-383 owns sale-season replacement planning and delivery packaging; furniture deliveries and the January reset stay with `making-room-for-new-furniture-dubai` and `new-year-decluttering-dubai`.
+  - **Rejected in the same sweep:** café clearance (`restaurant-equipment-removal-dubai` owns cafés and dining rooms); office archive rooms (`office-storeroom-clearance-dubai` plus the ring-binder and paperwork guides); dumbbells and home gyms (`gym-equipment-removal-dubai`); kettles, toasters and coffee machines (`air-fryer-and-kitchen-gadget-disposal-dubai`); a flatmate-leaving guide (`moving-out-of-a-shared-apartment-dubai`).
+  - **Images:** exactly 2 per article, 6 total, re-encoded from unused local files under the owner override; provenance under ART-381/382/383 in `ARTICLE_REGISTRY.md`.
+  - **QA:** see the QA Gate Result under ART-381/382/383 in `ARTICLE_REGISTRY.md`.
+  - Updated Summary: tracked 638→641, published 380→383, remaining unchanged at 258, completion 59.6%→59.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -3160,6 +3168,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 136 | valet stand disposal dubai | Cluster 02 | Published (added 2026-11-21 as ART-378 `valet-stand-disposal-dubai`; owns manual bedroom clothes valets: belongings checks, trays, rails, bases, designed joints and the boundary with powered trouser presses) |
 | 137 | artist easel disposal dubai | Cluster 02 | Published (added 2026-11-21 as ART-379 `artist-easel-disposal-dubai`; owns loose artist easels: artwork and supply separation, folding legs, sliding masts, dry residue, damage and collection access) |
 | 138 | wine rack disposal dubai | Cluster 02 | Published (added 2026-11-21 as ART-380 `wine-rack-disposal-dubai`; owns empty freestanding bottle racks: contents removal, fixed-versus-loose boundary, timber, metal and glass checks, designed dismantling and access planning) |
+| 139 | decluttering before ac servicing dubai | Cluster 08 | Published (added 2026-11-23 as ART-381 `decluttering-before-ac-servicing-dubai`; owns access preparation before an AC service or duct clean: ceiling hatches, return grilles, thermostats, outdoor condensers, room covering and collection timing) |
+| 140 | moving from dubai to another emirate | Cluster 08 | Published (added 2026-11-23 as ART-382 `moving-from-dubai-to-another-emirate`; owns the Dubai side of a move to Sharjah, Abu Dhabi or another emirate: measuring the new home, duplicate appliances, collection timing, empty handover) |
+| 141 | decluttering before black friday dubai | Cluster 08 | Published (added 2026-11-23 as ART-383 `decluttering-before-black-friday-dubai`; owns late-November sale planning: purchases matched to replaced items, the old item's exit, device wiping, packaging waste and one post-sale collection) |
 
 ---
 

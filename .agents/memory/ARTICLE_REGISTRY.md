@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 380               |
-| Published Articles                                         | 380               |
+| Total Articles                                             | 383               |
+| Published Articles                                         | 383               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 380 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **116** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 380 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 383 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **119** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 383 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -430,6 +430,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-378 | valet stand disposal dubai | valet-stand-disposal-dubai | C02 (supplementary) | Published | 2026-11-21 | 2026-11-21 | 893 |
 | ART-379 | artist easel disposal dubai | artist-easel-disposal-dubai | C02 (supplementary) | Published | 2026-11-21 | 2026-11-21 | 925 |
 | ART-380 | wine rack disposal dubai | wine-rack-disposal-dubai | C02 (supplementary) | Published | 2026-11-21 | 2026-11-21 | 910 |
+| ART-381 | decluttering before ac servicing dubai | decluttering-before-ac-servicing-dubai | C08 (supplementary) | Published | 2026-11-23 | 2026-11-23 | 1164 |
+| ART-382 | moving from dubai to another emirate | moving-from-dubai-to-another-emirate | C08 (supplementary) | Published | 2026-11-23 | 2026-11-23 | 906 |
+| ART-383 | decluttering before black friday dubai | decluttering-before-black-friday-dubai | C08 (supplementary) | Published | 2026-11-23 | 2026-11-23 | 904 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12613,6 +12616,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-380 Inline | Disassembled wooden wine rack with fittings and carrying strap | Priority 1, built-in OpenAI image generation | `public/blog/wine-rack-disposal-dubai-disassembled.webp` | Wooden wine rack side frames and bottle rails arranged on a blue moving blanket with screws sealed in a clear bag and a black carrying strap | `wine-rack-disposal-dubai-disassembled.webp` |
 
 **QA Gate Result (§42) — ART-378/379/380:** The registry-aware `.qagate.cjs` run passed with 0 failures (word counts 893 / 925 / 910; 6 H2s and 6 FAQs each; quickAnswer 51 / 53 / 52 words; one inline image each; 0 em dashes; unique metadata, FAQ questions and image paths). The production build compiled and type-checked cleanly, generated all 447 static pages and listed all three new routes. The first parallel export hit an environment `ENOMEM` error on an older route; a verification run with one temporary worker completed successfully, after which the config was restored. `npm run images:migrate` uploaded 6, skipped 967 unchanged, failed 0 and updated the manifest to 973 verified objects.
+
+### ART-381 — decluttering-before-ac-servicing-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering before ac servicing dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-before-ac-servicing-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-23 |
+| Last Updated Date | 2026-11-23 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-before-ac-servicing-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | "Before X" life-event topic with zero prior occurrences of "AC servicing", "AC maintenance" or "duct cleaning" across blog, service and area content. Owns access preparation for an AC visit: ceiling fan coil hatches, return grilles, thermostats, balcony and yard condensers, duct-clean room prep and collection timing. Dust reduction stays with `decluttering-to-reduce-dust-dubai`; AC unit disposal stays with `air-conditioner-removal-dubai`; the crew never disconnects or services AC equipment. |
+
+### ART-382 — moving-from-dubai-to-another-emirate
+
+| Field | Value |
+|---|---|
+| Primary Keyword | moving from dubai to another emirate |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/moving-from-dubai-to-another-emirate` |
+| Status | Published |
+| Publication Date | 2026-11-23 |
+| Last Updated Date | 2026-11-23 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/moving-from-dubai-to-another-emirate-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Zero prior occurrences of "Sharjah", "Abu Dhabi" or "another emirate" across the ownership sources. Owns the inter-emirate move from the Dubai side: measuring the new home, duplicate appliances, keep/sell/clear table, collection timing against move-out permits and lift bookings, empty handover, Ejari cancellation and final DEWA bill. Deliberately avoids naming other emirates' tenancy or utility systems. International departures stay with `house-clearance-expats-leaving-uae` and `relocation-clearance-dubai`; the full move-out sequence stays with `move-out-timeline-planner-dubai`. |
+
+### ART-383 — decluttering-before-black-friday-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering before black friday dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational |
+| URL / Slug | `/blog/decluttering-before-black-friday-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-23 |
+| Last Updated Date | 2026-11-23 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-before-black-friday-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Seasonal topic with zero prior occurrences of "Black Friday" or "White Friday". Owns sale-season replacement planning: matching purchases to replaced items, the old item's exit (retailer removal, sale, e-waste, collection), device wiping, delivery packaging and a single post-sale collection. Furniture-delivery clearing stays with `making-room-for-new-furniture-dubai`; the January reset stays with `new-year-decluttering-dubai`. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-381/382/383:** Exactly 2 images per article, 6 files total. **Owner image-reuse override** ("do not outsource the images ,use the images from available resources"): no image-generation tool was available in the session and the owner ruled out external sourcing, so all six were **re-encoded** from existing `public/blog/` files via `sharp` (16:9 centre crop at 94% of the frame, resized to 1280×720, WebP q84) to new slug-based filenames, with fresh alt text describing what each image literally shows. Each source filename was grepped across this whole registry first and appeared only in its own article's row, and an md5 check confirmed none is a byte duplicate of another file. Crops were reviewed on a contact sheet. These six bring the outstanding override count to **one hundred and thirty-nine**; replace them when image generation is available.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-381 Featured | Technician holding a manifold gauge set at an outdoor AC unit | Owner override, local re-encode (no generation tool; outsourcing ruled out) | `air-conditioner-removal-dubai-technician.webp` (1400×2100 portrait source, centre 16:9 crop) | `public/blog/decluttering-before-ac-servicing-dubai-featured.webp` | Technician in a green shirt holding a red and blue manifold gauge set with connected hoses beside an outdoor air conditioning unit | `decluttering-before-ac-servicing-dubai-featured.webp` |
+| ART-381 Inline | Balconies with split AC outdoor units and stored items | Owner override, local re-encode | `balcony-junk-removal-dubai-tower-balconies.webp` | `public/blog/decluttering-before-ac-servicing-dubai-balcony-units.webp` | Apartment block facade with several floors of balconies holding split air conditioning outdoor units, satellite dishes, potted plants and stored items | `decluttering-before-ac-servicing-dubai-balcony-units.webp` |
+| ART-382 Featured | Man holding a box beside a loaded white van | Owner override, local re-encode | `house-clearance-expats-leaving-uae-loading-van.webp` | `public/blog/moving-from-dubai-to-another-emirate-featured.webp` | Man in a blue hoodie holding a taped cardboard box beside the open side door of a white van loaded with more boxes | `moving-from-dubai-to-another-emirate-featured.webp` |
+| ART-382 Inline | Keys, fob, access card and handover form on a marble counter | Owner override, local re-encode | `move-out-timeline-planner-dubai-handover-keys.webp` | `public/blog/moving-from-dubai-to-another-emirate-handover-keys.webp` | Apartment keys and a black key fob on a white marble counter beside an access card and a clipboard holding a signed handover form, with city towers visible through tall windows | `moving-from-dubai-to-another-emirate-handover-keys.webp` |
+| ART-383 Featured | Pile of old CRT televisions and monitors | Owner override, local re-encode | `electronics-disposal-dubai-old-tvs.webp` | `public/blog/decluttering-before-black-friday-dubai-featured.webp` | Pile of old CRT televisions and computer monitors stacked together, including a beige monitor and a dark grey portable television | `decluttering-before-black-friday-dubai-featured.webp` |
+| ART-383 Inline | Tied flattened cardboard beside recycling bins | Owner override, local re-encode | `dubai-apartment-bin-room-etiquette-flattened-cardboard.webp` (originally generated for ART-257) | `public/blog/decluttering-before-black-friday-dubai-flattened-cardboard.webp` | Flattened cardboard boxes tied into a bundle against a white brick wall beside grey and blue recycling bins under a recycling area sign | `decluttering-before-black-friday-dubai-flattened-cardboard.webp` |
+
+**QA Gate Result (§42) — ART-381/382/383:** The registry-aware `.qagate.cjs` run passed with 0 failures (word counts 1,164 / 906 / 904; 6 / 6 / 5 H2s and 6 FAQs each; quickAnswer 55 / 59 / 52 words; one inline image each; 0 em dashes; unique metadata, FAQ questions and image paths; every internal link resolves). The production build compiled and type-checked cleanly and generated all 450 static pages, listing all three new routes. On this Windows machine the build first failed because `node_modules` carried only Linux and wasm `sharp` binaries, so Next's bundled sharp 0.34.5 loaded the hoisted 0.35 wasm build; adding `@img/sharp-win32-x64@0.34.5` under `node_modules/next/node_modules/@img/` (local only, no `package.json` change) fixed it. `npm run images:migrate` uploaded 6, skipped 973 unchanged, failed 0 and updated the manifest to 979 verified objects.
 
 ## Notable Findings
 

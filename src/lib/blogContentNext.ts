@@ -19045,7 +19045,778 @@ const wineRackDisposalDubai: BlogPost = {
   ],
 };
 
+const declutteringBeforeAcServicingDubai: BlogPost = {
+  slug: "decluttering-before-ac-servicing-dubai",
+  title: "Decluttering Before AC Servicing in Dubai: What to Clear",
+  excerpt:
+    "What to clear before an AC service or duct cleaning in a Dubai apartment or villa, from ceiling access hatches and return grilles to balcony outdoor units.",
+  seoTitle: "Decluttering Before AC Servicing in Dubai | Access Guide",
+  seoDescription:
+    "Before an AC service in Dubai, clear the space under ceiling hatches, around return grilles and beside outdoor units, and have unwanted clutter collected.",
+  featuredImage: "/blog/decluttering-before-ac-servicing-dubai-featured.webp",
+  featuredImageAlt:
+    "Technician in a green shirt holding a red and blue manifold gauge set with connected hoses beside an outdoor air conditioning unit",
+  category: "Guides",
+  tags: [
+    "decluttering before AC servicing",
+    "AC maintenance preparation Dubai",
+    "AC access hatch clearance",
+    "duct cleaning preparation",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-23",
+  updatedAt: "2026-11-23",
+  intro:
+    "An AC technician needs clear access to three places: the indoor unit or its ceiling hatch, the return air grilles and, on split systems, the outdoor unit. This guide covers what to clear before an AC service or duct cleaning in a Dubai apartment or villa, and how to get rid of the clutter that usually builds up in those exact spots.",
+  quickAnswer:
+    "Before AC servicing in Dubai, clear the floor and shelves under every ceiling access hatch, move furniture away from return air grilles and empty the balcony or yard around outdoor units. Cover or remove items below vents if ducts are being cleaned, and have unwanted clutter collected two to three days before the technician arrives.",
+  body: [
+    { kind: "h2", text: "Where AC Technicians Need Access in a Dubai Home" },
+    {
+      kind: "p",
+      spans: [
+        "Most Dubai homes use one of two set-ups. Many towers run on district cooling, with a fan coil unit hidden above a false ceiling and reached through a square access hatch. Villas and low-rise buildings more often use split or ducted split units, with an indoor unit inside and a condenser on a balcony, roof or side yard.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Access point", "What the technician does there", "What to clear"],
+      rows: [
+        [
+          "Ceiling access hatch",
+          "Cleans the coil, filter and drain tray",
+          "Floor space for a stepladder and the shelves below",
+        ],
+        [
+          "Return air grille",
+          "Removes and washes the filter",
+          "Wardrobes, bookcases and boxes in front of it",
+        ],
+        [
+          "Thermostat",
+          "Tests settings and readings",
+          "Furniture or hanging items blocking the panel",
+        ],
+        [
+          "Outdoor condenser",
+          "Washes the coil and checks the fan",
+          "Stored furniture, bikes and boxes around the unit",
+        ],
+        [
+          "Supply vents",
+          "Brushes or vacuums each duct run during a duct clean",
+          "Items directly below every vent",
+        ],
+      ],
+      caption:
+        "Ask the AC company which points the visit covers, since a filter service and a full duct clean need different access.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A routine service usually takes far less time when the technician can walk straight to each point. Time spent shifting boxes and suitcases is time not spent on the coil and drain line.",
+      ],
+    },
+    { kind: "h2", text: "Clear the Space Under Ceiling Hatches" },
+    {
+      kind: "p",
+      spans: [
+        "In many Dubai apartments, the fan coil hatch sits in the ceiling of a store room, a corridor, the maid's room or a laundry cupboard. Those are the same places where boxes, suitcases and spare furniture collect. A technician cannot set up a stepladder on top of stacked storage.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Clear the floor under each hatch, plus enough room beside it for a stepladder and a person to work.",
+        "Empty the top shelves below the hatch, since the access panel swings down when opened.",
+        "Move suitcases and boxes stored on top of wardrobes next to the hatch.",
+        "Take fragile or valuable items out of the room before the visit.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The drain tray under a fan coil unit is a common source of leaks once dust and sludge block the drain line. Paperwork, rugs and cardboard stored underneath are the first things to get wet. If the store room or maid's room is packed to the ceiling, our guide to ",
+        { text: "maid's room clearance", href: "/blog/maid-room-clearance-dubai" },
+        " shows what usually builds up there and how to clear it.",
+      ],
+    },
+    { kind: "h2", text: "Free Up Return Grilles and Thermostats" },
+    {
+      kind: "p",
+      spans: [
+        "Return air grilles pull air back into the system, and they often sit low on a wall, in a door or in the corridor ceiling. Furniture pushed against a grille starves the unit of air. It also hides how dirty the filter behind it has become.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Pull wardrobes, bookcases and stacked boxes away from each grille and clear the wall around the thermostat. A heavy piece that has blocked a grille for years is often a piece nobody uses. The service visit is a good point to decide whether it stays.",
+      ],
+    },
+    { kind: "h2", text: "Empty the Balcony or Yard Around Outdoor Units" },
+    {
+      kind: "image",
+      src: "/blog/decluttering-before-ac-servicing-dubai-balcony-units.webp",
+      alt: "Apartment block facade with several floors of balconies holding split air conditioning outdoor units, satellite dishes, potted plants and stored items",
+      caption:
+        "Outdoor units on crowded balconies are hard to reach and lose airflow when items are stacked around them.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A split system releases heat through the outdoor condenser, so the unit needs open space around it to cope with Dubai summer temperatures. Balconies often end up holding broken chairs, old planters, drying racks and boxes right against the unit. The technician has to move all of it before washing the coil.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Remove stored items from every side of the outdoor unit.",
+        "Take down drying racks, covers or sheets hung over or against the unit.",
+        "Sweep sand and leaves away so they do not blow into the coil during washing.",
+        "Bag broken plastic furniture and dead plants for disposal.",
+        "In a villa, clear the side yard or roof path the technician will use.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "balcony junk removal", href: "/blog/balcony-junk-removal-dubai" },
+        " covers bulky balcony items and how they get down from a tower. Never move, unbolt or disconnect the outdoor unit yourself, because that work belongs to a qualified AC technician.",
+      ],
+    },
+    { kind: "h2", text: "Prepare Rooms Before a Duct Cleaning" },
+    {
+      kind: "p",
+      spans: [
+        "A duct clean is more disruptive than a routine filter service. Brushes and vacuums run through each duct, and loosened dust can fall from the supply vents in every room. The less there is under each vent, the less there is to wipe down afterwards.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Move out",
+          text: "Unwanted furniture, boxes and decor you were planning to discard anyway.",
+        },
+        {
+          label: "Cover",
+          text: "Beds, sofas and electronics that stay in the room, using dust sheets.",
+        },
+        {
+          label: "Put away",
+          text: "Open-shelf ornaments, books and clothes left draped over chairs.",
+        },
+        {
+          label: "Leave alone",
+          text: "Anything stored inside the false ceiling or on top of ducts, which only the technician should reach.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dusty Dubai homes often have two problems at once: dirty ducts and too many surfaces for dust to settle on. The technician deals with the first, and our guide to ",
+        { text: "decluttering to reduce dust", href: "/blog/decluttering-to-reduce-dust-dubai" },
+        " deals with the second.",
+      ],
+    },
+    { kind: "h2", text: "Time the Clear-Out Around the Service Visit" },
+    {
+      kind: "p",
+      spans: [
+        "Many households book AC servicing before the summer peak, when technicians are busiest, and again later in the year. Book a collection two to three days before the visit, so the cleared spaces are ready and nothing new piles up in them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Towers in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        " usually need the service lift reserved for bulky items, so mention the AC visit date when you arrange the pickup. In villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", outdoor units often sit in narrow side yards that double as storage. A ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " pickup handles mixed boxes and balcony clutter, and ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " covers wardrobes and shelving.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the service shows that an old unit needs replacing, a qualified technician must disconnect it and recover the refrigerant first. Our guide to ",
+        { text: "air conditioner removal", href: "/blog/air-conditioner-removal-dubai" },
+        " explains what happens to the unit after that.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Clear the floor and shelves under every ceiling access hatch.",
+    "Pull furniture and boxes away from return grilles and the thermostat.",
+    "Empty the balcony or yard around outdoor units, but never move the unit yourself.",
+    "Have unwanted clutter collected two to three days before the AC visit.",
+  ],
+  faqs: [
+    {
+      q: "What should I clear before an AC technician visits?",
+      a: "Clear the floor and shelves under each ceiling access hatch, the wall around return grilles and the thermostat, and the space around any outdoor unit. Move fragile items out of rooms where the technician will work.",
+    },
+    {
+      q: "How much space does an AC technician need under the access hatch?",
+      a: "Enough clear floor for a stepladder and a person to work beside it, with nothing on the shelves directly below the hatch. Ask the AC company if a full coil or duct clean needs more room.",
+    },
+    {
+      q: "Should I cover furniture during AC duct cleaning?",
+      a: "Yes. Cover beds, sofas and electronics that stay in the room with dust sheets, and move unwanted items out before the visit, because loosened dust can fall from the supply vents.",
+    },
+    {
+      q: "Can clutter around an AC unit make it work harder?",
+      a: "Yes. Furniture against a return grille or boxes stacked around an outdoor condenser restrict airflow, so the system runs longer to cool the same space, which matters most in Dubai summer heat.",
+    },
+    {
+      q: "Can you take away my old AC unit after the service?",
+      a: "Yes, once a qualified AC technician has disconnected it and recovered the refrigerant. Junk Services Dubai collects the unit for disposal but does not disconnect, unbolt or service air conditioning equipment.",
+    },
+    {
+      q: "When should I declutter before AC servicing?",
+      a: "Start sorting about a week ahead and have unwanted items collected two to three days before the visit. That leaves time to wipe down cleared spaces without new clutter building up.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An AC service is only as thorough as the access the technician gets. Clear the hatches, grilles and outdoor units first, let go of the boxes and furniture that were blocking them, and the visit can focus on the system rather than the storage around it.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the boxes, balcony items and furniture blocking your AC access, with your floor, lift details and service date, and we will collect them before the technician arrives.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "decluttering-to-reduce-dust-dubai",
+    "balcony-junk-removal-dubai",
+    "decluttering-before-pest-control-dubai",
+  ],
+};
+
+const movingFromDubaiToAnotherEmirate: BlogPost = {
+  slug: "moving-from-dubai-to-another-emirate",
+  title: "Moving From Dubai to Another Emirate: What to Clear First",
+  excerpt:
+    "What to declutter before moving from Dubai to Sharjah, Abu Dhabi or another emirate, and how to time the collection around your move-out and handover.",
+  seoTitle: "Moving From Dubai to Another Emirate | Declutter First",
+  seoDescription:
+    "Moving from Dubai to Sharjah, Abu Dhabi or another emirate? Decide what to clear, book collection at your Dubai home and hand over the old unit empty.",
+  featuredImage: "/blog/moving-from-dubai-to-another-emirate-featured.webp",
+  featuredImageAlt:
+    "Man in a blue hoodie holding a taped cardboard box beside the open side door of a white van loaded with more boxes",
+  category: "Guides",
+  tags: [
+    "moving from Dubai to another emirate",
+    "moving from Dubai to Sharjah",
+    "moving from Dubai to Abu Dhabi",
+    "decluttering before a move",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-23",
+  updatedAt: "2026-11-23",
+  intro:
+    "Moving from Dubai to Sharjah, Abu Dhabi or another emirate is a short drive, but every item you take costs truck space and unpacking time at the other end. This guide explains what to clear before you leave your Dubai home, how to time the collection around move-out and handover, and why sorting is easier before the move than after it.",
+  quickAnswer:
+    "Before moving from Dubai to another emirate, measure the new home, decide what will not fit or will not be used, and have unwanted furniture and boxes collected from your Dubai address a few days before moving day. Clearing first cuts the truck size, avoids disposal problems in a new emirate and leaves the old unit ready for handover.",
+  body: [
+    { kind: "h2", text: "Why Clear Before an Inter-Emirate Move" },
+    {
+      kind: "p",
+      spans: [
+        "A move within the UAE feels small next to an international relocation, so people tend to pack everything and sort it later. That is usually the costlier choice. Moving companies price by truck size, crew and distance, and furniture you were going to discard still has to be carried, loaded, driven and unloaded.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The new home also comes with its own building rules, waste arrangements and tenancy paperwork. Getting rid of items in your first weeks there means learning a new system while still unpacking. Clearing in Dubai, where you already know the building, the lift booking and the bin room, is simpler.",
+      ],
+    },
+    { kind: "h2", text: "Measure the New Home Before You Decide" },
+    {
+      kind: "p",
+      spans: [
+        "Size decides the fate of most furniture. A larger home may have room for everything, while a smaller unit or one with fitted wardrobes may not. Get the measurements before you sort, not after the truck is booked.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Room sizes, and the space left once fitted wardrobes and kitchen units are counted.",
+        "Door widths, lift size and stair turns at the new building.",
+        "Which appliances, such as the washer and fridge, come with the new unit.",
+        "Balcony, store room or garage space, and any building rules on using it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Ask the new landlord or agent which appliances stay. Many Dubai tenants own a washing machine or fridge that would be duplicated in a fitted unit elsewhere, and those are the heaviest items to move for nothing.",
+      ],
+    },
+    { kind: "h2", text: "What to Clear, Keep or Sell Before Moving Day" },
+    {
+      kind: "table",
+      headers: ["Item", "Usual decision", "Reason"],
+      rows: [
+        [
+          "Furniture that will not fit",
+          "Sell, donate or clear",
+          "Costs truck space with no place to go",
+        ],
+        ["Duplicate appliances", "Sell or clear", "The new unit already has one"],
+        ["Old mattresses", "Clear", "Hard to resell and bulky to carry"],
+        ["Damaged boxes from the last move", "Recycle", "Weak cardboard fails under load"],
+        [
+          "Balcony and garden items",
+          "Check the new space first",
+          "Many apartments have no room for them",
+        ],
+      ],
+      caption: "Decide room by room, starting with the largest pieces.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Give sale listings a deadline at least a week before moving day. Anything unsold by then joins the collection rather than the truck. Our guide on whether to ",
+        {
+          text: "ship, sell or dispose of belongings",
+          href: "/blog/ship-sell-or-dispose-when-relocating-dubai",
+        },
+        " helps with the borderline pieces.",
+      ],
+    },
+    { kind: "h2", text: "Time the Collection Around Move-Out" },
+    {
+      kind: "ol",
+      items: [
+        "Book the moving company first and confirm the date.",
+        "Book the junk collection two to four days before moving day.",
+        "Reserve the service lift for both, since many Dubai towers take separate bookings.",
+        "Pack what you are keeping after the collection, not before it.",
+        "Leave room for a small final load from the end-of-tenancy clean-out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai buildings usually ask for a move-out permit or notice to building management before large items leave. Check whether that permit covers a junk collection on a different day. The ",
+        { text: "move-out timeline planner", href: "/blog/move-out-timeline-planner-dubai" },
+        " sets out the full sequence from notice to handover.",
+      ],
+    },
+    { kind: "h2", text: "Hand Over the Dubai Home Empty" },
+    {
+      kind: "image",
+      src: "/blog/moving-from-dubai-to-another-emirate-handover-keys.webp",
+      alt: "Apartment keys and a black key fob on a white marble counter beside an access card and a clipboard holding a signed handover form, with city towers visible through tall windows",
+      caption:
+        "Belongings left behind at handover can delay the inspection and the return of your deposit.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "The landlord inspects the Dubai unit at handover, and items left behind can delay sign-off or lead to a deduction. Clear store rooms, balconies and the space on top of wardrobes, which are easy to forget in the final days. Our guide to ",
+        {
+          text: "getting your security deposit back",
+          href: "/blog/how-to-get-your-security-deposit-back-dubai",
+        },
+        " covers the rest of the inspection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Close the Dubai side of the tenancy as well, including the Ejari cancellation and the final DEWA bill. The new emirate has its own tenancy registration and utility providers, so those steps start again at the new address.",
+      ],
+    },
+    { kind: "h2", text: "What a Dubai Collection Can Take Before You Go" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Furniture",
+          text: "Sofas, beds, wardrobes, tables and shelving, assembled or dismantled.",
+        },
+        {
+          label: "Appliances",
+          text: "Fridges, washers and cookers already disconnected by a qualified person.",
+        },
+        {
+          label: "Boxes and bags",
+          text: "Clothes, kitchenware, books and mixed household items.",
+        },
+        {
+          label: "Outdoor items",
+          text: "Balcony furniture, planters and children's play equipment.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "One visit can take a mixed load from a single address. A ",
+        { text: "house clearance", href: "/services/house-clearance-dubai" },
+        " suits a full clear-out, while a ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " pickup covers a shorter list. Residents leaving towers in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " or ",
+        { text: "JLT", href: "/areas/jlt" },
+        " should mention the lift booking window, and villa moves from ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " often include a garage and store room as well.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Measure the new home before deciding what makes the trip.",
+    "Leave duplicate appliances and furniture that will not fit in Dubai.",
+    "Book the collection two to four days before moving day.",
+    "Hand over the Dubai unit empty, including store rooms and balconies.",
+  ],
+  faqs: [
+    {
+      q: "Should I declutter before or after moving to another emirate?",
+      a: "Before. Clearing in Dubai reduces the truck size and moving cost, and it avoids having to arrange disposal in a new emirate while you are still unpacking.",
+    },
+    {
+      q: "Do you move belongings to the new emirate?",
+      a: "No. Junk Services Dubai collects unwanted items from your Dubai address for disposal, recycling or donation. A licensed moving company handles the belongings you are taking to the new home.",
+    },
+    {
+      q: "How far ahead should I book a junk collection before an inter-emirate move?",
+      a: "Book it for two to four days before moving day. That leaves time to pack what you are keeping in the space the collection frees up.",
+    },
+    {
+      q: "What happens to items left in a Dubai apartment after handover?",
+      a: "Depending on the tenancy terms, the landlord can ask you to remove them or deduct the cost of clearing them from your deposit. Emptying the unit before the inspection avoids both.",
+    },
+    {
+      q: "Is it worth moving old appliances to another emirate?",
+      a: "Often not. If the new unit comes with appliances, or yours are old and heavy, selling or clearing them in Dubai usually costs less than moving them.",
+    },
+    {
+      q: "Does a junk collection need building permission on move-out week?",
+      a: "Most Dubai towers ask residents to book the service lift and register bulky item removal with building management. Check whether your move-out permit covers the collection day or needs a separate booking.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The cheapest item to move is the one that never goes on the truck. Measure the new home, clear what will not fit or will not be used while you are still in Dubai, and hand over an empty unit, so the move to the new emirate starts with only what you want to keep.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us a list or photos of what you are leaving behind, with your Dubai address, floor and moving date, and we will schedule a pickup before the truck arrives.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "move-out-timeline-planner-dubai",
+    "ship-sell-or-dispose-when-relocating-dubai",
+    "how-to-get-your-security-deposit-back-dubai",
+  ],
+};
+
+const declutteringBeforeBlackFridayDubai: BlogPost = {
+  slug: "decluttering-before-black-friday-dubai",
+  title: "Decluttering Before Black Friday in Dubai: Clear Out Before You Buy",
+  excerpt:
+    "How to declutter before the late-November sales in Dubai, so every new TV, appliance or mattress replaces something and the old item and packaging leave on time.",
+  seoTitle: "Decluttering Before Black Friday in Dubai | Clear First",
+  seoDescription:
+    "Before the Black Friday and White Friday sales in Dubai, decide what each purchase replaces, plan the old item's exit and deal with the packaging waste.",
+  featuredImage: "/blog/decluttering-before-black-friday-dubai-featured.webp",
+  featuredImageAlt:
+    "Pile of old CRT televisions and computer monitors stacked together, including a beige monitor and a dark grey portable television",
+  category: "Guides",
+  tags: [
+    "decluttering before Black Friday",
+    "White Friday sales Dubai",
+    "replacing appliances Dubai",
+    "packaging waste after online orders",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-23",
+  updatedAt: "2026-11-23",
+  intro:
+    "The late-November sales in Dubai, advertised as Black Friday or White Friday depending on the retailer, are when many households replace a TV, laptop, appliance or mattress. This guide explains how to declutter before you buy, so each purchase has a place, the old item has a way out and the packaging does not take over the apartment.",
+  quickAnswer:
+    "Before Black Friday in Dubai, list what each purchase will replace, measure the space, and decide whether the old item will be sold, donated, taken by the retailer or collected. Book the collection for around the delivery date, wipe data from old devices and keep packaging only until the return period ends.",
+  body: [
+    { kind: "h2", text: "Decide What Each Purchase Replaces" },
+    {
+      kind: "p",
+      spans: [
+        "Sale-season clutter rarely comes from the new item. It comes from the old one that stays because nobody planned its exit: the previous TV leaning behind a sofa, the old microwave in the store room, the spare mattress under a bed.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Write down each item you plan to buy and the item it replaces.",
+        "Check the old item's condition: working, repairable or broken.",
+        "Measure the space, including door widths and the lift for large deliveries.",
+        "Drop purchases that only add to what you already own.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "One in, one out is the easiest rule for a Dubai apartment with limited storage. If a new gadget replaces nothing, decide where it will live before the order goes in. Larger pieces need the same thinking, as our guide to ",
+        {
+          text: "making room for new furniture",
+          href: "/blog/making-room-for-new-furniture-dubai",
+        },
+        " explains.",
+      ],
+    },
+    { kind: "h2", text: "Plan the Old Item's Exit Before Delivery Day" },
+    {
+      kind: "table",
+      headers: ["Old item", "Options", "Watch for"],
+      rows: [
+        ["Television", "Sell, donate or e-waste collection", "Keep the remote and bracket with it"],
+        [
+          "Fridge or washer",
+          "Retailer removal, sale or collection",
+          "Disconnection by a qualified person first",
+        ],
+        [
+          "Laptop or phone",
+          "Trade-in, sale or e-waste recycling",
+          "Data wiped and accounts signed out",
+        ],
+        ["Mattress", "Collection, since resale is limited", "Bag it if stained or damaged"],
+        [
+          "Sofa or bed frame",
+          "Sale, donation or collection",
+          "Dismantle it before the new one arrives",
+        ],
+      ],
+      caption: "Choose the exit for each old item when you place the order, not when it arrives.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Ask the retailer at checkout whether they take the old appliance away when they deliver the new one. Some offer it, sometimes as a paid add-on, and many do not. If they do not, book a collection for the delivery day or the day after, so the old unit never ends up in the corridor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Old screens are e-waste, not general rubbish. The guide to ",
+        { text: "TV disposal in Dubai", href: "/blog/tv-disposal-dubai" },
+        " covers flat screens and older sets, and the ",
+        { text: "mattress removal guide", href: "/blog/mattress-removal-dubai" },
+        " explains what happens to a replaced mattress.",
+      ],
+    },
+    { kind: "h2", text: "Wipe Old Devices Before They Leave" },
+    {
+      kind: "ol",
+      items: [
+        "Back up photos, files and messages to the new device or cloud storage.",
+        "Sign out of every account, including cloud, app store and messaging apps.",
+        "Remove the SIM card and any memory card.",
+        "Run a factory reset and check that the setup screen appears.",
+        "Unlink smart TVs and speakers from home apps and streaming accounts.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Smart TVs store streaming logins and Wi-Fi passwords too, so they need the same care as a phone. Our guide to ",
+        { text: "mobile phone recycling", href: "/blog/mobile-phone-recycling-dubai" },
+        " covers handsets in more detail, and the guide to ",
+        {
+          text: "disposing of electronics legally in Dubai",
+          href: "/blog/how-to-dispose-of-electronics-legally-in-dubai",
+        },
+        " explains where old devices go.",
+      ],
+    },
+    { kind: "h2", text: "Handle the Packaging Without Filling the Bin Room" },
+    {
+      kind: "image",
+      src: "/blog/decluttering-before-black-friday-dubai-flattened-cardboard.webp",
+      alt: "Flattened cardboard boxes tied into a bundle against a white brick wall beside grey and blue recycling bins under a recycling area sign",
+      caption:
+        "Flatten and tie delivery cardboard so it fits the building's recycling area instead of blocking it.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "A week of sale deliveries can fill a small apartment with boxes, foam blocks and plastic film. Large TV and appliance boxes do not fit down a garbage chute and should never be forced in, because one jammed box can block the chute for the whole building.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep for now",
+          text: "The box and inserts for anything you might return, until the return period ends.",
+        },
+        { label: "Recycle", text: "Clean, flattened cardboard tied in bundles." },
+        {
+          label: "Bag separately",
+          text: "Foam blocks and plastic film, which many recycling streams handle differently from cardboard.",
+        },
+        {
+          label: "Collect",
+          text: "Large volumes after a busy delivery week, or packaging leaving with an old item anyway.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Check your building's rules before leaving bundles in the bin room. The guide to ",
+        {
+          text: "Dubai apartment bin room etiquette",
+          href: "/blog/dubai-apartment-bin-room-etiquette",
+        },
+        " covers what most buildings expect.",
+      ],
+    },
+    { kind: "h2", text: "Book One Collection for Everything That Leaves" },
+    {
+      kind: "p",
+      spans: [
+        "Old items and packaging from several deliveries can leave in one visit instead of several. Gather them in one place, photograph the pile and send the list with your floor and lift details.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " pickup handles mixed boxes and smaller items, ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        " covers fridges and washers, and ",
+        { text: "furniture removal", href: "/services/furniture-removal-dubai" },
+        " takes sofas and bed frames. In towers in ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", reserve the service lift for the collection just as you would for the delivery.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Plan the collection for the week after the main orders arrive. By then the return decisions are clearer, and everything leaves in one load before the December holidays.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Match every planned purchase to the item it replaces before you order.",
+    "Choose the old item's exit at checkout, not on delivery day.",
+    "Wipe and sign out of phones, laptops and smart TVs before they leave.",
+    "Keep packaging only until the return period ends, then recycle or collect it.",
+  ],
+  faqs: [
+    {
+      q: "Will the shop take my old appliance when they deliver the new one?",
+      a: "Some retailers offer old-appliance removal at delivery, sometimes for a fee, and many do not. Ask at checkout, and if the answer is no, book a collection for the delivery day or the day after.",
+    },
+    {
+      q: "How long should I keep the box from a Black Friday purchase?",
+      a: "Keep the box, inserts and accessories until the retailer's return or exchange period ends. After that, flatten the cardboard for recycling and bag foam and plastic film separately.",
+    },
+    {
+      q: "Can I put large cardboard boxes down the garbage chute?",
+      a: "No. Large boxes jam chutes and can block them for the whole building. Flatten them and take them to the recycling or bin room, or include them in a collection if there are too many.",
+    },
+    {
+      q: "What should I do with my old TV after buying a new one?",
+      a: "Sell or donate it if it works, or send it for e-waste recycling if it does not. Sign out of streaming accounts and reset a smart TV before it leaves the home.",
+    },
+    {
+      q: "Should I sell or recycle an old phone after upgrading?",
+      a: "Sell or trade it in if it still works and holds value, and recycle it if it is broken or too old to resell. Back it up, sign out of every account and factory reset it either way.",
+    },
+    {
+      q: "Can old items and delivery packaging go in the same collection?",
+      a: "Yes. One collection can take old appliances, furniture and bundled packaging together, as long as everything is listed with photos and the access details.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A sale is only a saving if the home can absorb what you buy. Match each purchase to the item it replaces, plan that item's exit before the order goes in, and clear the old pieces and packaging in one go, so the new things arrive in a home that has room for them.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the old TVs, appliances, furniture and packaging you are replacing, with your floor and lift details, to arrange collection around your delivery dates.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "making-room-for-new-furniture-dubai",
+    "tv-disposal-dubai",
+    "dubai-apartment-bin-room-etiquette",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  declutteringBeforeAcServicingDubai,
+  movingFromDubaiToAnotherEmirate,
+  declutteringBeforeBlackFridayDubai,
   valetStandDisposalDubai,
   artistEaselDisposalDubai,
   wineRackDisposalDubai,
