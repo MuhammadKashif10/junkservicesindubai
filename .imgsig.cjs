@@ -10,12 +10,12 @@ const path = require("path");
 
 const DIR = path.join(__dirname, "public/blog");
 const NEW = [
-  "pedestal-and-tower-fan-disposal-dubai-featured.webp",
-  "pedestal-and-tower-fan-disposal-dubai-cable-and-parts.webp",
-  "plastic-storage-box-disposal-dubai-featured.webp",
-  "plastic-storage-box-disposal-dubai-lid-and-condition-check.webp",
-  "mop-broom-and-cleaning-tool-disposal-dubai-featured.webp",
-  "mop-broom-and-cleaning-tool-disposal-dubai-dry-preparation.webp",
+  "shoe-rack-and-shoe-cabinet-disposal-dubai-featured.webp",
+  "shoe-rack-and-shoe-cabinet-disposal-dubai-cabinet-drawers.webp",
+  "folding-table-disposal-dubai-featured.webp",
+  "folding-table-disposal-dubai-folded-prep.webp",
+  "paper-shredder-disposal-dubai-featured.webp",
+  "paper-shredder-disposal-dubai-control-panel.webp",
 ];
 const THRESHOLD = 20;
 

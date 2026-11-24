@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 641                                                                                                |
-| Published                                                | 383                                                                                                |
+| Total tracked keywords                                   | 644                                                                                                |
+| Published                                                | 386                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 59.7%                                                                                              |
+| Completion percentage                                    | 59.9%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 383 ÷ 641. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-23.
+Completion % = Published ÷ (Published + Remaining) = 386 ÷ 644. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-24.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2906,6 +2906,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** see the QA Gate Result under ART-381/382/383 in `ARTICLE_REGISTRY.md`.
   - Updated Summary: tracked 638→641, published 380→383, remaining unchanged at 258, completion 59.6%→59.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-11-24** — Published supplementary ART-384 `shoe-rack-and-shoe-cabinet-disposal-dubai`, ART-385 `folding-table-disposal-dubai` and ART-386 `paper-shredder-disposal-dubai`, added as Published Keywords rows #142–#144.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close disposal variants across all 383 existing articles, service pages, area pages and the registry. "Shoe rack", "shoe cabinet", "folding table", "trestle table" and "paper shredder" had zero prior dedicated ownership at title, slug, tag or heading levels (prior occurrences were incidental hallway obstacles or general office moves).
+  - **Distinct intent:** ART-384 owns freestanding shoe racks and tilt-out entryway shoe cabinets, emptying footwear, clearing desert sand from trays, unfastening wall safety anchor brackets, securing tilt-out drawers and lift planning; wardrobes, coat racks and wearable shoe recycling retain their own guides. ART-385 owns blow-moulded plastic, wooden and metal utility trestle tables, retracting steel scissor legs, locking pins, sun-cracked resin from balcony storage, corridor transport and freight elevator clearance; dining suites, massage tables and outdoor patio furniture remain separate. ART-386 owns isolating domestic and commercial document shredders, clearing confetti and paper dust from bins, managing jams without prying sharp cutters, coiling cables, draining automated oil reservoirs and routing hardware to approved Dubai e-waste recovery centers; data destruction compliance and computer hardware stay with their existing guides.
+  - **Images:** exactly 2 per article, 6 total. ART-384 images were generated as original article-specific assets with the built-in image-generation tool (Priority 1), converted via `sharp` to 1400×788 WebP at quality 82. For ART-385 and ART-386, after the generation model reached quota capacity (HTTP 429), the established local re-encode override was applied per owner directive: four unused relevant files from `public/blog/` were centre-cropped (16:9, 94% of frame) and re-encoded via `sharp` to 1280×720 WebP at quality 84 with fresh alt text; provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** see the QA Gate Result under ART-384/385/386 in `ARTICLE_REGISTRY.md`.
+  - Updated Summary: tracked 641→644, published 383→386, remaining unchanged at 258, completion 59.7%→59.9%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -3171,6 +3178,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 139 | decluttering before ac servicing dubai | Cluster 08 | Published (added 2026-11-23 as ART-381 `decluttering-before-ac-servicing-dubai`; owns access preparation before an AC service or duct clean: ceiling hatches, return grilles, thermostats, outdoor condensers, room covering and collection timing) |
 | 140 | moving from dubai to another emirate | Cluster 08 | Published (added 2026-11-23 as ART-382 `moving-from-dubai-to-another-emirate`; owns the Dubai side of a move to Sharjah, Abu Dhabi or another emirate: measuring the new home, duplicate appliances, collection timing, empty handover) |
 | 141 | decluttering before black friday dubai | Cluster 08 | Published (added 2026-11-23 as ART-383 `decluttering-before-black-friday-dubai`; owns late-November sale planning: purchases matched to replaced items, the old item's exit, device wiping, packaging waste and one post-sale collection) |
+| 142 | shoe rack disposal dubai | Cluster 02 | Published (added 2026-11-24 as ART-384 `shoe-rack-and-shoe-cabinet-disposal-dubai`; owns freestanding shoe racks and tilt-out entryway shoe cabinets: emptying footwear, clearing sand from trays, unfastening wall anchors, securing tilt-out drawers and lift planning) |
+| 143 | folding table disposal dubai | Cluster 02 | Published (added 2026-11-24 as ART-385 `folding-table-disposal-dubai`; owns blow-moulded plastic, wooden and metal utility trestle tables: collapsing scissor legs, locking pins, sun-cracked resin from balcony storage, corridor transport and freight elevator clearance) |
+| 144 | paper shredder disposal dubai | Cluster 03 | Published (added 2026-11-24 as ART-386 `paper-shredder-disposal-dubai`; owns domestic and commercial document shredders: confetti and dust clearance, managing jams without prying sharp cutters, coiling cables, draining automated oil reservoirs and routing hardware to approved Dubai e-waste recovery centers) |
 
 ---
 

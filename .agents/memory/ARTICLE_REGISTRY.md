@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 383               |
-| Published Articles                                         | 383               |
+| Total Articles                                             | 386               |
+| Published Articles                                         | 386               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 383 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **119** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 383 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 386 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **122** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 386 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -433,6 +433,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-381 | decluttering before ac servicing dubai | decluttering-before-ac-servicing-dubai | C08 (supplementary) | Published | 2026-11-23 | 2026-11-23 | 1164 |
 | ART-382 | moving from dubai to another emirate | moving-from-dubai-to-another-emirate | C08 (supplementary) | Published | 2026-11-23 | 2026-11-23 | 906 |
 | ART-383 | decluttering before black friday dubai | decluttering-before-black-friday-dubai | C08 (supplementary) | Published | 2026-11-23 | 2026-11-23 | 904 |
+| ART-384 | shoe rack disposal dubai | shoe-rack-and-shoe-cabinet-disposal-dubai | C02 (supplementary) | Published | 2026-11-24 | 2026-11-24 | 986 |
+| ART-385 | folding table disposal dubai | folding-table-disposal-dubai | C02 (supplementary) | Published | 2026-11-24 | 2026-11-24 | 974 |
+| ART-386 | paper shredder disposal dubai | paper-shredder-disposal-dubai | C03 (supplementary) | Published | 2026-11-24 | 2026-11-24 | 957 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12677,6 +12680,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-383 Inline | Tied flattened cardboard beside recycling bins | Owner override, local re-encode | `dubai-apartment-bin-room-etiquette-flattened-cardboard.webp` (originally generated for ART-257) | `public/blog/decluttering-before-black-friday-dubai-flattened-cardboard.webp` | Flattened cardboard boxes tied into a bundle against a white brick wall beside grey and blue recycling bins under a recycling area sign | `decluttering-before-black-friday-dubai-flattened-cardboard.webp` |
 
 **QA Gate Result (§42) — ART-381/382/383:** The registry-aware `.qagate.cjs` run passed with 0 failures (word counts 1,164 / 906 / 904; 6 / 6 / 5 H2s and 6 FAQs each; quickAnswer 55 / 59 / 52 words; one inline image each; 0 em dashes; unique metadata, FAQ questions and image paths; every internal link resolves). The production build compiled and type-checked cleanly and generated all 450 static pages, listing all three new routes. On this Windows machine the build first failed because `node_modules` carried only Linux and wasm `sharp` binaries, so Next's bundled sharp 0.34.5 loaded the hoisted 0.35 wasm build; adding `@img/sharp-win32-x64@0.34.5` under `node_modules/next/node_modules/@img/` (local only, no `package.json` change) fixed it. `npm run images:migrate` uploaded 6, skipped 973 unchanged, failed 0 and updated the manifest to 979 verified objects.
+
+### ART-384 — shoe-rack-and-shoe-cabinet-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | shoe rack disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/shoe-rack-and-shoe-cabinet-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-24 |
+| Last Updated Date | 2026-11-24 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/shoe-rack-and-shoe-cabinet-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary entryway furniture topic with zero prior dedicated ownership for "shoe rack" or "shoe cabinet" across the ownership sources (prior occurrences were incidental hallway obstacles only). Owns emptying footwear, shaking out desert sand, releasing wall safety brackets, securing tilt-out drawers, checking swollen plinths from foyer cleaning, and lift planning. Wardrobes stay with `wardrobe-removal-dubai`; coat racks stay with `coat-rack-and-hall-tree-disposal-dubai`; shoe recycling stays with `shoe-recycling-dubai`. |
+
+### ART-385 — folding-table-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | folding table disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/folding-table-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-24 |
+| Last Updated Date | 2026-11-24 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/folding-table-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary utility furniture topic with zero prior ownership across the site. Owns blow-moulded plastic, fold-in-half banquet and utility trestle tables, retracting steel scissor legs, locking pins, sun-cracked resin from balcony storage, corridor transport and freight elevator clearance. Dining suites stay with `dining-table-removal-dubai`; massage tables stay with `massage-table-disposal-dubai`; event clearance stays with `event-waste-cleanup-dubai`. |
+
+### ART-386 — paper-shredder-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | paper shredder disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/paper-shredder-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-24 |
+| Last Updated Date | 2026-11-24 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/paper-shredder-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary electrical appliance topic with zero prior occurrences of "paper shredder" as a dedicated guide. Owns isolating domestic and commercial document shredders, clearing confetti and paper dust from bins, managing jams without prying sharp cutters, coiling cables, draining automated oil reservoirs and routing hardware to approved Dubai e-waste recovery centers. Data destruction compliance stays with `data-destruction-office-electronics-dubai`; computer hardware stays with `computer-disposal-dubai`; garden shredders stay with `garden-shredder-disposal-dubai`. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-384/385/386:** Exactly 2 images per article, 6 files total. ART-384 images were generated as original article-specific assets with the built-in image generation tool (Priority 1), converted via `sharp` to 1400×788 WebP at quality 82. For ART-385 and ART-386, after the generation model reached quota capacity (HTTP 429), the established local re-encode override was applied per owner directive: four unused relevant files from `public/blog/` were centre-cropped (16:9, 94% of frame) and re-encoded via `sharp` to 1280×720 WebP at quality 84 with fresh, descriptive alt text. An md5 check confirmed all six are unique byte streams.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-384 Featured | Freestanding wooden and metal shoe rack standing empty in an apartment entryway | Priority 1, built-in image generation | — | `public/blog/shoe-rack-and-shoe-cabinet-disposal-dubai-featured.webp` | Empty freestanding wooden and metal shoe rack in the tiled entryway of a Dubai apartment beside the entrance door | `shoe-rack-and-shoe-cabinet-disposal-dubai-featured.webp` |
+| ART-384 Inline | Wooden shoe cabinet with open tilt-out compartments resting on a moving blanket | Priority 1, built-in image generation | — | `public/blog/shoe-rack-and-shoe-cabinet-disposal-dubai-cabinet-drawers.webp` | Empty wooden shoe cabinet with open tilt-out compartments resting on a blue protective blanket in a Dubai home | `shoe-rack-and-shoe-cabinet-disposal-dubai-cabinet-drawers.webp` |
+| ART-385 Featured | Worker carrying a folding utility table tipped on its side along an apartment corridor | Owner override, local re-encode | `weekend-junk-removal-dubai-carrying-table-out.webp` | `public/blog/folding-table-disposal-dubai-featured.webp` | Worker carrying a folding utility table tipped on its side along an apartment corridor beside protective wrapping | `folding-table-disposal-dubai-featured.webp` |
+| ART-385 Inline | Two workers preparing a folded utility table with protective wrap on a tiled floor | Owner override, local re-encode | `protecting-floors-during-furniture-removal-wrapping-table.webp` | `public/blog/folding-table-disposal-dubai-folded-prep.webp` | Two workers preparing a folded utility table with protective plastic wrap on a tiled floor before removal | `folding-table-disposal-dubai-folded-prep.webp` |
+| ART-386 Featured | Office storeroom clearing area with electrical appliances, shredders and sorting zones | Owner override, local re-encode | `office-storeroom-clearance-dubai-sorting-zones.webp` | `public/blog/paper-shredder-disposal-dubai-featured.webp` | Office storeroom clearing area with electrical appliances, shredders, archive boxes and discard bags organized into sorting zones | `paper-shredder-disposal-dubai-featured.webp` |
+| ART-386 Inline | Top control panel and paper feed slot of an electronic document machine | Owner override, local re-encode | `data-destruction-office-electronics-dubai-printer-panel.webp` | `public/blog/paper-shredder-disposal-dubai-control-panel.webp` | Top control panel and paper feed slot of an office electronic document machine with power switch and indicator lights | `paper-shredder-disposal-dubai-control-panel.webp` |
+
+**QA Gate Result (§42) — ART-384/385/386:** The registry-aware `.qagate.cjs` run passed with 0 failures (word counts 986 / 974 / 957; 6 H2s and 6 FAQs each; quickAnswer 54 / 49 / 54 words; one inline image each; 0 em dashes; 0 banned filler words; unique metadata, FAQ questions and image paths; every internal link resolves).
 
 ## Notable Findings
 
