@@ -20065,7 +20065,7 @@ const foldingTableDisposalDubai: BlogPost = {
     "Prepare an old folding utility table or banquet trestle table for disposal in Dubai. Lock legs into clips, inspect latches and arrange furniture pickup.",
   featuredImage: "/blog/folding-table-disposal-dubai-featured.webp",
   featuredImageAlt:
-    "Worker carrying a folding utility table tipped on its side along an apartment corridor beside protective wrapping",
+    "Man in a red jumper carrying a wooden table on its side while a woman holds a basket of cushions by the doorway",
   category: "Furniture Removal",
   tags: [
     "folding table disposal Dubai",
@@ -20177,7 +20177,7 @@ const foldingTableDisposalDubai: BlogPost = {
     {
       kind: "image",
       src: "/blog/folding-table-disposal-dubai-folded-prep.webp",
-      alt: "Two workers preparing a folded utility table with protective plastic wrap on a tiled floor before removal",
+      alt: "Two people in aprons draping clear plastic sheeting over a standing table on a dark tiled floor",
       caption:
         "Wrapping folded tables prevents pinch points and protects corridor walls when navigating tower lifts.",
     },
@@ -20309,7 +20309,7 @@ const paperShredderDisposalDubai: BlogPost = {
     "Dispose of an old paper shredder in Dubai safely. Empty confetti bins, coil power cords, keep cutter heads closed and arrange electrical collection.",
   featuredImage: "/blog/paper-shredder-disposal-dubai-featured.webp",
   featuredImageAlt:
-    "Office storeroom clearing area with electrical appliances, shredders, archive boxes and discard bags organized into sorting zones",
+    "Office items sorted on a floor with coloured markers: archive boxes, computers and a printer, stationery, shelving and bin bags",
   category: "Appliance Removal",
   tags: [
     "paper shredder disposal Dubai",
@@ -20423,7 +20423,7 @@ const paperShredderDisposalDubai: BlogPost = {
     {
       kind: "image",
       src: "/blog/paper-shredder-disposal-dubai-control-panel.webp",
-      alt: "Top control panel and paper feed slot of an office electronic document machine with power switch and indicator lights",
+      alt: "Close-up of a tilted touchscreen control panel on an office printer or copier",
       caption:
         "Leaving the cutter housing intact keeps steel blades safe while motors and wiring are directed to e-waste recycling.",
     },
