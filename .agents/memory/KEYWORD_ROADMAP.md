@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 644                                                                                                |
-| Published                                                | 386                                                                                                |
+| Total tracked keywords                                   | 647                                                                                                |
+| Published                                                | 389                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 59.9%                                                                                              |
+| Completion percentage                                    | 60.1%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 386 ÷ 644. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-24.
+Completion % = Published ÷ (Published + Remaining) = 389 ÷ 647. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-25.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2913,6 +2913,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** see the QA Gate Result under ART-384/385/386 in `ARTICLE_REGISTRY.md`.
   - Updated Summary: tracked 641→644, published 383→386, remaining unchanged at 258, completion 59.7%→59.9%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-11-25** — Published supplementary ART-387 `electric-scooter-disposal-dubai`, ART-388 `portable-air-cooler-disposal-dubai` and ART-389 `foosball-and-games-table-disposal-dubai`, added as Published Keywords rows #145–#147.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close disposal variants across all 386 existing articles, service pages, area pages and the registry. "Electric scooter", "e-scooter", "air cooler", "foosball", "air hockey" and "ping-pong table" had zero prior dedicated ownership at title, slug, tag or heading levels.
+  - **Distinct intent:** ART-387 owns lithium-ion battery inspection, under-deck swelling checks, stem folding, charger grouping and tower service-lift rules; loose batteries and pedal bikes keep their own guides. ART-388 owns evaporative vs. refrigerant distinction, reservoir draining, honeycomb pad drying and sun-baked castors; split/window ACs, fans and dehumidifiers remain separate. ART-389 owns securing steel player rods, unplugging air-hockey blowers, locking folding ping-pong hinges and leg detachment for villa stairs or service lifts; slate-bed pool tables and folding utility tables remain separate.
+  - **Images:** exactly 2 per article, 6 total. ART-387 (both images) and ART-388 Featured were generated as original assets via `image-generator` (Priority 1) and converted via `sharp` to 1400×788 WebP at quality 82. After the image-generation model hit its quota limit (HTTP 429) and outbound `curl` to stock hosts returned "Source is unreachable", the established local re-encode override was applied for ART-388 Inline and ART-389 (both images), centre-cropped (16:9, 94% of frame) and re-encoded via `sharp` to 1280×720 WebP at quality 84; provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** see the QA Gate Result under ART-387/388/389 in `ARTICLE_REGISTRY.md`.
+  - Updated Summary: tracked 644→647, published 386→389, remaining unchanged at 258, completion 59.9%→60.1%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -3181,6 +3188,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 142 | shoe rack disposal dubai | Cluster 02 | Published (added 2026-11-24 as ART-384 `shoe-rack-and-shoe-cabinet-disposal-dubai`; owns freestanding shoe racks and tilt-out entryway shoe cabinets: emptying footwear, clearing sand from trays, unfastening wall anchors, securing tilt-out drawers and lift planning) |
 | 143 | folding table disposal dubai | Cluster 02 | Published (added 2026-11-24 as ART-385 `folding-table-disposal-dubai`; owns blow-moulded plastic, wooden and metal utility trestle tables: collapsing scissor legs, locking pins, sun-cracked resin from balcony storage, corridor transport and freight elevator clearance) |
 | 144 | paper shredder disposal dubai | Cluster 03 | Published (added 2026-11-24 as ART-386 `paper-shredder-disposal-dubai`; owns domestic and commercial document shredders: confetti and dust clearance, managing jams without prying sharp cutters, coiling cables, draining automated oil reservoirs and routing hardware to approved Dubai e-waste recovery centers) |
+| 145 | electric scooter disposal dubai | Cluster 03 | Published (added 2026-11-25 as ART-387 `electric-scooter-disposal-dubai`; owns lithium-ion battery inspection, under-deck swelling checks, stem folding, charger grouping and tower service-lift rules) |
+| 146 | portable air cooler disposal dubai | Cluster 03 | Published (added 2026-11-25 as ART-388 `portable-air-cooler-disposal-dubai`; owns evaporative vs. refrigerant distinction, reservoir draining, honeycomb pad drying and sun-baked castors) |
+| 147 | foosball and games table disposal dubai | Cluster 02 | Published (added 2026-11-25 as ART-389 `foosball-and-games-table-disposal-dubai`; owns securing protruding steel player rods, unplugging air-hockey blowers, locking folding ping-pong hinges and leg detachment) |
 
 ---
 

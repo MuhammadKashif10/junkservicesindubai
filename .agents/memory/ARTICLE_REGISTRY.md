@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 386               |
-| Published Articles                                         | 386               |
+| Total Articles                                             | 389               |
+| Published Articles                                         | 389               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 386 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **122** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 386 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 389 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **125** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 389 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -436,6 +436,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-384 | shoe rack disposal dubai | shoe-rack-and-shoe-cabinet-disposal-dubai | C02 (supplementary) | Published | 2026-11-24 | 2026-11-24 | 986 |
 | ART-385 | folding table disposal dubai | folding-table-disposal-dubai | C02 (supplementary) | Published | 2026-11-24 | 2026-11-24 | 974 |
 | ART-386 | paper shredder disposal dubai | paper-shredder-disposal-dubai | C03 (supplementary) | Published | 2026-11-24 | 2026-11-24 | 957 |
+| ART-387 | electric scooter disposal dubai | electric-scooter-disposal-dubai | C03 (supplementary) | Published | 2026-11-25 | 2026-11-25 | 846 |
+| ART-388 | portable air cooler disposal dubai | portable-air-cooler-disposal-dubai | C03 (supplementary) | Published | 2026-11-25 | 2026-11-25 | 826 |
+| ART-389 | foosball and games table disposal dubai | foosball-and-games-table-disposal-dubai | C02 (supplementary) | Published | 2026-11-25 | 2026-11-25 | 777 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12741,6 +12744,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-386 Inline | Touchscreen control panel on an office printer or copier | Owner override, local re-encode | `data-destruction-office-electronics-dubai-printer-panel.webp` | `public/blog/paper-shredder-disposal-dubai-control-panel.webp` | Close-up of a tilted touchscreen control panel on an office printer or copier | `paper-shredder-disposal-dubai-control-panel.webp` |
 
 **QA Gate Result (§42) — ART-384/385/386:** The registry-aware `.qagate.cjs` run passed with 0 failures (word counts 986 / 974 / 957; 6 H2s and 6 FAQs each; quickAnswer 54 / 49 / 54 words; one inline image each; 0 em dashes; 0 banned filler words; unique metadata, FAQ questions and image paths; every internal link resolves).
+
+### ART-387 — electric-scooter-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | electric scooter disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/electric-scooter-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-25 |
+| Last Updated Date | 2026-11-25 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/electric-scooter-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary personal-mobility e-waste topic with zero prior title, slug, tag or heading ownership across the site. Owns lithium-ion battery inspection, under-deck swelling checks, stem folding, charger grouping, apartment service-lift rules and e-waste recovery. Loose cells stay with `battery-disposal-dubai`; pedal bikes stay with `bicycle-disposal-dubai`; general e-waste rules stay with `how-to-dispose-of-electronics-legally-in-dubai`. |
+
+### ART-388 — portable-air-cooler-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | portable air cooler disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/portable-air-cooler-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-25 |
+| Last Updated Date | 2026-11-25 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/portable-air-cooler-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary cooling appliance topic with zero prior title, slug, tag or heading ownership (one incidental list mention only). Owns evaporative vs. refrigerant distinction, reservoir draining, honeycomb pad drying, sun-damaged castors and terrace/balcony access. Split/window AC units stay with `air-conditioner-removal-dubai`; fans stay with `pedestal-and-tower-fan-disposal-dubai`; dehumidifiers stay with `dehumidifier-disposal-dubai`. |
+
+### ART-389 — foosball-and-games-table-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | foosball and games table disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/foosball-and-games-table-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-25 |
+| Last Updated Date | 2026-11-25 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/foosball-and-games-table-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary games-room furniture topic with zero prior occurrences of foosball, air hockey or ping-pong tables across the site. Owns securing protruding steel player rods, unplugging air-hockey blowers, locking folding ping-pong hinges, leg detachment for villa stairs or service lifts and material separation. Slate-bed billiards tables stay with `pool-table-removal-dubai`; utility trestles stay with `folding-table-disposal-dubai`. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-387/388/389:** Exactly 2 images per article, 6 files total. ART-387 (both images) and ART-388 Featured were generated as original article-specific assets with the built-in `image-generator` subagent (Priority 1), visually inspected and converted via `sharp` to 1400×788 WebP at quality 82. After the image-generation model hit its quota limit (HTTP 429, 4h58m reset) and outbound `curl` to stock hosts returned "Source is unreachable", the established local re-encode override was applied for ART-388 Inline and ART-389 (both images): three relevant files from `public/blog/` were centre-cropped (16:9, 94% of frame) and re-encoded via `sharp` to 1280×720 WebP at quality 84 with fresh, descriptive alt text. An md5 check confirmed all six are unique byte streams.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-387 Featured | Unbranded black electric kick scooter leaning against a white wall in a bright Dubai apartment entryway with its coiled charger on the tiled floor | Priority 1, built-in image generation | — | `public/blog/electric-scooter-disposal-dubai-featured.webp` | Unbranded black electric kick scooter leaning against a white wall in a bright Dubai apartment entryway with its coiled charger on the tiled floor | `electric-scooter-disposal-dubai-featured.webp` |
+| ART-387 Inline | Matte black folded electric scooter on a concrete garage floor next to a detached lithium battery pack and coiled power brick | Priority 1, built-in image generation | — | `public/blog/electric-scooter-disposal-dubai-folded-frame.webp` | Matte black folded electric scooter resting on a concrete garage floor next to a detached lithium battery pack and coiled power brick | `electric-scooter-disposal-dubai-folded-frame.webp` |
+| ART-388 Featured | White and grey freestanding portable evaporative air cooler on a stone-tiled Dubai villa terrace beside glass sliding doors with its power cord coiled on top | Priority 1, built-in image generation | — | `public/blog/portable-air-cooler-disposal-dubai-featured.webp` | White and grey freestanding portable evaporative air cooler on a stone-tiled Dubai villa terrace beside glass sliding doors with its power cord coiled on top | `portable-air-cooler-disposal-dubai-featured.webp` |
+| ART-388 Inline | White portable cooling unit on a tiled floor with its clear plastic water tank removed and mesh rear filter leaning beside it | Owner override, local re-encode | `dehumidifier-disposal-dubai-empty-tank.webp` | `public/blog/portable-air-cooler-disposal-dubai-drained-tank.webp` | White portable cooling unit on a tiled floor with its clear plastic water tank removed and mesh rear filter leaning beside it | `portable-air-cooler-disposal-dubai-drained-tank.webp` |
+| ART-389 Featured | Wooden games table standing in a bright Dubai villa games room with glass doors overlooking the pool and skyline | Owner override, local re-encode | `pool-table-removal-dubai-featured.webp` | `public/blog/foosball-and-games-table-disposal-dubai-featured.webp` | Wooden games table standing in a bright Dubai villa games room with glass doors overlooking the pool and skyline | `foosball-and-games-table-disposal-dubai-featured.webp` |
+| ART-389 Inline | Detached wooden table legs stacked neatly on top of a dismantled wooden tabletop with tools nearby | Owner override, local re-encode | `how-to-disassemble-furniture-before-disposal-dubai-stacked-panels.webp` | `public/blog/foosball-and-games-table-disposal-dubai-folded-legs.webp` | Detached wooden table legs stacked neatly on top of a dismantled wooden tabletop with tools nearby | `foosball-and-games-table-disposal-dubai-folded-legs.webp` |
+
+**QA Gate Result (§42) — ART-387/388/389:** The registry-aware `.qagate.cjs` run passed with 0 failures (word counts 846 / 839 / 777; 5 H2s and 6 FAQs each; quickAnswer 51 / 53 / 49 words; one inline image each; 0 em dashes; 0 banned filler words; unique metadata, FAQ questions and image paths; every internal link resolves). Production build (`NODE_OPTIONS="--max-old-space-size=4096" npm run build`) compiled, type-checked and generated all 456 static pages cleanly, including all three new blog routes.
 
 ## Notable Findings
 

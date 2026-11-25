@@ -20539,7 +20539,663 @@ const paperShredderDisposalDubai: BlogPost = {
   ],
 };
 
+export const electricScooterDisposalDubai: BlogPost = {
+  slug: "electric-scooter-disposal-dubai",
+  title: "Electric Scooter Disposal Dubai: Battery Safety and Pickup",
+  excerpt:
+    "How to inspect the lithium battery, fold the frame and arrange safe electric scooter disposal from a Dubai apartment or villa.",
+  seoTitle: "Electric Scooter Disposal Dubai | Battery & Frame Guide",
+  seoDescription:
+    "Dispose of an old electric scooter safely in Dubai. Check the lithium battery, isolate damaged cells, fold the stem and book licensed e-waste pickup.",
+  featuredImage: "/blog/electric-scooter-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Unbranded black electric kick scooter leaning against a white wall in a bright Dubai apartment entryway with its coiled charger on the tiled floor",
+  category: "Appliance Disposal",
+  tags: [
+    "electric scooter disposal Dubai",
+    "e-scooter recycling Dubai",
+    "e-scooter battery removal",
+    "personal mobility disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-25",
+  updatedAt: "2026-11-25",
+  intro:
+    "An out-of-service electric scooter takes up hallway space and cannot go into an apartment bin room or kerbside skip because of its lithium-ion battery pack. Checking the battery casing, securing the folding latch and gathering the charger keeps the unit safe to carry through lifts and loading bays. This guide explains how to prepare an e-scooter for collection in Dubai.",
+  quickAnswer:
+    "Electric scooter disposal in Dubai requires keeping the unit out of household bin chutes because lithium-ion cells can ignite if crushed. Switch the scooter off, inspect the deck for battery swelling, fold and lock the stem, and gather the charger. Intact units join e-waste collection, while damaged batteries need specialist handling.",
+  body: [
+    { kind: "h2", text: "Why Electric Scooters Cannot Go in Building Bins" },
+    {
+      kind: "p",
+      spans: [
+        "High-rise towers in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        " use compactors and enclosed waste rooms for daily household rubbish. When a lithium-ion battery inside a scooter deck is punctured or crushed by a compactor plate, it can vent toxic fumes and start a fast-burning fire.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Even a scooter that no longer turns on still holds residual charge inside its cells. Routing the frame through ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        " and approved e-waste channels keeps batteries out of general waste streams while allowing aluminium frames, copper motor windings and wiring to be recovered.",
+      ],
+    },
+    { kind: "h2", text: "Check the Battery Condition Before Moving the Scooter" },
+    {
+      kind: "p",
+      spans: [
+        "Heat from balconies, car boots or unshaded villa porches in Dubai can stress older lithium packs. Before anyone lifts the scooter into a service lift or van, inspect the under-deck battery housing and charging port.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Condition", "What to look for", "Next step"],
+      rows: [
+        [
+          "Intact battery",
+          "Flat deck plate, no odour, no heat, no swelling",
+          "Leave battery installed and book standard e-waste pickup",
+        ],
+        [
+          "Removable pack",
+          "Slide-out stem or deck battery with clean terminals",
+          "Tape terminals and keep beside the folded frame",
+        ],
+        [
+          "Swollen or leaking pack",
+          "Bulging deck cover, sweet chemical smell, corrosion",
+          "Do not charge or puncture; disclose before collection",
+        ],
+        [
+          "Frame without battery",
+          "Battery already removed by a repair shop",
+          "Send the rolling chassis with metal and electronics pickup",
+        ],
+      ],
+      caption: "Battery condition decides whether a scooter travels as standard e-waste or needs specialist cell handling.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the battery is swollen, cracked or smells sweet or metallic, move the scooter onto a non-flammable tiled balcony or garage floor away from curtains and furniture. For loose cells and power bricks, our ",
+        { text: "battery disposal guide", href: "/blog/battery-disposal-dubai" },
+        " covers safe terminal taping and separation.",
+      ],
+    },
+    { kind: "h2", text: "How to Prepare an Electric Scooter for Collection" },
+    {
+      kind: "image",
+      src: "/blog/electric-scooter-disposal-dubai-folded-frame.webp",
+      alt: "Matte black folded electric scooter resting on a concrete garage floor next to a detached lithium battery pack and coiled power brick",
+      caption:
+        "Folding the stem and grouping the charger with the frame prevents handlebar snags in corridors and lifts.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Power the scooter down completely and unplug the charger from the wall socket.",
+        "Unlink any paired mobile app and remove phone holders, baskets, locks or lights you want to keep.",
+        "Fold the steering stem down and engage the rear mudguard hook or latch so it stays closed.",
+        "Coil the power brick and charging cable neatly and tape or bag them together.",
+        "Photograph the whole scooter, including any damaged tyres or deck cracks, for access planning.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Do not try to pry open a sealed under-deck battery compartment with screwdrivers or kitchen knives. Leaving an intact pack inside its metal housing protects the cells during transit.",
+      ],
+    },
+    { kind: "h2", text: "Apartment vs. Villa Collection Logistics in Dubai" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "High-rise apartments",
+          text: "Many towers in Business Bay and Dubai Marina do not allow e-scooters in passenger lifts, so confirm service-lift access and loading-bay parking before the crew arrives.",
+        },
+        {
+          label: "Villas and townhouses",
+          text: "Units stored in garages or garden sheds in Arabian Ranches or Al Furjan can be rolled straight to the driveway once deflated tyres and loose kickstands are checked.",
+        },
+        {
+          label: "Office and fleet clearances",
+          text: "Shared staff scooters or multiple broken units from a commercial premises are grouped on pallets or trolleys for single-trip e-waste collection.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you are also clearing a pedal bike or helmet rack from the same storeroom, see our ",
+        { text: "bicycle disposal guide", href: "/blog/bicycle-disposal-dubai" },
+        " so non-powered frames are sorted alongside the scooter.",
+      ],
+    },
+    { kind: "h2", text: "What Happens to Retired Electric Scooters" },
+    {
+      kind: "ul",
+      items: [
+        "Working scooters in clean condition may be tested and passed on for reuse or refurbishment.",
+        "Lithium-ion battery packs are separated from the chassis at licensed facilities for cell recovery.",
+        "Aluminium stems, steel axles and copper stator coils from hub motors go into metal recycling.",
+        "Worn rubber tyres, grips and plastic deck trim are sorted out before smelting.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For broader rules on routing powered devices responsibly in the emirate, read ",
+        { text: "how to dispose of electronics legally in Dubai", href: "/blog/how-to-dispose-of-electronics-legally-in-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Never place an electric scooter or its battery inside a residential bin chute or compactor room.",
+    "Inspect the under-deck housing for swelling, heat or chemical odours before moving the unit.",
+    "Fold and lock the stem, remove personal accessories and keep the charger with the scooter.",
+    "Leave sealed battery packs inside the frame rather than prying the deck open with tools.",
+    "Confirm service-lift rules in apartment towers so crews can wheel the unit straight to the van.",
+  ],
+  faqs: [
+    {
+      q: "Can I leave a broken electric scooter next to my apartment building's rubbish bins?",
+      a: "No. Building waste rooms are for bagged household rubbish, and e-scooters contain lithium-ion batteries that pose a fire risk if loaded into compacting trucks. Book a dedicated e-waste or junk collection instead.",
+    },
+    {
+      q: "Should I remove the battery from my electric scooter before pickup?",
+      a: "No, leave built-in batteries sealed inside the deck unless your scooter has a manufacturer-designed slide-out pack. Opening a sealed casing with hand tools risks puncturing the cells.",
+    },
+    {
+      q: "Will a junk removal crew take an electric scooter with a flat tyre or snapped stem?",
+      a: "Yes. Crews carry folded or broken scooters out using trolleys or protective blankets even when the tyres are flat or the folding latch no longer locks.",
+    },
+    {
+      q: "What if the e-scooter battery is swollen or damaged?",
+      a: "Stop charging it immediately, keep it on a tiled surface away from heat or flammable items, and tell the collection team about the swelling when you book so they can plan safe handling.",
+    },
+    {
+      q: "Do I need to include the charger when disposing of an electric scooter?",
+      a: "Yes, include the charger and power cord if you no longer need them. Power bricks count as e-waste and are recycled alongside the scooter's motor and wiring.",
+    },
+    {
+      q: "Can you collect multiple broken scooters from a Dubai villa or office?",
+      a: "Yes. Whether you have one family scooter in a villa garage or several retired staff scooters at an office, crews collect single units or bulk loads in one visit.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An unused electric scooter is straightforward to clear once the battery is checked, the stem is folded and the charger is packed beside it. Routing it through ",
+      { text: "appliance disposal in Dubai", href: "/services/appliance-disposal-dubai" },
+      " keeps lithium cells out of general waste and frees up your entryway or balcony safely.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of your electric scooter and its battery condition to Schedule a Pickup anywhere in Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "battery-disposal-dubai",
+    "bicycle-disposal-dubai",
+    "how-to-dispose-of-electronics-legally-in-dubai",
+  ],
+};
+
+export const portableAirCoolerDisposalDubai: BlogPost = {
+  slug: "portable-air-cooler-disposal-dubai",
+  title: "Portable Air Cooler Disposal Dubai: Draining and Collection",
+  excerpt:
+    "How to drain the water tank, dry the honeycomb pads and prepare a portable evaporative air cooler for pickup in Dubai.",
+  seoTitle: "Portable Air Cooler Disposal Dubai | Draining & Pickup",
+  seoDescription:
+    "Prepare a portable evaporative air cooler for disposal in Dubai. Drain the tank, dry cooling pads, coil the cord and arrange appliance collection.",
+  featuredImage: "/blog/portable-air-cooler-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "White and grey freestanding portable evaporative air cooler on a stone-tiled Dubai villa terrace beside glass sliding doors with its power cord coiled on top",
+  category: "Appliance Disposal",
+  tags: [
+    "portable air cooler disposal Dubai",
+    "evaporative cooler removal",
+    "desert cooler pickup Dubai",
+    "cooling appliance disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-25",
+  updatedAt: "2026-11-25",
+  intro:
+    "Portable evaporative air coolers are common on Dubai villa terraces, balconies and covered patios, but their large water reservoirs and damp honeycomb pads make them messy to move once retired. Draining the tank, drying the pads and securing loose castors prevents dirty water from spilling across marble floors or lift lobbies. This guide walks through safe preparation and collection.",
+  quickAnswer:
+    "Portable air cooler disposal in Dubai starts by unplugging the unit, pulling the bottom drain plug to empty the water reservoir, and letting the honeycomb cooling pads dry. Wipe mineral scale, tape the remote or loose ice packs, and confirm the castors roll smoothly. Crews then collect the dry unit as electrical waste.",
+  body: [
+    { kind: "h2", text: "Evaporative Air Coolers vs. Portable AC Units" },
+    {
+      kind: "p",
+      spans: [
+        "A portable air cooler (often called a desert cooler or swamp cooler) cools air using a fan, a water pump and damp honeycomb pads. Unlike a split AC or refrigerant-based portable air conditioner, it contains no compressor or refrigerant gas, only a fan motor, pump, circuit board and plastic water tank.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you are retiring a refrigerant-based unit or a wall-mounted split system instead, follow our ",
+        { text: "air conditioner removal guide", href: "/blog/air-conditioner-removal-dubai" },
+        ". Standard evaporative coolers go straight through ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        " once they are empty and dry.",
+      ],
+    },
+    { kind: "h2", text: "Drain the Tank and Dry the Cooling Pads" },
+    {
+      kind: "p",
+      spans: [
+        "Even a cooler that has sat unused on a balcony in ",
+        { text: "JVC", href: "/areas/jvc" },
+        " or ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " often holds stale water, desert dust and hard-water scale at the bottom of its reservoir. Tilting a half-full cooler in a lift or hallway spills murky water onto carpets and stone tiles.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/portable-air-cooler-disposal-dubai-drained-tank.webp",
+      alt: "White portable cooling unit on a tiled floor with its clear plastic water tank removed and mesh rear filter leaning beside it",
+      caption:
+        "Emptying the reservoir and letting the rear filter dry stops leaks in corridors and service lifts.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Unplug the cooler from the wall socket and switch off any timer or remote control.",
+        "Wheel the unit over a balcony floor drain, bathroom drain or garden lawn before opening the lower drain plug.",
+        "Pull out removable tank drawers and pour out remaining water, dust sludge and reusable ice packs.",
+        "Leave the rear mesh cover or honeycomb cooling pads open to air-dry for a few hours so they do not drip.",
+        "Reinstall the dry tank and rear grille so nothing rattles or drops out during the carry.",
+      ],
+    },
+    { kind: "h2", text: "Check Unit Size, Castors and Access" },
+    {
+      kind: "table",
+      headers: ["Cooler type", "Typical weight dry", "Preparation note"],
+      rows: [
+        [
+          "Compact indoor cooler (10–20 L)",
+          "7–12 kg",
+          "Empty drawer tank and coil the cord around the rear hooks",
+        ],
+        [
+          "Tall tower air cooler",
+          "8–14 kg",
+          "Secure oscillating louvres and tape the remote to the top panel",
+        ],
+        [
+          "Large patio desert cooler (40–70 L)",
+          "18–30 kg",
+          "Check brittle plastic castors and measure villa gate or lift width",
+        ],
+        [
+          "Commercial drum cooler",
+          "30–45 kg",
+          "Confirm two-person lift and loading-bay clearance before pickup",
+        ],
+      ],
+      caption: "Large outdoor coolers are bulky rather than heavy once the water is drained.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Sun exposure on uncovered terraces in ",
+        { text: "Dubai South", href: "/areas/dubai-south" },
+        " or ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " makes plastic shells and castor wheels brittle over time. Tell the collection team if a wheel has snapped or the body is cracked so they bring a flat trolley instead of rolling it across your tiles.",
+      ],
+    },
+    { kind: "h2", text: "Sorting Accessories and Related Cooling Appliances" },
+    {
+      kind: "ul",
+      items: [
+        "Remove AA or coin-cell batteries from the remote control before bagging the remote.",
+        "Empty thawed gel ice packs from the top ice tray if they are split or leaking.",
+        "Leave the internal water pump and float valve inside the unit; they are handled during e-waste dismantling.",
+        "Group any broken oscillating fans or dehumidifiers from the same storeroom for one combined pickup.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you are also clearing a standing fan or a room dehumidifier, our guides on ",
+        { text: "pedestal and tower fan disposal", href: "/blog/pedestal-and-tower-fan-disposal-dubai" },
+        " and ",
+        { text: "dehumidifier disposal", href: "/blog/dehumidifier-disposal-dubai" },
+        " explain how those units are prepared and sorted.",
+      ],
+    },
+    { kind: "h2", text: "Where Old Portable Air Coolers Go" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Apartments and balconies",
+          text: "Compact coolers from towers in JVC or Business Bay are wheeled via the service lift after draining so no water marks lobby floors.",
+        },
+        {
+          label: "Villas and shaded patios",
+          text: "Larger 40–70 L desert coolers in Arabian Ranches or The Springs are carried through garden gates or garages once the reservoir is empty.",
+        },
+        {
+          label: "Cafes and commercial terraces",
+          text: "High-capacity drum coolers from hospitality patios are scheduled around off-peak loading-bay windows and routed to commercial e-waste recovery.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Working units with clean pads and intact pumps are set aside for reuse where possible. Non-working coolers are routed to e-waste processors that strip the copper fan motor, submerged pump, power cable and control board while separating rigid polypropylene housings for recycling.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Drain the water tank over a floor drain or garden before moving a portable air cooler.",
+    "Let damp honeycomb pads air-dry so stale water does not drip in hallways or service lifts.",
+    "Coil the power cord, remove remote batteries and check whether sun-baked castors still roll.",
+    "Evaporative coolers have no refrigerant gas, making them simpler to route than portable AC units.",
+    "Combine coolers with old fans or small appliances in one collection visit.",
+  ],
+  faqs: [
+    {
+      q: "Do portable air coolers contain refrigerant gas like an air conditioner?",
+      a: "No. Evaporative air coolers use water, a submersible pump and a fan rather than a compressor or chemical refrigerant, so they do not require refrigerant recovery before disposal.",
+    },
+    {
+      q: "What should I do if the drain plug at the bottom of my air cooler is stuck?",
+      a: "If the rubber bung or cap will not twist open, use a cup or small jug to bail water out of the top ice tray or removable drawer, then tilt the unit gently outdoors over a drain.",
+    },
+    {
+      q: "Can I throw a small portable air cooler into a Dubai apartment bin chute?",
+      a: "No. Even compact air coolers are electrical appliances with motors, wiring and circuit boards that belong in e-waste collection rather than household waste chutes.",
+    },
+    {
+      q: "Do I need to remove the honeycomb cooling pads before collection?",
+      a: "No, keep the pads inside the rear frame unless they are crumbling and dropping debris. Letting them dry for a few hours with the rear cover open is enough.",
+    },
+    {
+      q: "What happens if the plastic wheels on my patio cooler are broken?",
+      a: "Let the crew know when you book. They will carry the unit or wheel it out on a padded dolly so broken castors do not scratch indoor tiles or timber floors.",
+    },
+    {
+      q: "Can you collect a large commercial desert cooler from a cafe terrace or warehouse?",
+      a: "Yes. Crews collect oversized outdoor coolers from villa gardens, cafe patios and commercial premises across Dubai once the reservoir is drained.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Draining the tank and drying the pads turns an awkward, drippy appliance into a clean, light unit ready for ",
+      { text: "junk removal in Dubai", href: "/services/junk-removal-dubai" },
+      ". Once the cord is coiled and the castors are checked, a single pickup clears the terrace or balcony cleanly.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us a photo of your drained portable air cooler and your Dubai location to Book a Pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Dubai South", slug: "dubai-south" },
+  ],
+  relatedArticles: [
+    "pedestal-and-tower-fan-disposal-dubai",
+    "dehumidifier-disposal-dubai",
+    "air-conditioner-removal-dubai",
+  ],
+};
+
+export const foosballAndGamesTableDisposalDubai: BlogPost = {
+  slug: "foosball-and-games-table-disposal-dubai",
+  title: "Foosball and Games Table Disposal Dubai: Safe Removal",
+  excerpt:
+    "How to secure steel rods, detach legs and remove a foosball, air hockey or ping-pong table from a Dubai villa or apartment.",
+  seoTitle: "Foosball & Games Table Disposal Dubai | Safe Removal",
+  seoDescription:
+    "Remove a foosball, air hockey or ping-pong table in Dubai. Secure steel rods, detach legs, protect stairwells and schedule bulky furniture collection.",
+  featuredImage: "/blog/foosball-and-games-table-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Wooden games table standing in a bright Dubai villa games room with glass doors overlooking the pool and skyline",
+  category: "Furniture Removal",
+  tags: [
+    "foosball table disposal Dubai",
+    "games table removal Dubai",
+    "air hockey table disposal",
+    "ping pong table removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-25",
+  updatedAt: "2026-11-25",
+  intro:
+    "Foosball, air hockey and table tennis tables are built to stay rigid during fast play, which makes them awkward to angle down villa stairs or into apartment service lifts. Protruding steel player rods, blower power cords and wide folding tops can dent drywall if they are not secured before the carry. This guide covers safe preparation and removal across Dubai.",
+  quickAnswer:
+    "Foosball and games table disposal in Dubai requires gathering loose balls and paddles, tying or removing protruding steel foosball rods, unplugging air-hockey blowers, and detaching legs where needed for stair or lift turns. Measure doorways first and book a two-person furniture removal crew to carry and sort the materials.",
+  body: [
+    { kind: "h2", text: "Why Games Tables Need Different Handling from Slate Tables" },
+    {
+      kind: "p",
+      spans: [
+        "Most home foosball tables, air hockey tables and indoor ping-pong tables are built from MDF, laminated particleboard, hollow steel legs and plastic or metal hardware rather than heavy natural stone. If you are clearing a slate-bed billiards table, use our dedicated ",
+        { text: "pool table removal guide", href: "/blog/pool-table-removal-dubai" },
+        " instead.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The main hazard with a games table is geometry rather than extreme weight. Eight steel rods sticking out of a foosball cabinet add over half a metre to its width, while an unfolded table tennis top cannot pass through a standard Dubai villa bedroom door.",
+      ],
+    },
+    { kind: "h2", text: "Preparing Each Type of Games Table" },
+    {
+      kind: "table",
+      headers: ["Table type", "Main obstacle", "Preparation before pickup"],
+      rows: [
+        [
+          "Foosball table",
+          "Protruding steel player rods",
+          "Push rods inward and tie handles together, or slide rods out if designed",
+        ],
+        [
+          "Air hockey table",
+          "Under-table blower motor and power cord",
+          "Unplug cord, tape it to the frame and collect pucks and strikers",
+        ],
+        [
+          "Folding ping-pong table",
+          "Spring hinges and wide halves",
+          "Lock both halves upright with safety latches and lock castor brakes",
+        ],
+        [
+          "Multi-game combo table",
+          "Stacked reversible tops",
+          "Lift off loose tops and stack them flat beside the main cabinet",
+        ],
+      ],
+      caption: "Securing moving parts stops sudden shifts when tilting the cabinet through doorways.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Clear the top surface and ball-return pockets completely before anyone tilts the cabinet. Loose foosballs, air hockey pucks and wooden paddles fall out mid-carry and create slip hazards on marble stairs.",
+      ],
+    },
+    { kind: "h2", text: "Detaching Legs and Securing Hardware" },
+    {
+      kind: "image",
+      src: "/blog/foosball-and-games-table-disposal-dubai-folded-legs.webp",
+      alt: "Detached wooden table legs stacked neatly on top of a dismantled wooden tabletop with tools nearby",
+      caption:
+        "Removing bolt-on legs turns a wide games cabinet into a flat box that clears tight hallway turns.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Measure the cabinet width, door frames, stairwell landings and service lift depth.",
+        "Empty ball chutes, score counters, cup holders and under-table storage shelves.",
+        "Unplug any air-hockey blower or electronic scoreboard and coil the cable against the underside.",
+        "Tie foosball rods in place with zip ties or twine so they do not slide out when the table is tilted on its side.",
+        "Unbolt detachable legs only if the assembled table cannot clear a doorway or lift turn, and bag the bolts.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For general guidance on unbolting flat-pack joints without stripping threads, see ",
+        { text: "how to disassemble furniture before disposal", href: "/blog/how-to-disassemble-furniture-before-disposal-dubai" },
+        ". You can also pair a games-room clear-out with ",
+        { text: "folding table disposal", href: "/blog/folding-table-disposal-dubai" },
+        " if utility trestles are leaving at the same time.",
+      ],
+    },
+    { kind: "h2", text: "Moving Games Tables Out of Dubai Villas and Apartments" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Villa basements and first floors",
+          text: "Games rooms in Palm Jumeirah, Emirates Hills or Dubai Hills Estate often sit upstairs or in basements with 90-degree stair turns, making leg removal essential to protect plaster walls.",
+        },
+        {
+          label: "Apartment towers and offices",
+          text: "Breakout-room foosball tables in DIFC or Business Bay towers require a service-lift slot and padded trolley so steel rod ends do not mark lift panels.",
+        },
+        {
+          label: "Outdoor weather-worn tables",
+          text: "Sun-warped outdoor ping-pong tops on terraces in Jumeirah or Mudon may have rusted hinges; flag any seized latches so crews brace both halves safely.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Donation, Material Separation and Responsible Disposal" },
+    {
+      kind: "ul",
+      items: [
+        "Clean, playable tables with straight rods and working blowers are set aside for charity or community donation.",
+        "Steel rods, leg braces, bolts and castor brackets are separated for metal recycling.",
+        "Blower motors and electronic scoreboards from air hockey tables are routed to e-waste processing.",
+        "Broken MDF cabinets and warped playing surfaces are directed to licensed waste transfer stations.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "furniture removal team", href: "/services/furniture-removal-dubai" },
+        " handles two-person lifting, wall-corner protection and loading so you do not have to haul heavy cabinets down flights of stairs yourself.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Tie or secure foosball rods before tilting the table so steel ends do not scratch walls or lifts.",
+    "Empty ball pockets, unplug air-hockey blowers and lock folding ping-pong safety latches.",
+    "Unbolt detachable legs when tight villa stair turns or apartment service lifts require a slimmer profile.",
+    "Leave slate-bed billiards tables to specialist dismantling rather than standard MDF games-table handling.",
+    "Book a two-person furniture removal crew to protect corners, floors and glass doors.",
+  ],
+  faqs: [
+    {
+      q: "Do I need to take a foosball table apart before junk removal crews arrive?",
+      a: "No, crews can unbolt standard legs on site if needed. Tying the steel rods and clearing loose balls beforehand is all you need to do.",
+    },
+    {
+      q: "Can a foosball table fit in a standard Dubai apartment service lift?",
+      a: "Most cabinets fit once the legs are unbolted and the table is stood upright, provided the steel rods are pushed in or removed so the width stays under the lift door opening.",
+    },
+    {
+      q: "Are air hockey tables treated as furniture or e-waste?",
+      a: "They are collected as bulky furniture, and the under-table blower fan, power cord and electronic scoreboard are separated for e-waste recycling after pickup.",
+    },
+    {
+      q: "Will you collect a warped or rusted outdoor ping-pong table?",
+      a: "Yes. Crews remove weathered outdoor tables from villa gardens and balconies, bracing any seized folding hinges so the halves stay secure during loading.",
+    },
+    {
+      q: "Can working games tables be donated in Dubai?",
+      a: "Yes. Tables with flat playing surfaces, straight rods and working scoreboards or blowers can be directed to local donation channels when space and condition allow.",
+    },
+    {
+      q: "Do you remove games tables from commercial office breakout areas?",
+      a: "Yes. We clear single or multiple games tables from offices, co-working spaces and staff lounges across Dubai, working within building loading-bay schedules.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Securing protruding rods, locking folding tops and unbolting legs where doorways are tight keeps games-table removal quick and damage-free. Book ",
+      { text: "furniture removal in Dubai", href: "/services/furniture-removal-dubai" },
+      " to clear your games room or office lounge in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of your foosball, air hockey or ping-pong table along with your stairs or lift details to Schedule a Pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+  ],
+  relatedArticles: [
+    "pool-table-removal-dubai",
+    "how-to-disassemble-furniture-before-disposal-dubai",
+    "folding-table-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  electricScooterDisposalDubai,
+  portableAirCoolerDisposalDubai,
+  foosballAndGamesTableDisposalDubai,
   shoeRackAndShoeCabinetDisposalDubai,
   foldingTableDisposalDubai,
   paperShredderDisposalDubai,
