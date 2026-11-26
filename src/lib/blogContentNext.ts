@@ -21192,7 +21192,615 @@ export const foosballAndGamesTableDisposalDubai: BlogPost = {
   ],
 };
 
+export const projectorAndScreenDisposalDubai: BlogPost = {
+  slug: "projector-and-screen-disposal-dubai",
+  title: "Projector and Screen Disposal Dubai: Safe Removal",
+  excerpt:
+    "How to unmount a home-cinema or office projector, handle lamp modules safely, roll projection screens and book e-waste collection in Dubai.",
+  seoTitle: "Projector & Screen Disposal Dubai | Safe E-Waste Pickup",
+  seoDescription:
+    "Dispose of a projector and projection screen in Dubai. Separate mercury lamp modules, retract motorised screens and book licensed e-waste pickup.",
+  featuredImage: "/blog/projector-and-screen-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Unbranded white home-cinema projector and coiled power cable on a low wooden media console beside a rolled projection screen in a bright Dubai apartment",
+  category: "Appliance Removal",
+  tags: [
+    "projector disposal Dubai",
+    "projection screen removal Dubai",
+    "home cinema disposal Dubai",
+    "office projector e-waste",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-26",
+  updatedAt: "2026-11-26",
+  intro:
+    "Replacing a home-cinema projector or clearing a boardroom in Dubai leaves you with sensitive optical hardware, fragile lamp modules and long rolled screens that do not fit in building bin chutes. Because older UHP projector lamps contain trace mercury and motorised screens carry internal motors, both belong in sorted e-waste streams rather than general household rubbish. This guide covers safe unmounting, preparation and collection across Dubai.",
+  quickAnswer:
+    "Projector and screen disposal in Dubai starts with unplugging the unit, letting the lamp cool for at least 30 minutes, unbolting any ceiling bracket and retracting the screen into its protective casing. Keep lamp modules intact inside the projector, bag remotes and HDMI cables, and book a licensed e-waste collection.",
+  body: [
+    { kind: "h2", text: "What Makes Projectors and Screens Different from TVs" },
+    {
+      kind: "p",
+      spans: [
+        "Unlike a flat-panel screen covered in our ",
+        { text: "TV disposal guide", href: "/blog/tv-disposal-dubai" },
+        ", a projector setup splits into an optical engine and a separate viewing surface. Both parts age differently in Dubai homes and offices: lamps dim or burst after a few thousand hours, while vinyl screens warp from sun exposure near villa patio doors or lose spring tension inside ceiling cassettes.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Older bulb-based projectors use high-pressure mercury lamps inside glass reflectors, whereas newer LED and laser models rely on solid-state light engines and heavy copper heatsinks. Neither unit should be crushed in a compactor truck or left beside a residential bin room.",
+      ],
+    },
+    { kind: "h2", text: "Preparing Each Projector and Screen Type for Pickup" },
+    {
+      kind: "table",
+      headers: ["Equipment type", "Primary hazard or obstacle", "Preparation before collection"],
+      rows: [
+        [
+          "Lamp-based home or office projector",
+          "Hot housing and fragile mercury-vapour lamp",
+          "Let cool 30 minutes, leave lamp seated intact, bag remote and power cord",
+        ],
+        [
+          "LED or laser smart projector",
+          "Lithium battery in portable models and internal optics",
+          "Power down, factory-reset streaming apps and pack with power brick",
+        ],
+        [
+          "Manual pull-down or tripod screen",
+          "Spring-loaded roller and tall tripod legs",
+          "Retract vinyl fully into metal casing, fold tripod legs and tape shut",
+        ],
+        [
+          "Motorised ceiling or wall screen",
+          "Long rigid cassette (2 to 3 metres) and power lead",
+          "Retract screen before disconnecting power, coil lead and measure lift depth",
+        ],
+      ],
+      caption: "Retracting screens and keeping lamp housings sealed prevents glass breakage during transport.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you have already swapped out a blown bulb and kept the spare cartridge in a drawer, wrap the loose lamp in padded cardboard and flag it separately. You can review our ",
+        { text: "light bulb disposal guide", href: "/blog/light-bulb-disposal-dubai" },
+        " for how specialty lamps are kept apart from standard household glass.",
+      ],
+    },
+    { kind: "h2", text: "Unmounting, Cable Clearing and Service-Lift Planning" },
+    {
+      kind: "image",
+      src: "/blog/projector-and-screen-disposal-dubai-unmounted-kit.webp",
+      alt: "Black projector unit, detached metal ceiling mount bracket, coiled HDMI cable and remote control arranged on protective cardboard on a tiled floor",
+      caption:
+        "Unbolting the ceiling bracket and coiling cables onto protective cardboard keeps hardware together for e-waste sorting.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Switch off the projector at the mains and allow the cooling fan to finish its cycle before unplugging.",
+        "Factory-reset any Android TV or wireless casting menu on smart projectors so your Wi-Fi password and streaming accounts are wiped.",
+        "Retract manual or motorised screens completely into their metal housing while power is still connected.",
+        "Have a technician or building maintenance team unbolt ceiling mounts and hardwired motorised cassettes; removal crews collect loose, disconnected units.",
+        "Measure the rolled screen casing against apartment service-lift heights in towers across Dubai Marina or Business Bay before booking.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Removal teams do not drill into gypsum ceilings or disconnect live electrical spurs in DIFC offices or Palm Jumeirah villas. Disconnecting the mount and capping any exposed wiring beforehand keeps your tenancy handover clean.",
+      ],
+    },
+    { kind: "h2", text: "Villa Media Rooms vs. Commercial Boardrooms in Dubai" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Villa cinema rooms",
+          text: "Dedicated media rooms in Emirates Hills, Arabian Ranches or Al Barari often pair a heavy 4K projector with a fixed-frame screen exceeding two metres wide. Unclipping the fabric from its aluminium frame lets the pieces clear narrow stair turns without scraping walls.",
+        },
+        {
+          label: "Apartment living spaces",
+          text: "Short-throw projectors and floor-rising screens in Downtown Dubai or JLT flats pack down compactly, though long tripod cases still need diagonal positioning inside service lifts.",
+        },
+        {
+          label: "Office and classroom clearances",
+          text: "Boardrooms in Media City or Jumeirah Lakes Towers frequently retire multiple ceiling projectors together during IT upgrades. Group remotes, brackets and long HDMI runs in one labelled crate for faster loading.",
+        },
+      ],
+    },
+    { kind: "h2", text: "E-Waste Sorting, Reuse and Responsible Disposal" },
+    {
+      kind: "ul",
+      items: [
+        "Working projectors with remaining lamp life and clean lenses are routed toward local reuse or charity channels where suitable.",
+        "Optical boards, power supplies, cooling fans and circuit modules are directed to licensed Dubai e-waste processors under our electronics disposal workflow.",
+        "Mercury-vapour lamp assemblies are isolated from general metal scrap so glass and trace vapours are handled safely.",
+        "Aluminium screen cassettes, steel mounting brackets and tripod frames are separated for metal recycling.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "To see how collected hardware is sorted and documented, read our ",
+        { text: "electronics disposal service overview", href: "/blog/electronics-disposal-dubai" },
+        " or check ",
+        { text: "how to dispose of electronics legally in Dubai", href: "/blog/how-to-dispose-of-electronics-legally-in-dubai" },
+        ". Ready for pickup? Book our ",
+        { text: "appliance disposal crew", href: "/services/appliance-disposal-dubai" },
+        " to clear your projector, screen and media accessories in a single visit.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Cool lamp-based projectors for at least 30 minutes and leave mercury-vapour bulbs sealed inside the housing.",
+    "Retract motorised projection screens fully into their cassettes before disconnecting mains power.",
+    "Wipe streaming accounts and Wi-Fi credentials from smart projectors prior to collection.",
+    "Have building maintenance unbolt hardwired ceiling mounts and fixed cassettes before the crew arrives.",
+    "Route projectors, remotes and mounts through licensed Dubai e-waste collection rather than bin rooms.",
+  ],
+  faqs: [
+    {
+      q: "Should I remove the bulb from an old projector before disposal?",
+      a: "No. Leave the lamp module seated inside the projector housing so the glass envelope stays protected from shattering and trace mercury remains contained until an e-waste facility processes it.",
+    },
+    {
+      q: "Can Junk Services Dubai unmount a projector or motorised screen from my ceiling?",
+      a: "No. Crews collect loose, disconnected projectors, brackets and screens from your floor or media room, so fixed ceiling mounts and hardwired power connections must be unbolted beforehand.",
+    },
+    {
+      q: "How do I fit a three-metre projection screen into an apartment service lift?",
+      a: "Retract the screen into its casing and measure the cassette length against the diagonal height of your tower's service lift; fixed-frame screens can be unclipped from their aluminium rails to travel flat.",
+    },
+    {
+      q: "Do smart projectors store personal data like a TV or laptop?",
+      a: "Yes. Portable and smart projectors with built-in operating systems store Wi-Fi passwords and streaming logins, so run a factory reset before handing the unit over.",
+    },
+    {
+      q: "Are projection screens recycled or treated as general bulky waste?",
+      a: "Metal tripod frames, aluminium cassettes and steel brackets are separated for metal recycling, motorised tubes go to e-waste sorting and torn vinyl sheets go to licensed transfer stations.",
+    },
+    {
+      q: "Can you collect multiple boardroom projectors during an office clearance?",
+      a: "Yes. We clear multi-unit projector setups, screens and cabling from offices across Dubai within building loading-bay schedules.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Keeping lamps intact, retracting screens and unbolting fixed mounts ahead of time turns an awkward ceiling fixture into a quick, clean e-waste pickup. Book ",
+      { text: "appliance disposal in Dubai", href: "/services/appliance-disposal-dubai" },
+      " to clear your projector and screen without cluttering your storage room.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us a photo of your unmounted projector, screen casing and accessories to Book a Pickup anywhere in Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "electronics-disposal-dubai",
+    "tv-disposal-dubai",
+    "light-bulb-disposal-dubai",
+  ],
+};
+
+export const garmentSteamerDisposalDubai: BlogPost = {
+  slug: "garment-steamer-disposal-dubai",
+  title: "Garment Steamer Disposal Dubai: Drain & E-Waste Guide",
+  excerpt:
+    "How to cool, drain and descale an upright or handheld garment steamer, retract telescopic poles and book small-appliance disposal in Dubai.",
+  seoTitle: "Garment Steamer Disposal Dubai | Safe Appliance Pickup",
+  seoDescription:
+    "Dispose of an upright or handheld garment steamer in Dubai. Drain boiler tanks, collapse telescopic poles and book small-appliance e-waste collection.",
+  featuredImage: "/blog/garment-steamer-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Unbranded white and silver upright standing garment steamer with telescopic pole, fabric steam hose and water tank in a bright Dubai apartment laundry corner",
+  category: "Appliance Removal",
+  tags: [
+    "garment steamer disposal Dubai",
+    "clothes steamer removal Dubai",
+    "small appliance disposal Dubai",
+    "laundry appliance e-waste",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-26",
+  updatedAt: "2026-11-26",
+  intro:
+    "Standing garment steamers are a staple in Dubai walk-in wardrobes and laundry rooms, but mineral scale from hard water, cracked hoses and faulty boiler thermostats eventually retire them. Because an upright steamer combines a pressurised heating element, electrical wiring and a water reservoir, it cannot go into a kitchen rubbish chute with residual water inside. This guide explains how to drain, collapse and dispose of upright and handheld steamers safely.",
+  quickAnswer:
+    "Garment steamer disposal in Dubai requires unplugging the unit, letting the boiler cool for at least 45 minutes, emptying both the removable tank and the base drain plug, and retracting the telescopic pole. Coil the steam hose and power cord, then book small-appliance e-waste collection.",
+  body: [
+    { kind: "h2", text: "Why Garment Steamers Need Draining Before Collection" },
+    {
+      kind: "p",
+      spans: [
+        "A garment steamer holds water in two places: the visible translucent reservoir and the internal heating boiler inside the base. Tilting a unit into a lift or removal van before opening the bottom drain cap spills rusty, scale-heavy water across apartment corridors and onto other household items.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you are also clearing wooden clothes horses or boards from the same laundry corner, see our ",
+        { text: "drying rack and ironing board disposal guide", href: "/blog/drying-rack-and-ironing-board-disposal-dubai" },
+        ", which covers non-electrical laundry frames separately.",
+      ],
+    },
+    { kind: "h2", text: "Upright Standing Steamers vs. Handheld Models" },
+    {
+      kind: "table",
+      headers: ["Steamer style", "Key components", "Preparation before pickup"],
+      rows: [
+        [
+          "Upright standing steamer",
+          "Boiler base, drain plug, telescopic pole, fabric hose",
+          "Cool 45 minutes, open base drain cap over sink, retract pole and coil hose",
+        ],
+        [
+          "Pressurised board-and-steamer combo",
+          "Integrated ironing board, pump base, foot pedals",
+          "Empty boiler completely, fold board flat and secure with strap or tape",
+        ],
+        [
+          "Handheld travel steamer",
+          "Compact handle tank, heating plate, 2-metre cord",
+          "Unplug, tip out tank water, allow nozzle to dry and bag with attachments",
+        ],
+        [
+          "Commercial boutique steamer",
+          "Heavy cast-iron base, brass fittings, tall steel mast",
+          "Drain boiler fully, detach tall pole if threaded and flag heavy base",
+        ],
+      ],
+      caption: "Emptying the hidden boiler chamber prevents leaks inside service lifts and collection trucks.",
+    },
+    { kind: "h2", text: "Step-by-Step Preparation Before Pickup" },
+    {
+      kind: "image",
+      src: "/blog/garment-steamer-disposal-dubai-drained-tank.webp",
+      alt: "Disassembled upright garment steamer on a ceramic tiled floor showing the retracted pole, detached empty translucent water tank and coiled power cord",
+      caption:
+        "Detaching the empty tank, retracting the telescopic pole and coiling the cord keeps the unit compact and leak-free.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Unplug the steamer from the wall socket and allow the internal boiler and steam nozzle to cool completely for at least 45 minutes.",
+        "Lift off the removable water tank, pour out any remaining water and leave the cap open for an hour so the inside dries.",
+        "Carry the base unit over a bathroom drain or laundry sink and unscrew the bottom drain plug to release trapped boiler water and loose limescale.",
+        "Unlock the clamps on the telescopic garment pole and slide it down to its lowest position; detach the steam hose if it twists off by design.",
+        "Coil the power cord and fabric-wrapped hose neatly and place loose brush heads or crease clips into a small bag.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Avoid pouring vinegar or chemical descalers into a broken unit right before disposal unless you rinse it thoroughly afterward, as acidic liquid can leak during transit. Simple tap-water rinsing of loose scale flakes is enough.",
+      ],
+    },
+    { kind: "h2", text: "Apartment, Villa and Retail Store Logistics in Dubai" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Apartment laundry closets",
+          text: "Compact utility cupboards in JVC, Dubai Marina or Downtown Dubai often hold a broken upright steamer alongside an old vacuum. Pairing small appliances together avoids multiple trips; check our vacuum cleaner disposal guide if both are leaving.",
+        },
+        {
+          label: "Villa dressing rooms",
+          text: "Large villa walk-in closets in Arabian Ranches or Jumeirah sometimes use heavy pressurised steamer stations. Clearing the path around wardrobes lets crews wheel or carry the base straight to the front door.",
+        },
+        {
+          label: "Tailors and fashion boutiques",
+          text: "Commercial shops in Al Safa or Oud Metha retiring multiple brass-boiler steamers can group drained units at the rear service door for single-visit collection.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Donation vs. E-Waste Recycling" },
+    {
+      kind: "ul",
+      items: [
+        "Clean, working steamers with intact hoses and unfrayed power cords can be passed on to local charity or reuse channels.",
+        "Units with split steam hoses, leaking boiler seals or tripped thermal fuses are routed to e-waste recovery rather than general waste.",
+        "Aluminium telescopic poles and copper heating elements are separated during dismantling for metal recycling.",
+        "Plastic housings and empty reservoirs are sorted by recyclers after electrical components are removed.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Like other small domestic appliances covered in our ",
+        { text: "kitchen gadget disposal guide", href: "/blog/air-fryer-and-kitchen-gadget-disposal-dubai" },
+        " and ",
+        { text: "vacuum cleaner disposal guide", href: "/blog/vacuum-cleaner-disposal-dubai" },
+        ", garment steamers belong in a dedicated e-waste pickup. Book our ",
+        { text: "appliance disposal team", href: "/services/appliance-disposal-dubai" },
+        " when clearing your laundry room or wardrobe.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Always cool a garment steamer for 45 minutes and drain both the tank and the bottom boiler plug.",
+    "Retract the telescopic pole and secure the steam hose so nothing snags in apartment corridors.",
+    "Bag loose brush heads, hanger clips and heat gloves with the base unit.",
+    "Route broken or leaking steamers to licensed Dubai e-waste collection rather than bin chutes.",
+    "Combine upright steamers with other retired small appliances for one efficient pickup.",
+  ],
+  faqs: [
+    {
+      q: "Why does my garment steamer still drip after I empty the main tank?",
+      a: "Most upright steamers keep a secondary pool of water inside the internal heating boiler, which only empties when you unscrew the drain plug underneath or at the back of the base.",
+    },
+    {
+      q: "Can I throw a broken handheld garment steamer in an apartment rubbish chute?",
+      a: "No. Even small handheld steamers contain heating elements, circuit boards and power cords that should go to e-waste collection rather than general household chutes.",
+    },
+    {
+      q: "Do I need to cut off the plug before garment steamer disposal?",
+      a: "No. Leave the plug intact and coil the cord neatly against the base so e-waste technicians can test or process the unit safely.",
+    },
+    {
+      q: "Will a junk removal crew take a steamer alongside old clothes rails or hangers?",
+      a: "Yes. Crews regularly clear steamers together with freestanding clothes rails, drying racks and wardrobe clutter in a single visit.",
+    },
+    {
+      q: "Are commercial boutique garment steamers accepted?",
+      a: "Yes. Heavy-duty metal-boiler steamers from tailors, dry cleaners and fashion boutiques are collected once drained and disconnected from the wall.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Draining the hidden boiler chamber, collapsing the pole and coiling the hose takes five minutes and prevents messy leaks in shared corridors. Schedule ",
+      { text: "appliance disposal in Dubai", href: "/services/appliance-disposal-dubai" },
+      " to clear broken steamers and laundry clutter cleanly.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us a photo of your drained garment steamer and any other small appliances to Schedule a Pickup.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Al Safa", slug: "al-safa" },
+    { anchor: "Oud Metha", slug: "oud-metha" },
+  ],
+  relatedArticles: [
+    "drying-rack-and-ironing-board-disposal-dubai",
+    "vacuum-cleaner-disposal-dubai",
+    "clothes-rail-disposal-dubai",
+  ],
+};
+
+export const standingDeskDisposalDubai: BlogPost = {
+  slug: "standing-desk-disposal-dubai",
+  title: "Standing Desk Disposal Dubai: Sit-Stand Removal Guide",
+  excerpt:
+    "How to lower electric sit-stand desks, disconnect dual-motor control boxes, detach steel lifting columns and book desk removal in Dubai.",
+  seoTitle: "Standing Desk Disposal Dubai | Electric Desk Removal",
+  seoDescription:
+    "Remove an electric or crank standing desk in Dubai. Lower lifting columns, detach motor control boxes, separate cables and book office furniture pickup.",
+  featuredImage: "/blog/standing-desk-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Unbranded light-oak electric sit-stand desk with black dual-motor steel T-legs lowered to its minimum height in a bright modern Dubai home office",
+  category: "Furniture Removal",
+  tags: [
+    "standing desk disposal Dubai",
+    "sit stand desk removal Dubai",
+    "electric desk disposal Dubai",
+    "home office furniture removal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-26",
+  updatedAt: "2026-11-26",
+  intro:
+    "Electric sit-stand desks are heavier and more complex to move than standard office tables because each steel leg hides a linear motor, gear rod and wiring harness connected to an under-desk control box. Unplugging a desk while raised or leaving monitor arms clamped to the rear edge makes the frame top-heavy and awkward in Dubai apartment lifts. This guide covers lowering, disconnecting and disposing of electric and manual standing desks.",
+  quickAnswer:
+    "Standing desk disposal in Dubai starts with lowering the desk to its minimum height before unplugging it, clearing monitor arms and cable trays, and unbolting the steel T-legs if doorways are tight. Keep the power brick and control box with the frame so motors and electronics can be recycled.",
+  body: [
+    { kind: "h2", text: "How Standing Desks Differ from Fixed Office Desks" },
+    {
+      kind: "p",
+      spans: [
+        "A standard fixed table covered in our ",
+        { text: "office desk removal guide", href: "/blog/office-desk-removal-dubai" },
+        " breaks down into simple timber panels and hollow legs. By contrast, a dual-motor standing desk weighs 45 to 65 kilograms, carries a live-voltage power supply brick screwed beneath the top, and combines wood or bamboo with electronic actuators that must be separated at recycling facilities.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Even manual crank or pneumatic sit-stand desks contain high-tension gas cylinders or long steel hex shafts linking both legs. Always retract those mechanisms fully before lifting.",
+      ],
+    },
+    { kind: "h2", text: "Handling Different Sit-Stand Desk Designs" },
+    {
+      kind: "table",
+      headers: ["Desk mechanism", "Main removal risk", "Preparation before pickup"],
+      rows: [
+        [
+          "Dual-motor electric frame",
+          "Heavy steel columns and trailing motor leads",
+          "Drive to lowest height, unplug mains, detach control box or tape cables flat",
+        ],
+        [
+          "Single-motor with hex rod",
+          "Exposed rotating steel crossbar under desktop",
+          "Lower desk fully, loosen grub screws and slide hex shaft out if dismantling",
+        ],
+        [
+          "Manual crank or pneumatic",
+          "Spring-loaded or gas-assisted lift column",
+          "Lock at lowest setting and remove fold-out crank handle so it does not snap",
+        ],
+        [
+          "L-shaped three-leg standing desk",
+          "Wide two-piece top and three motor leads",
+          "Unbolt corner splice plates and label each motor lead before disconnecting",
+        ],
+      ],
+      caption: "Lowering the desk to minimum height before unplugging removes top-heavy wobble on stair turns.",
+    },
+    { kind: "h2", text: "Step-by-Step Dismantling and Electronics Prep" },
+    {
+      kind: "image",
+      src: "/blog/standing-desk-disposal-dubai-dismantled-columns.webp",
+      alt: "Dismantled walnut standing desk tabletop lying flat beside two detached black steel motorized lifting columns with bagged power brick, control box and cables",
+      caption:
+        "Separating the desktop from the motorized steel columns turns a heavy sit-stand desk into flat, manageable parts.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Clear monitors, laptop docks and clamp-on monitor arms from the desktop before touching the height controls.",
+        "Hold the down button until the desk reaches its lowest stop, then unplug the mains cord from the wall.",
+        "Unscrew under-desk cable management trays, power strips and CPU holders so no loose metal snags on door frames.",
+        "If your hallway or service lift requires dismantling, unplug the motor leads from the control box, unbolt the tabletop screws and detach the two steel lifting columns.",
+        "Bag the power brick, hand controller, control box and screws together so nothing is lost before collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For general tips on unscrewing wood inserts without splitting particleboard, see ",
+        { text: "how to disassemble furniture before disposal", href: "/blog/how-to-disassemble-furniture-before-disposal-dubai" },
+        ". If an old ergonomic chair is leaving at the same time, check our ",
+        { text: "chair disposal guide", href: "/blog/chair-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Home Offices vs. Commercial Floor Clearances in Dubai" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Apartment study corners",
+          text: "Home-office desks in Downtown Dubai, Business Bay or JLT apartments often sit in tight second bedrooms. Leaving a 160-centimetre top bolted to its T-legs can block narrow 90-degree apartment entryways, so unbolting the frame saves time.",
+        },
+        {
+          label: "Villa offices and studios",
+          text: "Ground-floor studies in Dubai Hills Estate or Mudon usually allow crews to carry a lowered two-leg desk out whole on padded dollies, provided monitors and clamp arms are removed first.",
+        },
+        {
+          label: "Corporate sit-stand rollouts",
+          text: "Tech and media offices in DIFC or Dubai Internet City often replace rows of 10 to 40 electric desks at once. Grouping detached columns, tops and power bricks by bay speeds up loading-bay turnarounds; see our office clearance guide for multi-desk projects.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Material Separation, Reuse and Responsible Disposal" },
+    {
+      kind: "ul",
+      items: [
+        "Working electric frames with smooth, quiet motors and undamaged desktops are set aside for resale or charity donation.",
+        "Control boxes, handsets, power supplies and internal column motors are separated into the e-waste stream.",
+        "Heavy powder-coated steel T-legs, crossbars and cable trays go directly to metal recycling.",
+        "Solid wood, bamboo and laminated MDF desktops are sorted separately at licensed Dubai waste transfer stations.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Whether you are clearing one home-office desk or an entire commercial floor via ",
+        { text: "office clearance in Dubai", href: "/blog/office-clearance-dubai" },
+        ", our ",
+        { text: "furniture removal team", href: "/services/furniture-removal-dubai" },
+        " handles the heavy lifting, disassembly and material sorting for you.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Always drive an electric standing desk to its lowest height before unplugging it.",
+    "Remove clamp-on monitor arms, under-desk cable trays and power strips before moving the frame.",
+    "Unbolt the tabletop from the steel lifting columns when clearing tight apartment corridors or lifts.",
+    "Keep the control box, handset and power brick bagged with the frame for proper e-waste sorting.",
+    "Book a two-person furniture removal crew to handle heavy dual-motor steel legs safely.",
+  ],
+  faqs: [
+    {
+      q: "What if the electric motor on my standing desk is stuck in the raised position?",
+      a: "Do not force the legs down manually. Clear the desktop, let our crew know the desk is stuck high, and we will unbolt the tabletop from the raised columns on site so each piece clears doorways safely.",
+    },
+    {
+      q: "Do I need to take a standing desk apart before Junk Services Dubai arrives?",
+      a: "No. Lowering the desk and clearing monitors and loose cables is enough; crews can unbolt the frame from the desktop if your stairwell or service lift requires it.",
+    },
+    {
+      q: "Are electric standing desks recycled as furniture or e-waste?",
+      a: "Both streams are used: the timber or bamboo top and steel legs go to furniture and metal recovery, while the motors, control box and power brick are routed to e-waste recycling.",
+    },
+    {
+      q: "Can you remove a faulty standing desk frame if I want to keep my custom wooden tabletop?",
+      a: "Yes. Unscrew the frame from your tabletop before pickup, or ask the crew to detach the legs carefully so you can reuse the timber slab on a new base.",
+    },
+    {
+      q: "Do you collect bulk sit-stand desks from Dubai offices?",
+      a: "Yes. We clear multi-desk rows from commercial offices in DIFC, Business Bay and Dubai Internet City, coordinating with building management on service-lift and loading-bay slots.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Lowering the columns, clearing clamp accessories and separating the power electronics turns a 55-kilogram sit-stand desk into an easy removal job. Book ",
+      { text: "furniture removal in Dubai", href: "/services/furniture-removal-dubai" },
+      " to clear your home or commercial office without straining your back.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us a photo of your standing desk and access details to Book a Pickup anywhere in Dubai.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House & Villa Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "office-desk-removal-dubai",
+    "how-to-disassemble-furniture-before-disposal-dubai",
+    "chair-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  projectorAndScreenDisposalDubai,
+  garmentSteamerDisposalDubai,
+  standingDeskDisposalDubai,
   electricScooterDisposalDubai,
   portableAirCoolerDisposalDubai,
   foosballAndGamesTableDisposalDubai,

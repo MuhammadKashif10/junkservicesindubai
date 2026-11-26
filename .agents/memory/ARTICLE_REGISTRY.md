@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 389               |
-| Published Articles                                         | 389               |
+| Total Articles                                             | 392               |
+| Published Articles                                         | 392               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 389 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **125** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 389 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 392 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **128** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 392 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -439,6 +439,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-387 | electric scooter disposal dubai | electric-scooter-disposal-dubai | C03 (supplementary) | Published | 2026-11-25 | 2026-11-25 | 846 |
 | ART-388 | portable air cooler disposal dubai | portable-air-cooler-disposal-dubai | C03 (supplementary) | Published | 2026-11-25 | 2026-11-25 | 826 |
 | ART-389 | foosball and games table disposal dubai | foosball-and-games-table-disposal-dubai | C02 (supplementary) | Published | 2026-11-25 | 2026-11-25 | 777 |
+| ART-390 | projector and screen disposal dubai | projector-and-screen-disposal-dubai | C03 (supplementary) | Published | 2026-11-26 | 2026-11-26 | 891 |
+| ART-391 | garment steamer disposal dubai | garment-steamer-disposal-dubai | C03 (supplementary) | Published | 2026-11-26 | 2026-11-26 | 822 |
+| ART-392 | standing desk disposal dubai | standing-desk-disposal-dubai | C02 (supplementary) | Published | 2026-11-26 | 2026-11-26 | 815 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12805,6 +12808,65 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-389 Inline | Detached wooden table legs stacked neatly on top of a dismantled wooden tabletop with tools nearby | Owner override, local re-encode | `how-to-disassemble-furniture-before-disposal-dubai-stacked-panels.webp` | `public/blog/foosball-and-games-table-disposal-dubai-folded-legs.webp` | Detached wooden table legs stacked neatly on top of a dismantled wooden tabletop with tools nearby | `foosball-and-games-table-disposal-dubai-folded-legs.webp` |
 
 **QA Gate Result (§42) — ART-387/388/389:** The registry-aware `.qagate.cjs` run passed with 0 failures (word counts 846 / 839 / 777; 5 H2s and 6 FAQs each; quickAnswer 51 / 53 / 49 words; one inline image each; 0 em dashes; 0 banned filler words; unique metadata, FAQ questions and image paths; every internal link resolves). Production build (`NODE_OPTIONS="--max-old-space-size=4096" npm run build`) compiled, type-checked and generated all 456 static pages cleanly, including all three new blog routes.
+
+### ART-390 — projector-and-screen-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | projector and screen disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/projector-and-screen-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-26 |
+| Last Updated Date | 2026-11-26 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/projector-and-screen-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary media-room and boardroom e-waste topic with zero prior dedicated ownership across the site. Owns cooling mercury-vapour lamps, keeping bulbs seated intact, retracting manual and motorised projection screens, wiping smart projector accounts and unmounting ceiling brackets beforehand. Flat-panel TVs stay with `tv-disposal-dubai`; loose specialty bulbs stay with `light-bulb-disposal-dubai`. |
+
+### ART-391 — garment-steamer-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | garment steamer disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/garment-steamer-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-26 |
+| Last Updated Date | 2026-11-26 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/garment-steamer-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary laundry appliance topic with zero prior dedicated ownership across the site. Owns cooling boilers, emptying both the removable tank and bottom boiler drain plug, retracting telescopic poles, coiling fabric hoses and routing units to e-waste collection. Non-electrical boards and racks stay with `drying-rack-and-ironing-board-disposal-dubai`. |
+
+### ART-392 — standing-desk-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | standing desk disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/standing-desk-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-26 |
+| Last Updated Date | 2026-11-26 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/standing-desk-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary sit-stand desk topic with zero prior dedicated ownership across the site. Owns driving electric desks to minimum height before unplugging, clearing monitor arms and cable trays, detaching dual-motor steel columns and keeping control boxes and power bricks with the frame for e-waste separation. Fixed wooden/laminate desks stay with `office-desk-removal-dubai`. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-390/391/392:** Exactly 2 images per article, 6 files total. All six images were generated as original article-specific assets via the built-in `image-generator` subagent (Priority 1) and converted via `sharp` to 1400×788 WebP at quality 82.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-390 Featured | Unbranded white home-cinema projector and coiled power cable on a low wooden media console beside a rolled projection screen in a bright Dubai apartment | Priority 1, built-in image generation | `public/blog/projector-and-screen-disposal-dubai-featured.webp` | Unbranded white home-cinema projector and coiled power cable on a low wooden media console beside a rolled projection screen in a bright Dubai apartment | `projector-and-screen-disposal-dubai-featured.webp` |
+| ART-390 Inline | Black projector unit, detached metal ceiling mount bracket, coiled HDMI cable and remote control arranged on protective cardboard on a tiled floor | Priority 1, built-in image generation | `public/blog/projector-and-screen-disposal-dubai-unmounted-kit.webp` | Black projector unit, detached metal ceiling mount bracket, coiled HDMI cable and remote control arranged on protective cardboard on a tiled floor | `projector-and-screen-disposal-dubai-unmounted-kit.webp` |
+| ART-391 Featured | Unbranded white and silver upright standing garment steamer with telescopic pole, fabric steam hose and water tank in a bright Dubai apartment laundry corner | Priority 1, built-in image generation | `public/blog/garment-steamer-disposal-dubai-featured.webp` | Unbranded white and silver upright standing garment steamer with telescopic pole, fabric steam hose and water tank in a bright Dubai apartment laundry corner | `garment-steamer-disposal-dubai-featured.webp` |
+| ART-391 Inline | Disassembled upright garment steamer on a ceramic tiled floor showing the retracted pole, detached empty translucent water tank and coiled power cord | Priority 1, built-in image generation | `public/blog/garment-steamer-disposal-dubai-drained-tank.webp` | Disassembled upright garment steamer on a ceramic tiled floor showing the retracted pole, detached empty translucent water tank and coiled power cord | `garment-steamer-disposal-dubai-drained-tank.webp` |
+| ART-392 Featured | Unbranded light-oak electric sit-stand desk with black dual-motor steel T-legs lowered to its minimum height in a bright modern Dubai home office | Priority 1, built-in image generation | `public/blog/standing-desk-disposal-dubai-featured.webp` | Unbranded light-oak electric sit-stand desk with black dual-motor steel T-legs lowered to its minimum height in a bright modern Dubai home office | `standing-desk-disposal-dubai-featured.webp` |
+| ART-392 Inline | Dismantled walnut standing desk tabletop lying flat beside two detached black steel motorized lifting columns with bagged power brick, control box and cables | Priority 1, built-in image generation | `public/blog/standing-desk-disposal-dubai-dismantled-columns.webp` | Dismantled walnut standing desk tabletop lying flat beside two detached black steel motorized lifting columns with bagged power brick, control box and cables | `standing-desk-disposal-dubai-dismantled-columns.webp` |
 
 ## Notable Findings
 

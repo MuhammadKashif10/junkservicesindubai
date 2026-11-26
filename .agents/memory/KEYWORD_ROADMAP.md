@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 647                                                                                                |
-| Published                                                | 389                                                                                                |
+| Total tracked keywords                                   | 650                                                                                                |
+| Published                                                | 392                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 60.1%                                                                                              |
+| Completion percentage                                    | 60.3%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 389 ÷ 647. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-25.
+Completion % = Published ÷ (Published + Remaining) = 392 ÷ 650. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-26.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2920,6 +2920,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** see the QA Gate Result under ART-387/388/389 in `ARTICLE_REGISTRY.md`.
   - Updated Summary: tracked 644→647, published 386→389, remaining unchanged at 258, completion 59.9%→60.1%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-11-26** — Published supplementary ART-390 `projector-and-screen-disposal-dubai`, ART-391 `garment-steamer-disposal-dubai` and ART-392 `standing-desk-disposal-dubai`, added as Published Keywords rows #148–#150.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close disposal variants across all 389 existing articles, service pages, area pages and the registry. "Projector", "garment steamer" and "standing desk" had zero prior dedicated ownership at title, slug, tag or heading levels.
+  - **Distinct intent:** ART-390 owns cooling mercury-vapour lamps, keeping bulbs intact, retracting manual and motorised projection screens, wiping smart-projector accounts and unmounting ceiling brackets beforehand; flat-panel TVs and loose specialty bulbs keep their own guides. ART-391 owns boiler cooling, emptying both the removable tank and bottom boiler drain plug, retracting telescopic poles and coiling steam hoses; non-electrical drying racks and ironing boards remain separate. ART-392 owns lowering electric sit-stand desks to minimum height before unplugging, clearing monitor arms and cable trays, detaching dual-motor steel columns and keeping control boxes with the frame; fixed office desks remain separate.
+  - **Images:** exactly 2 per article, 6 total. All six images were generated as original assets via `image-generator` (Priority 1) and converted via `sharp` to 1400×788 WebP at quality 82; provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 647→650, published 389→392, remaining unchanged at 258, completion 60.1%→60.3%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -3191,6 +3198,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 145 | electric scooter disposal dubai | Cluster 03 | Published (added 2026-11-25 as ART-387 `electric-scooter-disposal-dubai`; owns lithium-ion battery inspection, under-deck swelling checks, stem folding, charger grouping and tower service-lift rules) |
 | 146 | portable air cooler disposal dubai | Cluster 03 | Published (added 2026-11-25 as ART-388 `portable-air-cooler-disposal-dubai`; owns evaporative vs. refrigerant distinction, reservoir draining, honeycomb pad drying and sun-baked castors) |
 | 147 | foosball and games table disposal dubai | Cluster 02 | Published (added 2026-11-25 as ART-389 `foosball-and-games-table-disposal-dubai`; owns securing protruding steel player rods, unplugging air-hockey blowers, locking folding ping-pong hinges and leg detachment) |
+| 148 | projector and screen disposal dubai | Cluster 03 | Published (added 2026-11-26 as ART-390 `projector-and-screen-disposal-dubai`; owns cooling mercury-vapour lamps, keeping bulbs intact, retracting manual/motorised screens, wiping smart accounts and unmounting ceiling brackets) |
+| 149 | garment steamer disposal dubai | Cluster 03 | Published (added 2026-11-26 as ART-391 `garment-steamer-disposal-dubai`; owns boiler cooling, emptying removable tank and base drain plug, retracting telescopic poles, coiling hoses and small-appliance e-waste routing) |
+| 150 | standing desk disposal dubai | Cluster 02 | Published (added 2026-11-26 as ART-392 `standing-desk-disposal-dubai`; owns lowering sit-stand desks to minimum height before unplugging, clearing monitor arms, detaching dual-motor steel columns and e-waste separation) |
 
 ---
 
