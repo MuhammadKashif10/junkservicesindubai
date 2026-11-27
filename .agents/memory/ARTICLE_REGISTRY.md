@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 392               |
-| Published Articles                                         | 392               |
+| Total Articles                                             | 395               |
+| Published Articles                                         | 395               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 392 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **128** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 392 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 395 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **131** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 395 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -442,6 +442,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-390 | projector and screen disposal dubai | projector-and-screen-disposal-dubai | C03 (supplementary) | Published | 2026-11-26 | 2026-11-26 | 891 |
 | ART-391 | garment steamer disposal dubai | garment-steamer-disposal-dubai | C03 (supplementary) | Published | 2026-11-26 | 2026-11-26 | 822 |
 | ART-392 | standing desk disposal dubai | standing-desk-disposal-dubai | C02 (supplementary) | Published | 2026-11-26 | 2026-11-26 | 815 |
+| ART-393 | home safe disposal dubai | home-safe-disposal-dubai | C04 (supplementary) | Published | 2026-11-27 | 2026-11-27 | 816 |
+| ART-394 | steam mop and carpet cleaner disposal dubai | steam-mop-and-carpet-cleaner-disposal-dubai | C03 (supplementary) | Published | 2026-11-27 | 2026-11-27 | 751 |
+| ART-395 | speaker and audio system disposal dubai | speaker-and-audio-system-disposal-dubai | C03 (supplementary) | Published | 2026-11-27 | 2026-11-27 | 802 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12867,6 +12870,65 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-391 Inline | Disassembled upright garment steamer on a ceramic tiled floor showing the retracted pole, detached empty translucent water tank and coiled power cord | Priority 1, built-in image generation | `public/blog/garment-steamer-disposal-dubai-drained-tank.webp` | Disassembled upright garment steamer on a ceramic tiled floor showing the retracted pole, detached empty translucent water tank and coiled power cord | `garment-steamer-disposal-dubai-drained-tank.webp` |
 | ART-392 Featured | Unbranded light-oak electric sit-stand desk with black dual-motor steel T-legs lowered to its minimum height in a bright modern Dubai home office | Priority 1, built-in image generation | `public/blog/standing-desk-disposal-dubai-featured.webp` | Unbranded light-oak electric sit-stand desk with black dual-motor steel T-legs lowered to its minimum height in a bright modern Dubai home office | `standing-desk-disposal-dubai-featured.webp` |
 | ART-392 Inline | Dismantled walnut standing desk tabletop lying flat beside two detached black steel motorized lifting columns with bagged power brick, control box and cables | Priority 1, built-in image generation | `public/blog/standing-desk-disposal-dubai-dismantled-columns.webp` | Dismantled walnut standing desk tabletop lying flat beside two detached black steel motorized lifting columns with bagged power brick, control box and cables | `standing-desk-disposal-dubai-dismantled-columns.webp` |
+
+### ART-393 — home-safe-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | home safe disposal dubai |
+| Topic Cluster | Cluster 04, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/home-safe-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-27 |
+| Last Updated Date | 2026-11-27 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/home-safe-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary heavy residential safe topic with zero prior dedicated ownership across the site. Owns emptying documents and keypad batteries, arranging authorised unbolting of concrete or wardrobe anchors beforehand, declaring locked vs. unlocked status, padded four-wheel dolly floor protection, service-lift load planning and steel/keypad recovery. Construction/structural masonry work is explicitly scoped out per `CLAUDE.md`. |
+
+### ART-394 — steam-mop-and-carpet-cleaner-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | steam mop and carpet cleaner disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/steam-mop-and-carpet-cleaner-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-27 |
+| Last Updated Date | 2026-11-27 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/steam-mop-and-carpet-cleaner-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary powered floor-care appliance topic, explicitly scoped out by `mop-broom-and-cleaning-tool-disposal-dubai`'s FAQ. Owns cooling pressurised boilers, draining clean-water and dirty recovery tanks, removing damp microfibre pads, detaching cordless lithium-ion battery packs and e-waste recycling. Manual mops/brooms stay with `mop-broom-and-cleaning-tool-disposal-dubai`; dry vacuums stay with `vacuum-cleaner-disposal-dubai`. |
+
+### ART-395 — speaker-and-audio-system-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | speaker and audio system disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/speaker-and-audio-system-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-27 |
+| Last Updated Date | 2026-11-27 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/speaker-and-audio-system-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary home audio e-waste topic with zero prior dedicated ownership across the site. Owns powering down AV receivers, factory-resetting smart soundbars, unscrewing metal floor spikes from tower speakers, bundling speaker wires and separating magnets, transformers, circuit boards and timber cabinets. Built-in ceiling speakers and in-wall wiring are explicitly scoped out as building fit-out per `CLAUDE.md`; TVs stay with `tv-disposal-dubai` and projectors stay with `projector-and-screen-disposal-dubai`. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-393/394/395:** Exactly 2 images per article, 6 files total. All six images were generated as original article-specific assets via the built-in `image-generator` subagent (Priority 1), visually inspected and converted via `sharp` to 1400×788 WebP at quality 82.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-393 Featured | Unbranded dark charcoal steel digital home safe sitting unlocked with its door open on a folded blue moving blanket in a bright Dubai apartment dressing room | Priority 1, built-in image generation | `public/blog/home-safe-disposal-dubai-featured.webp` | Unbranded dark charcoal steel digital home safe sitting unlocked with its door open on a folded blue moving blanket in a bright Dubai apartment dressing room | `home-safe-disposal-dubai-featured.webp` |
+| ART-393 Inline | Unbranded matte black fireproof home safe resting on a padded four-wheel wooden furniture dolly on a light stone-tiled floor beside a clear bag of anchor bolts | Priority 1, built-in image generation | `public/blog/home-safe-disposal-dubai-padded-dolly.webp` | Unbranded matte black fireproof home safe resting on a padded four-wheel wooden furniture dolly on a light stone-tiled floor beside a clear bag of anchor bolts | `home-safe-disposal-dubai-padded-dolly.webp` |
+| ART-394 Featured | Unbranded white and grey upright carpet cleaner and slim white steam mop with neatly coiled power cords standing on a clean ceramic tiled floor in a Dubai apartment | Priority 1, built-in image generation | `public/blog/steam-mop-and-carpet-cleaner-disposal-dubai-featured.webp` | Unbranded white and grey upright carpet cleaner and slim white steam mop with neatly coiled power cords standing on a clean ceramic tiled floor in a Dubai apartment | `steam-mop-and-carpet-cleaner-disposal-dubai-featured.webp` |
+| ART-394 Inline | Disassembled upright carpet washer on a ceramic tiled floor with its two empty translucent water tanks detached beside a microfibre pad and coiled black power cable | Priority 1, built-in image generation | `public/blog/steam-mop-and-carpet-cleaner-disposal-dubai-drained-tanks.webp` | Disassembled upright carpet washer on a ceramic tiled floor with its two empty translucent water tanks detached beside a microfibre pad and coiled black power cable | `steam-mop-and-carpet-cleaner-disposal-dubai-drained-tanks.webp` |
+| ART-395 Featured | Unbranded matte black pair of floor-standing tower speakers, compact subwoofer and AV receiver on a low wooden media bench in a sunlit Dubai living room | Priority 1, built-in image generation | `public/blog/speaker-and-audio-system-disposal-dubai-featured.webp` | Unbranded matte black pair of floor-standing tower speakers, compact subwoofer and AV receiver on a low wooden media bench in a sunlit Dubai living room | `speaker-and-audio-system-disposal-dubai-featured.webp` |
+| ART-395 Inline | Unbranded black soundbar, two bookshelf speakers, amplifier, two coils of speaker wire with cable ties and remote control arranged on cardboard on a tiled floor | Priority 1, built-in image generation | `public/blog/speaker-and-audio-system-disposal-dubai-bundled-cables.webp` | Unbranded black soundbar, two bookshelf speakers, amplifier, two coils of speaker wire with cable ties and remote control arranged on cardboard on a tiled floor | `speaker-and-audio-system-disposal-dubai-bundled-cables.webp` |
 
 ## Notable Findings
 
