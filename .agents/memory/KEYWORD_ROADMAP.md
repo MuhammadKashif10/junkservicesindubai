@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 653                                                                                                |
-| Published                                                | 395                                                                                                |
+| Total tracked keywords                                   | 656                                                                                                |
+| Published                                                | 398                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 60.5%                                                                                              |
+| Completion percentage                                    | 60.7%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 395 ÷ 653. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-27.
+Completion % = Published ÷ (Published + Remaining) = 398 ÷ 656. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-28.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2933,6 +2933,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total. All six images were generated as original assets via `image-generator` (Priority 1) and converted via `sharp` to 1400×788 WebP at quality 82; provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 650→653, published 392→395, remaining unchanged at 258, completion 60.3%→60.5%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-11-28** — Published supplementary ART-396 `camping-gear-and-tent-disposal-dubai`, ART-397 `wifi-router-and-modem-disposal-dubai` and ART-398 `moving-boxes-and-packing-material-disposal-dubai`, added as Published Keywords rows #154–#156.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close disposal variants across all 395 existing articles, service pages, area pages and the registry. None of the three topics had prior dedicated ownership at title, slug, tag or heading levels.
+  - **Distinct intent:** ART-396 owns separating stove fuel canisters and batteries, shaking out desert sand, drying damp canvas, taping snapped poles, and draining cool boxes; gazebos, grills and patio chairs keep their own guides. ART-397 owns checking telecom ONT ownership, factory resetting routers and mesh nodes, removing SIM cards, bundling DC power bricks and e-waste routing; in-wall cabling is scoped out as building fit-out. ART-398 owns flattening cardboard moving boxes, removing plastic tape, keeping cartons out of apartment chutes, and separating bubble wrap and EPS foam; general moving-day waste and paper recycling remain separate.
+  - **Images:** exactly 2 per article, 6 total, re-encoded from previously unused local `public/blog/` files via `sharp` (16:9 centre crop at 94%, 1280×720 WebP q84) per owner directive ("do not outsource the images, use the images from available resources"); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 653→656, published 395→398, remaining unchanged at 258, completion 60.5%→60.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3211,6 +3217,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 151 | home safe disposal dubai | Cluster 04 | Published (added 2026-11-27 as ART-393 `home-safe-disposal-dubai`; owns emptying documents and keypad batteries, arranging authorised anchor unbolting beforehand, padded dolly floor protection and steel/keypad recovery) |
 | 152 | steam mop and carpet cleaner disposal dubai | Cluster 03 | Published (added 2026-11-27 as ART-394 `steam-mop-and-carpet-cleaner-disposal-dubai`; owns boiler cooling, draining clean and dirty water tanks, removing microfibre pads, detaching cordless batteries and e-waste routing) |
 | 153 | speaker and audio system disposal dubai | Cluster 03 | Published (added 2026-11-27 as ART-395 `speaker-and-audio-system-disposal-dubai`; owns powering down AV receivers, resetting smart soundbars, unscrewing speaker floor spikes, bundling wires and separating audio e-waste) |
+| 154 | camping gear and tent disposal dubai | Cluster 06 | Published (added 2026-11-28 as ART-396 `camping-gear-and-tent-disposal-dubai`; owns separating stove fuel canisters and batteries, shaking out desert sand, drying damp canvas, taping snapped poles and draining cool boxes) |
+| 155 | wifi router and modem disposal dubai | Cluster 03 | Published (added 2026-11-28 as ART-397 `wifi-router-and-modem-disposal-dubai`; owns checking telecom ONT ownership, factory resetting routers and mesh nodes, removing SIM cards, bundling DC power bricks and e-waste routing) |
+| 156 | moving boxes and packing material disposal dubai | Cluster 09 | Published (added 2026-11-28 as ART-398 `moving-boxes-and-packing-material-disposal-dubai`; owns flattening cardboard cartons, removing plastic tape, keeping cartons out of chutes and separating bubble wrap and EPS foam) |
 
 ---
 

@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 395               |
-| Published Articles                                         | 395               |
+| Total Articles                                             | 398               |
+| Published Articles                                         | 398               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 395 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **131** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 395 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 398 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **134** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 398 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -445,6 +445,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-393 | home safe disposal dubai | home-safe-disposal-dubai | C04 (supplementary) | Published | 2026-11-27 | 2026-11-27 | 816 |
 | ART-394 | steam mop and carpet cleaner disposal dubai | steam-mop-and-carpet-cleaner-disposal-dubai | C03 (supplementary) | Published | 2026-11-27 | 2026-11-27 | 751 |
 | ART-395 | speaker and audio system disposal dubai | speaker-and-audio-system-disposal-dubai | C03 (supplementary) | Published | 2026-11-27 | 2026-11-27 | 802 |
+| ART-396 | camping gear and tent disposal dubai | camping-gear-and-tent-disposal-dubai | C06 (supplementary) | Published | 2026-11-28 | 2026-11-28 | ~840 |
+| ART-397 | wifi router and modem disposal dubai | wifi-router-and-modem-disposal-dubai | C03 (supplementary) | Published | 2026-11-28 | 2026-11-28 | ~845 |
+| ART-398 | moving boxes and packing material disposal dubai | moving-boxes-and-packing-material-disposal-dubai | C09 (supplementary) | Published | 2026-11-28 | 2026-11-28 | ~835 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12929,6 +12932,65 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-394 Inline | Disassembled upright carpet washer on a ceramic tiled floor with its two empty translucent water tanks detached beside a microfibre pad and coiled black power cable | Priority 1, built-in image generation | `public/blog/steam-mop-and-carpet-cleaner-disposal-dubai-drained-tanks.webp` | Disassembled upright carpet washer on a ceramic tiled floor with its two empty translucent water tanks detached beside a microfibre pad and coiled black power cable | `steam-mop-and-carpet-cleaner-disposal-dubai-drained-tanks.webp` |
 | ART-395 Featured | Unbranded matte black pair of floor-standing tower speakers, compact subwoofer and AV receiver on a low wooden media bench in a sunlit Dubai living room | Priority 1, built-in image generation | `public/blog/speaker-and-audio-system-disposal-dubai-featured.webp` | Unbranded matte black pair of floor-standing tower speakers, compact subwoofer and AV receiver on a low wooden media bench in a sunlit Dubai living room | `speaker-and-audio-system-disposal-dubai-featured.webp` |
 | ART-395 Inline | Unbranded black soundbar, two bookshelf speakers, amplifier, two coils of speaker wire with cable ties and remote control arranged on cardboard on a tiled floor | Priority 1, built-in image generation | `public/blog/speaker-and-audio-system-disposal-dubai-bundled-cables.webp` | Unbranded black soundbar, two bookshelf speakers, amplifier, two coils of speaker wire with cable ties and remote control arranged on cardboard on a tiled floor | `speaker-and-audio-system-disposal-dubai-bundled-cables.webp` |
+
+### ART-396 — camping-gear-and-tent-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | camping gear and tent disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/camping-gear-and-tent-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-28 |
+| Last Updated Date | 2026-11-28 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/camping-gear-and-tent-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary outdoor/seasonal topic with zero prior dedicated ownership across the site. Owns separating pressurised butane/propane stove canisters and loose batteries, shaking out desert sand, drying damp canvas, taping snapped poles, bagging pegs, and draining cool boxes. Portable gazebos stay with `portable-gazebo-canopy-disposal-dubai`; grills stay with `barbecue-disposal-dubai`; patio chairs stay with `garden-chair-removal-dubai`. |
+
+### ART-397 — wifi-router-and-modem-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | wifi router and modem disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/wifi-router-and-modem-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-28 |
+| Last Updated Date | 2026-11-28 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/wifi-router-and-modem-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary networking e-waste topic with zero prior dedicated ownership across the site. Owns checking telecom provider ownership of hallway fibre ONTs, factory resetting routers and mesh nodes, removing SIM cards from 4G/5G hotspots, bundling DC power bricks and Ethernet cables, and routing hardware to e-waste recycling. Concealed in-wall cabling is explicitly scoped out as building fit-out per `CLAUDE.md`; computers stay with `computer-disposal-dubai`; desk phones stay with `desk-phone-and-landline-disposal-dubai`. |
+
+### ART-398 — moving-boxes-and-packing-material-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | moving boxes and packing material disposal dubai |
+| Topic Cluster | Cluster 09, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/moving-boxes-and-packing-material-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-28 |
+| Last Updated Date | 2026-11-28 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/moving-boxes-and-packing-material-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary post-move packing waste topic with zero prior dedicated ownership across the site. Owns flattening cardboard cartons, removing plastic tape/strapping, keeping cartons out of apartment trash chutes, separating bubble wrap, stretch film, and EPS foam from dry cardboard, local reuse, and bulk post-move collection. General moving-day waste stays with `moving-day-waste-disposal-dubai`; general paper recycling stays with `paper-recycling-dubai`. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-396/397/398:** Exactly 2 images per article, 6 files total. Per owner instruction ("do not outsource the images, use the images from available resources"), all six were re-encoded from previously unused local `public/blog/` files via `sharp` (16:9 centre crop at 94% of the frame, resized to 1280×720, WebP q84) to new slug-based filenames with fresh alt text describing what each image literally shows. An md5 check confirmed all six are unique byte streams.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-396 Featured | Folded aluminium frame beside folded beige canvas fabric and a clear zip bag of steel pegs and guy ropes on a tiled Dubai villa patio | Owner override, local re-encode | `portable-gazebo-canopy-disposal-dubai-featured.webp` | `public/blog/camping-gear-and-tent-disposal-dubai-featured.webp` | Folded aluminium frame beside folded beige canvas fabric and a clear zip bag of steel pegs and guy ropes on a tiled Dubai villa patio | `camping-gear-and-tent-disposal-dubai-featured.webp` |
+| ART-396 Inline | Gloved hands zipping a beige canvas carry bag beside folded tent fabric, collapsed aluminium frame, and a clear bag of steel pegs and guy lines | Owner override, local re-encode | `portable-gazebo-canopy-disposal-dubai-parts-bag.webp` | `public/blog/camping-gear-and-tent-disposal-dubai-packed-kit.webp` | Gloved hands zipping a beige canvas carry bag beside folded tent fabric, a collapsed aluminium frame, and a clear bag of steel pegs and guy lines on a patio | `camping-gear-and-tent-disposal-dubai-packed-kit.webp` |
+| ART-397 Featured | Modern Dubai office desk beside sorted storage bins holding coiled black and white power cables, network adapters, and office electronics | Owner override, local re-encode | `decluttering-a-home-office-dubai-featured.webp` | `public/blog/wifi-router-and-modem-disposal-dubai-featured.webp` | Modern Dubai office desk beside sorted storage bins holding coiled black and white power cables, network adapters, and office electronics | `wifi-router-and-modem-disposal-dubai-featured.webp` |
+| ART-397 Inline | Tangled yellow and white network cables beside plastic wall faceplates and a white telecom junction box ready for e-waste recycling | Owner override, local re-encode | `electronics-disposal-dubai-recycling.webp` | `public/blog/wifi-router-and-modem-disposal-dubai-cables-and-box.webp` | Tangled yellow and white network cables beside plastic wall faceplates and a white telecom junction box ready for e-waste recycling | `wifi-router-and-modem-disposal-dubai-cables-and-box.webp` |
+| ART-398 Featured | Stacked brown cardboard moving boxes beside a yellow sofa and backpack in a bright living room after unpacking | Owner override, local re-encode | `decluttering-before-lease-renewal-dubai-living-room-boxes.webp` | `public/blog/moving-boxes-and-packing-material-disposal-dubai-featured.webp` | Stacked brown cardboard moving boxes beside a yellow sofa and backpack in a bright living room after unpacking | `moving-boxes-and-packing-material-disposal-dubai-featured.webp` |
+| ART-398 Inline | Close-up of stacked brown cardboard moving boxes with cut-out carry handles and clear packing tape after unpacking | Owner override, local re-encode | `moving-day-waste-disposal-dubai-featured.webp` | `public/blog/moving-boxes-and-packing-material-disposal-dubai-stacked-cartons.webp` | Close-up of stacked brown cardboard moving boxes with cut-out carry handles and clear packing tape after unpacking | `moving-boxes-and-packing-material-disposal-dubai-stacked-cartons.webp` |
 
 ## Notable Findings
 
