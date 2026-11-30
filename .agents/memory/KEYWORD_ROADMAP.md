@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 656                                                                                                |
-| Published                                                | 398                                                                                                |
+| Total tracked keywords                                   | 659                                                                                                |
+| Published                                                | 401                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 60.7%                                                                                              |
+| Completion percentage                                    | 60.8%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 398 ÷ 656. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-28.
+Completion % = Published ÷ (Published + Remaining) = 401 ÷ 659. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-30.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2939,6 +2939,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, re-encoded from previously unused local `public/blog/` files via `sharp` (16:9 centre crop at 94%, 1280×720 WebP q84) per owner directive ("do not outsource the images, use the images from available resources"); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 653→656, published 395→398, remaining unchanged at 258, completion 60.5%→60.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-11-30** — Published supplementary ART-399 `decluttering-before-repainting-dubai`, ART-400 `year-end-office-clear-out-dubai` and ART-401 `preparing-your-garden-for-the-outdoor-season-dubai`, added as Published Keywords rows #157–#159.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so topics were fitted to the unused local image pool and checked for exact-phrase and close-variant ownership across all 398 existing articles, service pages, area pages and the registry. "Repaint" (passing mentions only), "year-end" office clear-outs and the garden "outdoor season" had no dedicated owner. A seasonal wardrobe swap was rejected because `decluttering-a-wardrobe-dubai` already has a two-seasons H2 and FAQ.
+  - **Distinct intent:** ART-399 owns preparing an occupied home for painters (bare walls, working strip, sorting before moving furniture twice, contractor/lift timing); whole-property pre-renovation clearance and liquid paint keep their own guides. ART-400 owns December office clear-outs tied to financial year-end: record retention sign-off, IT wiping, asset write-off records and pre-holiday building approvals; storeroom sorting and data destruction keep their own guides. ART-401 owns the post-summer garden audit, repair/replace/remove decisions and clearing summer plant losses before the planting season; individual garden items keep their own disposal guides and landscaping work is scoped out.
+  - **Images:** exactly 2 per article, 6 total, re-encoded from previously unused local `public/blog/` files via `sharp` (16:9 centre crop at 94%, 1280×720 WebP q84) per owner directive ("do not outsource the images ,use the images from available resources"); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 656→659, published 398→401, remaining unchanged at 258, completion 60.7%→60.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3220,6 +3226,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 154 | camping gear and tent disposal dubai | Cluster 06 | Published (added 2026-11-28 as ART-396 `camping-gear-and-tent-disposal-dubai`; owns separating stove fuel canisters and batteries, shaking out desert sand, drying damp canvas, taping snapped poles and draining cool boxes) |
 | 155 | wifi router and modem disposal dubai | Cluster 03 | Published (added 2026-11-28 as ART-397 `wifi-router-and-modem-disposal-dubai`; owns checking telecom ONT ownership, factory resetting routers and mesh nodes, removing SIM cards, bundling DC power bricks and e-waste routing) |
 | 156 | moving boxes and packing material disposal dubai | Cluster 09 | Published (added 2026-11-28 as ART-398 `moving-boxes-and-packing-material-disposal-dubai`; owns flattening cardboard cartons, removing plastic tape, keeping cartons out of chutes and separating bubble wrap and EPS foam) |
+| 157 | decluttering before repainting dubai | Cluster 08 | Published (added 2026-11-30 as ART-399 `decluttering-before-repainting-dubai`; owns preparing an occupied home for painters: bare walls, a one-metre working strip, curtains and shelving down, sorting furniture before moving it twice and contractor/lift timing) |
+| 158 | year-end office clear-out dubai | Cluster 05 | Published (added 2026-11-30 as ART-400 `year-end-office-clear-out-dubai`; owns December clear-outs tied to financial year-end: record retention sign-off, retired IT wiping, asset write-off records and pre-holiday building approvals) |
+| 159 | preparing your garden for the outdoor season dubai | Cluster 06 | Published (added 2026-11-30 as ART-401 `preparing-your-garden-for-the-outdoor-season-dubai`; owns the post-summer garden audit, material damage tests, repair/replace/remove decisions and clearing summer plant losses before planting) |
 
 ---
 

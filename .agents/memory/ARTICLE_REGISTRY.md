@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 398               |
-| Published Articles                                         | 398               |
+| Total Articles                                             | 401               |
+| Published Articles                                         | 401               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 398 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **134** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 398 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 401 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **137** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 398 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -448,6 +448,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-396 | camping gear and tent disposal dubai | camping-gear-and-tent-disposal-dubai | C06 (supplementary) | Published | 2026-11-28 | 2026-11-28 | ~840 |
 | ART-397 | wifi router and modem disposal dubai | wifi-router-and-modem-disposal-dubai | C03 (supplementary) | Published | 2026-11-28 | 2026-11-28 | ~845 |
 | ART-398 | moving boxes and packing material disposal dubai | moving-boxes-and-packing-material-disposal-dubai | C09 (supplementary) | Published | 2026-11-28 | 2026-11-28 | ~835 |
+| ART-399 | decluttering before repainting dubai | decluttering-before-repainting-dubai | C08 (supplementary) | Published | 2026-11-30 | 2026-11-30 | 1,196 |
+| ART-400 | year-end office clear-out dubai | year-end-office-clear-out-dubai | C05 (supplementary) | Published | 2026-11-30 | 2026-11-30 | 1,008 |
+| ART-401 | preparing your garden for the outdoor season dubai | preparing-your-garden-for-the-outdoor-season-dubai | C06 (supplementary) | Published | 2026-11-30 | 2026-11-30 | 946 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -12991,6 +12994,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-397 Inline | Tangled yellow and white network cables beside plastic wall faceplates and a white telecom junction box ready for e-waste recycling | Owner override, local re-encode | `electronics-disposal-dubai-recycling.webp` | `public/blog/wifi-router-and-modem-disposal-dubai-cables-and-box.webp` | Tangled yellow and white network cables beside plastic wall faceplates and a white telecom junction box ready for e-waste recycling | `wifi-router-and-modem-disposal-dubai-cables-and-box.webp` |
 | ART-398 Featured | Stacked brown cardboard moving boxes beside a yellow sofa and backpack in a bright living room after unpacking | Owner override, local re-encode | `decluttering-before-lease-renewal-dubai-living-room-boxes.webp` | `public/blog/moving-boxes-and-packing-material-disposal-dubai-featured.webp` | Stacked brown cardboard moving boxes beside a yellow sofa and backpack in a bright living room after unpacking | `moving-boxes-and-packing-material-disposal-dubai-featured.webp` |
 | ART-398 Inline | Close-up of stacked brown cardboard moving boxes with cut-out carry handles and clear packing tape after unpacking | Owner override, local re-encode | `moving-day-waste-disposal-dubai-featured.webp` | `public/blog/moving-boxes-and-packing-material-disposal-dubai-stacked-cartons.webp` | Close-up of stacked brown cardboard moving boxes with cut-out carry handles and clear packing tape after unpacking | `moving-boxes-and-packing-material-disposal-dubai-stacked-cartons.webp` |
+
+### ART-399 — decluttering-before-repainting-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering before repainting dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/decluttering-before-repainting-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-30 |
+| Last Updated Date | 2026-11-30 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/decluttering-before-repainting-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary life-event decluttering topic with zero prior dedicated ownership ("repaint" appeared only in passing in tenancy and pre-renovation content). Owns preparing an occupied home for painters: bare walls, a one-metre working strip, curtains and shelving down, sorting furniture before moving it twice, contractor/lift timing, and the leftover-paint boundary. Whole-property clearance before a renovation stays with `pre-renovation-house-clearance-dubai`; liquid paint stays with `paint-disposal-dubai`; painting debris stays with the painting contractor per `CLAUDE.md` scope. |
+
+### ART-400 — year-end-office-clear-out-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | year-end office clear-out dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/year-end-office-clear-out-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-30 |
+| Last Updated Date | 2026-11-30 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/year-end-office-clear-out-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership for "year-end" office clear-outs. Owns December timing against a 31 December financial year-end, record retention sign-off (VAT generally five years, corporate tax generally seven, hedged to the accountant), retired IT wiping, fixed-asset write-off records for auditors and pre-holiday building approvals. Confidential shredding stated as outside scope, consistent with `filing-cabinet-disposal-dubai`. Storeroom sorting stays with `office-storeroom-clearance-dubai`; data destruction detail stays with `data-destruction-office-electronics-dubai`. |
+
+### ART-401 — preparing-your-garden-for-the-outdoor-season-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | preparing your garden for the outdoor season dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/preparing-your-garden-for-the-outdoor-season-dubai` |
+| Status | Published |
+| Publication Date | 2026-11-30 |
+| Last Updated Date | 2026-11-30 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/preparing-your-garden-for-the-outdoor-season-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary seasonal topic with zero prior ownership ("outdoor season" appeared once in a sun-lounger article). Owns the post-summer garden audit: material-by-material heat and humidity damage tests, a one-pass walk-round, repair/replace/remove decisions, clearing dead plants and pots before the planting season, and collection timing in villa communities. Individual garden items keep their own disposal guides; paving, irrigation and fixed structures are scoped out as landscaping work. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-399/400/401:** Exactly 2 images per article, 6 files total. Per owner instruction ("do not outsource the images ,use the images from available resources"), Priority 1 (generation) and Priority 2 (external stock) were both set aside, and all six were re-encoded from previously unused local `public/blog/` files via `sharp` (16:9 centre crop at 94% of the frame, resized to 1280×720, WebP q84) to new slug-based filenames with fresh alt text describing what each image literally shows. Each source was grepped across this registry first to confirm no prior reuse outside its own article, and all six outputs were checked on a contact sheet. A portrait source (`office-relocation-junk-removal-dubai-packing-archive-box.webp`) was tried for ART-400 and rejected because a 16:9 crop cut off the subject's head. An md5 check confirmed all six outputs are unique byte streams.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-399 Featured | Freshly painted grey-green room with an aluminium stepladder, a dust sheet on the floor and a wet-dry vacuum in the next room | Owner override, local re-encode | `pre-renovation-house-clearance-dubai-hallway-repaint.webp` | `public/blog/decluttering-before-repainting-dubai-featured.webp` | Freshly painted grey-green room with an aluminium stepladder against the wall, a dust sheet on the floor and a wet-dry vacuum in the next room | `decluttering-before-repainting-dubai-featured.webp` |
+| ART-399 Inline | Sofa under a white dust sheet beside a floor lamp and two stacked cardboard boxes against bare white walls | Owner override, local re-encode | `end-of-tenancy-clearance-cost-dubai-featured.webp` | `public/blog/decluttering-before-repainting-dubai-dust-sheet-sofa.webp` | Sofa covered with a white dust sheet beside a floor lamp with a woven shade and two stacked cardboard boxes in a room with bare white walls | `decluttering-before-repainting-dubai-dust-sheet-sofa.webp` |
+| ART-400 Featured | Bright open-plan office with light wood desks, black mesh swivel chairs and dark wooden doors | Owner override, local re-encode | `commercial-junk-removal-dubai-featured.webp` | `public/blog/year-end-office-clear-out-dubai-featured.webp` | Bright open-plan office with light wood desks, black mesh swivel chairs, white walls and dark wooden doors along one side, with a hedge plant in the foreground | `year-end-office-clear-out-dubai-featured.webp` |
+| ART-400 Inline | Aisle of grey metal shelving holding lever-arch files and labelled archive boxes | Owner override, local re-encode | `office-furniture-liquidation-dubai-storage-archive.webp` | `public/blog/year-end-office-clear-out-dubai-archive-shelving.webp` | Long aisle of grey metal shelving holding rows of black and white lever-arch files and labelled cardboard archive boxes in a records store | `year-end-office-clear-out-dubai-archive-shelving.webp` |
+| ART-401 Featured | Weathered wooden garden bench with silver-grey slats beside stacked beige cushions on a tiled villa patio | Owner override, local re-encode | `garden-bench-removal-dubai-featured.webp` | `public/blog/preparing-your-garden-for-the-outdoor-season-dubai-featured.webp` | Weathered wooden garden bench with silver-grey slats beside a stack of beige seat cushions on a tiled villa patio with shrubs and a cream boundary wall | `preparing-your-garden-for-the-outdoor-season-dubai-featured.webp` |
+| ART-401 Inline | Coiled green hose, black reel, spray nozzle and a separate cracked, faded hose section on a sunlit patio | Owner override, local re-encode | `garden-hose-and-reel-disposal-dubai-featured.webp` | `public/blog/preparing-your-garden-for-the-outdoor-season-dubai-cracked-hose.webp` | Coiled green garden hose, black hose reel, spray nozzle and a separate cracked and faded hose section on a sunlit tiled patio | `preparing-your-garden-for-the-outdoor-season-dubai-cracked-hose.webp` |
+
+**QA Gate Result (§42) — ART-399/400/401:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 58/55/55 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
 
 ## Notable Findings
 

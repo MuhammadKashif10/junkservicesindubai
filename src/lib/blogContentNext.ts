@@ -23018,7 +23018,768 @@ export const movingBoxesAndPackingMaterialDisposalDubai: BlogPost = {
   ],
 };
 
+export const declutteringBeforeRepaintingDubai: BlogPost = {
+  slug: "decluttering-before-repainting-dubai",
+  title: "Decluttering Before Repainting in Dubai: Clear the Walls First",
+  excerpt:
+    "What to take down, move and get rid of before painters arrive in a Dubai apartment or villa, so unwanted furniture is not covered, shifted twice and painted around.",
+  seoTitle: "Decluttering Before Repainting in Dubai | Room Prep Guide",
+  seoDescription:
+    "Repainting a Dubai apartment or villa? Clear wall items, curtains and shelving, pull furniture off the walls and have unwanted pieces collected first.",
+  featuredImage: "/blog/decluttering-before-repainting-dubai-featured.webp",
+  featuredImageAlt:
+    "Freshly painted grey-green room with an aluminium stepladder against the wall, a dust sheet on the floor and a wet-dry vacuum in the next room",
+  category: "Guides",
+  tags: [
+    "decluttering before repainting",
+    "preparing a room for painters Dubai",
+    "apartment repainting preparation",
+    "furniture removal before painting",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-30",
+  updatedAt: "2026-11-30",
+  intro:
+    "Painters need bare walls and a clear strip of floor along every wall they work on. This guide covers what to take down, what to move and what to get rid of before a repaint in a Dubai apartment or villa, so the painting crew spends its hours on the walls instead of on your belongings.",
+  quickAnswer:
+    "Before repainting a room in Dubai, take down wall art, mirrors, curtains and floating shelves, empty bookcases, and pull furniture at least a metre away from every wall or out of the room. Have anything you no longer want collected two to three days before the painters start, so it is not covered, moved twice and painted around.",
+  body: [
+    { kind: "h2", text: "What Painters Need Cleared in a Dubai Home" },
+    {
+      kind: "p",
+      spans: [
+        "A repaint touches every wall in the room, so anything fixed to a wall or standing against one is in the way. Most painting crews ask for the walls to be bare and the furniture gathered in the middle of the room under dust sheets, with a working strip of about a metre left clear for ladders.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Area", "Why it matters to the painters", "What to do before they arrive"],
+      rows: [
+        [
+          "Walls",
+          "Frames, mirrors and clocks hide the surface and get splashed",
+          "Take everything down and bag the screws and wall plugs by room",
+        ],
+        [
+          "Floor along each wall",
+          "Ladders and dust sheets need a clear strip",
+          "Pull furniture about a metre away, or out of the room",
+        ],
+        [
+          "Windows",
+          "Curtains and blinds block the reveals and frames",
+          "Take down curtains and blinds, and decide whether they go back up",
+        ],
+        [
+          "Shelving",
+          "Loaded shelves cannot be moved or painted behind",
+          "Empty bookcases and floating shelves completely",
+        ],
+        [
+          "Ceilings",
+          "A ceiling coat drips over the whole floor area",
+          "Clear the room as far as you can, not just the edges",
+        ],
+      ],
+      caption:
+        "Confirm with the painting company whether ceilings, doors and wardrobe interiors are in scope, since each one widens what has to be cleared.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "In Dubai, repaints cluster around a few moments: a landlord refreshing a unit between tenants, a tenant restoring the original colour before handover, and families redecorating while the house is quiet over the summer break. Each one is a natural point to cut down what lives in the room.",
+      ],
+    },
+    { kind: "h2", text: "Decide What Goes Before You Move Anything" },
+    {
+      kind: "p",
+      spans: [
+        "Every piece you keep gets handled twice: once to clear the wall and once to put the room back. That is the strongest argument for sorting first. A sagging sofa or an unused bookcase costs effort on both moves and still ends up in the same spot.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep and cover",
+          text: "Furniture you use daily and that will go back against the same wall, gathered mid-room under dust sheets.",
+        },
+        {
+          label: "Move to another room",
+          text: "Smaller pieces and boxed belongings that would crowd the working strip, stored in a room that is not being painted that week.",
+        },
+        {
+          label: "Sell or donate",
+          text: "Sound items that no longer suit the new colour scheme or the way you use the room.",
+        },
+        {
+          label: "Dispose",
+          text: "Broken, stained or unused furniture and decor that nobody would miss once the walls are fresh.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you are repainting before tenants move in, our guide to ",
+        { text: "decluttering before renting out your apartment", href: "/blog/decluttering-before-renting-out-your-apartment-dubai" },
+        " covers what an incoming tenant expects to find. If the repaint is part of your own handover, ",
+        { text: "getting your security deposit back", href: "/blog/how-to-get-your-security-deposit-back-dubai" },
+        " explains how wall condition is usually judged.",
+      ],
+    },
+    { kind: "h2", text: "Take Down Wall Items, Curtains and Shelving" },
+    {
+      kind: "ol",
+      items: [
+        "Photograph each wall before you start, so frames and shelves can go back in the same places or be rearranged on purpose.",
+        "Lift down frames, mirrors and clocks, and stand them upright against one another in a room that is not being painted.",
+        "Put screws, hooks and wall plugs from each room into a labelled bag so nothing is lost during the job.",
+        "Take down curtains and blinds, and set aside any that are faded, stained or the wrong size for the new look.",
+        "Empty bookcases and floating shelves completely, then decide which units are worth moving at all.",
+        "Ask the painters how they handle TV brackets and wall-mounted cabinets, since most crews paint around fixed fittings rather than remove them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A repaint is often the moment people notice how much wall decor they have stopped seeing. Our guide to ",
+        { text: "picture frame and wall art disposal", href: "/blog/picture-frame-and-wall-art-disposal-dubai" },
+        " covers glass and heavy mirrors, and ",
+        { text: "curtain and blind disposal", href: "/blog/curtain-and-blind-disposal-dubai" },
+        " explains how fabric and rails take different routes.",
+      ],
+    },
+    { kind: "h2", text: "Furniture That Should Leave Rather Than Sit Under a Dust Sheet" },
+    {
+      kind: "image",
+      src: "/blog/decluttering-before-repainting-dubai-dust-sheet-sofa.webp",
+      alt: "Sofa covered with a white dust sheet beside a floor lamp with a woven shade and two stacked cardboard boxes in a room with bare white walls",
+      caption:
+        "Only furniture that is going back into the room should end up under a dust sheet during the repaint.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dust sheets protect furniture from drips, but they do not make the room any bigger. In a compact apartment in JVC or Dubai Marina, a few unwanted pieces can leave the painters with no working strip at all.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Sofas with sagging seats or worn fabric that will look worse against a freshly painted wall.",
+        "Freestanding wardrobes and tall bookcases that block a full wall and are heavy to shift twice.",
+        "Side tables, stools and spare chairs that have drifted into the room and have no fixed place.",
+        "Damaged or water-stained pieces that would mark new paint when pushed back against it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        " takes wardrobes, shelving and tables, and ",
+        { text: "sofa removal", href: "/services/sofa-removal-dubai" },
+        " handles bulky seating. If the new colour comes with new furniture as well, ",
+        { text: "making room for new furniture", href: "/blog/making-room-for-new-furniture-dubai" },
+        " explains how to time both.",
+      ],
+    },
+    { kind: "h2", text: "Apartment and Villa Logistics Around a Repaint" },
+    {
+      kind: "p",
+      spans: [
+        "Many towers and master communities ask for contractor access approval before painters start, even for a simple repaint, and the service lift often has to be booked. Arrange the furniture collection for a separate slot two to three days earlier, so the two jobs do not compete for the same lift.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", building management usually sets fixed hours for both removals and contractors. In villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", the garage or majlis tends to become a holding area during a repaint, and anything stored there for good blocks the space the painters need for their materials.",
+      ],
+    },
+    { kind: "h2", text: "What Happens to Leftover Paint and Old Fittings" },
+    {
+      kind: "p",
+      spans: [
+        "Leftover liquid paint is not collected with general junk, because tins leak under load. Our guide to ",
+        { text: "paint disposal in Dubai", href: "/blog/paint-disposal-dubai" },
+        " explains which tins can be dried out and which need a specialist route.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Old curtain rails, frames, shelves and brackets that a handyman has already taken down can go with the furniture collection. Wall patching, sanding dust and painting debris stay with the painting contractor, who is responsible for leaving the room clean.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Painters need bare walls and a clear strip of about a metre along each wall.",
+    "Sort furniture before moving it, because every piece you keep gets moved twice.",
+    "Bag wall fixings by room and agree with the painters how fixed fittings are handled.",
+    "Have unwanted furniture collected two to three days before the painters start.",
+    "Liquid paint needs its own disposal route, not the furniture collection.",
+  ],
+  faqs: [
+    {
+      q: "How far from the wall should furniture be before painters arrive?",
+      a: "About a metre is the usual working strip, enough for a ladder and dust sheets. If the ceiling is being painted too, move as much furniture out of the room as possible.",
+    },
+    {
+      q: "Will the painting company move my furniture for me?",
+      a: "Many painting crews will shift and cover a few pieces as part of the job, but they rarely carry heavy items out of the room and they do not dispose of anything. Check their scope before the start date.",
+    },
+    {
+      q: "Do I need to take curtains and blinds down before a repaint?",
+      a: "Yes. Curtains and blinds block the window reveals and frames and are easily splashed. Taking them down is also the right time to decide which ones go back up.",
+    },
+    {
+      q: "Do built-in wardrobes need emptying if only the walls are being repainted?",
+      a: "Only if the painters are coating the wardrobe doors or interiors. If they are painting the walls alone, keep the doors closed and clear the floor in front so ladders can reach the wall beside them.",
+    },
+    {
+      q: "Can leftover paint tins go with my furniture collection after a repaint?",
+      a: "Not while they hold liquid paint, because tins leak during loading. Water-based paint can be left to dry out first, while oil-based paint, primers and thinners need a specialist handler.",
+    },
+    {
+      q: "When should unwanted furniture be collected before a repaint?",
+      a: "Two to three days before the painters start works well. It leaves time to sweep and wipe the cleared walls and keeps the collection and the painters out of each other's lift slots.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A repaint goes faster in a room that already holds only what you plan to keep. Sort first, clear the walls, let the unwanted furniture leave before the dust sheets go down, and the fresh colour lands on a room that is lighter as well as brighter.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the furniture, curtains and wall decor you want gone, with your floor, lift details and painting start date, and we will collect it before the painters arrive.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "making-room-for-new-furniture-dubai",
+    "paint-disposal-dubai",
+    "curtain-and-blind-disposal-dubai",
+  ],
+};
+
+export const yearEndOfficeClearOutDubai: BlogPost = {
+  slug: "year-end-office-clear-out-dubai",
+  title: "Year-End Office Clear-Out in Dubai: Close the Year Lighter",
+  excerpt:
+    "How to run a December office clear-out in Dubai: which records to keep, how to retire IT safely, how to log asset write-offs and when to book the collection.",
+  seoTitle: "Year-End Office Clear-Out Dubai | December Checklist",
+  seoDescription:
+    "Plan a year-end office clear-out in Dubai: keep required records, wipe retired IT, log asset write-offs and book one collection before staff return.",
+  featuredImage: "/blog/year-end-office-clear-out-dubai-featured.webp",
+  featuredImageAlt:
+    "Bright open-plan office with light wood desks, black mesh swivel chairs, white walls and dark wooden doors along one side, with a hedge plant in the foreground",
+  category: "Commercial Junk Removal",
+  tags: [
+    "year-end office clear-out Dubai",
+    "December office clearance",
+    "office asset write-off",
+    "office records archiving",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-30",
+  updatedAt: "2026-11-30",
+  intro:
+    "December is when many Dubai offices finally deal with the broken chairs, the retired laptops and the storeroom nobody opens, because the books are closing and the office is quieter. This guide covers what to clear at year-end, which records to keep, how to retire IT and record write-offs, and how to book one collection before the team returns in January.",
+  quickAnswer:
+    "A year-end office clear-out in Dubai works best in early to mid December. Keep the records your accountant says must be retained, have expired confidential paper shredded, wipe retired IT before it leaves, and log every disposed asset for the auditors. Then book one collection for broken furniture, old stock and storeroom clutter before January.",
+  body: [
+    { kind: "h2", text: "Why December Suits an Office Clear-Out" },
+    {
+      kind: "p",
+      spans: [
+        "Many UAE companies close their financial year on 31 December. Assets that are broken or no longer used are easier to write off and remove in the same year they stopped working, rather than carried on the register into the next one.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The calendar helps too. The UAE National Day holiday at the start of December and the year-end leave season thin out the office, which leaves space to empty storerooms and move furniture without working around full desks. January hiring then starts with desks that are free and usable.",
+      ],
+    },
+    { kind: "h2", text: "Records: What to Keep, Archive and Shred" },
+    {
+      kind: "p",
+      spans: [
+        "Paper is usually the slowest part of a year-end clear-out, because nobody wants to be the person who threw away a file the auditors later ask for. Settle the rules with your accountant first, then sort.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Record type", "Usual year-end action", "Check before discarding"],
+      rows: [
+        [
+          "This year's invoices, receipts and ledgers",
+          "Box, label by month and archive",
+          "Keep until the audit and filings are complete",
+        ],
+        [
+          "VAT records",
+          "Keep in the archive",
+          "Generally kept for at least five years; confirm with your accountant",
+        ],
+        [
+          "Corporate tax supporting records",
+          "Keep in the archive",
+          "Generally kept for seven years after the tax period; confirm with your accountant",
+        ],
+        [
+          "Files of former staff",
+          "Follow your HR retention policy",
+          "Shred securely once the retention period ends",
+        ],
+        [
+          "Old brochures, letterheads and duplicate printouts",
+          "Recycle, or shred if they hold personal or client data",
+          "Old letterheads with a previous address should not be reused",
+        ],
+      ],
+      caption:
+        "Retention periods vary with the type of record and the company's activity, so the finance team should sign off the shred list.",
+    },
+    {
+      kind: "image",
+      src: "/blog/year-end-office-clear-out-dubai-archive-shelving.webp",
+      alt: "Long aisle of grey metal shelving holding rows of black and white lever-arch files and labelled cardboard archive boxes in a records store",
+      caption:
+        "Label each archive box with its contents and the year it can be destroyed, so next December's clear-out starts with an answer.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Confidential paper should go to a certified shredding provider before collection day, since document destruction is a separate service from the clearance. Sealed archive boxes that are being kept can be moved to storage, and general recycling paper travels with the rest. Our guide to ",
+        { text: "office storeroom clearance", href: "/blog/office-storeroom-clearance-dubai" },
+        " covers how to sort a mixed records room.",
+      ],
+    },
+    { kind: "h2", text: "Retired IT and Electronics: Wipe Before It Leaves" },
+    {
+      kind: "ol",
+      items: [
+        "List every retired laptop, desktop, monitor and phone by asset tag, so the write-off and the collection match.",
+        "Back up anything the business still needs and confirm it with the device's last user or their manager.",
+        "Wipe or remove the drives, and destroy any drive that has failed or held sensitive records.",
+        "Remove each device from company accounts, device management and software licences.",
+        "Bundle chargers, docks and cables with the device they belong to, then stage everything in one locked area for collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "data destruction for office electronics", href: "/blog/data-destruction-office-electronics-dubai" },
+        " explains when a wipe is enough, and ",
+        { text: "computer disposal in Dubai", href: "/blog/computer-disposal-dubai" },
+        " covers what happens to the hardware afterwards.",
+      ],
+    },
+    { kind: "h2", text: "Furniture, Stock and Storeroom Clutter" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Broken seating and desks",
+          text: "Chairs that no longer adjust, desks with damaged tops and drawer units that will not lock. These pieces collect in corners and meeting rooms over the year.",
+        },
+        {
+          label: "Old marketing and event stock",
+          text: "Outdated brochures, pull-up banners, exhibition giveaways and branded items with an old logo or address.",
+        },
+        {
+          label: "Pantry leftovers",
+          text: "Dead kettles, coffee machines and microwaves, plus mismatched mugs and containers left behind by former staff.",
+        },
+        {
+          label: "Storeroom overflow",
+          text: "Empty boxes, spare parts for furniture nobody owns any more, and equipment kept just in case.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Usable furniture does not have to be scrapped. Our guides to ",
+        { text: "donating old office furniture", href: "/blog/donate-old-office-furniture-dubai" },
+        " and ",
+        { text: "office kitchen and pantry clearance", href: "/blog/office-kitchen-and-pantry-clearance-dubai" },
+        " cover what can be passed on, and our ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        " takes the rest.",
+      ],
+    },
+    { kind: "h2", text: "Record Every Write-Off for the Auditors" },
+    {
+      kind: "p",
+      spans: [
+        "An asset that leaves the office should also leave the fixed asset register, with a paper trail behind it. Auditors look for that trail when the year's accounts are reviewed.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Record the asset tag, description, disposal date and condition for each item.",
+        "Note where each item went: sold, donated, recycled or disposed.",
+        "Keep the collection confirmation and any recycling or donation receipts with the write-off file.",
+        "Have the finance team approve the list before collection day, not afterwards.",
+      ],
+    },
+    { kind: "h2", text: "Booking the Collection Around Building Rules and Holidays" },
+    {
+      kind: "p",
+      spans: [
+        "Commercial towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", ",
+        { text: "JLT", href: "/areas/jlt" },
+        " and ",
+        { text: "DIFC", href: "/areas/difc" },
+        " usually require a removal permit from building management, a booked service lift and a loading bay slot. Requests take longer to approve as the holidays approach, so submit the paperwork in the first half of December.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Business parks such as ",
+        { text: "Dubai Internet City", href: "/areas/dubai-internet-city" },
+        " often allow larger loads through a shared loading area, but still set fixed delivery hours. One booked visit through our ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " can take furniture, boxed stock and bagged waste together. If the office stays open during the clear-out, ",
+        { text: "phased office clearance", href: "/blog/phased-office-clearance-dubai" },
+        " explains how to work zone by zone.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Start in early December, while the office is quieter and before building approvals slow down.",
+    "Agree record retention with your accountant before anything is shredded.",
+    "Wipe or destroy drives before retired IT leaves the building.",
+    "Log every disposed asset with its tag, date and destination for the auditors.",
+    "Book one collection for furniture, stock and storeroom clutter before January.",
+  ],
+  faqs: [
+    {
+      q: "When is the best time for a year-end office clear-out in Dubai?",
+      a: "Early to mid December. The office is quieter around the National Day holiday, building approvals are still moving, and write-offs can be recorded before the financial year closes on 31 December for companies that follow the calendar year.",
+    },
+    {
+      q: "How long should a UAE business keep financial records before shredding them?",
+      a: "It depends on the record. As a general rule, VAT records are kept for at least five years and corporate tax records for seven years after the tax period, but your accountant should confirm the periods that apply to your company.",
+    },
+    {
+      q: "Does Junk Services Dubai shred confidential documents?",
+      a: "No. Certified document destruction is a separate service, so confidential paper should be shredded by a specialist provider before collection. We collect the emptied cabinets, archive boxes being moved and general recycling paper.",
+    },
+    {
+      q: "Do we need to wipe laptops before an office clear-out collection?",
+      a: "Yes. Every retired laptop, desktop and phone should be wiped, or have its drive removed or destroyed, before it leaves your office. Collection crews remove hardware, not the data stored on it.",
+    },
+    {
+      q: "What paperwork should we keep for office assets we dispose of?",
+      a: "Keep a list of each asset's tag, description, disposal date and destination, plus the collection confirmation and any donation or recycling receipts. That file supports the write-off when the accounts are audited.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A year-end clear-out is less about tidiness than about closing the year cleanly: the right records kept, the data gone from retired devices and every write-off documented. Do those three things first, and the furniture and clutter can leave in one ",
+      { text: "office clearance", href: "/blog/office-clearance-dubai" },
+      " before the new year begins.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Speak With Our Team about your year-end clear-out. WhatsApp Us photos of the furniture, boxed stock and storeroom items, with your building name and preferred December date, and we will plan one collection around your building's rules.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+  ],
+  relatedArticles: [
+    "office-storeroom-clearance-dubai",
+    "data-destruction-office-electronics-dubai",
+    "donate-old-office-furniture-dubai",
+  ],
+};
+
+export const preparingYourGardenForTheOutdoorSeasonDubai: BlogPost = {
+  slug: "preparing-your-garden-for-the-outdoor-season-dubai",
+  title: "Preparing Your Garden for the Outdoor Season in Dubai",
+  excerpt:
+    "How to check a Dubai villa garden or terrace after the summer, decide what to repair or replace, and clear dead plants and damaged furniture before the cooler months.",
+  seoTitle: "Preparing Your Garden for Dubai's Outdoor Season | Guide",
+  seoDescription:
+    "Get a Dubai garden ready for the cooler months: check what summer heat damaged, repair or replace furniture, and clear dead plants and junk in one go.",
+  featuredImage: "/blog/preparing-your-garden-for-the-outdoor-season-dubai-featured.webp",
+  featuredImageAlt:
+    "Weathered wooden garden bench with silver-grey slats beside a stack of beige seat cushions on a tiled villa patio with shrubs and a cream boundary wall",
+  category: "Guides",
+  tags: [
+    "garden preparation Dubai",
+    "outdoor season Dubai",
+    "villa garden clear-out",
+    "summer heat damage garden furniture",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-11-30",
+  updatedAt: "2026-11-30",
+  intro:
+    "Dubai's outdoor season runs roughly from November to March, and the first weekend outside usually shows what the summer did to the garden. This guide covers how to check a villa garden or terrace after the heat, decide what to repair or replace, and clear the damaged furniture, dead plants and junk in a single collection.",
+  quickAnswer:
+    "To prepare a Dubai garden for the outdoor season, walk every area once and sort what the summer damaged: sun-cracked plastic, faded or mouldy cushions, rusted metal, dead plants and dry pots. Repair what is sound, replace what is unsafe, and have the junk and green waste collected together before you start planting and hosting.",
+  body: [
+    { kind: "h2", text: "What a Dubai Summer Does to Garden Furniture and Gear" },
+    {
+      kind: "p",
+      spans: [
+        "Months of sun above 40°C, followed by humid late-summer nights, break down outdoor materials faster than most owners expect. Damage is often invisible from a distance and only shows when someone sits down or picks something up.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Material", "Typical summer damage", "Quick keep-or-replace test"],
+      rows: [
+        [
+          "Plastic and resin furniture",
+          "Chalky surface, brittleness and hairline cracks at the legs",
+          "If it creaks or flexes under hand pressure, replace it",
+        ],
+        [
+          "Cushions and fabric",
+          "Faded covers and mildew inside the foam",
+          "A musty smell or black spots in the foam means it goes",
+        ],
+        [
+          "Timber",
+          "Greying, surface splits and loose joints",
+          "Solid wood can be sanded and oiled; soft or rotten wood cannot",
+        ],
+        [
+          "Metal frames",
+          "Rust at joints and feet, worse near the coast",
+          "Surface rust can be treated; flaking or holed metal is unsafe",
+        ],
+        [
+          "Hoses and PVC fittings",
+          "Hardening, splits and leaking connectors",
+          "Bend a section; if it cracks, replace the hose",
+        ],
+      ],
+      caption:
+        "Coastal homes on Palm Jumeirah and in Jumeirah see faster rust from salt air than inland communities.",
+    },
+    {
+      kind: "image",
+      src: "/blog/preparing-your-garden-for-the-outdoor-season-dubai-cracked-hose.webp",
+      alt: "Coiled green garden hose, black hose reel, spray nozzle and a separate cracked and faded hose section on a sunlit tiled patio",
+      caption:
+        "A hose left in the sun all summer often looks fine coiled up and only shows its cracks when it is bent.",
+    },
+    { kind: "h2", text: "Walk the Garden in One Pass" },
+    {
+      kind: "ol",
+      items: [
+        "Start at the gate and work through the front garden, patio, side yards and any roof terrace in one loop.",
+        "Lift every cover and open every deck box, since stored items are where summer damage and pests hide.",
+        "Tip out standing water from pots, saucers, buckets and toys, so mosquitoes have nowhere to breed.",
+        "Sit on every chair and bench and test every table, then mark each item as repair, replace or remove.",
+        "Group the items that are leaving in one spot and photograph them, which makes booking a collection quick.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Side yards deserve a closer look. In many villas they double as storage over the summer, and broken chairs, old planters and empty boxes pile up there without anyone noticing. Our ",
+        { text: "garden shed and outdoor store clearance", href: "/blog/garden-shed-clearance-dubai" },
+        " guide covers that kind of build-up.",
+      ],
+    },
+    { kind: "h2", text: "Repair, Replace or Remove" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Repair",
+          text: "Solid timber that needs sanding and oil, loose bolts that need tightening and cushions with sound foam that only need new covers.",
+        },
+        {
+          label: "Replace",
+          text: "Cracked resin seats, rusted-through frames and anything that wobbles, because guests sit down without testing first.",
+        },
+        {
+          label: "Remove without replacing",
+          text: "Items nobody used last season, such as a second barbecue or a set of chairs that never left the corner.",
+        },
+        {
+          label: "Pass on",
+          text: "Working pieces that no longer fit the garden, which a neighbour or community group may want.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For pieces worth saving, our ",
+        { text: "furniture upcycling ideas", href: "/blog/furniture-upcycling-ideas-dubai" },
+        " show what a weekend of work can rescue. For the rest, our guides to ",
+        { text: "outdoor furniture removal", href: "/blog/outdoor-furniture-removal-dubai" },
+        " and ",
+        { text: "barbecue disposal", href: "/blog/barbecue-disposal-dubai" },
+        " cover how bulky garden items are prepared and collected.",
+      ],
+    },
+    { kind: "h2", text: "Clearing Dead Plants, Pots and Green Waste" },
+    {
+      kind: "p",
+      spans: [
+        "The cooler months are the main planting season in the UAE, so most gardeners replace summer losses from October onwards. Clear the dead plants and spent pots first, so new planting goes into clean beds instead of between casualties.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Pull out dead shrubs and annuals and bag the green waste, keeping it separate from soil and stones.",
+        "Check terracotta pots for cracks and plastic pots for sun brittleness before replanting them.",
+        "Empty dead plants out of pots, and either spread the old potting soil on beds or bag it for collection.",
+        "Mention heavy soil-filled planters when booking, since they change how many people the lift needs.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "garden waste removal service", href: "/services/garden-waste-removal-dubai" },
+        " takes green waste alongside broken furniture, and our guide to ",
+        { text: "plant pot and planter disposal", href: "/blog/plant-pot-and-planter-disposal-dubai" },
+        " covers ceramic, terracotta and resin pots. Paving, irrigation lines and fixed structures belong to a landscaping contractor and are outside what a junk collection handles.",
+      ],
+    },
+    { kind: "h2", text: "Timing the Collection Before Planting and Hosting" },
+    {
+      kind: "p",
+      spans: [
+        "Weekend collection slots fill quickly once the weather turns, because many households clear their gardens at the same time. Book soon after your walk-round, and aim to finish before the December and January gatherings that fill most villa gardens.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " and ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " generally do not allow bulky items to be left at the kerb for pickup, as our guide on ",
+        { text: "leaving furniture by the bin", href: "/blog/can-i-leave-furniture-by-the-bin-dubai" },
+        " explains. Keep the pile inside the plot until the crew arrives, and a single ",
+        { text: "junk removal", href: "/services/junk-removal-dubai" },
+        " visit can clear furniture, pots and green waste together.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Summer heat and humidity damage plastic, fabric, timber and metal in different ways.",
+    "Walk the whole garden once, including deck boxes and side yards, and mark each item.",
+    "Replace anything that wobbles, cracks or has rusted through before guests use it.",
+    "Clear dead plants and spent pots before the planting season starts.",
+    "Book one collection for furniture, pots and green waste before weekend slots fill.",
+  ],
+  faqs: [
+    {
+      q: "When does the outdoor season start in Dubai?",
+      a: "Roughly in November, once daytime highs settle around 30°C and below, and it lasts until about March. Most villa owners prepare their gardens in late October or November.",
+    },
+    {
+      q: "How can I tell if plastic garden furniture is too sun-damaged to use?",
+      a: "Look for a chalky surface and hairline cracks near the legs, then press down on the seat and back. If the plastic creaks, flexes or whitens under pressure, it is brittle and should be replaced.",
+    },
+    {
+      q: "Can mouldy outdoor cushions be cleaned or should they be thrown away?",
+      a: "Covers with surface mildew can often be washed, but foam that smells musty or shows black spots inside should go, because the mould has spread through it and returns once the weather warms.",
+    },
+    {
+      q: "Can dead plants and old garden furniture be collected in one visit?",
+      a: "Yes. Junk Services Dubai can collect bagged green waste, broken furniture, pots and other garden junk together, as long as everything is gathered in one accessible spot inside the plot.",
+    },
+    {
+      q: "Do you remove paving, pergolas or irrigation pipes when clearing a garden?",
+      a: "No. Fixed structures, paving and irrigation are landscaping work and belong with a landscaping contractor. Junk Services Dubai collects loose items such as furniture, pots, green waste and garden equipment.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The outdoor season is short, and the best weeks of it go to households whose gardens are ready early. Walk the garden once, be honest about what the summer broke, and clear it in one go so the cooler months are spent outside instead of sorting.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the damaged furniture, dead plants and garden junk you want gone, with your community and preferred date, and we will clear it in one visit before the season gets busy.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  relatedArticles: [
+    "outdoor-furniture-removal-dubai",
+    "garden-shed-clearance-dubai",
+    "plant-pot-and-planter-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  declutteringBeforeRepaintingDubai,
+  yearEndOfficeClearOutDubai,
+  preparingYourGardenForTheOutdoorSeasonDubai,
   campingGearAndTentDisposalDubai,
   wifiRouterAndModemDisposalDubai,
   movingBoxesAndPackingMaterialDisposalDubai,
