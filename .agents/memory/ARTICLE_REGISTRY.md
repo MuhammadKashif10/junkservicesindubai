@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 401               |
-| Published Articles                                         | 401               |
+| Total Articles                                             | 404               |
+| Published Articles                                         | 404               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 401 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **137** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 398 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 404 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **140** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 404 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -451,6 +451,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-399 | decluttering before repainting dubai | decluttering-before-repainting-dubai | C08 (supplementary) | Published | 2026-11-30 | 2026-11-30 | 1,196 |
 | ART-400 | year-end office clear-out dubai | year-end-office-clear-out-dubai | C05 (supplementary) | Published | 2026-11-30 | 2026-11-30 | 1,008 |
 | ART-401 | preparing your garden for the outdoor season dubai | preparing-your-garden-for-the-outdoor-season-dubai | C06 (supplementary) | Published | 2026-11-30 | 2026-11-30 | 946 |
+| ART-402 | hybrid working office clear-out dubai | hybrid-working-office-clear-out-dubai | C05 (supplementary) | Published | 2026-12-01 | 2026-12-01 | 1,144 |
+| ART-403 | fitted office takeover clearance dubai | fitted-office-takeover-clearance-dubai | C05 (supplementary) | Published | 2026-12-01 | 2026-12-01 | 1,084 |
+| ART-404 | decluttering to childproof a home dubai | decluttering-to-childproof-a-home-dubai | C08 (supplementary) | Published | 2026-12-01 | 2026-12-01 | 1,037 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13055,6 +13058,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-401 Inline | Coiled green hose, black reel, spray nozzle and a separate cracked, faded hose section on a sunlit patio | Owner override, local re-encode | `garden-hose-and-reel-disposal-dubai-featured.webp` | `public/blog/preparing-your-garden-for-the-outdoor-season-dubai-cracked-hose.webp` | Coiled green garden hose, black hose reel, spray nozzle and a separate cracked and faded hose section on a sunlit tiled patio | `preparing-your-garden-for-the-outdoor-season-dubai-cracked-hose.webp` |
 
 **QA Gate Result (§42) — ART-399/400/401:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 58/55/55 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
+
+### ART-402 — hybrid-working-office-clear-out-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | hybrid working office clear-out dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/hybrid-working-office-clear-out-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-01 |
+| Last Updated Date | 2026-12-01 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/hybrid-working-office-clear-out-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior dedicated ownership ("hybrid" appeared only as a one-line reason in office clearance and downsizing lists). Owns an office that keeps its lease but moves from assigned desks to a shared pool: sizing desks to peak attendance from four to six weeks of data, a two-week hold before booking removal, clearing personal pedestals with a staff deadline and key return, lockers replacing pedestals, and what each surplus workstation becomes. Smaller-floor moves stay with `office-downsizing-clearance-dubai`; staged removals stay with `phased-office-clearance-dubai`. |
+
+### ART-403 — fitted-office-takeover-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | fitted office takeover clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/fitted-office-takeover-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-01 |
+| Last Updated Date | 2026-12-01 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/fitted-office-takeover-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership of the incoming-tenant side. Owns confirming in writing who owns furniture left in a fitted office (landlord, outgoing tenant or leasing supplier), a day-one inventory, separating fixed fit-out from loose furniture, keep-or-clear checks on inherited pieces, returning abandoned files and devices unread, and timing the clear-out inside the fit-out or rent-free period. Fixed joinery and partitions are stated as fit-out contractor work with landlord approval, consistent with `CLAUDE.md` scope and `office-partition-removal-dubai`. The landlord side stays with `landlord-office-clearance-between-tenants-dubai`. |
+
+### ART-404 — decluttering-to-childproof-a-home-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering to childproof a home dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/decluttering-to-childproof-a-home-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-01 |
+| Last Updated Date | 2026-12-01 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/decluttering-to-childproof-a-home-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary life-event decluttering topic with zero prior ownership ("childproof" had no mentions; `decluttering-for-a-new-baby-dubai` covers nursery preparation before birth, not a mobile toddler). Owns clearing climbable items from balconies and windows first, a tip/climb/cut furniture table with anchor-or-remove guidance, floor-level small objects, button batteries, magnets, cables and chemicals, a room-by-room order and villa additions. Safety claims are kept general (UAE balcony-safety campaigns are referenced without naming an authority or statistic); pool fencing is deferred to a qualified installer. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-402/403/404:** Exactly 2 images per article, 6 files total. Per owner instruction ("do not outsource the images ,use the images from available resources"), Priority 1 (generation) and Priority 2 (external stock) were both set aside, and all six were re-encoded from previously unused local `public/blog/` files via `sharp` (16:9 centre crop at 94% of the frame, resized to 1280×720, WebP q84; the ART-403 inline image used a full-width crop starting 170px from the top so the wall cabinet, desk and chairs all stay in frame) to new slug-based filenames with fresh alt text describing what each image literally shows. Each source was checked against every registry line that names more than one `.webp` to confirm it had not been used as an override source before, and all crops were reviewed on a contact sheet.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-402 Featured | Pale wooden bench desks with black mesh chairs and yellow and white acoustic desk screens in an open-plan office | Owner override, local re-encode | `commercial-vs-residential-junk-removal-dubai-featured.webp` | `public/blog/hybrid-working-office-clear-out-dubai-featured.webp` | Rows of pale wooden bench desks with black mesh office chairs and yellow and white acoustic desk screens in an open-plan office | `hybrid-working-office-clear-out-dubai-featured.webp` |
+| ART-402 Inline | Grey three-drawer mobile pedestals with key locks under desks beside a black mesh task chair | Owner override, local re-encode | `office-clearance-dubai-vacated-desk-pedestals.webp` | `public/blog/hybrid-working-office-clear-out-dubai-desk-pedestals.webp` | Three-drawer grey mobile pedestals with key locks tucked under office desks beside a black mesh task chair on grey carpet | `hybrid-working-office-clear-out-dubai-desk-pedestals.webp` |
+| ART-403 Featured | Vacated office with partition screens, desks, monitors, a chair and a large printer left behind under exposed ducts | Owner override, local re-encode | `office-relocation-junk-removal-dubai-featured.webp` | `public/blog/fitted-office-takeover-clearance-dubai-featured.webp` | Vacated office with white partition screens, empty desks, monitors, a black office chair and a large printer left behind under exposed ceiling ducts | `fitted-office-takeover-clearance-dubai-featured.webp` |
+| ART-403 Inline | Wall-mounted white and oak cabinet above a wooden desk with two blue mesh chairs and a framed print | Owner override, local re-encode | `office-clearance-dubai-fitted-joinery-and-chairs.webp` | `public/blog/fitted-office-takeover-clearance-dubai-fixed-joinery.webp` | Wall-mounted white and oak cabinet above a wooden desk with two blue mesh chairs and a framed print on a pale grey office wall | `fitted-office-takeover-clearance-dubai-fixed-joinery.webp` |
+| ART-404 Featured | Sunlit living room with two grey sofas, a low coffee table, open shelving and balcony doors behind sheer curtains | Owner override, local re-encode | `holiday-home-waste-removal-dubai-featured.webp` | `public/blog/decluttering-to-childproof-a-home-dubai-featured.webp` | Sunlit open-plan living room with two grey sofas, a low coffee table, open shelving and floor-to-ceiling balcony doors behind sheer curtains | `decluttering-to-childproof-a-home-dubai-featured.webp` |
+| ART-404 Inline | Black folding chair and round glass-topped table beside a horizontal cable railing on a balcony with potted plants | Owner override, local re-encode | `balcony-junk-removal-dubai-featured.webp` | `public/blog/decluttering-to-childproof-a-home-dubai-balcony-chair.webp` | Black folding chair and round glass-topped metal table standing beside a horizontal cable railing on an apartment balcony with potted plants | `decluttering-to-childproof-a-home-dubai-balcony-chair.webp` |
+
+**QA Gate Result (§42) — ART-402/403/404:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 55/56/53 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
 
 ## Notable Findings
 

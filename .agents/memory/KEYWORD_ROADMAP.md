@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 659                                                                                                |
-| Published                                                | 401                                                                                                |
+| Total tracked keywords                                   | 662                                                                                                |
+| Published                                                | 404                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 60.8%                                                                                              |
+| Completion percentage                                    | 61.0%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 401 ÷ 659. Last synced against `ARTICLE_REGISTRY.md`: 2026-11-30.
+Completion % = Published ÷ (Published + Remaining) = 404 ÷ 662. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-01.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2945,6 +2945,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, re-encoded from previously unused local `public/blog/` files via `sharp` (16:9 centre crop at 94%, 1280×720 WebP q84) per owner directive ("do not outsource the images ,use the images from available resources"); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 656→659, published 398→401, remaining unchanged at 258, completion 60.7%→60.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-01** — Published supplementary ART-402 `hybrid-working-office-clear-out-dubai`, ART-403 `fitted-office-takeover-clearance-dubai` and ART-404 `decluttering-to-childproof-a-home-dubai`, added as Published Keywords rows #160–#162.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so topics were fitted to the unused local image pool (the office pool is still large) and checked for exact-phrase and close-variant ownership across all 401 existing articles, service pages, area pages and the registry. "Hybrid" appeared only as a list reason, the incoming-tenant side of a fitted office had no owner, and "childproof" had zero mentions. Office merger consolidation was considered and held back as too close to downsizing; a Dubai Shopping Festival angle was rejected as a near-duplicate of `decluttering-before-black-friday-dubai`.
+  - **Distinct intent:** ART-402 owns a same-lease move from assigned desks to a shared pool (peak-attendance sizing, pedestal clear-out, lockers, surplus destinations); footprint reduction stays with `office-downsizing-clearance-dubai`. ART-403 owns the incoming tenant's ownership checks, inventory, fixture-versus-loose split and fit-out-period timing; the landlord side stays with `landlord-office-clearance-between-tenants-dubai`. ART-404 owns removing toddler hazards (balcony climbables, tip-prone furniture, glass tables, floor-level small items); pre-birth nursery preparation stays with `decluttering-for-a-new-baby-dubai`.
+  - **Images:** exactly 2 per article, 6 total, re-encoded from previously unused local `public/blog/` files via `sharp` (1280×720 WebP q84) per owner directive ("do not outsource the images ,use the images from available resources"); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 659→662, published 401→404, remaining unchanged at 258, completion 60.8%→61.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3229,6 +3235,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 157 | decluttering before repainting dubai | Cluster 08 | Published (added 2026-11-30 as ART-399 `decluttering-before-repainting-dubai`; owns preparing an occupied home for painters: bare walls, a one-metre working strip, curtains and shelving down, sorting furniture before moving it twice and contractor/lift timing) |
 | 158 | year-end office clear-out dubai | Cluster 05 | Published (added 2026-11-30 as ART-400 `year-end-office-clear-out-dubai`; owns December clear-outs tied to financial year-end: record retention sign-off, retired IT wiping, asset write-off records and pre-holiday building approvals) |
 | 159 | preparing your garden for the outdoor season dubai | Cluster 06 | Published (added 2026-11-30 as ART-401 `preparing-your-garden-for-the-outdoor-season-dubai`; owns the post-summer garden audit, material damage tests, repair/replace/remove decisions and clearing summer plant losses before planting) |
+| 160 | hybrid working office clear-out dubai | Cluster 05 | Published (added 2026-12-01 as ART-402 `hybrid-working-office-clear-out-dubai`; owns moving an office from assigned desks to a shared pool on the same lease: peak-attendance desk sizing, pedestal clear-out and key return, lockers and surplus workstation destinations) |
+| 161 | fitted office takeover clearance dubai | Cluster 05 | Published (added 2026-12-01 as ART-403 `fitted-office-takeover-clearance-dubai`; owns the incoming tenant's written ownership checks, day-one inventory, fixed fit-out versus loose furniture, abandoned files and devices, and fit-out-period timing) |
+| 162 | decluttering to childproof a home dubai | Cluster 08 | Published (added 2026-12-01 as ART-404 `decluttering-to-childproof-a-home-dubai`; owns clearing balcony climbables, anchoring or removing tip-prone furniture, glass tables and floor-level small objects, batteries and cables for a mobile toddler) |
 
 ---
 
