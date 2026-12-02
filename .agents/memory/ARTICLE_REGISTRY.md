@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 404               |
-| Published Articles                                         | 404               |
+| Total Articles                                             | 407               |
+| Published Articles                                         | 407               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 404 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **140** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 404 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 407 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **143** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 407 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -454,6 +454,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-402 | hybrid working office clear-out dubai | hybrid-working-office-clear-out-dubai | C05 (supplementary) | Published | 2026-12-01 | 2026-12-01 | 1,144 |
 | ART-403 | fitted office takeover clearance dubai | fitted-office-takeover-clearance-dubai | C05 (supplementary) | Published | 2026-12-01 | 2026-12-01 | 1,084 |
 | ART-404 | decluttering to childproof a home dubai | decluttering-to-childproof-a-home-dubai | C08 (supplementary) | Published | 2026-12-01 | 2026-12-01 | 1,037 |
+| ART-405 | office merger consolidation clearance dubai | office-merger-consolidation-clearance-dubai | C05 (supplementary) | Published | 2026-12-02 | 2026-12-02 | 967 |
+| ART-406 | staff accommodation clearance dubai | staff-accommodation-clearance-dubai | C05 (supplementary) | Published | 2026-12-02 | 2026-12-02 | 910 |
+| ART-407 | apartment storage cage clearance dubai | apartment-storage-cage-clearance-dubai | C09 (supplementary) | Published | 2026-12-02 | 2026-12-02 | 834 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13119,6 +13122,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-404 Inline | Black folding chair and round glass-topped table beside a horizontal cable railing on a balcony with potted plants | Owner override, local re-encode | `balcony-junk-removal-dubai-featured.webp` | `public/blog/decluttering-to-childproof-a-home-dubai-balcony-chair.webp` | Black folding chair and round glass-topped metal table standing beside a horizontal cable railing on an apartment balcony with potted plants | `decluttering-to-childproof-a-home-dubai-balcony-chair.webp` |
 
 **QA Gate Result (§42) — ART-402/403/404:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 55/56/53 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
+
+### ART-405 — office-merger-consolidation-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | office merger consolidation clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/office-merger-consolidation-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-02 |
+| Last Updated Date | 2026-12-02 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/office-merger-consolidation-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior dedicated ownership ("merger" and "consolidation" appeared only as one-line reasons in clearance lists). Owns combining two complete offices: choosing one furniture standard, comparing rival inventories, per-company sign-off on assets and records, leased equipment, duplicate IT, a single move-and-clear schedule across both sites and the closing office's lease handover. Fit-out strip-out is stated as fit-out contractor work. Single-office footprint reduction stays with `office-downsizing-clearance-dubai`. |
+
+### ART-406 — staff-accommodation-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | staff accommodation clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/staff-accommodation-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-02 |
+| Last Updated Date | 2026-12-02 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/staff-accommodation-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("staff accommodation" appeared only in passing in appliance, donation and maid's-room content). Owns an employer vacating shared staff housing: resident notice and a final room walk-through, an ownership table for beds, wardrobes, appliances and AC units, pest checks before reuse, gas and washer preparation, and villa versus apartment-block logistics. A single household maid's room stays with `maid-room-clearance-dubai`. No regulatory claims about labour accommodation are made. |
+
+### ART-407 — apartment-storage-cage-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | apartment storage cage clearance dubai |
+| Topic Cluster | Cluster 09, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/apartment-storage-cage-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-02 |
+| Last Updated Date | 2026-12-02 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/apartment-storage-cage-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential topic with zero prior ownership ("storage cage" appeared only in passing in move-out and camping content). Owns emptying a building storage cage or basement store in a Dubai tower: access hours, loading bay and lift rules, one-visit sorting, basement humidity damage, typical items, basement height limits and keeping the cage from refilling. Rented self-storage stays with `storage-unit-clean-out-dubai`; garages with `garage-clean-out-dubai`. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-405/406/407:** Exactly 2 images per article, 6 files total. Per owner instruction ("do not outsource the images ,use the images from available resources"), Priority 1 (generation) and Priority 2 (external stock) were both set aside, and all six were re-encoded from previously unused local `public/blog/` files via `sharp` (16:9 centre crop at 94% of the frame, resized to 1280×720, WebP q84) to new slug-based filenames with fresh alt text describing what each image literally shows. Each source was checked against every registry line that names more than one `.webp`, and all crops were reviewed on a contact sheet. The ART-407 featured image is a crowded storeroom rather than a wire-mesh cage (the pool has no cage photo), so its alt text does not claim a cage. `mattress-removal-dubai-recycling.webp` was rejected because it shows a branded truck outside Dubai.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-405 Featured | Two office managers reviewing a tablet beside mesh chairs and crates of monitors, files and cables | Owner override, local re-encode | `corporate-sustainability-junk-removal-dubai-featured.webp` | `public/blog/office-merger-consolidation-clearance-dubai-featured.webp` | Two office managers reviewing a tablet beside black mesh office chairs and crates of monitors, files and cables in a bright office with a city skyline behind | `office-merger-consolidation-clearance-dubai-featured.webp` |
+| ART-405 Inline | Four stacks of upholstered stacking chairs sorted by colour against a grey wall | Owner override, local re-encode | `donate-old-office-furniture-dubai-stacked-chairs.webp` | `public/blog/office-merger-consolidation-clearance-dubai-mixed-chairs.webp` | Four tall stacks of upholstered stacking chairs sorted by colour into black, red, orange and blue against a grey wall | `office-merger-consolidation-clearance-dubai-mixed-chairs.webp` |
+| ART-406 Featured | Small plain room seen past a door frame with a pine bed frame, bare mattress, pale green wardrobe and high window | Owner override, local re-encode | `maid-room-clearance-dubai-narrow-doorway.webp` | `public/blog/staff-accommodation-clearance-dubai-featured.webp` | View past a door frame into a small plain room with a single pine bed frame and bare mattress, a pale green freestanding wardrobe and a high window | `staff-accommodation-clearance-dubai-featured.webp` |
+| ART-406 Inline | Pile of old window and split AC units stacked outdoors with rusted casings and missing grilles | Owner override, local re-encode | `air-conditioner-removal-dubai-old-units.webp` | `public/blog/staff-accommodation-clearance-dubai-old-ac-units.webp` | Pile of old window and split air conditioning units stacked outdoors, several with rusted casings and missing front grilles | `staff-accommodation-clearance-dubai-old-ac-units.webp` |
+| ART-407 Featured | Crowded storeroom with an old fridge, cluttered workbench, crates, bags and loose timber | Owner override, local re-encode | `garage-clean-out-dubai-featured.webp` | `public/blog/apartment-storage-cage-clearance-dubai-featured.webp` | Crowded storeroom packed with an old fridge, a cluttered workbench, stacked plastic crates, shopping bags and loose timber under a low ceiling | `apartment-storage-cage-clearance-dubai-featured.webp` |
+| ART-407 Inline | Clear and grey lidded storage tubs beside a cracked, yellowed box in front of wooden shelving | Owner override, local re-encode | `plastic-storage-box-disposal-dubai-featured.webp` | `public/blog/apartment-storage-cage-clearance-dubai-cracked-tubs.webp` | Clear and grey plastic storage tubs with lids beside a cracked, yellowed storage box on a tiled floor in front of wooden shelving | `apartment-storage-cage-clearance-dubai-cracked-tubs.webp` |
+
+**QA Gate Result (§42) — ART-405/406/407:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 54/54/54 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
 
 ## Notable Findings
 

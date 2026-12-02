@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 662                                                                                                |
-| Published                                                | 404                                                                                                |
+| Total tracked keywords                                   | 665                                                                                                |
+| Published                                                | 407                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 61.0%                                                                                              |
+| Completion percentage                                    | 61.2%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 404 ÷ 662. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-01.
+Completion % = Published ÷ (Published + Remaining) = 407 ÷ 665. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-02.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2951,6 +2951,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, re-encoded from previously unused local `public/blog/` files via `sharp` (1280×720 WebP q84) per owner directive ("do not outsource the images ,use the images from available resources"); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 659→662, published 401→404, remaining unchanged at 258, completion 60.8%→61.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-02** — Published supplementary ART-405 `office-merger-consolidation-clearance-dubai`, ART-406 `staff-accommodation-clearance-dubai` and ART-407 `apartment-storage-cage-clearance-dubai`, added as Published Keywords rows #163–#165.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so topics were fitted to the unused local image pool and checked for exact-phrase and close-variant ownership across all 404 existing articles, service pages, area pages and the registry. "Merger" and "consolidation", "staff accommodation" and "storage cage" each appeared only in passing with no dedicated owner. Showroom, pop-up shop and childcare-centre clearances were considered and held back for lack of matching images.
+  - **Distinct intent:** ART-405 owns combining two complete offices (one furniture standard, per-company sign-off, cross-site schedule); single-office reduction stays with `office-downsizing-clearance-dubai`. ART-406 owns an employer vacating shared staff housing; a household maid's room stays with `maid-room-clearance-dubai`. ART-407 owns a tower basement storage cage; rented self-storage stays with `storage-unit-clean-out-dubai`.
+  - **Images:** exactly 2 per article, 6 total, re-encoded from previously unused local `public/blog/` files via `sharp` (1280×720 WebP q84) per owner directive ("do not outsource the images ,use the images from available resources"); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 662→665, published 404→407, remaining unchanged at 258, completion 61.0%→61.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3238,6 +3244,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 160 | hybrid working office clear-out dubai | Cluster 05 | Published (added 2026-12-01 as ART-402 `hybrid-working-office-clear-out-dubai`; owns moving an office from assigned desks to a shared pool on the same lease: peak-attendance desk sizing, pedestal clear-out and key return, lockers and surplus workstation destinations) |
 | 161 | fitted office takeover clearance dubai | Cluster 05 | Published (added 2026-12-01 as ART-403 `fitted-office-takeover-clearance-dubai`; owns the incoming tenant's written ownership checks, day-one inventory, fixed fit-out versus loose furniture, abandoned files and devices, and fit-out-period timing) |
 | 162 | decluttering to childproof a home dubai | Cluster 08 | Published (added 2026-12-01 as ART-404 `decluttering-to-childproof-a-home-dubai`; owns clearing balcony climbables, anchoring or removing tip-prone furniture, glass tables and floor-level small objects, batteries and cables for a mobile toddler) |
+| 163 | office merger consolidation clearance dubai | Cluster 05 | Published (added 2026-12-02 as ART-405 `office-merger-consolidation-clearance-dubai`; owns combining two complete offices: one furniture standard, per-company asset and record sign-off, duplicate IT and leased equipment, and a cross-site move-and-clear schedule) |
+| 164 | staff accommodation clearance dubai | Cluster 05 | Published (added 2026-12-02 as ART-406 `staff-accommodation-clearance-dubai`; owns an employer vacating shared staff housing: resident notice, ownership of beds and appliances, pest checks, gas and washer preparation and villa versus block logistics) |
+| 165 | apartment storage cage clearance dubai | Cluster 09 | Published (added 2026-12-02 as ART-407 `apartment-storage-cage-clearance-dubai`; owns emptying a tower basement storage cage: access and loading bay rules, one-visit sorting, humidity damage, basement height limits and keeping it from refilling) |
 
 ---
 

@@ -24574,7 +24574,719 @@ export const declutteringToChildproofAHomeDubai: BlogPost = {
   ],
 };
 
+export const officeMergerConsolidationClearanceDubai: BlogPost = {
+  slug: "office-merger-consolidation-clearance-dubai",
+  title: "Office Merger Clearance in Dubai: Consolidating Two Offices Into One",
+  excerpt:
+    "How Dubai businesses combining two offices after a merger choose which furniture set stays, handle duplicate equipment and records, and clear the surplus.",
+  seoTitle: "Office Merger Clearance Dubai | Consolidating Two Offices",
+  seoDescription:
+    "Merging two Dubai offices? Choose one furniture standard, settle duplicate equipment and records owned by each company, and clear the surplus in one plan.",
+  featuredImage: "/blog/office-merger-consolidation-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Two office managers reviewing a tablet beside black mesh office chairs and crates of monitors, files and cables in a bright office with a city skyline behind",
+  category: "Commercial Junk Removal",
+  tags: [
+    "office merger clearance Dubai",
+    "office consolidation",
+    "duplicate office furniture removal",
+    "combining two offices",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-02",
+  updatedAt: "2026-12-02",
+  intro:
+    "When two companies merge, or one business pulls two branches into a single office, the result is two sets of everything and room for one. This guide explains how Dubai businesses decide which furniture and equipment survive the consolidation, who signs off on each company's assets and records, and how to clear the surplus without disrupting either team.",
+  quickAnswer:
+    "To consolidate two offices after a merger in Dubai, choose one furniture standard for the combined office, then compare both inventories against it. Keep the better matched set, settle which company owns each asset and its records, return leased equipment, and sell, donate or clear the duplicates in one planned collection from each site.",
+  body: [
+    { kind: "h2", text: "Why Consolidation Is Different From Downsizing" },
+    {
+      kind: "p",
+      spans: [
+        "A downsizing removes part of one office. A consolidation compares two complete offices and keeps the best of both, which means every desk, chair and cabinet has a rival. The question is not only how much to keep but which version of it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Ownership is the other difference. Until the legal and accounting side of the merger is settled, the assets in each office may still sit on separate balance sheets, and nothing should be sold or written off without the right company's sign-off. If you are only reducing one office, ",
+        { text: "office downsizing clearance", href: "/blog/office-downsizing-clearance-dubai" },
+        " is the closer guide.",
+      ],
+    },
+    { kind: "h2", text: "Pick One Furniture Standard for the Combined Office" },
+    {
+      kind: "p",
+      spans: [
+        "Mixed furniture from two companies makes a merged team look like two teams sharing a room. Decide the standard first, then measure both inventories against it.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Asset", "Questions to settle", "Common outcome"],
+      rows: [
+        [
+          "Workstations",
+          "Which set fits the new floor plan, cabling and headcount?",
+          "The larger matching set stays, the other is sold or cleared",
+        ],
+        [
+          "Task chairs",
+          "Which are newer, adjustable and still under warranty?",
+          "Best chairs from both sites are pooled, worn ones go",
+        ],
+        [
+          "Meeting tables",
+          "Which sizes suit the combined meeting rooms?",
+          "One boardroom table stays, spares go to smaller rooms or leave",
+        ],
+        [
+          "Reception furniture",
+          "Which brand and layout represents the merged company?",
+          "Usually only one reception desk and seating set survives",
+        ],
+        [
+          "Storage and filing",
+          "How much paper will the combined team keep after retention review?",
+          "Fewer cabinets than both offices had together",
+        ],
+      ],
+      caption:
+        "Settle the standard before anyone moves furniture between sites, or the same pieces get moved twice.",
+    },
+    {
+      kind: "image",
+      src: "/blog/office-merger-consolidation-clearance-dubai-mixed-chairs.webp",
+      alt: "Four tall stacks of upholstered stacking chairs sorted by colour into black, red, orange and blue against a grey wall",
+      caption:
+        "Two companies rarely share a colour scheme. Sorting duplicate chairs by type and colour shows quickly which set can furnish the whole office.",
+    },
+    { kind: "h2", text: "Settle Ownership, Leases and Records for Each Company" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Owned furniture",
+          text: "Listed on each company's asset register, with sale, donation or disposal approved by that company's finance team.",
+        },
+        {
+          label: "Leased equipment",
+          text: "Printers, water dispensers and coffee machines returned to the supplier or transferred under a new contract, never added to a clearance load.",
+        },
+        {
+          label: "IT hardware",
+          text: "Duplicate laptops, desktops and servers wiped or destroyed under the IT policy before any device leaves the building.",
+        },
+        {
+          label: "Records",
+          text: "Each company's files reviewed against its own retention rules, since UAE record-keeping duties attach to the legal entity that created them.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Duplicate IT is usually the largest single category in a merger. Our guide to ",
+        { text: "data destruction for office electronics", href: "/blog/data-destruction-office-electronics-dubai" },
+        " covers the order of wiping, recording and releasing devices, and ",
+        { text: "filing cabinet disposal", href: "/blog/filing-cabinet-disposal-dubai" },
+        " explains how to empty cabinets before they are collected.",
+      ],
+    },
+    { kind: "h2", text: "Plan the Move and the Clear-Out as One Schedule" },
+    {
+      kind: "ol",
+      items: [
+        "Fix the move date for the team joining the surviving office.",
+        "Tag every item at both sites as stay, move, sell, donate or clear.",
+        "Arrange dealer collections and donations first, while items are still in use or easy to inspect.",
+        "Move only the tagged pieces from the closing office to the surviving one.",
+        "Clear the remaining surplus from the closing office before its lease handover.",
+        "Clear any displaced pieces from the surviving office once the combined team has settled in.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Many mergers in Dubai bring a team from a free zone office, such as one in ",
+        { text: "Dubai Internet City", href: "/areas/dubai-internet-city" },
+        " or ",
+        { text: "DIFC", href: "/areas/difc" },
+        ", into a mainland office in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", or the other way round. Each building has its own lift booking and access rules, so two sites means two sets of approvals.",
+      ],
+    },
+    { kind: "h2", text: "What to Do With the Duplicate Set" },
+    {
+      kind: "ul",
+      items: [
+        "Sell complete matching runs of desks and chairs, which dealers value far more than mixed lots.",
+        "Donate sound but dated furniture to schools, charities and start-ups.",
+        "Offer surplus pieces to staff only under a written policy approved by the owning company.",
+        "Recycle damaged steel frames, screens and cabinets.",
+        "Dispose of broken chairs, chipped desktops and worn soft seating.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "See ",
+        { text: "office furniture liquidation", href: "/blog/office-furniture-liquidation-dubai" },
+        " for selling larger volumes and ",
+        { text: "donating old office furniture", href: "/blog/donate-old-office-furniture-dubai" },
+        " for what charities can accept. Our ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        " collects whatever is left from either site.",
+      ],
+    },
+    { kind: "h2", text: "Hand Back the Closing Office Cleanly" },
+    {
+      kind: "p",
+      spans: [
+        "The closing office usually has a lease handover date, and the landlord expects the unit returned to the agreed condition. Loose furniture, cartons and e-waste are a collection job. Removing a fit-out or restoring the unit to shell condition is work for a fit-out contractor under the landlord's approval.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Walk the closing office with the lease in hand two weeks before the handover, and book the final collection a few days ahead of it. Our guide to ",
+        { text: "office clearance mistakes to avoid", href: "/blog/office-clearance-mistakes-to-avoid-dubai" },
+        " covers the details that most often delay a handover.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A consolidation compares two complete offices, so choose one furniture standard first.",
+    "Each company approves the sale or disposal of its own assets.",
+    "Leased equipment goes back to suppliers and IT is wiped before release.",
+    "Run the move and the clear-out as one schedule across both sites.",
+    "Sell matching sets before treating duplicates as waste.",
+  ],
+  faqs: [
+    {
+      q: "Which office's furniture should we keep after a merger?",
+      a: "Keep the set that best fits the combined office's floor plan, headcount and look, which is usually the larger matching set in better condition. Pool the best chairs from both sites and clear the rest.",
+    },
+    {
+      q: "Can we dispose of the other company's furniture straight after the merger is announced?",
+      a: "Not until the owning company approves it. Assets can stay on separate balance sheets until the merger is completed, so get written sign-off before selling or disposing of anything.",
+    },
+    {
+      q: "What happens to duplicate printers and coffee machines in a merger?",
+      a: "If they are leased, they go back to the supplier or are transferred under a new agreement. If they are owned, they can be sold, donated or recycled as e-waste.",
+    },
+    {
+      q: "Should both offices be cleared on the same day?",
+      a: "Rarely. Clear the closing office before its lease handover and the surviving office after the combined team has settled, since that is when displaced pieces become obvious.",
+    },
+    {
+      q: "How do we handle two sets of company records during consolidation?",
+      a: "Review each company's files against its own retention requirements, because the duty to keep records stays with the entity that created them. Keep the two sets separate until your accountant or legal adviser confirms otherwise.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A merger gives you the chance to furnish one office from the best of two. Agree the standard, let each company sign off on its own assets, and clear the duplicates in a planned sequence so the combined team starts in a space that looks like one business.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "WhatsApp Us the addresses of both offices, a rough list of the duplicate furniture and your lease handover date, and we will plan collections from each site around your move.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "office-downsizing-clearance-dubai",
+    "office-furniture-liquidation-dubai",
+    "data-destruction-office-electronics-dubai",
+  ],
+};
+
+export const staffAccommodationClearanceDubai: BlogPost = {
+  slug: "staff-accommodation-clearance-dubai",
+  title: "Staff Accommodation Clearance in Dubai: Emptying Employee Housing",
+  excerpt:
+    "How Dubai employers empty shared staff rooms and villas: residents' belongings, beds and mattresses, appliances and the condition checks before handover.",
+  seoTitle: "Staff Accommodation Clearance Dubai | Employer Housing Guide",
+  seoDescription:
+    "Vacating staff accommodation in Dubai? Give residents time to pack, check beds for pests, clear mattresses, wardrobes and old AC units, then hand back the unit.",
+  featuredImage: "/blog/staff-accommodation-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "View past a door frame into a small plain room with a single pine bed frame and bare mattress, a pale green freestanding wardrobe and a high window",
+  category: "Commercial Junk Removal",
+  tags: [
+    "staff accommodation clearance Dubai",
+    "employee housing clearance",
+    "shared accommodation furniture removal",
+    "company villa clearance",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-02",
+  updatedAt: "2026-12-02",
+  intro:
+    "When a Dubai company gives up staff accommodation, whether a few shared apartments or a villa housing a team, it is clearing someone's home as well as a company asset. This guide covers the order that keeps the process fair and quick: residents' belongings first, then beds, mattresses, wardrobes and appliances, and finally the checks the landlord will make at handover.",
+  quickAnswer:
+    "To clear staff accommodation in Dubai, give residents written notice and time to pack, confirm what belongs to the company, landlord and employees, and inspect beds for pests. Then remove mattresses, bed frames, wardrobes, old appliances and AC units in one collection, and leave the rooms empty and clean for the landlord's handover inspection.",
+  body: [
+    { kind: "h2", text: "Start With the People Who Live There" },
+    {
+      kind: "p",
+      spans: [
+        "A staff room holds personal belongings, documents and sometimes savings, so the clearance cannot start until residents have packed. Give written notice of the move date, the new address if there is one, and what each person can take.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Announce the date in writing and in the languages the residents use, at least two weeks ahead where possible.",
+        "Tell residents which items are company property and must stay, such as beds, wardrobes and appliances.",
+        "Provide boxes or bags, and a place to store packed belongings if the move is in stages.",
+        "Walk each room with a resident or supervisor on the last day to confirm nothing personal is left.",
+        "Bag and label anything found afterwards, and keep it for collection rather than discarding it.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "That last walk-through matters. Passports, payslips and phones turn up in drawers and under mattresses, and they belong with their owners, not in a collection load.",
+      ],
+    },
+    { kind: "h2", text: "Who Owns the Furniture and Appliances" },
+    {
+      kind: "table",
+      headers: ["Item", "Usually owned by", "What happens at clearance"],
+      rows: [
+        [
+          "Beds, bunk beds and mattresses",
+          "Company",
+          "Inspected, then reused, donated or disposed of",
+        ],
+        [
+          "Wardrobes and lockers",
+          "Company",
+          "Emptied, keys collected, then moved or removed",
+        ],
+        [
+          "Fridges, cookers and washing machines",
+          "Company or landlord",
+          "Check the tenancy contract before removing anything",
+        ],
+        [
+          "Split and window AC units",
+          "Landlord, in most leases",
+          "Left in place unless the landlord asks for removal",
+        ],
+        [
+          "Fans, kettles, rice cookers and small items",
+          "Often the residents",
+          "Taken by residents or donated if left with agreement",
+        ],
+      ],
+      caption:
+        "The tenancy contract and inventory decide what is fixed to the property, so check them before booking removals.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Older units sometimes have window AC units the company fitted itself. Those can be removed and recycled, but the opening has to be closed off properly, which is a job for the landlord's maintenance team. Our guide to ",
+        { text: "air conditioner removal", href: "/blog/air-conditioner-removal-dubai" },
+        " explains how disconnected units are handled.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/staff-accommodation-clearance-dubai-old-ac-units.webp",
+      alt: "Pile of old window and split air conditioning units stacked outdoors, several with rusted casings and missing front grilles",
+      caption:
+        "Old window AC units are common in older staff housing and leave as e-waste once disconnected.",
+    },
+    { kind: "h2", text: "Check Beds and Mattresses Before They Leave" },
+    {
+      kind: "p",
+      spans: [
+        "Shared rooms with several beds can carry bed bugs, and moving infested furniture spreads them to the next building or the collection vehicle. Strip every bed and look along mattress seams, bed frame joints and wardrobe corners before deciding what can be reused.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Reuse",
+          text: "Clean metal bed frames and wardrobes in good condition, moved to the new accommodation.",
+        },
+        {
+          label: "Donate",
+          text: "Sound frames and lockers offered to charities or other employers, never mattresses with stains or signs of pests.",
+        },
+        {
+          label: "Dispose",
+          text: "Mattresses after years of shared use, which are rarely worth moving or donating.",
+        },
+        {
+          label: "Treat first",
+          text: "Anything with signs of bed bugs, wrapped and sealed after pest control before it leaves the room.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "bed bug infested furniture disposal", href: "/blog/bed-bug-infested-furniture-disposal-dubai" },
+        " sets out the wrapping and timing, and ",
+        { text: "mattress removal", href: "/blog/mattress-removal-dubai" },
+        " covers batches of mattresses collected together.",
+      ],
+    },
+    { kind: "h2", text: "Kitchens, Laundry and Shared Areas" },
+    {
+      kind: "p",
+      spans: [
+        "Shared kitchens collect old food, gas cookers and fridges that nobody claims. Empty and defrost fridges a day ahead, and have the gas supply disconnected and cylinders taken back by the supplier before any cooker is collected.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Fridges and freezers emptied, cleaned and left with doors open to dry.",
+        "Washing machines drained and their hoses disconnected by a technician or the maintenance team.",
+        "Shared furniture such as plastic tables and chairs counted and either moved or cleared.",
+        "Food, cleaning products and personal toiletries removed before the collection crew arrives.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "appliance disposal service", href: "/services/appliance-disposal-dubai" },
+        " collects fridges, cookers and washers together, and ",
+        { text: "washing machine removal", href: "/blog/washing-machine-removal-dubai" },
+        " explains how to prepare a washer for collection.",
+      ],
+    },
+    { kind: "h2", text: "Logistics for Villas and Apartment Blocks" },
+    {
+      kind: "p",
+      spans: [
+        "Staff accommodation in Dubai ranges from shared apartments in ",
+        { text: "JVC", href: "/areas/jvc" },
+        " to villas and purpose-built blocks near work sites in ",
+        { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" },
+        " and ",
+        { text: "Dubai South", href: "/areas/dubai-south" },
+        ". A villa needs space for a truck outside, while an apartment building needs a service lift booking and sometimes a move-out permit from the building management.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Volume is usually higher than it looks. Eight beds, eight mattresses, wardrobes and a kitchen's appliances can fill a large truck, so share the room count and number of beds when booking. Arrange the clearance a few days before the landlord's inspection, leaving time for cleaning once the rooms are empty.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Residents pack first, with written notice and a final walk-through of every room.",
+    "Check the tenancy contract before removing appliances or AC units.",
+    "Inspect beds for pests before anything is reused, donated or moved.",
+    "Disconnect gas and drain washers before the collection day.",
+    "Share bed and room counts when booking, since staff housing fills a truck fast.",
+  ],
+  faqs: [
+    {
+      q: "How much notice should employees get before staff accommodation is cleared?",
+      a: "At least two weeks where possible, in writing and in the languages residents use. They need time to pack, and the company needs time to confirm what is personal and what is company property.",
+    },
+    {
+      q: "Can mattresses from staff accommodation be donated?",
+      a: "Usually not. Mattresses from shared rooms have often seen years of use and may carry pests, so most charities will not accept them. Clean metal bed frames and lockers are easier to donate.",
+    },
+    {
+      q: "Who removes the AC units when staff accommodation is vacated?",
+      a: "Units belonging to the landlord stay in place. Units the company installed itself can be removed and recycled, with the landlord's maintenance team closing off any opening left behind.",
+    },
+    {
+      q: "What should happen to belongings left behind by residents?",
+      a: "Bag and label them by room, record what was found, and keep them for the owner to collect. Documents, phones and money should be handed to a supervisor straight away.",
+    },
+    {
+      q: "How long does it take to clear a villa used as staff accommodation?",
+      a: "Most villas are cleared in a single day once residents have moved out and appliances are disconnected. Larger blocks or properties with many rooms may need several loads over two or more days.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Clearing staff accommodation goes smoothly when the residents are looked after first and the company knows what it owns. Give fair notice, walk every room, check beds before they move, and the furniture and appliances can leave in one organised collection ahead of the handover.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us the number of rooms and beds, the appliances to be removed and the property's handover date, and we will schedule a collection once your residents have moved out.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+    { anchor: "Dubai South", slug: "dubai-south" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+  ],
+  relatedArticles: [
+    "bed-bug-infested-furniture-disposal-dubai",
+    "mattress-removal-dubai",
+    "air-conditioner-removal-dubai",
+  ],
+};
+
+export const apartmentStorageCageClearanceDubai: BlogPost = {
+  slug: "apartment-storage-cage-clearance-dubai",
+  title: "Apartment Storage Cage Clearance in Dubai: Emptying Your Basement Store",
+  excerpt:
+    "How to sort, empty and clear a building storage cage or basement store in a Dubai tower, from damp-damaged boxes to bulky items and building access rules.",
+  seoTitle: "Apartment Storage Cage Clearance Dubai | Basement Store Guide",
+  seoDescription:
+    "Clearing a storage cage in a Dubai tower? Sort damp and forgotten items, check building rules and lift access, and book one collection for the bulky things.",
+  featuredImage: "/blog/apartment-storage-cage-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Crowded storeroom packed with an old fridge, a cluttered workbench, stacked plastic crates, shopping bags and loose timber under a low ceiling",
+  category: "Guides",
+  tags: [
+    "storage cage clearance Dubai",
+    "basement storage clearance",
+    "apartment storeroom clear-out",
+    "building storage unit junk removal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-02",
+  updatedAt: "2026-12-02",
+  intro:
+    "Many Dubai towers give residents a storage cage or small store in the basement, and it quickly becomes the place where things go to be forgotten. This guide explains how to sort and empty a storage cage, what usually needs to be thrown away, and how building rules, lift access and parking shape the collection.",
+  quickAnswer:
+    "To clear an apartment storage cage in Dubai, check with building management when residents can access it and how bulky items leave the building. Sort everything into keep, donate and dispose, discard damp-damaged boxes and anything you forgot you owned, then book one collection for bulky items through the service lift or loading bay.",
+  body: [
+    { kind: "h2", text: "Why Storage Cages Fill Up Faster Than Apartments" },
+    {
+      kind: "p",
+      spans: [
+        "A storage cage is out of sight, so it collects what residents cannot decide about: spare furniture, suitcases, old appliances, boxes from the last move and seasonal kit. Years can pass without anyone opening the boxes at the back.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Basements in Dubai can also be humid, especially through the summer, and cardboard soaks up that moisture. Paper, fabric and anything stored in cardboard can be in worse condition than you remember, which makes the sorting easier.",
+      ],
+    },
+    { kind: "h2", text: "Check the Building Rules Before You Start" },
+    {
+      kind: "ul",
+      items: [
+        "Ask building management whether storage areas have set access hours.",
+        "Confirm whether bulky items must leave through the service lift or the loading bay.",
+        "Ask whether a move-out or removal notice is needed for a collection crew.",
+        "Check whether the cage is allocated to the unit in your tenancy contract or a separate agreement.",
+        "Find out where the collection vehicle can park and for how long.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Towers in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", ",
+        { text: "JLT", href: "/areas/jlt" },
+        " and ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " often route removals through a basement loading bay with booked slots. Booking that slot early is usually the step that sets the collection date.",
+      ],
+    },
+    { kind: "h2", text: "Sort the Cage in One Visit" },
+    {
+      kind: "ol",
+      items: [
+        "Bring bin bags, a marker, gloves and a torch, since basement lighting is often poor.",
+        "Take everything out into the aisle if building rules allow, or work front to back if they do not.",
+        "Open every box. Labels written three years ago rarely match what is inside.",
+        "Make three groups: back to the apartment, donate or sell, and dispose.",
+        "Photograph the bulky items in the dispose group so a collection can be booked accurately.",
+        "Leave nothing in the shared aisle once you finish, since it blocks neighbours and fire routes.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/apartment-storage-cage-clearance-dubai-cracked-tubs.webp",
+      alt: "Clear and grey plastic storage tubs with lids beside a cracked, yellowed storage box on a tiled floor in front of wooden shelving",
+      caption:
+        "Clear lidded tubs keep stored items visible and dry. Cracked or yellowed tubs are a sign the contents have been forgotten too.",
+    },
+    { kind: "h2", text: "What Usually Goes From a Storage Cage" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Damp-damaged items",
+          text: "Soft cardboard boxes, mildewed fabric, warped books and paperwork that has stuck together.",
+        },
+        {
+          label: "Spare furniture",
+          text: "Chairs, side tables and bed frames kept for a bigger home that never arrived.",
+        },
+        {
+          label: "Old appliances and electronics",
+          text: "Heaters, fans, monitors and kitchen appliances replaced years ago and kept just in case.",
+        },
+        {
+          label: "Seasonal and hobby kit",
+          text: "Camping gear, broken bicycles, worn luggage and sports equipment nobody uses.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Some items need their own route. Leftover paint and solvents are covered in our guide to ",
+        { text: "paint disposal", href: "/blog/paint-disposal-dubai" },
+        ", while ",
+        { text: "bicycle disposal", href: "/blog/bicycle-disposal-dubai" },
+        " and ",
+        { text: "suitcase and luggage disposal", href: "/blog/suitcase-and-luggage-disposal-dubai" },
+        " cover two of the most common storage cage finds.",
+      ],
+    },
+    { kind: "h2", text: "Booking the Collection From a Basement" },
+    {
+      kind: "p",
+      spans: [
+        "A storage cage clearance is a small job with awkward access. The crew needs the cage location, the route to the loading bay or service lift, and any height limit on the basement ramp, which can rule out larger trucks.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Detail to share", "Why it matters"],
+      rows: [
+        ["Cage number and basement level", "The crew finds it without waiting for security"],
+        ["Loading bay or service lift slot", "Sets the collection time"],
+        ["Basement height limit", "Decides which vehicle can enter"],
+        ["Photos of bulky items", "Confirms the load size and crew needed"],
+        ["Whether apartment items are joining the load", "One collection can cover both"],
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " handles mixed loads from basements and apartments together. If the cage clear-out is part of a wider move, ",
+        { text: "house clearance", href: "/services/house-clearance-dubai" },
+        " covers the whole unit.",
+      ],
+    },
+    { kind: "h2", text: "Keep the Cage From Filling Up Again" },
+    {
+      kind: "p",
+      spans: [
+        "Store things in clear, lidded plastic tubs rather than cardboard, raised off the floor on a shelf if the building allows one. Label each tub with its contents and the date, and review the cage once a year.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the apartment itself is short of space, our guide to ",
+        { text: "decluttering with limited storage", href: "/blog/decluttering-with-limited-storage-dubai" },
+        " covers what to keep upstairs, and ",
+        { text: "storage unit clean-out", href: "/blog/storage-unit-clean-out-dubai" },
+        " explains the same job for a rented self-storage unit.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Check access hours, lift or loading bay rules and parking with building management first.",
+    "Open every box, since labels and memory are rarely accurate after a few years.",
+    "Damp-damaged cardboard, fabric and paper usually go straight to disposal.",
+    "Share the cage location, route and basement height limit when booking.",
+    "Use clear lidded tubs and review the cage once a year.",
+  ],
+  faqs: [
+    {
+      q: "Do I need permission to clear my storage cage in a Dubai building?",
+      a: "You need no permission to empty your own cage, but most buildings require bulky items to leave through the service lift or loading bay at booked times, and some ask for a removal notice. Check with building management first.",
+    },
+    {
+      q: "What should I do with items left in a storage cage by a previous tenant?",
+      a: "Tell building management or the landlord before removing anything, so the previous occupier has a chance to collect it. Once they confirm in writing that it can be cleared, it can join your collection.",
+    },
+    {
+      q: "Why do things get damaged in basement storage in Dubai?",
+      a: "Basements can be humid, particularly in summer, and cardboard, paper and fabric absorb that moisture. Clear plastic tubs with lids, kept off the floor, protect stored items far better.",
+    },
+    {
+      q: "Can a junk removal truck get into a tower basement?",
+      a: "Smaller vehicles usually can, but many basements have height limits that rule out larger trucks. Share the limit when booking so the right vehicle is sent, or arrange loading from the street-level bay.",
+    },
+    {
+      q: "Do I have to empty the storage cage when I move out of my apartment?",
+      a: "Yes. The cage is normally part of the unit you hand back, and landlords and building management check it at move-out just as they check the apartment.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A storage cage only helps if you know what is in it. Clear it in one visit, open every box, let the damp and forgotten items go, and book a single collection that fits the building's basement rules.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of your storage cage, its basement level and your building's loading bay or lift rules, and we will collect everything you no longer want in one trip.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "JBR", slug: "jbr" },
+  ],
+  relatedArticles: [
+    "decluttering-with-limited-storage-dubai",
+    "storage-unit-clean-out-dubai",
+    "plastic-storage-box-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  officeMergerConsolidationClearanceDubai,
+  staffAccommodationClearanceDubai,
+  apartmentStorageCageClearanceDubai,
   hybridWorkingOfficeClearOutDubai,
   fittedOfficeTakeoverClearanceDubai,
   declutteringToChildproofAHomeDubai,
