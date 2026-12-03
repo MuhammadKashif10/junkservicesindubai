@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 407               |
-| Published Articles                                         | 407               |
+| Total Articles                                             | 409               |
+| Published Articles                                         | 409               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 407 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **143** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 407 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 409 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **145** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 409 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -457,6 +457,8 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-405 | office merger consolidation clearance dubai | office-merger-consolidation-clearance-dubai | C05 (supplementary) | Published | 2026-12-02 | 2026-12-02 | 967 |
 | ART-406 | staff accommodation clearance dubai | staff-accommodation-clearance-dubai | C05 (supplementary) | Published | 2026-12-02 | 2026-12-02 | 910 |
 | ART-407 | apartment storage cage clearance dubai | apartment-storage-cage-clearance-dubai | C09 (supplementary) | Published | 2026-12-02 | 2026-12-02 | 834 |
+| ART-408 | decluttering for fire safety dubai | decluttering-for-fire-safety-dubai | C08 (supplementary) | Published | 2026-12-03 | 2026-12-03 | 1,287 |
+| ART-409 | office expansion clearance dubai | office-expansion-clearance-dubai | C05 (supplementary) | Published | 2026-12-03 | 2026-12-03 | 978 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13183,6 +13185,49 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-407 Inline | Clear and grey lidded storage tubs beside a cracked, yellowed box in front of wooden shelving | Owner override, local re-encode | `plastic-storage-box-disposal-dubai-featured.webp` | `public/blog/apartment-storage-cage-clearance-dubai-cracked-tubs.webp` | Clear and grey plastic storage tubs with lids beside a cracked, yellowed storage box on a tiled floor in front of wooden shelving | `apartment-storage-cage-clearance-dubai-cracked-tubs.webp` |
 
 **QA Gate Result (§42) — ART-405/406/407:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 54/54/54 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
+
+### ART-408 — decluttering-for-fire-safety-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering for fire safety dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/decluttering-for-fire-safety-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-03 |
+| Last Updated Date | 2026-12-03 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/decluttering-for-fire-safety-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential topic with zero prior ownership (no heading on the site mentioned fire safety; "fire safety" appeared three times in passing). Owns decluttering a Dubai apartment or villa to reduce fire risk: clear exit routes and shared corridors/stairwells, clearance around the hob, gas cylinder, sockets, AC units and sprinklers, lithium battery and e-scooter handling, balcony and villa store hot spots, and a weekend sequence. States that gas cylinders go back to the supplier and are not taken in a junk load, consistent with `barbecue-disposal-dubai`. Item disposal stays with `battery-disposal-dubai`, `electric-scooter-disposal-dubai` and `hazardous-household-waste-disposal-dubai`. The one dated local fact (RTA barring e-scooters from Metro and Tram in 2025) is stated generally without a month. |
+
+### ART-409 — office-expansion-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | office expansion clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/office-expansion-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-03 |
+| Last Updated Date | 2026-12-03 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/office-expansion-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("expansion" appeared only in unrelated senses). Owns clearing space for a growing team on the same or an added floor: converting storerooms and spare meeting rooms, a keep-or-replace table for desks, chairs, pedestals and IT, clearing old furniture one or two days before the new delivery, packaging from the delivery, surplus routes, and expanding into a second unit. Partitions and joinery are stated as fit-out contractor work. Reduction stays with `office-downsizing-clearance-dubai`, combining two offices with `office-merger-consolidation-clearance-dubai`, the storeroom itself with `office-storeroom-clearance-dubai`. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-408/409:** Exactly 2 images per article, 4 files total. Per owner instruction ("do not outsource the images ,use the images from available resources"), Priority 1 (generation) and Priority 2 (external stock) were both set aside, and all four were re-encoded from previously unused local `public/blog/` files via `sharp` (16:9 crop at 94% of the frame width, resized to 1280×720, WebP q84) to new slug-based filenames with fresh alt text describing what each image literally shows. Each source was grepped across the whole registry and appeared only in its own article's rows. The stairwell source is portrait (1400×1866), so its crop was taken from 1050px down to keep the exit sign and extinguisher in frame; all crops were reviewed on a contact sheet.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-408 Featured | Living room crowded with open cartons, black bags, clothing and a rolled rug beside the doorway | Owner override, local re-encode | `house-clearance-mistakes-to-avoid-dubai-featured.webp` | `public/blog/decluttering-for-fire-safety-dubai-featured.webp` | Apartment living room crowded with open cartons, black bags, loose clothing and a rolled rug leaning beside the doorway, with city towers visible through the window | `decluttering-for-fire-safety-dubai-featured.webp` |
+| ART-408 Inline | Empty concrete stairwell and landing with a fire extinguisher, wall cabinet and green exit sign | Owner override, local re-encode | `heavy-furniture-removal-without-lift-dubai-featured.webp` | `public/blog/decluttering-for-fire-safety-dubai-clear-stairwell.webp` | Empty concrete stairwell with a dark metal handrail above a clear landing, with a red fire extinguisher, a grey wall cabinet and a green exit sign on the walls | `decluttering-for-fire-safety-dubai-clear-stairwell.webp` |
+| ART-409 Featured | Open-plan office with staff at desks beside surplus pedestals, chairs and cartons, skyline behind | Owner override, local re-encode | `office-downsizing-clearance-dubai-featured.webp` | `public/blog/office-expansion-clearance-dubai-featured.webp` | Open-plan office with staff working at white desks while surplus pedestals, office chairs and stacked cartons stand in a cleared area, with a city skyline through the windows | `office-expansion-clearance-dubai-featured.webp` |
+| ART-409 Inline | Office storeroom crowded with cartons, chairs, monitors, printer, cabinets, shelving and display boards | Owner override, local re-encode | `office-storeroom-clearance-dubai-featured.webp` | `public/blog/office-expansion-clearance-dubai-crowded-storeroom.webp` | Office storeroom crowded with archive cartons, black office chairs, old monitors, a printer, filing cabinets, metal shelving and display boards leaning against the wall | `office-expansion-clearance-dubai-crowded-storeroom.webp` |
+
+**QA Gate Result (§42) — ART-408/409:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 54/55 words, `ul`/`ol`/`table`/`groups` present in both bodies). `npm run build` passed and generated both routes.
 
 ## Notable Findings
 

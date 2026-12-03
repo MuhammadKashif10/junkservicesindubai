@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 665                                                                                                |
-| Published                                                | 407                                                                                                |
+| Total tracked keywords                                   | 667                                                                                                |
+| Published                                                | 409                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 61.2%                                                                                              |
+| Completion percentage                                    | 61.3%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 407 ÷ 665. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-02.
+Completion % = Published ÷ (Published + Remaining) = 409 ÷ 667. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-03.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2957,6 +2957,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, re-encoded from previously unused local `public/blog/` files via `sharp` (1280×720 WebP q84) per owner directive ("do not outsource the images ,use the images from available resources"); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 662→665, published 404→407, remaining unchanged at 258, completion 61.0%→61.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-03** — Published supplementary ART-408 `decluttering-for-fire-safety-dubai` and ART-409 `office-expansion-clearance-dubai`, added as Published Keywords rows #166–#167.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so topics were fitted to the unused local image pool and checked for exact-phrase and close-variant ownership across all 407 existing articles, the registry and the rejected-seam lists. No heading mentioned fire safety, and "expansion" appeared only in unrelated senses. Back-to-school, furnished-apartment and retirement seams were re-checked and remain rejected or blocked.
+  - **Distinct intent:** ART-408 owns decluttering to reduce home fire risk (exit routes, heat sources, batteries, hidden storage); item disposal stays with the battery, e-scooter and hazardous-waste guides. ART-409 owns making room for a growing team; reduction stays with `office-downsizing-clearance-dubai` and combining two offices with `office-merger-consolidation-clearance-dubai`.
+  - **Images:** exactly 2 per article, 4 total, re-encoded from previously unused local `public/blog/` files via `sharp` (1280×720 WebP q84) per owner directive ("do not outsource the images ,use the images from available resources"); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 665→667, published 407→409, remaining unchanged at 258, completion 61.2%→61.3%. Registry roadmap progress remains 242/500 because both keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3247,6 +3253,8 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 163 | office merger consolidation clearance dubai | Cluster 05 | Published (added 2026-12-02 as ART-405 `office-merger-consolidation-clearance-dubai`; owns combining two complete offices: one furniture standard, per-company asset and record sign-off, duplicate IT and leased equipment, and a cross-site move-and-clear schedule) |
 | 164 | staff accommodation clearance dubai | Cluster 05 | Published (added 2026-12-02 as ART-406 `staff-accommodation-clearance-dubai`; owns an employer vacating shared staff housing: resident notice, ownership of beds and appliances, pest checks, gas and washer preparation and villa versus block logistics) |
 | 165 | apartment storage cage clearance dubai | Cluster 09 | Published (added 2026-12-02 as ART-407 `apartment-storage-cage-clearance-dubai`; owns emptying a tower basement storage cage: access and loading bay rules, one-visit sorting, humidity damage, basement height limits and keeping it from refilling) |
+| 166 | decluttering for fire safety dubai | Cluster 08 | Published (added 2026-12-03 as ART-408 `decluttering-for-fire-safety-dubai`; owns decluttering a home to reduce fire risk: clear exit routes and shared stairwells, margins around hob, gas, sockets, AC and sprinklers, lithium batteries and e-scooters, and balcony and villa store hot spots) |
+| 167 | office expansion clearance dubai | Cluster 05 | Published (added 2026-12-03 as ART-409 `office-expansion-clearance-dubai`; owns making room for a growing team: storeroom conversion, keep-or-replace decisions, clearing old furniture before the new delivery, delivery packaging and expanding into a second unit) |
 
 ---
 

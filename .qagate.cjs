@@ -1,4 +1,4 @@
-// §42 QA gate — mechanical checks across the three new articles.
+// §42 QA gate — mechanical checks across the new articles.
 // blogContent.ts carries only a type import, so it transpiles and loads standalone.
 // SERVICES/AREAS/AUTHORS are read from source, since site.ts imports image assets
 // that cannot resolve outside the bundler.
@@ -7,9 +7,8 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "office-merger-consolidation-clearance-dubai",
-  "staff-accommodation-clearance-dubai",
-  "apartment-storage-cage-clearance-dubai",
+  "decluttering-for-fire-safety-dubai",
+  "office-expansion-clearance-dubai",
 ];
 
 const SOURCE_IDS = {};

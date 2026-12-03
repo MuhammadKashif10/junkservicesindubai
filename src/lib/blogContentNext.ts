@@ -25283,7 +25283,535 @@ export const apartmentStorageCageClearanceDubai: BlogPost = {
   ],
 };
 
+export const declutteringForFireSafetyDubai: BlogPost = {
+  slug: "decluttering-for-fire-safety-dubai",
+  title: "Decluttering for Fire Safety in Dubai Homes: Exits, Heat Sources and Batteries",
+  excerpt:
+    "Which clutter matters most for fire safety in a Dubai apartment or villa, how to clear it in a weekend, and where batteries, chargers and bulky items should go.",
+  seoTitle: "Decluttering for Fire Safety Dubai | Clear Exits and Hazards",
+  seoDescription:
+    "Make a Dubai apartment or villa safer by clearing exit routes, balconies, stored batteries and clutter near heat sources, then book one collection for the rest.",
+  featuredImage: "/blog/decluttering-for-fire-safety-dubai-featured.webp",
+  featuredImageAlt:
+    "Apartment living room crowded with open cartons, black bags, loose clothing and a rolled rug leaning beside the doorway, with city towers visible through the window",
+  category: "Guides",
+  tags: [
+    "fire safety decluttering Dubai",
+    "clear exit routes at home",
+    "lithium battery safety",
+    "balcony storage fire risk",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-03",
+  updatedAt: "2026-12-03",
+  intro:
+    "Clutter helps a home fire start, spread and trap people, and in a Dubai tower it can also block the routes your neighbours rely on. This guide covers the clutter that matters most for fire safety in a Dubai apartment or villa, how to clear it in a weekend, and what to do with batteries, chargers and other items that need their own route.",
+  quickAnswer:
+    "Decluttering for fire safety in a Dubai home means keeping every exit route, corridor and stairwell clear, removing stored items from balconies and around cookers, gas cylinders, AC units and electrical sockets, and taking damaged batteries and chargers out of use. Clear the biggest blockages first, then book one collection for the bulky items.",
+  body: [
+    { kind: "h2", text: "How Clutter Raises the Fire Risk at Home" },
+    {
+      kind: "p",
+      spans: [
+        "Clutter affects fire safety in three ways. It gives a small fire more fuel, it puts things that burn close to heat sources, and it slows people down when they need to get out.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The last point matters most in a high-rise. Residents of a Dubai tower leave through a corridor and a protected stairwell, not a front garden, so a blocked hallway or a fire door wedged open with boxes affects every household on the floor.",
+      ],
+    },
+    { kind: "h2", text: "Keep Every Exit Route Clear" },
+    {
+      kind: "p",
+      spans: [
+        "A safe exit route lets every person in the home walk from any bedroom to the front door in the dark without stepping over, around or under anything. Check these points first:",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Hallways inside the home are free of boxes, shoe piles, folded furniture and bags waiting to go out.",
+        "The front door, and any villa side or garden door, opens fully with no rug, rack or bin behind it.",
+        "Keys for locked doors and balcony grilles hang in one fixed place that everyone in the home knows.",
+        "Fire doors in the building corridor close on their own and are never propped open with a box or doorstop.",
+        "Nothing is stored in the shared corridor, lift lobby or stairwell, even for a day.",
+        "Smoke detectors and sprinkler heads have clear space around them, with nothing stacked close to the ceiling.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-for-fire-safety-dubai-clear-stairwell.webp",
+      alt: "Empty concrete stairwell with a dark metal handrail above a clear landing, with a red fire extinguisher, a grey wall cabinet and a green exit sign on the walls",
+      caption:
+        "A building stairwell is the way out for every floor above it, which is why bicycles, boxes and furniture should never be left on a landing.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Building management in towers across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", ",
+        { text: "JLT", href: "/areas/jlt" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " treats items left in corridors and stairwells as a safety issue, not a storage choice. If something is waiting for collection, keep it inside the apartment until the crew arrives.",
+      ],
+    },
+    { kind: "h2", text: "Clear the Space Around Heat, Gas and Electrics" },
+    {
+      kind: "p",
+      spans: [
+        "Most home fires begin where heat meets something that burns. Give these areas a clear margin before you sort anything else.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Area", "What to clear", "Why it matters"],
+      rows: [
+        [
+          "Cooker and hob",
+          "Tea towels, paper bags, oil bottles and stored packaging",
+          "Cooking is a leading cause of home fires, and flames reach whatever sits beside the hob first",
+        ],
+        [
+          "Gas cylinder cupboard",
+          "Cartons, cleaning products and stored bags",
+          "A cylinder needs ventilation and space, not a packed cupboard around it",
+        ],
+        [
+          "Sockets and extension leads",
+          "Piled items, rugs and furniture pressed against plugs",
+          "Covered plugs cannot shed heat, and a scorch mark behind a pile goes unnoticed",
+        ],
+        [
+          "AC units and water heaters",
+          "Boxes stacked against the indoor unit or inside the heater cupboard",
+          "Both need airflow, and maintenance teams need to reach them",
+        ],
+        [
+          "Sprinkler heads and smoke detectors",
+          "Storage stacked up to the ceiling",
+          "A gap of about half a metre below sprinklers lets water spread across the room",
+        ],
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Extension leads deserve a closer look. Apartments that have changed tenants several times often collect daisy-chained adaptors behind the TV unit and desk, so replace them with one rated power strip and send scorched or loose ones for e-waste recycling.",
+      ],
+    },
+    { kind: "h2", text: "Batteries, Chargers and E-Scooters" },
+    {
+      kind: "p",
+      spans: [
+        "Lithium-ion batteries are the fire risk that clutter hides best. Old phones, power banks, laptop batteries and garden-tool packs end up in drawers and storage boxes, where a damaged cell can overheat without anyone noticing.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Gather loose batteries, power banks and old devices from drawers, bags and boxes into one place.",
+        "Set aside any battery that is swollen, dented, leaking or warm, and keep it away from anything that burns.",
+        "Tape the terminals of loose batteries before storing them or handing them over.",
+        "Charge e-scooters and e-bikes only while someone is home, and never in the corridor or beside the front door.",
+        "Keep one charger per device you still use and recycle the spares.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai's RTA barred e-scooters from the Metro and Tram in 2025 over fire concerns, a useful reminder that these batteries belong away from the exit route at home too. Our guides to ",
+        { text: "battery disposal", href: "/blog/battery-disposal-dubai" },
+        " and ",
+        { text: "electric scooter disposal", href: "/blog/electric-scooter-disposal-dubai" },
+        " cover the safe hand-over for each.",
+      ],
+    },
+    { kind: "h2", text: "Balconies, Storerooms and Other Hidden Spots" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Balconies",
+          text: "Stored cartons, old mattresses and spare furniture dry out in Dubai's summer sun, and a balcony fire can spread to the floors above. Keep balconies to outdoor furniture and plants.",
+        },
+        {
+          label: "Maid's rooms and storerooms",
+          text: "Small rooms near the kitchen often hold paint, cleaning products and piled boxes beside a water heater or electrical panel.",
+        },
+        {
+          label: "Under-stair cupboards in villas",
+          text: "Suitcases, bags and old cartons collect under the staircase, which is often part of the main way out of a two-storey villa.",
+        },
+        {
+          label: "Garages and rooftops",
+          text: "Fuel cans, old tyres, garden-tool batteries and paint tins end up together in one space, sometimes beside the main electrical board.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villas in communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " tend to hide the most clutter in garages and under-stair cupboards. If a balcony has turned into storage, our ",
+        { text: "balcony junk removal", href: "/blog/balcony-junk-removal-dubai" },
+        " guide covers clearing it, and ",
+        { text: "hazardous household waste disposal", href: "/blog/hazardous-household-waste-disposal-dubai" },
+        " explains what to do with paints, solvents and fuel.",
+      ],
+    },
+    { kind: "h2", text: "A Weekend Fire Safety Declutter" },
+    {
+      kind: "ol",
+      items: [
+        "Walk the route from each bedroom to the front door with the lights off, and note anything you bump into or step around.",
+        "Clear the exit route first, then the kitchen, then electrical points, then balconies and storerooms.",
+        "Collect every battery, power bank, charger and adaptor into one box and sort out the damaged ones.",
+        "Move the items leaving the home into one room away from the front door, never into the corridor.",
+        "Test the smoke detectors and make sure any fire blanket or extinguisher you own is easy to reach.",
+        "Photograph the bulky items and book one pickup for everything that is going.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the clutter is too heavy to move safely, or rooms have become hard to walk through, a ",
+        { text: "hoarder house clearance", href: "/blog/hoarder-house-clearance-dubai" },
+        " follows a slower, room-by-room plan.",
+      ],
+    },
+    { kind: "h2", text: "What to Do With What You Clear" },
+    {
+      kind: "p",
+      spans: [
+        "Most of what a fire safety declutter removes is ordinary bulky junk: old furniture, mattresses, cartons, broken appliances and spare storage. Our ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " collects it in one visit, and old fridges, cookers and heaters can go through ",
+        { text: "appliance disposal", href: "/services/appliance-disposal-dubai" },
+        " for reuse or recycling.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A few items need their own route. Gas cylinders go back to the gas supplier, damaged lithium batteries are handled apart from general waste, and paints and solvents follow hazardous waste routes. Mention any of these when booking so nothing risky goes into a mixed load.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Every person should be able to reach the front door in the dark without stepping around anything.",
+    "Never store items in shared corridors, lift lobbies or stairwells, even while waiting for collection.",
+    "Keep a clear margin around the hob, gas cylinder, sockets, AC units and sprinkler heads.",
+    "Gather loose batteries and chargers, and isolate any that are swollen, dented or warm.",
+    "Balconies, storerooms and villa garages hide the most fire-risk clutter.",
+  ],
+  faqs: [
+    {
+      q: "Can I keep boxes or a bicycle in my building corridor in Dubai?",
+      a: "No. Shared corridors, lift lobbies and stairwells are escape routes for every resident, and Dubai building management treats stored items there as a safety problem. Keep everything inside your apartment, including items waiting for collection.",
+    },
+    {
+      q: "How much space should I leave below a sprinkler head when storing things?",
+      a: "Leave a gap of about half a metre below sprinkler heads, a common fire safety rule of thumb, so water can spread across the room. Storage stacked to the ceiling can also delay a smoke detector.",
+    },
+    {
+      q: "What should I do with a swollen phone or laptop battery?",
+      a: "Stop using and charging it, keep it somewhere cool away from anything that burns, and never puncture or crush it. Take it to a battery or e-waste collection point, or tell the junk removal crew about it when booking.",
+    },
+    {
+      q: "Is it safe to store cartons and spare furniture on a Dubai balcony?",
+      a: "No. Outdoor furniture and plants are fine, but cartons, mattresses, spare furniture and fuel should not be stored on a balcony, because summer heat dries them out and a balcony fire can spread to the floors above.",
+    },
+    {
+      q: "Will a junk removal crew take an old gas cylinder?",
+      a: "No. Gas cylinders go back to the gas supplier for exchange or collection, because a cylinder with gas left in it is not safe in a mixed load. A crew can take the cooker or barbecue once the cylinder has been disconnected and removed.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Fire safety at home comes down to a clear way out and nothing that burns sitting near heat. Clear the exit route first, bring batteries and chargers out of hiding, and let the bulky items go in a single collection.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the furniture, cartons and old appliances you have pulled out of your hallway, balcony or storeroom, and we will collect them in one visit. Mention any batteries or gas items so we can plan the right route for them.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+  ],
+  relatedArticles: [
+    "battery-disposal-dubai",
+    "electric-scooter-disposal-dubai",
+    "hazardous-household-waste-disposal-dubai",
+  ],
+};
+
+export const officeExpansionClearanceDubai: BlogPost = {
+  slug: "office-expansion-clearance-dubai",
+  title: "Office Expansion Clearance in Dubai: Making Room for a Growing Team",
+  excerpt:
+    "How a growing Dubai business clears storerooms, mismatched furniture and old equipment so new desks can go in on time, and where the surplus should go.",
+  seoTitle: "Office Expansion Clearance Dubai | Make Room for New Desks",
+  seoDescription:
+    "Growing your Dubai office? Free storeroom space, decide which desks and chairs stay, clear the old furniture before delivery day and find homes for the surplus.",
+  featuredImage: "/blog/office-expansion-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Open-plan office with staff working at white desks while surplus pedestals, office chairs and stacked cartons stand in a cleared area, with a city skyline through the windows",
+  category: "Commercial Junk Removal",
+  tags: [
+    "office expansion clearance Dubai",
+    "making room for new staff",
+    "office storeroom conversion",
+    "surplus office furniture removal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-03",
+  updatedAt: "2026-12-03",
+  intro:
+    "An office expansion clearance removes the furniture, storage and equipment standing between your current layout and the extra desks a growing team needs. This guide covers how Dubai businesses find space they already have, what to keep or replace, how to time the old furniture out before new deliveries arrive, and where the surplus should go.",
+  quickAnswer:
+    "An office expansion clearance in Dubai frees space for new staff by emptying storerooms and underused rooms, removing mismatched or worn furniture that will not fit the new layout, and clearing it before the new furniture is delivered. Book the collection for the day before delivery, through the building's service lift and loading bay slot.",
+  body: [
+    { kind: "h2", text: "What an Office Expansion Clearance Covers" },
+    {
+      kind: "p",
+      spans: [
+        "A growing team rarely needs an empty office. It needs the right space cleared at the right time, so new desks can go in without the old ones blocking the corridor.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Storage space",
+          text: "Storerooms, archive corners and spare meeting rooms that can become desk space once they are emptied.",
+        },
+        {
+          label: "Mismatched furniture",
+          text: "Old desks, chairs and pedestals that do not match the new workstation standard or will not fit the new layout.",
+        },
+        {
+          label: "Surplus equipment",
+          text: "Old monitors, desk phones, printers and tangled cabling replaced as part of the expansion.",
+        },
+        {
+          label: "Delivery waste",
+          text: "Cartons, wrapping and pallets from the new furniture, which arrive in volume on delivery day.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fixed fit-out work, such as moving partitions, joinery or ceilings, belongs to your fit-out contractor. A clearance deals with loose furniture, storage, equipment and packaging.",
+      ],
+    },
+    { kind: "h2", text: "Find the Space You Already Have" },
+    {
+      kind: "p",
+      spans: [
+        "Before taking a second unit, check how much floor space is held by things nobody uses. In many Dubai offices, a storeroom or a second meeting room has slowly filled with spare chairs, archive boxes, old screens and event material.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-expansion-clearance-dubai-crowded-storeroom.webp",
+      alt: "Office storeroom crowded with archive cartons, black office chairs, old monitors, a printer, filing cabinets, metal shelving and display boards leaning against the wall",
+      caption:
+        "A storeroom full of spare chairs, old monitors and archive boxes is often the cheapest desk space an expanding office already has.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "List every room and corner used only for storage.",
+        "Ask finance and HR which archive boxes must be kept, then move them to off-site storage or scan them.",
+        "Count spare chairs and desks against the new headcount before anything is thrown away.",
+        "Tag broken, mismatched and surplus items with a coloured label so the crew knows what leaves.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "office storeroom clearance", href: "/blog/office-storeroom-clearance-dubai" },
+        " covers emptying that single room in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Decide What Stays and What Goes" },
+    {
+      kind: "table",
+      headers: ["Item", "Usually keep if", "Usually replace if"],
+      rows: [
+        ["Desks", "Same size and finish as the new workstations", "Different footprint, damaged edges or no cable management"],
+        ["Task chairs", "Adjustable, clean and matching the new set", "Failed gas lifts, torn fabric or a mix of models"],
+        ["Pedestals and lockers", "Lockable, with keys still available", "Missing keys or sized for an old desk"],
+        ["Meeting room furniture", "The room stays a meeting room", "The room is becoming open workspace"],
+        ["Monitors and desk phones", "Compatible with the IT plan", "Being replaced in the same refresh"],
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Be strict about odd pieces. A new hire placed at an old desk of a different height from the row beside it is a small problem that lasts for years, and clearing the odd items during the expansion avoids a second clearance later.",
+      ],
+    },
+    { kind: "h2", text: "Clear the Old Before the New Arrives" },
+    {
+      kind: "p",
+      spans: [
+        "Timing causes more expansion problems than anything else. If the new furniture arrives before the old furniture leaves, the floor fills with cartons and both sets compete for the same service lift.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Confirm the delivery date and the new layout with the furniture supplier.",
+        "Book the building's service lift and loading bay for a removal slot one or two days before delivery.",
+        "Clear the tagged furniture and equipment, starting with the zones the new desks will occupy.",
+        "Move staff who stay in the affected zone to temporary desks for the changeover, or schedule the work for a weekend.",
+        "Take the delivery and keep the supplier's cartons and wrapping together in one corner.",
+        "Book a short second visit for the packaging, or ask whether the supplier takes it back.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Many towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", ",
+        { text: "JLT", href: "/areas/jlt" },
+        " and ",
+        { text: "DIFC", href: "/areas/difc" },
+        " only allow furniture removals after office hours or at weekends. Our guide to ",
+        { text: "junk removal access and parking", href: "/blog/junk-removal-access-and-parking-dubai" },
+        " explains how loading bay slots work.",
+      ],
+    },
+    { kind: "h2", text: "Where the Surplus Office Furniture Goes" },
+    {
+      kind: "p",
+      spans: [
+        "Surplus from an expansion is often in better condition than furniture from a closing office, because it is replaced for fit rather than age. That makes resale and donation realistic options.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Matching sets of chairs and desks can be sold through the routes in ",
+        { text: "selling used office furniture", href: "/blog/selling-used-office-furniture-dubai" },
+        " or given away through ",
+        { text: "office furniture donation", href: "/blog/donate-old-office-furniture-dubai" },
+        ". Whatever cannot be reused should go through ",
+        { text: "sustainable office furniture disposal", href: "/blog/sustainable-office-furniture-disposal-dubai" },
+        ", so metal frames, timber and electronics are separated. Our ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        " handles the collection itself.",
+      ],
+    },
+    { kind: "h2", text: "Expanding Into a Second Unit or Floor" },
+    {
+      kind: "p",
+      spans: [
+        "When a team grows into a neighbouring unit or another floor, the new space may come with a previous tenant's furniture. Confirm in writing what belongs to the landlord before clearing anything, as our guide to ",
+        { text: "taking over a fitted office", href: "/blog/fitted-office-takeover-clearance-dubai" },
+        " explains.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Access rules can differ between units, even in the same free zone tower in ",
+        { text: "Dubai Internet City", href: "/areas/dubai-internet-city" },
+        " or JLT. Check the removal requirements for both spaces and, where the building allows, clear them in the same visit through our ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Check storerooms and spare meeting rooms for desk space before taking a second unit.",
+    "Count existing furniture against the new headcount before anything is thrown away.",
+    "Replace odd desks and chairs during the expansion rather than living with a mixed set.",
+    "Clear old furniture one or two days before the new delivery, not after it.",
+    "Partitions and joinery are fit-out contractor work; a clearance covers loose items.",
+  ],
+  faqs: [
+    {
+      q: "How far ahead should we plan an office expansion clearance in Dubai?",
+      a: "Start two to four weeks before the new furniture arrives. That leaves time to agree what stays, sell or donate matching surplus, and book the building's service lift and loading bay.",
+    },
+    {
+      q: "Should old office furniture leave before or after the new furniture is delivered?",
+      a: "Before. Clearing old furniture one or two days ahead keeps the floor and the service lift free for the delivery crew, and stops the two sets of furniture competing for space.",
+    },
+    {
+      q: "Can an office storeroom be turned into desk space?",
+      a: "Often, yes, once it is emptied, provided the room has enough ventilation, light and power points for workstations. Check with the landlord or building management before changing how a room is used.",
+    },
+    {
+      q: "Who removes partitions when an office expands?",
+      a: "Your fit-out contractor. Partitions, joinery and ceilings are fixed fit-out work, while a clearance crew removes loose furniture, storage, equipment and packaging.",
+    },
+    {
+      q: "What happens to the packaging from new office furniture?",
+      a: "Some suppliers take their cartons and wrapping back, so ask when you order. If not, keep the packaging in one corner and book a short collection after delivery, since flattened cardboard can be recycled.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An expansion goes smoothly when the space is cleared before it is needed. Find the storage you can convert, decide early what will not fit the new standard, and have it collected before the delivery truck arrives.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "WhatsApp Us your delivery date, your building and photos of the furniture and storage you are clearing, and we will plan a collection that fits your service lift slot.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+  ],
+  relatedArticles: [
+    "office-storeroom-clearance-dubai",
+    "office-downsizing-clearance-dubai",
+    "fitted-office-takeover-clearance-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  declutteringForFireSafetyDubai,
+  officeExpansionClearanceDubai,
   officeMergerConsolidationClearanceDubai,
   staffAccommodationClearanceDubai,
   apartmentStorageCageClearanceDubai,
