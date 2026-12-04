@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 409               |
-| Published Articles                                         | 409               |
+| Total Articles                                             | 412               |
+| Published Articles                                         | 412               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 409 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **145** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 409 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 412 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **148** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 412 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -459,6 +459,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-407 | apartment storage cage clearance dubai | apartment-storage-cage-clearance-dubai | C09 (supplementary) | Published | 2026-12-02 | 2026-12-02 | 834 |
 | ART-408 | decluttering for fire safety dubai | decluttering-for-fire-safety-dubai | C08 (supplementary) | Published | 2026-12-03 | 2026-12-03 | 1,287 |
 | ART-409 | office expansion clearance dubai | office-expansion-clearance-dubai | C05 (supplementary) | Published | 2026-12-03 | 2026-12-03 | 978 |
+| ART-410 | departing employee desk clearance dubai | departing-employee-desk-clearance-dubai | C05 (supplementary) | Published | 2026-12-04 | 2026-12-04 | 1,182 |
+| ART-411 | decluttering before a deep clean dubai | decluttering-before-a-deep-clean-dubai | C08 (supplementary) | Published | 2026-12-04 | 2026-12-04 | 1,065 |
+| ART-412 | decluttering before surgery dubai | decluttering-before-surgery-dubai | C08 (supplementary) | Published | 2026-12-04 | 2026-12-04 | 1,046 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13228,6 +13231,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-409 Inline | Office storeroom crowded with cartons, chairs, monitors, printer, cabinets, shelving and display boards | Owner override, local re-encode | `office-storeroom-clearance-dubai-featured.webp` | `public/blog/office-expansion-clearance-dubai-crowded-storeroom.webp` | Office storeroom crowded with archive cartons, black office chairs, old monitors, a printer, filing cabinets, metal shelving and display boards leaning against the wall | `office-expansion-clearance-dubai-crowded-storeroom.webp` |
 
 **QA Gate Result (§42) — ART-408/409:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 54/55 words, `ul`/`ol`/`table`/`groups` present in both bodies). `npm run build` passed and generated both routes.
+
+### ART-410 — departing-employee-desk-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | departing employee desk clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/departing-employee-desk-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-04 |
+| Last Updated Date | 2026-12-04 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/departing-employee-desk-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("leaver" and "departing employee" each appeared once in passing; no title or heading). Owns clearing one leaver's workstation: sorting into company property, personal belongings, records and furniture, who clears and when (visa cancellation means expat leavers may fly within days), collecting access cards, devices and keys, a paperwork and data table, and the reassign/store/remove decision for the empty desk. The internal clearance form is stated as common employer practice, not law. Staff lockers stay with `metal-locker-removal-dubai`, device data with `data-destruction-office-electronics-dubai`, final walkthroughs of whole offices with `office-clearance-mistakes-to-avoid-dubai`. |
+
+### ART-411 — decluttering-before-a-deep-clean-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering before a deep clean dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/decluttering-before-a-deep-clean-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-04 |
+| Last Updated Date | 2026-12-04 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/decluttering-before-a-deep-clean-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential topic with zero prior ownership (the exact phrase appeared nowhere; one Diwali H2 mentions a deep clean in passing). Owns preparing a lived-in home for a professional deep clean: room-by-room clearing, emptying only the cupboards and wardrobes the package covers, a one-week plan, a table of what cleaners will and will not move, and getting bulky items collected before cleaning day. Move-out sequencing stays with `end-of-tenancy-cleaning-and-clearance-dubai`, dust reduction with `decluttering-to-reduce-dust-dubai`, seasonal cleaning with `spring-cleaning-checklist-dubai`. Booking by the hour is stated as common, not universal. |
+
+### ART-412 — decluttering-before-surgery-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering before surgery dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/decluttering-before-surgery-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-04 |
+| Last Updated Date | 2026-12-04 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/decluttering-before-surgery-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential topic with zero prior ownership ("surgery", "crutch" and "wheelchair" had no mentions). Owns preparing a home before a planned operation: choosing a recovery room (ground floor in villas), clearing routes for crutches, a walker or a wheelchair, a reach table for daily items, a two-week plan and removing furniture in the way. Carries a quote block deferring to hospital and physiotherapist advice; the only measurement (walking aids usually around 60 to 70 cm wide) is hedged and paired with "check your equipment". Long-term ageing-in-place stays with `decluttering-for-elderly-parents-dubai` and `decluttering-when-a-parent-moves-in-dubai`. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-410/411/412:** Exactly 2 images per article, 6 files total. Per owner instruction ("do not outsource the images ,use the images from available resources"), Priority 1 (generation) and Priority 2 (external stock) were both set aside, and all six were re-encoded from previously unused local `public/blog/` files via `sharp` (16:9 centre crop at 94% of the frame width, resized to 1280×720, WebP q84) to new slug-based filenames with fresh alt text describing what each image literally shows. Each source was grepped across the whole registry and appeared only in its own article's rows. The hallway source is portrait (934×1400), so its crop was taken full width from 620px down to keep the doors and the clear floor; all crops were reviewed on a contact sheet.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-410 Featured | Three office staff packing papers, cables and desk supplies into white boxes at workstations, skyline behind | Owner override, local re-encode | `office-decluttering-for-productivity-dubai-featured.webp` | `public/blog/departing-employee-desk-clearance-dubai-featured.webp` | Three office staff packing papers, cables and desk supplies into white storage boxes at open-plan workstations, with Dubai skyline towers through the windows | `departing-employee-desk-clearance-dubai-featured.webp` |
+| ART-410 Inline | Office manager checking an open low cabinet holding a charger, access card and document wallet | Owner override, local re-encode | `office-clearance-mistakes-to-avoid-dubai-final-walkthrough.webp` | `public/blog/departing-employee-desk-clearance-dubai-pedestal-check.webp` | Office manager with a lanyard and tablet checking an open low cabinet holding a charger, an access card and a document wallet in an empty office with skyline views | `departing-employee-desk-clearance-dubai-pedestal-check.webp` |
+| ART-411 Featured | Man in a checked shirt wiping a microwave with a spray bottle on a granite worktop | Owner override, local re-encode | `microwave-disposal-dubai-wiping-out.webp` | `public/blog/decluttering-before-a-deep-clean-dubai-featured.webp` | Young man in a checked shirt holding a spray bottle and wiping the front of a stainless steel microwave on a granite kitchen worktop beside a toaster oven | `decluttering-before-a-deep-clean-dubai-featured.webp` |
+| ART-411 Inline | Built-in wardrobe packed with tubs, cables, books, appliances, clothes, suitcases and shoes | Owner override, local re-encode | `how-much-clutter-costs-you-dubai-closet-storage.webp` | `public/blog/decluttering-before-a-deep-clean-dubai-packed-wardrobe.webp` | Built-in wooden wardrobe packed with plastic storage tubs, tangled cables, books, small appliances, hanging clothes, suitcases and shoes, with a bed visible to the left | `decluttering-before-a-deep-clean-dubai-packed-wardrobe.webp` |
+| ART-412 Featured | Living room crowded with boxes and clothing on a sofa, a rug along a narrow route to the hallway | Owner override, local re-encode | `hoarding-vs-clutter-difference-featured.webp` | `public/blog/decluttering-before-surgery-dubai-featured.webp` | Living room crowded with boxes, books, storage tubs and clothing piled on a sofa, with a patterned rug lying along a narrow open route to the hallway | `decluttering-before-surgery-dubai-featured.webp` |
+| ART-412 Inline | Narrow apartment hallway with bare timber floor, grey walls and closed doors | Owner override, local re-encode | `how-long-does-junk-removal-take-dubai-narrow-hallway.webp` | `public/blog/decluttering-before-surgery-dubai-clear-hallway.webp` | Narrow apartment hallway with a bare pale timber floor, grey walls, a slatted wood wall panel on one side and closed grey doors with no furniture or rugs along the route | `decluttering-before-surgery-dubai-clear-hallway.webp` |
+
+**QA Gate Result (§42) — ART-410/411/412:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 55/52/53 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
 
 ## Notable Findings
 

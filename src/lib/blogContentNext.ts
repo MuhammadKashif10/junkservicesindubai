@@ -25809,7 +25809,749 @@ export const officeExpansionClearanceDubai: BlogPost = {
   ],
 };
 
+export const departingEmployeeDeskClearanceDubai: BlogPost = {
+  slug: "departing-employee-desk-clearance-dubai",
+  title: "Clearing a Departing Employee's Desk in Dubai: A Practical Checklist",
+  excerpt:
+    "How a Dubai office clears a leaver's desk properly: company property back, personal items packed, records kept and surplus furniture removed.",
+  seoTitle: "Departing Employee Desk Clearance Dubai | Leaver Checklist",
+  seoDescription:
+    "Clear a leaver's desk in a Dubai office the right way: collect access cards and devices, pack personal items, keep the records and remove surplus furniture.",
+  featuredImage: "/blog/departing-employee-desk-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Three office staff packing papers, cables and desk supplies into white storage boxes at open-plan workstations, with Dubai skyline towers through the windows",
+  category: "Commercial Junk Removal",
+  tags: [
+    "departing employee desk clearance Dubai",
+    "leaver desk checklist",
+    "returning company property",
+    "office desk removal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-04",
+  updatedAt: "2026-12-04",
+  intro:
+    "This guide explains how a Dubai office clears a departing employee's desk without losing company property, mixing up personal belongings or binning records that should be kept. It covers who does the clearing and when, what to collect before the last working day, how to sort papers and data, and what to do with the desk itself.",
+  quickAnswer:
+    "To clear a departing employee's desk in Dubai, collect the access card, laptop, phone, keys and parking card before the last working day, and let the employee pack personal items themselves. Then a manager sorts the remaining papers into keep, archive or shred, IT wipes or reassigns devices, and surplus furniture is reassigned or collected.",
+  body: [
+    { kind: "h2", text: "What a Departing Employee Desk Clearance Covers" },
+    {
+      kind: "p",
+      spans: [
+        "A leaver's desk holds four different kinds of things, and each one has a different owner. Sorting them into these groups before anything moves is what stops a lost laptop charger or a box of client files going out with the rubbish.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Company property",
+          text: "Access card, laptop and charger, mobile phone and SIM, headset, pedestal and locker keys, parking card and any company car keys.",
+        },
+        {
+          label: "Personal belongings",
+          text: "Photos, mugs, clothing, gym kit, medication, personal documents and anything bought with the employee's own money.",
+        },
+        {
+          label: "Records and paperwork",
+          text: "Contracts, client files, notebooks, printed reports and anything carrying customer or staff personal data.",
+        },
+        {
+          label: "Furniture and equipment",
+          text: "The desk, chair, pedestal, monitor arm and screens, which either pass to a new starter, go into storage or leave the building.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Many UAE employers run an internal clearance form that IT, HR, finance and facilities sign before the final settlement is processed. The desk clearance is the physical side of that form, so it should follow the same list.",
+      ],
+    },
+    { kind: "h2", text: "Agree Who Clears the Desk and When" },
+    {
+      kind: "p",
+      spans: [
+        "The best person to empty a desk is the employee, with their line manager present for the last hour. A desk cleared after someone has gone is slower, and personal items left behind are harder to return.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Timing matters more in Dubai than in many cities. Once a residence visa is cancelled, an expat employee may fly home within days, and a box of belongings found in a pedestal a week later can be difficult to send on.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Confirm the last working day with HR and book a 30-minute desk clearance slot on that day or the day before.",
+        "Send the employee the list of company property they need to hand back.",
+        "Let the employee pack personal items into a box or bag while their manager is present.",
+        "Have IT collect devices and confirm accounts and data are handled.",
+        "Have the manager sort any paperwork left behind into keep, archive or shred.",
+        "Tag the desk, chair and pedestal as reassign, store or remove, and photograph the empty workstation.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the employee has already left, two people should clear the desk together and list what they find. That record protects the company and the employee if anything is later disputed.",
+      ],
+    },
+    { kind: "h2", text: "Collect Company Property Before the Last Day" },
+    {
+      kind: "p",
+      spans: [
+        "Company property is the part most often missed, because small items hide in the bottom drawer of a pedestal or in a side cabinet. Check every drawer, cabinet shelf and locker, even when the desk looks empty.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/departing-employee-desk-clearance-dubai-pedestal-check.webp",
+      alt: "Office manager with a lanyard and tablet checking an open low cabinet holding a charger, an access card and a document wallet in an empty office with skyline views",
+      caption:
+        "A final look inside every cabinet and pedestal often turns up a charger, an access card or a document wallet that the handover list missed.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Building access card and any separate car park card, since most Dubai towers charge to replace them.",
+        "Laptop, charger, docking station and any spare power adapters.",
+        "Company mobile phone and SIM, with the handset passcode removed by IT.",
+        "Keys for the pedestal, filing cabinet and staff locker.",
+        "Company credit card, petty cash tin or tokens, if the role held them.",
+        "Branded samples, demo stock or event material kept at the desk.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Locked pedestals with no key are common. Ask facilities to open them before collection day rather than letting a removal crew carry a locked unit with unknown contents out of the building.",
+      ],
+    },
+    { kind: "h2", text: "Sort Paperwork, Data and Personal Items" },
+    {
+      kind: "p",
+      spans: [
+        "Papers left at a desk are the company's responsibility once the employee has gone. Nothing with client, staff or financial details should go into a general waste bag.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["What you find", "Who decides", "Where it goes"],
+      rows: [
+        ["Contracts and client files", "Line manager", "Handed to the colleague taking over, or archived"],
+        ["Printed reports and drafts with personal data", "Line manager", "Secure shredding"],
+        ["Notebooks with work content", "Line manager with the employee", "Kept or shredded, never handed out"],
+        ["Laptop, phone and USB drives", "IT", "Wiped and reassigned, or sent for data destruction"],
+        ["Personal items left behind", "HR", "Boxed, labelled and returned to the employee"],
+        ["Stationery and general waste", "Anyone", "Reused by the team or recycled"],
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "decluttering paperwork and documents", href: "/blog/decluttering-paperwork-and-documents-dubai" },
+        " covers how long common records are usually kept, and ",
+        { text: "data destruction for office electronics", href: "/blog/data-destruction-office-electronics-dubai" },
+        " explains what happens to devices that will not be reused.",
+      ],
+    },
+    { kind: "h2", text: "Reassign, Store or Remove the Desk Itself" },
+    {
+      kind: "p",
+      spans: [
+        "Once the desk is empty, decide its future before the next team meeting fills it with spare boxes. A desk that sits empty for months tends to become a storage point, which our guide to ",
+        { text: "office decluttering for productivity", href: "/blog/office-decluttering-for-productivity-dubai" },
+        " treats as a common source of lost space.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Reassign it if a new starter joins within a few weeks and the furniture matches the rest of the row.",
+        "Store it only if there is a real hiring plan and a clean, dry place to keep it.",
+        "Remove it if the role is not being replaced, the team works hybrid, or the desk is damaged or mismatched.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A single workstation can leave with the next scheduled collection through our ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        ". Towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", ",
+        { text: "JLT", href: "/areas/jlt" },
+        " and ",
+        { text: "DIFC", href: "/areas/difc" },
+        " usually require a service lift booking even for one desk, so ask building management before the day. Our guide to ",
+        { text: "office desk removal", href: "/blog/office-desk-removal-dubai" },
+        " covers dismantling and the lift route.",
+      ],
+    },
+    { kind: "h2", text: "When Several People Leave at Once" },
+    {
+      kind: "p",
+      spans: [
+        "A restructure, a project ending or a team moving to another emirate can empty five or ten desks in the same month. Run the same steps for each person, but book one collection for all the furniture rather than one visit per desk.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep each leaver's personal box labelled with their name and handover date until it is collected or couriered. For a larger reduction, the planning in our ",
+        { text: "office clearance guide", href: "/blog/office-clearance-dubai" },
+        " and the ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " suit whole rows of workstations, lockers and old IT.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Sort a leaver's desk into company property, personal items, records and furniture before anything moves.",
+    "Clear the desk with the employee on or before the last working day, with their manager present.",
+    "Check every pedestal, cabinet and locker for access cards, chargers and keys.",
+    "Shred papers with personal or client data and send unwanted devices through IT for data handling.",
+    "Decide quickly whether the empty desk is reassigned, stored or collected.",
+  ],
+  faqs: [
+    {
+      q: "Who should clear a departing employee's desk?",
+      a: "The employee should clear their own personal items with their line manager present, while IT collects devices and the manager sorts work papers. If the employee has already left, two colleagues should clear the desk together and list what they find.",
+    },
+    {
+      q: "What company property should be collected from a leaver in Dubai?",
+      a: "Collect the building access card, car park card, laptop and charger, company phone and SIM, pedestal and locker keys, and any company credit card. Most Dubai towers charge to replace lost access cards, so collect them before the last day.",
+    },
+    {
+      q: "What should we do with personal items an employee leaves behind?",
+      a: "Box and label them with the employee's name and the date, list the contents, and contact the employee to arrange collection or courier. Do not throw personal items away without first trying to return them.",
+    },
+    {
+      q: "Can papers from a leaver's desk go in the normal office bin?",
+      a: "Only plain general waste can. Any document with client, staff or financial details should be shredded or archived, because the company remains responsible for that information after the employee leaves.",
+    },
+    {
+      q: "Can you collect a single desk and chair from a Dubai office?",
+      a: "Yes. A single workstation can be collected, usually after the building's service lift has been booked. Many offices group several leavers' desks into one collection to keep the cost per item down.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A leaver's desk is cleared well when every item has a named owner before the last day. Hand back company property, let the employee pack their own things, keep the records that matter, and decide straight away whether the empty desk stays or goes.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us photos of the desks, chairs and pedestals your team no longer needs, along with your building name, and we will plan a collection around your service lift slot.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+  ],
+  relatedArticles: [
+    "office-desk-removal-dubai",
+    "data-destruction-office-electronics-dubai",
+    "hybrid-working-office-clear-out-dubai",
+  ],
+};
+
+export const declutteringBeforeADeepCleanDubai: BlogPost = {
+  slug: "decluttering-before-a-deep-clean-dubai",
+  title: "Decluttering Before a Deep Clean in Dubai: What to Clear First",
+  excerpt:
+    "What to clear from counters, cupboards, wardrobes and floors before a professional deep clean in a lived-in Dubai apartment or villa, and when to do it.",
+  seoTitle: "Decluttering Before a Deep Clean Dubai | What to Clear First",
+  seoDescription:
+    "Booked a deep clean for your Dubai home? Clear counters, cupboards, floors and balconies first, so cleaners spend their hours cleaning, not moving things.",
+  featuredImage: "/blog/decluttering-before-a-deep-clean-dubai-featured.webp",
+  featuredImageAlt:
+    "Young man in a checked shirt holding a spray bottle and wiping the front of a stainless steel microwave on a granite kitchen worktop beside a toaster oven",
+  category: "Guides",
+  tags: [
+    "decluttering before a deep clean Dubai",
+    "deep cleaning preparation",
+    "clearing cupboards before cleaners",
+    "home cleaning checklist Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-04",
+  updatedAt: "2026-12-04",
+  intro:
+    "Decluttering before a deep clean means clearing the surfaces, cupboards and floors the cleaners need to reach, so their booked hours go on cleaning rather than moving your belongings. This guide covers what to clear in each room of a lived-in Dubai home, how to plan the week before, and what to do with everything you take out.",
+  quickAnswer:
+    "Before a deep clean in Dubai, clear kitchen counters, empty the cupboards and wardrobes the cleaners will wipe inside, pick up items from floors and under furniture, and remove clutter from balconies. Start about a week ahead, decide what to keep, donate or discard, and have bulky items collected before cleaning day.",
+  body: [
+    { kind: "h2", text: "Why Decluttering Comes Before a Deep Clean" },
+    {
+      kind: "p",
+      spans: [
+        "Deep cleaners clean surfaces. They do not decide which of your papers, toys or kitchen gadgets to keep, so every crowded counter or packed shelf is a surface they either skip or work around.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Many Dubai cleaning companies book deep cleans by the hour or by a fixed package based on home size. Time a team spends lifting stacks of boxes is time not spent degreasing the hob or cleaning inside the oven.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This guide is for a home you are still living in. If you are moving out, the order is different, and our guide to ",
+        { text: "end-of-tenancy cleaning and clearance", href: "/blog/end-of-tenancy-cleaning-and-clearance-dubai" },
+        " covers sequencing a clearance and a clean against a handover date.",
+      ],
+    },
+    { kind: "h2", text: "What to Clear in Each Room" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Kitchen",
+          text: "Clear counters down to the appliances you use daily, empty the shelves of any cupboard due a wipe inside, and throw out expired food from the fridge and freezer.",
+        },
+        {
+          label: "Bedrooms",
+          text: "Pick up clothes and bags from the floor, clear the bedside tables, and empty the space under beds so the floor can be vacuumed and mopped.",
+        },
+        {
+          label: "Living room",
+          text: "Remove magazines, cables and toys from shelves and the coffee table, and pull out anything stored behind or under the sofa.",
+        },
+        {
+          label: "Bathrooms",
+          text: "Clear vanity tops and shower shelves, and bin empty bottles and expired products before the cleaners descale.",
+        },
+        {
+          label: "Balcony",
+          text: "Remove broken chairs, dead plants and stored boxes, since a deep clean usually includes washing the sand and dust off the balcony floor and glass.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai homes collect fine sand on every flat surface, especially after a dusty week. Fewer objects on shelves means fewer places for that dust to settle again after the cleaners leave, a point our guide to ",
+        { text: "decluttering to reduce dust", href: "/blog/decluttering-to-reduce-dust-dubai" },
+        " covers in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Empty the Cupboards and Wardrobes Being Cleaned" },
+    {
+      kind: "p",
+      spans: [
+        "A deep clean often includes the inside of kitchen cabinets and built-in wardrobes, but only if they are empty. Packed shelves are wiped around at best.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-before-a-deep-clean-dubai-packed-wardrobe.webp",
+      alt: "Built-in wooden wardrobe packed with plastic storage tubs, tangled cables, books, small appliances, hanging clothes, suitcases and shoes, with a bed visible to the left",
+      caption:
+        "A wardrobe packed like this cannot be wiped inside, so sort it before cleaning day rather than asking the cleaners to work around it.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Ask the cleaning company which cupboards and wardrobes the package includes, then empty only those.",
+        "Sort each shelf into keep, donate and discard as you empty it, instead of moving everything into another room.",
+        "Use labelled bags or boxes for what you keep, so it goes back in the right place after the clean.",
+        "Leave cupboard doors open on the day, so the cleaners can see what is ready.",
+        "Check for damp marks or musty smells while the shelves are bare, since humid months can mark the back of built-in units.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Wardrobes are usually the slowest part. Our guides to ",
+        { text: "decluttering a wardrobe", href: "/blog/decluttering-a-wardrobe-dubai" },
+        " and ",
+        { text: "decluttering a kitchen", href: "/blog/decluttering-a-kitchen-dubai" },
+        " go through those rooms shelf by shelf.",
+      ],
+    },
+    { kind: "h2", text: "A One-Week Plan Before Cleaning Day" },
+    {
+      kind: "ol",
+      items: [
+        "Seven days before: confirm the cleaning scope, then walk every room and note what is in the way.",
+        "Six to four days before: sort the kitchen, wardrobes and storage cupboards, one area per evening.",
+        "Three days before: book a collection for bulky items and drop donations at a collection point.",
+        "Two days before: clear floors, under beds and behind sofas, and empty the balcony.",
+        "The day before: clear counters, bathroom shelves and coffee tables, and put valuables and documents away in one closed drawer or bag.",
+        "Cleaning day: stay for the first 15 minutes to show the team which cupboards are empty and which rooms to start in.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In buildings across ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "JVC", href: "/areas/jvc" },
+        ", bulky collections normally need a service lift slot, so book it before the weekend if your clean falls on a Saturday or Sunday.",
+      ],
+    },
+    { kind: "h2", text: "What Cleaners Will and Will Not Move" },
+    {
+      kind: "table",
+      headers: ["Item", "Usually handled by the cleaners", "Better sorted before the day"],
+      rows: [
+        ["Light chairs and side tables", "Moved to clean underneath", "Broken ones you plan to throw out"],
+        ["Sofas and beds", "Cleaned around, sometimes slid a short distance", "Items stored underneath them"],
+        ["Kitchen cupboards", "Wiped inside if empty", "Food, gadgets and crockery on the shelves"],
+        ["Ornaments and frames", "Dusted where they stand", "Anything fragile or valuable"],
+        ["Bags of rubbish and old items", "Rarely taken away", "Anything you want gone from the home"],
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Most cleaning teams do not remove waste beyond a household bag or two, and they will not carry an old mattress or wardrobe to the bin room. Check with your cleaning company, and plan a separate collection for anything bulky.",
+      ],
+    },
+    { kind: "h2", text: "Getting the Cleared Items Out Before Cleaning Day" },
+    {
+      kind: "p",
+      spans: [
+        "A deep clean is wasted if the bags you filled sit in the hallway while the floors are mopped. Aim to have everything leaving the home gone at least a day before.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Good-condition clothes, books and homeware can go through the routes in ",
+        { text: "donating decluttered items", href: "/blog/donating-decluttered-items-dubai" },
+        ". Old furniture, broken appliances and mixed bags can leave in one visit through our ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        ", and when the clean is only a day or two away, ",
+        { text: "same-day junk removal", href: "/services/same-day-junk-removal-dubai" },
+        " clears the hallway in time. Villas in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " often add a garage or store room, which is worth clearing in the same visit.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Cleaners clean surfaces and do not sort belongings, so declutter before they arrive.",
+    "Empty only the cupboards and wardrobes the cleaning package includes.",
+    "Start a week ahead and work one area per day.",
+    "Cleaning teams rarely take away bulky items or many bags of rubbish.",
+    "Have everything that is leaving the home collected at least a day before the clean.",
+  ],
+  faqs: [
+    {
+      q: "Should I declutter before or after a deep clean?",
+      a: "Before. Cleaners can only clean surfaces they can reach, so clearing counters, floors and cupboards first means the booked hours go on cleaning and the clean results last longer.",
+    },
+    {
+      q: "Do deep cleaners clean inside cupboards and wardrobes?",
+      a: "Many deep cleaning packages include the inside of kitchen cupboards and built-in wardrobes, but only when they are empty. Ask the company what the package covers, then empty those units the day before.",
+    },
+    {
+      q: "Will a cleaning company take away my rubbish and old furniture?",
+      a: "Usually not. Most cleaning teams take a household bag or two at most and do not carry furniture or appliances, so book a separate junk collection for bulky items before cleaning day.",
+    },
+    {
+      q: "How far ahead should I start decluttering before a deep clean?",
+      a: "About a week ahead for a typical apartment, working on one area per evening. A larger villa with a garage or store room may need two weekends.",
+    },
+    {
+      q: "Where should I put the things I am keeping during the clean?",
+      a: "Put them in labelled boxes or bags in one room the cleaners will do last, or on a bed covered with a sheet. That keeps them out of the way and makes putting things back quicker.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A deep clean works best on a home that has already been sorted. Clear what the cleaners need to reach, get rid of what you do not want before they arrive, and the clean will look better and stay that way for longer.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Tell us your cleaning date and send a few photos of what is going, and we will collect the furniture, appliances and bags before your cleaners arrive.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "end-of-tenancy-cleaning-and-clearance-dubai",
+    "decluttering-to-reduce-dust-dubai",
+    "spring-cleaning-checklist-dubai",
+  ],
+};
+
+export const declutteringBeforeSurgeryDubai: BlogPost = {
+  slug: "decluttering-before-surgery-dubai",
+  title: "Decluttering Before Surgery: Preparing a Dubai Home for Recovery",
+  excerpt:
+    "How to clear walking routes, set up a recovery room and move daily items within reach before a planned operation, in a Dubai apartment or villa.",
+  seoTitle: "Decluttering Before Surgery Dubai | Prepare Home for Recovery",
+  seoDescription:
+    "Having a planned operation? Clear routes for crutches or a walker, set up a recovery room and move daily items within reach in your Dubai home before admission.",
+  featuredImage: "/blog/decluttering-before-surgery-dubai-featured.webp",
+  featuredImageAlt:
+    "Living room crowded with boxes, books, storage tubs and clothing piled on a sofa, with a patterned rug lying along a narrow open route to the hallway",
+  category: "Guides",
+  tags: [
+    "decluttering before surgery Dubai",
+    "preparing home for recovery",
+    "clear walking routes",
+    "trip hazard removal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-04",
+  updatedAt: "2026-12-04",
+  intro:
+    "Decluttering before surgery means preparing your home so you can move around safely on crutches, a walker or a wheelchair, and reach what you need without bending, stretching or climbing stairs. This guide covers choosing a recovery room in a Dubai apartment or villa, clearing routes, rearranging daily items and removing furniture that gets in the way, ideally two weeks before admission.",
+  quickAnswer:
+    "Before planned surgery, choose one recovery room close to a bathroom, clear wide routes between the bed, bathroom and kitchen, and remove loose rugs, cables and low furniture. Move daily items to waist height, and have bulky items collected about a week before admission. Follow any specific advice from your hospital or physiotherapist.",
+  body: [
+    { kind: "h2", text: "Why Clear Your Home Before a Planned Operation" },
+    {
+      kind: "p",
+      spans: [
+        "After many operations, moving around at home is slower and less steady for a few days or weeks. A route that is easy to walk today can become a problem on crutches or with a walker, and that is the wrong time to start moving furniture.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Clearing before admission also takes pressure off whoever is helping you. Family members flying in, a spouse working full time or a domestic helper can concentrate on care rather than rearranging rooms.",
+      ],
+    },
+    {
+      kind: "quote",
+      text: "This guide covers clearing and arranging the home. Your hospital, surgeon or physiotherapist will advise on movement limits and any equipment you need, and their advice comes first.",
+    },
+    { kind: "h2", text: "Choose the Recovery Room First" },
+    {
+      kind: "p",
+      spans: [
+        "Pick one room where you will sleep and spend most of the first days, then plan everything around it. The best choice is usually the room with the shortest, flattest route to a bathroom.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Villas and townhouses",
+          text: "If stairs will be hard, set up a ground-floor room, which in many Dubai villas means the guest room or the majlis next to a ground-floor bathroom.",
+        },
+        {
+          label: "Apartments",
+          text: "Use the bedroom closest to a bathroom, and check the route from the front door to the lift, since you will come home through the building lobby.",
+        },
+        {
+          label: "Studio and one-bedroom homes",
+          text: "Space is tight, so remove furniture rather than rearranging it, and keep the bed reachable from at least one side with a clear area beside it.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If a hospital bed or recliner is being rented, measure where it will go now. A double bed, bedside table or armchair may need to leave to make room, and our ",
+        { text: "bed removal guide", href: "/blog/bed-removal-dubai" },
+        " explains how a frame is dismantled and taken out.",
+      ],
+    },
+    { kind: "h2", text: "Clear Routes for Crutches, a Walker or a Wheelchair" },
+    {
+      kind: "p",
+      spans: [
+        "Walking aids need more width than you think. A walker or wheelchair is usually around 60 to 70 cm wide, and turning into a doorway needs more space than going straight.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-before-surgery-dubai-clear-hallway.webp",
+      alt: "Narrow apartment hallway with a bare pale timber floor, grey walls, a slatted wood wall panel on one side and closed grey doors with no furniture or rugs along the route",
+      caption:
+        "A hallway with nothing on the floor and nothing standing against the walls is the goal for every route between the bed, bathroom and kitchen.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Walk the route from the bed to the bathroom, kitchen and front door, and remove anything that narrows it.",
+        "Take up loose rugs and runners, which catch crutch tips and walker feet.",
+        "Move cables and extension leads to the wall side of furniture.",
+        "Remove low items such as footstools, floor baskets and small side tables from walking routes.",
+        "Clear shoe racks and bags from the entrance, since that is where you will arrive home.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Rugs you no longer want can be collected with the rest, as our guide to ",
+        { text: "carpet removal", href: "/blog/carpet-removal-dubai" },
+        " describes. Our guide to ",
+        { text: "decluttering for fire safety", href: "/blog/decluttering-for-fire-safety-dubai" },
+        " covers keeping exit routes clear, which matters more when you move slowly.",
+      ],
+    },
+    { kind: "h2", text: "Move Daily Items Within Reach" },
+    {
+      kind: "p",
+      spans: [
+        "Bending low and reaching high are often the hardest movements after surgery. Move what you use every day to between waist and shoulder height before you go in.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Area", "Move within reach", "Clear away"],
+      rows: [
+        ["Bedside", "Phone charger, water bottle, glasses, medication organiser", "Piles of books and anything on the floor"],
+        ["Kitchen", "One plate, bowl, cup and pan on the counter or top drawer", "Rarely used gadgets cluttering the counter"],
+        ["Bathroom", "Toiletries on a shelf at standing height", "Bath mats that slide and products on the floor"],
+        ["Wardrobe", "A week of loose, easy clothes on one middle shelf", "Heavy boxes on high shelves you might reach for"],
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "This is also a good moment to clear a kitchen worktop properly, since you may be preparing simple meals on one side only.",
+      ],
+    },
+    { kind: "h2", text: "A Two-Week Plan Before Admission" },
+    {
+      kind: "ol",
+      items: [
+        "Two weeks before: choose the recovery room and walk every route with a tape measure.",
+        "Twelve to ten days before: sort the recovery room, removing furniture that blocks the bed or the door.",
+        "Nine to seven days before: book a collection for bulky items and a service lift slot if you live in a tower.",
+        "Six to four days before: clear routes, take up rugs and move daily items within reach.",
+        "Three to two days before: test the routes with a bag in each hand, which mimics having your hands busy.",
+        "The day before: put the bag you will bring home from hospital on a chair, not the floor, by the entrance.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you live with family, agree who keeps the routes clear while you recover, as everyday clutter tends to creep back within a week.",
+      ],
+    },
+    { kind: "h2", text: "Removing Furniture That Gets in the Way" },
+    {
+      kind: "p",
+      spans: [
+        "Pushing furniture to the walls only works in larger rooms. In most Dubai apartments, an extra armchair, a coffee table or a bulky ottoman is better removed for good, or stored until you are fully recovered.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        " collects single pieces from apartments in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        ", and from villas in communities such as ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " and ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ". If an older relative is joining the household to help, our guide to ",
+        { text: "decluttering when a parent moves in", href: "/blog/decluttering-when-a-parent-moves-in-dubai" },
+        " covers making room for a longer stay.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Start about two weeks before a planned operation, while you can still move furniture easily.",
+    "Choose one recovery room with the shortest, flattest route to a bathroom.",
+    "Remove loose rugs, cables and low furniture from every route you will use.",
+    "Move daily items to between waist and shoulder height.",
+    "Have bulky furniture collected about a week before admission.",
+  ],
+  faqs: [
+    {
+      q: "How far in advance should I prepare my home before surgery?",
+      a: "Start about two weeks before a planned operation. That leaves time to sort the recovery room, book any furniture collection and service lift slot, and test the routes before admission.",
+    },
+    {
+      q: "How wide should a walking route be for a walker or wheelchair?",
+      a: "Allow for the aid's width, which is often around 60 to 70 cm, plus extra space at doorways and corners for turning. Check the exact width of the equipment you are given and measure your routes against it.",
+    },
+    {
+      q: "Should I remove rugs before coming home after an operation?",
+      a: "Yes, take up loose rugs and runners on every route you will use. Crutch tips and walker feet can catch on the edges, and thin mats can slide on tiled Dubai floors.",
+    },
+    {
+      q: "Which room should I recover in if I live in a villa?",
+      a: "Choose a ground-floor room near a bathroom if stairs will be difficult, such as a guest room or majlis. Move a bed there before admission rather than planning to climb stairs during the first days home.",
+    },
+    {
+      q: "Can furniture be collected before I go into hospital?",
+      a: "Yes. Book the collection about a week before admission, so routes are clear and the bed area is ready. In apartment towers, book the service lift slot with building management at the same time.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The easiest recovery is one where the home is ready before you leave for the hospital. Pick the room, clear the routes, put the essentials within reach and have the bulky items collected while you can still oversee it yourself.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Call Now or WhatsApp Us with your admission date and photos of the furniture that needs to go, and we will schedule the collection so your home is ready in time.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "decluttering-when-a-parent-moves-in-dubai",
+    "decluttering-for-elderly-parents-dubai",
+    "decluttering-for-fire-safety-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  departingEmployeeDeskClearanceDubai,
+  declutteringBeforeADeepCleanDubai,
+  declutteringBeforeSurgeryDubai,
   declutteringForFireSafetyDubai,
   officeExpansionClearanceDubai,
   officeMergerConsolidationClearanceDubai,

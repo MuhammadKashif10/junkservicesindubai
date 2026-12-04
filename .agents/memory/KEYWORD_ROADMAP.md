@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 667                                                                                                |
-| Published                                                | 409                                                                                                |
+| Total tracked keywords                                   | 670                                                                                                |
+| Published                                                | 412                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 61.3%                                                                                              |
+| Completion percentage                                    | 61.5%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 409 ÷ 667. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-03.
+Completion % = Published ÷ (Published + Remaining) = 412 ÷ 670. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-04.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2963,6 +2963,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 4 total, re-encoded from previously unused local `public/blog/` files via `sharp` (1280×720 WebP q84) per owner directive ("do not outsource the images ,use the images from available resources"); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 665→667, published 407→409, remaining unchanged at 258, completion 61.2%→61.3%. Registry roadmap progress remains 242/500 because both keywords are supplementary.
+- **2026-12-04** — Published supplementary ART-410 `departing-employee-desk-clearance-dubai`, ART-411 `decluttering-before-a-deep-clean-dubai` and ART-412 `decluttering-before-surgery-dubai`, added as Published Keywords rows #168–#170.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so topics were fitted to the unused local image pool and checked for exact-phrase and close-variant ownership across all 409 existing articles and the rejected-seam lists. No title or heading covered a leaver's desk, decluttering before a deep clean, or preparing a home before surgery. Server room clearance was re-checked and stays blocked by ART-032; office pantry and co-working clearance are owned.
+  - **Distinct intent:** ART-410 owns one leaver's workstation (property return, personal items, records, the empty desk), not whole-office clearance. ART-411 owns preparing a lived-in home for a professional clean; move-out sequencing stays with `end-of-tenancy-cleaning-and-clearance-dubai`. ART-412 owns a temporary recovery setup before planned surgery; long-term ageing-in-place stays with the elderly-parent guides.
+  - **Images:** exactly 2 per article, 6 total, re-encoded from previously unused local `public/blog/` files via `sharp` (1280×720 WebP q84) per owner directive ("do not outsource the images ,use the images from available resources"); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 667→670, published 409→412, remaining unchanged at 258, completion 61.3%→61.5%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3255,6 +3261,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 165 | apartment storage cage clearance dubai | Cluster 09 | Published (added 2026-12-02 as ART-407 `apartment-storage-cage-clearance-dubai`; owns emptying a tower basement storage cage: access and loading bay rules, one-visit sorting, humidity damage, basement height limits and keeping it from refilling) |
 | 166 | decluttering for fire safety dubai | Cluster 08 | Published (added 2026-12-03 as ART-408 `decluttering-for-fire-safety-dubai`; owns decluttering a home to reduce fire risk: clear exit routes and shared stairwells, margins around hob, gas, sockets, AC and sprinklers, lithium batteries and e-scooters, and balcony and villa store hot spots) |
 | 167 | office expansion clearance dubai | Cluster 05 | Published (added 2026-12-03 as ART-409 `office-expansion-clearance-dubai`; owns making room for a growing team: storeroom conversion, keep-or-replace decisions, clearing old furniture before the new delivery, delivery packaging and expanding into a second unit) |
+| 168 | departing employee desk clearance dubai | Cluster 05 | Published (added 2026-12-04 as ART-410 `departing-employee-desk-clearance-dubai`; owns clearing one leaver's workstation: company property return, personal items, paperwork and data, and reassigning or removing the empty desk) |
+| 169 | decluttering before a deep clean dubai | Cluster 08 | Published (added 2026-12-04 as ART-411 `decluttering-before-a-deep-clean-dubai`; owns preparing a lived-in home for a professional deep clean: room-by-room clearing, emptying cupboards in scope, what cleaners will not move and collection before cleaning day) |
+| 170 | decluttering before surgery dubai | Cluster 08 | Published (added 2026-12-04 as ART-412 `decluttering-before-surgery-dubai`; owns preparing a home before a planned operation: recovery room choice, clear routes for walking aids, items within reach and removing furniture in the way) |
 
 ---
 
