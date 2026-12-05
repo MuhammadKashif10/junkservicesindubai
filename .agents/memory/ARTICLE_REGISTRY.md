@@ -29,14 +29,14 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 412               |
-| Published Articles                                         | 412               |
+| Total Articles                                             | 415               |
+| Published Articles                                         | 415               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
 
 **Why "Completion Percentage" isn't just the total article count divided by 500:** the 500-article figure in `KEYWORD_ROADMAP.md` counts only the
-_net-new_ roadmap keyword set. Of the 412 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **148** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 412 as the "total live articles on the site" figure. Don't conflate the two.
+_net-new_ roadmap keyword set. Of the 415 published articles: **22** target keywords that predate the roadmap entirely, **242** target keywords that are inside the 500-article roadmap, and **151** target keywords that were untracked until publication and added to `KEYWORD_ROADMAP.md` as supplementary entries. Use 242/500 as the honest "roadmap progress" figure; use 415 as the "total live articles on the site" figure. Don't conflate the two.
 
 **Count correction (2026-09-19):** `Total Articles` had been left at 215 while `Published Articles` was bumped to 218 by the 2026-09-18 batch; both now read 221, which matches the `blogPosts` array length reported by `.qagate.cjs`.
 
@@ -462,6 +462,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-410 | departing employee desk clearance dubai | departing-employee-desk-clearance-dubai | C05 (supplementary) | Published | 2026-12-04 | 2026-12-04 | 1,182 |
 | ART-411 | decluttering before a deep clean dubai | decluttering-before-a-deep-clean-dubai | C08 (supplementary) | Published | 2026-12-04 | 2026-12-04 | 1,065 |
 | ART-412 | decluttering before surgery dubai | decluttering-before-surgery-dubai | C08 (supplementary) | Published | 2026-12-04 | 2026-12-04 | 1,046 |
+| ART-413 | office rebrand clearance dubai | office-rebrand-clearance-dubai | C05 (supplementary) | Published | 2026-12-05 | 2026-12-05 | 1,044 |
+| ART-414 | show flat clearance dubai | show-flat-clearance-dubai | C05 (supplementary) | Published | 2026-12-05 | 2026-12-05 | 892 |
+| ART-415 | decluttering when you retire dubai | decluttering-when-you-retire-dubai | C08 (supplementary) | Published | 2026-12-05 | 2026-12-05 | 902 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13292,6 +13295,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-412 Inline | Narrow apartment hallway with bare timber floor, grey walls and closed doors | Owner override, local re-encode | `how-long-does-junk-removal-take-dubai-narrow-hallway.webp` | `public/blog/decluttering-before-surgery-dubai-clear-hallway.webp` | Narrow apartment hallway with a bare pale timber floor, grey walls, a slatted wood wall panel on one side and closed grey doors with no furniture or rugs along the route | `decluttering-before-surgery-dubai-clear-hallway.webp` |
 
 **QA Gate Result (§42) — ART-410/411/412:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 55/52/53 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
+
+### ART-413 — office-rebrand-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | office rebrand clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/office-rebrand-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-05 |
+| Last Updated Date | 2026-12-05 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/office-rebrand-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("rebrand" appeared once in passing; no title or heading). Owns clearing everything that carries an old company name or logo: a destroy/recycle/keep/reuse sort driven by misuse risk, shredding headed paper and business cards, recycling branded uniforms rather than donating them intact, loose displays versus fixed signage (fixed facade signs, lightboxes and wall graphics stated as sign-contractor work needing building management approval), a six-week timeline and tower service lift booking. Trade name changes are stated only as "updated with your mainland or free zone licensing authority"; no retention periods are given (deferred to the accountant or legal adviser). Reception furniture stays with `reception-furniture-removal-dubai`, storerooms with `office-storeroom-clearance-dubai`. |
+
+### ART-414 — show-flat-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | show flat clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/show-flat-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-05 |
+| Last Updated Date | 2026-12-05 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/show-flat-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("show flat", "show apartment" and "sales centre" had no mentions). Owns clearing a staged show apartment or sales centre after sales: fixtures versus loose staging (checked against the sale or lease specification), an item-source table (supplier returns, developer reuse, donation or disposal, shredding sign-in sheets), completed-tower versus standalone sales centre logistics and a handover timeline. Mock-up rooms inside sales pavilions are stated as fit-out contractor work, keeping the article out of construction and demolition scope. Hotel rooms stay with `hotel-furniture-removal-dubai`; owner pre-sale clearance with `property-clearance-before-sale-dubai`. |
+
+### ART-415 — decluttering-when-you-retire-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | decluttering when you retire dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/decluttering-when-you-retire-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-05 |
+| Last Updated Date | 2026-12-05 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/decluttering-when-you-retire-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential topic with zero prior ownership ("retirement" appeared once, about IT retirement). Owns decluttering at the end of a working life: deciding stay, downsize or leave the UAE first (residence visas stated only as "most are tied to employment"), the work wardrobe, a keep/clear/return table for contracts, end-of-service gratuity statements, payslips and employer devices, repurposing the home office and a room-a-week plan. Children leaving home stays with `empty-nest-decluttering-dubai`, helping ageing parents with `decluttering-for-elderly-parents-dubai`, moving to a smaller home with `downsizing-house-clearance-dubai`. |
+
+**Image Sourcing Report (§40, requirement 15) — ART-413/414/415:** Exactly 2 images per article, 6 files total. Per owner instruction ("do not outsource the images ,use the images from available resources"), Priority 1 (generation) and Priority 2 (external stock) were both set aside, and all six were re-encoded from previously unused local `public/blog/` files via `sharp` (16:9 centre crop at 94% of the frame width, resized to 1280×720, WebP q84) to new slug-based filenames with fresh alt text describing what each image literally shows. Each source was checked against every registry line that names another `.webp` and against the override memory, and none had been reused before. The wardrobe source is portrait (960×1280), so its crop was taken full width from 340px down to keep the hanging jackets, the wooden box and the shoe shelf; all crops were reviewed on a contact sheet. Alt text avoids naming Dubai locations that cannot be confirmed from the frame.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-413 Featured | High-rise office reception with a curved timber desk stacked with archive boxes and lounge chairs | Owner override, local re-encode | `reception-furniture-removal-dubai-featured.webp` | `public/blog/office-rebrand-clearance-dubai-featured.webp` | Office reception in a high-rise with a curved timber reception desk stacked with cardboard archive boxes, lounge chairs and a low table holding more boxes, with city towers through the windows | `office-rebrand-clearance-dubai-featured.webp` |
+| ART-413 Inline | Office print room with copiers and colour-coded bins for shredded paper, clean paper and toner | Owner override, local re-encode | `office-recycling-program-setup-dubai-station.webp` | `public/blog/office-rebrand-clearance-dubai-print-room-recycling.webp` | Office print room with two large copiers and three colour-coded recycling bins for shredded paper, clean paper and toner cartridges, a staff member using a copier and city towers through the windows | `office-rebrand-clearance-dubai-print-room-recycling.webp` |
+| ART-414 Featured | Staged studio apartment with bed, sofa, floating shelves and floor-to-ceiling marina views | Owner override, local re-encode | `decluttering-with-limited-storage-dubai-featured.webp` | `public/blog/show-flat-clearance-dubai-featured.webp` | Staged studio apartment with a made bed, a beige sofa, floating wooden shelves with decor and a round coffee table, in front of floor-to-ceiling windows overlooking a marina and high-rise towers | `show-flat-clearance-dubai-featured.webp` |
+| ART-414 Inline | Bedroom with gold-toned wardrobe doors, fitted padded headboard and marble-effect panel | Owner override, local re-encode | `hotel-furniture-removal-dubai-suite-refresh.webp` | `public/blog/show-flat-clearance-dubai-fitted-headboard-panel.webp` | Bedroom with tall gold-toned wardrobe doors, a fitted padded headboard running along the wall beneath a marble-effect panel, a bedside lamp and a made bed with grey linen | `show-flat-clearance-dubai-fitted-headboard-panel.webp` |
+| ART-415 Featured | Person placing scissors into a desk organiser inside an open cardboard box beside a striped notebook | Owner override, local re-encode | `office-clearance-for-small-business-dubai-featured.webp` | `public/blog/decluttering-when-you-retire-dubai-featured.webp` | Person in a black top placing red-handled scissors into a black desk organiser inside an open cardboard box, beside a striped spiral notebook against a blue background | `decluttering-when-you-retire-dubai-featured.webp` |
+| ART-415 Inline | Open wardrobe with jackets and shirts above a wooden box and leather shoes | Owner override, local re-encode | `decluttering-for-elderly-parents-dubai-wardrobe.webp` | `public/blog/decluttering-when-you-retire-dubai-work-wardrobe.webp` | Open wardrobe section with jackets and shirts hanging above a small wooden box on a shelf and pairs of leather shoes below, between two closed pale wood wardrobe doors | `decluttering-when-you-retire-dubai-work-wardrobe.webp` |
+
+**QA Gate Result (§42) — ART-413/414/415:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 56/53/56 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
 
 ## Notable Findings
 

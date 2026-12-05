@@ -26548,7 +26548,703 @@ export const declutteringBeforeSurgeryDubai: BlogPost = {
   ],
 };
 
+export const officeRebrandClearanceDubai: BlogPost = {
+  slug: "office-rebrand-clearance-dubai",
+  title: "Office Rebrand Clearance Dubai: Clearing Out the Old Brand",
+  excerpt:
+    "What to do with old stationery, uniforms, signage, displays and reception furniture when a Dubai company changes its name or brand.",
+  seoTitle: "Office Rebrand Clearance Dubai | Old Branded Items Removal",
+  seoDescription:
+    "Rebranding your Dubai office? Sort old stationery, uniforms, banners and branded furniture into destroy, recycle and keep, then clear it before the launch date.",
+  featuredImage: "/blog/office-rebrand-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Office reception in a high-rise with a curved timber reception desk stacked with cardboard archive boxes, lounge chairs and a low table holding more boxes, with city towers through the windows",
+  category: "Commercial Junk Removal",
+  tags: [
+    "office rebrand clearance Dubai",
+    "old branded stationery disposal",
+    "branded uniform recycling",
+    "roll-up banner disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-05",
+  updatedAt: "2026-12-05",
+  intro:
+    "An office rebrand clearance removes everything that carries the old name or logo, from letterheads and business cards to uniforms, roll-up banners and reception furniture. This guide explains how Dubai companies sort those items, what has to be destroyed rather than donated, what stays with the sign contractor, and how to time the clearance so nothing old is on show on launch day.",
+  quickAnswer:
+    "For an office rebrand clearance in Dubai, gather every item carrying the old name or logo, then sort it into destroy, recycle, keep and reuse. Shred stationery with signatures or bank details, recycle branded uniforms rather than donating them intact, keep documents your accountant needs, and have loose displays and furniture collected before the launch date.",
+  body: [
+    { kind: "h2", text: "What a Rebrand Leaves Behind in an Office" },
+    {
+      kind: "p",
+      spans: [
+        "A new name or logo makes a surprising amount of the office obsolete overnight. Most of it is small and scattered across desks, cupboards and the storeroom, which is why it tends to surface for months after the launch unless someone gathers it deliberately.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Printed stationery: letterheads, compliment slips, envelopes, business cards and notepads.",
+        "Marketing print: brochures, company profiles, flyers and folders left over from events.",
+        "Branded merchandise: pens, mugs, tote bags, lanyards and gift boxes.",
+        "Staff uniforms, polo shirts and name badges with the old logo.",
+        "Loose displays: roll-up banners, pop-up stands, A-frame boards and acrylic desk signs.",
+        "Reception furniture or panels designed around the old colours.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the legal trade name is changing, the licence is updated with your mainland or free zone licensing authority first. Until that is done, keep a working stock of the old stationery for any document that must still match the registered name.",
+      ],
+    },
+    { kind: "h2", text: "Sort Branded Items Into Four Groups" },
+    {
+      kind: "p",
+      spans: [
+        "The old brand does not lose its value to someone who wants to misuse it. A box of headed paper or a set of uniforms can be used to impersonate the company, so the sort is about control as much as space.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Destroy",
+          text: "Headed paper, cheque books, stamps, business cards and anything with signatures, bank details or a trade licence number.",
+        },
+        {
+          label: "Recycle",
+          text: "Uniforms, lanyards and unused brochures, which go to textile or paper recycling rather than being passed on intact.",
+        },
+        {
+          label: "Keep",
+          text: "Signed contracts, invoices and records your accountant or legal adviser says must be retained, plus one archive set of the old brand.",
+        },
+        {
+          label: "Reuse or donate",
+          text: "Plain furniture, unbranded stationery, storage boxes and merchandise once the logo can be removed or covered.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Agree the groups with finance and HR before anyone starts filling bags. Our guide to ",
+        { text: "office storeroom clearance", href: "/blog/office-storeroom-clearance-dubai" },
+        " is useful here, since that is where most of the old print stock ends up.",
+      ],
+    },
+    { kind: "h2", text: "Old Stationery, Print and Uniforms" },
+    {
+      kind: "p",
+      spans: [
+        "Paper is the largest part of most rebrand clearances by volume. Treat it in two streams: confidential print that is shredded first, and plain marketing print that can go straight to paper recycling.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-rebrand-clearance-dubai-print-room-recycling.webp",
+      alt: "Office print room with two large copiers and three colour-coded recycling bins for shredded paper, clean paper and toner cartridges, a staff member using a copier and city towers through the windows",
+      caption:
+        "Separating shredded, clean and toner waste at the print room keeps old brand print out of general rubbish.",
+    },
+    {
+      kind: "table",
+      headers: ["Item", "What to do", "Why"],
+      rows: [
+        ["Headed paper and envelopes", "Shred, then recycle the paper", "Can be used to fake correspondence"],
+        ["Business cards", "Shred in bulk", "Carry names, numbers and titles"],
+        ["Brochures and company profiles", "Paper recycling", "No security risk once out of date"],
+        ["Uniforms and polo shirts", "Textile recycling", "Branded clothing can be misused intact"],
+        ["Toner and ink cartridges", "Cartridge recycling", "Not accepted in paper streams"],
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guides to ",
+        { text: "paper recycling", href: "/blog/paper-recycling-dubai" },
+        " and ",
+        { text: "textile recycling", href: "/blog/textile-recycling-dubai" },
+        " explain where each stream goes after collection.",
+      ],
+    },
+    { kind: "h2", text: "Signage, Displays and Reception Furniture" },
+    {
+      kind: "p",
+      spans: [
+        "Loose displays are part of a normal collection. Roll-up banners, pop-up stands, A-frame boards and freestanding acrylic signs can be bagged or boxed and taken with the rest of the load.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fixed signage is different. Facade signs, lightboxes, wall lettering and window graphics are removed by your sign contractor, and changes to external signage in most Dubai towers need building management approval. Plan that work separately and keep it off the collection list.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Reception desks are often replaced in a rebrand because they were built around the old colours. If yours is freestanding, our ",
+        { text: "reception furniture removal guide", href: "/blog/reception-furniture-removal-dubai" },
+        " covers dismantling and collection. Plain desks and chairs elsewhere in the office can usually stay, or be offered through ",
+        { text: "office furniture donation", href: "/blog/donate-old-office-furniture-dubai" },
+        " if the new look replaces them.",
+      ],
+    },
+    { kind: "h2", text: "A Rebrand Clearance Timeline" },
+    {
+      kind: "ol",
+      items: [
+        "Six weeks before launch: list every branded item type and where it is kept, including storerooms and staff lockers.",
+        "Four weeks before: agree the destroy, recycle, keep and reuse groups with finance, HR and marketing.",
+        "Three weeks before: stop reordering anything with the old brand and collect uniforms as new ones arrive.",
+        "Two weeks before: book the sign contractor for fixed signage and a collection for everything loose.",
+        "Launch week: clear reception first, since it is what visitors see, then sweep desks and cupboards.",
+        "Two weeks after: do a final walk-through for stray cards, mugs and lanyards.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep a small locked box for old-brand items found after the clearance. Things keep appearing from drawers and car boots for a while, and one box is easier to collect than a series of single items.",
+      ],
+    },
+    { kind: "h2", text: "Booking the Collection in a Dubai Office Tower" },
+    {
+      kind: "p",
+      spans: [
+        "Most commercial towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", ",
+        { text: "DIFC", href: "/areas/difc" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        " ask for a service lift booking for anything more than a few boxes, and some only allow removals early in the morning or after office hours. Book the slot as soon as you know the launch date.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Seal shredding sacks and label every box by stream before the crew arrives. Our ",
+        { text: "junk removal service", href: "/services/junk-removal-dubai" },
+        " can take the loose displays, recycling and furniture in one visit, and our guide to ",
+        { text: "data destruction for office electronics", href: "/blog/data-destruction-office-electronics-dubai" },
+        " covers old devices that carry the previous brand's accounts.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Gather every item with the old name or logo before sorting it.",
+    "Shred headed paper, business cards and anything with signatures or bank details.",
+    "Recycle branded uniforms instead of donating them intact.",
+    "Leave fixed facade signs and wall graphics to your sign contractor.",
+    "Book the service lift early and clear reception first in launch week.",
+  ],
+  faqs: [
+    {
+      q: "What should we do with old letterheads and business cards after a rebrand?",
+      a: "Shred them, then send the shredded paper for recycling. Headed paper and business cards carry the company name, contact details and sometimes a licence number, so they should not go into general waste or be reused as scrap.",
+    },
+    {
+      q: "Can we donate staff uniforms with the old company logo?",
+      a: "It is safer to recycle them than to donate them intact. Branded uniforms can be used to pose as staff, so either remove the logo completely or send them to textile recycling.",
+    },
+    {
+      q: "Do you remove fixed signage and wall graphics?",
+      a: "No. Facade signs, lightboxes, wall lettering and window graphics are removed by a sign contractor, usually with building management approval. We collect loose items such as roll-up banners, pop-up stands and freestanding signs.",
+    },
+    {
+      q: "Should we keep any old branded documents?",
+      a: "Yes. Keep signed contracts, invoices and records your accountant or legal adviser says must be retained, plus one archive set of the old brand. Only surplus stationery and print stock should be destroyed.",
+    },
+    {
+      q: "When should old branded items be cleared before a relaunch?",
+      a: "Clear reception and public areas in launch week, and book the collection about two weeks ahead. Keep a small stock of old stationery until any trade name change on your licence is complete.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A rebrand looks finished when nothing from the old one is left in sight. Sort the old material by risk rather than by room, shred what could be misused, recycle the rest and give the loose displays and furniture one planned collection before launch day.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Call Now or WhatsApp Us with your launch date, building and a few photos of the boxes, displays and furniture, and we will schedule a collection around your service lift slot.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same-Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+  ],
+  relatedArticles: [
+    "reception-furniture-removal-dubai",
+    "office-storeroom-clearance-dubai",
+    "paper-recycling-dubai",
+  ],
+};
+
+export const showFlatClearanceDubai: BlogPost = {
+  slug: "show-flat-clearance-dubai",
+  title: "Show Flat Clearance Dubai: Emptying a Show Apartment After Sales",
+  excerpt:
+    "How developers, brokers and staging firms clear the furniture, decor and sales material from a Dubai show apartment before handover.",
+  seoTitle: "Show Flat Clearance Dubai | Show Apartment Furniture Removal",
+  seoDescription:
+    "Clearing a Dubai show flat? Separate fixtures from loose staging furniture, decide what is returned, reused or removed, and plan collection around handover.",
+  featuredImage: "/blog/show-flat-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Staged studio apartment with a made bed, a beige sofa, floating wooden shelves with decor and a round coffee table, in front of floor-to-ceiling windows overlooking a marina and high-rise towers",
+  category: "Commercial Junk Removal",
+  tags: [
+    "show flat clearance Dubai",
+    "show apartment furniture removal",
+    "staging furniture collection",
+    "sales centre clearance",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-05",
+  updatedAt: "2026-12-05",
+  intro:
+    "A show flat clearance removes the staging furniture, decor, electronics and sales material from a show apartment once it has done its job, so the unit can be handed to a buyer or let. This guide covers what developers, brokers and staging firms in Dubai clear, what stays as a fixture, and how to time the work around handover and building rules.",
+  quickAnswer:
+    "To clear a show flat in Dubai, first separate fixtures that stay with the unit from loose staging items. Return rented furniture to its supplier, move reusable pieces to the next launch, and have worn or dated items collected. Book the service lift with building management and finish before the buyer's handover inspection.",
+  body: [
+    { kind: "h2", text: "What a Show Flat Clearance Covers" },
+    {
+      kind: "p",
+      spans: [
+        "Show apartments are furnished to sell a lifestyle, so they hold far more loose items than a normal home. A one-bedroom show flat can contain a full furniture set, rugs, artwork, cushions, plants, dressed kitchen shelves and a television, all chosen for photographs rather than daily use.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Staging furniture",
+          text: "Sofas, beds, dining sets, side tables, desks and outdoor chairs on the balcony.",
+        },
+        {
+          label: "Soft furnishings and decor",
+          text: "Rugs, cushions, throws, curtains that are not part of the unit's specification, artwork, books and artificial plants.",
+        },
+        {
+          label: "Display electronics",
+          text: "Televisions, speakers and table lamps brought in for the staging.",
+        },
+        {
+          label: "Sales material",
+          text: "Brochure stands, price boards, floor plan displays and visitor sign-in desks.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Mock-up rooms built inside a sales pavilion are a different job. Taking down walls, ceilings and built-in joinery is fit-out contractor work; our crews collect the loose furniture and decor once that is agreed.",
+      ],
+    },
+    { kind: "h2", text: "Fixtures Stay, Loose Staging Goes" },
+    {
+      kind: "p",
+      spans: [
+        "The most common dispute in a show flat clearance is over what counts as part of the apartment. Check the sale or lease specification before anything is moved, since the buyer expects every listed fixture to be in place at handover.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/show-flat-clearance-dubai-fitted-headboard-panel.webp",
+      alt: "Bedroom with tall gold-toned wardrobe doors, a fitted padded headboard running along the wall beneath a marble-effect panel, a bedside lamp and a made bed with grey linen",
+      caption:
+        "A fitted headboard panel and built-in wardrobe usually stay with the unit, while the bed, lamps and linen are staging.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Usually fixtures: built-in wardrobes, kitchen cabinets, fitted appliances, light fittings and wall panelling.",
+        "Usually staging: freestanding beds and mattresses, sofas, rugs, lamps, artwork and decor.",
+        "Check case by case: curtains, wall-mounted televisions and feature mirrors.",
+        "Photograph every room before clearance and again after, so the handover condition is documented.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Wall-mounted items leave fixing holes, so agree who fills and paints them before the screen or mirror comes down.",
+      ],
+    },
+    { kind: "h2", text: "Decide What Happens to Each Piece" },
+    {
+      kind: "p",
+      spans: [
+        "Staging furniture comes from several sources, and each source has a different exit. Sort the inventory by owner before the clearance day so the crew loads the right items for the right destination.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item source", "Typical destination", "What to check"],
+      rows: [
+        ["Rented from a staging supplier", "Returned to the supplier", "Their collection date and damage terms"],
+        ["Owned by the developer or broker", "Stored for the next launch or sold", "Condition after months of viewings"],
+        ["Worn, stained or dated pieces", "Collected for donation, recycling or disposal", "Whether anything is still usable"],
+        ["Sales material", "Recycled or shredded", "Price lists and buyer details"],
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Show flats see heavy foot traffic, so pale sofas, rugs and dining chairs often look tired after a sales season. Our ",
+        { text: "furniture removal service", href: "/services/furniture-removal-dubai" },
+        " collects these pieces, and anything in good condition can be routed through ",
+        { text: "donation and resale", href: "/blog/selling-decluttered-items-dubai" },
+        " rather than disposal. Visitor sign-in sheets and buyer enquiry forms carry personal details and should be shredded, not binned.",
+      ],
+    },
+    { kind: "h2", text: "Show Flats in Completed Towers vs Sales Centres" },
+    {
+      kind: "p",
+      spans: [
+        "A show flat inside a completed residential tower follows the building's move rules. Expect a service lift booking, a move-out notice or permit from community management, and fixed working hours, especially in busy towers in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " and ",
+        { text: "Dubai Creek Harbour", href: "/areas/dubai-creek-harbour" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A sales centre on its own plot is usually easier to load, with direct vehicle access and no shared lift. The challenge there is volume, since a sales centre can hold several staged rooms, a reception, a lounge and display areas, all cleared in one or two days.",
+      ],
+    },
+    { kind: "h2", text: "Timing the Clearance Around Handover" },
+    {
+      kind: "ol",
+      items: [
+        "Confirm the handover or tenancy start date and work back from it.",
+        "List every loose item with its owner: supplier, developer, broker or disposal.",
+        "Agree the fixtures list against the sale or lease specification.",
+        "Book the supplier return, our collection and the service lift slot for the same day where possible.",
+        "Clear the unit, then photograph every room empty.",
+        "Leave time for cleaning and minor touch-ups before the buyer's inspection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Allow at least a few days between clearance and handover. Marks hidden behind furniture or rugs often show up only once the room is empty, and they are easier to fix before the buyer walks in. For a unit going to a tenant instead, our guide for ",
+        { text: "property managers", href: "/blog/junk-removal-for-property-managers-dubai" },
+        " covers fast turnarounds.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Separate fixtures that stay with the unit from loose staging items before anything moves.",
+    "Sort the inventory by owner: supplier returns, reuse, donation or disposal.",
+    "Shred visitor sign-in sheets and buyer enquiry forms.",
+    "Book the service lift and any move permit early in a completed tower.",
+    "Leave a few days between clearance and the buyer's handover inspection.",
+  ],
+  faqs: [
+    {
+      q: "Who usually pays for a show flat clearance in Dubai?",
+      a: "Usually whoever staged the unit, which is most often the developer, the broker or the staging company. Agree this in writing before the sales period ends, since the clearance has to be finished before handover.",
+    },
+    {
+      q: "Do built-in wardrobes and fitted appliances get removed?",
+      a: "No. Built-in wardrobes, kitchen cabinets, fitted appliances and light fittings normally stay as part of the unit. Only loose staging furniture and decor are cleared, so check the sale or lease specification first.",
+    },
+    {
+      q: "Can you take down mock-up rooms in a sales pavilion?",
+      a: "No. Dismantling walls, ceilings and built-in joinery in a mock-up is fit-out contractor work. We collect the loose furniture, decor and display items before or after that work.",
+    },
+    {
+      q: "How long does it take to clear a furnished show apartment?",
+      a: "A one or two-bedroom show apartment is usually cleared in a few hours once the service lift is booked. Sales centres with several staged rooms can take one to two days, depending on volume and access.",
+    },
+    {
+      q: "What happens to staging furniture in good condition?",
+      a: "Pieces in good condition can be stored for the next project, sold or donated. Rented furniture goes back to its supplier, and only worn or damaged items need disposal.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A show flat has to stop looking like a showroom and start looking like someone's home, on a fixed date. Agree the fixtures, sort every loose item by owner and book one coordinated clearance day, and the unit will be empty and documented before the buyer arrives.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Call Now or WhatsApp Us with the building, the handover date and photos of the staged rooms, and we will plan a collection around your lift booking and supplier returns.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Creek Harbour", slug: "dubai-creek-harbour" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "junk-removal-for-property-managers-dubai",
+    "hotel-furniture-removal-dubai",
+    "property-clearance-before-sale-dubai",
+  ],
+};
+
+export const declutteringWhenYouRetireDubai: BlogPost = {
+  slug: "decluttering-when-you-retire-dubai",
+  title: "Decluttering When You Retire in Dubai: Clearing Out Working Life",
+  excerpt:
+    "How to clear work clothes, papers, devices and the home office when you retire in Dubai, whether you stay, downsize or leave the UAE.",
+  seoTitle: "Decluttering When You Retire in Dubai | A Practical Guide",
+  seoDescription:
+    "Retiring in Dubai? Decide where you will live first, then clear the work wardrobe, papers and home office and make room for what comes next, one room at a time.",
+  featuredImage: "/blog/decluttering-when-you-retire-dubai-featured.webp",
+  featuredImageAlt:
+    "Person in a black top placing red-handled scissors into a black desk organiser inside an open cardboard box, beside a striped spiral notebook against a blue background",
+  category: "Guides",
+  tags: [
+    "decluttering when you retire Dubai",
+    "retirement decluttering",
+    "clearing work clothes",
+    "home office clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-05",
+  updatedAt: "2026-12-05",
+  intro:
+    "Decluttering when you retire means clearing out the things that belonged to working life, such as suits, papers, work devices and a home office, and making room for how you will spend your time next. This guide covers how to do it in Dubai, starting with the decision about where you will live, then working through the wardrobe, documents and rooms at a steady pace.",
+  quickAnswer:
+    "When you retire in Dubai, decide first whether you will stay in your home, downsize or leave the UAE, because that sets how much goes. Return employer devices, keep employment and gratuity records, donate most work clothes, and turn the home office into space you will use. Clear one room a week, then book one collection.",
+  body: [
+    { kind: "h2", text: "Decide Where Retirement Will Be Spent First" },
+    {
+      kind: "p",
+      spans: [
+        "The biggest decluttering decision comes before any sorting. Most residence visas in the UAE are tied to employment, so many residents use retirement to decide whether to stay, move to a smaller home or return to their home country.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Staying in the same home",
+          text: "Clear work items and repurpose rooms, at whatever pace suits you, with no deadline.",
+        },
+        {
+          label: "Downsizing within Dubai",
+          text: "Clear the larger share of furniture before the move, measured against the new floor plan.",
+        },
+        {
+          label: "Leaving the UAE",
+          text: "Clear almost everything that is not shipped, on a fixed timeline set by your visa and lease.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you plan to stay, check your residence options early, since your current visa may end with your job. If you are moving to a smaller home, our guide to ",
+        { text: "downsizing house clearance", href: "/blog/downsizing-house-clearance-dubai" },
+        " covers measuring furniture against the new space. If you are leaving, start with our guide to ",
+        { text: "house clearance for expats leaving the UAE", href: "/blog/house-clearance-expats-leaving-uae" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Clear the Work Wardrobe" },
+    {
+      kind: "p",
+      spans: [
+        "Work clothes are usually the fastest win. Suits, formal shirts and office shoes take up the most valuable wardrobe space, and many retirees find they wear a fraction of them once the commute ends.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/decluttering-when-you-retire-dubai-work-wardrobe.webp",
+      alt: "Open wardrobe section with jackets and shirts hanging above a small wooden box on a shelf and pairs of leather shoes below, between two closed pale wood wardrobe doors",
+      caption:
+        "Jackets, formal shirts and office shoes are usually the first items to go once the working week ends.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Keep one or two formal outfits for weddings, events and official appointments.",
+        "Donate suits, shirts and shoes in good condition, since office clothes are always in demand.",
+        "Return uniforms, lanyards and anything with the employer's logo before your last day.",
+        "Send worn or stained items to textile recycling rather than general waste.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "decluttering a wardrobe", href: "/blog/decluttering-a-wardrobe-dubai" },
+        " covers the sort in more detail, and ",
+        { text: "textile recycling", href: "/blog/textile-recycling-dubai" },
+        " explains what happens to clothes that cannot be worn again.",
+      ],
+    },
+    { kind: "h2", text: "Work Papers, Devices and the Home Office" },
+    {
+      kind: "p",
+      spans: [
+        "Paperwork from a long career needs a careful sort, because a few documents matter for years after you stop working. Keep the ones that prove your service and your payments, and clear the rest.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Keep or clear", "Note"],
+      rows: [
+        ["Employment contracts and final settlement", "Keep", "Includes your end-of-service gratuity statement"],
+        ["Payslips and bank statements", "Keep the recent years", "Ask your adviser how far back to keep"],
+        ["Old project files and reports", "Clear", "Shred anything with client or employer details"],
+        ["Employer laptop, phone and access card", "Return", "Return before your last day, not after"],
+        ["Personal devices used for work", "Wipe, then keep or recycle", "Sign out of work accounts first"],
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Once the papers are sorted, the home office often has no job left. Our guides to ",
+        { text: "decluttering paperwork and documents", href: "/blog/decluttering-paperwork-and-documents-dubai" },
+        " and ",
+        { text: "decluttering a home office", href: "/blog/decluttering-a-home-office-dubai" },
+        " explain what to do with the desk, chair, printer and filing that remain.",
+      ],
+    },
+    { kind: "h2", text: "Make Room for What Comes Next" },
+    {
+      kind: "p",
+      spans: [
+        "Retirement changes how a home is used. You are in it for most of the day, family may visit for longer, and hobbies that were squeezed into weekends need space.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Think about each room's next use before deciding what leaves it. A study can become a hobby room, a guest room for visiting grandchildren or a quiet reading space, and each of those needs different furniture. In a villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        ", that may mean freeing the garage or a spare bedroom; in an apartment in ",
+        { text: "JLT", href: "/areas/jlt" },
+        " it usually means one room has to do two jobs.",
+      ],
+    },
+    { kind: "h2", text: "A Pace That Works" },
+    {
+      kind: "p",
+      spans: [
+        "There is no reason to clear everything in one weekend unless a move date demands it. A room-a-week plan is steady enough to finish and slow enough to make good decisions about sentimental items.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Week one: the work wardrobe and shoes.",
+        "Week two: the home office, papers and work devices.",
+        "Week three: the room you plan to repurpose.",
+        "Week four: storage areas such as cupboards, the maid's room or the garage.",
+        "Week five: book one collection for everything leaving the house.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Gathering everything for a single collection is cheaper and easier than several small ones. Our ",
+        { text: "house clearance service", href: "/services/house-clearance-dubai" },
+        " collects furniture, boxes and bags in one visit, and our guide to ",
+        { text: "sentimental items", href: "/blog/decluttering-sentimental-items-dubai" },
+        " helps with the mementoes a long career leaves behind.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Decide whether you will stay, downsize or leave the UAE before sorting anything.",
+    "Return employer devices, uniforms and access cards before your last day.",
+    "Keep employment contracts, the final settlement and gratuity statement.",
+    "Donate most work clothes and keep one or two formal outfits.",
+    "Clear one room a week, then book one collection for everything.",
+  ],
+  faqs: [
+    {
+      q: "What should I do with my work clothes when I retire?",
+      a: "Keep one or two formal outfits for events and appointments, then donate suits, shirts and shoes in good condition. Return anything with your employer's logo, and send worn items to textile recycling.",
+    },
+    {
+      q: "Which work documents should I keep after retiring in Dubai?",
+      a: "Keep your employment contracts, your final settlement and end-of-service gratuity statement, and recent payslips and bank statements. Ask your financial adviser how many years of records to hold, and shred old project files with client details.",
+    },
+    {
+      q: "Should I declutter before deciding whether to leave the UAE?",
+      a: "No. Decide where you will live first, because staying, downsizing and leaving each need a different amount of clearing. Start with work clothes and papers, which go in every case.",
+    },
+    {
+      q: "What can I do with a home office I no longer need?",
+      a: "Turn it into a room you will use, such as a hobby room, guest room or reading space. Clear the desk, chair, printer and filing that do not fit the new use, and keep only what does.",
+    },
+    {
+      q: "How long does decluttering a home after retirement usually take?",
+      a: "A room-a-week plan takes about four to five weeks for a typical apartment or villa. If you are moving or leaving the UAE, the timeline is set by your move date instead.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Retiring removes the reason for a lot of what is in the house. Decide where you will live, clear the work wardrobe and papers first, then shape each room around how you will spend your days, and finish with one collection for everything that is leaving.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Call Now or WhatsApp Us with a few photos of the furniture, boxes and bags you have set aside, and we will collect everything in one visit at a time that suits you.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "downsizing-house-clearance-dubai",
+    "decluttering-a-home-office-dubai",
+    "empty-nest-decluttering-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  officeRebrandClearanceDubai,
+  showFlatClearanceDubai,
+  declutteringWhenYouRetireDubai,
   departingEmployeeDeskClearanceDubai,
   declutteringBeforeADeepCleanDubai,
   declutteringBeforeSurgeryDubai,
