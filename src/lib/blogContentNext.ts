@@ -27241,7 +27241,726 @@ export const declutteringWhenYouRetireDubai: BlogPost = {
   ],
 };
 
+export const showroomClearanceDubai: BlogPost = {
+  slug: "showroom-clearance-dubai",
+  title: "Showroom Clearance Dubai: Clearing Displays, Samples and Stock",
+  excerpt:
+    "How to clear a Dubai showroom between brands or at lease end by separating loose display units and stockroom racking from fixed interior fit-out.",
+  seoTitle: "Showroom Clearance Dubai | Display & Stockroom Removal",
+  seoDescription:
+    "Clear a Dubai showroom cleanly. Separate loose display plinths and sample boards from fixed fit-out, sort stockroom racking, and book commercial pickup.",
+  featuredImage: "/blog/showroom-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Commercial showroom interior with dark round display tables, stools, a brick-effect wall with shelving and floor-to-ceiling glass frontage",
+  category: "Commercial Junk Removal",
+  tags: [
+    "showroom clearance Dubai",
+    "display unit removal Dubai",
+    "sample board disposal",
+    "commercial showroom clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-07",
+  updatedAt: "2026-12-07",
+  intro:
+    "Clearing a Dubai showroom in Al Quoz, on Sheikh Zayed Road or in Dubai Design District involves more than moving desks and chairs. Display plinths, heavy sample boards, demonstration units and back-of-house racking each need a different exit route. This guide explains how to separate loose showroom contents from fixed fit-out and clear the space on schedule.",
+  quickAnswer:
+    "For a showroom clearance in Dubai, separate loose display plinths, sample racks, demonstration stock and back-of-house shelving from fixed joinery, lighting tracks and signage. Keep supplier-owned displays aside for return, wipe demonstration screens, confirm loading bay hours with building management and book one commercial collection for the remaining items.",
+  body: [
+    { kind: "h2", text: "What Makes a Showroom Different From an Office or Shop" },
+    {
+      kind: "p",
+      spans: [
+        "A showroom holds heavy presentation pieces built to look permanent even when they are freestanding. Stone-topped display tables, weighted metal plinths, tile or timber sample boards and full-size product rigs take up far more floor weight and truck volume than standard office furniture.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Most Dubai showrooms also sit in specific commercial zones with strict access rules. Street-level units along ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " or ",
+        { text: "Dubai Design District", href: "/areas/dubai-design-district" },
+        " often share service corridors, goods lifts or rear roller shutters with neighbouring tenants, so collection timing must fit the building schedule.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Freestanding display plinths, podiums, glass vitrines and product islands.",
+        "Sample libraries: stone, ceramic, fabric, timber and carpet sample boards.",
+        "Client consultation tables, lounge seating and reception counters.",
+        "Back-of-house steel racking, packing benches and archive cartons.",
+        "Demonstration electronics: mounted TVs, interactive kiosks and audio units.",
+      ],
+    },
+    { kind: "h2", text: "Separate Loose Showroom Items From Fixed Fit-Out" },
+    {
+      kind: "p",
+      spans: [
+        "Before booking a clearance crew, walk the floor with your lease handback checklist. A junk removal team collects loose contents and freestanding furniture, not fixed interior construction.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Loose contents (we collect)",
+          text: "Freestanding plinths, consultation tables, chairs, unbolted display racks, sample boards, cartons and unplugged demonstration electronics.",
+        },
+        {
+          label: "Bolted or wired items (prepare first)",
+          text: "Steel shelving bolted to walls, heavy display frames anchored to the floor and TVs on wall brackets once unbolted and unplugged by your technician.",
+        },
+        {
+          label: "Fixed fit-out (out of scope)",
+          text: "Built-in joinery, false ceilings, partition walls, floor tiling, track lighting, fixed facade signage and hardwired electrical installations.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you are handing back a unit to the landlord, keep the fit-out strip-out contractor and the loose-contents crew separate. Clearing loose items first gives the contractor an open floor and stops reusable displays from being damaged. For retail stock and shelving, our ",
+        { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" },
+        " covers point-of-sale counters and garment rails.",
+      ],
+    },
+    { kind: "h2", text: "How to Sort Displays, Samples and Back-of-House Stock" },
+    {
+      kind: "p",
+      spans: [
+        "Showroom contents usually belong to three different owners: your company, brand suppliers and the landlord. Sorting by ownership and destination before collection day prevents supplier disputes and avoids paying to haul stock that still has value.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/showroom-clearance-dubai-stockroom-racking.webp",
+      alt: "Back-of-house commercial stockroom with tall orange-and-grey steel pallet racking, stacked cartons and a pallet jack in the aisle",
+      caption:
+        "Clear back-of-house racking and sample cartons before dismantling heavy showroom floor displays.",
+    },
+    {
+      kind: "table",
+      headers: ["Showroom item", "First check", "Best exit route"],
+      rows: [
+        [
+          "Supplier-branded display stands",
+          "Confirm whether the distributor wants them back",
+          "Return to supplier or dismantle for metal and wood recovery",
+        ],
+        [
+          "Sample boards and swatch books",
+          "Check if the range is current or discontinued",
+          "Transfer current sets to another branch; dispose of discontinued boards",
+        ],
+        [
+          "Demonstration appliances and screens",
+          "Unplug, wipe any demo accounts and remove mounts",
+          "Reuse internally or route to approved Dubai e-waste recycling",
+        ],
+        [
+          "Consultation tables and lounge chairs",
+          "Check upholstery and frame condition",
+          "Donate, resell or include in commercial furniture collection",
+        ],
+        [
+          "Back-of-house steel racking",
+          "Empty shelves and unbolt wall or floor anchors",
+          "Unclip beams and uprights for scrap metal recovery",
+        ],
+      ],
+      caption: "Sorting by ownership and condition keeps reusable displays out of general waste.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If the clearance is tied to a company name change rather than a closure, check our ",
+        { text: "office rebrand clearance guide", href: "/blog/office-rebrand-clearance-dubai" },
+        " for handling old branded print, uniforms and loose signage.",
+      ],
+    },
+    { kind: "h2", text: "Step-by-Step Showroom Clearance Plan" },
+    {
+      kind: "ol",
+      items: [
+        "Walk the showroom and mark every item as keep, supplier return, donate, recycle or dispose.",
+        "Confirm which bolted racks, wall-mounted screens and wired displays your technician will disconnect beforehand.",
+        "Empty back-of-house racking and pack small accessories, catalogues and cables into labelled cartons.",
+        "Protect glass display cases and stone plinth tops with corner guards or moving blankets if they are being relocated.",
+        "Book the loading bay, service corridor or shutter window with building management and share vehicle height limits.",
+        "Schedule a single commercial junk removal crew once loose items are staged and technicians have finished disconnecting hardware.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For high-value or fragile display stock, stage keep items in one marked corner away from the exit route. That way, the collection crew only handles what is cleared to leave the building.",
+      ],
+    },
+    { kind: "h2", text: "Dubai Access, Loading Bays and Timing" },
+    {
+      kind: "p",
+      spans: [
+        "Access varies sharply between Dubai showroom districts. Ground-floor units in ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " or Al Quoz often allow direct loading through double front doors or a rear shutter, whereas showrooms in ",
+        { text: "DIFC", href: "/areas/difc" },
+        " or ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " require advance security passes, a booked goods lift and strict out-of-hours loading windows.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Share photos of the showroom floor, the back-of-house racking and the nearest loading point when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". Seeing the plinth sizes and corridor turns upfront ensures the crew brings dollies, tools for flat-pack display frames and the right truck capacity.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Separate loose showroom displays and furniture from fixed fit-out before booking collection.",
+    "Check supplier ownership on branded stands and demonstration units first.",
+    "Have a technician unbolt wall-mounted screens and anchored racking before pickup day.",
+    "Clear back-of-house stockroom cartons before moving heavy floor plinths.",
+    "Confirm loading bay hours and service lift limits with building management early.",
+  ],
+  faqs: [
+    {
+      q: "Can a showroom clearance crew remove built-in counters and partition walls?",
+      a: "No. Junk removal crews collect loose furniture, freestanding display plinths, sample boards, stockroom racking and unplugged electronics. Fixed joinery, partitions, ceiling works and wired lighting belong to a fit-out or strip-out contractor.",
+    },
+    {
+      q: "What should we do with heavy stone or tile sample boards during a showroom clear-out?",
+      a: "Sort current samples to keep or transfer to another branch, then stack discontinued boards flat on pallets or near the loading door. Because tile and stone sample boards are dense, send photos beforehand so the crew brings heavy-duty dollies.",
+    },
+    {
+      q: "Do we need building management approval to clear a showroom in Dubai?",
+      a: "Most commercial towers, design districts and mall-adjacent showrooms require a move-out permit or loading bay booking before a collection truck can park. Ask your building security team for their time window and vehicle height limit.",
+    },
+    {
+      q: "Can glass display cabinets and vitrines be collected safely?",
+      a: "Yes. Empty all shelves and drawers first, remove loose glass shelves where possible and let the crew know if any panel is cracked or glued so they can wrap and carry it safely.",
+    },
+    {
+      q: "How is showroom clearance different from show flat clearance?",
+      a: "A showroom clearance focuses on commercial display plinths, sample libraries, steel racking and demonstration units. Clearing a staged residential sales unit is covered in our show flat clearance guide.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A clean showroom clearance comes down to separating loose displays from fixed fit-out, settling supplier returns early and matching the collection window to your building's loading rules. Once bolted items are released and stockroom cartons are cleared, one organised crew can empty the floor in a single visit.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of your showroom floor, sample boards and loading access by WhatsApp Us or Call Now, and our team will schedule a commercial pickup at a time that fits your building.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "retail-shop-clearance-dubai",
+    "office-rebrand-clearance-dubai",
+    "show-flat-clearance-dubai",
+  ],
+};
+
+export const officePodAndPhoneBoothRemovalDubai: BlogPost = {
+  slug: "office-pod-and-phone-booth-removal-dubai",
+  title: "Office Pod and Phone Booth Removal Dubai: Dismantling Guide",
+  excerpt:
+    "How to disconnect, dismantle and remove freestanding acoustic office pods and phone booths from Dubai high-rise offices without damaging glass or lifts.",
+  seoTitle: "Office Pod & Phone Booth Removal Dubai | Acoustic Units",
+  seoDescription:
+    "Remove freestanding acoustic office pods and phone booths in Dubai. Disconnect power safely, dismantle glass and felt panels, and book service-lift pickup.",
+  featuredImage: "/blog/office-pod-and-phone-booth-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Acoustic office enclosure with white privacy panels, a red mesh chair, desk, calendar whiteboard and stacked binders",
+  category: "Commercial Junk Removal",
+  tags: [
+    "office pod removal Dubai",
+    "phone booth removal Dubai",
+    "acoustic booth disposal",
+    "office furniture dismantling",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-07",
+  updatedAt: "2026-12-07",
+  intro:
+    "Freestanding acoustic office pods and phone booths are common across Dubai offices in Business Bay, DIFC and JLT, but they are too heavy and tall to wheel into a service lift intact. Removing one requires power disconnection, careful disassembly of tempered glass doors and felt panels, and planned transport. This guide explains how to prepare and clear acoustic pods safely.",
+  quickAnswer:
+    "To remove an office pod or phone booth in Dubai, unplug the unit from its floor or wall socket, clear internal desks and stools, and dismantle the ceiling, tempered glass door and acoustic wall panels in reverse assembly order. Check service-lift weight and height limits beforehand and book a commercial furniture removal crew.",
+  body: [
+    { kind: "h2", text: "Why Acoustic Pods Need Controlled Disassembly" },
+    {
+      kind: "p",
+      spans: [
+        "Even a single-person phone booth typically weighs several hundred kilograms once you combine its steel base frame, acoustic felt wall cassettes, ventilation fan roof and full-height tempered glass door. Pushing an assembled pod across raised access flooring can crack floor tiles or strain lift floors.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Standard door frames in Dubai commercial towers are narrower and lower than most four-person meeting pods. Taking the booth apart into its modular panels is the only safe way to move it through office corridors and into a goods lift without chipping glass edges.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Single-person acoustic phone booths with a small shelf and stool.",
+        "Two-person and four-person freestanding meeting pods with built-in sofas.",
+        "Semi-open acoustic huddle booths with padded high-back panels.",
+        "Pods with integrated LED lighting, occupancy sensors and roof ventilation fans.",
+      ],
+    },
+    { kind: "h2", text: "Power, Data and Building Checks Before Touching the Pod" },
+    {
+      kind: "p",
+      spans: [
+        "Check how the pod connects to power before anyone starts unbolting panels. Most modern booths plug into a standard floor box or wall socket via a single power lead, while older or custom units may be hardwired into the ceiling void or under-floor trunking.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Plug-in pods",
+          text: "Switch off at the socket, unplug the main power lead and any Ethernet patch cable, and coil the leads inside the base.",
+        },
+        {
+          label: "Hardwired pods",
+          text: "Have your building electrician or fit-out technician isolate and disconnect the power supply before the removal crew arrives.",
+        },
+        {
+          label: "Fire and sprinkler clearance",
+          text: "If a pod was fitted with a building-linked smoke detector or sprinkler drop, building facilities must cap or sign off that connection first.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fixed drywall meeting rooms, built-in glass partitions and ceiling-to-floor glazing belong to fit-out contractors rather than a loose-furniture crew. For standard desk screens and modular dividers, see our ",
+        { text: "office partition removal guide", href: "/blog/office-partition-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Step-by-Step Office Pod Disassembly" },
+    {
+      kind: "ol",
+      items: [
+        "Clear all loose items inside the pod: stools, monitor arms, power strips and personal belongings.",
+        "Confirm power and data cables are unplugged and free from under-floor grommets.",
+        "Remove the tempered glass door first by supporting its weight while loosening the top and bottom hinges, then wrap its corners in foam.",
+        "Lift off the acoustic roof panel and disconnect the low-voltage fan and LED harnesses at their plug connectors.",
+        "Unbolt the corner posts and lift each acoustic wall panel upright onto a padded four-wheel dolly.",
+        "Move the steel floor frame and levelling feet last, protecting raised floor tiles with hardboard or blankets along the route.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/office-pod-and-phone-booth-removal-dubai-meeting-space.webp",
+      alt: "Quiet enclosed office meeting room with a glass-top table and white moulded chairs beside bright windows",
+      caption:
+        "Clear internal seating and tables first so technicians have room to lift glass panels safely.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Keep all proprietary bolts, corner brackets and hinge pins in a labelled bag taped to the base frame if the pod is going to storage, another office or resale. Missing hinges make an otherwise intact acoustic booth hard to reassemble.",
+      ],
+    },
+    { kind: "h2", text: "Reuse, Resale or Material Recovery by Pod Part" },
+    {
+      kind: "p",
+      spans: [
+        "Complete, undamaged pods from recognised office brands often have strong second-hand demand in Dubai when companies expand or reconfigure floors. If the booth is worn, water-damaged or missing parts, separating its materials keeps usable metal and electronics out of landfill.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Pod component", "Handling note", "Destination"],
+      rows: [
+        [
+          "Tempered glass door and back panel",
+          "Carry upright on edge; protect corners from knocks",
+          "Reuse with complete pod or route to glass recovery",
+        ],
+        [
+          "Steel base and aluminium frame rails",
+          "Remove levelling feet and electrical conduits",
+          "Scrap metal recycling",
+        ],
+        [
+          "Acoustic felt and foam wall panels",
+          "Keep dry and separate from metal brackets",
+          "Reuse or sorted commercial waste disposal",
+        ],
+        [
+          "Ventilation fans, LEDs and power modules",
+          "Unclip wiring harnesses intact",
+          "Approved Dubai e-waste recycling",
+        ],
+        [
+          "Built-in bench seating and cushions",
+          "Check fabric for tears or stains",
+          "Upholstery reuse or furniture disposal",
+        ],
+      ],
+      caption: "Breaking a damaged pod into its core materials improves metal and e-waste recovery.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "When clearing pods alongside meeting room suites, our ",
+        { text: "conference table removal guide", href: "/blog/conference-table-removal-dubai" },
+        " explains how to handle long glass tabletops and cable spines in the same service-lift booking.",
+      ],
+    },
+    { kind: "h2", text: "Tower Service Lifts and Floor Protection in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "In high-rise offices across ",
+        { text: "DIFC", href: "/areas/difc" },
+        ", ",
+        { text: "JLT", href: "/areas/jlt" },
+        " and ",
+        { text: "Dubai Internet City", href: "/areas/dubai-internet-city" },
+        ", tower management usually restricts bulky furniture moves to evenings or weekends. Measure the goods lift door height and internal diagonal before booking so the longest glass panel or wall cassette fits upright without tilting.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the pod, its brand label if visible, and the nearest service lift when you ",
+        { text: "arrange office furniture removal", href: "/services/furniture-removal-dubai" },
+        ". Knowing whether there are one or four booths lets the team bring enough padded dollies and technicians to finish within your building's booked slot.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Acoustic office pods are too heavy and wide to move intact through most tower corridors.",
+    "Unplug power leads or have an electrician disconnect hardwired supplies before dismantling.",
+    "Remove and protect tempered glass doors first, then roof fans, wall panels and the steel base.",
+    "Bag hinges and proprietary bolts together if the pod is destined for resale or reuse.",
+    "Verify service-lift dimensions and out-of-hours booking rules with tower security early.",
+  ],
+  faqs: [
+    {
+      q: "Can an office phone booth be moved without taking it apart?",
+      a: "Rarely. Most single-person and multi-person acoustic pods weigh several hundred kilograms and exceed standard office door widths. Dismantling the glass door, roof and wall panels prevents damage to raised floors, walls and lift doors.",
+    },
+    {
+      q: "Who disconnects a hardwired office pod before removal?",
+      a: "A qualified building electrician or your fit-out contractor should isolate and disconnect any hardwired power supply or linked fire sensor beforehand. Plug-in pods only need to be switched off and unplugged from the floor box.",
+    },
+    {
+      q: "Do you remove built-in glass meeting rooms as well as pods?",
+      a: "No. Junk removal crews handle freestanding acoustic pods and loose furniture. Floor-to-ceiling structural glass walls, drywall partitions and fixed ceilings require a licensed fit-out or strip-out contractor.",
+    },
+    {
+      q: "How long does it take to dismantle and remove one office phone booth?",
+      a: "A single-person plug-in phone booth usually takes one to two hours to dismantle, wrap and load once power is disconnected and the service lift is available. Larger four-person pods take longer depending on corridor distance.",
+    },
+    {
+      q: "Can working office pods be donated or resold in Dubai?",
+      a: "Yes. Clean, complete acoustic booths with intact glass, working ventilation fans and bagged hardware are often suitable for resale or transfer to another office floor. Damaged or incomplete units are dismantled for metal, glass and e-waste recovery.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Removing an acoustic office pod goes smoothly when power is isolated first, glass panels are wrapped early and the disassembly fits your tower's service-lift window. Whether the unit is moving on intact or being broken down for material recovery, planning the sequence keeps floors and lifts unmarked.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Share photos of your office pods and service-lift access via WhatsApp Us or Call Now, and our commercial team will schedule a crew for your tower's approved moving window.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "office-partition-removal-dubai",
+    "conference-table-removal-dubai",
+    "office-clearance-dubai",
+  ],
+};
+
+export const babyStrollerAndCarSeatDisposalDubai: BlogPost = {
+  slug: "baby-stroller-and-car-seat-disposal-dubai",
+  title: "Baby Stroller and Car Seat Disposal Dubai: Safe Removal Guide",
+  excerpt:
+    "When to dispose of an old baby stroller or child car seat in Dubai instead of donating it, how to prepare parts, and how to book home pickup.",
+  seoTitle: "Baby Stroller & Car Seat Disposal Dubai | Safe Removal",
+  seoDescription:
+    "Dispose of old baby strollers, prams, and expired child car seats in Dubai. Know when a car seat cannot be donated, strip fabrics, and book home pickup.",
+  featuredImage: "/blog/baby-stroller-and-car-seat-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Bright nursery room with a pale wood baby cot, armchair and open shelving holding folded blankets and woven storage baskets",
+  category: "Junk Removal",
+  tags: [
+    "baby stroller disposal Dubai",
+    "car seat disposal Dubai",
+    "old pram removal Dubai",
+    "expired child seat disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-07",
+  updatedAt: "2026-12-07",
+  intro:
+    "Outgrown strollers, travel systems and child car seats quickly crowd apartment hallways and villa cupboards in Dubai. While a clean stroller can often be passed on, an expired or crash-involved car seat is a safety risk if donated or resold. This guide explains how to decide between donation and disposal, prepare each item and clear them from your home.",
+  quickAnswer:
+    "In Dubai, donate a baby stroller only if the brakes, harness and folding locks work safely. Never donate or resell an expired, cracked or crash-involved child car seat; cut its harness straps, remove fabric covers and batteries from any electronic base, and book a household junk collection or drop off at a recycling point.",
+  body: [
+    { kind: "h2", text: "Why Strollers and Car Seats Follow Different Rules" },
+    {
+      kind: "p",
+      spans: [
+        "Parents often put strollers and car seats into the same donation bag once a child outgrows them, yet safety standards treat them differently. A sturdy stroller with worn wheels or a faded canopy is still easy to inspect by eye, whereas structural fatigue inside a car seat is invisible.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai heat makes this check even more important. Car interiors reach extreme temperatures in summer, which accelerates plastic brittleness and weakens foam impact liners over time. Always check the stamped manufacture or expiry date on the underside of the car seat shell before offering it to another family.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Infant rear-facing carriers and ISOFIX bases.",
+        "Convertible toddler seats and high-back booster seats.",
+        "Single umbrella buggies, everyday prams and all-terrain jogging strollers.",
+        "Double tandem or side-by-side strollers and travel system carrycots.",
+      ],
+    },
+    { kind: "h2", text: "When to Donate vs. Dispose of Baby Gear" },
+    {
+      kind: "p",
+      spans: [
+        "Sort your gear by safety history first, then by mechanical condition. If an item is not safe enough for your own child today, it should be dismantled and disposed of rather than left by a bin room or passed along online.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Safe to donate or pass on",
+          text: "Clean strollers with working brakes, intact five-point harnesses, smooth folding hinges and no cracked frame joints, plus unexpired car seats with a known crash-free history.",
+        },
+        {
+          label: "Dispose of (do not donate)",
+          text: "Any car seat past its manufacturer expiry date, involved in a vehicle collision, missing its harness chest clip or buckle, or showing heat-warped plastic.",
+        },
+        {
+          label: "Repair or part out",
+          text: "Strollers with flat tyres or missing rain covers that still have clean, usable frames or spare wheels.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For larger nursery items such as cots, changing tables and high chairs, see our ",
+        { text: "baby furniture disposal guide", href: "/blog/baby-furniture-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "How to Prepare a Car Seat or Stroller for Disposal" },
+    {
+      kind: "ol",
+      items: [
+        "Empty all storage baskets, cup holders, under-seat pouches and zip pockets so keys, toys and snacks do not leave with the frame.",
+        "Remove AA or coin-cell batteries from electronic ISOFIX bases, stroller handlebar lights or musical toy bars.",
+        "If disposing of an expired or damaged car seat, cut the harness straps with heavy scissors so nobody pulls it from a bin room and reuses it.",
+        "Unclip washable fabric seat liners, canopies and padded inserts if you want to separate textiles from the plastic shell or aluminium frame.",
+        "Fold the stroller flat and engage the side locking latch, or tie loose straps around the frame so wheels do not swing open in corridors.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/baby-stroller-and-car-seat-disposal-dubai-corridor-route.webp",
+      alt: "Long white residential apartment tower corridor with tiled floors and numbered unit doors leading toward the service lift area",
+      caption:
+        "Fold double buggies and latch frames before moving them through apartment corridors and lifts.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Never leave an unwanted stroller or car seat loose in a shared apartment bin room or beside outdoor skips. Bulky frames block refuse chutes and access doors, and un-cut expired car seats risk being picked up and reused.",
+      ],
+    },
+    { kind: "h2", text: "Material Separation and Disposal Options in Dubai" },
+    {
+      kind: "p",
+      spans: [
+        "Most baby gear mixes aluminium or steel tubing, moulded polypropylene plastic, expanded foam and polyester fabric. A little separation makes it easier to route each stream properly.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item or part", "Preparation step", "Disposal or recovery route"],
+      rows: [
+        [
+          "Aluminium or steel stroller frame",
+          "Fold flat and remove fabric sling if torn",
+          "Scrap metal recovery or bulky household pickup",
+        ],
+        [
+          "Expired car seat plastic shell",
+          "Cut straps and remove foam liner",
+          "Household junk collection; never resell or donate",
+        ],
+        [
+          "Fabric canopies, covers and footmuffs",
+          "Wash or bag dry and separate from metal",
+          "Textile recycling if clean, or general disposal",
+        ],
+        [
+          "Electronic ISOFIX base sensors",
+          "Remove batteries before collection",
+          "Small e-waste and battery recycling stream",
+        ],
+        [
+          "Rubber or foam-filled stroller wheels",
+          "Leave attached unless broken",
+          "Collected with the frame in one pickup",
+        ],
+      ],
+      caption: "Disabling unsafe car seats and removing batteries prevents safety and recycling hazards.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "If you are clearing out baby gear as part of making a home safer for a toddler, our guides on ",
+        { text: "decluttering to childproof a home", href: "/blog/decluttering-to-childproof-a-home-dubai" },
+        " and ",
+        { text: "toy recycling and donation", href: "/blog/toy-recycling-and-donation-dubai" },
+        " cover what else to sort in the same week.",
+      ],
+    },
+    { kind: "h2", text: "Booking Collection From Dubai Apartments and Villas" },
+    {
+      kind: "p",
+      spans: [
+        "Whether you live in an apartment tower in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " or ",
+        { text: "JVC", href: "/areas/jvc" },
+        ", or a family villa in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        ", a single stroller and car seat do not justify hiring a van yourself. You can group them with outgrown toys, high chairs or balcony clutter into one ",
+        { text: "residential junk removal pickup", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send a quick photo of the folded gear in your hallway so the crew knows whether it fits in a single carry alongside other household items.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Never donate or resell a child car seat that is expired, cracked or crash-involved.",
+    "Cut harness straps on unsafe car seats so they cannot be picked up and reused.",
+    "Remove batteries from electronic ISOFIX bases or lit stroller handles before disposal.",
+    "Fold and latch strollers before carrying them through apartment corridors.",
+    "Group outgrown baby gear with other household clutter for one convenient pickup.",
+  ],
+  faqs: [
+    {
+      q: "Why should I not donate an expired child car seat in Dubai?",
+      a: "Plastic shells and impact foam degrade over time, especially in hot parked cars. Even if a seat looks clean, an expired or crash-involved car seat may fail in a collision, so it should be disabled and disposed of rather than donated.",
+    },
+    {
+      q: "How do I disable an old car seat before throwing it away?",
+      a: "Use strong scissors to cut the harness straps and buckle webbing, and remove the fabric cover. This stops anyone from taking an unsafe seat out of a bin area and putting a child in it.",
+    },
+    {
+      q: "Can I leave an old baby stroller in my apartment building's bin room?",
+      a: "No. Most Dubai residential towers prohibit leaving bulky items like prams and strollers in refuse rooms because they block chutes and fire exits. Book a household pickup or take it to an approved bulky waste point.",
+    },
+    {
+      q: "Do I need to take the wheels off a stroller before collection?",
+      a: "No. Fold the stroller flat, engage the side frame latch and empty the under-seat basket. Crews can carry folded single or double strollers as they are.",
+    },
+    {
+      q: "What if my ISOFIX car seat base has lights or sensors?",
+      a: "Open the battery compartment on the underside and remove the batteries before collection. Loose batteries should go to a battery recycling drop-off, while the base can be collected with your other items.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Clearing old strollers and car seats is straightforward once you separate safe, reusable prams from expired safety seats. Disable unsafe car seats by cutting the straps, remove any batteries, fold frames flat and arrange one pickup to free up your hallway or villa storage.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "WhatsApp Us or Call Now with a photo of your old stroller, car seat and any other outgrown baby gear, and we will arrange a quick home collection.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "The Springs", slug: "the-springs" },
+  ],
+  relatedArticles: [
+    "baby-furniture-disposal-dubai",
+    "decluttering-to-childproof-a-home-dubai",
+    "toy-recycling-and-donation-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  showroomClearanceDubai,
+  officePodAndPhoneBoothRemovalDubai,
+  babyStrollerAndCarSeatDisposalDubai,
   officeRebrandClearanceDubai,
   showFlatClearanceDubai,
   declutteringWhenYouRetireDubai,

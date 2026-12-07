@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 673                                                                                                |
-| Published                                                | 415                                                                                                |
+| Total tracked keywords                                   | 676                                                                                                |
+| Published                                                | 418                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 61.7%                                                                                              |
+| Completion percentage                                    | 61.8%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 415 ÷ 673. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-05.
+Completion % = Published ÷ (Published + Remaining) = 418 ÷ 676. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-07.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2975,6 +2975,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, re-encoded from previously unused local `public/blog/` files via `sharp` (1280×720 WebP q84) per owner directive ("do not outsource the images ,use the images from available resources"); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 670→673, published 412→415, remaining unchanged at 258, completion 61.5%→61.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-07** — Published supplementary ART-416 `showroom-clearance-dubai`, ART-417 `office-pod-and-phone-booth-removal-dubai` and ART-418 `baby-stroller-and-car-seat-disposal-dubai`, added as Published Keywords rows #174–#176.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 415 existing articles, service pages, area pages and the registry. None of the three topics had prior title, slug or H2 ownership ("office pod" had 0 hits sitewide; "showroom" was held back on 2026-12-02 only for lack of matching images; "stroller" had 0 hits in `baby-furniture-disposal-dubai`).
+  - **Distinct intent:** ART-416 owns loose showroom display plinths, sample boards, demonstration units and back-of-house racking, with fixed fit-out scoped out. ART-417 owns disconnecting, dismantling and removing freestanding acoustic phone booths and meeting pods, with built-in drywall rooms scoped out. ART-418 owns sorting strollers and car seats by safety history, disabling expired or crash-involved car seats, removing electronic base batteries and folding frames for apartment lifts.
+  - **Images:** exactly 2 per article, 6 total. Priority 1 (`image-generator`) returned HTTP 503 (`No capacity available for model gemini-3.1-flash-image`), so the established owner override was applied: 6 previously unused local `public/blog/` files were re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 673→676, published 415→418, remaining unchanged at 258, completion 61.7%→61.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3273,6 +3279,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 171 | office rebrand clearance dubai | Cluster 05 | Published (added 2026-12-05 as ART-413 `office-rebrand-clearance-dubai`; owns clearing old-brand materials: destroy/recycle/keep sorting, headed paper and uniforms, loose displays versus fixed signage and a launch-date timeline) |
 | 172 | show flat clearance dubai | Cluster 05 | Published (added 2026-12-05 as ART-414 `show-flat-clearance-dubai`; owns clearing staged show apartments and sales centres: fixtures versus staging, supplier returns and reuse, building rules and handover timing) |
 | 173 | decluttering when you retire dubai | Cluster 08 | Published (added 2026-12-05 as ART-415 `decluttering-when-you-retire-dubai`; owns decluttering at the end of a working life: stay/downsize/leave decision, work wardrobe, employment records and devices, and repurposing the home office) |
+| 174 | showroom clearance dubai | Cluster 05 | Published (added 2026-12-07 as ART-416 `showroom-clearance-dubai`; owns loose showroom display plinths, sample boards, demonstration units and back-of-house racking, with fixed fit-out scoped out) |
+| 175 | office pod and phone booth removal dubai | Cluster 05 | Published (added 2026-12-07 as ART-417 `office-pod-and-phone-booth-removal-dubai`; owns disconnecting, dismantling and removing freestanding acoustic phone booths and meeting pods, with built-in rooms scoped out) |
+| 176 | baby stroller and car seat disposal dubai | Cluster 02 | Published (added 2026-12-07 as ART-418 `baby-stroller-and-car-seat-disposal-dubai`; owns sorting strollers and car seats by safety history, disabling expired or crash-involved car seats, removing batteries and folding frames for collection) |
 
 ---
 

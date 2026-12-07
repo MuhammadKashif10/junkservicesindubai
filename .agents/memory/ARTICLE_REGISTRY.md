@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 415               |
-| Published Articles                                         | 415               |
+| Total Articles                                             | 418               |
+| Published Articles                                         | 418               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -465,6 +465,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-413 | office rebrand clearance dubai | office-rebrand-clearance-dubai | C05 (supplementary) | Published | 2026-12-05 | 2026-12-05 | 1,044 |
 | ART-414 | show flat clearance dubai | show-flat-clearance-dubai | C05 (supplementary) | Published | 2026-12-05 | 2026-12-05 | 892 |
 | ART-415 | decluttering when you retire dubai | decluttering-when-you-retire-dubai | C08 (supplementary) | Published | 2026-12-05 | 2026-12-05 | 902 |
+| ART-416 | showroom clearance dubai | showroom-clearance-dubai | C05 (supplementary) | Published | 2026-12-07 | 2026-12-07 | 942 |
+| ART-417 | office pod and phone booth removal dubai | office-pod-and-phone-booth-removal-dubai | C05 (supplementary) | Published | 2026-12-07 | 2026-12-07 | 962 |
+| ART-418 | baby stroller and car seat disposal dubai | baby-stroller-and-car-seat-disposal-dubai | C02 (supplementary) | Published | 2026-12-07 | 2026-12-07 | 951 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13356,6 +13359,69 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-415 Inline | Open wardrobe with jackets and shirts above a wooden box and leather shoes | Owner override, local re-encode | `decluttering-for-elderly-parents-dubai-wardrobe.webp` | `public/blog/decluttering-when-you-retire-dubai-work-wardrobe.webp` | Open wardrobe section with jackets and shirts hanging above a small wooden box on a shelf and pairs of leather shoes below, between two closed pale wood wardrobe doors | `decluttering-when-you-retire-dubai-work-wardrobe.webp` |
 
 **QA Gate Result (§42) — ART-413/414/415:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 56/53/56 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
+
+**QA Gate Result (§42) — ART-413/414/415:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 56/53/56 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
+
+### ART-416 — showroom-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | showroom clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/showroom-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-07 |
+| Last Updated Date | 2026-12-07 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/showroom-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior title/slug/H2 ownership ("showroom" appeared only in passing and in a 2026-12-02 sync-log holdback note). Owns clearing loose showroom display plinths, stone/tile/fabric sample boards, demonstration units and back-of-house stockroom racking, separated from fixed fit-out (joinery, false ceilings, partition walls, floor tiling, track lighting and fixed facade signage stay out of scope). Differentiated from `retail-shop-clearance-dubai` (POS counters and garment rails), `office-rebrand-clearance-dubai` (old branded print and uniforms) and `show-flat-clearance-dubai` (staged residential units). |
+
+### ART-417 — office-pod-and-phone-booth-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | office pod and phone booth removal dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/office-pod-and-phone-booth-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-07 |
+| Last Updated Date | 2026-12-07 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/office-pod-and-phone-booth-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior title/slug/H2 ownership ("office pod" had 0 hits sitewide). Owns dismantling and removing freestanding acoustic phone booths and meeting pods: plug-in vs. hardwired power isolation, removing and wrapping tempered glass doors first, disconnecting roof ventilation fans and LEDs, unbolting acoustic wall panels and steel bases, service-lift sizing and reuse vs. metal/glass/e-waste recovery. Built-in drywall meeting rooms and ceiling-to-floor glazing stay out of scope as fit-out. |
+
+### ART-418 — baby-stroller-and-car-seat-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | baby stroller and car seat disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/baby-stroller-and-car-seat-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-07 |
+| Last Updated Date | 2026-12-07 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/baby-stroller-and-car-seat-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential topic with zero prior title/slug/H2 ownership (`baby-furniture-disposal-dubai` owns cots, changing tables and high chairs with 0 mentions of strollers). Owns sorting prams, travel systems and child car seats by safety history: why expired, heat-warped or crash-involved car seats must not be donated or resold, cutting harness straps to disable unsafe seats, removing batteries from electronic ISOFIX bases or stroller lights, folding frames for apartment lifts and separating metal, plastic, textile and e-waste streams. |
+
+**Images — ART-416/417/418 (2026-12-07):** Six images total (1 featured + 1 inline per article). Priority 1 (`image-generator`) returned HTTP 503 (`No capacity available for model gemini-3.1-flash-image on the server`), so the established owner override was applied: six previously unused local `public/blog/` files were re-encoded via `sharp` (16:9 centre crop at 94% of the frame width, resized to 1280×720, WebP q84) to new slug-based filenames with fresh alt text describing what each image literally shows.
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-416 Featured | Commercial showroom interior with dark round display tables, stools, brick-effect shelving wall and glass frontage | Owner override, local re-encode | `retail-shop-clearance-dubai-featured.webp` | `public/blog/showroom-clearance-dubai-featured.webp` | Commercial showroom interior with dark round display tables, stools, a brick-effect wall with shelving and floor-to-ceiling glass frontage | `showroom-clearance-dubai-featured.webp` |
+| ART-416 Inline | Back-of-house commercial stockroom with tall orange-and-grey steel pallet racking and stacked cartons | Owner override, local re-encode | `retail-shop-clearance-dubai-racking.webp` | `public/blog/showroom-clearance-dubai-stockroom-racking.webp` | Back-of-house commercial stockroom with tall orange-and-grey steel pallet racking, stacked cartons and a pallet jack in the aisle | `showroom-clearance-dubai-stockroom-racking.webp` |
+| ART-417 Featured | Acoustic office enclosure with white privacy panels, red mesh chair, desk, whiteboard and stacked binders | Owner override, local re-encode | `office-partition-removal-dubai-featured.webp` | `public/blog/office-pod-and-phone-booth-removal-dubai-featured.webp` | Acoustic office enclosure with white privacy panels, a red mesh chair, desk, calendar whiteboard and stacked binders | `office-pod-and-phone-booth-removal-dubai-featured.webp` |
+| ART-417 Inline | Quiet enclosed office meeting room with a glass-top table and white moulded chairs beside bright windows | Owner override, local re-encode | `co-working-space-clearance-dubai-meeting-pods.webp` | `public/blog/office-pod-and-phone-booth-removal-dubai-meeting-space.webp` | Quiet enclosed office meeting room with a glass-top table and white moulded chairs beside bright windows | `office-pod-and-phone-booth-removal-dubai-meeting-space.webp` |
+| ART-418 Featured | Bright nursery room with a pale wood baby cot, armchair and open shelving with folded blankets and baskets | Owner override, local re-encode | `decluttering-for-a-new-baby-dubai-featured.webp` | `public/blog/baby-stroller-and-car-seat-disposal-dubai-featured.webp` | Bright nursery room with a pale wood baby cot, armchair and open shelving holding folded blankets and woven storage baskets | `baby-stroller-and-car-seat-disposal-dubai-featured.webp` |
+| ART-418 Inline | Long white residential apartment tower corridor with tiled floors and numbered unit doors | Owner override, local re-encode | `apartment-junk-removal-dubai-hallway.webp` | `public/blog/baby-stroller-and-car-seat-disposal-dubai-corridor-route.webp` | Long white residential apartment tower corridor with tiled floors and numbered unit doors leading toward the service lift area | `baby-stroller-and-car-seat-disposal-dubai-corridor-route.webp` |
+
+**QA Gate Result (§42) — ART-416/417/418:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 49/53/54 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
 
 ## Notable Findings
 
