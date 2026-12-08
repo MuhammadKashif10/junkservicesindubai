@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 676                                                                                                |
-| Published                                                | 418                                                                                                |
+| Total tracked keywords                                   | 679                                                                                                |
+| Published                                                | 421                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 61.8%                                                                                              |
+| Completion percentage                                    | 62.0%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 418 ÷ 676. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-07.
+Completion % = Published ÷ (Published + Remaining) = 421 ÷ 679. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-08.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2981,6 +2981,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total. Priority 1 (`image-generator`) returned HTTP 503 (`No capacity available for model gemini-3.1-flash-image`), so the established owner override was applied: 6 previously unused local `public/blog/` files were re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 673→676, published 415→418, remaining unchanged at 258, completion 61.7%→61.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-08** — Published supplementary ART-419 `childcare-centre-clearance-dubai`, ART-420 `tuition-and-training-centre-clearance-dubai` and ART-421 `soft-play-and-kids-activity-centre-clearance-dubai`, added as Published Keywords rows #177–#179.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so topics were fitted to the unused local image pool (`scratch/` Pexels downloads never used on the site) and checked for exact-phrase and close-variant ownership across all 418 existing articles and the registry. "Childcare", "daycare", "kindergarten", "tuition", "soft play", "activity centre" and "ball pit" each had 0 hits; "training centre" appeared only as a donation recipient. The childcare seam held back on 2026-12-02 for lack of images now had a matching pair. Rejected: home staging for viewings (owned by `property-clearance-before-sale-dubai`) and three brand-logo photos.
+  - **Distinct intent:** ART-419 owns commercial early-years settings; a home nursery stays with `baby-furniture-disposal-dubai` and K-12 sites with `school-furniture-removal-dubai`. ART-420 owns classroom businesses on rented office floors (records, exam scripts, lab devices, goods lifts). ART-421 owns indoor children's leisure venues (installer-released frames, foam, ball pits, mall docks); garden play equipment stays with `trampoline-and-play-equipment-removal-dubai`.
+  - **Images:** exactly 2 per article, 6 total, re-encoded via `sharp` (1280×720 WebP q84) from local files only per owner directive ("do not outsource the images, use the images from available resources"): five unused local Pexels photos and one unreferenced owner-supplied PNG; provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 676→679, published 418→421, remaining unchanged at 258, completion 61.8%→62.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3282,6 +3288,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 174 | showroom clearance dubai | Cluster 05 | Published (added 2026-12-07 as ART-416 `showroom-clearance-dubai`; owns loose showroom display plinths, sample boards, demonstration units and back-of-house racking, with fixed fit-out scoped out) |
 | 175 | office pod and phone booth removal dubai | Cluster 05 | Published (added 2026-12-07 as ART-417 `office-pod-and-phone-booth-removal-dubai`; owns disconnecting, dismantling and removing freestanding acoustic phone booths and meeting pods, with built-in rooms scoped out) |
 | 176 | baby stroller and car seat disposal dubai | Cluster 02 | Published (added 2026-12-07 as ART-418 `baby-stroller-and-car-seat-disposal-dubai`; owns sorting strollers and car seats by safety history, disabling expired or crash-involved car seats, removing batteries and folding frames for collection) |
+| 177 | childcare centre clearance dubai | Cluster 05 | Published (added 2026-12-08 as ART-419 `childcare-centre-clearance-dubai`; owns clearing a licensed early-years setting: child-size furniture and rest cots by hygiene history, records and devices kept out, kitchen appliances, and collection with no children on site) |
+| 178 | tuition and training centre clearance dubai | Cluster 05 | Published (added 2026-12-08 as ART-420 `tuition-and-training-centre-clearance-dubai`; owns classroom-style businesses on office floors: room-by-room counts, reuse thresholds, student records and exam scripts, device wiping and goods-lift access) |
+| 179 | soft play and kids activity centre clearance dubai | Cluster 05 | Published (added 2026-12-08 as ART-421 `soft-play-and-kids-activity-centre-clearance-dubai`; owns indoor children's leisure venues: installer-released play frames, foam modules by cover condition, ball pits, party rooms and mall loading docks) |
 
 ---
 

@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 418               |
-| Published Articles                                         | 418               |
+| Total Articles                                             | 421               |
+| Published Articles                                         | 421               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -468,6 +468,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-416 | showroom clearance dubai | showroom-clearance-dubai | C05 (supplementary) | Published | 2026-12-07 | 2026-12-07 | 942 |
 | ART-417 | office pod and phone booth removal dubai | office-pod-and-phone-booth-removal-dubai | C05 (supplementary) | Published | 2026-12-07 | 2026-12-07 | 962 |
 | ART-418 | baby stroller and car seat disposal dubai | baby-stroller-and-car-seat-disposal-dubai | C02 (supplementary) | Published | 2026-12-07 | 2026-12-07 | 951 |
+| ART-419 | childcare centre clearance dubai | childcare-centre-clearance-dubai | C05 (supplementary) | Published | 2026-12-08 | 2026-12-08 | 1,114 |
+| ART-420 | tuition and training centre clearance dubai | tuition-and-training-centre-clearance-dubai | C05 (supplementary) | Published | 2026-12-08 | 2026-12-08 | 991 |
+| ART-421 | soft play and kids activity centre clearance dubai | soft-play-and-kids-activity-centre-clearance-dubai | C05 (supplementary) | Published | 2026-12-08 | 2026-12-08 | 1,036 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13422,6 +13425,69 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 | ART-418 Inline | Long white residential apartment tower corridor with tiled floors and numbered unit doors | Owner override, local re-encode | `apartment-junk-removal-dubai-hallway.webp` | `public/blog/baby-stroller-and-car-seat-disposal-dubai-corridor-route.webp` | Long white residential apartment tower corridor with tiled floors and numbered unit doors leading toward the service lift area | `baby-stroller-and-car-seat-disposal-dubai-corridor-route.webp` |
 
 **QA Gate Result (§42) — ART-416/417/418:** `.qagate.cjs` passed with 0 failures (links resolve, 2 images each with unique paths on disk, unique meta titles/descriptions within length, FAQs unique within and across articles, ISO dates, valid `authorId`, no banned CTA or §17 words, 0 em dashes, `quickAnswer` 49/53/54 words, `ul`/`ol`/`table`/`groups` present in every body). `npm run build` passed and generated all three routes.
+
+### ART-419 — childcare-centre-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | childcare centre clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/childcare-centre-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-08 |
+| Last Updated Date | 2026-12-08 |
+| FAQ Included | Yes (6) |
+| Featured Image | `/blog/childcare-centre-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("childcare", "daycare" and "kindergarten" had 0 hits sitewide; the "held back for lack of matching images" childcare-centre seam from 2026-12-02 now has a matching local pair). Owns clearing a licensed early-years setting at closure, relocation or refit: villa vs. podium access, sorting child-size furniture and rest cots by condition and hygiene history, keeping children's records and progress-tracking devices out of the job, defrosting kitchen appliances and timing collection with no children on site. Home nursery rooms stay with `baby-furniture-disposal-dubai`; full schools stay with `school-furniture-removal-dubai`. Fixed washroom fittings, safety gates and shade structures scoped out. |
+
+### ART-420 — tuition-and-training-centre-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | tuition and training centre clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/tuition-and-training-centre-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-08 |
+| Last Updated Date | 2026-12-08 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/tuition-and-training-centre-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("tuition" had 0 hits; "training centre" appeared only as a donation recipient). Owns clearing classroom-style businesses on rented office floors: counting matching sets by room, reusable vs. clear thresholds for tablet-arm chairs, desks, whiteboards and lab computers, keeping student records and exam scripts out of the load (certified shredding first), device wiping, goods-lift booking and fixed partitions/projector brackets scoped out. K-12 school sites stay with `school-furniture-removal-dubai`. |
+
+### ART-421 — soft-play-and-kids-activity-centre-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | soft play and kids activity centre clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/soft-play-and-kids-activity-centre-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-08 |
+| Last Updated Date | 2026-12-08 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/soft-play-and-kids-activity-centre-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("soft play", "activity centre", "ball pit" and "playgroup" had 0 hits). Owns clearing indoor children's leisure venues: planning by volume, installer dismantling of bolted/netted play frames before collection, sorting foam modules by cover condition, bagging ball pit balls, interlocking mats, party rooms and kitchenettes, and mall loading-dock timing. Home garden play equipment stays with `trampoline-and-play-equipment-removal-dubai`; early-years nurseries with ART-419. |
+
+**Images — ART-419/420/421 (2026-12-08):** Six images total (1 featured + 1 inline per article). Per the owner directive ("do not outsource the images, use the images from available resources"), no image was generated or downloaded this session. Five came from previously downloaded, never-used Pexels photos already in the repo's `scratch/` folder (Pexels licence, free for commercial use; IDs checked against every photo ID in this registry with no exact or within-200 match). One came from the unreferenced owner-supplied file in `public/blog/`. All six were re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84).
+
+| Image | What it shows | Priority/source | Local source re-encoded | Local path | Alt text | Filename |
+|---|---|---|---|---|---|---|
+| ART-419 Featured | Empty early-years classroom with child-size chairs round a low yellow table, chalkboard easel and green rug | Owner override, local Pexels `8088099` | `scratch/px-8088099.jpg` | `public/blog/childcare-centre-clearance-dubai-featured.webp` | Empty early-years classroom with child-size wooden chairs around a low yellow table, a green chalkboard easel, white shelving and a round green rug | `childcare-centre-clearance-dubai-featured.webp` |
+| ART-419 Inline | Low wooden activity table, white child-size chair and orange stool | Owner override, local Pexels `8923959` | `scratch/px-8923959.jpg` | `public/blog/childcare-centre-clearance-dubai-child-size-furniture.webp` | Low wooden activity table with a white top, a white child-size chair with a carved back and an orange plastic stool on a light wood floor | `childcare-centre-clearance-dubai-child-size-furniture.webp` |
+| ART-420 Featured | Empty classroom with curved wooden chairs upturned on grey desks | Owner override, local Pexels `6992138` | `scratch/px-6992138.jpg` | `public/blog/tuition-and-training-centre-clearance-dubai-featured.webp` | Empty classroom with curved wooden chairs turned upside down on grey desks, metal frames and a sunlit yellow floor | `tuition-and-training-centre-clearance-dubai-featured.webp` |
+| ART-420 Inline | Clearance team sorting items into donation, recycle and disposal bins | Owner override, unreferenced owner-supplied local file | `public/blog/Junk removal team sorting office items for recycling and donation during Dubai office clearance.png` | `public/blog/tuition-and-training-centre-clearance-dubai-sorting-bins.webp` | Clearance team in black uniforms sorting items into green, blue and black bins labelled donation, recycle and disposal beside stacked cartons in a bright office | `tuition-and-training-centre-clearance-dubai-sorting-bins.webp` |
+| ART-421 Featured | Woman and three small children playing with shape sorters and coloured balls on a grey rug | Owner override, local Pexels `8422262` | `scratch/px-8422262.jpg` | `public/blog/soft-play-and-kids-activity-centre-clearance-dubai-featured.webp` | Young woman sitting on a grey rug with three small children playing with wooden shape sorters and coloured plastic balls scattered across the floor | `soft-play-and-kids-activity-centre-clearance-dubai-featured.webp` |
+| ART-421 Inline | Two toddlers beside a tall stack of coloured wooden blocks | Owner override, local Pexels `3661452` | `scratch/px-3661452.jpg` | `public/blog/soft-play-and-kids-activity-centre-clearance-dubai-wooden-blocks.webp` | Two toddlers kneeling on a pale floor beside a tall stack of coloured wooden blocks, one holding a toy elephant and the other a wooden giraffe | `soft-play-and-kids-activity-centre-clearance-dubai-wooden-blocks.webp` |
+
+Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` and `px-27813879.jpg` (third-party brand names and logos visible), and the unreferenced truck/banner PNGs in `public/blog/` (another company's branding).
+
+**QA Gate Result (§42) — ART-419/420/421:** see the 2026-12-08 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

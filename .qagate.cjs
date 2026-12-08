@@ -7,12 +7,20 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "showroom-clearance-dubai",
-  "office-pod-and-phone-booth-removal-dubai",
-  "baby-stroller-and-car-seat-disposal-dubai",
+  "childcare-centre-clearance-dubai",
+  "tuition-and-training-centre-clearance-dubai",
+  "soft-play-and-kids-activity-centre-clearance-dubai",
 ];
 
-const SOURCE_IDS = {};
+const SOURCE_IDS = {
+  "childcare-centre-clearance-dubai-featured.webp": 8088099,
+  "childcare-centre-clearance-dubai-child-size-furniture.webp": 8923959,
+  "tuition-and-training-centre-clearance-dubai-featured.webp": 6992138,
+  "tuition-and-training-centre-clearance-dubai-sorting-bins.webp":
+    "Junk removal team sorting office items for recycling and donation during Dubai office clearance.png",
+  "soft-play-and-kids-activity-centre-clearance-dubai-featured.webp": 8422262,
+  "soft-play-and-kids-activity-centre-clearance-dubai-wooden-blocks.webp": 3661452,
+};
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
 // often belong to unrelated uploads. A near-match must be opened at full size
