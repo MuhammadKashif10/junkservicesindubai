@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 682                                                                                                |
-| Published                                                | 424                                                                                                |
+| Total tracked keywords                                   | 685                                                                                                |
+| Published                                                | 427                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 62.2%                                                                                              |
+| Completion percentage                                    | 62.3%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 424 ÷ 682. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-10.
+Completion % = Published ÷ (Published + Remaining) = 427 ÷ 685. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-10.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2994,6 +2994,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total. The local unused pool was exhausted, so with the owner's approval new Pexels photos were sourced (Priority 2), checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 679→682, published 421→424, remaining unchanged at 258, completion 62.0%→62.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-10 (second batch)** — Published supplementary ART-425 `pilates-reformer-disposal-dubai`, ART-426 `yoga-mat-and-fitness-accessory-disposal-dubai` and ART-427 `artificial-plant-disposal-dubai`, added as Published Keywords rows #183–#185. `publishedAt` is 2026-12-09 at the owner's explicit instruction (deliberate §35 override).
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so topics were fitted to the remaining local images and checked across all 424 existing articles. "Reformer" appeared only in ART-422, "foam roller" and "resistance band" had 0 hits, and "artificial plant" had 1 passing mention. Rejected: furniture take-back on delivery (owned by `making-room-for-new-furniture-dubai`), used-furniture selling (owned by `selling-decluttered-items-dubai`), living-room decluttering (owned) and gated-community access (owned by `junk-removal-access-and-parking-dubai`).
+  - **Distinct intent:** ART-425 owns one home reformer, not a studio (ART-422). ART-426 owns small accessories; large machines stay with `gym-equipment-removal-dubai`. ART-427 owns faux greenery; real pots and garden waste keep their own guides.
+  - **Images:** exactly 2 per article, 6 total, all local per owner directive ("use the images from available resources"): five unused Pexels photos and one formerly used, now unreferenced Unsplash photo (owner-approved loosely relevant inline); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 682→685, published 424→427, remaining unchanged at 258, completion 62.2%→62.3%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3301,6 +3307,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 180 | yoga and pilates studio clearance dubai | Cluster 05 | Published (added 2026-12-10 as ART-422 `yoga-and-pilates-studio-clearance-dubai`; owns boutique studios: reformer resale and stripping, mat and prop hygiene, mirrors, lockers and changing rooms) |
 | 181 | photography studio clearance dubai | Cluster 05 | Published (added 2026-12-10 as ART-423 `photography-studio-clearance-dubai`; owns photo and video studios: gear resale, stands and modifiers, backdrops and sets, client-file drives) |
 | 182 | law firm office clearance dubai | Cluster 05 | Published (added 2026-12-10 as ART-424 `law-firm-office-clearance-dubai`; owns legal practice offices: client files first, legal libraries, heavy partner furniture and device wiping) |
+| 183 | pilates reformer disposal dubai | Cluster 03 | Published (added 2026-12-10, dated 2026-12-09, as ART-425 `pilates-reformer-disposal-dubai`; owns a single home reformer: resale thresholds, machine types, spring release, towers and lift planning) |
+| 184 | yoga mat and fitness accessory disposal dubai | Cluster 03 | Published (added 2026-12-10, dated 2026-12-09, as ART-426 `yoga-mat-and-fitness-accessory-disposal-dubai`; owns small home workout accessories sorted by material) |
+| 185 | artificial plant disposal dubai | Cluster 04 | Published (added 2026-12-10, dated 2026-12-09, as ART-427 `artificial-plant-disposal-dubai`; owns faux plants, trees, greenery walls and outdoor hedge panels) |
 
 ---
 

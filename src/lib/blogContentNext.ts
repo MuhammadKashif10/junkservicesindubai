@@ -29475,7 +29475,727 @@ export const lawFirmOfficeClearanceDubai: BlogPost = {
   ],
 };
 
+export const pilatesReformerDisposalDubai: BlogPost = {
+  slug: "pilates-reformer-disposal-dubai",
+  title: "Pilates Reformer Disposal in Dubai: Selling, Moving or Clearing a Home Machine",
+  excerpt:
+    "How to get rid of a home pilates reformer in Dubai: whether to sell it, how to release the springs and take it apart, and how to get it out of an apartment or villa.",
+  seoTitle: "Pilates Reformer Disposal Dubai | Home Machine Removal",
+  seoDescription:
+    "Getting rid of a home pilates reformer in Dubai? Check resale value, release the springs, remove the tower and plan a lift or villa collection safely.",
+  featuredImage: "/blog/pilates-reformer-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Wooden pilates reformer with a metal tower frame, hanging springs and a black strap in a white room with arched mirrors and a potted palm",
+  category: "Guides",
+  tags: [
+    "pilates reformer disposal Dubai",
+    "home fitness equipment removal",
+    "reformer resale",
+    "apartment equipment collection",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-09",
+  updatedAt: "2026-12-09",
+  intro:
+    "This guide explains how to get rid of a home pilates reformer in Dubai, from a folding apartment model to a full wooden machine with a tower. It covers when a reformer is worth selling, how to release the springs and take it apart safely, and how to get a long, heavy frame out of a tower apartment or a villa.",
+  quickAnswer:
+    "To dispose of a home pilates reformer in Dubai, first check whether it is worth selling, as working machines keep resale value. If not, release the spring tension, remove ropes, the footbar and any tower, measure the lift and doorways, and book a collection so the frame is carried out by two people, not dragged.",
+  body: [
+    { kind: "h2", text: "Sell, Pass On or Clear?" },
+    {
+      kind: "p",
+      spans: [
+        "Pilates reformers hold their value better than most home exercise equipment. A working machine with smooth wheels, firm upholstery and a full set of springs usually finds a buyer, especially in communities with a lot of home studios.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Worth selling",
+          text: "The carriage glides evenly, springs are not rusted or stretched, upholstery is intact and the ropes or straps are sound.",
+        },
+        {
+          label: "Worth passing on",
+          text: "The frame is solid but the springs or upholstery need replacing. A buyer handy with parts may still take it for free.",
+        },
+        {
+          label: "Clear it",
+          text: "The frame is cracked, the rails are bent, the wheels are seized or the wood has warped from damp.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "selling decluttered items", href: "/blog/selling-decluttered-items-dubai" },
+        " covers pricing and listing. If no buyer appears within a couple of weeks, it is usually time to book a collection instead.",
+      ],
+    },
+    { kind: "h2", text: "Home Reformer Types and What They Weigh" },
+    {
+      kind: "p",
+      spans: [
+        "Not every reformer comes out of a home the same way. The type decides how much dismantling is needed and how many people the carry takes.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Type", "What to expect", "How it usually leaves"],
+      rows: [
+        [
+          "Folding or foldable reformer",
+          "Lighter aluminium or steel frame that folds or stands upright",
+          "Folded and carried by two people, often in one piece",
+        ],
+        [
+          "Wooden studio-style reformer",
+          "Heavy hardwood frame over two metres long",
+          "Springs released, footbar and risers removed, carried flat",
+        ],
+        [
+          "Reformer with tower or half trapeze",
+          "Upright metal tower bolted to the frame",
+          "Tower unbolted first, then frame and tower carried separately",
+        ],
+        [
+          "Cadillac or full trapeze table",
+          "Large raised table with a four-post canopy frame",
+          "Dismantled into posts, bars and table before collection",
+        ],
+      ],
+      caption: "Most collections are slowed by an unremoved tower, not by the base frame.",
+    },
+    {
+      kind: "image",
+      src: "/blog/pilates-reformer-disposal-dubai-studio-reformers.webp",
+      alt: "Several wooden pilates reformers with black padded carriages, footbars and ropes lined up beside tall windows and a brick pillar",
+      caption: "Studio-grade wooden reformers are long and heavy, so plan the carry route before collection day.",
+    },
+    { kind: "h2", text: "Preparing a Reformer for Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Springs are the part that needs the most care. A reformer spring under tension can snap back when unhooked carelessly, so release each one with the carriage at rest and keep fingers clear of the hooks.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Push the carriage fully home so the springs are at their shortest.",
+        "Unhook each spring from the spring bar one at a time and lay it flat.",
+        "Remove the ropes, straps and handles, and coil them into a bag.",
+        "Take off the footbar, shoulder rests and any sitting box or jump board.",
+        "Unbolt the tower or trapeze frame and keep the bolts in a labelled bag.",
+        "Clear the carry route and protect door frames and lift walls.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A buyer will want every part, so keep springs, ropes and bolts with the machine if it is being sold. For a collection, they can go loose in a bag with the frame.",
+      ],
+    },
+    { kind: "h2", text: "Apartment Lifts, Villas and Carry Routes" },
+    {
+      kind: "p",
+      spans: [
+        "A full reformer is often longer than a passenger lift is deep. In towers in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", ",
+        { text: "JBR", href: "/areas/jbr" },
+        " and ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        ", book the service lift and measure its depth and door height before collection day.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villas in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " are usually easier, but a reformer kept in an upstairs room still needs a straight run down the staircase. Turning a two-metre frame on a tight landing is where most damage happens, so check the turn first and remove the footbar to save length.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Measure the lift depth, lift door width and every doorway on the route.",
+        "Book the service lift with building management for a set time.",
+        "Lay a blanket or cardboard on hard floors where the frame is set down.",
+        "Tell the collection team if the machine has a tower or trapeze.",
+      ],
+    },
+    { kind: "h2", text: "Where a Collected Reformer Goes" },
+    {
+      kind: "p",
+      spans: [
+        "A reformer is made of several materials, which shapes where each part ends up after collection. Metal rails, springs, towers and bolts go for scrap metal recovery. Hardwood frames are separated where possible, and upholstered carriages and padded rests go as general waste.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For a treadmill, bike or weight bench leaving at the same time, see our ",
+        { text: "gym equipment removal guide", href: "/blog/gym-equipment-removal-dubai" },
+        ". A full studio closing down is covered in our ",
+        {
+          text: "yoga and pilates studio clearance guide",
+          href: "/blog/yoga-and-pilates-studio-clearance-dubai",
+        },
+        ". To collect one machine from home, ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Working reformers keep resale value, so try selling before booking a collection.",
+    "Release springs one at a time with the carriage fully home.",
+    "Unbolt towers and remove the footbar so the frame fits lifts and stair turns.",
+    "Measure the service lift depth and book it before collection day.",
+    "Metal parts go for scrap recovery; upholstered parts usually go as general waste.",
+  ],
+  faqs: [
+    {
+      q: "Is it safe to unhook reformer springs myself?",
+      a: "Yes, if the carriage is pushed fully home first so the springs are at minimum tension. Unhook one at a time, keep fingers away from the hooks and lay each spring flat once it is free.",
+    },
+    {
+      q: "Can a folding reformer be collected without dismantling it?",
+      a: "Usually yes. Most folding or upright-storing reformers can be folded and carried by two people in one piece, as long as the lift and doorways are wide enough.",
+    },
+    {
+      q: "Do I need to keep the springs and ropes with the reformer?",
+      a: "Keep them with the machine if you are selling it, because a buyer needs a complete set. For a collection, bag them loosely with the frame so nothing is left behind in the flat.",
+    },
+    {
+      q: "Can you collect a reformer with a tower attached?",
+      a: "Yes, but the tower is best unbolted first. It makes the machine shorter and lighter to carry, and it avoids damage to ceilings, lifts and door frames on the way out.",
+    },
+    {
+      q: "Is an old reformer recyclable?",
+      a: "Partly. Steel and aluminium rails, springs and towers are recovered as scrap metal, while upholstered carriages and foam rests are usually disposed of as general waste.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A home reformer is easiest to get rid of when you decide early whether it will sell, then prepare it properly if it will not. Release the springs safely, take off the tower and footbar, and check the lift and stair turns. With that done, a collection takes minutes rather than a struggle.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of the reformer and the route out of your home, then WhatsApp Us or Call Now. We will collect it at a time that fits your building's service lift.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JBR", slug: "jbr" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+  ],
+  relatedArticles: [
+    "gym-equipment-removal-dubai",
+    "yoga-and-pilates-studio-clearance-dubai",
+    "selling-decluttered-items-dubai",
+  ],
+};
+
+export const yogaMatAndFitnessAccessoryDisposalDubai: BlogPost = {
+  slug: "yoga-mat-and-fitness-accessory-disposal-dubai",
+  title: "Yoga Mat and Fitness Accessory Disposal in Dubai",
+  excerpt:
+    "What to do with old yoga mats, blocks, foam rollers, resistance bands, small weights and other home workout accessories in Dubai: reuse, donation, recycling or disposal.",
+  seoTitle: "Yoga Mat & Fitness Accessory Disposal Dubai | Home Guide",
+  seoDescription:
+    "Clearing old yoga mats, blocks, foam rollers, bands and small weights in Dubai? See what can be reused, donated, recycled or collected, item by item.",
+  featuredImage: "/blog/yoga-mat-and-fitness-accessory-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Two grey yoga mats with cork blocks and folded towels laid on a dark floor in a minimal studio with a backlit circular wall panel",
+  category: "Guides",
+  tags: [
+    "yoga mat disposal Dubai",
+    "fitness accessory disposal",
+    "home workout equipment",
+    "recycling and donation Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-09",
+  updatedAt: "2026-12-09",
+  intro:
+    "This guide explains what to do with old yoga mats, blocks, foam rollers, resistance bands, kettlebells and other small workout accessories in a Dubai home. It sorts each item by material and condition, so you know what can be reused or donated, what can be recycled and what goes in a general collection.",
+  quickAnswer:
+    "In Dubai, clean and intact fitness accessories such as yoga blocks, small weights and kettlebells can be donated or sold, and metal weights can go for scrap. Worn yoga mats, foam rollers and perished resistance bands are mixed foam or rubber that general recycling rarely accepts, so they usually go in a general junk collection.",
+  body: [
+    { kind: "h2", text: "Why Fitness Accessories Pile Up" },
+    {
+      kind: "p",
+      spans: [
+        "Home workout gear builds up in small steps. A mat bought for one class, a set of bands for a programme, a foam roller after an injury and two sets of dumbbells from different years can fill a cupboard or balcony corner without anyone noticing.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai homes add their own pressure. Apartments in ",
+        { text: "JVC", href: "/areas/jvc" },
+        " and ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " have limited storage, and gear left on a balcony fades and cracks in the summer sun. Air-conditioned rooms with high humidity in the evenings also make foam mats and rubber bands break down faster.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Yoga mats, travel mats and thick exercise mats.",
+        "Cork and foam blocks, straps, bolsters and meditation cushions.",
+        "Foam rollers, massage balls and balance discs.",
+        "Resistance bands, loop bands and suspension straps.",
+        "Dumbbells, kettlebells, ankle weights and weight plates.",
+        "Skipping ropes, steppers, exercise balls and ab wheels.",
+      ],
+    },
+    { kind: "h2", text: "What Each Accessory Is Made Of" },
+    {
+      kind: "p",
+      spans: [
+        "Material decides where an accessory can go. Most of the soft items are mixed foams and rubbers that are hard to recycle, while the hard items are simpler.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Usual material", "Best route"],
+      rows: [
+        [
+          "Yoga mats",
+          "PVC, TPE, natural rubber or mixed foam",
+          "Reuse if intact; otherwise general collection",
+        ],
+        [
+          "Cork blocks",
+          "Natural cork",
+          "Donate if clean; otherwise general collection",
+        ],
+        [
+          "Foam blocks and rollers",
+          "EVA or polyethylene foam",
+          "Donate if firm and clean; otherwise general collection",
+        ],
+        [
+          "Resistance bands",
+          "Latex or rubber, sometimes with fabric",
+          "Reuse if elastic; bin once perished or split",
+        ],
+        [
+          "Dumbbells and kettlebells",
+          "Cast iron or steel, sometimes vinyl or rubber coated",
+          "Sell or donate; damaged ones go for scrap metal",
+        ],
+        [
+          "Exercise balls",
+          "PVC",
+          "Deflate and include in a general collection",
+        ],
+      ],
+      caption: "Hard metal items are the easiest to rehome or recover.",
+    },
+    {
+      kind: "image",
+      src: "/blog/yoga-mat-and-fitness-accessory-disposal-dubai-cork-blocks.webp",
+      alt: "Close-up of two cork yoga blocks stacked on a dark mat on a wooden deck in strong sunlight and shadow",
+      caption: "Natural cork blocks last for years and are often worth passing on when they are clean.",
+    },
+    { kind: "h2", text: "What Is Worth Donating or Selling" },
+    {
+      kind: "p",
+      spans: [
+        "Hard accessories in good condition are the easiest to rehome. Weights, kettlebells and solid blocks do not wear out quickly, and people setting up a home gym often look for them second-hand.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Good to pass on",
+          text: "Dumbbells, kettlebells and plates with no cracks, clean cork or firm foam blocks, unused bands still in packaging and steppers that sit level.",
+        },
+        {
+          label: "Check before passing on",
+          text: "Yoga mats and foam rollers. Offer them only if the surface is intact, they have been cleaned and they do not smell.",
+        },
+        {
+          label: "Do not pass on",
+          text: "Resistance bands with cracks or sticky patches, mats that flake or tear, and exercise balls that will not hold air.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "A band that has started to crack can snap during use, so it should never be donated. Our guide to ",
+        { text: "selling decluttered items", href: "/blog/selling-decluttered-items-dubai" },
+        " covers how to list weights and other items that still have value.",
+      ],
+    },
+    { kind: "h2", text: "Recycling and Collection Options" },
+    {
+      kind: "p",
+      spans: [
+        "Few fitness accessories go straight into home recycling bins. Mats and foam rollers are usually mixed or bonded materials that sorting lines do not accept, and putting them in a recycling bin contaminates the rest of the bin.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Pull out metal weights, plates and bars for sale, donation or scrap metal.",
+        "Set aside clean, intact blocks, mats and rollers to pass on.",
+        "Deflate exercise balls and roll up worn mats.",
+        "Remove batteries from electronic items such as massage guns or smart skipping ropes.",
+        "Bag the remaining soft items together for a general collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Massage guns, fitness trackers and electronic scales are e-waste and should be kept apart from the rest. Our guide to ",
+        { text: "plastic recycling", href: "/blog/plastic-recycling-dubai" },
+        " explains which hard plastics can be recycled and which cannot.",
+      ],
+    },
+    { kind: "h2", text: "Clearing a Home Gym Corner in One Go" },
+    {
+      kind: "p",
+      spans: [
+        "Accessories often leave at the same time as bigger equipment. A treadmill, bike or bench can be collected in the same visit as the bags of mats and bands, which saves booking two collections.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For larger machines, see our ",
+        { text: "gym equipment removal guide", href: "/blog/gym-equipment-removal-dubai" },
+        ". A home reformer is covered in our ",
+        { text: "pilates reformer disposal guide", href: "/blog/pilates-reformer-disposal-dubai" },
+        ". When everything is sorted, ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        " and the team will collect it all together.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Sort fitness accessories by material before deciding where they go.",
+    "Metal weights and kettlebells are easy to sell, donate or send for scrap.",
+    "Worn mats, foam rollers and perished bands rarely suit recycling bins.",
+    "Never pass on resistance bands with cracks or sticky patches.",
+    "Keep massage guns and fitness electronics apart as e-waste.",
+  ],
+  faqs: [
+    {
+      q: "Can I put an old yoga mat in a recycling bin in Dubai?",
+      a: "Usually not. Most yoga mats are made of PVC, TPE, rubber or mixed foam that household recycling does not accept, so a worn mat normally goes in a general collection instead.",
+    },
+    {
+      q: "Are old dumbbells worth anything?",
+      a: "Often yes. Cast iron and steel dumbbells and kettlebells resell well second-hand, and damaged ones can still go for scrap metal recovery rather than general waste.",
+    },
+    {
+      q: "How do I know if a resistance band is too worn to keep?",
+      a: "Stretch it gently and look for small cracks, sticky or chalky patches, or loss of stretch. Any of those means the band can snap in use and should be thrown away, not donated.",
+    },
+    {
+      q: "What should I do with a massage gun that no longer works?",
+      a: "Treat it as electronic waste. Remove or tape the battery terminals where possible, and keep it separate from mats and other soft items so it can go for e-waste recycling.",
+    },
+    {
+      q: "Can you collect a few bags of fitness accessories with other items?",
+      a: "Yes. Bags of mats, blocks and bands are usually added to a wider household collection along with furniture, appliances or larger gym equipment in the same visit.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Fitness accessories are easy to clear once they are sorted by material. Rehome the hard items, check the soft ones honestly, and keep electronics apart. Whatever is left can go in a single collection with the rest of your household clear-out.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of your sorted workout gear, then WhatsApp Us or Call Now. We can collect it with any larger items on the same visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "pilates-reformer-disposal-dubai",
+    "gym-equipment-removal-dubai",
+    "plastic-recycling-dubai",
+  ],
+};
+
+export const artificialPlantDisposalDubai: BlogPost = {
+  slug: "artificial-plant-disposal-dubai",
+  title: "Artificial Plant Disposal in Dubai: Faux Trees, Greenery and Planters",
+  excerpt:
+    "What to do with faded artificial plants, faux trees, fake grass panels and their pots in a Dubai home or office, and why most of them cannot go in recycling.",
+  seoTitle: "Artificial Plant Disposal Dubai | Faux Trees & Greenery",
+  seoDescription:
+    "Getting rid of artificial plants in Dubai? Learn how to handle faded faux trees, greenery walls and weighted pots, and what can be reused or collected.",
+  featuredImage: "/blog/artificial-plant-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Living room corner with a tall faux banana-leaf plant in a woven basket beside a white sofa and wooden niche shelves holding white vases",
+  category: "House Clearance",
+  tags: [
+    "artificial plant disposal Dubai",
+    "faux tree removal",
+    "home decor clear-out",
+    "office plant disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-09",
+  updatedAt: "2026-12-09",
+  intro:
+    "This guide explains how to get rid of artificial plants in Dubai, from small faux succulents to two-metre fake trees, greenery walls and weighted planters. It covers why most faux plants cannot be recycled, which ones are worth passing on, and how to prepare large pieces for collection from an apartment, villa or office.",
+  quickAnswer:
+    "Most artificial plants in Dubai cannot go in recycling, because they mix plastic leaves, wire stems, glue and weighted bases. Pass on clean, unfaded plants, separate reusable pots and baskets, remove cement or sand weights where you can, and include faded or broken faux plants in a general junk collection.",
+  body: [
+    { kind: "h2", text: "Why Artificial Plants Need Replacing" },
+    {
+      kind: "p",
+      spans: [
+        "Faux plants are sold as maintenance-free, but they do not last forever in Dubai. Strong sun through floor-to-ceiling windows fades green leaves to blue or grey, and dust settles into every fold.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "On balconies and terraces in ",
+        { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" },
+        " or ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", outdoor faux plants and hedge panels go brittle within a few summers. Indoors, a tired fake tree is often the first thing replaced when a living room is restyled.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Leaves faded, discoloured or sticky to the touch.",
+        "Stems bent, snapped or shedding leaves.",
+        "Dust that will no longer wash off.",
+        "Outdoor panels cracked or crumbling from UV damage.",
+        "A plant that no longer suits a new layout or colour scheme.",
+      ],
+    },
+    { kind: "h2", text: "What an Artificial Plant Is Made Of" },
+    {
+      kind: "p",
+      spans: [
+        "Most faux plants combine several materials that are glued or wired together. That mix is why they rarely fit any recycling stream.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Part", "Usual material", "What happens to it"],
+      rows: [
+        [
+          "Leaves and flowers",
+          "Polyester fabric, PVC or polyethylene",
+          "Usually general waste",
+        ],
+        [
+          "Stems and branches",
+          "Plastic over steel wire",
+          "General waste; hard to separate",
+        ],
+        [
+          "Tree trunks",
+          "Real wood, plastic or wrapped foam",
+          "General waste unless solid wood",
+        ],
+        [
+          "Base weight",
+          "Cement, plaster, sand or stones in a plastic pot",
+          "Removed where possible; heavy for collection",
+        ],
+        [
+          "Decorative pot or basket",
+          "Ceramic, metal, seagrass or rattan",
+          "Often reusable on its own",
+        ],
+      ],
+      caption: "The decorative pot is usually the most reusable part of a faux plant.",
+    },
+    { kind: "h2", text: "What Is Worth Passing On" },
+    {
+      kind: "p",
+      spans: [
+        "A faux plant that still looks real has a second life. Offices, cafes, event decorators and new tenants furnishing a flat often take clean, unfaded plants, especially larger trees that cost a lot new.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Pass on",
+          text: "Plants with even colour, firm stems, no missing leaves and no sticky residue, after a gentle wipe or shower rinse.",
+        },
+        {
+          label: "Keep the pot, clear the plant",
+          text: "Faded plants sitting in good ceramic pots, metal planters or woven baskets. Lift the plant out and keep the container.",
+        },
+        {
+          label: "Clear completely",
+          text: "Sun-bleached outdoor greenery, crumbling hedge panels and plants with snapped trunks or missing branches.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Pots and planters have their own routes, set out in our ",
+        { text: "plant pot and planter disposal guide", href: "/blog/plant-pot-and-planter-disposal-dubai" },
+        ". Vases, ornaments and other decorative pieces cleared at the same time are covered in our ",
+        { text: "home decor and ornament disposal guide", href: "/blog/home-decor-and-ornament-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Large Faux Trees, Greenery Walls and Outdoor Panels" },
+    {
+      kind: "p",
+      spans: [
+        "Tall faux trees and greenery walls are the items that need planning. A two-metre olive or palm tree is awkward in a passenger lift, and many sit in a pot filled with cement to stop them tipping.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/artificial-plant-disposal-dubai-garden-greenery.webp",
+      alt: "Green trees and a gravel driveway seen through an arched stone gateway with a black iron gate, framed by a blurred iron scroll in the foreground",
+      caption: "Outdoor greenery panels and faux hedges near gates and terraces fade fastest in the sun.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Lift the tree out of its decorative pot, and keep the pot if it is reusable.",
+        "Bend or fold long branches inward, or snip them off to shorten the tree.",
+        "Leave cement-weighted bases intact unless they come out easily; mention them when booking.",
+        "Unclip greenery wall tiles from their frame and stack them flat.",
+        "Unscrew outdoor hedge panels from balcony rails or fences, keeping fixings for the landlord.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Real garden waste from villa gardens in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " or ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " follows a different route, explained in our ",
+        { text: "garden waste removal guide", href: "/blog/garden-waste-removal-dubai" },
+        ". Faux plants are collected as general household junk.",
+      ],
+    },
+    { kind: "h2", text: "Clearing Faux Plants From an Office or Restyled Home" },
+    {
+      kind: "p",
+      spans: [
+        "Offices and receptions often replace a whole set of faux plants at once during a refresh. Count them, note which have weighted pots and group them near the exit, so the collection team can load them quickly without walking the floor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In a home, faux plants are often cleared during a wider living room restyle. Our guide to ",
+        { text: "decluttering a living room", href: "/blog/decluttering-a-living-room-dubai" },
+        " covers the rest of the room. When everything is grouped, ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Most artificial plants mix plastic, wire, glue and weights, so they rarely suit recycling.",
+    "Clean, unfaded faux plants can be passed on to offices, cafes or new tenants.",
+    "Keep good ceramic pots, metal planters and baskets for reuse.",
+    "Fold or trim large faux trees and mention cement-weighted bases when booking.",
+    "Unscrew outdoor hedge panels and keep the fixings for the landlord.",
+  ],
+  faqs: [
+    {
+      q: "Can artificial plants be recycled in Dubai?",
+      a: "Usually not. Faux plants combine plastic or fabric leaves, wire stems, glue and weighted bases that recycling lines cannot separate, so faded or broken ones normally go in a general collection.",
+    },
+    {
+      q: "How do I get a tall fake tree into a lift?",
+      a: "Lift it out of its decorative pot, then fold or trim the longest branches inward. Most faux trees bend at the wire stems, which shortens them enough for a service lift.",
+    },
+    {
+      q: "What should I do with the cement in a faux plant pot?",
+      a: "If it lifts out easily, separate it from the pot. If it is bonded to a plastic liner, leave it in place and mention the weight when booking so the crew can carry it safely.",
+    },
+    {
+      q: "Can I donate artificial plants?",
+      a: "Yes, if they still look real. Clean, unfaded plants with firm stems are often taken by offices, cafes, event decorators and people furnishing a new apartment.",
+    },
+    {
+      q: "Are outdoor artificial hedge panels collected as well?",
+      a: "Yes, once they are unscrewed from balcony rails, fences or frames and stacked flat. Keep the fixings, as landlords often expect rails returned without damage.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Artificial plants are simple to clear once you accept that most cannot be recycled. Pass on the ones that still look real, keep the good pots, and prepare large trees and outdoor panels so they fit through doors and lifts. The rest can go in one tidy collection.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send a photo of the plants, pots and any weighted bases, then WhatsApp Us or Call Now. We can collect them with other household items on the same visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "plant-pot-and-planter-disposal-dubai",
+    "home-decor-and-ornament-disposal-dubai",
+    "decluttering-a-living-room-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  pilatesReformerDisposalDubai,
+  yogaMatAndFitnessAccessoryDisposalDubai,
+  artificialPlantDisposalDubai,
   yogaAndPilatesStudioClearanceDubai,
   photographyStudioClearanceDubai,
   lawFirmOfficeClearanceDubai,

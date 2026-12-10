@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 424               |
-| Published Articles                                         | 424               |
+| Total Articles                                             | 427               |
+| Published Articles                                         | 427               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -474,6 +474,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-422 | yoga and pilates studio clearance dubai | yoga-and-pilates-studio-clearance-dubai | C05 (supplementary) | Published | 2026-12-10 | 2026-12-10 | 938 |
 | ART-423 | photography studio clearance dubai | photography-studio-clearance-dubai | C05 (supplementary) | Published | 2026-12-10 | 2026-12-10 | 799 |
 | ART-424 | law firm office clearance dubai | law-firm-office-clearance-dubai | C05 (supplementary) | Published | 2026-12-10 | 2026-12-10 | 907 |
+| ART-425 | pilates reformer disposal dubai | pilates-reformer-disposal-dubai | C03 (supplementary) | Published | 2026-12-09 | 2026-12-09 | 916 |
+| ART-426 | yoga mat and fitness accessory disposal dubai | yoga-mat-and-fitness-accessory-disposal-dubai | C03 (supplementary) | Published | 2026-12-09 | 2026-12-09 | 860 |
+| ART-427 | artificial plant disposal dubai | artificial-plant-disposal-dubai | C04 (supplementary) | Published | 2026-12-09 | 2026-12-09 | 839 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13552,6 +13555,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-424 Inline | Law book on a desk under loose papers | Priority 2, Pexels `8731036` | `public/blog/law-firm-office-clearance-dubai-law-book-and-papers.webp` | Brown hardback book titled The Law with a gold scales-of-justice emblem lying on a wooden desk beneath loose white papers | `law-firm-office-clearance-dubai-law-book-and-papers.webp` |
 
 **QA Gate Result (§42) — ART-422/423/424:** see the 2026-12-10 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-425 — pilates-reformer-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | pilates reformer disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/pilates-reformer-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-09 |
+| Last Updated Date | 2026-12-09 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/pilates-reformer-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential item topic. "Reformer" appeared only in ART-422 (studio clearance). Owns a single home machine: sell/pass-on/clear thresholds, folding vs. wooden vs. tower vs. cadillac types, safe spring release, unbolting towers, lift depth and stair-turn planning, and where metal, wood and upholstered parts go. Studio closures stay with ART-422; treadmills and benches with `gym-equipment-removal-dubai`. `publishedAt` 2026-12-09 was set at the owner's explicit instruction ("use the date of 09/12/26"), although the articles were written on 2026-12-10; this is a deliberate owner override of `ARTICLE_STANDARDS.md` §35. |
+
+### ART-426 — yoga-mat-and-fitness-accessory-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | yoga mat and fitness accessory disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/yoga-mat-and-fitness-accessory-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-09 |
+| Last Updated Date | 2026-12-09 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/yoga-mat-and-fitness-accessory-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential item topic ("foam roller" and "resistance band" had 0 hits; "yoga mat" only passing mentions). Owns small home workout accessories sorted by material: mats, blocks, rollers, bands, weights, exercise balls, the do-not-donate rule for cracked bands, scrap routes for metal weights and e-waste separation for massage guns. `publishedAt` 2026-12-09 was set at the owner's explicit instruction ("use the date of 09/12/26"), although the articles were written on 2026-12-10; this is a deliberate owner override of `ARTICLE_STANDARDS.md` §35. |
+
+### ART-427 — artificial-plant-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | artificial plant disposal dubai |
+| Topic Cluster | Cluster 04, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/artificial-plant-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-09 |
+| Last Updated Date | 2026-12-09 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/artificial-plant-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential/office item topic ("artificial plant" 1 passing hit, "faux plant" 0). Owns faux plants, trees, greenery walls and outdoor hedge panels: why mixed materials rarely recycle, pass-on vs. keep-the-pot vs. clear, folding tall trees for lifts, cement-weighted bases and unscrewing balcony panels. Real pots stay with `plant-pot-and-planter-disposal-dubai`; real garden waste with `garden-waste-removal-dubai`. `publishedAt` 2026-12-09 was set at the owner's explicit instruction ("use the date of 09/12/26"), although the articles were written on 2026-12-10; this is a deliberate owner override of `ARTICLE_STANDARDS.md` §35. |
+
+**Images — ART-425/426/427 (dated 2026-12-09, written 2026-12-10):** Six images total (1 featured + 1 inline per article), all from local resources per the owner's instruction ("use the images from available resources"); nothing new was downloaded. Four were unused Pexels photos already downloaded and licence-checked in the ART-422–424 session (Pexels License, free for commercial use; IDs checked against all recorded IDs, no exact or within-200 match). One was the last unused Pexels photo in `scratch/`. One (ART-427 inline) is the Unsplash photo `photo-1498682172928-03b6de6f4660` previously recorded as ART-039 Inline 2 but no longer referenced by any article, chosen by the owner as a "loosely relevant local image". All re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-425 Featured | Wooden reformer with metal tower and springs | Local, Pexels `25599821` | `public/blog/pilates-reformer-disposal-dubai-featured.webp` | Wooden pilates reformer with a metal tower frame, hanging springs and a black strap in a white room with arched mirrors and a potted palm | `pilates-reformer-disposal-dubai-featured.webp` |
+| ART-425 Inline | Row of wooden studio reformers by tall windows | Local, Pexels `11036673` | `public/blog/pilates-reformer-disposal-dubai-studio-reformers.webp` | Several wooden pilates reformers with black padded carriages, footbars and ropes lined up beside tall windows and a brick pillar | `pilates-reformer-disposal-dubai-studio-reformers.webp` |
+| ART-426 Featured | Two yoga mats with cork blocks in a minimal studio | Local, Pexels `35215418` | `public/blog/yoga-mat-and-fitness-accessory-disposal-dubai-featured.webp` | Two grey yoga mats with cork blocks and folded towels laid on a dark floor in a minimal studio with a backlit circular wall panel | `yoga-mat-and-fitness-accessory-disposal-dubai-featured.webp` |
+| ART-426 Inline | Two cork yoga blocks in sunlight | Local, Pexels `6752163` | `public/blog/yoga-mat-and-fitness-accessory-disposal-dubai-cork-blocks.webp` | Close-up of two cork yoga blocks stacked on a dark mat on a wooden deck in strong sunlight and shadow | `yoga-mat-and-fitness-accessory-disposal-dubai-cork-blocks.webp` |
+| ART-427 Featured | Faux banana-leaf plant in a woven basket in a living room | Local, Pexels `11101370` (`scratch/`) | `public/blog/artificial-plant-disposal-dubai-featured.webp` | Living room corner with a tall faux banana-leaf plant in a woven basket beside a white sofa and wooden niche shelves holding white vases | `artificial-plant-disposal-dubai-featured.webp` |
+| ART-427 Inline | Greenery through an arched gateway with an iron gate | Local, Unsplash `photo-1498682172928-03b6de6f4660` (formerly ART-039, now unreferenced) | `public/blog/artificial-plant-disposal-dubai-garden-greenery.webp` | Green trees and a gravel driveway seen through an arched stone gateway with a black iron gate, framed by a blurred iron scroll in the foreground | `artificial-plant-disposal-dubai-garden-greenery.webp` |
+
+**QA Gate Result (§42) — ART-425/426/427:** see the 2026-12-10 (second batch) sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 
