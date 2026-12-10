@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 421               |
-| Published Articles                                         | 421               |
+| Total Articles                                             | 424               |
+| Published Articles                                         | 424               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -471,6 +471,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-419 | childcare centre clearance dubai | childcare-centre-clearance-dubai | C05 (supplementary) | Published | 2026-12-08 | 2026-12-08 | 1,114 |
 | ART-420 | tuition and training centre clearance dubai | tuition-and-training-centre-clearance-dubai | C05 (supplementary) | Published | 2026-12-08 | 2026-12-08 | 991 |
 | ART-421 | soft play and kids activity centre clearance dubai | soft-play-and-kids-activity-centre-clearance-dubai | C05 (supplementary) | Published | 2026-12-08 | 2026-12-08 | 1,036 |
+| ART-422 | yoga and pilates studio clearance dubai | yoga-and-pilates-studio-clearance-dubai | C05 (supplementary) | Published | 2026-12-10 | 2026-12-10 | 938 |
+| ART-423 | photography studio clearance dubai | photography-studio-clearance-dubai | C05 (supplementary) | Published | 2026-12-10 | 2026-12-10 | 799 |
+| ART-424 | law firm office clearance dubai | law-firm-office-clearance-dubai | C05 (supplementary) | Published | 2026-12-10 | 2026-12-10 | 907 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13488,6 +13491,67 @@ Mechanical results: 0 em dashes across all three articles, 0 §17 banned words o
 Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` and `px-27813879.jpg` (third-party brand names and logos visible), and the unreferenced truck/banner PNGs in `public/blog/` (another company's branding).
 
 **QA Gate Result (§42) — ART-419/420/421:** see the 2026-12-08 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-422 — yoga-and-pilates-studio-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | yoga and pilates studio clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/yoga-and-pilates-studio-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-10 |
+| Last Updated Date | 2026-12-10 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/yoga-and-pilates-studio-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("pilates", "reformer" and "yoga studio" had 0 hits; "yoga mat" 1 passing mention). Owns boutique yoga, pilates and barre studios: selling vs. stripping reformers (spring release, towers, footbars), mat and prop hygiene thresholds, unscrewed vs. bonded mirrors, lockers and changing rooms, and podium/mall/villa access. Heavy gym machines stay with `gym-equipment-removal-dubai`; treatment rooms with `salon-and-spa-clearance-dubai`. |
+
+### ART-423 — photography-studio-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | photography studio clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/photography-studio-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-10 |
+| Last Updated Date | 2026-12-10 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/photography-studio-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("photography studio", "light stand" and "softbox" had 0 hits; "backdrop" 2 passing mentions). Owns photo, video and podcast studios: selling camera and lighting gear first, reuse thresholds for stands, modifiers and backdrops, cutting and recycling paper rolls, dismantling freestanding sets (built cyclorama walls scoped out as fit-out), wiping drives holding client shoots, and warehouse/media-zone access. |
+
+### ART-424 — law-firm-office-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | law firm office clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/law-firm-office-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-10 |
+| Last Updated Date | 2026-12-10 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/law-firm-office-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("law firm" had 0 hits). Owns legal practice offices: client files and privileged documents handled first (keep/transfer/certified destruction under the firm's own obligations, with no retention periods asserted), drawer-by-drawer checks for stray papers, legal library sorting by edition and annotation, heavy partner desks and fireproof cabinets, and wiping printers, scanners and dictation devices. General closure steps stay with `office-clearance-after-business-closure-dubai`; device methods with `data-destruction-office-electronics-dubai`. |
+
+**Images — ART-422/423/424 (2026-12-10):** Six images total (1 featured + 1 inline per article). The local unused pool was exhausted (the only clean unused file, `sofaremoval.png`, is already ART-288's featured source), so with the owner's approval this session used Priority 2: new Pexels photos (Pexels License, free for commercial use, no attribution required). IDs were found via `WebSearch` restricted to pexels.com, checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com` (allowed for this session via a new personal environment), viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84). Two softbox photos (`28772530`, `7383648`) were rejected for a visible equipment brand logo.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-422 Featured | Row of pilates reformers in a bright studio | Priority 2, Pexels `36833354` | `public/blog/yoga-and-pilates-studio-clearance-dubai-featured.webp` | Row of pilates reformer machines with black padded carriages and metal frames lined up in a bright studio with tall white columns | `yoga-and-pilates-studio-clearance-dubai-featured.webp` |
+| ART-422 Inline | Rolled blanket on a yoga mat on a wooden floor | Priority 2, Pexels `38470685` | `public/blog/yoga-and-pilates-studio-clearance-dubai-mat-on-floor.webp` | Rolled dark blanket resting on a pink yoga mat on a pale wooden studio floor in front of sheer cream curtains | `yoga-and-pilates-studio-clearance-dubai-mat-on-floor.webp` |
+| ART-423 Featured | Paper backdrop beside an umbrella light | Priority 2, Pexels `6989087` | `public/blog/photography-studio-clearance-dubai-featured.webp` | Photography studio with a pale olive paper backdrop hanging to the floor beside a large black umbrella light on a metal stand | `photography-studio-clearance-dubai-featured.webp` |
+| ART-423 Inline | Light stands, tripod, softbox and laptop stool | Priority 2, Pexels `2388569` | `public/blog/photography-studio-clearance-dubai-light-stands.webp` | White studio with a laptop on a tall metal stool beside a camera on a tripod, a C-stand and a black octagonal softbox on a light stand | `photography-studio-clearance-dubai-light-stands.webp` |
+| ART-424 Featured | Dark bookcase of hardback legal volumes | Priority 2, Pexels `6077089` | `public/blog/law-firm-office-clearance-dubai-featured.webp` | Dark wooden bookcase filled floor to ceiling with rows of hardback legal and reference volumes in red, blue and brown bindings | `law-firm-office-clearance-dubai-featured.webp` |
+| ART-424 Inline | Law book on a desk under loose papers | Priority 2, Pexels `8731036` | `public/blog/law-firm-office-clearance-dubai-law-book-and-papers.webp` | Brown hardback book titled The Law with a gold scales-of-justice emblem lying on a wooden desk beneath loose white papers | `law-firm-office-clearance-dubai-law-book-and-papers.webp` |
+
+**QA Gate Result (§42) — ART-422/423/424:** see the 2026-12-10 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

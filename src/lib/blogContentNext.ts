@@ -28744,7 +28744,741 @@ export const softPlayAndKidsActivityCentreClearanceDubai: BlogPost = {
   ],
 };
 
+export const yogaAndPilatesStudioClearanceDubai: BlogPost = {
+  slug: "yoga-and-pilates-studio-clearance-dubai",
+  title: "Yoga and Pilates Studio Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai yoga or pilates studio at closure, relocation or refit: reformer machines, mats and props, wall mirrors, lockers, retail stock and reception furniture.",
+  seoTitle: "Yoga & Pilates Studio Clearance Dubai | Reformers & Mats",
+  seoDescription:
+    "Clearing a Dubai yoga or pilates studio? Sort reformers, mats and props, plan mirror and locker removal, and book one collection around building access.",
+  featuredImage: "/blog/yoga-and-pilates-studio-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Row of pilates reformer machines with black padded carriages and metal frames lined up in a bright studio with tall white columns",
+  category: "Commercial Junk Removal",
+  tags: [
+    "yoga studio clearance Dubai",
+    "pilates reformer removal Dubai",
+    "fitness studio clear-out",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-10",
+  updatedAt: "2026-12-10",
+  intro:
+    "This guide covers clearing a boutique yoga, pilates or barre studio in Dubai when it closes, moves or replaces equipment. It explains how to handle reformer machines, mats and props, wall mirrors, lockers and retail stock, and how to plan collection from a podium unit, a mall or a converted villa.",
+  quickAnswer:
+    "To clear a yoga or pilates studio in Dubai, decide first which reformers and props will be sold, moved or cleared, then have springs released and machines folded or split for transport. Bag worn mats and props, unscrew mirrors and lockers, empty retail stock, and book one collection slot with building management or the landlord.",
+  body: [
+    { kind: "h2", text: "What a Studio Clearance Usually Includes" },
+    {
+      kind: "p",
+      spans: [
+        "A boutique studio looks sparse, but it holds more than the open floor suggests. Reformers, towers and chairs are heavy and long, while mats, blocks, bolsters and blankets add up to dozens of bags once a full class set is counted.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai studios tend to sit in a few kinds of building. Many rent podium or ground-floor units in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ", ",
+        { text: "JLT", href: "/areas/jlt" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", while others run from converted villas along ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ". The building type decides whether the crew uses a loading bay, a goods lift or a front door and driveway.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Pilates reformers, towers, wunda chairs and ladder barrels.",
+        "Yoga mats, blocks, straps, bolsters, blankets and meditation cushions.",
+        "Freestanding mirrors and wall mirrors once they are unscrewed.",
+        "Lockers, shoe racks, benches and changing-room furniture.",
+        "Reception desks, retail shelving and unsold clothing or accessories.",
+        "Sound systems, heaters, fans and dehumidifiers.",
+      ],
+    },
+    { kind: "h2", text: "Reformers and Studio Machines" },
+    {
+      kind: "p",
+      spans: [
+        "A reformer is a long, heavy frame with a sliding carriage, springs and ropes. Most models can be moved in one piece through a wide door, but tight podium corridors and small goods lifts often mean the footbar, risers or tower frame have to come off first.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell or move",
+          text: "Machines in working order with intact upholstery, smooth carriages and current springs. Studio-grade reformers keep resale value, so list them before booking a clearance.",
+        },
+        {
+          label: "Strip before collection",
+          text: "Release spring tension, remove loose ropes and handles, and take off towers or risers so the frame fits the lift and the vehicle.",
+        },
+        {
+          label: "Clear as scrap",
+          text: "Frames with cracked carriages, torn padding or seized wheels. Metal and wood parts are separated where possible after collection.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Treadmills, bikes and weight racks from a larger fitness space follow the same logic as in our ",
+        { text: "gym equipment removal guide", href: "/blog/gym-equipment-removal-dubai" },
+        ". This article covers the lighter, prop-heavy contents of a yoga or pilates room.",
+      ],
+    },
+    { kind: "h2", text: "Mats, Props and Soft Items" },
+    {
+      kind: "p",
+      spans: [
+        "Studio mats and props wear out faster than members notice. Sweat, cleaning sprays and Dubai's air-conditioned humidity break down foam and rubber, so a mat that looks fine rolled up often sheds or smells once it is opened.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/yoga-and-pilates-studio-clearance-dubai-mat-on-floor.webp",
+      alt: "Rolled dark blanket resting on a pink yoga mat on a pale wooden studio floor in front of sheer cream curtains",
+      caption: "Check mats and blankets one by one before deciding what can be passed on.",
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Pass on when", "Clear when"],
+      rows: [
+        [
+          "Yoga mats",
+          "Surface is intact and grip is still even",
+          "Foam is flaking, torn or smells after cleaning",
+        ],
+        [
+          "Cork and foam blocks",
+          "Edges are firm and clean",
+          "Corners are crumbling or stained",
+        ],
+        [
+          "Bolsters and cushions",
+          "Covers are washable and filling is even",
+          "Covers are stained or the filling has clumped",
+        ],
+        [
+          "Straps, rings and small balls",
+          "Buckles and seams are sound",
+          "Stitching has failed or the rubber has perished",
+        ],
+        [
+          "Blankets",
+          "Laundered and free of holes",
+          "Worn thin or stained",
+        ],
+      ],
+      caption: "Hygiene matters as much as wear for items members lie on.",
+    },
+    { kind: "h2", text: "Mirrors, Lockers and Changing Rooms" },
+    {
+      kind: "p",
+      spans: [
+        "Large studio mirrors are often screwed or bonded to the wall. Unscrewed mirrors can be wrapped and collected, but bonded mirrors and mirror walls are part of the fit-out and need a contractor. Our ",
+        { text: "mirror and glass furniture disposal guide", href: "/blog/mirror-and-glass-furniture-disposal-dubai" },
+        " explains how loose glass is carried safely.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Empty every locker and check lost property before the clearance day.",
+        "Unbolt lockers and benches fixed to walls, keeping the screws for the landlord.",
+        "Remove hairdryers, toiletries and towels from changing rooms.",
+        "Leave fixed showers, basins and vanity units for the fit-out contractor.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Agree the last class date and tell members when to collect personal items.",
+        "List reformers and good-condition props for sale or transfer to another studio.",
+        "Release springs and remove towers, footbars and loose fittings from machines being cleared.",
+        "Bag mats, blocks and soft items, and stack retail stock in labelled cartons.",
+        "Book the goods lift, loading bay or driveway slot with building management or the landlord.",
+        "Schedule one collection once machines are stripped and everything else is grouped.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Studios in malls usually have to clear outside trading hours through the service corridor. Studios in towers in ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " or Business Bay often need a move-out permit and a booked lift. Send photos of the studio floor, the machines and the route out when you ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ", so the crew brings enough hands for long reformer frames.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Sell working reformers before booking a clearance, as they keep resale value.",
+    "Release springs and remove towers or risers so machines fit lifts and vehicles.",
+    "Check mats and props for hygiene as well as wear before passing them on.",
+    "Unscrewed mirrors and lockers can be collected; bonded mirror walls are fit-out.",
+    "Book lift, loading bay or out-of-hours mall slots before the last class day.",
+  ],
+  faqs: [
+    {
+      q: "Can a pilates reformer go in a standard service lift?",
+      a: "Often, but not always. A reformer is usually longer than two metres, so measure the lift depth and the corridor turns first. Removing the footbar, risers or tower frame usually makes it fit.",
+    },
+    {
+      q: "Are old yoga mats recyclable in Dubai?",
+      a: "Rarely, because most mats are made of mixed foam, rubber or PVC that general recycling streams do not accept. Mats in good condition can be passed on, and worn ones are usually collected for disposal.",
+    },
+    {
+      q: "Who removes mirrors glued to the studio wall?",
+      a: "A fit-out or strip-out contractor. Junk removal crews collect freestanding mirrors and wall mirrors that have already been unscrewed, but bonded mirror walls are part of the interior fit-out.",
+    },
+    {
+      q: "Can you collect studio equipment from a villa-based studio?",
+      a: "Yes. Villa studios usually allow loading from the driveway, which makes long machines easier to carry, though narrow internal doors may still mean taking towers and footbars off first.",
+    },
+    {
+      q: "What should we do with unsold retail stock when the studio closes?",
+      a: "Return what suppliers will take back, sell or donate what is new and labelled, and box the rest separately from mats and props so it can be sorted for donation, recycling or disposal.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A studio clearance comes down to three decisions: which machines are worth selling, which mats and props are clean enough to pass on, and which fixtures belong to the landlord. Once those are settled and machines are stripped for transport, the collection is a single, planned visit. For treatment rooms and beauty spaces, our ",
+      { text: "salon and spa clearance guide", href: "/blog/salon-and-spa-clearance-dubai" },
+      " covers a similar job.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the studio floor, machines and access route, then WhatsApp Us or Call Now. Our team will schedule a collection around your last class and your building's lift times.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "gym-equipment-removal-dubai",
+    "salon-and-spa-clearance-dubai",
+    "mirror-and-glass-furniture-disposal-dubai",
+  ],
+};
+
+export const photographyStudioClearanceDubai: BlogPost = {
+  slug: "photography-studio-clearance-dubai",
+  title: "Photography Studio Clearance Dubai: Backdrops, Lights and Props",
+  excerpt:
+    "A practical guide to clearing a Dubai photography or video studio: paper and fabric backdrops, light stands and modifiers, props, sets, editing stations and stock.",
+  seoTitle: "Photography Studio Clearance Dubai | Backdrops & Lights",
+  seoDescription:
+    "Clear a Dubai photo or video studio by sorting backdrops, light stands, props and sets, wiping editing drives and booking one collection for the rest.",
+  featuredImage: "/blog/photography-studio-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Photography studio with a pale olive paper backdrop hanging to the floor beside a large black umbrella light on a metal stand",
+  category: "Commercial Junk Removal",
+  tags: [
+    "photography studio clearance Dubai",
+    "video studio clear-out",
+    "backdrop and prop disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-10",
+  updatedAt: "2026-12-10",
+  intro:
+    "This guide explains how to clear a photography, video or podcast studio in Dubai when it closes, moves or changes its sets. It covers backdrops, light stands and modifiers, props and built sets, editing stations and client media, and how to plan collection from a warehouse unit or a media-zone building.",
+  quickAnswer:
+    "To clear a photography studio in Dubai, separate working camera and lighting gear for sale from worn backdrops, broken stands and old props. Collapse stands, roll or cut paper backdrops, dismantle freestanding sets, wipe editing drives that hold client files, and book one collection with the warehouse landlord or building management.",
+  body: [
+    { kind: "h2", text: "What a Studio Clearance Covers" },
+    {
+      kind: "p",
+      spans: [
+        "A working studio fills up quietly. Every shoot leaves a prop, a roll of paper or a set piece behind, and after a few years the storage corner holds more than the shooting floor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In Dubai, studios cluster in a few places. Warehouse units in Al Quoz give high ceilings and roller-shutter access, while media-zone buildings in ",
+        { text: "Dubai Production City", href: "/areas/dubai-production-city" },
+        " and ",
+        { text: "Dubai Design District", href: "/areas/dubai-design-district" },
+        " usually mean a loading bay and a goods lift. Smaller portrait and product studios also run from offices in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ".",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Paper rolls, muslin and vinyl backdrops, and backdrop support stands.",
+        "Light stands, booms, C-stands and sandbags.",
+        "Softboxes, umbrellas, reflectors and diffusion frames.",
+        "Props, furniture used on sets, and freestanding set flats.",
+        "Editing desks, monitors, hard drives and tethering laptops.",
+        "Clothing rails, make-up stations and client seating.",
+      ],
+    },
+    { kind: "h2", text: "Sort Gear Into Sell, Keep and Clear" },
+    {
+      kind: "p",
+      spans: [
+        "Camera bodies, lenses and working strobes hold resale value, and photographers in Dubai buy and sell them actively. Pull that kit out first, along with anything rented or borrowed that has to go back to its owner.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Reusable when", "Clear when"],
+      rows: [
+        [
+          "Light stands and C-stands",
+          "Legs lock firmly and sections slide freely",
+          "Knuckles are stripped or legs are bent",
+        ],
+        [
+          "Softboxes and umbrellas",
+          "Fabric is clean and ribs are straight",
+          "Fabric is torn or ribs are snapped",
+        ],
+        [
+          "Paper backdrops",
+          "The roll is clean beyond the first few metres",
+          "Creased, scuffed or water-marked throughout",
+        ],
+        [
+          "Fabric and vinyl backdrops",
+          "No mould, tears or permanent creases",
+          "Stained, torn or musty from storage",
+        ],
+        [
+          "Props and set furniture",
+          "Sound, clean and still on-trend for shoots",
+          "Damaged, dated or made for one campaign",
+        ],
+      ],
+      caption: "Working lighting gear often resells; worn backdrops and one-off props rarely do.",
+    },
+    {
+      kind: "image",
+      src: "/blog/photography-studio-clearance-dubai-light-stands.webp",
+      alt: "White studio with a laptop on a tall metal stool beside a camera on a tripod, a C-stand and a black octagonal softbox on a light stand",
+      caption: "Collapse stands and remove modifiers so they pack flat for collection.",
+    },
+    { kind: "h2", text: "Backdrops, Sets and Props" },
+    {
+      kind: "p",
+      spans: [
+        "Backdrops and sets take most of the space on a collection truck. Rolled paper is long but light, and freestanding set flats are wide panels that need to be carried flat through doors.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Paper rolls",
+          text: "Cut off and bin the used section, keep clean rolls for another studio, and send clean offcuts for paper recycling.",
+        },
+        {
+          label: "Freestanding sets",
+          text: "Unscrew flats, platforms and set furniture into panels and stack them near the exit.",
+        },
+        {
+          label: "Fixed cyclorama walls",
+          text: "A built curved cove wall is part of the fit-out. It goes to a contractor, not a removal crew.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Easels, canvases and art supplies from a mixed studio follow our ",
+        { text: "artist easel disposal guide", href: "/blog/artist-easel-disposal-dubai" },
+        ". Clean paper offcuts and cardboard packaging can go through the routes in our ",
+        { text: "paper recycling guide", href: "/blog/paper-recycling-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Editing Stations and Client Files" },
+    {
+      kind: "p",
+      spans: [
+        "Studio drives and laptops often hold years of client shoots, including portraits of people who never agreed to have them shared. Back up what you must keep, then wipe or destroy every drive before it leaves the building.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        {
+          text: "data destruction for office electronics",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " explains the options. Once drives are dealt with, monitors, computers and broken lighting heads can go together for e-waste recycling.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Pull out camera gear, rented kit and anything going to resale.",
+        "Collapse stands, fold modifiers and remove sandbags.",
+        "Roll or cut backdrops, and dismantle freestanding sets into flat panels.",
+        "Back up and wipe editing drives, laptops and memory cards.",
+        "Book the roller-shutter, loading bay or goods lift slot with the landlord.",
+        "Schedule one collection for the remaining contents.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the shooting floor, the prop store and the loading point when you ",
+        { text: "arrange collection through our junk removal service", href: "/services/junk-removal-dubai" },
+        ". The crew can then bring the right truck for long paper rolls and wide set panels.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Sell camera bodies, lenses and working strobes before booking a clearance.",
+    "Collapse stands and fold modifiers so lighting gear packs flat.",
+    "Cut used sections off paper backdrops and recycle clean offcuts.",
+    "Dismantle freestanding sets; built cyclorama walls belong to a contractor.",
+    "Wipe every drive that holds client shoots before it leaves the studio.",
+  ],
+  faqs: [
+    {
+      q: "Can old paper backdrops be recycled in Dubai?",
+      a: "Clean paper backdrop offcuts can usually go with paper recycling. Rolls that are painted, taped, laminated or water-damaged are normally collected as general waste.",
+    },
+    {
+      q: "Do you collect broken studio lights and strobes?",
+      a: "Yes. Broken lighting heads, flash units and LED panels are collected as electronics and routed to e-waste recycling rather than general disposal. Remove batteries from portable units first.",
+    },
+    {
+      q: "Can you remove a cyclorama wall from a studio?",
+      a: "No. A built cyclorama or curved cove wall is part of the studio fit-out and needs a contractor. A freestanding portable cyc or backdrop frame can be dismantled and collected.",
+    },
+    {
+      q: "What should we do with props left over from client shoots?",
+      a: "Return anything the client owns, pass on clean and reusable props to other studios or creative groups, and clear damaged or one-off campaign props in the general collection.",
+    },
+    {
+      q: "Can a studio clearance be done in one visit?",
+      a: "Most can, once gear for sale is removed, stands are collapsed and sets are dismantled into panels. Large warehouse studios with a full prop store may need a second visit.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Clearing a photography studio is mostly sorting. Pull out the kit that sells, wipe the drives that hold client work, and flatten everything else so it loads cleanly. If the studio sits inside a closing office or agency, our ",
+      {
+        text: "office clearance after business closure guide",
+        href: "/blog/office-clearance-after-business-closure-dubai",
+      },
+      " covers the wider steps.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Share photos of the shooting floor, prop store and loading access, then WhatsApp Us or Call Now. We will plan a collection that fits your building's loading hours.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Production City", slug: "dubai-production-city" },
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "artist-easel-disposal-dubai",
+    "data-destruction-office-electronics-dubai",
+    "paper-recycling-dubai",
+  ],
+};
+
+export const lawFirmOfficeClearanceDubai: BlogPost = {
+  slug: "law-firm-office-clearance-dubai",
+  title: "Law Firm Office Clearance Dubai: Files, Libraries and Furniture",
+  excerpt:
+    "How to clear a Dubai law firm or legal practice office at relocation, merger or closure: client files, legal libraries, heavy partner furniture and confidential electronics.",
+  seoTitle: "Law Firm Office Clearance Dubai | Files & Legal Libraries",
+  seoDescription:
+    "Clearing a Dubai law firm office? Keep client files out of the load, sort legal libraries and heavy partner furniture, wipe devices and book one pickup.",
+  featuredImage: "/blog/law-firm-office-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Dark wooden bookcase filled floor to ceiling with rows of hardback legal and reference volumes in red, blue and brown bindings",
+  category: "Commercial Junk Removal",
+  tags: [
+    "law firm office clearance Dubai",
+    "legal library disposal",
+    "confidential office clearance",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-10",
+  updatedAt: "2026-12-10",
+  intro:
+    "This guide covers clearing a law firm or legal practice office in Dubai when it relocates, merges or closes. It explains how to keep client files and privileged material out of the load, what to do with a legal library, how heavy partner furniture is moved, and how to plan collection from towers in DIFC or Business Bay.",
+  quickAnswer:
+    "To clear a law firm office in Dubai, separate client files and privileged documents first and handle their retention or certified destruction before any collection. Decide which legal volumes to keep or donate, wipe every device, then have the crew remove desks, conference tables, cabinets and shelving in one booked goods-lift slot.",
+  body: [
+    { kind: "h2", text: "Why a Law Firm Clearance Needs a Different Plan" },
+    {
+      kind: "p",
+      spans: [
+        "Most of a law firm's contents are ordinary office furniture. What makes the job different is the paper: client files, deeds, court bundles and archive boxes that carry confidentiality and retention obligations long after a matter closes.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Legal practices in Dubai concentrate in ",
+        { text: "DIFC", href: "/areas/difc" },
+        ", ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        ". Almost all of them sit in managed towers, so a clearance runs on booked goods lifts, loading bay windows and security passes.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Partner desks, credenzas and executive chairs, often in solid wood.",
+        "Conference tables and boardroom chairs.",
+        "Fireproof and lateral filing cabinets, and mobile pedestals.",
+        "Legal library shelving and printed reference volumes.",
+        "Archive boxes that have been cleared for destruction or transfer.",
+        "Computers, printers, scanners and dictation equipment.",
+      ],
+    },
+    { kind: "h2", text: "Client Files and Privileged Documents Come Out First" },
+    {
+      kind: "p",
+      spans: [
+        "No client file should reach a general collection. Before the crew is booked, the firm decides which files are kept, which go to the client or a successor firm, and which are destroyed, in line with its own professional and regulatory obligations.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/law-firm-office-clearance-dubai-law-book-and-papers.webp",
+      alt: "Brown hardback book titled The Law with a gold scales-of-justice emblem lying on a wooden desk beneath loose white papers",
+      caption: "Books and loose papers on a lawyer's desk are checked for client information before anything is collected.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep or transfer",
+          text: "Live matters, files still inside their retention period and anything a client or successor firm has asked to receive.",
+        },
+        {
+          label: "Destroy securely",
+          text: "Files cleared for destruction go to a certified shredding provider, with a destruction certificate kept on file.",
+        },
+        {
+          label: "Ready for collection",
+          text: "Emptied cabinets, empty archive boxes and furniture checked drawer by drawer for stray papers.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Check every drawer, pedestal and cabinet once the files are out. Loose papers left behind in a desk are the most common way confidential material ends up somewhere it should not be.",
+      ],
+    },
+    { kind: "h2", text: "What to Do With a Legal Library" },
+    {
+      kind: "p",
+      spans: [
+        "Printed law reports, statute volumes and practitioner texts go out of date as soon as a new edition or update is published. Many firms now rely on online databases, so a large physical library is often the biggest single item group in the office.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Volume type", "First check", "Likely route"],
+      rows: [
+        [
+          "Current practitioner texts",
+          "Is this the latest edition?",
+          "Keep, move to the new office or pass to a law school library",
+        ],
+        [
+          "Superseded editions",
+          "Has a newer edition replaced it?",
+          "Paper recycling or book donation where accepted",
+        ],
+        [
+          "Bound law report series",
+          "Is a full run still used, or available online?",
+          "Offer to a library first, then recycle",
+        ],
+        [
+          "Annotated or marked-up books",
+          "Do notes refer to client matters?",
+          "Treat as confidential and shred",
+        ],
+      ],
+      caption: "Annotated books can hold client information and should be treated like files.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "book recycling and donation guide", href: "/blog/book-recycling-and-donation-dubai" },
+        " explains which books are worth offering and which go to recycling. Empty library shelving can then be dismantled and collected with the furniture.",
+      ],
+    },
+    { kind: "h2", text: "Heavy Furniture, Cabinets and Devices" },
+    {
+      kind: "p",
+      spans: [
+        "Solid wood partner desks and long boardroom tables are some of the heaviest pieces in any office. Many come apart into a top, pedestals and a modesty panel, which is how they fit through tower corridors and into a goods lift.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Empty fireproof cabinets fully, as they are heavy even when bare and need a dolly.",
+        "Remove keys from every cabinet and pedestal, or leave them unlocked and taped open.",
+        "Wipe or destroy drives in computers, printers, scanners and dictation devices.",
+        "Unmount screens and conference equipment before collection day.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        {
+          text: "data destruction for office electronics",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " covers printers and scanners as well as computers. Good-condition desks and boardroom tables can be resold, as set out in our ",
+        { text: "guide to selling used office furniture", href: "/blog/selling-used-office-furniture-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Complete file retention, transfer and certified destruction, and keep the certificates.",
+        "Sort the legal library into keep, offer and recycle.",
+        "Check every drawer and cabinet for stray papers, then empty and unlock them.",
+        "Wipe or destroy data on every device.",
+        "Book the goods lift, loading bay and security passes with building management.",
+        "Schedule one collection for furniture, shelving and electronics.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of each office, the boardroom and the library when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". Knowing the size of partner desks and cabinets helps the crew bring the right tools and vehicle.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Handle client file retention, transfer and certified destruction before booking collection.",
+    "Check every drawer and cabinet for stray papers once files are removed.",
+    "Treat annotated legal books as confidential; recycle superseded editions.",
+    "Wipe drives in computers, printers, scanners and dictation devices.",
+    "Partner desks and boardroom tables usually come apart to fit tower lifts.",
+  ],
+  faqs: [
+    {
+      q: "Do you take away client files during a law firm clearance?",
+      a: "No. Client files and privileged documents should be retained, transferred or destroyed through a certified shredding provider before collection. The crew removes furniture, shelving and electronics only.",
+    },
+    {
+      q: "What can a law firm do with old law reports and statute books?",
+      a: "Offer current or complete series to law school or professional libraries first. Superseded editions usually go for paper recycling, and books with handwritten notes on client matters should be shredded.",
+    },
+    {
+      q: "Can heavy fireproof filing cabinets be collected?",
+      a: "Yes, once they are fully empty and unlocked. Fireproof cabinets are heavy even when bare, so mention them when booking so the crew brings a suitable dolly and enough people.",
+    },
+    {
+      q: "Can a law firm office in DIFC be cleared outside working hours?",
+      a: "Often yes, but it depends on the tower. Many buildings in DIFC and Downtown Dubai allow bulky removals only in set loading windows, so confirm the slot and security passes with building management first.",
+    },
+    {
+      q: "Should we wipe printers and scanners before they are collected?",
+      a: "Yes. Many office printers, copiers and scanners store copies of scanned documents on an internal drive, so reset or wipe them, or have the drive removed and destroyed, before collection.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A law firm clearance is safe when the paper is dealt with before the furniture. Settle file retention and destruction, clear the library on edition and confidentiality, and wipe every device. After that, the office empties like any other. For a firm that is closing rather than moving, our ",
+      {
+        text: "office clearance after business closure guide",
+        href: "/blog/office-clearance-after-business-closure-dubai",
+      },
+      " covers the wider steps.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "Send photos of the offices, boardroom and library, then WhatsApp Us or Call Now. We will schedule a collection around your tower's loading windows once files are secured.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "data-destruction-office-electronics-dubai",
+    "book-recycling-and-donation-dubai",
+    "selling-used-office-furniture-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  yogaAndPilatesStudioClearanceDubai,
+  photographyStudioClearanceDubai,
+  lawFirmOfficeClearanceDubai,
   childcareCentreClearanceDubai,
   tuitionAndTrainingCentreClearanceDubai,
   softPlayAndKidsActivityCentreClearanceDubai,

@@ -7,19 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "childcare-centre-clearance-dubai",
-  "tuition-and-training-centre-clearance-dubai",
-  "soft-play-and-kids-activity-centre-clearance-dubai",
+  "yoga-and-pilates-studio-clearance-dubai",
+  "photography-studio-clearance-dubai",
+  "law-firm-office-clearance-dubai",
 ];
 
 const SOURCE_IDS = {
-  "childcare-centre-clearance-dubai-featured.webp": 8088099,
-  "childcare-centre-clearance-dubai-child-size-furniture.webp": 8923959,
-  "tuition-and-training-centre-clearance-dubai-featured.webp": 6992138,
-  "tuition-and-training-centre-clearance-dubai-sorting-bins.webp":
-    "Junk removal team sorting office items for recycling and donation during Dubai office clearance.png",
-  "soft-play-and-kids-activity-centre-clearance-dubai-featured.webp": 8422262,
-  "soft-play-and-kids-activity-centre-clearance-dubai-wooden-blocks.webp": 3661452,
+  "yoga-and-pilates-studio-clearance-dubai-featured.webp": 36833354,
+  "yoga-and-pilates-studio-clearance-dubai-mat-on-floor.webp": 38470685,
+  "photography-studio-clearance-dubai-featured.webp": 6989087,
+  "photography-studio-clearance-dubai-light-stands.webp": 2388569,
+  "law-firm-office-clearance-dubai-featured.webp": 6077089,
+  "law-firm-office-clearance-dubai-law-book-and-papers.webp": 8731036,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

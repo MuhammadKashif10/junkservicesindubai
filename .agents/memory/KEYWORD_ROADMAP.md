@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 679                                                                                                |
-| Published                                                | 421                                                                                                |
+| Total tracked keywords                                   | 682                                                                                                |
+| Published                                                | 424                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 62.0%                                                                                              |
+| Completion percentage                                    | 62.2%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 421 ÷ 679. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-08.
+Completion % = Published ÷ (Published + Remaining) = 424 ÷ 682. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-10.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -2988,6 +2988,13 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 676→679, published 418→421, remaining unchanged at 258, completion 61.8%→62.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
+- **2026-12-10** — Published supplementary ART-422 `yoga-and-pilates-studio-clearance-dubai`, ART-423 `photography-studio-clearance-dubai` and ART-424 `law-firm-office-clearance-dubai`, added as Published Keywords rows #180–#182.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 421 existing articles. "Pilates", "reformer", "yoga studio", "photography studio", "light stand", "softbox" and "law firm" had 0 hits. Rejected: home decor (owned by `home-decor-and-ornament-disposal-dubai`), serviced/business-centre offices (too close to `co-working-space-clearance-dubai`) and hotel rooms (owned by `hotel-furniture-removal-dubai`).
+  - **Distinct intent:** ART-422 owns prop-heavy boutique studios; heavy gym machines stay with `gym-equipment-removal-dubai`. ART-423 owns photo/video studio gear, backdrops and sets. ART-424 owns legal practice offices and their confidential paper; general closure stays with `office-clearance-after-business-closure-dubai`.
+  - **Images:** exactly 2 per article, 6 total. The local unused pool was exhausted, so with the owner's approval new Pexels photos were sourced (Priority 2), checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 679→682, published 421→424, remaining unchanged at 258, completion 62.0%→62.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+
 ## Cannibalization guardrails
 
 - **One keyword, one URL.** Before publishing, search the live site for the primary keyword. If a page already ranks
@@ -3291,6 +3298,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 177 | childcare centre clearance dubai | Cluster 05 | Published (added 2026-12-08 as ART-419 `childcare-centre-clearance-dubai`; owns clearing a licensed early-years setting: child-size furniture and rest cots by hygiene history, records and devices kept out, kitchen appliances, and collection with no children on site) |
 | 178 | tuition and training centre clearance dubai | Cluster 05 | Published (added 2026-12-08 as ART-420 `tuition-and-training-centre-clearance-dubai`; owns classroom-style businesses on office floors: room-by-room counts, reuse thresholds, student records and exam scripts, device wiping and goods-lift access) |
 | 179 | soft play and kids activity centre clearance dubai | Cluster 05 | Published (added 2026-12-08 as ART-421 `soft-play-and-kids-activity-centre-clearance-dubai`; owns indoor children's leisure venues: installer-released play frames, foam modules by cover condition, ball pits, party rooms and mall loading docks) |
+| 180 | yoga and pilates studio clearance dubai | Cluster 05 | Published (added 2026-12-10 as ART-422 `yoga-and-pilates-studio-clearance-dubai`; owns boutique studios: reformer resale and stripping, mat and prop hygiene, mirrors, lockers and changing rooms) |
+| 181 | photography studio clearance dubai | Cluster 05 | Published (added 2026-12-10 as ART-423 `photography-studio-clearance-dubai`; owns photo and video studios: gear resale, stands and modifiers, backdrops and sets, client-file drives) |
+| 182 | law firm office clearance dubai | Cluster 05 | Published (added 2026-12-10 as ART-424 `law-firm-office-clearance-dubai`; owns legal practice offices: client files first, legal libraries, heavy partner furniture and device wiping) |
 
 ---
 
