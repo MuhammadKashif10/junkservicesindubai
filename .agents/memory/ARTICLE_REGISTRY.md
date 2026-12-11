@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 427               |
-| Published Articles                                         | 427               |
+| Total Articles                                             | 430               |
+| Published Articles                                         | 430               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -477,6 +477,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-425 | pilates reformer disposal dubai | pilates-reformer-disposal-dubai | C03 (supplementary) | Published | 2026-12-09 | 2026-12-09 | 916 |
 | ART-426 | yoga mat and fitness accessory disposal dubai | yoga-mat-and-fitness-accessory-disposal-dubai | C03 (supplementary) | Published | 2026-12-09 | 2026-12-09 | 860 |
 | ART-427 | artificial plant disposal dubai | artificial-plant-disposal-dubai | C04 (supplementary) | Published | 2026-12-09 | 2026-12-09 | 839 |
+| ART-428 | art gallery clearance dubai | art-gallery-clearance-dubai | C05 (supplementary) | Published | 2026-12-11 | 2026-12-11 | 900 |
+| ART-429 | kayak paddleboard and surfboard disposal dubai | kayak-paddleboard-and-surfboard-disposal-dubai | C06 (supplementary) | Published | 2026-12-11 | 2026-12-11 | 814 |
+| ART-430 | golf equipment disposal dubai | golf-equipment-disposal-dubai | C03 (supplementary) | Published | 2026-12-11 | 2026-12-11 | 876 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13616,6 +13619,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-427 Inline | Greenery through an arched gateway with an iron gate | Local, Unsplash `photo-1498682172928-03b6de6f4660` (formerly ART-039, now unreferenced) | `public/blog/artificial-plant-disposal-dubai-garden-greenery.webp` | Green trees and a gravel driveway seen through an arched stone gateway with a black iron gate, framed by a blurred iron scroll in the foreground | `artificial-plant-disposal-dubai-garden-greenery.webp` |
 
 **QA Gate Result (§42) — ART-425/426/427:** see the 2026-12-10 (second batch) sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-428 — art-gallery-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | art gallery clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/art-gallery-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-11 |
+| Last Updated Date | 2026-12-11 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/art-gallery-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("art gallery" had 0 hits). Owns galleries and exhibition spaces: artworks always moved by the gallery, artist or fine art shipper (never the crew), keep/clear thresholds for plinths, crates, cardboard, bubble wrap and print, between-show vs. lease-end clearances, and temporary walls scoped out as contractor work. Display stock and racking stay with `showroom-clearance-dubai`; home wall art with `picture-frame-and-wall-art-disposal-dubai`. |
+
+### ART-429 — kayak-paddleboard-and-surfboard-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | kayak paddleboard and surfboard disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/kayak-paddleboard-and-surfboard-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-11 |
+| Last Updated Date | 2026-12-11 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/kayak-paddleboard-and-surfboard-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential item topic ("kayak" and "surfboard" had 0 hits, "paddleboard" 1 passing mention). Owns watersports boards: sell/repair/clear thresholds, UV, heat and water-in-core damage by board type, stripping fins, leashes and seats, deflating inflatables, service-lift measuring for long hulls and why bonded foam boards rarely recycle. |
+
+### ART-430 — golf-equipment-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | golf equipment disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/golf-equipment-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-11 |
+| Last Updated Date | 2026-12-11 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/golf-equipment-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential item topic ("golf" had 7 passing hits, none about equipment). Owns clubs, bags, push and electric trolleys, practice nets, hitting mats and garden putting greens: resale, trade-in and junior donation routes, lithium and lead-acid trolley battery separation, folding trolleys and nets, and scrap routes for steel shafts and frames. |
+
+**Images — ART-428/429/430 (2026-12-11):** Six images total (1 featured + 1 inline per article). The local unused pool was exhausted, so new Pexels photos were sourced (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com` via the personal "junkservicesindubai" environment, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84). Rejected: `3616736` (bubble-wrapped object; within 200 of recorded `3616756`, same-shoot risk) and `19197444` (stacked paddleboards with a large brand logo).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-428 Featured | Minimal white gallery room with one dark square artwork | Priority 2, Pexels `4068032` | `public/blog/art-gallery-clearance-dubai-featured.webp` | Empty white gallery room with a single dark square artwork divided by thin red lines hanging on a bright wall above a pale floor | `art-gallery-clearance-dubai-featured.webp` |
+| ART-428 Inline | Stack of slatted wooden crates with rope handles | Priority 2, Pexels `20783980` | `public/blog/art-gallery-clearance-dubai-wooden-crates.webp` | Stack of dark and whitewashed wooden slatted crates with rope handles standing against a grey-green wall | `art-gallery-clearance-dubai-wooden-crates.webp` |
+| ART-429 Featured | Kayaks on a beach rack by turquoise water | Priority 2, Pexels `14646510` | `public/blog/kayak-paddleboard-and-surfboard-disposal-dubai-featured.webp` | Colourful sit-on-top kayaks stacked on a wooden rack on a white sand beach beside turquoise water, with a yellow kayak lying on the sand | `kayak-paddleboard-and-surfboard-disposal-dubai-featured.webp` |
+| ART-429 Inline | Surfboards leaning on a concrete wall | Priority 2, Pexels `3660188` | `public/blog/kayak-paddleboard-and-surfboard-disposal-dubai-surfboards.webp` | Blue and cream surfboards leaning against a rough concrete wall decorated with a wooden fish sculpture, with tropical plants behind | `kayak-paddleboard-and-surfboard-disposal-dubai-surfboards.webp` |
+| ART-430 Featured | Stand golf bag with clubs on a fairway | Priority 2, Pexels `6572954` | `public/blog/golf-equipment-disposal-dubai-featured.webp` | Red and black stand golf bag full of clubs resting on its legs on a sunny green fairway with trees and a hillside behind | `golf-equipment-disposal-dubai-featured.webp` |
+| ART-430 Inline | Golfer pulling a push trolley | Priority 2, Pexels `8267489` | `public/blog/golf-equipment-disposal-dubai-push-trolley.webp` | Golfer in black trousers and orange shoes pulling a three-wheel push trolley carrying a dark red golf bag across a mown green | `golf-equipment-disposal-dubai-push-trolley.webp` |
+
+**QA Gate Result (§42) — ART-428/429/430:** see the 2026-12-11 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

@@ -7,17 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "pilates-reformer-disposal-dubai",
-  "yoga-mat-and-fitness-accessory-disposal-dubai",
-  "artificial-plant-disposal-dubai",
+  "art-gallery-clearance-dubai",
+  "kayak-paddleboard-and-surfboard-disposal-dubai",
+  "golf-equipment-disposal-dubai",
 ];
 
 const SOURCE_IDS = {
-  "pilates-reformer-disposal-dubai-featured.webp": 25599821,
-  "pilates-reformer-disposal-dubai-studio-reformers.webp": 11036673,
-  "yoga-mat-and-fitness-accessory-disposal-dubai-featured.webp": 35215418,
-  "yoga-mat-and-fitness-accessory-disposal-dubai-cork-blocks.webp": 6752163,
-  "artificial-plant-disposal-dubai-featured.webp": 11101370,
+  "art-gallery-clearance-dubai-featured.webp": 4068032,
+  "art-gallery-clearance-dubai-wooden-crates.webp": 20783980,
+  "kayak-paddleboard-and-surfboard-disposal-dubai-featured.webp": 14646510,
+  "kayak-paddleboard-and-surfboard-disposal-dubai-surfboards.webp": 3660188,
+  "golf-equipment-disposal-dubai-featured.webp": 6572954,
+  "golf-equipment-disposal-dubai-push-trolley.webp": 8267489,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

@@ -30192,7 +30192,744 @@ export const artificialPlantDisposalDubai: BlogPost = {
   ],
 };
 
+export const artGalleryClearanceDubai: BlogPost = {
+  slug: "art-gallery-clearance-dubai",
+  title: "Art Gallery Clearance Dubai: Clearing Between Shows and at Lease End",
+  excerpt:
+    "How to clear a Dubai art gallery or exhibition space between shows, at relocation or at lease end: plinths, crates, packing materials, display furniture and temporary walls.",
+  seoTitle: "Art Gallery Clearance Dubai | Exhibition Space Clear-Out",
+  seoDescription:
+    "Clearing a Dubai gallery? Separate artworks from plinths, crates and packing waste, decide what is reused between shows, and book one collection.",
+  featuredImage: "/blog/art-gallery-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty white gallery room with a single dark square artwork divided by thin red lines hanging on a bright wall above a pale floor",
+  category: "Commercial Junk Removal",
+  tags: [
+    "art gallery clearance Dubai",
+    "exhibition space clear-out",
+    "plinth and crate disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-11",
+  updatedAt: "2026-12-11",
+  intro:
+    "This guide explains how to clear a commercial art gallery or exhibition space in Dubai, whether between shows, when moving to a new unit or at the end of a lease. It covers plinths, crates, packing materials, display furniture and temporary walls, and makes one rule clear from the start: artworks are handled by the gallery and its art handlers, never by a junk removal crew.",
+  quickAnswer:
+    "To clear an art gallery in Dubai, move every artwork out first with your own art handlers or shipper, then sort plinths, crates, packing materials and display furniture into keep, reuse and clear. Flatten cardboard, bag foam and bubble wrap, dismantle damaged plinths, leave fixed walls for a contractor and book one collection.",
+  body: [
+    { kind: "h2", text: "Artworks Leave First, With the Right People" },
+    {
+      kind: "p",
+      spans: [
+        "Artworks are never part of a clearance. Before any collection is booked, every work on loan, on consignment or in stock is checked against the gallery's records and moved by the gallery team, the artist or a specialist fine art shipper.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Once the walls and storeroom hold no artworks, what remains is ordinary commercial contents. Galleries in ",
+        { text: "Dubai Design District", href: "/areas/dubai-design-district" },
+        ", ",
+        { text: "DIFC", href: "/areas/difc" },
+        " and the warehouse units of Al Quoz each have their own access rules, so the clearance plan starts with the building, not the floor.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Plinths, pedestals and display cubes in MDF or timber.",
+        "Wooden crates, travel frames and cardboard art boxes.",
+        "Bubble wrap, foam sheets, corner protectors and glassine.",
+        "Display furniture: benches, reception desks and catalogue shelves.",
+        "Unsold catalogues, posters, invitations and exhibition print.",
+        "Old lighting heads, extension cables and AV screens once unmounted.",
+      ],
+    },
+    { kind: "h2", text: "Plinths, Crates and Packing Materials" },
+    {
+      kind: "p",
+      spans: [
+        "Packing and display materials make up most of the volume in a gallery clearance. Some of it is worth keeping for the next show, and some of it is past reuse after a few rounds of handling.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Keep or reuse when", "Clear when"],
+      rows: [
+        [
+          "Plinths and display cubes",
+          "Edges are square and paint can be touched up",
+          "Corners are crushed, tops are warped or bases are split",
+        ],
+        [
+          "Wooden crates",
+          "Sound, dry and a standard size for future shipments",
+          "Cracked, damp, or built for one oversized work",
+        ],
+        [
+          "Cardboard art boxes",
+          "Clean and still holding their shape",
+          "Soft, torn or water-marked",
+        ],
+        [
+          "Bubble wrap and foam",
+          "Clean sheets without tape",
+          "Torn, dusty or covered in tape",
+        ],
+        [
+          "Exhibition print",
+          "The show or artist is still current",
+          "Superseded catalogues and invitations go for paper recycling",
+        ],
+      ],
+      caption: "Standard-size crates and plinths are the most useful items to keep between shows.",
+    },
+    {
+      kind: "image",
+      src: "/blog/art-gallery-clearance-dubai-wooden-crates.webp",
+      alt: "Stack of dark and whitewashed wooden slatted crates with rope handles standing against a grey-green wall",
+      caption: "Keep sound, standard-size crates for future shipments and clear the one-off builds.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Clean cardboard and superseded catalogues can go through the routes in our ",
+        { text: "paper recycling guide", href: "/blog/paper-recycling-dubai" },
+        ". Our guide to ",
+        {
+          text: "moving boxes and packing material disposal",
+          href: "/blog/moving-boxes-and-packing-material-disposal-dubai",
+        },
+        " covers foam and bubble wrap.",
+      ],
+    },
+    { kind: "h2", text: "Clearing Between Shows" },
+    {
+      kind: "p",
+      spans: [
+        "A change of show is a smaller, faster job than a full clearance. The gallery usually keeps its plinths, benches and lighting, and only the exhibition-specific materials leave.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Usually stays",
+          text: "Standard plinths, benches, the reception desk, lighting track heads in working order and reusable crates.",
+        },
+        {
+          label: "Usually goes",
+          text: "Show-specific vinyl lettering offcuts, damaged plinths, one-off crates, exhausted packing materials and leftover print.",
+        },
+        {
+          label: "Contractor work",
+          text: "Building or removing temporary stud walls, filling and repainting walls, and changing fixed lighting tracks.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Collecting the outgoing materials the day after the de-install keeps the floor clear for the next hang. Loose easels and studio furniture left by a resident artist are covered in our ",
+        { text: "artist easel disposal guide", href: "/blog/artist-easel-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "A Full Clearance at Relocation or Lease End" },
+    {
+      kind: "ol",
+      items: [
+        "Complete the artwork audit and move every work out with handlers or a shipper.",
+        "Return consigned or loaned display equipment to its owner.",
+        "Sort plinths, crates and furniture into move, sell, donate and clear.",
+        "Flatten cardboard, bag foam and bubble wrap, and stack plinths near the exit.",
+        "Have a technician unmount screens, projectors and lighting heads.",
+        "Book the loading bay, goods lift or roller-shutter slot with the landlord.",
+        "Schedule one collection for everything that is not moving with the gallery.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fixed walls, built-in storage, ceiling tracks and floor finishes belong to the fit-out and the landlord's handback terms, not the clearance. If the gallery also sells design objects or furniture, our ",
+        { text: "showroom clearance guide", href: "/blog/showroom-clearance-dubai" },
+        " covers display stock and back-of-house racking.",
+      ],
+    },
+    { kind: "h2", text: "Access in Dubai's Gallery Districts" },
+    {
+      kind: "p",
+      spans: [
+        "Warehouse galleries in Al Quoz usually have roller shutters and yard parking, which makes loading straightforward. Galleries in design and finance districts often sit in managed buildings with booked goods lifts, set loading windows and security passes.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Gallery spaces along ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " in converted villas may load from a driveway but have narrow internal doors. Send photos of the space, the storeroom and the route out when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ", and confirm in writing that every artwork has already left.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Artworks are always moved by the gallery, the artist or a fine art shipper, never by a clearance crew.",
+    "Keep standard plinths and crates between shows; clear damaged and one-off builds.",
+    "Flatten cardboard, bag foam and bubble wrap, and recycle superseded print.",
+    "Temporary walls, repainting and fixed lighting are contractor work.",
+    "Confirm building access and loading windows before the de-install day.",
+  ],
+  faqs: [
+    {
+      q: "Will a junk removal crew move artworks during a gallery clearance?",
+      a: "No. Artworks, including works on loan or consignment, should be moved by the gallery, the artist or a specialist fine art shipper. The clearance crew handles plinths, crates, packing materials and furniture only.",
+    },
+    {
+      q: "Can old exhibition plinths be reused or donated?",
+      a: "Yes, if they are square, stable and only need a repaint. Art schools, community spaces and pop-up exhibitions often take sound plinths, while crushed or warped ones are dismantled and cleared.",
+    },
+    {
+      q: "Is bubble wrap from art shipping recyclable?",
+      a: "Clean bubble wrap without tape can sometimes go with soft plastic recycling, but most taped, torn or dusty wrap is collected as general waste. Keep clean sheets for the next show where possible.",
+    },
+    {
+      q: "Can you remove temporary walls built for an exhibition?",
+      a: "No. Stud walls and partitions built for a show are construction work for a contractor. Once they are dismantled, loose boards and offcuts can be included in a collection.",
+    },
+    {
+      q: "How quickly can a gallery be cleared after a show closes?",
+      a: "Between shows, outgoing materials are usually collected in one visit the day after the de-install. A full clearance at lease end depends on the storeroom size and the building's loading slots.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A gallery clearance is safe and quick when artworks leave first with the right handlers, reusable plinths and crates are kept, and everything else is sorted before the crew arrives. For framed prints and wall pieces from a home or office, our ",
+      { text: "picture frame and wall art disposal guide", href: "/blog/picture-frame-and-wall-art-disposal-dubai" },
+      " covers that separate job.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of the gallery, storeroom and loading access, then WhatsApp Us or Call Now. We will schedule a collection once your artworks have left the space.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "showroom-clearance-dubai",
+    "picture-frame-and-wall-art-disposal-dubai",
+    "moving-boxes-and-packing-material-disposal-dubai",
+  ],
+};
+
+export const kayakPaddleboardAndSurfboardDisposalDubai: BlogPost = {
+  slug: "kayak-paddleboard-and-surfboard-disposal-dubai",
+  title: "Kayak, Paddleboard and Surfboard Disposal in Dubai",
+  excerpt:
+    "What to do with an old kayak, stand-up paddleboard or surfboard in Dubai: resale, repair, how sun damage affects them, and how to get a three-metre board out of an apartment.",
+  seoTitle: "Kayak, Paddleboard & Surfboard Disposal Dubai | Guide",
+  seoDescription:
+    "Getting rid of a kayak, paddleboard or surfboard in Dubai? Check resale value, spot sun damage, deflate or strip boards and plan a lift or villa pickup.",
+  featuredImage: "/blog/kayak-paddleboard-and-surfboard-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Colourful sit-on-top kayaks stacked on a wooden rack on a white sand beach beside turquoise water, with a yellow kayak lying on the sand",
+  category: "Guides",
+  tags: [
+    "kayak disposal Dubai",
+    "paddleboard disposal Dubai",
+    "surfboard disposal",
+    "watersports equipment removal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-11",
+  updatedAt: "2026-12-11",
+  intro:
+    "This guide explains how to get rid of a kayak, stand-up paddleboard or surfboard in Dubai. It covers when a board is still worth selling, how the sun damages each type, what to strip off before collection, and how to get a long hull out of a tower apartment or a villa garden.",
+  quickAnswer:
+    "In Dubai, a sound kayak, inflatable paddleboard or surfboard usually sells second-hand. If it is cracked, delaminated or leaking, strip off paddles, fins, leashes, seats and pumps, deflate inflatables fully, measure the lift and doorways, and book a collection. Hard boards rarely recycle, so damaged ones go as general waste.",
+  body: [
+    { kind: "h2", text: "Sell, Repair or Clear?" },
+    {
+      kind: "p",
+      spans: [
+        "Watersports gear sells well in Dubai, because new residents often want a board for weekends at the beach. A board that floats, holds air and has no soft spots will usually find a buyer.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell",
+          text: "Kayaks with no cracks in the hull, inflatable paddleboards that hold pressure overnight, and surfboards with only small, sealed dings.",
+        },
+        {
+          label: "Repair or pass on",
+          text: "Boards with a small ding or a slow leak that a repair kit or a hobbyist can fix. Offer these free rather than paying to clear them.",
+        },
+        {
+          label: "Clear",
+          text: "Hulls with deep cracks, boards where the outer layer is peeling away from the core, and inflatables with split seams.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "selling decluttered items", href: "/blog/selling-decluttered-items-dubai" },
+        " covers listing and pricing. List boards with clear photos of the hull and any dings, as buyers ask about damage first.",
+      ],
+    },
+    { kind: "h2", text: "How Dubai Sun and Salt Damage Boards" },
+    {
+      kind: "p",
+      spans: [
+        "Boards stored on balconies or in garden corners age fast in Dubai. Strong UV fades and weakens plastic, and heat inside a closed car or a hot storeroom can soften the glue that holds a board together.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Type", "Usual material", "Common end-of-life damage"],
+      rows: [
+        [
+          "Sit-on-top kayak",
+          "Rotomoulded polyethylene",
+          "Cracks near scupper holes, warped hull, faded brittle plastic",
+        ],
+        [
+          "Inflatable paddleboard",
+          "PVC drop-stitch",
+          "Seam splits, valve leaks, peeling rails",
+        ],
+        [
+          "Hard paddleboard",
+          "Foam core with fibreglass or epoxy skin",
+          "Delamination, water inside the core, cracked rails",
+        ],
+        [
+          "Surfboard",
+          "Foam core with fibreglass and resin",
+          "Yellowing, pressure dents, open dings that take on water",
+        ],
+        [
+          "Soft-top board",
+          "Foam deck over a plastic bottom",
+          "Torn deck skin, waterlogged foam",
+        ],
+      ],
+      caption: "Water inside a foam core is the most common reason a hard board is cleared.",
+    },
+    {
+      kind: "image",
+      src: "/blog/kayak-paddleboard-and-surfboard-disposal-dubai-surfboards.webp",
+      alt: "Blue and cream surfboards leaning against a rough concrete wall decorated with a wooden fish sculpture, with tropical plants behind",
+      caption: "Boards left against an outdoor wall fade and yellow faster than boards stored indoors.",
+    },
+    { kind: "h2", text: "Preparing a Board for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Remove paddles, fins, leashes, seats and footrests, and keep them for resale or bag them.",
+        "Open every valve on an inflatable and roll it tightly from the nose to push all the air out.",
+        "Rinse sand and salt off hard boards so they do not mark lifts and corridors.",
+        "Empty any water from kayak hatches and hulls.",
+        "Measure the lift depth and doorways for hard boards longer than two metres.",
+        "Group the boards near the door or garage on collection day.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Electric pumps and battery-powered accessories are e-waste, so keep them apart from the boards. Paddles with aluminium shafts can go with scrap metal.",
+      ],
+    },
+    { kind: "h2", text: "Apartments, Villas and Beach Storage" },
+    {
+      kind: "p",
+      spans: [
+        "A three-metre paddleboard or a sea kayak does not fit a passenger lift. In towers in ",
+        { text: "JBR", href: "/areas/jbr" },
+        ", ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Bluewaters Island", href: "/areas/bluewaters-island" },
+        ", book the service lift and check its depth before collection day.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Measure the service lift depth diagonally, not just straight across.",
+        "Check corridor corners and door widths on the way to the lift.",
+        "Ask building management whether long items may use the passenger lift.",
+        "Protect lift walls with a blanket where a board will lean.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villas on ",
+        { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" },
+        " and in ",
+        { text: "Umm Suqeim", href: "/areas/umm-suqeim" },
+        " often keep boards in a garage or side passage, which makes collection easy. Boards kept in a tower storage cage are covered alongside other basement items in our ",
+        { text: "apartment storage cage clearance guide", href: "/blog/apartment-storage-cage-clearance-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Where a Collected Board Goes" },
+    {
+      kind: "p",
+      spans: [
+        "Hard boards are made of foam bonded to fibreglass or epoxy, which recycling lines cannot separate, so damaged ones go as general waste. Polyethylene kayaks and PVC inflatables are bulky plastics that are also usually disposed of rather than recycled.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bikes and camping kit often leave at the same time. Our ",
+        { text: "bicycle disposal guide", href: "/blog/bicycle-disposal-dubai" },
+        " and ",
+        { text: "camping gear and tent disposal guide", href: "/blog/camping-gear-and-tent-disposal-dubai" },
+        " cover those. When the boards are ready, ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Sound kayaks, inflatable paddleboards and surfboards usually sell second-hand in Dubai.",
+    "UV, heat and water in the foam core are what end most boards' lives.",
+    "Strip paddles, fins, leashes and seats, and deflate inflatables fully.",
+    "Measure service lifts before collection, as long boards rarely fit passenger lifts.",
+    "Damaged hard boards and kayaks rarely recycle and usually go as general waste.",
+  ],
+  faqs: [
+    {
+      q: "Can an old surfboard be recycled in Dubai?",
+      a: "Rarely. Most surfboards are a foam core bonded to fibreglass and resin, which recycling lines cannot separate, so damaged boards are usually collected as general waste.",
+    },
+    {
+      q: "How do I know if a paddleboard is still worth selling?",
+      a: "Pump an inflatable to its working pressure and leave it overnight. If it holds air and the seams and rails are intact, it is worth listing. A hard board should have no soft spots and no water inside.",
+    },
+    {
+      q: "Will a kayak fit in a building's service lift?",
+      a: "Short recreational kayaks usually do. Longer touring kayaks and hard paddleboards over three metres may not, so measure the lift depth diagonally and tell the collection team the length when booking.",
+    },
+    {
+      q: "Should I keep the paddle and fins when I get rid of a board?",
+      a: "Keep them with the board if you are selling it, as buyers expect a complete set. For a collection, aluminium paddles can go for scrap metal and the rest can be bagged with the board.",
+    },
+    {
+      q: "Can you collect boards from a villa garage on the Palm?",
+      a: "Yes. Boards stored in a villa garage or side passage are usually carried straight to the vehicle, which makes them one of the quicker items to collect.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Watersports boards are easy to rehome when they are sound and easy to clear when they are not. Check the hull, deflate and strip what you can, and measure the lift before collection day. A board that has reached the end of its life can then leave in minutes.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of your boards with their length, then WhatsApp Us or Call Now. We will collect them with any other items on the same visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JBR", slug: "jbr" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Bluewaters Island", slug: "bluewaters-island" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Umm Suqeim", slug: "umm-suqeim" },
+  ],
+  relatedArticles: [
+    "bicycle-disposal-dubai",
+    "camping-gear-and-tent-disposal-dubai",
+    "apartment-storage-cage-clearance-dubai",
+  ],
+};
+
+export const golfEquipmentDisposalDubai: BlogPost = {
+  slug: "golf-equipment-disposal-dubai",
+  title: "Golf Equipment Disposal in Dubai: Clubs, Bags, Trolleys and Nets",
+  excerpt:
+    "What to do with old golf clubs, bags, push and electric trolleys, practice nets and hitting mats in Dubai: resale, trade-in, donation, scrap metal or collection.",
+  seoTitle: "Golf Equipment Disposal Dubai | Clubs, Bags & Trolleys",
+  seoDescription:
+    "Clearing old golf clubs, bags, trolleys or practice nets in Dubai? See what sells, what to donate, how to handle trolley batteries and how to book pickup.",
+  featuredImage: "/blog/golf-equipment-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Red and black stand golf bag full of clubs resting on its legs on a sunny green fairway with trees and a hillside behind",
+  category: "Guides",
+  tags: [
+    "golf equipment disposal Dubai",
+    "golf club recycling",
+    "golf trolley disposal",
+    "sports equipment removal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-11",
+  updatedAt: "2026-12-11",
+  intro:
+    "This guide explains what to do with old golf equipment in Dubai: clubs, bags, push and electric trolleys, practice nets, hitting mats and putting greens. It covers what still sells, what can be donated, how to deal with lithium trolley batteries, and how to clear a villa garage or apartment cupboard of golf kit.",
+  quickAnswer:
+    "In Dubai, matched club sets and good-condition bags and trolleys usually sell second-hand or can be traded in at golf retailers. Odd clubs can be donated to junior programmes. Remove electric trolley batteries for e-waste, fold trolleys and nets, and book a collection for worn bags, mats and broken kit.",
+  body: [
+    { kind: "h2", text: "What Golf Kit Builds Up at Home" },
+    {
+      kind: "p",
+      spans: [
+        "Golf equipment collects in garages and cupboards. A new driver every couple of seasons, a second bag for travel, a practice net for the garden and an old trolley from before the club switched to buggies soon add up.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "In golf communities such as ",
+        { text: "Emirates Hills", href: "/areas/emirates-hills" },
+        ", ",
+        { text: "Jumeirah Golf Estates", href: "/areas/jumeirah-golf-estates" },
+        ", ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " and ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", golf kit is often the biggest pile in a villa garage clear-out.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Full and partial club sets, odd irons, drivers and putters.",
+        "Stand bags, cart bags and hard or soft travel cases.",
+        "Push trolleys and electric trolleys with their batteries and chargers.",
+        "Practice nets, chipping targets and hitting mats.",
+        "Garden putting greens and artificial turf mats.",
+        "Old shoes, gloves, umbrellas and boxes of used balls.",
+      ],
+    },
+    { kind: "h2", text: "Sell, Trade In or Donate" },
+    {
+      kind: "p",
+      spans: [
+        "Golf clubs keep some value, especially as a matched set. Before booking a collection, check what can be sold or passed on.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Matched iron sets and recent drivers",
+          "Sell second-hand or trade in at a golf retailer",
+          "Shafts are bent or heads are cracked",
+        ],
+        [
+          "Odd clubs and older sets",
+          "Donate to junior golf, schools or beginners",
+          "Grips have perished and the club is not worth regripping",
+        ],
+        [
+          "Golf bags and travel cases",
+          "Sell or donate if zips, straps and legs work",
+          "Fabric is torn, mouldy or the stand legs are broken",
+        ],
+        [
+          "Push and electric trolleys",
+          "Sell if wheels, frame and motor work",
+          "Frame is bent or the motor is dead",
+        ],
+        [
+          "Nets, mats and putting greens",
+          "Pass on if the net is intact and the mat is not crumbling",
+          "Net is sun-rotted or the mat surface has broken up",
+        ],
+      ],
+      caption: "Matched sets and working trolleys are the items most worth selling.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "selling decluttered items", href: "/blog/selling-decluttered-items-dubai" },
+        " covers pricing and listing. Used balls in good condition are often welcomed by driving ranges and junior programmes.",
+      ],
+    },
+    { kind: "h2", text: "Electric Trolley Batteries and Push Trolleys" },
+    {
+      kind: "p",
+      spans: [
+        "Electric golf trolleys run on lithium or lead-acid batteries, and those batteries must never go in a general collection. Take the battery out, tape the terminals and keep it apart with the charger for battery or e-waste recycling.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Lithium batteries",
+          text: "Lighter packs on newer trolleys. Tape the terminals and keep them out of heat while they wait for recycling.",
+        },
+        {
+          label: "Lead-acid batteries",
+          text: "Heavier sealed blocks on older trolleys. Keep them upright and away from children until they go for recycling.",
+        },
+        {
+          label: "Chargers and remotes",
+          text: "Small electronics that go with the battery for e-waste recycling, not with the trolley frame.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/golf-equipment-disposal-dubai-push-trolley.webp",
+      alt: "Golfer in black trousers and orange shoes pulling a three-wheel push trolley carrying a dark red golf bag across a mown green",
+      caption: "Push trolleys fold flat, which makes them quick to collect once the bag is off.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Remove the bag, scorecard holder, umbrella mount and any accessories.",
+        "Take out the battery on an electric trolley and tape its terminals.",
+        "Fold the frame using its quick-release catches.",
+        "Remove the wheels if they clip off, and bag them with the frame.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "battery disposal", href: "/blog/battery-disposal-dubai" },
+        " explains where lithium and lead-acid batteries go. Trolley frames are mostly aluminium or steel and can go for scrap metal recovery.",
+      ],
+    },
+    { kind: "h2", text: "Nets, Mats and Garden Putting Greens" },
+    {
+      kind: "p",
+      spans: [
+        "Practice nets and garden putting greens suffer most from the Dubai sun. Nets become brittle and tear, frames fade and crack, and rubber-backed mats break up after a few summers outdoors.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Unclip the net from its frame and fold or roll it.",
+        "Collapse fibreglass or steel frame poles and bundle them.",
+        "Roll hitting mats and artificial putting greens, and tie them.",
+        "Lift any pegs or anchors from the lawn so the ground is left clear.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Large artificial turf areas laid as part of a garden are covered in our ",
+        { text: "garden waste removal guide", href: "/blog/garden-waste-removal-dubai" },
+        " alongside other garden clear-outs.",
+      ],
+    },
+    { kind: "h2", text: "Booking a Golf Equipment Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Golf kit is usually collected as part of a garage or storeroom clear-out. Bikes and fitness equipment often leave in the same visit, and our ",
+        { text: "gym equipment removal guide", href: "/blog/gym-equipment-removal-dubai" },
+        " covers larger machines.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Group clubs, bags, folded trolleys and rolled mats near the garage door or the apartment entrance. Then ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        " and mention any batteries you have kept apart.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Matched club sets and working trolleys usually sell or trade in.",
+    "Odd clubs and good used balls suit junior golf and beginner programmes.",
+    "Electric trolley batteries go for battery recycling, never in a general collection.",
+    "Fold trolleys and nets, and roll mats and putting greens before pickup.",
+    "Golf kit is often collected with a wider villa garage clear-out.",
+  ],
+  faqs: [
+    {
+      q: "Can old golf clubs be recycled in Dubai?",
+      a: "Partly. Steel shafts and metal club heads can go for scrap metal recovery, while graphite shafts and rubber grips are usually disposed of as general waste.",
+    },
+    {
+      q: "What should I do with an electric golf trolley battery?",
+      a: "Remove it from the trolley, tape the terminals and take it to battery or e-waste recycling. Lithium and lead-acid batteries should never be included in a general junk collection.",
+    },
+    {
+      q: "Are odd golf clubs worth donating?",
+      a: "Often yes. Junior golf programmes, schools and beginners can use odd irons, wedges and putters, especially if the grips are still in good condition.",
+    },
+    {
+      q: "Can you collect a golf practice net from a villa garden?",
+      a: "Yes, once the net is unclipped from its frame and the poles are collapsed. Lift any ground pegs first so the lawn is clear when the crew collects it.",
+    },
+    {
+      q: "Do I need to separate golf kit from other garage items?",
+      a: "Only the batteries. Clubs, bags, trolleys, nets and mats can be collected together with bikes, boxes and other garage contents in one visit.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Golf equipment is simple to clear once the valuable pieces are sold and the batteries are out. Fold the trolleys, roll the mats and group everything by the door. The rest can go in one collection with the wider garage clear-out.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of your golf kit and garage, then WhatsApp Us or Call Now. We will collect it with any other items on the same visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Emirates Hills", slug: "emirates-hills" },
+    { anchor: "Jumeirah Golf Estates", slug: "jumeirah-golf-estates" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "gym-equipment-removal-dubai",
+    "battery-disposal-dubai",
+    "selling-decluttered-items-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  artGalleryClearanceDubai,
+  kayakPaddleboardAndSurfboardDisposalDubai,
+  golfEquipmentDisposalDubai,
   pilatesReformerDisposalDubai,
   yogaMatAndFitnessAccessoryDisposalDubai,
   artificialPlantDisposalDubai,

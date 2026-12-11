@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 685                                                                                                |
-| Published                                                | 427                                                                                                |
+| Total tracked keywords                                   | 688                                                                                                |
+| Published                                                | 430                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 62.3%                                                                                              |
+| Completion percentage                                    | 62.5%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 427 ÷ 685. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-10.
+Completion % = Published ÷ (Published + Remaining) = 430 ÷ 688. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-11.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3000,6 +3000,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, all local per owner directive ("use the images from available resources"): five unused Pexels photos and one formerly used, now unreferenced Unsplash photo (owner-approved loosely relevant inline); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 682→685, published 424→427, remaining unchanged at 258, completion 62.2%→62.3%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-11** — Published supplementary ART-428 `art-gallery-clearance-dubai`, ART-429 `kayak-paddleboard-and-surfboard-disposal-dubai` and ART-430 `golf-equipment-disposal-dubai`, added as Published Keywords rows #186–#188.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 427 existing articles. "Art gallery", "kayak", "surfboard" and "golf bag" had 0 hits; "paddleboard" had 1 passing mention and "golf" 7 passing mentions. Rejected: massage chairs, sewing machines, water dispensers and chairs (all owned), and musical instruments (held back for a later batch).
+  - **Distinct intent:** ART-428 owns gallery contents with artworks explicitly excluded; showroom display stock stays with `showroom-clearance-dubai`. ART-429 owns watersports boards; bikes and camping gear keep their own guides. ART-430 owns golf kit; larger fitness machines stay with `gym-equipment-removal-dubai`.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 685→688, published 427→430, remaining unchanged at 258, completion 62.3%→62.5%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3310,6 +3316,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 183 | pilates reformer disposal dubai | Cluster 03 | Published (added 2026-12-10, dated 2026-12-09, as ART-425 `pilates-reformer-disposal-dubai`; owns a single home reformer: resale thresholds, machine types, spring release, towers and lift planning) |
 | 184 | yoga mat and fitness accessory disposal dubai | Cluster 03 | Published (added 2026-12-10, dated 2026-12-09, as ART-426 `yoga-mat-and-fitness-accessory-disposal-dubai`; owns small home workout accessories sorted by material) |
 | 185 | artificial plant disposal dubai | Cluster 04 | Published (added 2026-12-10, dated 2026-12-09, as ART-427 `artificial-plant-disposal-dubai`; owns faux plants, trees, greenery walls and outdoor hedge panels) |
+| 186 | art gallery clearance dubai | Cluster 05 | Published (added 2026-12-11 as ART-428 `art-gallery-clearance-dubai`; owns galleries and exhibition spaces: artworks moved by handlers, plinths, crates, packing materials and between-show clearances) |
+| 187 | kayak paddleboard and surfboard disposal dubai | Cluster 06 | Published (added 2026-12-11 as ART-429 `kayak-paddleboard-and-surfboard-disposal-dubai`; owns watersports boards: resale, sun and core damage, stripping and lift planning) |
+| 188 | golf equipment disposal dubai | Cluster 03 | Published (added 2026-12-11 as ART-430 `golf-equipment-disposal-dubai`; owns clubs, bags, trolleys, nets and mats, including trolley battery separation) |
 
 ---
 
