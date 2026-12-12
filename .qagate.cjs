@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "art-gallery-clearance-dubai",
-  "kayak-paddleboard-and-surfboard-disposal-dubai",
-  "golf-equipment-disposal-dubai",
+  "musical-instrument-disposal-dubai",
+  "laundry-and-dry-cleaning-shop-clearance-dubai",
+  "printer-and-photocopier-disposal-dubai",
 ];
 
 const SOURCE_IDS = {
-  "art-gallery-clearance-dubai-featured.webp": 4068032,
-  "art-gallery-clearance-dubai-wooden-crates.webp": 20783980,
-  "kayak-paddleboard-and-surfboard-disposal-dubai-featured.webp": 14646510,
-  "kayak-paddleboard-and-surfboard-disposal-dubai-surfboards.webp": 3660188,
-  "golf-equipment-disposal-dubai-featured.webp": 6572954,
-  "golf-equipment-disposal-dubai-push-trolley.webp": 8267489,
+  "musical-instrument-disposal-dubai-featured.webp": 4122135,
+  "musical-instrument-disposal-dubai-band-rehearsal.webp": 3167525,
+  "laundry-and-dry-cleaning-shop-clearance-dubai-featured.webp": 4700410,
+  "laundry-and-dry-cleaning-shop-clearance-dubai-commercial-machines.webp": 5816934,
+  "printer-and-photocopier-disposal-dubai-featured.webp": 11833899,
+  "printer-and-photocopier-disposal-dubai-copier-in-use.webp": 9301887,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

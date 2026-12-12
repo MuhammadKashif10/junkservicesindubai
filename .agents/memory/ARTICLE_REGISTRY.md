@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 430               |
-| Published Articles                                         | 430               |
+| Total Articles                                             | 433               |
+| Published Articles                                         | 433               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -480,6 +480,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-428 | art gallery clearance dubai | art-gallery-clearance-dubai | C05 (supplementary) | Published | 2026-12-11 | 2026-12-11 | 900 |
 | ART-429 | kayak paddleboard and surfboard disposal dubai | kayak-paddleboard-and-surfboard-disposal-dubai | C06 (supplementary) | Published | 2026-12-11 | 2026-12-11 | 814 |
 | ART-430 | golf equipment disposal dubai | golf-equipment-disposal-dubai | C03 (supplementary) | Published | 2026-12-11 | 2026-12-11 | 876 |
+| ART-431 | musical instrument disposal dubai | musical-instrument-disposal-dubai | C03 (supplementary) | Published | 2026-12-12 | 2026-12-12 | 745 |
+| ART-432 | laundry and dry cleaning shop clearance dubai | laundry-and-dry-cleaning-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-12 | 2026-12-12 | 798 |
+| ART-433 | printer and photocopier disposal dubai | printer-and-photocopier-disposal-dubai | C03 (supplementary) | Published | 2026-12-12 | 2026-12-12 | 735 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13680,6 +13683,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-430 Inline | Golfer pulling a push trolley | Priority 2, Pexels `8267489` | `public/blog/golf-equipment-disposal-dubai-push-trolley.webp` | Golfer in black trousers and orange shoes pulling a three-wheel push trolley carrying a dark red golf bag across a mown green | `golf-equipment-disposal-dubai-push-trolley.webp` |
 
 **QA Gate Result (§42) — ART-428/429/430:** see the 2026-12-11 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-431 — musical-instrument-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | musical instrument disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/musical-instrument-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-12 |
+| Last Updated Date | 2026-12-12 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/musical-instrument-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential item topic ("musical instrument" and "violin" had 0 hits, "guitar" 2 passing). Owns guitars, keyboards, drum kits, amps and pedals: sell/donate/clear thresholds, heat and humidity damage, e-waste routing for keyboards, amps and pedals, battery removal, nesting drum shells and folding hardware. Acoustic and upright pianos stay with `piano-removal-dubai`; home hi-fi with `speaker-and-audio-system-disposal-dubai`. |
+
+### ART-432 — laundry-and-dry-cleaning-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | laundry and dry cleaning shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/laundry-and-dry-cleaning-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-12 |
+| Last Updated Date | 2026-12-12 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/laundry-and-dry-cleaning-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("laundry shop" and "ironing press" had 0 hits). Owns laundries, laundromats and dry cleaners: technician isolation of power, water, drainage, gas and steam before any move, uncollected customer garments under the shop's own terms, solvents to a licensed chemical waste contractor, resale of commercial machines and floor protection under residential towers. Domestic machines stay with the washing machine and dryer guides. |
+
+### ART-433 — printer-and-photocopier-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | printer and photocopier disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/printer-and-photocopier-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-12 |
+| Last Updated Date | 2026-12-12 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/printer-and-photocopier-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary item topic (copiers previously appeared only in passing as leased assets in office clearance articles). Owns printers, scanners and copiers: lease check and supplier return, stored-document drives by machine type, removing toner, drums, ink and waste toner, moving floor-standing copiers safely, and e-waste routing. Cartridges stay with `printer-cartridge-recycling-dubai`; wiping methods with `data-destruction-office-electronics-dubai`. |
+
+**Images — ART-431/432/433 (2026-12-12):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84). Rejected: `17235421` (already recorded on the site), `8774376` (within 200 of recorded `8774444`), `8197270` and `18759183` (prominent amplifier brand logos) and `3743075` (shop signage).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-431 Featured | Home music corner with guitars, an amp and records | Priority 2, Pexels `4122135` | `public/blog/musical-instrument-disposal-dubai-featured.webp` | Home music corner with an electric guitar, an orange guitar amplifier, an acoustic guitar, stacked records and potted plants beneath a sunny window | `musical-instrument-disposal-dubai-featured.webp` |
+| ART-431 Inline | Band rehearsing with keyboard, drums and bass | Priority 2, Pexels `3167525` | `public/blog/musical-instrument-disposal-dubai-band-rehearsal.webp` | Band rehearsing in a room with string lights, a red stage keyboard on a stand, a drum kit, a bass guitar on a stand and speakers on tall tripods | `musical-instrument-disposal-dubai-band-rehearsal.webp` |
+| ART-432 Featured | Laundromat with rows of commercial washers | Priority 2, Pexels `4700410` | `public/blog/laundry-and-dry-cleaning-shop-clearance-dubai-featured.webp` | Bright laundromat with rows of stainless steel front-loading commercial washing machines along both walls and a tiled floor between them | `laundry-and-dry-cleaning-shop-clearance-dubai-featured.webp` |
+| ART-432 Inline | Commercial laundry room with washers, dryer and counter | Priority 2, Pexels `5816934` | `public/blog/laundry-and-dry-cleaning-shop-clearance-dubai-commercial-machines.webp` | Commercial laundry room with a row of dark front-loading washers and a tall white dryer on one side, a wooden counter on the other and a corridor beyond | `laundry-and-dry-cleaning-shop-clearance-dubai-commercial-machines.webp` |
+| ART-433 Featured | Multifunction laser printer on a cabinet | Priority 2, Pexels `11833899` | `public/blog/printer-and-photocopier-disposal-dubai-featured.webp` | White multifunction laser printer with a black control screen standing on a grey cabinet against a ribbed grey wall | `printer-and-photocopier-disposal-dubai-featured.webp` |
+| ART-433 Inline | Person using an office copier | Priority 2, Pexels `9301887` | `public/blog/printer-and-photocopier-disposal-dubai-copier-in-use.webp` | Person in a patterned short-sleeved shirt lifting the lid of a white office copier with one hand and pressing its control panel with the other | `printer-and-photocopier-disposal-dubai-copier-in-use.webp` |
+
+**QA Gate Result (§42) — ART-431/432/433:** see the 2026-12-12 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

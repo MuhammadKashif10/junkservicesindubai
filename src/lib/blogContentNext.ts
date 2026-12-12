@@ -30926,7 +30926,711 @@ export const golfEquipmentDisposalDubai: BlogPost = {
   ],
 };
 
+export const musicalInstrumentDisposalDubai: BlogPost = {
+  slug: "musical-instrument-disposal-dubai",
+  title: "Musical Instrument Disposal in Dubai: Guitars, Keyboards, Drums and Amps",
+  excerpt:
+    "What to do with old guitars, digital keyboards, drum kits, amplifiers and other instruments in Dubai: resale, donation to schools, e-waste for electronics and collection for the rest.",
+  seoTitle: "Musical Instrument Disposal Dubai | Guitars, Drums & Amps",
+  seoDescription:
+    "Clearing old guitars, keyboards, drum kits or amps in Dubai? See what sells, what schools take, how heat damages instruments and how to book pickup.",
+  featuredImage: "/blog/musical-instrument-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Home music corner with an electric guitar, an orange guitar amplifier, an acoustic guitar, stacked records and potted plants beneath a sunny window",
+  category: "Guides",
+  tags: [
+    "musical instrument disposal Dubai",
+    "guitar and amp disposal",
+    "drum kit removal",
+    "keyboard disposal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-12",
+  updatedAt: "2026-12-12",
+  intro:
+    "This guide explains what to do with old musical instruments in Dubai: acoustic and electric guitars, digital keyboards, drum kits, amplifiers and smaller instruments. It covers what still sells, which pieces schools and community groups take, how heat and humidity damage instruments here, and how electronic gear is kept apart for e-waste. Acoustic and upright pianos have their own guide.",
+  quickAnswer:
+    "In Dubai, playable guitars, keyboards, drum kits and amps usually sell second-hand or can be donated to schools and music groups. Broken electric instruments, amps and keyboards go for e-waste recycling. Cracked acoustic guitars, split drum shells and worn cases go in a general collection once cables, stands and batteries are separated.",
+  body: [
+    { kind: "h2", text: "Sell, Donate or Clear?" },
+    {
+      kind: "p",
+      spans: [
+        "Musical instruments hold value longer than most household items. A guitar that stays in tune, a keyboard with every key working or a drum kit with sound shells will usually find a buyer, a student or a school.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell",
+          text: "Playable instruments from known makers, working amps and pedals, and complete drum kits with hardware.",
+        },
+        {
+          label: "Donate",
+          text: "Beginner guitars, small keyboards and practice kits that work but are not worth listing. Schools, youth groups and community music projects often welcome them.",
+        },
+        {
+          label: "Clear",
+          text: "Guitars with cracked necks or split bodies, keyboards with dead sections, amps that hum or cut out, and drum shells with cracks.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        { text: "selling decluttered items", href: "/blog/selling-decluttered-items-dubai" },
+        " covers listing and pricing. A short video of the instrument being played helps buyers more than photos alone.",
+      ],
+    },
+    { kind: "h2", text: "How Dubai's Climate Affects Instruments" },
+    {
+      kind: "p",
+      spans: [
+        "Wooden instruments react to changes in temperature and humidity. An acoustic guitar moved between an air-conditioned room and a hot car or balcony can crack, lift at the bridge or warp at the neck.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Instrument", "Common damage in Dubai", "Usual route when damaged"],
+      rows: [
+        [
+          "Acoustic guitars and ukuleles",
+          "Cracked tops, lifting bridges, warped necks",
+          "Repair if valuable; otherwise general collection",
+        ],
+        [
+          "Electric guitars and basses",
+          "Rusted strings and frets, crackling electronics",
+          "Often repairable; scrap parts go as e-waste",
+        ],
+        [
+          "Digital keyboards and pianos",
+          "Dead keys, failed screens, dust in contacts",
+          "E-waste recycling",
+        ],
+        [
+          "Drum kits",
+          "Cracked shells, rusted hardware, split heads",
+          "Hardware for scrap metal; shells as general waste",
+        ],
+        [
+          "Amplifiers and pedals",
+          "Hum, crackle, dead channels",
+          "E-waste recycling",
+        ],
+      ],
+      caption: "Anything with a plug or battery goes for e-waste recycling once it no longer works.",
+    },
+    { kind: "h2", text: "Preparing Instruments for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Pull out instruments and amps going to sale or donation.",
+        "Remove batteries from pedals, tuners, wireless packs and keyboards.",
+        "Separate cables, power supplies and headphones into a bag for e-waste.",
+        "Fold keyboard stands, drum hardware and music stands.",
+        "Nest drum shells and stack cymbals in their bag or a box.",
+        "Group everything near the door, with electronics kept apart.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/musical-instrument-disposal-dubai-band-rehearsal.webp",
+      alt: "Band rehearsing in a room with string lights, a red stage keyboard on a stand, a drum kit, a bass guitar on a stand and speakers on tall tripods",
+      caption: "Drum hardware, stands and speaker tripods fold down for collection once the instruments are removed.",
+    },
+    { kind: "h2", text: "Drum Kits, Amps and Larger Gear" },
+    {
+      kind: "p",
+      spans: [
+        "A full drum kit fills more space than it weighs. Shells nest inside each other, while stands, pedals and thrones fold into a bundle. Large speaker cabinets and bass amps are heavy for their size, so mention them when booking.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Nest toms inside the bass drum where sizes allow.",
+        "Fold cymbal stands, the hi-hat stand and the throne, and bundle them with tape.",
+        "Keep large speaker cabinets upright and clear a straight route to the door.",
+        "Unplug and coil amp cables rather than leaving them attached.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Home speakers and hi-fi systems are covered in our ",
+        { text: "speaker and audio system disposal guide", href: "/blog/speaker-and-audio-system-disposal-dubai" },
+        ". Acoustic and upright pianos need specialist handling, set out in our ",
+        { text: "piano removal guide", href: "/blog/piano-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Booking a Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Instruments are often cleared as part of a move, a teenager's room clear-out or a home studio being dismantled. In apartments in ",
+        { text: "JLT", href: "/areas/jlt" },
+        ", ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "JVC", href: "/areas/jvc" },
+        ", book the service lift if a drum kit or large amp is going.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Electronics that no longer work follow the routes in our ",
+        {
+          text: "guide to disposing of electronics legally",
+          href: "/blog/how-to-dispose-of-electronics-legally-in-dubai",
+        },
+        ". When everything is grouped, ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Playable instruments usually sell or can be donated to schools and music groups.",
+    "Heat and humidity swings are the main cause of cracked acoustic guitars in Dubai.",
+    "Broken keyboards, amps and pedals go for e-waste recycling.",
+    "Remove batteries and bag cables and power supplies separately.",
+    "Pianos need specialist handling and have their own guide.",
+  ],
+  faqs: [
+    {
+      q: "Can I donate an old guitar in Dubai?",
+      a: "Yes, if it is playable. Schools, youth groups and community music projects often take beginner guitars, especially with a case and a spare set of strings.",
+    },
+    {
+      q: "Is a broken digital keyboard e-waste?",
+      a: "Yes. Digital keyboards, stage pianos and synthesizers contain circuit boards and power supplies, so a broken one should go for e-waste recycling rather than general waste.",
+    },
+    {
+      q: "What happens to an old drum kit after collection?",
+      a: "Metal hardware such as stands, pedals and lugs goes for scrap metal recovery, while cracked wooden or acrylic shells and worn drum heads are usually disposed of as general waste.",
+    },
+    {
+      q: "Can you collect a heavy bass amp or speaker cabinet?",
+      a: "Yes. Mention the size and weight when booking so the crew brings a hand truck, and clear a straight route from the room to the door or lift.",
+    },
+    {
+      q: "Do you remove pianos as well as other instruments?",
+      a: "Acoustic and upright pianos are a separate, specialist job because of their weight. Digital pianos and keyboards can be collected with other instruments in a standard visit.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Old instruments are easy to clear once you separate what still plays from what does not. Sell or donate the playable pieces, keep electronics apart for e-waste, and fold the hardware. Whatever is left can go in one collection.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of the instruments and gear, then WhatsApp Us or Call Now. We will collect them with any other items on the same visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "piano-removal-dubai",
+    "speaker-and-audio-system-disposal-dubai",
+    "selling-decluttered-items-dubai",
+  ],
+};
+
+export const laundryAndDryCleaningShopClearanceDubai: BlogPost = {
+  slug: "laundry-and-dry-cleaning-shop-clearance-dubai",
+  title: "Laundry and Dry Cleaning Shop Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai laundry, laundromat or dry cleaning shop at closure, relocation or refit: commercial washers and dryers, pressing equipment, garment rails, counters and uncollected clothes.",
+  seoTitle: "Laundry & Dry Cleaning Shop Clearance Dubai | Guide",
+  seoDescription:
+    "Clearing a Dubai laundry or dry cleaner? Plan disconnection of washers and dryers, handle uncollected garments and chemicals, and book one collection.",
+  featuredImage: "/blog/laundry-and-dry-cleaning-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Bright laundromat with rows of stainless steel front-loading commercial washing machines along both walls and a tiled floor between them",
+  category: "Commercial Junk Removal",
+  tags: [
+    "laundry shop clearance Dubai",
+    "dry cleaner clearance",
+    "commercial washer removal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-12",
+  updatedAt: "2026-12-12",
+  intro:
+    "This guide explains how to clear a laundry, laundromat or dry cleaning shop in Dubai when it closes, moves or replaces equipment. It covers commercial washers and dryers, pressing and ironing equipment, garment rails and conveyors, counters and uncollected customer clothes, and what has to be done by a technician before any collection.",
+  quickAnswer:
+    "To clear a laundry or dry cleaning shop in Dubai, have a technician isolate power, water, drainage and any gas or steam supply to every machine first. Return or dispose of customer garments under your own notice policy, hand chemicals to a licensed waste contractor, then book one collection for machines, rails, counters and fittings.",
+  body: [
+    { kind: "h2", text: "What Makes a Laundry Shop Clearance Different" },
+    {
+      kind: "p",
+      spans: [
+        "A laundry looks like a small retail unit, but its equipment is industrial. Commercial washers are heavy, often bolted to the floor, and connected to water, drainage and three-phase power. Dryers and steam presses may also be linked to gas or a boiler.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Laundries in Dubai usually sit in ground-floor retail units under residential towers in areas like ",
+        { text: "JLT", href: "/areas/jlt" },
+        ", ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "JVC", href: "/areas/jvc" },
+        ". That means a street-facing door or a shared service corridor, and neighbours living directly above.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Commercial washer-extractors and tumble dryers.",
+        "Steam presses, ironing tables, finishing equipment and steam generators.",
+        "Garment conveyors, hanging rails and sorting trolleys.",
+        "Laundry baskets, trolleys, folding tables and shelving.",
+        "Reception counters, tagging machines and point-of-sale hardware.",
+        "Hangers, garment covers and uncollected customer items.",
+      ],
+    },
+    { kind: "h2", text: "Disconnection Comes Before Collection" },
+    {
+      kind: "p",
+      spans: [
+        "No machine should be moved while it is still connected. A qualified technician isolates and caps the supplies, and only then can the crew lift and carry the equipment.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Technician first",
+          text: "Isolate electricity, cap water and drainage, and shut off any gas or steam supply. Unbolt washers fixed to plinths or the floor.",
+        },
+        {
+          label: "Crew collects",
+          text: "Disconnected washers, dryers and presses, rails and conveyors once dismantled, trolleys, counters and shelving.",
+        },
+        {
+          label: "Landlord or fit-out scope",
+          text: "Fixed plumbing, ventilation ducts, boiler installations, floor plinths and built-in counters.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Domestic-size machines from a staff room or back office follow the same steps as in our guides to ",
+        { text: "washing machine removal", href: "/blog/washing-machine-removal-dubai" },
+        " and ",
+        { text: "dryer removal", href: "/blog/dryer-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Customer Garments, Chemicals and Stock" },
+    {
+      kind: "p",
+      spans: [
+        "Uncollected clothes are the most sensitive part of a laundry closure. Give customers clear notice of the closing date, keep a record of the attempts to return items, and follow your own terms before anything is donated or disposed of.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "What to do", "Who handles it"],
+      rows: [
+        [
+          "Uncollected customer garments",
+          "Notify owners and follow your own terms before any donation",
+          "The shop",
+        ],
+        [
+          "Dry cleaning solvents and detergents",
+          "Keep sealed and labelled for proper disposal",
+          "A licensed chemical waste contractor",
+        ],
+        [
+          "Unused hangers and garment covers",
+          "Pass on to another laundry or recycle",
+          "The shop or the collection",
+        ],
+        [
+          "Commercial machines in working order",
+          "Sell to another laundry or a used equipment dealer",
+          "The shop",
+        ],
+        [
+          "Faulty machines, rails and fittings",
+          "Collect for scrap metal recovery and disposal",
+          "The clearance crew",
+        ],
+      ],
+      caption: "Chemicals and customer property are always handled before the clearance crew arrives.",
+    },
+    {
+      kind: "image",
+      src: "/blog/laundry-and-dry-cleaning-shop-clearance-dubai-commercial-machines.webp",
+      alt: "Commercial laundry room with a row of dark front-loading washers and a tall white dryer on one side, a wooden counter on the other and a corridor beyond",
+      caption: "Commercial washers and dryers are disconnected and unbolted by a technician before they are carried out.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Spare hangers and rails can be passed on, as explained in our guides to ",
+        { text: "clothes hanger disposal", href: "/blog/clothes-hanger-disposal-dubai" },
+        " and ",
+        { text: "clothes rail disposal", href: "/blog/clothes-rail-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Set a final trading day and tell customers when to collect their items.",
+        "List working machines for sale and arrange any buyer collections first.",
+        "Book a technician to isolate and cap every supply and unbolt fixed machines.",
+        "Hand sealed chemicals to a licensed waste contractor.",
+        "Dismantle conveyors and rails, and stack trolleys and baskets.",
+        "Confirm loading access and timing with the landlord or building management.",
+        "Schedule one collection for everything that remains.",
+      ],
+    },
+    { kind: "h2", text: "Access and Timing Under a Residential Tower" },
+    {
+      kind: "p",
+      spans: [
+        "Commercial washers can weigh several hundred kilograms, and moving them across a tiled floor without protection can crack tiles. The crew uses machine dollies and floor protection, and needs a clear, level route to the vehicle.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Towers often limit heavy loading to set hours so residents are not disturbed. Send photos of the machines, their nameplates and the route out when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For a general shop fit-out with rails and counters, our ",
+        { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" },
+        " covers the wider job.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A technician must isolate power, water, drainage and any gas or steam before machines move.",
+    "Handle uncollected customer garments under your own notice terms first.",
+    "Dry cleaning solvents go to a licensed chemical waste contractor, never in a collection.",
+    "Sell working commercial machines before booking a clearance.",
+    "Fixed plumbing, ducts, boilers and plinths stay with the landlord or fit-out contractor.",
+  ],
+  faqs: [
+    {
+      q: "Can you disconnect commercial washers and dryers?",
+      a: "No. Electricity, water, drainage and any gas or steam supply must be isolated and capped by a qualified technician. The crew collects machines once they are fully disconnected and unbolted.",
+    },
+    {
+      q: "What should a laundry do with uncollected customer clothes when it closes?",
+      a: "Notify customers of the closing date, record the attempts to return items, and follow the shop's own terms before donating or disposing of anything that is left.",
+    },
+    {
+      q: "Can dry cleaning solvent go in the clearance?",
+      a: "No. Solvents and concentrated detergents should stay sealed and labelled and be handed to a licensed chemical waste contractor. They are never loaded with machines or furniture.",
+    },
+    {
+      q: "Are old commercial washing machines worth selling?",
+      a: "Often yes. Working commercial washers and dryers have resale value to other laundries and used equipment dealers, so list them before booking a clearance.",
+    },
+    {
+      q: "How are heavy machines moved without damaging the floor?",
+      a: "The crew uses machine dollies and floor protection and plans a level route to the vehicle. Send the machine model or nameplate photo when booking so the right equipment is brought.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A laundry clearance is safe when the technician disconnects first, customer garments and chemicals are dealt with properly, and working machines are sold before the crew arrives. After that, clearing the unit is a single, planned visit.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of the machines, nameplates and loading access, then WhatsApp Us or Call Now. We will schedule a collection once your technician has disconnected the equipment.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "washing-machine-removal-dubai",
+    "dryer-removal-dubai",
+    "retail-shop-clearance-dubai",
+  ],
+};
+
+export const printerAndPhotocopierDisposalDubai: BlogPost = {
+  slug: "printer-and-photocopier-disposal-dubai",
+  title: "Printer and Photocopier Disposal in Dubai: Home and Office Machines",
+  excerpt:
+    "How to get rid of an old printer, scanner or photocopier in Dubai: checking whether it is leased, wiping stored documents, removing toner and drums, and booking e-waste collection.",
+  seoTitle: "Printer & Photocopier Disposal Dubai | E-Waste Guide",
+  seoDescription:
+    "Disposing of a printer or copier in Dubai? Check if it is leased, wipe stored scans, remove toner and drums, and book an e-waste collection the right way.",
+  featuredImage: "/blog/printer-and-photocopier-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "White multifunction laser printer with a black control screen standing on a grey cabinet against a ribbed grey wall",
+  category: "Guides",
+  tags: [
+    "printer disposal Dubai",
+    "photocopier disposal",
+    "office e-waste",
+    "scanner and copier recycling",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-12",
+  updatedAt: "2026-12-12",
+  intro:
+    "This guide explains how to get rid of an old printer, scanner or photocopier in Dubai, from a small home inkjet to a floor-standing office copier. It covers the checks that come first: whether the machine is leased, what documents it has stored, and what to do with toner, drums and ink before it goes for e-waste recycling.",
+  quickAnswer:
+    "Before disposing of a printer or copier in Dubai, check whether it is leased and return it to the supplier if so. For owned machines, wipe or remove the internal storage, take out toner, drums and ink for cartridge recycling, unplug cables and book an e-waste collection. Printers never go in general waste.",
+  body: [
+    { kind: "h2", text: "Check Whether the Machine Is Leased" },
+    {
+      kind: "p",
+      spans: [
+        "Many office copiers in Dubai are leased, not owned. A leased machine belongs to the supplier, and disposing of it can leave the business with a charge for the missing equipment.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Look for a supplier sticker, asset tag or service label on the machine.",
+        "Check the office's lease and service contracts for the serial number.",
+        "Ask finance whether the machine appears as an owned asset.",
+        "If it is leased, arrange return or collection with the supplier.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Home printers and small office printers are almost always owned outright. Once ownership is clear, the rest of this guide applies.",
+      ],
+    },
+    { kind: "h2", text: "Stored Documents and Internal Drives" },
+    {
+      kind: "p",
+      spans: [
+        "Office multifunction printers and copiers often store copies of everything they scan, copy, fax or print. That can include contracts, payslips and ID documents, so the storage needs dealing with before the machine leaves.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Home inkjets and small printers",
+          text: "Usually no internal drive. Clear any saved Wi-Fi details, email settings and contacts with a factory reset.",
+        },
+        {
+          label: "Office multifunction printers",
+          text: "Often have an internal hard drive or memory. Run the manufacturer's data overwrite or have a technician remove the drive.",
+        },
+        {
+          label: "Floor-standing copiers",
+          text: "Almost always store scanned images. Remove and destroy the drive, or keep the supplier's data-wipe certificate.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/printer-and-photocopier-disposal-dubai-copier-in-use.webp",
+      alt: "Person in a patterned short-sleeved shirt lifting the lid of a white office copier with one hand and pressing its control panel with the other",
+      caption: "Every page scanned on an office copier may be stored on its internal drive.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        {
+          text: "data destruction for office electronics",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " explains wiping, degaussing and physical destruction in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Toner, Drums and Ink" },
+    {
+      kind: "p",
+      spans: [
+        "Consumables come out before the machine goes. Toner powder spills easily and makes a mess of a lift or vehicle, and many cartridges can be refilled or recycled.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Consumable", "What to do", "Where it goes"],
+      rows: [
+        [
+          "Ink cartridges",
+          "Remove and seal in a bag",
+          "Cartridge recycling or retailer take-back",
+        ],
+        [
+          "Toner cartridges",
+          "Remove carefully, keep upright and bag",
+          "Cartridge recycling or supplier take-back",
+        ],
+        [
+          "Imaging drums",
+          "Remove and wrap to keep light and dust out",
+          "Cartridge recycling with the toner",
+        ],
+        [
+          "Waste toner bottles",
+          "Seal the opening and bag",
+          "Supplier take-back or e-waste route",
+        ],
+        [
+          "Unused paper",
+          "Keep, donate or reuse",
+          "Paper recycling if damaged",
+        ],
+      ],
+      caption: "Removing consumables first keeps toner out of lifts and vehicles.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "printer cartridge recycling guide", href: "/blog/printer-cartridge-recycling-dubai" },
+        " lists the routes for ink and toner in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Moving a Floor-Standing Copier" },
+    {
+      kind: "p",
+      spans: [
+        "A floor-standing copier with paper trays and a finisher is heavy and top-heavy. It usually rolls on castors, but tower lifts, door thresholds and ramps can tip it if it is pushed too fast.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Remove toner, drums, paper and any loose trays.",
+        "Detach the finisher, sorter or large-capacity tray if it unclips.",
+        "Lock or tape doors and covers shut.",
+        "Book the service lift in towers in Business Bay, DIFC or JLT.",
+        "Clear the route and lift over thresholds rather than rolling across them.",
+      ],
+    },
+    { kind: "h2", text: "Booking an E-Waste Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Printers, scanners and copiers are electronic waste and should never go in a general bin. Office machines are often collected during a wider clear-out, set out in our ",
+        { text: "office clearance guide", href: "/blog/office-clearance-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Home printers from apartments in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " or villas in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " can be added to any household collection. Office machines in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "DIFC", href: "/areas/difc" },
+        " usually need a booked lift. When the machines are ready, ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Check for a lease before disposing of any office copier.",
+    "Wipe or remove internal drives on multifunction printers and copiers.",
+    "Take out toner, drums and ink first, and send them for cartridge recycling.",
+    "Lock covers and lift copiers over thresholds rather than rolling across them.",
+    "Printers and copiers are e-waste and never belong in general waste.",
+  ],
+  faqs: [
+    {
+      q: "Do office copiers store copies of documents?",
+      a: "Many do. Multifunction printers and copiers often save scanned and copied images on an internal hard drive or memory, so the storage should be wiped or removed before disposal.",
+    },
+    {
+      q: "Can I put an old printer in the bin in Dubai?",
+      a: "No. Printers, scanners and copiers are electronic waste and should go for e-waste recycling through a collection or drop-off, not into household or office bins.",
+    },
+    {
+      q: "What if the copier is leased?",
+      a: "Return it to the leasing supplier. A leased copier belongs to the supplier, and disposing of it can leave the business paying for missing equipment.",
+    },
+    {
+      q: "Should I leave the toner cartridge in the printer?",
+      a: "No. Remove toner and ink cartridges first and bag them. This stops powder spilling during the move and lets the cartridges go for refill or recycling.",
+    },
+    {
+      q: "Can you collect a large copier from an office tower?",
+      a: "Yes, once consumables are out, the internal drive is dealt with and a service lift is booked. Mention the model when booking so the crew brings suitable equipment.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Disposing of a printer or copier is mostly about three checks: who owns it, what it has stored and what is still inside it. Settle those and the machine itself is a quick e-waste collection.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of the machines and their location, then WhatsApp Us or Call Now. We will collect them as e-waste on a visit that fits your building.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "DIFC", slug: "difc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "printer-cartridge-recycling-dubai",
+    "data-destruction-office-electronics-dubai",
+    "office-clearance-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  musicalInstrumentDisposalDubai,
+  laundryAndDryCleaningShopClearanceDubai,
+  printerAndPhotocopierDisposalDubai,
   artGalleryClearanceDubai,
   kayakPaddleboardAndSurfboardDisposalDubai,
   golfEquipmentDisposalDubai,
