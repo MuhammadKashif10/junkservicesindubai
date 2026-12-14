@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 433               |
-| Published Articles                                         | 433               |
+| Total Articles                                             | 436               |
+| Published Articles                                         | 436               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -483,6 +483,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-431 | musical instrument disposal dubai | musical-instrument-disposal-dubai | C03 (supplementary) | Published | 2026-12-12 | 2026-12-12 | 745 |
 | ART-432 | laundry and dry cleaning shop clearance dubai | laundry-and-dry-cleaning-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-12 | 2026-12-12 | 798 |
 | ART-433 | printer and photocopier disposal dubai | printer-and-photocopier-disposal-dubai | C03 (supplementary) | Published | 2026-12-12 | 2026-12-12 | 735 |
+| ART-434 | florist and flower shop clearance dubai | florist-and-flower-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-14 | 2026-12-14 | 860 |
+| ART-435 | pet grooming salon clearance dubai | pet-grooming-salon-clearance-dubai | C05 (supplementary) | Published | 2026-12-14 | 2026-12-14 | 735 |
+| ART-436 | chandelier and light fitting disposal dubai | chandelier-and-light-fitting-disposal-dubai | C04 (supplementary) | Published | 2026-12-14 | 2026-12-14 | 746 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13744,6 +13747,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-433 Inline | Person using an office copier | Priority 2, Pexels `9301887` | `public/blog/printer-and-photocopier-disposal-dubai-copier-in-use.webp` | Person in a patterned short-sleeved shirt lifting the lid of a white office copier with one hand and pressing its control panel with the other | `printer-and-photocopier-disposal-dubai-copier-in-use.webp` |
 
 **QA Gate Result (§42) — ART-431/432/433:** see the 2026-12-12 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-434 — florist-and-flower-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | florist and flower shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/florist-and-flower-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-14 |
+| Last Updated Date | 2026-12-14 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/florist-and-flower-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("flower shop" and "cold room" had 0 hits, "florist" 1 passing). Owns florists: running stock down before closing, upright vs. walk-in chillers (walk-in panels as fit-out, technician disconnection), bucket, vase, stand and wrapping-stock reuse thresholds, used floral foam as general waste, and bagging green waste for next-morning collection in the heat. Pots stay with `plant-pot-and-planter-disposal-dubai`; shop fittings with `retail-shop-clearance-dubai`. |
+
+### ART-435 — pet-grooming-salon-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | pet grooming salon clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/pet-grooming-salon-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-14 |
+| Last Updated Date | 2026-12-14 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/pet-grooming-salon-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("pet salon" and "dog wash" had 0 hits; "grooming" only as personal grooming tools). Owns pet grooming salons: plumber/electrician disconnection of tubs, water heaters and wired dryers, cleaning and disinfecting tables, kennels and crates, resale thresholds for grooming equipment, flea and tick products disposed of as labelled, hair waste and towel donation. Human salons stay with `salon-and-spa-clearance-dubai`; home pet furniture with `pet-furniture-disposal-dubai`. |
+
+### ART-436 — chandelier-and-light-fitting-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | chandelier and light fitting disposal dubai |
+| Topic Cluster | Cluster 04, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/chandelier-and-light-fitting-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-14 |
+| Last Updated Date | 2026-12-14 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/chandelier-and-light-fitting-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential item topic ("chandelier" appeared once in passing in an office clearance article). Owns ceiling fittings: electrician isolation and capping before removal, packing crystal drops and glass shades, fitting types and how each leaves, resale of complete and designer chandeliers, and scrap, glass and e-waste routes. Bulbs stay with `light-bulb-disposal-dubai`; freestanding lamps with `floor-lamp-disposal-dubai`. |
+
+**Images — ART-434/435/436 (written 2026-12-13 to 2026-12-14, dated 2026-12-14):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84). The two ART-435 photos (`6131147`, `6131162`) are from the same shoot and are used only within that one article.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-434 Featured | Flowers in cream metal buckets on rustic shelving | Priority 2, Pexels `37309559` | `public/blog/florist-and-flower-shop-clearance-dubai-featured.webp` | Flower shop display of pink roses, carnations and wildflowers in cream metal buckets arranged on rustic wooden shelving | `florist-and-flower-shop-clearance-dubai-featured.webp` |
+| ART-434 Inline | Florist workbench with twine, kraft paper and flowers | Priority 2, Pexels `4466586` | `public/blog/florist-and-flower-shop-clearance-dubai-workbench.webp` | Florist workbench covered in kraft paper with balls of green and natural twine, small yellow and pink flowers, cut stems and a white ceramic vase | `florist-and-flower-shop-clearance-dubai-workbench.webp` |
+| ART-435 Featured | Groomer clipping a Yorkshire Terrier on a table | Priority 2, Pexels `6131147` | `public/blog/pet-grooming-salon-clearance-dubai-featured.webp` | Groomer in a black apron trimming a Yorkshire Terrier with blue electric clippers on a grooming table against a bright blue wall | `pet-grooming-salon-clearance-dubai-featured.webp` |
+| ART-435 Inline | Wet terrier being towel-dried | Priority 2, Pexels `6131162` | `public/blog/pet-grooming-salon-clearance-dubai-towel-drying.webp` | Wet Yorkshire Terrier wrapped in a pale grey towel being dried by a groomer's hands in a salon | `pet-grooming-salon-clearance-dubai-towel-drying.webp` |
+| ART-436 Featured | Tiered crystal chandelier under a timber ceiling | Priority 2, Pexels `15341457` | `public/blog/chandelier-and-light-fitting-disposal-dubai-featured.webp` | Large tiered crystal chandelier with rows of glass drops hanging from a black ring under a white timber-beamed ceiling | `chandelier-and-light-fitting-disposal-dubai-featured.webp` |
+| ART-436 Inline | Two black cone pendant lamps | Priority 2, Pexels `28912914` | `public/blog/chandelier-and-light-fitting-disposal-dubai-pendant-lamps.webp` | Two black cone-shaped pendant lamps on red cables hanging from a beige ceiling beside an air-conditioning vent | `chandelier-and-light-fitting-disposal-dubai-pendant-lamps.webp` |
+
+**QA Gate Result (§42) — ART-434/435/436:** see the 2026-12-14 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

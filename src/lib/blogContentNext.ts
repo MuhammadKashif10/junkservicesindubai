@@ -31627,7 +31627,710 @@ export const printerAndPhotocopierDisposalDubai: BlogPost = {
   ],
 };
 
+export const floristAndFlowerShopClearanceDubai: BlogPost = {
+  slug: "florist-and-flower-shop-clearance-dubai",
+  title: "Florist and Flower Shop Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai florist or flower shop at closure, relocation or refit: flower chillers, buckets and vases, workbenches, display stands, wrapping stock and green waste.",
+  seoTitle: "Florist & Flower Shop Clearance Dubai | Shop Clear-Out",
+  seoDescription:
+    "Clearing a Dubai flower shop? Defrost and disconnect chillers, sort buckets, vases and stands, bag green waste and book one collection for the rest.",
+  featuredImage: "/blog/florist-and-flower-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Flower shop display of pink roses, carnations and wildflowers in cream metal buckets arranged on rustic wooden shelving",
+  category: "Commercial Junk Removal",
+  tags: [
+    "florist clearance Dubai",
+    "flower shop clear-out",
+    "flower chiller removal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-14",
+  updatedAt: "2026-12-14",
+  intro:
+    "This guide explains how to clear a florist or flower shop in Dubai when it closes, moves or refits. It covers flower chillers and display fridges, buckets, vases and stands, workbenches and wrapping stock, and the green waste a flower shop produces, with a plan that suits a mall kiosk, a street-front unit or a villa-based studio.",
+  quickAnswer:
+    "To clear a flower shop in Dubai, sell or give away remaining stems, then empty, defrost and disconnect flower chillers a day ahead. Wash and stack buckets, sort vases and stands into keep, sell and clear, bag green waste separately, and book one collection with mall or building management for the remaining equipment.",
+  body: [
+    { kind: "h2", text: "What a Flower Shop Clearance Includes" },
+    {
+      kind: "p",
+      spans: [
+        "A flower shop holds more equipment than its size suggests. Behind the display there are chillers, dozens of buckets, shelves of vases, workbenches, rolls of wrapping paper and boxes of ribbon, foam and tools.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Florists in Dubai trade from mall kiosks, street-front units in ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " and ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", and home studios in villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ". Each has a different route out and different rules on when bulky items can move.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Walk-in flower chillers, upright display fridges and under-counter coolers.",
+        "Metal and plastic buckets, vases, urns and display stands.",
+        "Workbenches, cutting tables, shelving and storage racks.",
+        "Wrapping paper, cellophane, ribbon, boxes and floral foam.",
+        "Event props such as arches, plinths and stands.",
+        "Green waste: stems, leaves, spent flowers and offcuts.",
+      ],
+    },
+    { kind: "h2", text: "Chillers and Display Fridges" },
+    {
+      kind: "p",
+      spans: [
+        "Flower chillers are the heaviest and most technical part of the job. Upright display fridges can be emptied, switched off and collected like any commercial fridge, but a walk-in chiller room is usually built into the unit and needs a technician.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Upright and under-counter chillers",
+          text: "Empty, switch off and leave the doors open for at least a day so they defrost and dry. Then they can be collected.",
+        },
+        {
+          label: "Walk-in chiller rooms",
+          text: "Panels, doors and the refrigeration unit are usually a fitted installation. A refrigeration technician disconnects them, and panel removal is fit-out work.",
+        },
+        {
+          label: "Working equipment",
+          text: "Chillers in good order resell well to other florists, cafes and grocers, so list them before booking a clearance.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "refrigerator removal guide", href: "/blog/refrigerator-removal-dubai" },
+        " explains how fridges are prepared and why their refrigerant matters when they are scrapped.",
+      ],
+    },
+    { kind: "h2", text: "Buckets, Vases, Stands and Stock" },
+    {
+      kind: "p",
+      spans: [
+        "Most of a florist's equipment is reusable. Another florist, an event planner or a wedding decorator will often take sound buckets, vases and stands in bulk.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Pass on when", "Clear when"],
+      rows: [
+        [
+          "Metal and plastic buckets",
+          "Clean, watertight and not rusted through",
+          "Leaking, cracked or badly rusted",
+        ],
+        [
+          "Glass vases and urns",
+          "Clean and free of chips",
+          "Chipped or cracked; wrap before collection",
+        ],
+        [
+          "Display stands and shelving",
+          "Stable and easy to dismantle",
+          "Wobbly, warped or rotted from water",
+        ],
+        [
+          "Wrapping paper, ribbon and boxes",
+          "Sealed or neatly rolled",
+          "Damp, creased or offcuts",
+        ],
+        [
+          "Floral foam",
+          "Unused and sealed in its packaging",
+          "Used foam goes in general waste, not recycling",
+        ],
+      ],
+      caption: "Water damage decides whether stands and shelving are worth keeping.",
+    },
+    {
+      kind: "image",
+      src: "/blog/florist-and-flower-shop-clearance-dubai-workbench.webp",
+      alt: "Florist workbench covered in kraft paper with balls of green and natural twine, small yellow and pink flowers, cut stems and a white ceramic vase",
+      caption: "Workbench stock such as twine, paper and small vases is easy to pass on if it is clean and dry.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Pots and planters left over from plant sales follow our ",
+        { text: "plant pot and planter disposal guide", href: "/blog/plant-pot-and-planter-disposal-dubai" },
+        ". Faux arrangements and display greenery are covered in our ",
+        { text: "artificial plant disposal guide", href: "/blog/artificial-plant-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Green Waste and Last Stock" },
+    {
+      kind: "p",
+      spans: [
+        "Flowers and stems decay quickly in Dubai's heat, and a few bags of spent stock can smell within a day. Plan the last week so stock runs down before the final trading day.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Stop ordering fresh stock a week before closing and sell down what is left.",
+        "Offer the last stems to staff, neighbours or a community group on the final day.",
+        "Bag green waste in strong sacks and keep them in the chiller or a cool area until collection.",
+        "Empty and rinse every bucket so no standing water is left behind.",
+        "Book collection for the morning after closing so nothing sits in the heat.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Large volumes of plant waste are handled like garden waste, as explained in our ",
+        { text: "garden waste removal guide", href: "/blog/garden-waste-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Mall kiosks usually have to clear outside trading hours through service corridors and loading docks. Street-front units can often load from the front, but still need to agree timing with the landlord and avoid blocking shared paths.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the chillers, shelving and access route when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For counters, rails and shop fittings beyond the florist-specific equipment, our ",
+        { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" },
+        " covers the rest of the job.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Run fresh stock down before the last trading day so green waste stays small.",
+    "Defrost upright chillers a day ahead; walk-in chillers need a technician.",
+    "Buckets, vases and stands often go to other florists and event planners.",
+    "Used floral foam goes in general waste, not recycling.",
+    "Book collection for the morning after closing so waste does not sit in the heat.",
+  ],
+  faqs: [
+    {
+      q: "Can you remove a walk-in flower chiller?",
+      a: "The refrigeration unit must be disconnected by a technician, and the insulated panels are usually part of the fit-out. Once released and dismantled, the panels and unit can be collected.",
+    },
+    {
+      q: "Is used floral foam recyclable?",
+      a: "No. Floral foam is a plastic-based material that crumbles into fine particles, so used foam goes in general waste rather than recycling or compost.",
+    },
+    {
+      q: "What should a florist do with leftover flowers when closing?",
+      a: "Sell them down at a discount in the final days, then offer what is left to staff, neighbours or a community group. Spent flowers are bagged with other green waste for collection.",
+    },
+    {
+      q: "Are old flower buckets worth passing on?",
+      a: "Yes, if they are watertight and not rusted through. Other florists, event planners and wedding decorators often take clean buckets in bulk.",
+    },
+    {
+      q: "Can a mall flower kiosk be cleared during opening hours?",
+      a: "Usually not. Most malls only allow bulky items through service corridors and loading docks outside trading hours, so collection is normally booked early in the morning or late at night.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A flower shop clearance goes smoothly when stock is run down early, chillers are defrosted or disconnected in time, and reusable buckets, vases and stands find a new home. What remains can then leave in one collection before anything spoils in the heat.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of your chillers, shelving and access, then WhatsApp Us or Call Now. We will schedule a collection that fits your mall or building rules.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "retail-shop-clearance-dubai",
+    "plant-pot-and-planter-disposal-dubai",
+    "refrigerator-removal-dubai",
+  ],
+};
+
+export const petGroomingSalonClearanceDubai: BlogPost = {
+  slug: "pet-grooming-salon-clearance-dubai",
+  title: "Pet Grooming Salon Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai pet grooming salon or mobile grooming base: grooming tables, bathing tubs, dryers, kennels and crates, washers, retail stock and hair waste.",
+  seoTitle: "Pet Grooming Salon Clearance Dubai | Equipment Removal",
+  seoDescription:
+    "Clearing a Dubai pet grooming salon? Disconnect tubs and dryers, clean kennels and tables, separate products and book one collection for the rest.",
+  featuredImage: "/blog/pet-grooming-salon-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Groomer in a black apron trimming a Yorkshire Terrier with blue electric clippers on a grooming table against a bright blue wall",
+  category: "Commercial Junk Removal",
+  tags: [
+    "pet grooming salon clearance Dubai",
+    "grooming equipment removal",
+    "kennel and crate disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-14",
+  updatedAt: "2026-12-14",
+  intro:
+    "This guide explains how to clear a pet grooming salon in Dubai when it closes, moves or replaces equipment. It covers grooming tables, bathing tubs, force dryers, kennels and crates, washers and dryers, retail stock and hair waste, and what has to be disconnected or cleaned before any collection.",
+  quickAnswer:
+    "To clear a pet grooming salon in Dubai, have a plumber or electrician disconnect bathing tubs, water heaters and fixed dryers first. Clean and disinfect tables, kennels and crates, bag hair waste, return or sell unopened products, then book one collection for equipment, furniture and the remaining contents.",
+  body: [
+    { kind: "h2", text: "What a Grooming Salon Holds" },
+    {
+      kind: "p",
+      spans: [
+        "A grooming salon combines a small retail shop, a wet room and a kennel area. The wet room equipment is plumbed in, the kennels are bulky, and everything has been in contact with animals, so cleaning matters before collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Salons in Dubai tend to sit in community retail centres near villa areas such as ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        ", ",
+        { text: "Al Barari", href: "/areas/al-barari" },
+        " and ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        ", where many residents keep dogs. Ground-floor units with a rear service door make the job simpler.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Hydraulic and electric grooming tables with arms and loops.",
+        "Bathing tubs, ramps, hoses and water heaters.",
+        "Force dryers, stand dryers and drying cabinets.",
+        "Kennels, crates, cage banks and pens.",
+        "Washing machines and dryers for towels.",
+        "Reception counters, retail shelving and product stock.",
+      ],
+    },
+    { kind: "h2", text: "Disconnection and Cleaning Come First" },
+    {
+      kind: "p",
+      spans: [
+        "Bathing tubs and water heaters are connected to water and drainage, and some dryers are wired in. A plumber or electrician isolates and caps these before the crew lifts anything.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Technician first",
+          text: "Cap water and drainage to tubs, isolate water heaters, and disconnect any hardwired dryers or cabinets.",
+        },
+        {
+          label: "Salon team cleans",
+          text: "Remove hair, wash and disinfect tables, tubs, kennels and crates, and empty towel bins.",
+        },
+        {
+          label: "Crew collects",
+          text: "Disconnected tubs and equipment, cleaned kennels and crates, tables, shelving, counters and machines.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Fixed tiling, built-in drains and plumbing stay with the landlord or fit-out contractor. Towel washers and dryers follow the same disconnection steps as in our guides to ",
+        { text: "washing machine removal", href: "/blog/washing-machine-removal-dubai" },
+        " and ",
+        { text: "dryer removal", href: "/blog/dryer-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Sell, Pass On or Clear" },
+    {
+      kind: "p",
+      spans: [
+        "Grooming equipment has a strong second-hand market among new and mobile groomers. Working tables, tubs and dryers are worth listing before a clearance is booked.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Worth selling when", "Clear when"],
+      rows: [
+        [
+          "Grooming tables",
+          "Lift works smoothly and the top is intact",
+          "Hydraulics leak or the top is torn",
+        ],
+        [
+          "Bathing tubs",
+          "No cracks and fittings are complete",
+          "Cracked, stained or missing parts",
+        ],
+        [
+          "Force and stand dryers",
+          "Motor runs quietly and hoses are intact",
+          "Motor is noisy or burnt out; goes for e-waste",
+        ],
+        [
+          "Kennels and crates",
+          "Doors latch and trays are intact",
+          "Bent, rusted or with broken latches",
+        ],
+        [
+          "Clippers and blades",
+          "Working and serviced",
+          "Broken clippers go for e-waste",
+        ],
+      ],
+      caption: "Working tables, tubs and dryers resell well to other groomers.",
+    },
+    {
+      kind: "image",
+      src: "/blog/pet-grooming-salon-clearance-dubai-towel-drying.webp",
+      alt: "Wet Yorkshire Terrier wrapped in a pale grey towel being dried by a groomer's hands in a salon",
+      caption: "Towels and drying equipment are cleaned and sorted before the salon is cleared.",
+    },
+    { kind: "h2", text: "Products, Hair Waste and Retail Stock" },
+    {
+      kind: "ol",
+      items: [
+        "Return unopened shampoos, conditioners and treatments to suppliers where possible.",
+        "Sell or donate sealed food, treats, leads and toys from retail shelves.",
+        "Keep flea and tick treatments and any veterinary products apart and dispose of them as the label directs.",
+        "Bag hair waste tightly and keep it apart from the rest of the load.",
+        "Launder usable towels and offer them to animal shelters.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Pet beds, scratching posts and household pet furniture are covered in our ",
+        { text: "pet furniture disposal guide", href: "/blog/pet-furniture-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Community retail centres often set loading times so deliveries do not clash with shoppers. Confirm the slot with centre management and clear a route from the kennel area to the service door.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the tubs, tables, kennel area and route out when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For a human hair or beauty salon, our ",
+        { text: "salon and spa clearance guide", href: "/blog/salon-and-spa-clearance-dubai" },
+        " covers that separate job.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A plumber or electrician must disconnect tubs, water heaters and wired dryers first.",
+    "Clean and disinfect tables, tubs, kennels and crates before collection.",
+    "Working grooming equipment resells well to new and mobile groomers.",
+    "Keep flea and tick treatments apart and dispose of them as the label directs.",
+    "Bag hair waste tightly and keep it apart from the rest of the load.",
+  ],
+  faqs: [
+    {
+      q: "Can you disconnect a grooming bathtub?",
+      a: "No. Water, drainage and any water heater must be isolated and capped by a plumber. Once the tub is fully disconnected, the crew can lift and collect it.",
+    },
+    {
+      q: "Do kennels and crates need cleaning before collection?",
+      a: "Yes. Remove bedding and hair, then wash and disinfect kennels, crates and trays. Clean equipment is safer to handle and easier to pass on to shelters or other groomers.",
+    },
+    {
+      q: "Is old grooming equipment worth selling?",
+      a: "Often yes. Working hydraulic tables, bathing tubs and force dryers are in demand from new and mobile groomers, so list them before booking a clearance.",
+    },
+    {
+      q: "What should we do with leftover flea and tick treatments?",
+      a: "Keep them sealed and apart from the general load, and dispose of them as the product label directs. Unopened stock can sometimes go back to the supplier.",
+    },
+    {
+      q: "Can animal shelters use towels from a grooming salon?",
+      a: "Often yes, if the towels are laundered and in usable condition. Contact the shelter first, as some have limits on what they can store.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A grooming salon clearance is quick once the wet room is disconnected and everything that touched animals has been cleaned. Sell the working equipment, rehome the towels and sealed stock, and the rest can leave in one collection.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the grooming area, kennels and service door, then WhatsApp Us or Call Now. We will schedule a collection once the tubs and dryers are disconnected.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Al Barari", slug: "al-barari" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "salon-and-spa-clearance-dubai",
+    "pet-furniture-disposal-dubai",
+    "washing-machine-removal-dubai",
+  ],
+};
+
+export const chandelierAndLightFittingDisposalDubai: BlogPost = {
+  slug: "chandelier-and-light-fitting-disposal-dubai",
+  title: "Chandelier and Light Fitting Disposal in Dubai",
+  excerpt:
+    "How to get rid of an old chandelier, pendant light or ceiling fitting in Dubai: who takes it down, how to pack crystals and glass, what to do with bulbs and where the metal goes.",
+  seoTitle: "Chandelier & Light Fitting Disposal Dubai | Safe Removal",
+  seoDescription:
+    "Replacing a chandelier or pendant light in Dubai? Have an electrician take it down, pack crystals and glass safely, recycle bulbs and book a pickup.",
+  featuredImage: "/blog/chandelier-and-light-fitting-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Large tiered crystal chandelier with rows of glass drops hanging from a black ring under a white timber-beamed ceiling",
+  category: "Guides",
+  tags: [
+    "chandelier disposal Dubai",
+    "light fitting removal",
+    "pendant light disposal",
+    "glass and metal recycling",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-14",
+  updatedAt: "2026-12-14",
+  intro:
+    "This guide explains how to get rid of an old chandelier, pendant light or ceiling fitting in Dubai. It covers who should take a fitting down, how to pack crystals and glass shades so nobody is cut, what to do with the bulbs, and when an old chandelier is worth selling rather than clearing.",
+  quickAnswer:
+    "In Dubai, a chandelier or ceiling light should be taken down by a qualified electrician, who isolates the circuit and caps the wiring. Remove bulbs for recycling, unhook crystals into a box, wrap glass shades, and keep the frame together. Good chandeliers often sell; the rest go for metal and glass recovery.",
+  body: [
+    { kind: "h2", text: "Who Takes the Fitting Down" },
+    {
+      kind: "p",
+      spans: [
+        "A ceiling light is wired into the home's electrical circuit, so taking it down is an electrician's job. The electrician isolates the circuit, disconnects the fitting, caps the live wires and fits a blanking plate or the new light.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Large chandeliers in villa entrance halls in ",
+        { text: "Emirates Hills", href: "/areas/emirates-hills" },
+        " or ",
+        { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" },
+        " can hang from double-height ceilings and weigh a lot. They often need a scaffold tower and two people to lower them safely. Junk removal crews collect the fitting once it is down; they do not disconnect wiring.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Tell the electrician the fitting's weight and ceiling height before the visit.",
+        "Ask for the old fitting to be left assembled, not cut free of its wiring.",
+        "Clear furniture from beneath the fitting and lay a blanket on the floor.",
+        "Keep the ceiling rose, canopy and mounting bracket with the fitting if you plan to sell it.",
+      ],
+    },
+    { kind: "h2", text: "Types of Fitting and How They Leave" },
+    {
+      kind: "table",
+      headers: ["Fitting", "What it is made of", "How it leaves"],
+      rows: [
+        [
+          "Crystal chandelier",
+          "Metal frame with glass or crystal drops",
+          "Drops boxed separately, frame wrapped and carried upright",
+        ],
+        [
+          "Pendant light",
+          "Metal, glass or fabric shade on a cable",
+          "Shade wrapped, cable coiled",
+        ],
+        [
+          "Flush ceiling light",
+          "Metal base with a glass or plastic diffuser",
+          "Diffuser wrapped and packed with the base",
+        ],
+        [
+          "Track and spot fittings",
+          "Aluminium rail with metal spot heads",
+          "Rail and heads bundled together",
+        ],
+        [
+          "Wall lights",
+          "Metal bracket with glass or fabric shade",
+          "Shades wrapped, brackets bagged",
+        ],
+      ],
+      caption: "Separating glass and crystal from the frame prevents breakage and cuts.",
+    },
+    {
+      kind: "image",
+      src: "/blog/chandelier-and-light-fitting-disposal-dubai-pendant-lamps.webp",
+      alt: "Two black cone-shaped pendant lamps on red cables hanging from a beige ceiling beside an air-conditioning vent",
+      caption: "Pendant shades are wrapped on their own and the cables coiled once the electrician has disconnected them.",
+    },
+    { kind: "h2", text: "Packing Crystals, Glass and Bulbs" },
+    {
+      kind: "ol",
+      items: [
+        "Remove every bulb and set them aside for recycling.",
+        "Unhook crystal or glass drops one string at a time into a lined box.",
+        "Wrap glass shades and diffusers in newspaper or a towel and tape them.",
+        "Keep the chandelier frame together and wrap its arms with cardboard or a blanket.",
+        "Label boxes with broken glass so the crew handles them with care.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bulbs need their own route, as covered in our ",
+        { text: "light bulb disposal guide", href: "/blog/light-bulb-disposal-dubai" },
+        ". Broken glass is easier to handle when it is boxed and labelled, and our ",
+        { text: "mirror and glass furniture disposal guide", href: "/blog/mirror-and-glass-furniture-disposal-dubai" },
+        " explains how glass is carried safely.",
+      ],
+    },
+    { kind: "h2", text: "Sell, Pass On or Clear" },
+    {
+      kind: "p",
+      spans: [
+        "A chandelier in good condition is often worth more than people expect. Antique and designer fittings, full crystal sets and brass frames all have buyers.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell",
+          text: "Complete chandeliers with all drops, designer pendants and antique or brass fittings in good order.",
+        },
+        {
+          label: "Pass on",
+          text: "Working modern fittings that no longer suit the room. Friends, tenants and community groups often take them.",
+        },
+        {
+          label: "Clear",
+          text: "Fittings with bent frames, missing parts, burnt sockets or cracked shades.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Freestanding lamps are a simpler job, covered in our ",
+        { text: "floor lamp disposal guide", href: "/blog/floor-lamp-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Where the Materials Go" },
+    {
+      kind: "p",
+      spans: [
+        "Metal frames, brass arms and aluminium tracks go for scrap metal recovery. Clean, unbroken glass shades can go with glass recycling, while broken glass and crystal drops are boxed and usually disposed of as general waste. Old fittings with electronic drivers or LED panels are e-waste.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Lights are often replaced when a home is restyled or prepared for new tenants in towers in ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " and ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ". Once the fittings are down and packed, ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Ceiling lights must be taken down and capped by a qualified electrician.",
+    "Remove bulbs first and send them for recycling.",
+    "Box crystal drops separately and wrap glass shades before collection.",
+    "Complete chandeliers and designer pendants often sell well.",
+    "Metal frames go for scrap; LED fittings and drivers are e-waste.",
+  ],
+  faqs: [
+    {
+      q: "Can I take down a chandelier myself?",
+      a: "It is safer to use a qualified electrician. Taking down a ceiling light means isolating the circuit and capping live wires, and large chandeliers can be heavy and awkward to lower.",
+    },
+    {
+      q: "Is an old crystal chandelier worth anything?",
+      a: "Often yes. Complete chandeliers with all their drops, brass or antique frames and designer fittings have buyers, so it is worth listing one before booking a collection.",
+    },
+    {
+      q: "How do I pack crystal drops for collection?",
+      a: "Unhook them one string at a time into a box lined with paper or a towel, then tape it closed and label it. Keeping drops off the frame prevents breakage and cuts.",
+    },
+    {
+      q: "Are LED ceiling lights e-waste?",
+      a: "Yes. LED panels and fittings with electronic drivers contain circuit boards, so they go for e-waste recycling rather than general waste.",
+    },
+    {
+      q: "Can you collect light fittings with other household items?",
+      a: "Yes. Once fittings are down, packed and labelled, they can go in the same visit as furniture, appliances or a wider clear-out.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Disposing of a chandelier or light fitting is safe when an electrician takes it down, bulbs are separated and glass is boxed. Sell the good pieces, and the rest is a quick collection.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of the fittings once they are down and packed, then WhatsApp Us or Call Now. We will collect them with any other items on the same visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Emirates Hills", slug: "emirates-hills" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "light-bulb-disposal-dubai",
+    "floor-lamp-disposal-dubai",
+    "mirror-and-glass-furniture-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  floristAndFlowerShopClearanceDubai,
+  petGroomingSalonClearanceDubai,
+  chandelierAndLightFittingDisposalDubai,
   musicalInstrumentDisposalDubai,
   laundryAndDryCleaningShopClearanceDubai,
   printerAndPhotocopierDisposalDubai,

@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 691                                                                                                |
-| Published                                                | 433                                                                                                |
+| Total tracked keywords                                   | 694                                                                                                |
+| Published                                                | 436                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 62.7%                                                                                              |
+| Completion percentage                                    | 62.8%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 433 ÷ 691. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-12.
+Completion % = Published ÷ (Published + Remaining) = 436 ÷ 694. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-14.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3012,6 +3012,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 688→691, published 430→433, remaining unchanged at 258, completion 62.5%→62.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-14** — Published supplementary ART-434 `florist-and-flower-shop-clearance-dubai`, ART-435 `pet-grooming-salon-clearance-dubai` and ART-436 `chandelier-and-light-fitting-disposal-dubai`, added as Published Keywords rows #192–#194. Work started 2026-12-13 and was interrupted; articles are dated 2026-12-14, the day they were finished and published.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 433 existing articles. "Flower shop", "cold room", "pet salon" and "dog wash" had 0 hits, "florist" 1 and "chandelier" 1 passing mention. Rejected: luggage, curtains, fans, consoles and light bulbs (owned), and tattoo studios (sharps and clinical waste out of scope).
+  - **Distinct intent:** ART-434 owns florists; pots and shop fittings keep their own guides. ART-435 owns pet grooming salons; human salons stay with `salon-and-spa-clearance-dubai`. ART-436 owns ceiling fittings; bulbs and floor lamps keep their own guides.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 691→694, published 433→436, remaining unchanged at 258, completion 62.7%→62.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3328,6 +3334,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 189 | musical instrument disposal dubai | Cluster 03 | Published (added 2026-12-12 as ART-431 `musical-instrument-disposal-dubai`; owns guitars, keyboards, drum kits and amps, with pianos excluded) |
 | 190 | laundry and dry cleaning shop clearance dubai | Cluster 05 | Published (added 2026-12-12 as ART-432 `laundry-and-dry-cleaning-shop-clearance-dubai`; owns laundries and dry cleaners: technician disconnection, customer garments, solvents and commercial machines) |
 | 191 | printer and photocopier disposal dubai | Cluster 03 | Published (added 2026-12-12 as ART-433 `printer-and-photocopier-disposal-dubai`; owns printers, scanners and copiers: lease check, stored drives, consumables and e-waste) |
+| 192 | florist and flower shop clearance dubai | Cluster 05 | Published (added 2026-12-14 as ART-434 `florist-and-flower-shop-clearance-dubai`; owns florists: chillers, buckets, vases, stands, wrapping stock and green waste) |
+| 193 | pet grooming salon clearance dubai | Cluster 05 | Published (added 2026-12-14 as ART-435 `pet-grooming-salon-clearance-dubai`; owns grooming salons: tub and dryer disconnection, cleaning kennels, equipment resale and hair waste) |
+| 194 | chandelier and light fitting disposal dubai | Cluster 04 | Published (added 2026-12-14 as ART-436 `chandelier-and-light-fitting-disposal-dubai`; owns ceiling fittings: electrician removal, packing crystals and glass, resale and material routes) |
 
 ---
 

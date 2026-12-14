@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "musical-instrument-disposal-dubai",
-  "laundry-and-dry-cleaning-shop-clearance-dubai",
-  "printer-and-photocopier-disposal-dubai",
+  "florist-and-flower-shop-clearance-dubai",
+  "pet-grooming-salon-clearance-dubai",
+  "chandelier-and-light-fitting-disposal-dubai",
 ];
 
 const SOURCE_IDS = {
-  "musical-instrument-disposal-dubai-featured.webp": 4122135,
-  "musical-instrument-disposal-dubai-band-rehearsal.webp": 3167525,
-  "laundry-and-dry-cleaning-shop-clearance-dubai-featured.webp": 4700410,
-  "laundry-and-dry-cleaning-shop-clearance-dubai-commercial-machines.webp": 5816934,
-  "printer-and-photocopier-disposal-dubai-featured.webp": 11833899,
-  "printer-and-photocopier-disposal-dubai-copier-in-use.webp": 9301887,
+  "florist-and-flower-shop-clearance-dubai-featured.webp": 37309559,
+  "florist-and-flower-shop-clearance-dubai-workbench.webp": 4466586,
+  "pet-grooming-salon-clearance-dubai-featured.webp": 6131147,
+  "pet-grooming-salon-clearance-dubai-towel-drying.webp": 6131162,
+  "chandelier-and-light-fitting-disposal-dubai-featured.webp": 15341457,
+  "chandelier-and-light-fitting-disposal-dubai-pendant-lamps.webp": 28912914,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
