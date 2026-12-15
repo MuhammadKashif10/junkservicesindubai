@@ -32327,7 +32327,697 @@ export const chandelierAndLightFittingDisposalDubai: BlogPost = {
   ],
 };
 
+export const bookshopClearanceDubai: BlogPost = {
+  slug: "bookshop-clearance-dubai",
+  title: "Bookshop Clearance Dubai: Shelving, Unsold Stock and Shop Fittings",
+  excerpt:
+    "How to clear a Dubai bookshop at closure, relocation or refit: returnable stock, unsold and damaged books, shelving and display tables, stationery and gift lines, and till equipment.",
+  seoTitle: "Bookshop Clearance Dubai | Shelving & Unsold Book Stock",
+  seoDescription:
+    "Clearing a Dubai bookshop? Return eligible stock, sort unsold books for donation or recycling, dismantle shelving and book one collection for the rest.",
+  featuredImage: "/blog/bookshop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Bookshop interior with tall wooden shelves packed with colourful paperbacks and hardbacks, a wooden book ladder and face-out titles on display",
+  category: "Commercial Junk Removal",
+  tags: [
+    "bookshop clearance Dubai",
+    "bookstore closing",
+    "unsold book stock",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-15",
+  updatedAt: "2026-12-15",
+  intro:
+    "This guide explains how to clear an independent bookshop, second-hand book store or book café in Dubai when it closes, moves or refits. It covers returnable stock, unsold and damaged books, shelving and display tables, stationery and gift lines, and how to plan collection from a mall unit or a street-front shop.",
+  quickAnswer:
+    "To clear a bookshop in Dubai, return eligible new stock to publishers or distributors first, then sell down or donate the rest. Sort damaged books for paper recycling, empty and dismantle shelving, pack stationery and gifts separately, wipe till and stock systems, and book one collection with mall or building management.",
+  body: [
+    { kind: "h2", text: "Start With Stock That Can Go Back" },
+    {
+      kind: "p",
+      spans: [
+        "New book stock is often supplied on terms that allow returns. Before anything else, check supplier agreements and send back what qualifies, because returned stock is credit rather than waste.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Return",
+          text: "New titles within the supplier's return window and in saleable condition, packed as the distributor asks.",
+        },
+        {
+          label: "Sell down",
+          text: "Remaining new stock and second-hand books, through a closing sale, a bulk buyer or another bookshop.",
+        },
+        {
+          label: "Donate or recycle",
+          text: "Unsold books in good condition go to schools, libraries or charities; damaged and water-marked books go for paper recycling.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "book recycling and donation guide", href: "/blog/book-recycling-and-donation-dubai" },
+        " explains which books are worth donating and which are better recycled.",
+      ],
+    },
+    { kind: "h2", text: "What a Bookshop Clearance Includes" },
+    {
+      kind: "p",
+      spans: [
+        "Books are heavy in bulk, and a full bookshop can hold several tonnes of stock and timber. Independent bookshops and book cafés in Dubai often sit in community malls, in Alserkal-style warehouse units or in ground-floor shops in ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " and ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ".",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Floor-to-ceiling wooden shelving, bay units and book ladders.",
+        "Display tables, spinners, face-out stands and window plinths.",
+        "Stationery, greeting cards, gifts and their display shelves.",
+        "Café counters, chairs and small tables in book cafés.",
+        "Tills, card terminals, barcode scanners and stock computers.",
+        "Cartons, packing materials and old promotional print.",
+      ],
+    },
+    { kind: "h2", text: "Sorting Books, Stationery and Fittings" },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Unsold new books",
+          "Return, sell to another shop or donate",
+          "Damaged, water-marked or missing covers",
+        ],
+        [
+          "Second-hand stock",
+          "Bulk sale or donation",
+          "Mouldy, smelly or falling apart; goes for recycling",
+        ],
+        [
+          "Wooden shelving and bays",
+          "Sell to another shop or reuse at a new site",
+          "Bowed, cracked or fixed to the walls",
+        ],
+        [
+          "Display tables and spinners",
+          "Sell or pass on",
+          "Wobbly or broken",
+        ],
+        [
+          "Stationery and cards",
+          "Sell down or donate to schools",
+          "Faded, damaged or outdated stock",
+        ],
+      ],
+      caption: "Books in poor condition are recycled as paper rather than donated.",
+    },
+    {
+      kind: "image",
+      src: "/blog/bookshop-clearance-dubai-stationery-display.webp",
+      alt: "White wall with three wooden ledges of greeting cards and notebooks above a table of stationery, pots of scissors and small gift items",
+      caption: "Stationery and gift lines are packed and sorted separately from the book stock.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Unsold print, catalogues and damaged books follow the routes in our ",
+        { text: "paper recycling guide", href: "/blog/paper-recycling-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Emptying and Dismantling Shelving" },
+    {
+      kind: "ol",
+      items: [
+        "Empty shelves from the top down so units stay stable.",
+        "Pack books in small, strong boxes so each one stays liftable.",
+        "Check whether bays are bolted to walls or to each other, and unbolt them.",
+        "Take down shelves, then panels, and keep the fixings in bags.",
+        "Stack panels flat near the exit, away from walkways.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Shelving built into the walls is part of the fit-out and stays with the landlord or contractor. Freestanding units are covered in our ",
+        { text: "bookshelf removal guide", href: "/blog/bookshelf-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Tills, Systems and Collection Day" },
+    {
+      kind: "p",
+      spans: [
+        "Stock systems and tills hold customer and supplier records, so wipe or reset them before they leave. Our guide to ",
+        {
+          text: "data destruction for office electronics",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " covers the options.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Malls usually allow bulky removals only outside trading hours through service corridors. Send photos of the shelving, stock and route out when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ", and mention the number of book boxes so the crew can plan for the weight. For other shop fittings, our ",
+        { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" },
+        " covers the wider job.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return eligible new stock to suppliers before anything else.",
+    "Donate good unsold books and recycle damaged ones as paper.",
+    "Pack books in small, strong boxes so each one can be lifted safely.",
+    "Unbolt freestanding shelving; built-in shelving stays with the landlord.",
+    "Wipe tills and stock systems before they leave the shop.",
+  ],
+  faqs: [
+    {
+      q: "What should a closing bookshop do with unsold books?",
+      a: "Return what suppliers will accept, sell the rest through a closing sale or bulk buyer, and donate good books to schools, libraries or charities. Damaged books go for paper recycling.",
+    },
+    {
+      q: "Can you collect thousands of books in one visit?",
+      a: "Often yes, if they are packed in small, strong boxes and stacked near the exit. Tell the team the approximate number of boxes when booking, as books are heavy in bulk.",
+    },
+    {
+      q: "Is bookshop shelving worth selling?",
+      a: "Solid wooden bays and display tables in good condition often sell to other shops, cafés and offices. Bowed or cracked shelving is dismantled and cleared.",
+    },
+    {
+      q: "Are old books recyclable in Dubai?",
+      a: "Yes. Books can usually go with paper recycling, though hardback covers, plastic laminates and spiral bindings may need removing first.",
+    },
+    {
+      q: "Do we need to wipe the shop's till and stock computer?",
+      a: "Yes. Tills and stock systems hold customer and supplier data, so reset or wipe them, or remove the drives, before they are collected.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A bookshop clearance is mostly about stock. Return what you can, sell or donate what is still good, and recycle the rest. Once shelves are empty and dismantled, the shop can be cleared in one well-planned visit.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of the shelving, stock and access, then WhatsApp Us or Call Now. We will schedule a collection that fits your mall or building's loading times.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "book-recycling-and-donation-dubai",
+    "bookshelf-removal-dubai",
+    "retail-shop-clearance-dubai",
+  ],
+};
+
+export const martialArtsAndBoxingGymClearanceDubai: BlogPost = {
+  slug: "martial-arts-and-boxing-gym-clearance-dubai",
+  title: "Martial Arts and Boxing Gym Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai boxing, MMA or martial arts gym at closure, relocation or refit: heavy bags and ceiling mounts, rings and cages, floor mats, cardio machines and changing rooms.",
+  seoTitle: "Boxing & Martial Arts Gym Clearance Dubai | Bags & Mats",
+  seoDescription:
+    "Clearing a Dubai boxing or martial arts gym? Take down heavy bags safely, dismantle rings, roll mats and book one collection for the rest of the gym.",
+  featuredImage: "/blog/martial-arts-and-boxing-gym-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Boxing gym with rowing machines stored upright on a dark mat, hanging heavy bags and speed bags along the walls and a boxing ring behind",
+  category: "Commercial Junk Removal",
+  tags: [
+    "boxing gym clearance Dubai",
+    "martial arts gym clear-out",
+    "punch bag removal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-15",
+  updatedAt: "2026-12-15",
+  intro:
+    "This guide explains how to clear a boxing gym, MMA gym or martial arts academy in Dubai when it closes, moves or refits. It covers heavy bags and ceiling mounts, rings and cages, floor mats, cardio machines, lockers and changing rooms, and what needs a contractor before the clearance crew arrives.",
+  quickAnswer:
+    "To clear a boxing or martial arts gym in Dubai, sell working equipment first, then take heavy bags down from their chains and leave ceiling mounts for a contractor. Have the ring or cage dismantled, roll or stack floor mats, strip cardio machines for transport, and book one collection with the landlord.",
+  body: [
+    { kind: "h2", text: "What a Combat Gym Holds" },
+    {
+      kind: "p",
+      spans: [
+        "A combat sports gym looks open and empty, but it holds a lot of heavy, awkward equipment. Filled heavy bags can weigh as much as a person, rings are built from steel and timber, and mat floors cover every square metre.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Gyms like this in Dubai often rent warehouse-style units for the ceiling height, or ground-floor units in ",
+        { text: "JLT", href: "/areas/jlt" },
+        ", ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" },
+        ". Warehouse units usually load from a roller shutter, which makes long and heavy items easier.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Heavy bags, uppercut bags, speed bags and wall pads.",
+        "Boxing rings and MMA cages with posts, ropes and canvas.",
+        "Interlocking foam mats, roll-out mats and wall padding.",
+        "Rowers, bikes, benches and free weights.",
+        "Lockers, benches and changing-room furniture.",
+        "Gloves, pads, shin guards and other used kit.",
+      ],
+    },
+    { kind: "h2", text: "Taking Down Heavy Bags and Mounts" },
+    {
+      kind: "p",
+      spans: [
+        "Heavy bags hang from chains clipped to ceiling mounts or steel frames. Taking a bag down is a two-person job, and the mounts themselves are usually fixed into the structure.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Gym team or crew",
+          text: "Unclip filled bags from their chains with two people, lower them onto a mat and lay them flat for carrying.",
+        },
+        {
+          label: "Contractor",
+          text: "Remove ceiling anchors, beam clamps and wall-fixed frames, and make good the ceiling for the landlord.",
+        },
+        {
+          label: "Sell first",
+          text: "Bags with intact leather or vinyl and sound straps sell well to other gyms and home trainers.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Water-filled bags must be drained before collection, and sand or fabric-filled bags should be checked for splits so the filling does not spill on the way out.",
+      ],
+    },
+    { kind: "h2", text: "Rings, Cages and Mats" },
+    {
+      kind: "image",
+      src: "/blog/martial-arts-and-boxing-gym-clearance-dubai-boxing-ring.webp",
+      alt: "Empty boxing ring with black ropes and grey canvas on a raised wooden base in a bright gym with heavy bags hanging along the back wall",
+      caption: "Rings come apart into posts, ropes, canvas and platform sections before they can be carried out.",
+    },
+    {
+      kind: "table",
+      headers: ["Item", "How it is prepared", "Usual route"],
+      rows: [
+        [
+          "Boxing ring",
+          "Ropes, corner pads, canvas, posts and platform dismantled by the gym or installer",
+          "Sell complete, or steel to scrap and timber to disposal",
+        ],
+        [
+          "MMA cage",
+          "Mesh panels, padding and posts unbolted by the installer",
+          "Sell, or steel to scrap",
+        ],
+        [
+          "Interlocking foam mats",
+          "Lifted, cleaned and stacked",
+          "Reuse if intact; otherwise general collection",
+        ],
+        [
+          "Roll-out mats",
+          "Cleaned, rolled and tied",
+          "Reuse if the surface is sound",
+        ],
+        [
+          "Wall padding",
+          "Unscrewed from the wall",
+          "General collection",
+        ],
+      ],
+      caption: "Mats that are torn, crumbling or hard to clean are cleared rather than reused.",
+    },
+    { kind: "h2", text: "Cardio Machines, Weights and Kit" },
+    {
+      kind: "ol",
+      items: [
+        "List working rowers, bikes and benches for sale before booking a clearance.",
+        "Lock rower slides and fold bike seats so machines are stable for carrying.",
+        "Rack dumbbells and plates by weight and keep them near the exit.",
+        "Wash gloves and pads that are good enough to donate; bin worn kit.",
+        "Empty every locker and check lost property.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Treadmills and larger machines follow our ",
+        { text: "gym equipment removal guide", href: "/blog/gym-equipment-removal-dubai" },
+        ". Studios focused on yoga or pilates are covered in our ",
+        {
+          text: "yoga and pilates studio clearance guide",
+          href: "/blog/yoga-and-pilates-studio-clearance-dubai",
+        },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Combat gym clearances are heavy rather than bulky. Tell the team about filled bags, ring platforms and weight stacks when booking, so the right number of people and a suitable vehicle arrive.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Wall mirrors follow the same rules as in our ",
+        { text: "mirror and glass furniture disposal guide", href: "/blog/mirror-and-glass-furniture-disposal-dubai" },
+        ". Send photos of the gym floor and the loading door when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Sell working bags, rings, cages and cardio machines before booking a clearance.",
+    "Take heavy bags down with two people and drain water-filled bags.",
+    "Ceiling anchors and wall-fixed frames are contractor work.",
+    "Have rings and cages dismantled into posts, panels and platform sections.",
+    "Tell the team about weights and filled bags so enough people arrive.",
+  ],
+  faqs: [
+    {
+      q: "Can you take down heavy bags from the ceiling?",
+      a: "The crew can collect bags once they are unclipped from their chains and lowered safely by two people. Ceiling anchors and beam clamps are fixed into the structure and should be removed by a contractor.",
+    },
+    {
+      q: "Do you dismantle boxing rings?",
+      a: "A ring is usually dismantled by the gym team or its installer into ropes, canvas, posts and platform sections. Once it is apart, all the sections can be collected.",
+    },
+    {
+      q: "Are used gym mats recyclable?",
+      a: "Most foam and vinyl mats are mixed materials that recycling streams do not accept. Intact mats can be reused by other gyms or schools, and worn ones go in a general collection.",
+    },
+    {
+      q: "Is used boxing equipment worth selling?",
+      a: "Often yes. Heavy bags, rings, cages and cardio machines in working order sell well to new gyms and home trainers, so list them before booking a clearance.",
+    },
+    {
+      q: "What should we do with used gloves and pads?",
+      a: "Wash and donate gloves and pads that are still in good shape. Split, smelly or worn-out kit is disposed of with the general collection.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A boxing or martial arts gym clearance is safe when heavy bags come down carefully, fixed mounts are left to a contractor and rings are dismantled before the crew arrives. Sell the good equipment first, and the rest can go in one planned collection.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the gym floor, equipment and loading access, then WhatsApp Us or Call Now. We will plan a collection with enough hands for the heavy items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+  ],
+  relatedArticles: [
+    "gym-equipment-removal-dubai",
+    "yoga-and-pilates-studio-clearance-dubai",
+    "mirror-and-glass-furniture-disposal-dubai",
+  ],
+};
+
+export const opticalShopClearanceDubai: BlogPost = {
+  slug: "optical-shop-clearance-dubai",
+  title: "Optical Shop and Eyewear Store Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai optician or eyewear store at closure, relocation or refit: frame displays, eye-test equipment, lens stock, patient records, glass shelving and shop fittings.",
+  seoTitle: "Optical Shop Clearance Dubai | Eyewear Store Clear-Out",
+  seoDescription:
+    "Clearing a Dubai optical shop? Return frame stock, deal with patient records and test equipment first, then book one collection for displays and fittings.",
+  featuredImage: "/blog/optical-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Rows of black, tortoiseshell and coloured spectacle frames displayed on clear glass shelves against a white wall in an optical shop",
+  category: "Commercial Junk Removal",
+  tags: [
+    "optical shop clearance Dubai",
+    "eyewear store clear-out",
+    "optometry equipment",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-15",
+  updatedAt: "2026-12-15",
+  intro:
+    "This guide explains how to clear an optician or eyewear store in Dubai when it closes, moves or refits. It covers frame and sunglass stock, eye-test equipment, patient records and devices, glass shelving and display cases, and the shop fittings that remain, with a plan that suits a mall unit or a high-street shop.",
+  quickAnswer:
+    "To clear an optical shop in Dubai, return or sell frame and lens stock first, and handle patient records and devices under the practice's own obligations. Sell or transfer eye-test equipment through specialist dealers, wrap glass shelves and display cases, then book one collection for fittings, furniture and remaining contents.",
+  body: [
+    { kind: "h2", text: "Stock, Records and Equipment Come First" },
+    {
+      kind: "p",
+      spans: [
+        "An optical shop is part retail store and part clinical practice. Before any clearance crew is booked, three things need to be settled: frame stock, patient records and diagnostic equipment.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Frame and lens stock",
+          text: "Return what suppliers will take back, transfer stock to another branch, or sell it through a closing sale or stock buyer.",
+        },
+        {
+          label: "Patient records",
+          text: "Keep, transfer or destroy prescriptions and patient files in line with the practice's own professional and data obligations.",
+        },
+        {
+          label: "Eye-test equipment",
+          text: "Phoropters, slit lamps, autorefractors and lens edgers are specialist equipment, usually sold or transferred through dealers.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "clinic furniture disposal guide", href: "/blog/clinic-furniture-disposal-dubai" },
+        " explains why clinical equipment and records are handled separately from furniture.",
+      ],
+    },
+    { kind: "h2", text: "What the Clearance Crew Collects" },
+    {
+      kind: "p",
+      spans: [
+        "Once stock, records and specialist equipment are dealt with, what remains is the shop's furniture and fittings. Opticians in Dubai trade from malls across the city and from shop units in ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ", ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " and ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ".",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Freestanding frame display units and lockable cabinets.",
+        "Glass shelves, mirrors and counter displays.",
+        "Fitting tables, stools and waiting-area seating.",
+        "Desks, chairs and storage cabinets from the back office.",
+        "Old computers and tills once wiped.",
+        "Cartons, cases and point-of-sale materials.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/optical-shop-clearance-dubai-eye-test-instrument.webp",
+      alt: "Close view of a white phoropter eye-test instrument with rows of numbered lens dials and two viewing apertures",
+      caption: "Diagnostic equipment like this phoropter is sold or transferred through dealers, not loaded with the furniture.",
+    },
+    { kind: "h2", text: "Glass Shelving and Display Cases" },
+    {
+      kind: "p",
+      spans: [
+        "Eyewear displays use a lot of glass. Shelves, cabinet doors and counter tops need wrapping before they move, and any cracked or chipped piece should be boxed and labelled.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "How it is prepared", "Usual route"],
+      rows: [
+        [
+          "Glass shelves",
+          "Lifted off their brackets, wrapped and stacked upright",
+          "Reuse, glass recycling if clean, or disposal",
+        ],
+        [
+          "Lockable display cabinets",
+          "Emptied, keys removed, doors taped shut",
+          "Sell, reuse or collect as furniture",
+        ],
+        [
+          "Wall-mounted frame rails",
+          "Unscrewed from the wall by the shop or contractor",
+          "Metal for scrap",
+        ],
+        [
+          "Mirrors",
+          "Unscrewed, wrapped and labelled",
+          "Collected with the furniture",
+        ],
+        [
+          "Built-in joinery",
+          "Left in place",
+          "Landlord or fit-out contractor",
+        ],
+      ],
+      caption: "Wrapping glass before collection is the single biggest safety step in an optical shop clearance.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "mirror and glass furniture disposal guide", href: "/blog/mirror-and-glass-furniture-disposal-dubai" },
+        " explains how glass is carried and where it goes.",
+      ],
+    },
+    { kind: "h2", text: "Devices and Data" },
+    {
+      kind: "ol",
+      items: [
+        "Back up practice software and patient data as the practice requires.",
+        "Wipe or remove drives from computers, tills and any connected test equipment.",
+        "Reset card terminals and return them to the payment provider.",
+        "Keep a record of which devices were wiped and when.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        {
+          text: "data destruction for office electronics",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " covers the methods in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Mall-based opticians usually clear outside trading hours through service corridors. Agree the slot with mall management and make sure every glass item is wrapped before the crew arrives.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the displays, cabinets and route out when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For counters, rails and other shop fittings, our ",
+        { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" },
+        " covers the rest of the job.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return or sell frame and lens stock before booking a clearance.",
+    "Handle patient records and devices under the practice's own obligations.",
+    "Sell or transfer eye-test equipment through specialist dealers.",
+    "Wrap every glass shelf, door and counter top before collection.",
+    "Built-in joinery stays with the landlord or fit-out contractor.",
+  ],
+  faqs: [
+    {
+      q: "Do you collect eye-test equipment like phoropters and slit lamps?",
+      a: "Specialist diagnostic equipment is usually sold or transferred through optical equipment dealers. Items that are broken and released by the practice can be collected for e-waste or scrap.",
+    },
+    {
+      q: "What happens to patient records when an optician closes?",
+      a: "The practice keeps, transfers or destroys them in line with its own professional and data obligations. Records are never part of a junk removal collection.",
+    },
+    {
+      q: "Can unsold spectacle frames be donated?",
+      a: "Often yes. Some charities and community eye programmes accept new or good used frames, so check with them before clearing stock.",
+    },
+    {
+      q: "How should glass display shelves be prepared?",
+      a: "Lift them off their brackets, wrap each one in cardboard or blankets and stack them upright. Box and label any cracked or chipped pieces.",
+    },
+    {
+      q: "Can a mall optical shop be cleared during trading hours?",
+      a: "Usually not. Most malls only allow bulky removals outside trading hours through service corridors, so collection is normally booked early in the morning or late at night.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An optical shop clearance is straightforward once stock, records and test equipment have been dealt with. Wrap the glass, wipe the devices and agree the loading slot, and the remaining fittings can leave in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "Send photos of the shop, displays and access, then WhatsApp Us or Call Now. We will schedule a collection once stock, records and equipment are taken care of.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "clinic-furniture-disposal-dubai",
+    "retail-shop-clearance-dubai",
+    "mirror-and-glass-furniture-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  bookshopClearanceDubai,
+  martialArtsAndBoxingGymClearanceDubai,
+  opticalShopClearanceDubai,
   floristAndFlowerShopClearanceDubai,
   petGroomingSalonClearanceDubai,
   chandelierAndLightFittingDisposalDubai,

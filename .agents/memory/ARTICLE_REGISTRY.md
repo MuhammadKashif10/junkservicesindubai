@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 436               |
-| Published Articles                                         | 436               |
+| Total Articles                                             | 439               |
+| Published Articles                                         | 439               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -486,6 +486,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-434 | florist and flower shop clearance dubai | florist-and-flower-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-14 | 2026-12-14 | 860 |
 | ART-435 | pet grooming salon clearance dubai | pet-grooming-salon-clearance-dubai | C05 (supplementary) | Published | 2026-12-14 | 2026-12-14 | 735 |
 | ART-436 | chandelier and light fitting disposal dubai | chandelier-and-light-fitting-disposal-dubai | C04 (supplementary) | Published | 2026-12-14 | 2026-12-14 | 746 |
+| ART-437 | bookshop clearance dubai | bookshop-clearance-dubai | C05 (supplementary) | Published | 2026-12-15 | 2026-12-15 | 701 |
+| ART-438 | martial arts and boxing gym clearance dubai | martial-arts-and-boxing-gym-clearance-dubai | C05 (supplementary) | Published | 2026-12-15 | 2026-12-15 | 732 |
+| ART-439 | optical shop clearance dubai | optical-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-15 | 2026-12-15 | 666 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13808,6 +13811,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-436 Inline | Two black cone pendant lamps | Priority 2, Pexels `28912914` | `public/blog/chandelier-and-light-fitting-disposal-dubai-pendant-lamps.webp` | Two black cone-shaped pendant lamps on red cables hanging from a beige ceiling beside an air-conditioning vent | `chandelier-and-light-fitting-disposal-dubai-pendant-lamps.webp` |
 
 **QA Gate Result (§42) — ART-434/435/436:** see the 2026-12-14 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-437 — bookshop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | bookshop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/bookshop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-15 |
+| Last Updated Date | 2026-12-15 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/bookshop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("bookshop" and "bookstore" had 0 hits). Owns bookshops and book cafés: supplier returns first, sell-down, donation vs. paper recycling for unsold stock, small strong boxes for weight, unbolting freestanding bays (built-in shelving as fit-out) and wiping tills and stock systems. Book condition routes stay with `book-recycling-and-donation-dubai`; single bookcases with `bookshelf-removal-dubai`. |
+
+### ART-438 — martial-arts-and-boxing-gym-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | martial arts and boxing gym clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/martial-arts-and-boxing-gym-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-15 |
+| Last Updated Date | 2026-12-15 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/martial-arts-and-boxing-gym-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("martial arts", "boxing gym" and "boxing ring" had 0 hits, "punch bag" 1 passing). Owns combat sports gyms: two-person heavy bag removal with ceiling anchors left to a contractor, draining water-filled bags, dismantling rings and cages, mat reuse thresholds, cardio machines, weights, used gloves and pads. Home gyms stay with `gym-equipment-removal-dubai`; yoga and pilates with ART-422. |
+
+### ART-439 — optical-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | optical shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/optical-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-15 |
+| Last Updated Date | 2026-12-15 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/optical-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("optician", "eyewear" and "spectacle" had 0 hits). Owns opticians and eyewear stores: frame and lens stock returns, patient records handled under the practice's own obligations, diagnostic equipment sold through dealers, wrapping glass shelving and display cases, device wiping and mall timing. Clinical furniture rules stay with `clinic-furniture-disposal-dubai`; general shop fittings with `retail-shop-clearance-dubai`. |
+
+**Images — ART-437/438/439 (2026-12-15):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84). Rejected: `4498114` (already recorded) and `4498140` (same shoot as recorded `4498114`/`4498118`), `6456160` (punch bags with a visible brand mark) and `5201984` (frame tray with a visible brand name).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-437 Featured | Bookshop shelves with a book ladder | Priority 2, Pexels `17910625` | `public/blog/bookshop-clearance-dubai-featured.webp` | Bookshop interior with tall wooden shelves packed with colourful paperbacks and hardbacks, a wooden book ladder and face-out titles on display | `bookshop-clearance-dubai-featured.webp` |
+| ART-437 Inline | Greeting card and stationery display wall | Priority 2, Pexels `5490916` | `public/blog/bookshop-clearance-dubai-stationery-display.webp` | White wall with three wooden ledges of greeting cards and notebooks above a table of stationery, pots of scissors and small gift items | `bookshop-clearance-dubai-stationery-display.webp` |
+| ART-438 Featured | Boxing gym with rowers, bags and a ring | Priority 2, Pexels `8611297` | `public/blog/martial-arts-and-boxing-gym-clearance-dubai-featured.webp` | Boxing gym with rowing machines stored upright on a dark mat, hanging heavy bags and speed bags along the walls and a boxing ring behind | `martial-arts-and-boxing-gym-clearance-dubai-featured.webp` |
+| ART-438 Inline | Empty boxing ring | Priority 2, Pexels `8612028` | `public/blog/martial-arts-and-boxing-gym-clearance-dubai-boxing-ring.webp` | Empty boxing ring with black ropes and grey canvas on a raised wooden base in a bright gym with heavy bags hanging along the back wall | `martial-arts-and-boxing-gym-clearance-dubai-boxing-ring.webp` |
+| ART-439 Featured | Spectacle frames on glass shelves | Priority 2, Pexels `5766609` | `public/blog/optical-shop-clearance-dubai-featured.webp` | Rows of black, tortoiseshell and coloured spectacle frames displayed on clear glass shelves against a white wall in an optical shop | `optical-shop-clearance-dubai-featured.webp` |
+| ART-439 Inline | Phoropter eye-test instrument | Priority 2, Pexels `5752269` | `public/blog/optical-shop-clearance-dubai-eye-test-instrument.webp` | Close view of a white phoropter eye-test instrument with rows of numbered lens dials and two viewing apertures | `optical-shop-clearance-dubai-eye-test-instrument.webp` |
+
+**QA Gate Result (§42) — ART-437/438/439:** see the 2026-12-15 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 
