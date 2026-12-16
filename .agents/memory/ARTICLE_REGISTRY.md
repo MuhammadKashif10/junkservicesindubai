@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 439               |
-| Published Articles                                         | 439               |
+| Total Articles                                             | 442               |
+| Published Articles                                         | 442               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -489,6 +489,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-437 | bookshop clearance dubai | bookshop-clearance-dubai | C05 (supplementary) | Published | 2026-12-15 | 2026-12-15 | 701 |
 | ART-438 | martial arts and boxing gym clearance dubai | martial-arts-and-boxing-gym-clearance-dubai | C05 (supplementary) | Published | 2026-12-15 | 2026-12-15 | 732 |
 | ART-439 | optical shop clearance dubai | optical-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-15 | 2026-12-15 | 666 |
+| ART-440 | phone repair shop clearance dubai | phone-repair-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-16 | 2026-12-16 | 693 |
+| ART-441 | bicycle shop clearance dubai | bicycle-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-16 | 2026-12-16 | 696 |
+| ART-442 | tailor shop clearance dubai | tailor-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-16 | 2026-12-16 | 668 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13872,6 +13875,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-439 Inline | Phoropter eye-test instrument | Priority 2, Pexels `5752269` | `public/blog/optical-shop-clearance-dubai-eye-test-instrument.webp` | Close view of a white phoropter eye-test instrument with rows of numbered lens dials and two viewing apertures | `optical-shop-clearance-dubai-eye-test-instrument.webp` |
 
 **QA Gate Result (§42) — ART-437/438/439:** see the 2026-12-15 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-440 — phone-repair-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | phone repair shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/phone-repair-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-16 |
+| Last Updated Date | 2026-12-16 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/phone-repair-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("mobile phone shop" and "phone repair" had 0 hits). Owns phone repair and accessories shops: returning customer devices with records, isolating swollen and loose lithium batteries in fire-safe containers, wiping stock phones and shop computers, parts and screens to e-waste, selling repair tools, and clearing benches and display cabinets. Individual handsets stay with `mobile-phone-recycling-dubai`. |
+
+### ART-441 — bicycle-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | bicycle shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/bicycle-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-16 |
+| Last Updated Date | 2026-12-16 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/bicycle-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("bike shop" and "bicycle shop" had 0 hits). Owns bike shops and workshops: returning customer bikes, distributor returns, removing and isolating e-bike and e-scooter batteries, selling workshop stands and tools, tyres and tubes, scrap metal routes and vehicle sizing. Individual bikes stay with `bicycle-disposal-dubai`; scooters with `electric-scooter-disposal-dubai`. |
+
+### ART-442 — tailor-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | tailor shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/tailor-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-16 |
+| Last Updated Date | 2026-12-16 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/tailor-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("tailor shop" and "fabric roll" had 0 hits, "tailoring" 1 passing). Owns tailoring and alterations shops: returning customer orders with records, selling fabric rolls and donating offcuts, selling or draining industrial sewing machines and presses, cutting tables, mannequins and rails, and fitting-room partitions scoped out. Home machines stay with `sewing-machine-and-hobby-equipment-disposal-dubai`. |
+
+**Images — ART-440/441/442 (2026-12-16):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84). The ART-440 featured image shows a disassembled phone whose battery carries a very small manufacturer logo, judged incidental. Rejected: `16388464` (already recorded), `19037726` (within 200 of recorded `19037688`), `31862950` (near-duplicate of the chosen featured shot), `34444234` and `11297769` (prominent Apple branding / identifiable brand store), `132695` (brand name on a cargo bike) and `18181981` (brand name on a sewing machine).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-440 Featured | Disassembled smartphone on a repair mat | Priority 2, Pexels `31862953` | `public/blog/phone-repair-shop-clearance-dubai-featured.webp` | Disassembled smartphone, its battery, logic board and screen laid out on a blue silicone repair mat beside tweezers and a soldering iron | `phone-repair-shop-clearance-dubai-featured.webp` |
+| ART-440 Inline | Technician soldering at a cluttered bench | Priority 2, Pexels `38264272` | `public/blog/phone-repair-shop-clearance-dubai-repair-workbench.webp` | Technician bent over a cluttered repair bench soldering a green circuit board, surrounded by tools, a magnifier, a mug and a plastic tub | `phone-repair-shop-clearance-dubai-repair-workbench.webp` |
+| ART-441 Featured | Road bike in a workshop repair stand | Priority 2, Pexels `132682` | `public/blog/bicycle-shop-clearance-dubai-featured.webp` | Black road bike clamped in a workshop repair stand in front of a pegboard wall of bicycle tools and a coiled blue air hose | `bicycle-shop-clearance-dubai-featured.webp` |
+| ART-441 Inline | Bike shop and café interior | Priority 2, Pexels `2817452` | `public/blog/bicycle-shop-clearance-dubai-shop-floor.webp` | Long bike shop and café interior with racing bikes hanging on the left wall, wooden tables and chairs, clothing on a rail and a bike parked by the counter | `bicycle-shop-clearance-dubai-shop-floor.webp` |
+| ART-442 Featured | Shelves of colourful fabric rolls | Priority 2, Pexels `36516575` | `public/blog/tailor-shop-clearance-dubai-featured.webp` | Wooden shelves packed with brightly coloured rolls of fabric in pinks, blues, greens and yellows above a rail of hanging garments | `tailor-shop-clearance-dubai-featured.webp` |
+| ART-442 Inline | Tailor fitting a jacket on a dress form | Priority 2, Pexels `6765655` | `public/blog/tailor-shop-clearance-dubai-suit-fitting.webp` | Grey-haired tailor in a waistcoat measuring a dark suit jacket on a wooden dress form, with a camel overcoat on a second form beside dark curtains | `tailor-shop-clearance-dubai-suit-fitting.webp` |
+
+**QA Gate Result (§42) — ART-440/441/442:** see the 2026-12-16 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

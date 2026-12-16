@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 697                                                                                                |
-| Published                                                | 439                                                                                                |
+| Total tracked keywords                                   | 700                                                                                                |
+| Published                                                | 442                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 63.0%                                                                                              |
+| Completion percentage                                    | 63.1%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 439 ÷ 697. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-15.
+Completion % = Published ÷ (Published + Remaining) = 442 ÷ 700. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-16.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3024,6 +3024,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 694→697, published 436→439, remaining unchanged at 258, completion 62.8%→63.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-16** — Published supplementary ART-440 `phone-repair-shop-clearance-dubai`, ART-441 `bicycle-shop-clearance-dubai` and ART-442 `tailor-shop-clearance-dubai`, added as Published Keywords rows #198–#200.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 439 existing articles. "Phone repair", "mobile phone shop", "bike shop", "tailor shop" and "fabric roll" had 0 hits. Rejected: bakeries (too close to `restaurant-equipment-removal-dubai`), supermarkets and grocers (cold-chain stock and food waste need their own scoping) and jewellery shops (security and valuables handling outside a clearance crew's role).
+  - **Distinct intent:** ART-440 owns repair shops; individual handsets stay with `mobile-phone-recycling-dubai`. ART-441 owns bike shops; individual bikes and scooters keep their own guides. ART-442 owns tailor shops; home sewing machines stay with `sewing-machine-and-hobby-equipment-disposal-dubai`.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 697→700, published 439→442, remaining unchanged at 258, completion 63.0%→63.1%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3346,6 +3352,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 195 | bookshop clearance dubai | Cluster 05 | Published (added 2026-12-15 as ART-437 `bookshop-clearance-dubai`; owns bookshops: supplier returns, unsold stock, shelving and tills) |
 | 196 | martial arts and boxing gym clearance dubai | Cluster 05 | Published (added 2026-12-15 as ART-438 `martial-arts-and-boxing-gym-clearance-dubai`; owns combat gyms: heavy bags, rings, cages, mats and equipment resale) |
 | 197 | optical shop clearance dubai | Cluster 05 | Published (added 2026-12-15 as ART-439 `optical-shop-clearance-dubai`; owns opticians: stock returns, patient records, test equipment and glass displays) |
+| 198 | phone repair shop clearance dubai | Cluster 05 | Published (added 2026-12-16 as ART-440 `phone-repair-shop-clearance-dubai`; owns phone repair shops: customer devices, batteries, data, parts and e-waste) |
+| 199 | bicycle shop clearance dubai | Cluster 05 | Published (added 2026-12-16 as ART-441 `bicycle-shop-clearance-dubai`; owns bike shops: customer bikes, e-bike batteries, workshop equipment and scrap metal) |
+| 200 | tailor shop clearance dubai | Cluster 05 | Published (added 2026-12-16 as ART-442 `tailor-shop-clearance-dubai`; owns tailor shops: customer orders, fabric, industrial machines and fittings) |
 
 ---
 

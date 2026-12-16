@@ -33014,7 +33014,703 @@ export const opticalShopClearanceDubai: BlogPost = {
   ],
 };
 
+export const phoneRepairShopClearanceDubai: BlogPost = {
+  slug: "phone-repair-shop-clearance-dubai",
+  title: "Phone Repair Shop Clearance in Dubai: Devices, Parts and E-Waste",
+  excerpt:
+    "How to clear a Dubai mobile phone repair or accessories shop at closure or relocation: customer devices, spare parts, swollen batteries, repair benches, display cabinets and e-waste.",
+  seoTitle: "Phone Repair Shop Clearance Dubai | Parts & E-Waste",
+  seoDescription:
+    "Clearing a Dubai phone repair shop? Return customer devices, isolate swollen batteries, wipe stock, sort parts for e-waste and book one shop collection.",
+  featuredImage: "/blog/phone-repair-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Disassembled smartphone, its battery, logic board and screen laid out on a blue silicone repair mat beside tweezers and a soldering iron",
+  category: "Commercial Junk Removal",
+  tags: [
+    "phone repair shop clearance Dubai",
+    "mobile shop closing",
+    "electronic parts e-waste",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-16",
+  updatedAt: "2026-12-16",
+  intro:
+    "This guide explains how to clear a mobile phone repair or accessories shop in Dubai when it closes, moves or downsizes. It covers customer devices still on the premises, swollen and loose batteries, spare parts and screens, repair benches and display cabinets, and how everything electronic is routed to e-waste recycling rather than general waste.",
+  quickAnswer:
+    "To clear a phone repair shop in Dubai, return every customer device first, then isolate swollen and loose batteries in a fire-safe container for battery recycling. Wipe or destroy data on stock and used devices, sell usable parts and accessories, box broken parts for e-waste, and book one collection for benches, cabinets and fittings.",
+  body: [
+    { kind: "h2", text: "Customer Devices Come Out First" },
+    {
+      kind: "p",
+      spans: [
+        "A repair shop always holds other people's phones, tablets and laptops. Before any clearance, every customer device must be returned, collected or handled under the shop's own written terms, with a record of each attempt to reach the owner.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "List every customer device by job ticket, date and contact number.",
+        "Contact owners with the closing date and a final collection window.",
+        "Record calls, messages and collections against each ticket.",
+        "Never include an unclaimed customer device in a junk collection.",
+      ],
+    },
+    { kind: "h2", text: "Batteries Need Separate, Careful Handling" },
+    {
+      kind: "p",
+      spans: [
+        "Lithium batteries are the main safety risk in a phone shop clearance. Swollen, punctured or loose batteries can overheat if they are crushed or shorted, so they never go loose in a bag with other parts.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Swollen or damaged batteries",
+          text: "Keep them apart in a metal or fire-safe container with sand or a battery bag, away from heat and sunlight.",
+        },
+        {
+          label: "Loose new or used batteries",
+          text: "Tape the terminals or bag each one, then box them for battery recycling.",
+        },
+        {
+          label: "Batteries inside devices",
+          text: "Leave them in place unless the device is being stripped, and keep damaged devices with the battery stream.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "battery disposal guide", href: "/blog/battery-disposal-dubai" },
+        " explains where lithium batteries go in Dubai.",
+      ],
+    },
+    { kind: "h2", text: "Stock, Parts and Data" },
+    {
+      kind: "table",
+      headers: ["Item", "What to do", "Usual route"],
+      rows: [
+        [
+          "Used phones bought for resale",
+          "Factory reset, sign out of accounts and wipe",
+          "Sell to a trader, or e-waste if faulty",
+        ],
+        [
+          "New screens and spare parts",
+          "Keep in original packaging",
+          "Sell to another repairer",
+        ],
+        [
+          "Broken screens, boards and housings",
+          "Box together",
+          "E-waste recycling",
+        ],
+        [
+          "Cases, chargers and cables",
+          "Sort new stock from used",
+          "Sell or donate new stock; used cables to e-waste",
+        ],
+        [
+          "Shop computers and tills",
+          "Wipe or remove drives",
+          "E-waste recycling or resale",
+        ],
+      ],
+      caption: "Anything with a circuit board, screen or battery goes for e-waste, never general waste.",
+    },
+    {
+      kind: "image",
+      src: "/blog/phone-repair-shop-clearance-dubai-repair-workbench.webp",
+      alt: "Technician bent over a cluttered repair bench soldering a green circuit board, surrounded by tools, a magnifier, a mug and a plastic tub",
+      caption: "Repair benches are cleared of tools, parts and boards before the furniture is collected.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guides to ",
+        { text: "mobile phone recycling", href: "/blog/mobile-phone-recycling-dubai" },
+        " and ",
+        {
+          text: "data destruction for office electronics",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " cover wiping and recycling in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Benches, Cabinets and Shop Fittings" },
+    {
+      kind: "ol",
+      items: [
+        "Clear benches of tools, microscopes, soldering stations and parts trays.",
+        "Unplug and coil cables, and box small tools for sale or reuse.",
+        "Empty and unlock glass display cabinets, and tape doors shut.",
+        "Remove phone case display walls and accessory hooks.",
+        "Leave built-in counters and fixed shelving for the landlord or fit-out contractor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Working soldering stations, microscopes and screen separators sell well to other repairers. Broken tools with plugs go to e-waste, as explained in our ",
+        {
+          text: "guide to disposing of electronics legally",
+          href: "/blog/how-to-dispose-of-electronics-legally-in-dubai",
+        },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Phone shops in Dubai are often small units in malls, community centres or high streets near ",
+        { text: "JLT", href: "/areas/jlt" },
+        ", ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "Oud Metha", href: "/areas/oud-metha" },
+        ". Mall units usually clear outside trading hours through service corridors.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the benches, cabinets and boxed e-waste when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ", and say how many battery containers you have. For counters and fittings, our ",
+        { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" },
+        " covers the rest of the job.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return every customer device and keep a record before clearing anything.",
+    "Isolate swollen and loose batteries in a fire-safe container for battery recycling.",
+    "Wipe stock phones and shop computers before they leave.",
+    "Broken screens, boards and housings go for e-waste recycling.",
+    "Sell working repair tools and new parts to other repairers.",
+  ],
+  faqs: [
+    {
+      q: "What should a closing repair shop do with unclaimed customer phones?",
+      a: "Contact every owner with the closing date, record each attempt, and follow the shop's own written terms. Unclaimed customer devices should never be included in a junk collection.",
+    },
+    {
+      q: "How should swollen phone batteries be stored before collection?",
+      a: "Keep them apart in a metal or fire-safe container with sand or a battery bag, out of heat and sunlight. Never put them loose in a bag with other parts.",
+    },
+    {
+      q: "Are broken phone screens recyclable?",
+      a: "Yes. Screens, logic boards and housings go for e-waste recycling, where metals and glass are recovered. They should not go in general waste.",
+    },
+    {
+      q: "Can repair tools like soldering stations be sold?",
+      a: "Often yes. Working soldering stations, microscopes, screen separators and tool kits are in demand from other repairers.",
+    },
+    {
+      q: "Do you collect display cabinets and benches from a phone shop?",
+      a: "Yes, once they are emptied and unlocked. Built-in counters and fixed shelving stay with the landlord or fit-out contractor.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A phone repair shop clearance is safe when customer devices are returned, batteries are isolated and every device is wiped. Sell what still works, send the rest for e-waste recycling, and the shop fittings can leave in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of the shop, benches and boxed e-waste, then WhatsApp Us or Call Now. We will schedule a collection that fits your mall or building rules.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Oud Metha", slug: "oud-metha" },
+  ],
+  relatedArticles: [
+    "mobile-phone-recycling-dubai",
+    "battery-disposal-dubai",
+    "retail-shop-clearance-dubai",
+  ],
+};
+
+export const bicycleShopClearanceDubai: BlogPost = {
+  slug: "bicycle-shop-clearance-dubai",
+  title: "Bicycle Shop Clearance in Dubai: Stock, Workshop and E-Bike Batteries",
+  excerpt:
+    "How to clear a Dubai bike shop at closure, relocation or refit: unsold bikes, e-bike and e-scooter batteries, workshop stands and tools, tyres and tubes, racks and shop fittings.",
+  seoTitle: "Bicycle Shop Clearance Dubai | Bikes, Parts & Workshop",
+  seoDescription:
+    "Clearing a Dubai bike shop? Sell stock, isolate e-bike batteries, strip the workshop, sort tyres and scrap metal, and book one collection for the rest.",
+  featuredImage: "/blog/bicycle-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Black road bike clamped in a workshop repair stand in front of a pegboard wall of bicycle tools and a coiled blue air hose",
+  category: "Commercial Junk Removal",
+  tags: [
+    "bicycle shop clearance Dubai",
+    "bike workshop clear-out",
+    "e-bike battery disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-16",
+  updatedAt: "2026-12-16",
+  intro:
+    "This guide explains how to clear a bicycle shop or bike workshop in Dubai when it closes, moves or changes focus. It covers unsold bikes and frames, e-bike and e-scooter batteries, workshop stands and tools, tyres, tubes and parts, display racks and shop fittings, and how to plan collection from a showroom or a warehouse unit.",
+  quickAnswer:
+    "To clear a bike shop in Dubai, sell or return unsold bikes and parts first, and return any customer bikes. Remove e-bike and e-scooter batteries for battery recycling, sell workshop stands and tools, bundle tyres and tubes, and book one collection for broken frames, racks and fittings, with metal sent for scrap recovery.",
+  body: [
+    { kind: "h2", text: "What a Bike Shop Holds" },
+    {
+      kind: "p",
+      spans: [
+        "A bike shop combines a showroom, a stockroom and a workshop. Bikes take up a lot of floor space, and the workshop holds heavy stands, tool walls, parts bins and boxes of tyres.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Cycling has grown alongside the tracks around ",
+        { text: "Al Furjan", href: "/areas/al-furjan" },
+        ", ",
+        { text: "Motor City", href: "/areas/motor-city" },
+        " and ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        ", and many bike shops sit in retail units or warehouses nearby. Some combine a café, which adds counters and kitchen equipment to the job.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "New and used bikes, frames and wheelsets.",
+        "E-bikes, e-scooters and their batteries and chargers.",
+        "Workshop stands, truing stands, tool boards and benches.",
+        "Tyres, tubes, chains, cassettes and parts bins.",
+        "Wall hooks, floor racks and clothing rails.",
+        "Helmets, clothing and accessories stock.",
+      ],
+    },
+    { kind: "h2", text: "Stock, Customer Bikes and Returns" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Customer bikes",
+          text: "Return every bike left for service, with a record of each attempt to reach the owner before closing.",
+        },
+        {
+          label: "New stock",
+          text: "Return what distributors will take back, sell the rest through a closing sale or transfer it to another shop.",
+        },
+        {
+          label: "Used and broken bikes",
+          text: "Sell or donate rideable bikes; strip broken ones for parts or send frames for scrap metal.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "bicycle disposal guide", href: "/blog/bicycle-disposal-dubai" },
+        " covers what happens to individual bikes and how they are prepared.",
+      ],
+    },
+    { kind: "h2", text: "E-Bike and E-Scooter Batteries" },
+    {
+      kind: "p",
+      spans: [
+        "Electric bikes and scooters run on large lithium batteries. Damaged, swollen or deep-discharged packs can be a fire risk, so they are removed and stored apart before anything else is loaded.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Remove every battery pack from e-bikes and e-scooters being cleared.",
+        "Tape terminals and keep each pack in a cool, shaded spot away from other stock.",
+        "Isolate swollen or damaged packs in a fire-safe container.",
+        "Keep chargers and controllers with the batteries for e-waste recycling.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guides to ",
+        { text: "battery disposal", href: "/blog/battery-disposal-dubai" },
+        " and ",
+        { text: "electric scooter disposal", href: "/blog/electric-scooter-disposal-dubai" },
+        " explain the battery routes in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Workshop, Parts and Racks" },
+    {
+      kind: "image",
+      src: "/blog/bicycle-shop-clearance-dubai-shop-floor.webp",
+      alt: "Long bike shop and café interior with racing bikes hanging on the left wall, wooden tables and chairs, clothing on a rail and a bike parked by the counter",
+      caption: "Wall hooks, rails and café furniture are cleared once bikes and stock have gone.",
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Workshop and truing stands",
+          "Sell to another workshop or mechanic",
+          "Clamps broken or columns bent",
+        ],
+        [
+          "Hand tools and tool boards",
+          "Sell as a set or pass on",
+          "Rusted or incomplete",
+        ],
+        [
+          "Tyres and tubes",
+          "Sell new stock; bundle used ones",
+          "Perished or split; collected separately",
+        ],
+        [
+          "Chains, cassettes and metal parts",
+          "Sell new; bag used for scrap",
+          "Worn metal goes for scrap recovery",
+        ],
+        [
+          "Wall hooks and floor racks",
+          "Reuse or sell",
+          "Bent or fixed into walls",
+        ],
+      ],
+      caption: "Most of a bike workshop is metal, and worn metal parts go for scrap recovery.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Frames, rims and metal parts follow the routes in our ",
+        { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Bikes are bulky, so a full shop clearance needs a large vehicle and a clear route. Warehouse units with roller shutters are quick to load, while mall and community-centre units may need out-of-hours slots.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the shop floor, workshop and battery storage when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ", and count the bikes and frames being cleared. For counters and fittings, our ",
+        { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" },
+        " covers the rest.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return customer bikes and distributor stock before clearing anything.",
+    "Remove e-bike and e-scooter batteries and store them apart for battery recycling.",
+    "Sell working workshop stands, tools and new parts.",
+    "Bundle tyres and tubes, and send worn metal parts for scrap.",
+    "Count bikes and frames so the right vehicle is sent.",
+  ],
+  faqs: [
+    {
+      q: "What should a bike shop do with customer bikes when it closes?",
+      a: "Contact every owner with the closing date, record each attempt, and follow the shop's own service terms. Customer bikes should never be included in a clearance.",
+    },
+    {
+      q: "Can e-bike batteries go in a general collection?",
+      a: "No. E-bike and e-scooter batteries are large lithium packs that must be removed, taped and kept apart for battery or e-waste recycling.",
+    },
+    {
+      q: "Are old bicycle tyres recyclable in Dubai?",
+      a: "Tyres and tubes are rubber and are usually collected separately from metal and general waste. New, unused stock is worth selling first.",
+    },
+    {
+      q: "Is used bike workshop equipment worth selling?",
+      a: "Often yes. Workshop stands, truing stands and complete tool sets are in demand from mechanics and new shops.",
+    },
+    {
+      q: "Can you collect broken bikes and frames from a shop?",
+      a: "Yes. Broken bikes and frames are collected, and their metal is sent for scrap recovery. Remove any batteries from electric models first.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A bike shop clearance runs smoothly when customer bikes go home, batteries are removed safely and good stock and tools are sold. What remains is mostly metal and fittings, which can leave in one planned visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the shop floor, workshop and stock, then WhatsApp Us or Call Now. We will send a vehicle sized for your bikes and fittings.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Al Furjan", slug: "al-furjan" },
+    { anchor: "Motor City", slug: "motor-city" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "bicycle-disposal-dubai",
+    "electric-scooter-disposal-dubai",
+    "scrap-metal-removal-dubai",
+  ],
+};
+
+export const tailorShopClearanceDubai: BlogPost = {
+  slug: "tailor-shop-clearance-dubai",
+  title: "Tailor Shop Clearance Dubai: Fabric, Machines and Uncollected Orders",
+  excerpt:
+    "How to clear a Dubai tailoring or alterations shop at closure or relocation: uncollected garments, fabric rolls, industrial sewing machines, cutting tables, mannequins and rails.",
+  seoTitle: "Tailor Shop Clearance Dubai | Fabric & Sewing Machines",
+  seoDescription:
+    "Clearing a Dubai tailor shop? Return customer orders, sell or donate fabric rolls, sell industrial machines and book one collection for the rest.",
+  featuredImage: "/blog/tailor-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Wooden shelves packed with brightly coloured rolls of fabric in pinks, blues, greens and yellows above a rail of hanging garments",
+  category: "Commercial Junk Removal",
+  tags: [
+    "tailor shop clearance Dubai",
+    "alterations shop closing",
+    "fabric roll disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-16",
+  updatedAt: "2026-12-16",
+  intro:
+    "This guide explains how to clear a tailoring, alterations or dressmaking shop in Dubai when it closes or moves. It covers uncollected customer orders, fabric rolls and offcuts, industrial sewing machines and presses, cutting tables, mannequins and rails, and how to plan collection from a small high-street or community-centre unit.",
+  quickAnswer:
+    "To clear a tailor shop in Dubai, return every customer order first, keeping a record of each attempt. Sell or donate usable fabric rolls, sell working industrial sewing machines, bag offcuts for textile recycling, and book one collection for cutting tables, rails, mannequins, broken machines and shop fittings.",
+  body: [
+    { kind: "h2", text: "Customer Orders Come First" },
+    {
+      kind: "p",
+      spans: [
+        "A tailor shop always holds garments that belong to customers: suits waiting for a final fitting, altered clothes and fabric brought in for stitching. Every item must go back to its owner, or be handled under the shop's own written terms, before any clearance.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "List every order by receipt number, date and contact.",
+        "Contact customers with the closing date and a final collection window.",
+        "Record each call, message and collection.",
+        "Keep customer garments separate from shop stock until they are collected.",
+      ],
+    },
+    { kind: "h2", text: "Fabric Rolls, Offcuts and Trims" },
+    {
+      kind: "p",
+      spans: [
+        "Fabric is often the most valuable stock in a tailor shop. Full and part rolls sell to other tailors, designers and hobby sewers, while offcuts and trims suit schools, community groups and textile recycling.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Full and part fabric rolls",
+          "Sell to other tailors or designers",
+          "Faded, stained or water-damaged",
+        ],
+        [
+          "Offcuts and remnants",
+          "Donate to schools, craft groups or textile recycling",
+          "Small scraps go with textile recycling",
+        ],
+        [
+          "Buttons, zips, thread and trims",
+          "Sell as a lot or donate",
+          "Mixed and unsorted bits go in general waste",
+        ],
+        [
+          "Paper patterns",
+          "Keep or pass on if useful",
+          "Paper recycling",
+        ],
+      ],
+      caption: "Clean fabric keeps its value; damaged rolls and tiny scraps go for textile recycling.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "textile recycling guide", href: "/blog/textile-recycling-dubai" },
+        " explains where fabric and offcuts can go in Dubai.",
+      ],
+    },
+    { kind: "h2", text: "Industrial Sewing Machines and Presses" },
+    {
+      kind: "p",
+      spans: [
+        "Industrial sewing machines sit on heavy tables with motors underneath. They are worth selling when they work, and they need to be prepared properly when they do not.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell",
+          text: "Working straight-stitch machines, overlockers, buttonhole machines and steam presses sell well to other tailors.",
+        },
+        {
+          label: "Prepare",
+          text: "Unplug the motor, drain any oil from the sump, remove needles and secure the head to the table.",
+        },
+        {
+          label: "Clear",
+          text: "Machines with seized heads or burnt motors go for scrap metal and e-waste once they are drained.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Domestic machines from a home sewing room are covered in our ",
+        {
+          text: "sewing machine and hobby equipment disposal guide",
+          href: "/blog/sewing-machine-and-hobby-equipment-disposal-dubai",
+        },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Tables, Mannequins and Rails" },
+    {
+      kind: "image",
+      src: "/blog/tailor-shop-clearance-dubai-suit-fitting.webp",
+      alt: "Grey-haired tailor in a waistcoat measuring a dark suit jacket on a wooden dress form, with a camel overcoat on a second form beside dark curtains",
+      caption: "Dress forms, rails and cutting tables are cleared once every customer garment has gone home.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Clear cutting tables of tools, chalk, scissors and patterns.",
+        "Remove garments from mannequins and dress forms.",
+        "Empty clothes rails and fold or dismantle them.",
+        "Box mirrors and wrap glass counter tops.",
+        "Leave fitting-room partitions and built-in counters for the landlord or fit-out contractor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Rails and hangers can often be passed on, as our ",
+        { text: "clothes rail disposal guide", href: "/blog/clothes-rail-disposal-dubai" },
+        " explains.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Tailor shops in Dubai are usually small units in older commercial streets and community centres, often near ",
+        { text: "Oud Metha", href: "/areas/oud-metha" },
+        ", ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        ". Parking can be tight, so agree a loading time with the landlord or building and keep the route clear.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the machines, tables and fabric stock when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". A laundry or dry cleaning counter in the same shop is covered in our ",
+        {
+          text: "laundry and dry cleaning shop clearance guide",
+          href: "/blog/laundry-and-dry-cleaning-shop-clearance-dubai",
+        },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return every customer order before clearing the shop, and keep a record.",
+    "Sell usable fabric rolls; donate or recycle offcuts.",
+    "Working industrial machines and presses sell well to other tailors.",
+    "Drain oil and remove needles from machines before collection.",
+    "Fitting-room partitions and built-in counters stay with the landlord.",
+  ],
+  faqs: [
+    {
+      q: "What should a tailor do with uncollected customer garments?",
+      a: "Contact every customer with the closing date, record each attempt, and follow the shop's own written terms. Customer garments are never part of a junk collection.",
+    },
+    {
+      q: "Can leftover fabric rolls be sold or donated?",
+      a: "Yes. Clean fabric rolls sell to other tailors and designers, and offcuts are often welcomed by schools, craft groups and textile recycling programmes.",
+    },
+    {
+      q: "Are old industrial sewing machines worth anything?",
+      a: "Working machines often are, especially overlockers and straight-stitch machines on tables. Broken ones are drained of oil and go for scrap metal and e-waste.",
+    },
+    {
+      q: "Do industrial sewing machines need draining before collection?",
+      a: "Yes. Drain any oil from the sump, remove the needle and secure the head to the table so nothing leaks or moves during the carry.",
+    },
+    {
+      q: "Can you collect mannequins and dress forms?",
+      a: "Yes. Mannequins, dress forms and rails can be collected once garments are removed. Good dress forms are also worth offering to other tailors.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A tailor shop clearance starts with customers' garments and ends with the furniture. Return every order, sell the fabric and machines that still have value, and the rest of the shop can leave in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the machines, tables and stock, then WhatsApp Us or Call Now. We will schedule a collection that fits your building's loading times.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Oud Metha", slug: "oud-metha" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "sewing-machine-and-hobby-equipment-disposal-dubai",
+    "textile-recycling-dubai",
+    "clothes-rail-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  phoneRepairShopClearanceDubai,
+  bicycleShopClearanceDubai,
+  tailorShopClearanceDubai,
   bookshopClearanceDubai,
   martialArtsAndBoxingGymClearanceDubai,
   opticalShopClearanceDubai,
