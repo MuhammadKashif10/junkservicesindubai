@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "phone-repair-shop-clearance-dubai",
-  "bicycle-shop-clearance-dubai",
-  "tailor-shop-clearance-dubai",
+  "pet-shop-clearance-dubai",
+  "print-shop-clearance-dubai",
+  "garden-centre-and-plant-nursery-clearance-dubai",
 ];
 
 const SOURCE_IDS = {
-  "phone-repair-shop-clearance-dubai-featured.webp": 31862953,
-  "phone-repair-shop-clearance-dubai-repair-workbench.webp": 38264272,
-  "bicycle-shop-clearance-dubai-featured.webp": 132682,
-  "bicycle-shop-clearance-dubai-shop-floor.webp": 2817452,
-  "tailor-shop-clearance-dubai-featured.webp": 36516575,
-  "tailor-shop-clearance-dubai-suit-fitting.webp": 6765655,
+  "pet-shop-clearance-dubai-featured.webp": 796584,
+  "pet-shop-clearance-dubai-empty-aquarium.webp": 6045041,
+  "print-shop-clearance-dubai-featured.webp": 20042067,
+  "print-shop-clearance-dubai-offset-press.webp": 37394506,
+  "garden-centre-and-plant-nursery-clearance-dubai-featured.webp": 26524255,
+  "garden-centre-and-plant-nursery-clearance-dubai-stacked-pots.webp": 37397141,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

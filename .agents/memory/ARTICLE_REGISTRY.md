@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 442               |
-| Published Articles                                         | 442               |
+| Total Articles                                             | 445               |
+| Published Articles                                         | 445               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -492,6 +492,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-440 | phone repair shop clearance dubai | phone-repair-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-16 | 2026-12-16 | 693 |
 | ART-441 | bicycle shop clearance dubai | bicycle-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-16 | 2026-12-16 | 696 |
 | ART-442 | tailor shop clearance dubai | tailor-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-16 | 2026-12-16 | 668 |
+| ART-443 | pet shop clearance dubai | pet-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-17 | 2026-12-17 | 634 |
+| ART-444 | print shop clearance dubai | print-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-17 | 2026-12-17 | 641 |
+| ART-445 | garden centre and plant nursery clearance dubai | garden-centre-and-plant-nursery-clearance-dubai | C05 (supplementary) | Published | 2026-12-17 | 2026-12-17 | 669 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -13936,6 +13939,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-442 Inline | Tailor fitting a jacket on a dress form | Priority 2, Pexels `6765655` | `public/blog/tailor-shop-clearance-dubai-suit-fitting.webp` | Grey-haired tailor in a waistcoat measuring a dark suit jacket on a wooden dress form, with a camel overcoat on a second form beside dark curtains | `tailor-shop-clearance-dubai-suit-fitting.webp` |
 
 **QA Gate Result (§42) — ART-440/441/442:** see the 2026-12-16 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-443 — pet-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | pet shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/pet-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-17 |
+| Last Updated Date | 2026-12-17 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/pet-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("pet shop" and "aquarium shop" had 0 hits). Owns pet shops and aquarium stores: every live animal sold, transferred or rehomed through proper channels before any clearance, draining tanks and sumps, cleaning and disinfecting cages and enclosures, food returns and donations, medicines disposed of as labelled, and the equipment and fittings the crew collects. Single tanks stay with `aquarium-disposal-dubai`; grooming areas with `pet-grooming-salon-clearance-dubai`. |
+
+### ART-444 — print-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | print shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/print-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-17 |
+| Last Updated Date | 2026-12-17 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/print-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("print shop" and "printing shop" had 0 hits). Owns print shops, copy centres and signage workshops: returning leased production machines, wiping print servers and RIP computers, selling owned equipment, removing and sealing ink, toner and waste tanks, press chemicals to a licensed waste contractor, paper vs. coated media and vinyl routes, and heavy press handling. Single office machines stay with `printer-and-photocopier-disposal-dubai`. |
+
+### ART-445 — garden-centre-and-plant-nursery-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | garden centre and plant nursery clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/garden-centre-and-plant-nursery-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-17 |
+| Last Updated Date | 2026-12-17 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/garden-centre-and-plant-nursery-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("garden centre" and "plant nursery" had 0 hits). Owns garden centres and plant nurseries: selling and rehoming plants first, pot reuse thresholds including sun-brittle plastic, bagged soil and gravel, keeping green waste separate and quick in the heat, freestanding benches vs. fixed shade structures (contractor scope), and tools and irrigation kit resale. Pots stay with `plant-pot-and-planter-disposal-dubai`; florist counters with ART-434. |
+
+**Images — ART-443/444/445 (2026-12-17):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84). The ART-444 featured vinyl cutter carries a small maker's label on its control panel, judged incidental. Rejected: `6313294` (dark market alley, off-topic for a shop clearance) and `2220280` (decorative tea-light cage, not pet stock).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-443 Featured | Crowded pet shop with cages, toys and food | Priority 2, Pexels `796584` | `public/blog/pet-shop-clearance-dubai-featured.webp` | Crowded pet shop with bird cages, leads, toys and grooming tools hanging from the ceiling above shelves of pet food and orange plastic tubs | `pet-shop-clearance-dubai-featured.webp` |
+| ART-443 Inline | Empty glass aquarium on pallets | Priority 2, Pexels `6045041` | `public/blog/pet-shop-clearance-dubai-empty-aquarium.webp` | Large empty glass aquarium sitting on wooden pallets in a bare workshop with buckets, boards and tools in the background | `pet-shop-clearance-dubai-empty-aquarium.webp` |
+| ART-444 Featured | Wide-format vinyl cutter | Priority 2, Pexels `20042067` | `public/blog/print-shop-clearance-dubai-featured.webp` | Close view of a wide-format vinyl cutter with a control panel and screen mounted on its print head in a bright print studio | `print-shop-clearance-dubai-featured.webp` |
+| ART-444 Inline | Busy print shop with an offset press | Priority 2, Pexels `37394506` | `public/blog/print-shop-clearance-dubai-offset-press.webp` | Black and white photo of a busy print shop with workers beside a small offset printing press, stacks of paper and printed posters on the walls | `print-shop-clearance-dubai-offset-press.webp` |
+| ART-445 Featured | Shade-net plant nursery | Priority 2, Pexels `26524255` | `public/blog/garden-centre-and-plant-nursery-clearance-dubai-featured.webp` | Long plant nursery under white shade netting with rows of green seedlings on one side, potted plants on benches on the other and a dirt path between | `garden-centre-and-plant-nursery-clearance-dubai-featured.webp` |
+| ART-445 Inline | Stacked orange plastic plant pots | Priority 2, Pexels `37397141` | `public/blog/garden-centre-and-plant-nursery-clearance-dubai-stacked-pots.webp` | Stack of orange plastic plant pots lying on its side next to a single numbered pot on dark soil | `garden-centre-and-plant-nursery-clearance-dubai-stacked-pots.webp` |
+
+**QA Gate Result (§42) — ART-443/444/445:** see the 2026-12-17 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

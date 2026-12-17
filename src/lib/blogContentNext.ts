@@ -33707,7 +33707,669 @@ export const tailorShopClearanceDubai: BlogPost = {
   ],
 };
 
+export const petShopClearanceDubai: BlogPost = {
+  slug: "pet-shop-clearance-dubai",
+  title: "Pet Shop Clearance Dubai: Animals, Tanks, Cages and Stock",
+  excerpt:
+    "How to clear a Dubai pet shop at closure or relocation: rehoming live animals first, draining aquariums, cleaning cages, handling food and medicine stock, and clearing shelving and fittings.",
+  seoTitle: "Pet Shop Clearance Dubai | Tanks, Cages and Stock",
+  seoDescription:
+    "Clearing a Dubai pet shop? Rehome animals first, drain and clean tanks and cages, deal with food and medicines, then book one collection for fittings.",
+  featuredImage: "/blog/pet-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Crowded pet shop with bird cages, leads, toys and grooming tools hanging from the ceiling above shelves of pet food and orange plastic tubs",
+  category: "Commercial Junk Removal",
+  tags: [
+    "pet shop clearance Dubai",
+    "aquarium shop closing",
+    "pet store clear-out",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  intro:
+    "This guide explains how to clear a pet shop or aquarium store in Dubai when it closes or moves. It covers what has to happen to live animals before anything else, how aquariums, cages and enclosures are emptied and cleaned, what to do with food, treats and medicines, and how shelving and fittings are collected from a mall or high-street unit.",
+  quickAnswer:
+    "To clear a pet shop in Dubai, rehome or transfer every live animal first through proper channels. Then drain and clean aquariums, disinfect cages and enclosures, return or donate in-date food, keep medicines and chemicals apart, and book one collection for tanks, cages, shelving and fittings once the shop is empty of animals.",
+  body: [
+    { kind: "h2", text: "Live Animals Come First, Always" },
+    {
+      kind: "p",
+      spans: [
+        "No clearance starts while animals are still in the shop. Fish, birds, small mammals and reptiles are sold, transferred to another licensed shop or rehomed through proper channels, in line with the shop's own licence and welfare obligations.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Stop ordering new livestock well before the closing date.",
+        "Arrange transfers to another shop or a specialist breeder or rescue.",
+        "Keep feeding, filtration and lighting running until the last animal leaves.",
+        "Never book a clearance crew while any animal is still on the premises.",
+      ],
+    },
+    { kind: "h2", text: "Draining Tanks and Cleaning Enclosures" },
+    {
+      kind: "p",
+      spans: [
+        "Aquarium shops hold heavy glass tanks, racks, sumps and filtration systems. Every tank must be fully drained, with substrate and decorations removed, before it can be lifted. Water left in a tank makes it dangerously heavy and likely to crack.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/pet-shop-clearance-dubai-empty-aquarium.webp",
+      alt: "Large empty glass aquarium sitting on wooden pallets in a bare workshop with buckets, boards and tools in the background",
+      caption: "Tanks are drained, emptied of gravel and dried before they are lifted.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Drain every tank and sump completely, and remove gravel, sand and rock.",
+        "Disconnect pumps, heaters, filters and lights, and dry them.",
+        "Wash and disinfect cages, hutches and reptile enclosures.",
+        "Remove bedding and litter, and bag it tightly.",
+        "Tape tank lids and doors shut and label any cracked glass.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "aquarium disposal guide", href: "/blog/aquarium-disposal-dubai" },
+        " explains how single tanks are drained and carried safely.",
+      ],
+    },
+    { kind: "h2", text: "Food, Medicines and Retail Stock" },
+    {
+      kind: "table",
+      headers: ["Item", "What to do", "Who handles it"],
+      rows: [
+        [
+          "Sealed, in-date food and treats",
+          "Return to suppliers, sell or donate to shelters",
+          "The shop",
+        ],
+        [
+          "Opened or out-of-date food",
+          "Bag tightly to keep pests away",
+          "General collection",
+        ],
+        [
+          "Medicines and water treatments",
+          "Keep sealed and dispose of as the label directs",
+          "The shop",
+        ],
+        [
+          "Leads, beds, toys and accessories",
+          "Sell, donate or return",
+          "The shop",
+        ],
+        [
+          "Freezers holding frozen feed",
+          "Empty, defrost and dry before collection",
+          "The shop, then the crew",
+        ],
+      ],
+      caption: "Medicines and chemicals stay with the shop; the crew collects equipment and fittings.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Pet beds and household pet furniture follow our ",
+        { text: "pet furniture disposal guide", href: "/blog/pet-furniture-disposal-dubai" },
+        ". Freezers and fridges are prepared as in our ",
+        { text: "refrigerator removal guide", href: "/blog/refrigerator-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "What the Crew Collects" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Equipment",
+          text: "Drained tanks, tank racks, empty cages, hutches, enclosures, pumps, heaters and lights.",
+        },
+        {
+          label: "Fittings",
+          text: "Shelving, gondolas, display stands, counters that are not built in, and storage racks.",
+        },
+        {
+          label: "Not collected",
+          text: "Animals, medicines, chemicals, built-in counters and plumbing for wet areas.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Pet shops in Dubai often sit in community retail centres near villa areas such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " and ",
+        { text: "JVC", href: "/areas/jvc" },
+        ". Confirm loading times with centre management and plan a clear route for heavy glass.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the tanks, racks and shelving when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". A grooming area inside the shop is covered in our ",
+        { text: "pet grooming salon clearance guide", href: "/blog/pet-grooming-salon-clearance-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Rehome or transfer every live animal before any clearance begins.",
+    "Drain tanks and sumps completely and remove all substrate first.",
+    "Clean and disinfect cages and enclosures before collection.",
+    "Keep medicines and water treatments apart and dispose of them as labelled.",
+    "Return, sell or donate sealed in-date food to suppliers or shelters.",
+  ],
+  faqs: [
+    {
+      q: "Can you remove a pet shop's stock while animals are still there?",
+      a: "No. Every live animal must be sold, transferred or rehomed through proper channels before a clearance crew is booked. The crew only collects equipment, fittings and general contents.",
+    },
+    {
+      q: "How should large aquariums be prepared for collection?",
+      a: "Drain them fully, remove gravel, rock and decorations, disconnect equipment and let the tank dry. Label any cracked glass so the crew can wrap it.",
+    },
+    {
+      q: "What can a closing pet shop do with leftover food?",
+      a: "Return sealed stock to suppliers where possible, or sell and donate in-date food to shelters and rescues. Opened or expired food is bagged for general collection.",
+    },
+    {
+      q: "Are old fish tanks and cages worth selling?",
+      a: "Often yes. Sound tanks, racks and cages in good condition are in demand from hobbyists, breeders and other shops.",
+    },
+    {
+      q: "Do aquarium chemicals go in the clearance?",
+      a: "No. Water treatments, medicines and cleaning chemicals stay sealed and are disposed of as their labels direct, separately from the collection.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A pet shop clearance is only ready to start when the last animal has left. After that, drained tanks, clean cages and sorted stock make the collection quick and safe.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of the tanks, cages and shelving once the animals have gone, then WhatsApp Us or Call Now. We will schedule a collection that fits your centre's loading rules.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "aquarium-disposal-dubai",
+    "pet-grooming-salon-clearance-dubai",
+    "pet-furniture-disposal-dubai",
+  ],
+};
+
+export const printShopClearanceDubai: BlogPost = {
+  slug: "print-shop-clearance-dubai",
+  title: "Print Shop Clearance in Dubai: Presses, Plotters and Paper Stock",
+  excerpt:
+    "How to clear a Dubai print shop or signage workshop at closure or relocation: large-format printers, vinyl cutters, guillotines, laminators, ink and toner, paper stock and customer files.",
+  seoTitle: "Print Shop Clearance Dubai | Printers, Plotters & Paper",
+  seoDescription:
+    "Clearing a Dubai print shop? Sell or return machines, deal with ink and customer files, recycle paper stock and book one collection for the rest.",
+  featuredImage: "/blog/print-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Close view of a wide-format vinyl cutter with a control panel and screen mounted on its print head in a bright print studio",
+  category: "Commercial Junk Removal",
+  tags: [
+    "print shop clearance Dubai",
+    "signage workshop clear-out",
+    "printing equipment disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  intro:
+    "This guide explains how to clear a print shop, copy centre or signage workshop in Dubai when it closes, moves or replaces equipment. It covers large-format printers and vinyl cutters, guillotines and laminators, ink and toner, paper and media stock, and customer files, with a plan that suits a warehouse unit or a shop front.",
+  quickAnswer:
+    "To clear a print shop in Dubai, check which machines are leased and return them, then sell working owned equipment. Remove ink and toner for cartridge recycling, wipe print servers and RIP computers, recycle clean paper stock, and book one collection for broken machines, cutting tables, racks and fittings.",
+  body: [
+    { kind: "h2", text: "Leased Machines and Customer Files First" },
+    {
+      kind: "p",
+      spans: [
+        "Production printers and copiers are often leased or on a service contract. A leased machine belongs to the supplier and goes back to them, not into a clearance.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Leased or contracted",
+          text: "Check contracts and asset tags, then arrange return or collection with the supplier.",
+        },
+        {
+          label: "Customer files",
+          text: "Wipe or destroy print servers, RIP computers, USB drives and archived artwork before anything leaves.",
+        },
+        {
+          label: "Owned machines",
+          text: "Sell working printers, plotters, cutters and finishing equipment to other print shops or dealers.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guides to ",
+        { text: "printer and photocopier disposal", href: "/blog/printer-and-photocopier-disposal-dubai" },
+        " and ",
+        {
+          text: "data destruction for office electronics",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " cover leases and stored data in more detail.",
+      ],
+    },
+    { kind: "h2", text: "What a Print Shop Holds" },
+    {
+      kind: "p",
+      spans: [
+        "Print and signage businesses in Dubai often rent warehouse units with roller shutters in ",
+        { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" },
+        " and industrial areas, or shop fronts near offices in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        ".",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Large-format printers, vinyl cutters and plotters.",
+        "Paper guillotines, laminators, binders and folding machines.",
+        "Small offset presses and digital production printers.",
+        "Cutting tables, media racks and storage shelving.",
+        "Ink, toner, waste ink tanks and maintenance kits.",
+        "Paper, vinyl, banner and board stock.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/print-shop-clearance-dubai-offset-press.webp",
+      alt: "Black and white photo of a busy print shop with workers beside a small offset printing press, stacks of paper and printed posters on the walls",
+      caption: "Older offset presses are heavy and usually leave through a roller shutter on a pallet.",
+    },
+    { kind: "h2", text: "Ink, Toner and Chemicals" },
+    {
+      kind: "ol",
+      items: [
+        "Remove ink cartridges, toner bottles and waste ink tanks from every machine.",
+        "Seal and bag each one upright so nothing leaks.",
+        "Send cartridges and toner for supplier take-back or cartridge recycling.",
+        "Keep solvents, cleaning fluids and press chemicals sealed and hand them to a licensed waste contractor.",
+        "Wipe down machines so no wet ink is left on rollers or trays.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "printer cartridge recycling guide", href: "/blog/printer-cartridge-recycling-dubai" },
+        " lists the routes for ink and toner.",
+      ],
+    },
+    { kind: "h2", text: "Paper, Vinyl and Board Stock" },
+    {
+      kind: "table",
+      headers: ["Stock", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Sealed paper and card",
+          "Sell to another print shop or donate to schools",
+          "Damp, curled or yellowed",
+        ],
+        [
+          "Offcuts and misprints",
+          "Paper recycling once confidential prints are shredded",
+          "Laminated or plastic-coated sheets go to general waste",
+        ],
+        [
+          "Vinyl and banner rolls",
+          "Sell unopened rolls",
+          "Used or part rolls usually go to general waste",
+        ],
+        [
+          "Foam board and display panels",
+          "Reuse or pass on clean sheets",
+          "Damaged or printed panels go to general waste",
+        ],
+      ],
+      caption: "Clean paper and card recycle easily; coated and plastic media usually do not.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Clean paper and card follow our ",
+        { text: "paper recycling guide", href: "/blog/paper-recycling-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Presses and production printers can weigh hundreds of kilograms, so tell the team the make and model when booking. A clear route to a roller shutter or loading bay makes the job much faster.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the machines, racks and stock when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". Metal frames and racks from broken equipment follow our ",
+        { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return leased printers and copiers to the supplier before clearing.",
+    "Wipe print servers, RIP computers and archived customer artwork.",
+    "Remove and seal ink, toner and waste tanks before machines move.",
+    "Hand press chemicals and solvents to a licensed waste contractor.",
+    "Recycle clean paper; coated media and used vinyl usually go to general waste.",
+  ],
+  faqs: [
+    {
+      q: "What should a print shop do with leased production printers?",
+      a: "Return them to the leasing supplier. A leased machine belongs to the supplier, and including it in a clearance can leave the business paying for missing equipment.",
+    },
+    {
+      q: "Do print servers hold customer data?",
+      a: "Often yes. RIP computers, print servers and archive drives store customer artwork and files, so wipe or destroy them before collection.",
+    },
+    {
+      q: "Can used vinyl and banner material be recycled?",
+      a: "Rarely. Most vinyl and printed banner material is plastic-based and coated, so used or part rolls usually go to general waste. Unopened rolls are worth selling.",
+    },
+    {
+      q: "Is old printing equipment worth selling?",
+      a: "Working guillotines, laminators, vinyl cutters and large-format printers often sell to other print shops and dealers, so list them before booking a clearance.",
+    },
+    {
+      q: "How are heavy presses moved out of a unit?",
+      a: "Heavy presses are usually moved on pallets with pallet trucks or machine dollies through a roller shutter or loading bay. Tell the team the model and weight when booking.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A print shop clearance is safe when leased machines go back, customer files are wiped and ink and chemicals are sealed and separated. Sell what still works, recycle clean paper, and the rest can leave in one planned visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the machines, racks and stock with any model details, then WhatsApp Us or Call Now. We will plan a collection with the right handling equipment.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "printer-and-photocopier-disposal-dubai",
+    "printer-cartridge-recycling-dubai",
+    "paper-recycling-dubai",
+  ],
+};
+
+export const gardenCentreAndPlantNurseryClearanceDubai: BlogPost = {
+  slug: "garden-centre-and-plant-nursery-clearance-dubai",
+  title: "Garden Centre and Plant Nursery Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai garden centre or plant nursery at closure or relocation: unsold plants, pots and planters, soil and compost, shade structures, benches, tools and green waste.",
+  seoTitle: "Garden Centre & Plant Nursery Clearance Dubai | Guide",
+  seoDescription:
+    "Clearing a Dubai garden centre or plant nursery? Sell or rehome plants, sort pots and soil, bag green waste and book one collection for the rest.",
+  featuredImage: "/blog/garden-centre-and-plant-nursery-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Long plant nursery under white shade netting with rows of green seedlings on one side, potted plants on benches on the other and a dirt path between",
+  category: "Commercial Junk Removal",
+  tags: [
+    "garden centre clearance Dubai",
+    "plant nursery clear-out",
+    "plant pot disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-17",
+  updatedAt: "2026-12-17",
+  intro:
+    "This guide explains how to clear a garden centre or plant nursery in Dubai when it closes, moves or downsizes. It covers unsold plants, pots and planters, soil, compost and gravel, benches and racks, tools and equipment, and the large volume of green waste a nursery produces, with a plan for a shaded outdoor site or a retail unit.",
+  quickAnswer:
+    "To clear a garden centre or plant nursery in Dubai, sell down or rehome plants first, then sort pots and planters into reuse and clear. Bag soil and gravel, separate green waste from general waste, sell working tools and irrigation kit, and book one collection with enough vehicle space for bulky pots, benches and plant waste.",
+  body: [
+    { kind: "h2", text: "Plants Leave First" },
+    {
+      kind: "p",
+      spans: [
+        "Living stock has value and a short shelf life in Dubai's heat. Run a closing sale, sell trays in bulk to landscapers, and offer what remains to schools, community gardens and residents before anything is cleared.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell",
+          text: "Healthy palms, shrubs, indoor plants and trays of seedlings, in bulk to landscapers or in a closing sale.",
+        },
+        {
+          label: "Rehome",
+          text: "Plants that will not sell in time, offered free to schools, community gardens and residents.",
+        },
+        {
+          label: "Clear as green waste",
+          text: "Dead, diseased or root-bound plants and trimmings, bagged or bundled for green waste collection.",
+        },
+      ],
+    },
+    { kind: "h2", text: "What a Nursery Holds" },
+    {
+      kind: "p",
+      spans: [
+        "Plant nurseries in Dubai are often outdoor sites with shade netting, while garden centres sit in retail units near villa communities such as ",
+        { text: "Al Barari", href: "/areas/al-barari" },
+        ", ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        ". Both hold a lot of bulky, awkward stock.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Plastic, ceramic, terracotta and fibreglass pots and planters.",
+        "Bags of soil, compost, gravel and decorative stones.",
+        "Growing benches, racks and plant trolleys.",
+        "Irrigation pipes, timers and sprinklers.",
+        "Tools, wheelbarrows, sprayers and hoses.",
+        "Garden furniture, ornaments and display stands.",
+      ],
+    },
+    { kind: "h2", text: "Pots, Soil and Supplies" },
+    {
+      kind: "image",
+      src: "/blog/garden-centre-and-plant-nursery-clearance-dubai-stacked-pots.webp",
+      alt: "Stack of orange plastic plant pots lying on its side next to a single numbered pot on dark soil",
+      caption: "Clean plastic nursery pots stack well and are easy to pass on to other growers.",
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Plastic nursery pots",
+          "Stack and pass on to growers or schools",
+          "Brittle or cracked from sun",
+        ],
+        [
+          "Ceramic and terracotta pots",
+          "Sell or reuse",
+          "Cracked or broken; box sharp pieces",
+        ],
+        [
+          "Sealed bags of soil and compost",
+          "Sell or give away",
+          "Split, wet or mouldy bags",
+        ],
+        [
+          "Gravel and decorative stone",
+          "Sell or give away in bags",
+          "Loose spills mixed with soil",
+        ],
+        [
+          "Irrigation parts and tools",
+          "Sell to landscapers",
+          "Broken or perished",
+        ],
+      ],
+      caption: "Sunlight makes plastic pots brittle, so check them before passing them on.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Pots and planters have their own routes, set out in our ",
+        { text: "plant pot and planter disposal guide", href: "/blog/plant-pot-and-planter-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Green Waste and Shade Structures" },
+    {
+      kind: "ol",
+      items: [
+        "Bag or bundle dead plants, trimmings and spent soil separately from general waste.",
+        "Keep green waste shaded and collect it quickly so it does not rot in the heat.",
+        "Take down freestanding benches, racks and shelving.",
+        "Leave fixed shade-net structures, steel frames set in concrete and irrigation mains for a contractor or the landlord.",
+        "Clear loose pots, bags and tools from paths so the crew can work safely.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Large volumes of plant waste follow our ",
+        { text: "garden waste removal guide", href: "/blog/garden-waste-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Nursery clearances are bulky rather than heavy, apart from soil, stone and large ceramic pots. Tell the team how many pots, bags and benches there are, and whether green waste and general waste need to be kept apart.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the site and access when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For a flower shop counter inside the garden centre, our ",
+        { text: "florist and flower shop clearance guide", href: "/blog/florist-and-flower-shop-clearance-dubai" },
+        " covers chillers and buckets.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Sell down or rehome plants before anything else.",
+    "Stack and pass on clean plastic pots; check them for sun damage first.",
+    "Keep green waste separate from general waste and collect it quickly.",
+    "Fixed shade-net structures and irrigation mains stay with a contractor or the landlord.",
+    "Tell the team about soil, stone and large ceramic pots, as they are heavy.",
+  ],
+  faqs: [
+    {
+      q: "What should a closing plant nursery do with unsold plants?",
+      a: "Sell them in bulk to landscapers or through a closing sale, then offer the rest to schools, community gardens and residents. Dead or diseased plants go with green waste.",
+    },
+    {
+      q: "Can old plastic nursery pots be reused?",
+      a: "Yes, if they are clean and not brittle. Growers, schools and community gardens often take stacks of plastic pots. Sun-damaged pots that crack easily are cleared instead.",
+    },
+    {
+      q: "Do you remove shade netting and frames?",
+      a: "Freestanding benches, racks and shelving are collected. Fixed shade structures with frames set in concrete are contractor work and stay with the site owner.",
+    },
+    {
+      q: "Can soil and gravel be collected?",
+      a: "Yes, if they are bagged. Loose soil and gravel are heavy and messy, so bag them first and tell the team the approximate quantity when booking.",
+    },
+    {
+      q: "Does green waste need to be kept separate?",
+      a: "Yes, ideally. Keeping plant waste apart from pots, plastic and general waste makes it easier to handle and route correctly.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A garden centre clearance works best when plants go first, pots and supplies are sorted, and green waste is kept apart. After that, benches, tools and stock can leave in one well-planned collection.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the site, pots and benches, then WhatsApp Us or Call Now. We will send a vehicle sized for your stock and green waste.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Al Barari", slug: "al-barari" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "plant-pot-and-planter-disposal-dubai",
+    "garden-waste-removal-dubai",
+    "florist-and-flower-shop-clearance-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  petShopClearanceDubai,
+  printShopClearanceDubai,
+  gardenCentreAndPlantNurseryClearanceDubai,
   phoneRepairShopClearanceDubai,
   bicycleShopClearanceDubai,
   tailorShopClearanceDubai,

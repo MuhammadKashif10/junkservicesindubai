@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 700                                                                                                |
-| Published                                                | 442                                                                                                |
+| Total tracked keywords                                   | 703                                                                                                |
+| Published                                                | 445                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 63.1%                                                                                              |
+| Completion percentage                                    | 63.3%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 442 ÷ 700. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-16.
+Completion % = Published ÷ (Published + Remaining) = 445 ÷ 703. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-17.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3030,6 +3030,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 697→700, published 439→442, remaining unchanged at 258, completion 63.0%→63.1%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-17** — Published supplementary ART-443 `pet-shop-clearance-dubai`, ART-444 `print-shop-clearance-dubai` and ART-445 `garden-centre-and-plant-nursery-clearance-dubai`, added as Published Keywords rows #201–#203.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 442 existing articles. "Pet shop", "aquarium shop", "print shop", "printing shop", "garden centre" and "plant nursery" had 0 hits. Rejected: toy shops (too close to `toy-recycling-and-donation-dubai` plus `retail-shop-clearance-dubai`), physiotherapy clinics (too close to `clinic-furniture-disposal-dubai`) and coffee shops (too close to `restaurant-equipment-removal-dubai`).
+  - **Distinct intent:** ART-443 owns pet shops with an animals-first rule; single tanks and grooming areas keep their own guides. ART-444 owns print businesses; single office machines stay with `printer-and-photocopier-disposal-dubai`. ART-445 owns garden centres and nurseries; pots and florist counters keep their own guides.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 700→703, published 442→445, remaining unchanged at 258, completion 63.1%→63.3%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3355,6 +3361,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 198 | phone repair shop clearance dubai | Cluster 05 | Published (added 2026-12-16 as ART-440 `phone-repair-shop-clearance-dubai`; owns phone repair shops: customer devices, batteries, data, parts and e-waste) |
 | 199 | bicycle shop clearance dubai | Cluster 05 | Published (added 2026-12-16 as ART-441 `bicycle-shop-clearance-dubai`; owns bike shops: customer bikes, e-bike batteries, workshop equipment and scrap metal) |
 | 200 | tailor shop clearance dubai | Cluster 05 | Published (added 2026-12-16 as ART-442 `tailor-shop-clearance-dubai`; owns tailor shops: customer orders, fabric, industrial machines and fittings) |
+| 201 | pet shop clearance dubai | Cluster 05 | Published (added 2026-12-17 as ART-443 `pet-shop-clearance-dubai`; owns pet shops: animals rehomed first, tanks, cages, food and medicines) |
+| 202 | print shop clearance dubai | Cluster 05 | Published (added 2026-12-17 as ART-444 `print-shop-clearance-dubai`; owns print shops: leased machines, customer files, ink, chemicals and paper stock) |
+| 203 | garden centre and plant nursery clearance dubai | Cluster 05 | Published (added 2026-12-17 as ART-445 `garden-centre-and-plant-nursery-clearance-dubai`; owns garden centres: plants, pots, soil, green waste and benches) |
 
 ---
 
