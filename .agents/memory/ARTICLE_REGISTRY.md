@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 445               |
-| Published Articles                                         | 445               |
+| Total Articles                                             | 448               |
+| Published Articles                                         | 448               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -495,6 +495,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-443 | pet shop clearance dubai | pet-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-17 | 2026-12-17 | 634 |
 | ART-444 | print shop clearance dubai | print-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-17 | 2026-12-17 | 641 |
 | ART-445 | garden centre and plant nursery clearance dubai | garden-centre-and-plant-nursery-clearance-dubai | C05 (supplementary) | Published | 2026-12-17 | 2026-12-17 | 669 |
+| ART-446 | car repair workshop clearance dubai | car-repair-workshop-clearance-dubai | C05 (supplementary) | Published | 2026-12-18 | 2026-12-18 | 777 |
+| ART-447 | second-hand furniture shop clearance dubai | second-hand-furniture-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-18 | 2026-12-18 | 778 |
+| ART-448 | music school clearance dubai | music-school-clearance-dubai | C05 (supplementary) | Published | 2026-12-18 | 2026-12-18 | 728 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14000,6 +14003,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-445 Inline | Stacked orange plastic plant pots | Priority 2, Pexels `37397141` | `public/blog/garden-centre-and-plant-nursery-clearance-dubai-stacked-pots.webp` | Stack of orange plastic plant pots lying on its side next to a single numbered pot on dark soil | `garden-centre-and-plant-nursery-clearance-dubai-stacked-pots.webp` |
 
 **QA Gate Result (§42) — ART-443/444/445:** see the 2026-12-17 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-446 — car-repair-workshop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | car repair workshop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/car-repair-workshop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-18 |
+| Last Updated Date | 2026-12-18 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/car-repair-workshop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("car workshop", "auto repair", "garage workshop" and "workshop clearance" had 0 hits). Owns car repair workshops and garages: customer vehicles returned first, used oil, coolant and oily waste to a licensed waste oil collector, gas cylinders back to suppliers, fixed vehicle lifts disconnected by the supplier or a contractor, tyres, batteries and scrap metal routes, and tool resale. Tyres stay with `how-to-dispose-of-tyres-legally-in-dubai`; single toolboxes with `toolbox-and-hand-tool-disposal-dubai`. |
+
+### ART-447 — second-hand-furniture-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | second-hand furniture shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/second-hand-furniture-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-18 |
+| Last Updated Date | 2026-12-18 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/second-hand-furniture-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("second-hand furniture shop" and "used furniture shop" had 0 hits; "second-hand shop" appears once, in a flat-pack H2 about donations). Owns the shop owner's closure: staged sell-down, trade buyers taking a bulk lot, consignment pieces returned with written notice, donations, a stock-condition routing table, pest checks on upholstered stock and freestanding fittings. Donating household furniture stays with `house-clearance-charity-donation-dubai` and `donating-decluttered-items-dubai`; general shops with `retail-shop-clearance-dubai`. |
+
+### ART-448 — music-school-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | music school clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/music-school-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-18 |
+| Last Updated Date | 2026-12-18 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/music-school-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("music school", "recording studio" and "rehearsal studio" had 0 hits). Owns music schools and academies: rented and student-owned instruments returned first, selling and donating school stock, pianos to specialist movers, amps, keyboards and PA gear by working/broken route, wiping studio computers, practice room and theory classroom furniture, and freestanding vs. built-in acoustic panelling (fit-out contractor). Single instruments stay with `musical-instrument-disposal-dubai`; pianos with `piano-removal-dubai`; classrooms with `tuition-and-training-centre-clearance-dubai`. |
+
+**Images — ART-446/447/448 (2026-12-18):** Six images total (1 featured + 1 inline per article). **Tier used: neither generation nor new stock.** The site owner instructed at the start of the session: "do not outsource the images ,use the images from available resources", the same standing owner override recorded for earlier local-reuse batches. No image-generation tool was used and nothing was downloaded. Each file was **re-encoded** via `sharp` from an existing `public/blog/` image (centre crop of 94% width at 16:9, resized to 1280×720, WebP q84), so the bytes differ from the source but the photograph is a reuse. Sources were picked from images not previously used as an override source (pool script: a file counts as used if any registry line naming it also names another slug's `.webp`), and every crop was viewed on a contact sheet before use. Rejected: `speaker-and-audio-system-disposal-dubai-featured` (a home living room with a skyline view, wrong setting for a music school). The ART-448 featured photo shows small instrument maker names on the keyboard and drum, already live on ART-431 and judged incidental. **Six more override assets are now outstanding**; replace them with unique originals when image generation is available.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-446 Featured | Mechanic lifting a tyre by a tyre changer | Override re-encode of local `how-to-dispose-of-tyres-legally-in-dubai-workshop.webp` | `public/blog/car-repair-workshop-clearance-dubai-featured.webp` | Mechanic in blue coveralls lifting a used car tyre beside a tyre changing machine in a workshop, with a car raised on a lift in the background | `car-repair-workshop-clearance-dubai-featured.webp` |
+| ART-446 Inline | Red toolbox with hand tools laid out | Override re-encode of local `toolbox-and-hand-tool-disposal-dubai-featured.webp` | `public/blog/car-repair-workshop-clearance-dubai-hand-tools.webp` | Open red metal toolbox with two drawers on a tiled floor, with screwdrivers, spanners, pliers, a hammer, a tape measure and a hand saw laid out in a row in front of it | `car-repair-workshop-clearance-dubai-hand-tools.webp` |
+| ART-447 Featured | Leather chair and clothes rail outside a second-hand shop | Override re-encode of local `furniture-disposal-dubai-donate-secondhand.webp` | `public/blog/second-hand-furniture-shop-clearance-dubai-featured.webp` | Black leather office chair standing outside a second-hand shop beside a rail of hanging jackets and jumpers, with a trolley of boxes and a glass shopfront behind | `second-hand-furniture-shop-clearance-dubai-featured.webp` |
+| ART-447 Inline | Price-tagged office chairs through a shop window | Override re-encode of local `selling-used-office-furniture-dubai-featured.webp` | `public/blog/second-hand-furniture-shop-clearance-dubai-price-tagged-chairs.webp` | Two office chairs with mesh backs and white seats seen through a reflective shop window, with a paper price tag hanging from the armrest of the nearer chair | `second-hand-furniture-shop-clearance-dubai-price-tagged-chairs.webp` |
+| ART-448 Featured | Band rehearsing with keyboard, drums and speakers | Override re-encode of local `musical-instrument-disposal-dubai-band-rehearsal.webp` | `public/blog/music-school-clearance-dubai-featured.webp` | Band rehearsing in a room with string lights, a red stage keyboard on a stand, a drum kit behind a clear screen, a bass guitar and speakers on tall tripods | `music-school-clearance-dubai-featured.webp` |
+| ART-448 Inline | Empty classroom with white desks | Override re-encode of local `donate-old-office-furniture-dubai-classroom-desks.webp` | `public/blog/music-school-clearance-dubai-theory-classroom.webp` | Empty classroom with rows of white desks on grey metal frames and pale wooden chairs on a tiled floor against an olive green wall | `music-school-clearance-dubai-theory-classroom.webp` |
+
+**QA Gate Result (§42) — ART-446/447/448:** see the 2026-12-18 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

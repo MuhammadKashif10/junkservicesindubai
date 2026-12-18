@@ -34366,10 +34366,657 @@ export const gardenCentreAndPlantNurseryClearanceDubai: BlogPost = {
   ],
 };
 
+export const carRepairWorkshopClearanceDubai: BlogPost = {
+  slug: "car-repair-workshop-clearance-dubai",
+  title: "Car Repair Workshop Clearance Dubai: Oil, Tyres, Parts and Tools",
+  excerpt:
+    "How to clear a Dubai car repair workshop or garage at closure or relocation: customer vehicles out first, fluids to licensed collectors, tyres, batteries and scrap parts, then tools, racking and benches.",
+  seoTitle: "Car Workshop Clearance Dubai | Oil, Tyres and Parts",
+  seoDescription:
+    "Closing or moving a Dubai car workshop? Send used oil to a licensed collector, return tyres and batteries, sell scrap metal, then book one pickup for the rest.",
+  featuredImage: "/blog/car-repair-workshop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Mechanic in blue coveralls lifting a used car tyre beside a tyre changing machine in a workshop, with a car raised on a lift in the background",
+  category: "Commercial Junk Removal",
+  tags: [
+    "car workshop clearance Dubai",
+    "garage closure clear-out",
+    "auto repair shop clearance",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-18",
+  updatedAt: "2026-12-18",
+  intro:
+    "This guide explains how to clear a car repair workshop or garage in Dubai when it closes, downsizes or moves to a new unit. It covers what has to leave before a clearance crew arrives, where used oil, tyres, batteries and scrap parts go, and how tools, racking, benches and office furniture are collected from an industrial unit.",
+  quickAnswer:
+    "To clear a car repair workshop in Dubai, return every customer vehicle first, then send used oil, coolant and other fluids to a licensed waste oil collector. Return tyres and batteries to suppliers or recyclers, sell scrap metal and usable tools, and book one collection for racking, benches, cabinets and general workshop junk.",
+  body: [
+    { kind: "h2", text: "What Has to Leave Before the Clearance" },
+    {
+      kind: "p",
+      spans: [
+        "A workshop clearance starts with the things a junk crew should never handle. Customer cars, fluids and gas cylinders all need their own exit, and each one takes longer to arrange than people expect.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Return every customer vehicle and settle any part-finished jobs.",
+        "Book a licensed waste oil collector for engine oil, gear oil, coolant and brake fluid.",
+        "Return welding gas and refrigerant cylinders to the supplier that filled them.",
+        "Ask the lift supplier or a contractor to disconnect any vehicle lift bolted to the floor.",
+        "Wipe customer records from diagnostic laptops and the front office computer.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Workshops in areas such as Al Quoz and Ras Al Khor usually produce used oil every week, so most already have a collector. Ask that collector for a final pickup that empties every drum and drain tank, including the waste in the parts washer.",
+      ],
+    },
+    { kind: "h2", text: "Where Fluids, Tyres, Batteries and Scrap Go" },
+    {
+      kind: "table",
+      headers: ["Item", "Route", "Who arranges it"],
+      rows: [
+        ["Used oil, coolant, brake fluid", "Licensed waste oil collector", "The workshop"],
+        ["Oily rags, filters, absorbent", "Sealed drums for the same collector", "The workshop"],
+        ["Old tyres", "Tyre supplier take-back or a tyre recycler", "The workshop or the crew"],
+        ["Lead-acid batteries", "Battery supplier or a scrap buyer", "The workshop"],
+        ["Brake discs, exhausts, scrap parts", "Scrap metal dealer", "The workshop or the crew"],
+        ["Racking, benches, cabinets, chairs", "Resale, recycling or general collection", "The crew"],
+      ],
+      caption: "Fluids and batteries stay with licensed routes; the crew takes the dry, emptied equipment.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tyres pile up faster than any other item in a closing workshop. Our ",
+        { text: "guide to disposing of tyres legally", href: "/blog/how-to-dispose-of-tyres-legally-in-dubai" },
+        " explains the take-back route, and loose scrap follows our ",
+        { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Batteries need care even when they look dead. Store them upright on a dry floor, away from the general pile, and read our ",
+        { text: "battery disposal guide", href: "/blog/battery-disposal-dubai" },
+        " before anyone stacks them.",
+      ],
+    },
+    { kind: "h2", text: "Selling Tools and Workshop Equipment" },
+    {
+      kind: "p",
+      spans: [
+        "Hand tools, jacks, axle stands, compressors and diagnostic kit hold their value well. Other workshops, mobile mechanics and car enthusiasts buy them, so list them a few weeks before the closing date.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/car-repair-workshop-clearance-dubai-hand-tools.webp",
+      alt: "Open red metal toolbox with two drawers on a tiled floor, with screwdrivers, spanners, pliers, a hammer, a tape measure and a hand saw laid out in a row in front of it",
+      caption: "Complete, clean tool sets sell far faster than loose tools in a bucket.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Group tools into complete sets before listing them.",
+        "Drain compressors and release the pressure before anyone moves them.",
+        "Keep chargers and cables with the diagnostic tools they belong to.",
+        "Cover saw blades and sharp edges before tools go into boxes.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Tools that will not sell can follow our ",
+        { text: "toolbox and hand tool disposal guide", href: "/blog/toolbox-and-hand-tool-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "What the Crew Collects" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Workshop fittings",
+          text: "Freestanding metal racking, workbenches, tool cabinets, parts bins, lockers and drained, cleaned parts washers.",
+        },
+        {
+          label: "Front office",
+          text: "Reception counters that are not built in, waiting-area chairs, desks, filing cabinets and wiped computers.",
+        },
+        {
+          label: "Not collected",
+          text: "Fluids, oily waste, gas cylinders, anything still holding fuel, and vehicle lifts still fixed to the floor.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Racking is the bulkiest part of most loads. Our ",
+        { text: "metal shelving removal guide", href: "/blog/metal-shelving-removal-dubai" },
+        " explains how it is broken down for the vehicle.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection Day" },
+    {
+      kind: "p",
+      spans: [
+        "Many workshops sit in industrial and mixed-use areas such as ",
+        { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" },
+        ", ",
+        { text: "Motor City", href: "/areas/motor-city" },
+        " and ",
+        { text: "Dubai South", href: "/areas/dubai-south" },
+        ". Wide roller doors make loading easy, but a shared yard can still block access, so tell neighbours which day the vehicle is coming.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Degrease the floor around the bays before the crew arrives, since oil makes heavy items slippery to carry. Then send photos of the racking, benches and cabinets when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return every customer vehicle before any clearance begins.",
+    "Send used oil, coolant and oily waste to a licensed waste oil collector.",
+    "Return gas cylinders to the supplier and have fixed lifts disconnected first.",
+    "Sell tools and scrap metal; they often cover part of the clearance cost.",
+    "Book the crew for dry, emptied racking, benches, cabinets and office furniture.",
+  ],
+  faqs: [
+    {
+      q: "Will a junk removal crew take used engine oil from a workshop?",
+      a: "No. Used oil, coolant and brake fluid must go to a licensed waste oil collector. The crew collects equipment and fittings once every drum and tank has been emptied.",
+    },
+    {
+      q: "What should a closing garage do with its vehicle lifts?",
+      a: "A lift bolted to the floor needs the supplier or a contractor to disconnect and lower it safely. Once it is free-standing and drained, a used lift can often be sold to another workshop.",
+    },
+    {
+      q: "Are old car batteries worth anything when a workshop closes?",
+      a: "Often yes. Lead-acid batteries have scrap value, and battery suppliers and scrap buyers will usually take them. Keep them upright and away from general waste until they are collected.",
+    },
+    {
+      q: "Can tools and diagnostic equipment be sold before the clearance?",
+      a: "Yes. Complete tool sets, jacks, compressors and diagnostic kits sell well to other workshops and mobile mechanics. List them a few weeks before the closing date to give buyers time.",
+    },
+    {
+      q: "Does a workshop floor need cleaning before collection?",
+      a: "It helps. Degreasing the floor around the bays makes carrying heavy racking and benches safer, and it is usually part of handing the unit back to the landlord anyway.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A workshop clearance goes smoothly when the licensed routes come first. Once the cars, fluids and cylinders have gone, the rest of the unit is ordinary heavy equipment that one well-planned collection can clear.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the racking, benches and cabinets once the fluids have gone, then WhatsApp Us or Call Now. We will send a vehicle sized for the load and a crew ready for heavy metal fittings.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+    { anchor: "Motor City", slug: "motor-city" },
+    { anchor: "Dubai South", slug: "dubai-south" },
+  ],
+  relatedArticles: [
+    "how-to-dispose-of-tyres-legally-in-dubai",
+    "scrap-metal-removal-dubai",
+    "toolbox-and-hand-tool-disposal-dubai",
+  ],
+};
+
+export const secondHandFurnitureShopClearanceDubai: BlogPost = {
+  slug: "second-hand-furniture-shop-clearance-dubai",
+  title: "Second-Hand Furniture Shop Clearance Dubai: Unsold Stock and Fittings",
+  excerpt:
+    "How to clear a Dubai second-hand or used furniture shop at closure or relocation: selling down stock, trade buyers, consignment items, donations, and what to do with the pieces nobody will buy.",
+  seoTitle: "Second-Hand Furniture Shop Clearance Dubai | Stock Guide",
+  seoDescription:
+    "Closing a used furniture shop in Dubai? Sell down stock, offer the rest to trade buyers, return consignment pieces, donate what you can, then clear the rest.",
+  featuredImage: "/blog/second-hand-furniture-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Black leather office chair standing outside a second-hand shop beside a rail of hanging jackets and jumpers, with a trolley of boxes and a glass shopfront behind",
+  category: "Commercial Junk Removal",
+  tags: [
+    "second-hand furniture shop clearance Dubai",
+    "used furniture shop closing",
+    "unsold furniture stock",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-18",
+  updatedAt: "2026-12-18",
+  intro:
+    "This guide explains how to clear a second-hand or used furniture shop in Dubai when it closes, moves or shrinks to a smaller unit. It covers how to sell down stock, which pieces trade buyers and charities will take, how to handle items held on consignment, and how the pieces nobody wants are collected along with shelving and fittings.",
+  quickAnswer:
+    "To clear a second-hand furniture shop in Dubai, run a sell-down period first, then offer the remaining stock to other dealers as a bulk lot. Return consignment pieces to their owners, donate clean usable items, and book one collection for broken, stained or unsellable furniture, shelving and fittings once the sorting is finished.",
+  body: [
+    { kind: "h2", text: "Start With a Sell-Down Period" },
+    {
+      kind: "p",
+      spans: [
+        "The cheapest clearance is the stock that leaves with a buyer. Give yourself four to six weeks if the lease allows, and lower prices in steps so the best pieces go first and the slow sellers still move.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/second-hand-furniture-shop-clearance-dubai-price-tagged-chairs.webp",
+      alt: "Two office chairs with mesh backs and white seats seen through a reflective shop window, with a paper price tag hanging from the armrest of the nearer chair",
+      caption: "Clear price tags and staged reductions move most stock before the final week.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Announce the closing date in the shop and on your listings.",
+        "Cut prices in steps, for example every week or ten days.",
+        "Offer delivery deals on bulky pieces such as wardrobes and dining sets.",
+        "Stop buying new stock as soon as the closing date is fixed.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Dubai's constant turnover of residents keeps demand for used furniture high, especially around the summer moving season. A shop closing in May or June often sells more stock than one closing in the quiet weeks of mid-summer.",
+      ],
+    },
+    { kind: "h2", text: "Trade Buyers, Consignment Stock and Donations" },
+    {
+      kind: "p",
+      spans: [
+        "Other dealers will often buy what is left as one lot. The price per piece is low, but a single trade sale can empty half the shop in a day, which saves rent and labour.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Pieces held on consignment still belong to their owners. Contact each consignor in writing, give a clear collection deadline and keep a record of every piece returned or sold.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Clean, sound items that will not sell can go to charities. Our ",
+        { text: "guide to house clearance charity donations", href: "/blog/house-clearance-charity-donation-dubai" },
+        " explains what charities usually accept and why condition matters.",
+      ],
+    },
+    { kind: "h2", text: "Sorting What Is Left" },
+    {
+      kind: "table",
+      headers: ["Stock condition", "Best route", "Notes"],
+      rows: [
+        ["Good, desirable pieces", "Sell-down or trade buyer", "Price to move in the final weeks"],
+        ["Sound but dated", "Trade lot or charity", "Solid wood moves more easily than laminate"],
+        ["Consignment items", "Return to the owner", "Written notice and a signed record"],
+        ["Stained or torn upholstery", "Disposal", "Charities rarely accept it"],
+        ["Broken or incomplete pieces", "Disposal or recycling", "Metal frames can be recycled"],
+      ],
+      caption: "Sort every piece into one route before booking the final collection.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Flat-pack stock is the hardest to place, because it rarely survives a second assembly. Our ",
+        { text: "flat-pack furniture disposal guide", href: "/blog/flat-pack-furniture-disposal-dubai" },
+        " explains why, and old pieces that may have real value are covered in our ",
+        { text: "antique furniture valuation guide", href: "/blog/antique-furniture-disposal-and-valuation-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "What the Crew Collects" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Unsold stock",
+          text: "Sofas, beds, wardrobes, tables, chairs and cabinets that did not sell, plus broken and incomplete pieces.",
+        },
+        {
+          label: "Shop fittings",
+          text: "Freestanding shelving, clothing rails, display tables, counters that are not built in and storage racks.",
+        },
+        {
+          label: "Not collected",
+          text: "Consignment pieces not yet released by their owners, built-in counters and fixed signage.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Upholstered stock that has sat in a hot warehouse unit should be checked for pests before it moves. Wrap or bag mattresses and fabric sofas so they do not spread anything during loading. Our ",
+        { text: "sofa removal service", href: "/services/sofa-removal-dubai" },
+        " handles single pieces between larger clearances.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Final Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Many used furniture dealers trade from warehouse units in areas such as ",
+        { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" },
+        ", while smaller shops sit in community retail near ",
+        { text: "JVC", href: "/areas/jvc" },
+        " and ",
+        { text: "Al Furjan", href: "/areas/al-furjan" },
+        ". Confirm loading bay times with the landlord or centre management before you book.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Finish the sell-down, trade sale and donation pickups first.",
+        "Confirm every consignment piece has been collected or released in writing.",
+        "Move everything for disposal to one area near the door or loading bay.",
+        "Empty drawers and cabinets, and bag mattresses and fabric sofas.",
+        "Book the loading slot and the collection for the same day.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the disposal area when you ",
+        { text: "book a furniture removal pickup", href: "/services/furniture-removal-dubai" },
+        ". A photo of each room or aisle is enough to size the vehicle.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Run a four to six week sell-down with staged price cuts.",
+    "Offer remaining stock to other dealers as one bulk lot.",
+    "Return consignment pieces with written notice and a signed record.",
+    "Donate clean, sound items; dispose of stained upholstery and broken pieces.",
+    "Book one collection for unsold stock and freestanding fittings once sorting is done.",
+  ],
+  faqs: [
+    {
+      q: "How long should a used furniture shop allow for a closing sale?",
+      a: "Four to six weeks works for most shops, if the lease allows it. Staged price cuts over that time move the best stock first and still clear slower pieces before the final week.",
+    },
+    {
+      q: "Will other dealers buy a closing shop's leftover stock?",
+      a: "Often yes, as a single bulk lot. The price per piece is low, but one trade sale can clear a large part of the shop quickly and save rent and labour.",
+    },
+    {
+      q: "What happens to consignment furniture when a shop closes?",
+      a: "Consignment pieces still belong to their owners. Contact each one in writing with a clear collection deadline, and keep a signed record of every item returned or sold.",
+    },
+    {
+      q: "Will charities take unsold stock from a furniture shop?",
+      a: "Charities usually accept clean, sound furniture in good condition. They rarely take stained or torn upholstery, broken pieces or flat-pack that has been assembled more than once.",
+    },
+    {
+      q: "Can shelving and clothing rails go in the same collection as unsold furniture?",
+      a: "Yes. Freestanding shelving, rails, display tables and loose counters can all go in one collection with the unsold stock. Built-in counters and fixed signage are not included.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A used furniture shop clearance is mostly a sales problem until the last few days. The more stock you sell, trade or donate first, the smaller and cheaper the final collection becomes.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Once your sell-down and donations are finished, send photos of what is left and WhatsApp Us or Call Now. We will plan a collection around your loading bay and closing date.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+  ],
+  relatedArticles: [
+    "retail-shop-clearance-dubai",
+    "house-clearance-charity-donation-dubai",
+    "flat-pack-furniture-disposal-dubai",
+  ],
+};
+
+export const musicSchoolClearanceDubai: BlogPost = {
+  slug: "music-school-clearance-dubai",
+  title: "Music School Clearance Dubai: Instruments, Practice Rooms and Fittings",
+  excerpt:
+    "How to clear a Dubai music school or academy at closure or relocation: rental instruments returned first, pianos and drum kits, amps and PA systems, practice room fittings and classroom furniture.",
+  seoTitle: "Music School Clearance Dubai | Instruments and Rooms",
+  seoDescription:
+    "Clearing a Dubai music school? Return rental instruments, sell or donate the rest, book piano movers, send amps to e-waste, then clear practice room furniture.",
+  featuredImage: "/blog/music-school-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Band rehearsing in a room with string lights, a red stage keyboard on a stand, a drum kit behind a clear screen, a bass guitar and speakers on tall tripods",
+  category: "Commercial Junk Removal",
+  tags: [
+    "music school clearance Dubai",
+    "music academy closing",
+    "practice room clear-out",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-18",
+  updatedAt: "2026-12-18",
+  intro:
+    "This guide explains how to clear a music school or academy in Dubai when it closes, merges or moves premises. It covers what happens to rented and student-owned instruments, how pianos, drum kits and amplifiers are handled, and how practice room fittings, theory classroom furniture and reception areas are collected.",
+  quickAnswer:
+    "To clear a music school in Dubai, return every rented and student-owned instrument first, then sell or donate the school's own instruments. Book specialist movers for pianos, send broken amps, keyboards and PA gear to e-waste recycling, and arrange one collection for practice room furniture, music stands, classroom desks and reception fittings.",
+  body: [
+    { kind: "h2", text: "Return Rented and Student Instruments First" },
+    {
+      kind: "p",
+      spans: [
+        "Many music schools rent instruments to students or hold instruments that students leave between lessons. Every one of those has to go back to its owner before anything else is sorted.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "List every instrument in the building and mark who owns it.",
+        "Contact families about student instruments and rental returns, with a clear deadline.",
+        "Return instruments on loan from suppliers or other schools.",
+        "Keep signed records of every instrument handed back.",
+        "Only then sort the school's own stock into sell, donate and dispose.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Term dates matter here. A school closing in July, when many families leave Dubai for the summer, should start this list in the spring, before students scatter.",
+      ],
+    },
+    { kind: "h2", text: "Selling and Donating the School's Instruments" },
+    {
+      kind: "p",
+      spans: [
+        "Playable guitars, keyboards, violins, drum kits and wind instruments sell well to teachers, other schools and parents of beginners. Instruments that are worth less than the effort of listing them are welcome at many schools and community music groups.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Tune, clean and photograph each instrument before listing it.",
+        "Sell cases, stands and spare strings with the instruments they fit.",
+        "Offer classroom sets, such as a run of ukuleles or keyboards, as one lot.",
+        "Give donation groups a clear pickup date so nothing is left behind.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "musical instrument disposal guide", href: "/blog/musical-instrument-disposal-dubai" },
+        " covers condition checks and donation routes for single instruments. Pianos need specialist movers, and our ",
+        { text: "piano removal guide", href: "/blog/piano-removal-dubai" },
+        " explains why a general crew does not carry them.",
+      ],
+    },
+    { kind: "h2", text: "Amps, Keyboards and PA Systems" },
+    {
+      kind: "table",
+      headers: ["Item", "If it works", "If it is broken"],
+      rows: [
+        ["Guitar and bass amplifiers", "Sell to players or other schools", "E-waste recycling"],
+        ["Digital pianos and keyboards", "Sell or donate", "E-waste recycling"],
+        ["PA speakers, mixers and microphones", "Sell to venues or teachers", "E-waste recycling"],
+        ["Recording computers and interfaces", "Wipe, then sell", "Wipe, then e-waste recycling"],
+        ["Cables and stands", "Bundle with the gear they belong to", "Metal stands recycled"],
+      ],
+      caption: "Electrical gear never goes in general waste, even when it no longer works.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Student records, recordings and lesson notes often sit on studio computers. Wipe them before any machine leaves the building. Speakers and mixers follow our ",
+        { text: "speaker and audio system disposal guide", href: "/blog/speaker-and-audio-system-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Practice Rooms and Theory Classrooms" },
+    {
+      kind: "p",
+      spans: [
+        "Once the instruments have gone, a music school looks much like a small training centre. Practice rooms hold chairs, music stands and storage, while theory rooms hold desks, chairs and whiteboards.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/music-school-clearance-dubai-theory-classroom.webp",
+      alt: "Empty classroom with rows of white desks on grey metal frames and pale wooden chairs on a tiled floor against an olive green wall",
+      caption: "Theory rooms clear like any classroom once the instruments have left.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Collected",
+          text: "Chairs, stools, music stands, desks, whiteboards on stands, storage cabinets, instrument racks, freestanding acoustic panels and reception furniture.",
+        },
+        {
+          label: "Not collected",
+          text: "Soundproofing built into walls and ceilings, fixed booths and anything the landlord's fit-out terms require a contractor to remove.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Classroom furniture is handled as in our ",
+        { text: "tuition and training centre clearance guide", href: "/blog/tuition-and-training-centre-clearance-dubai" },
+        ". Check your lease before the collection, because fixed acoustic work is usually part of the handover terms rather than the clearance.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Music schools often rent units in community centres and low-rise offices near family areas such as ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        ", ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        ". Book the service lift and loading time with building management, and avoid weekday afternoons when other tenants are busiest.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of each room once the instruments have gone, then ",
+        { text: "book a junk removal pickup", href: "/services/junk-removal-dubai" },
+        " for the furniture and fittings.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return rented and student-owned instruments before sorting anything else.",
+    "Sell or donate the school's playable instruments to teachers, schools and parents.",
+    "Book specialist movers for pianos; a general crew does not carry them.",
+    "Send broken amps, keyboards and PA gear to e-waste recycling.",
+    "Wipe studio computers before they leave the building.",
+  ],
+  faqs: [
+    {
+      q: "What should a closing music school do with rented instruments?",
+      a: "Return every rented instrument to its owner or supplier first, with a signed record. Contact families about student-owned instruments with a clear deadline before any clearance is booked.",
+    },
+    {
+      q: "Can a clearance crew move a music school's pianos?",
+      a: "Pianos need specialist piano movers because of their weight and the risk of damage on stairs and in lifts. A general crew collects the rest of the school's furniture and fittings.",
+    },
+    {
+      q: "Where do broken amplifiers and keyboards go?",
+      a: "Broken amps, digital keyboards and PA equipment go to e-waste recycling. They should never go in general waste, even when they no longer work.",
+    },
+    {
+      q: "Is acoustic panelling removed during a music school clearance?",
+      a: "Freestanding acoustic panels and screens can be collected. Soundproofing built into walls and ceilings is part of the fit-out and is removed by a contractor under the lease terms.",
+    },
+    {
+      q: "Who would buy a music school's used instruments?",
+      a: "Private teachers, other music schools and parents of beginner students are the usual buyers. Instruments worth too little to list are often welcome at schools and community music groups.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A music school clearance is mostly about instruments, and most of them have an owner or a buyer. Once they have gone, the practice rooms and classrooms clear in a single collection.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "Send photos of the practice rooms and classrooms once the instruments have left, then WhatsApp Us or Call Now. We will schedule a collection that fits your building's lift and loading times.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "JLT", slug: "jlt" },
+  ],
+  relatedArticles: [
+    "musical-instrument-disposal-dubai",
+    "piano-removal-dubai",
+    "tuition-and-training-centre-clearance-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
   petShopClearanceDubai,
   printShopClearanceDubai,
   gardenCentreAndPlantNurseryClearanceDubai,
+  carRepairWorkshopClearanceDubai,
+  secondHandFurnitureShopClearanceDubai,
+  musicSchoolClearanceDubai,
   phoneRepairShopClearanceDubai,
   bicycleShopClearanceDubai,
   tailorShopClearanceDubai,

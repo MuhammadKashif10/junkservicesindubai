@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 703                                                                                                |
-| Published                                                | 445                                                                                                |
+| Total tracked keywords                                   | 706                                                                                                |
+| Published                                                | 448                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 63.3%                                                                                              |
+| Completion percentage                                    | 63.5%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 445 ÷ 703. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-17.
+Completion % = Published ÷ (Published + Remaining) = 448 ÷ 706. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-18.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3036,6 +3036,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 700→703, published 442→445, remaining unchanged at 258, completion 63.1%→63.3%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-18** — Published supplementary ART-446 `car-repair-workshop-clearance-dubai`, ART-447 `second-hand-furniture-shop-clearance-dubai` and ART-448 `music-school-clearance-dubai`, added as Published Keywords rows #204–#206.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 445 existing articles plus the service and area files. "Car workshop", "auto repair", "garage workshop", "workshop clearance", "second-hand furniture shop", "used furniture shop", "music school", "recording studio" and "rehearsal studio" had 0 hits. Because the owner asked for images from available resources, topics were chosen to fit the existing image pool first. Rejected: library clearance (a "home library clearance Dubai" tag already exists and the only library images sit on `bookshelf-removal-dubai`), café clearance (previously rejected as too close to `restaurant-equipment-removal-dubai`) and hardware stores (no shop-floor image in the pool).
+  - **Distinct intent:** ART-446 owns car workshops with licensed routes for fluids and cylinders; tyres and toolboxes keep their own guides. ART-447 owns the closing shop owner's stock problem; household donation stays with the charity donation guides. ART-448 owns music schools; single instruments, pianos and classrooms keep their own guides.
+  - **Images:** exactly 2 per article, 6 total, re-encoded via `sharp` from existing `public/blog/` images under the owner's "use the images from available resources" instruction (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 703→706, published 445→448, remaining unchanged at 258, completion 63.3%→63.5%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3364,6 +3370,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 201 | pet shop clearance dubai | Cluster 05 | Published (added 2026-12-17 as ART-443 `pet-shop-clearance-dubai`; owns pet shops: animals rehomed first, tanks, cages, food and medicines) |
 | 202 | print shop clearance dubai | Cluster 05 | Published (added 2026-12-17 as ART-444 `print-shop-clearance-dubai`; owns print shops: leased machines, customer files, ink, chemicals and paper stock) |
 | 203 | garden centre and plant nursery clearance dubai | Cluster 05 | Published (added 2026-12-17 as ART-445 `garden-centre-and-plant-nursery-clearance-dubai`; owns garden centres: plants, pots, soil, green waste and benches) |
+| 204 | car repair workshop clearance dubai | Cluster 05 | Published (added 2026-12-18 as ART-446 `car-repair-workshop-clearance-dubai`; owns car workshops: vehicles out first, used oil to licensed collectors, tyres, batteries, scrap and tools) |
+| 205 | second-hand furniture shop clearance dubai | Cluster 05 | Published (added 2026-12-18 as ART-447 `second-hand-furniture-shop-clearance-dubai`; owns used furniture shop closures: sell-down, trade lots, consignment returns and unsold stock) |
+| 206 | music school clearance dubai | Cluster 05 | Published (added 2026-12-18 as ART-448 `music-school-clearance-dubai`; owns music schools: rental instruments returned first, pianos, amps and PA gear, practice rooms) |
 
 ---
 
