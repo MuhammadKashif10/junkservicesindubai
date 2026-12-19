@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 448               |
-| Published Articles                                         | 448               |
+| Total Articles                                             | 450               |
+| Published Articles                                         | 450               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -498,6 +498,8 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-446 | car repair workshop clearance dubai | car-repair-workshop-clearance-dubai | C05 (supplementary) | Published | 2026-12-18 | 2026-12-18 | 777 |
 | ART-447 | second-hand furniture shop clearance dubai | second-hand-furniture-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-18 | 2026-12-18 | 778 |
 | ART-448 | music school clearance dubai | music-school-clearance-dubai | C05 (supplementary) | Published | 2026-12-18 | 2026-12-18 | 728 |
+| ART-449 | call centre clearance dubai | call-centre-clearance-dubai | C05 (supplementary) | Published | 2026-12-19 | 2026-12-19 | 760 |
+| ART-450 | appliance repair shop clearance dubai | appliance-repair-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-19 | 2026-12-19 | 703 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14064,6 +14066,49 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-448 Inline | Empty classroom with white desks | Override re-encode of local `donate-old-office-furniture-dubai-classroom-desks.webp` | `public/blog/music-school-clearance-dubai-theory-classroom.webp` | Empty classroom with rows of white desks on grey metal frames and pale wooden chairs on a tiled floor against an olive green wall | `music-school-clearance-dubai-theory-classroom.webp` |
 
 **QA Gate Result (§42) — ART-446/447/448:** see the 2026-12-18 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-449 — call-centre-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | call centre clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/call-centre-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-19 |
+| Last Updated Date | 2026-12-19 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/call-centre-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("call centre", "call center" and "contact centre" had 0 hits). Owns call centres: phone queue cut-offs, call recordings, agent kit by shift, leased telephony and clearing bench desks in full runs. General offices stay with `how-to-plan-an-office-clearance-dubai`; drives with `data-destruction-office-electronics-dubai`; handsets with `desk-phone-and-landline-disposal-dubai`. |
+
+### ART-450 — appliance-repair-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | appliance repair shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/appliance-repair-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-19 |
+| Last Updated Date | 2026-12-19 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/appliance-repair-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("appliance repair shop" had 0 hits; "appliance repair" appeared twice in passing). Owns appliance repair shops: customer repairs and unclaimed machines, donor machines, spares by model, sealed refrigerant circuits, microwaves and batteries. Selling single machines stays with `where-to-sell-broken-appliances-in-dubai`; phones with `phone-repair-shop-clearance-dubai`. |
+
+**Images — ART-449/450 (2026-12-19):** Four images total (1 featured + 1 inline per article). **Tier used: neither generation nor new stock.** The owner instructed "do not outsource the images ,use the images from available resources". Each file was **re-encoded** via `sharp` from an existing `public/blog/` image (94% centre crop, 1280×720, WebP q84), so the photographs are reuses. No source had been used for an earlier override, and all crops were viewed. The microwave photo shows small maker names, already live on its source article and judged incidental. Four more override assets are outstanding for replacement.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-449 Featured | Bench desks and task chairs | Override re-encode of local `how-to-plan-an-office-clearance-dubai-workstations.webp` | `public/blog/call-centre-clearance-dubai-featured.webp` | Rows of white bench desks with grey and black mesh task chairs and under-desk drawer units in an open-plan office with tall windows | `call-centre-clearance-dubai-featured.webp` |
+| ART-449 Inline | Three tower servers | Override re-encode of local `data-destruction-office-electronics-dubai-tower-servers.webp` | `public/blog/call-centre-clearance-dubai-tower-servers.webp` | Three tower servers with perforated metal front panels standing side by side under blue lighting | `call-centre-clearance-dubai-tower-servers.webp` |
+| ART-450 Featured | Technician at a repair bench | Override re-encode of local `where-to-sell-broken-appliances-in-dubai-featured.webp` | `public/blog/appliance-repair-shop-clearance-dubai-featured.webp` | Technician in a blue t-shirt and magnifying glasses working on the open circuit board of a small round appliance at a busy repair bench | `appliance-repair-shop-clearance-dubai-featured.webp` |
+| ART-450 Inline | Stacked old microwaves | Override re-encode of local `hazardous-components-in-old-appliances-dubai-stacked-microwaves.webp` | `public/blog/appliance-repair-shop-clearance-dubai-stacked-microwaves.webp` | Old white microwave ovens and a dark countertop oven with dusty doors stacked against a wooden plank wall | `appliance-repair-shop-clearance-dubai-stacked-microwaves.webp` |
+
+**QA Gate Result (§42) — ART-449/450:** see the 2026-12-19 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

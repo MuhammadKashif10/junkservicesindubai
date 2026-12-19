@@ -7,9 +7,8 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "car-repair-workshop-clearance-dubai",
-  "second-hand-furniture-shop-clearance-dubai",
-  "music-school-clearance-dubai",
+  "call-centre-clearance-dubai",
+  "appliance-repair-shop-clearance-dubai",
 ];
 
 // Local re-encodes under the owner override (sources listed in ARTICLE_REGISTRY.md); no stock photo IDs this batch.

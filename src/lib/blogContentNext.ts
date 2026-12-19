@@ -35010,6 +35010,437 @@ export const musicSchoolClearanceDubai: BlogPost = {
   ],
 };
 
+export const callCentreClearanceDubai: BlogPost = {
+  slug: "call-centre-clearance-dubai",
+  title: "Call Centre Clearance Dubai: Workstations, Headsets and Call Data",
+  excerpt:
+    "How to clear a Dubai call centre at closure or relocation: protecting recorded calls, collecting agent kit, returning leased phones, and removing rows of bench desks floor by floor.",
+  seoTitle: "Call Centre Clearance Dubai | Desks, Headsets and Data",
+  seoDescription:
+    "Closing or moving a Dubai call centre? Secure call recordings, collect agent headsets, return leased phones, then clear bench desks and chairs in stages.",
+  featuredImage: "/blog/call-centre-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Rows of white bench desks with grey and black mesh task chairs and under-desk drawer units in an open-plan office with tall windows",
+  category: "Commercial Junk Removal",
+  tags: [
+    "call centre clearance Dubai",
+    "contact centre closing",
+    "workstation clearance",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-19",
+  updatedAt: "2026-12-19",
+  intro:
+    "This guide explains how to clear a call centre in Dubai when it closes, moves or cuts its number of seats. It covers recorded calls and customer data, headsets and phones, leased equipment, and the order for removing long runs of bench desks without stopping the agents who are still working.",
+  quickAnswer:
+    "To clear a call centre in Dubai, move phone lines and secure recorded calls first. Collect headsets and laptops from every shift, return leased equipment, and wipe or destroy data drives. Then clear workstations in blocks, starting with empty rows, and book the service lift for desks, chairs, screens and lockers.",
+  body: [
+    { kind: "h2", text: "Protect Live Lines and Call Data First" },
+    {
+      kind: "p",
+      spans: [
+        "A call centre differs from a normal office in one way: the phones may need to keep working until the final hour. Agree a cut-off time for each team with your telephony provider before anyone unplugs a desk.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Move or close each phone queue and test the new route.",
+        "Ask your compliance lead which call recordings must be kept, and for how long.",
+        "Copy the required records to their new home and check that the files open.",
+        "Wipe or destroy drives in servers, recorders and agent computers.",
+        "Mark cleared equipment so it cannot be confused with live kit.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/call-centre-clearance-dubai-tower-servers.webp",
+      alt: "Three tower servers with perforated metal front panels standing side by side under blue lighting",
+      caption: "Servers and call recorders stay put until the records are copied and the drives are dealt with.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Paper counts too. Check drawers for call notes, scripts and printed customer lists. Our ",
+        {
+          text: "guide to data destruction for office electronics",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " explains the options for drives.",
+      ],
+    },
+    { kind: "h2", text: "Collect Agent Kit Shift by Shift" },
+    {
+      kind: "p",
+      spans: [
+        "Desks are often shared across shifts, so one seat can have three users and three headsets. Collect kit at the end of each team's last shift, while the people who hold it are still in the building.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Check headsets, laptops and access cards against the asset list.",
+        "Pair each headset with its adapter or charging base.",
+        "Ask agents to empty lockers and drawers before they sign out.",
+        "Record kit held by home-based agents and set a return date.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Ear cushions and foam microphone covers wear out and are personal items, so remove them before headsets are sold or passed on. Desk handsets follow our ",
+        {
+          text: "desk phone disposal guide",
+          href: "/blog/desk-phone-and-landline-disposal-dubai",
+        },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "What to Return, Sell, Recycle or Clear" },
+    {
+      kind: "table",
+      headers: ["Item", "Check first", "Likely route"],
+      rows: [
+        ["Leased phones and computers", "Contract and serial numbers", "Back to the supplier"],
+        ["Working headsets", "Adapters present, worn pads removed", "Reuse or resale"],
+        ["Broken headsets and monitors", "Nothing on the lease list", "E-waste recycling"],
+        ["Task chairs", "Gas lift, arms and castors", "Resale, donation or collection"],
+        ["Bench desks", "Shared legs and cable trays", "Resale as full runs, or collection"],
+        ["Freestanding acoustic screens", "Stains and damaged feet", "Reuse or collection"],
+      ],
+      caption: "Check the lease list before anything is sold or loaded.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Matching furniture is the advantage here. A buyer fitting out a new floor may want forty identical chairs, so offer them as a batch. Our ",
+        {
+          text: "office furniture liquidation guide",
+          href: "/blog/office-furniture-liquidation-dubai",
+        },
+        " covers bulk sales.",
+      ],
+    },
+    { kind: "h2", text: "Clear Workstations in Blocks" },
+    {
+      kind: "p",
+      spans: [
+        "Bench desks share legs and power with their neighbours, so removing one seat can leave the next one unsupported. Clear whole runs, and move the remaining agents together before work starts.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Before the crew arrives",
+          text: "Have IT disconnect computers and a qualified electrician isolate any desk power wired into the floor or wall.",
+        },
+        {
+          label: "During the clearance",
+          text: "Take chairs and loose items first, then screens, desktops and frames. Keep fire exits and walkways open for staff.",
+        },
+        {
+          label: "Outside the collection",
+          text: "Live cabling, raised flooring, built-in partitions and fixed acoustic panels need the right contractor.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Plan the Lift, Shifts and Vehicle" },
+    {
+      kind: "p",
+      spans: [
+        "Office towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        " commonly control service lift bookings, while low-rise offices in ",
+        { text: "Dubai Internet City", href: "/areas/dubai-internet-city" },
+        " can have a shorter carry but shared loading space. Ask building management about permits, lift times and floor protection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Count seats, not rooms, when describing the job. Send the number of desks, chairs and lockers with photos of one full row when you ",
+        { text: "arrange a junk removal collection", href: "/services/junk-removal-dubai" },
+        ". If agents work nights, say which hours need to stay quiet.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Set a cut-off time for each phone queue before desks are unplugged.",
+    "Confirm which call recordings must be kept before wiping any drive.",
+    "Collect headsets and laptops at the end of each team's last shift.",
+    "Check lease lists before selling or loading phones and computers.",
+    "Remove bench desks in full runs, because neighbouring seats share legs.",
+  ],
+  faqs: [
+    {
+      q: "Can a call centre stay open while part of the floor is cleared?",
+      a: "Yes, if live teams are moved together and the empty block is separated from them. Clear full desk runs, keep exits open and schedule noisy work outside busy call hours.",
+    },
+    {
+      q: "What happens to recorded customer calls when a call centre closes?",
+      a: "The business must decide which recordings it is required to keep and move them to secure storage. Drives should be wiped or destroyed only after that copy has been checked.",
+    },
+    {
+      q: "Can used call centre headsets be passed on?",
+      a: "Working headsets can be reused once worn ear cushions and microphone covers are removed and the headset is cleaned. Broken ones belong with e-waste.",
+    },
+    {
+      q: "How do you describe a call centre clearance to a removal team?",
+      a: "Give the number of seats, chairs, lockers and screens, plus the floor level and lift details. Photos of one complete desk row show how the furniture is joined.",
+    },
+    {
+      q: "Who disconnects the power under bench desks?",
+      a: "A qualified electrician should isolate any power wired into the floor or wall. Plug-in equipment can be disconnected by your IT team before the collection.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Treat a call centre as a live phone operation first and a furniture job second. Once the queues have moved and the data is safe, matching rows of desks and chairs are straightforward to clear in blocks.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send your seat count, floor level and photos of one desk row, then WhatsApp Us or Call Now. We will plan the collection around your last shifts and the building's lift times.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+  ],
+  relatedArticles: [
+    "data-destruction-office-electronics-dubai",
+    "desk-phone-and-landline-disposal-dubai",
+    "office-furniture-liquidation-dubai",
+  ],
+};
+
+export const applianceRepairShopClearanceDubai: BlogPost = {
+  slug: "appliance-repair-shop-clearance-dubai",
+  title: "Appliance Repair Shop Clearance Dubai: Repairs, Parts and Scrap",
+  excerpt:
+    "How to clear a Dubai appliance repair shop at closure or relocation: returning customer repairs, sorting donor machines and spare parts, and handling refrigerants, batteries and microwaves safely.",
+  seoTitle: "Appliance Repair Shop Clearance Dubai | Parts & Scrap",
+  seoDescription:
+    "Closing a Dubai appliance repair shop? Return customer repairs, sort donor machines and spare parts, keep refrigerant sealed, then clear benches and racking.",
+  featuredImage: "/blog/appliance-repair-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Technician in a blue t-shirt and magnifying glasses working on the open circuit board of a small round appliance at a busy repair bench",
+  category: "Commercial Junk Removal",
+  tags: [
+    "appliance repair shop clearance Dubai",
+    "repair workshop closing",
+    "appliance spare parts disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-19",
+  updatedAt: "2026-12-19",
+  intro:
+    "This guide explains how to clear an appliance repair shop in Dubai when it closes or moves to another unit. It covers unclaimed customer repairs, machines kept for parts, boxes of spares, and the fridges, batteries and microwaves that need more care than ordinary scrap.",
+  quickAnswer:
+    "To clear an appliance repair shop in Dubai, return customer repairs first and keep a record of unclaimed items. Sort the remaining machines into working, repairable and parts-only groups. Sell useful spares by model, keep fridge and air conditioner circuits sealed, separate batteries, then book one collection for scrap appliances, benches and shelving.",
+  body: [
+    { kind: "h2", text: "Return Customer Repairs Before Anything Is Scrapped" },
+    {
+      kind: "p",
+      spans: [
+        "A broken washing machine on the shop floor could be scrap, stock or somebody's property. Match every machine to a job ticket before the first load goes out.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Stop taking new repairs and publish the last collection date.",
+        "Match each appliance to its ticket, owner and repair status.",
+        "Contact owners in writing and log each reply.",
+        "Return unfinished repairs with their loose parts bagged and labelled.",
+        "Hold disputed or unclaimed machines apart until you have advice on your terms.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Leave extra time in summer, when many Dubai residents travel and may not answer quickly. An unclaimed repair is not automatically yours to sell, so check your repair terms before disposing of it.",
+      ],
+    },
+    { kind: "h2", text: "Sort Donor Machines and Spare Parts" },
+    {
+      kind: "p",
+      spans: [
+        "Most repair shops keep dead machines for their motors, doors and control boards. Decide which parts are worth removing, then let the shells go. Stripping every machine in the final week costs more time than most parts return.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Group boards, pumps, motors and seals by brand and model number.",
+        "Label tested parts separately from parts of unknown condition.",
+        "Offer sorted boxes to other repairers as a single lot.",
+        "Ask suppliers whether unopened parts can go back.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Complete machines that do not work may still have a buyer. Our ",
+        {
+          text: "guide to selling broken appliances",
+          href: "/blog/where-to-sell-broken-appliances-in-dubai",
+        },
+        " explains what to say in a listing.",
+      ],
+    },
+    { kind: "h2", text: "Which Appliances Need Extra Care?" },
+    {
+      kind: "table",
+      headers: ["Item", "Main concern", "What to do"],
+      rows: [
+        ["Fridges, freezers and AC units", "Refrigerant in the circuit", "Keep pipes sealed and uncut"],
+        ["Microwaves", "Capacitor can hold a charge", "Leave the casing closed"],
+        ["Cordless vacuums and tools", "Lithium battery packs", "Separate packs and cover terminals"],
+        ["Washing machines", "Trapped water and a loose drum", "Drain, then secure for lifting"],
+        ["Loose circuit boards", "Electronic waste", "Box for e-waste recycling"],
+        ["Refrigerant cylinders", "Pressurised contents", "Return to the gas supplier"],
+      ],
+      caption: "Tell the collection team which machines have already been opened.",
+    },
+    {
+      kind: "image",
+      src: "/blog/appliance-repair-shop-clearance-dubai-stacked-microwaves.webp",
+      alt: "Old white microwave ovens and a dark countertop oven with dusty doors stacked against a wooden plank wall",
+      caption: "Old microwaves should stay closed, even when they have been unplugged for months.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        {
+          text: "guide to hazardous components in old appliances",
+          href: "/blog/hazardous-components-in-old-appliances-dubai",
+        },
+        " covers these parts in more detail. Solvents, adhesives and contact cleaners should stay in labelled containers and out of the junk load.",
+      ],
+    },
+    { kind: "h2", text: "What the Crew Can Collect" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Appliances",
+          text: "Released washing machines, dryers, ovens, dishwashers, fridges and small appliances, with opened machines pointed out.",
+        },
+        {
+          label: "Shop contents",
+          text: "Workbenches, stools, parts drawers, freestanding racking, counters that are not built in and flattened packaging.",
+        },
+        {
+          label: "Keep separate",
+          text: "Customer property, gas cylinders, chemicals and loose batteries. These need their own arrangements.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Empty the parts drawers before benches are lifted. Small motors and screws make a cabinet far heavier than it looks. Tall racks can be prepared using our ",
+        { text: "metal shelving removal guide", href: "/blog/metal-shelving-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Plan Access and Loading" },
+    {
+      kind: "p",
+      spans: [
+        "Repair shops range from street-level units to workshops in mixed-use districts such as ",
+        { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" },
+        ", ",
+        { text: "Dubai Production City", href: "/areas/dubai-production-city" },
+        " and ",
+        { text: "Al Furjan", href: "/areas/al-furjan" },
+        ". Measure the doorway and the gap between racks, since full-size fridges often arrived before the shelving did.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Put the heaviest machines closest to the exit and leave a clear path for a trolley. Then count them by type and send photos when you ",
+        { text: "book an appliance disposal pickup", href: "/services/appliance-disposal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Match every appliance to a job ticket before anything is scrapped.",
+    "Keep unclaimed repairs apart and check your terms before disposing of them.",
+    "Sell tested spares in boxes sorted by brand and model.",
+    "Leave fridge circuits sealed and microwave casings closed.",
+    "Keep batteries, gas cylinders and chemicals out of the main load.",
+  ],
+  faqs: [
+    {
+      q: "What should a repair shop do with appliances customers never collected?",
+      a: "Contact each owner in writing, record the attempts and store the appliance separately. Check your repair terms and take advice if needed before selling or disposing of it.",
+    },
+    {
+      q: "Can appliances with missing parts still be collected?",
+      a: "Yes, in most cases. Tell the crew which machines have been opened, bag loose parts and point out sharp edges so each one can be lifted safely.",
+    },
+    {
+      q: "Are used appliance spare parts worth selling?",
+      a: "Tested motors, pumps, doors and control boards can interest other repairers when they are labelled by model. Untested mixed parts are usually worth offering only as one lot.",
+    },
+    {
+      q: "Is it safe to strip old microwaves for scrap?",
+      a: "Not without the right training. A microwave capacitor can hold a dangerous charge after the plug is removed, so leave the casing closed and send the unit for e-waste recycling.",
+    },
+    {
+      q: "Should refrigerant be released before a fridge is collected?",
+      a: "No. Leave the pipes sealed and the circuit intact. Refrigerant should be recovered by a trained technician with the correct equipment, never vented in the shop.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "The hard part of closing an appliance repair shop is proving what belongs to whom. Clear the job tickets first, be selective about spares, and the remaining machines and benches become a planned heavy collection.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send a count of the appliances by type, with photos of the racks and the route to the door, then WhatsApp Us or Call Now. Mention any machines that have been opened so the crew can prepare.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+    { anchor: "Dubai Production City", slug: "dubai-production-city" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+  ],
+  relatedArticles: [
+    "where-to-sell-broken-appliances-in-dubai",
+    "hazardous-components-in-old-appliances-dubai",
+    "phone-repair-shop-clearance-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
   petShopClearanceDubai,
   printShopClearanceDubai,
@@ -35017,6 +35448,8 @@ export const nextBlogPosts: BlogPost[] = [
   carRepairWorkshopClearanceDubai,
   secondHandFurnitureShopClearanceDubai,
   musicSchoolClearanceDubai,
+  callCentreClearanceDubai,
+  applianceRepairShopClearanceDubai,
   phoneRepairShopClearanceDubai,
   bicycleShopClearanceDubai,
   tailorShopClearanceDubai,

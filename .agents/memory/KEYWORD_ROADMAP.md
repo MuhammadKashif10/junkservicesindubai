@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 706                                                                                                |
-| Published                                                | 448                                                                                                |
+| Total tracked keywords                                   | 708                                                                                                |
+| Published                                                | 450                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 63.5%                                                                                              |
+| Completion percentage                                    | 63.6%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 448 ÷ 706. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-18.
+Completion % = Published ÷ (Published + Remaining) = 450 ÷ 708. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-19.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3042,6 +3042,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, re-encoded via `sharp` from existing `public/blog/` images under the owner's "use the images from available resources" instruction (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 703→706, published 445→448, remaining unchanged at 258, completion 63.3%→63.5%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-19** — Published supplementary ART-449 `call-centre-clearance-dubai` and ART-450 `appliance-repair-shop-clearance-dubai`, added as Published Keywords rows #207–#208.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so phrases and close variants were checked across all 448 articles plus the service and area files. "Call centre", "contact centre" and "appliance repair shop" had 0 hits. Topics were chosen to fit unused images in the existing pool.
+  - **Distinct intent:** ART-449 owns live phone operations and shift-based kit; ART-450 owns customer repairs, donor machines and spares. General office, data, single-appliance and phone repair guides keep their own intents.
+  - **Images:** exactly 2 per article, 4 total, re-encoded from existing `public/blog/` images under the owner's instruction; provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 706→708, published 448→450, remaining unchanged at 258, completion 63.5%→63.6%. Registry roadmap progress remains 242/500 because both keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3373,6 +3379,8 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 204 | car repair workshop clearance dubai | Cluster 05 | Published (added 2026-12-18 as ART-446 `car-repair-workshop-clearance-dubai`; owns car workshops: vehicles out first, used oil to licensed collectors, tyres, batteries, scrap and tools) |
 | 205 | second-hand furniture shop clearance dubai | Cluster 05 | Published (added 2026-12-18 as ART-447 `second-hand-furniture-shop-clearance-dubai`; owns used furniture shop closures: sell-down, trade lots, consignment returns and unsold stock) |
 | 206 | music school clearance dubai | Cluster 05 | Published (added 2026-12-18 as ART-448 `music-school-clearance-dubai`; owns music schools: rental instruments returned first, pianos, amps and PA gear, practice rooms) |
+| 207 | call centre clearance dubai | Cluster 05 | Published (added 2026-12-19 as ART-449 `call-centre-clearance-dubai`; owns call centres: phone queues, call recordings, agent kit and bench desk runs) |
+| 208 | appliance repair shop clearance dubai | Cluster 05 | Published (added 2026-12-19 as ART-450 `appliance-repair-shop-clearance-dubai`; owns repair shops: customer repairs, donor machines, spares and sealed circuits) |
 
 ---
 
