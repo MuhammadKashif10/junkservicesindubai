@@ -35441,7 +35441,644 @@ export const applianceRepairShopClearanceDubai: BlogPost = {
   ],
 };
 
+export const hardwareStoreClearanceDubai: BlogPost = {
+  slug: "hardware-store-clearance-dubai",
+  title: "Hardware Store Clearance Dubai: Tools, Paint, Fixings and Racking",
+  excerpt:
+    "How to clear a Dubai hardware store at closure or relocation: power tools and hand tools, fixings and bins, paint and chemicals, gas cylinders, heavy stock and steel racking.",
+  seoTitle: "Hardware Store Clearance Dubai | Tools, Paint & Racking",
+  seoDescription:
+    "Clearing a Dubai hardware store? Return or sell stock, keep paint and chemicals apart, unbolt racking and book one collection for heavy fittings.",
+  featuredImage: "/blog/hardware-store-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Old hardware store interior with numbered wooden pigeonhole shelving full of metal parts, iron wheels and tools stacked beside a tall window",
+  category: "Commercial Junk Removal",
+  tags: [
+    "hardware store clearance Dubai",
+    "tool shop closing",
+    "steel racking removal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-21",
+  updatedAt: "2026-12-21",
+  intro:
+    "This guide explains how to clear a hardware store, tool shop or building supplies counter in Dubai when it closes, moves or downsizes. It covers tools and fixings, paint and chemicals, gas cylinders, heavy stock and steel racking, and how to plan collection from a shop front or a warehouse unit with a roller shutter.",
+  quickAnswer:
+    "To clear a hardware store in Dubai, return or sell stock first, and keep paint, solvents, adhesives and gas cylinders apart for a licensed waste contractor or the supplier. Sell working tools, bag loose fixings, unbolt and dismantle steel racking, and book one collection with enough hands and vehicle capacity for heavy metal stock.",
+  body: [
+    { kind: "h2", text: "Stock Goes Back or Gets Sold First" },
+    {
+      kind: "p",
+      spans: [
+        "A hardware store holds a lot of small, valuable stock. Before any clearance, check which lines suppliers will take back, then sell the rest through a closing sale, a trade buyer or another shop.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Return",
+          text: "Boxed power tools, sealed fixings and current lines that suppliers or distributors will accept.",
+        },
+        {
+          label: "Sell",
+          text: "Remaining tools, fixings, plumbing and electrical stock, through a closing sale or to trade customers.",
+        },
+        {
+          label: "Clear",
+          text: "Damaged, rusted or obsolete stock, broken display fittings and stock that will not sell in time.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Paint, Chemicals and Gas Come Out Separately" },
+    {
+      kind: "p",
+      spans: [
+        "Hardware stores carry products that cannot go in a general collection: paints, thinners, adhesives, sealants, pesticides, cleaning chemicals and gas cartridges. These are kept sealed, upright and apart, and go back to the supplier or to a licensed waste contractor.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/hardware-store-clearance-dubai-paint-and-chemicals.webp",
+      alt: "Metal shelf crowded with paint tins, glue bottles, tubes and jars of chemicals in a workshop store room",
+      caption: "Paints, adhesives and chemicals are separated from the rest of the stock before any collection is booked.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Keep tins and bottles sealed and upright, in their original containers.",
+        "Store them in a shaded, ventilated area away from heat.",
+        "Keep gas cylinders and cartridges well away from other stock.",
+        "List quantities so the supplier or contractor can plan collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guides to ",
+        { text: "paint disposal", href: "/blog/paint-disposal-dubai" },
+        " and ",
+        { text: "hazardous household waste disposal", href: "/blog/hazardous-household-waste-disposal-dubai" },
+        " explain how these products are handled in Dubai.",
+      ],
+    },
+    { kind: "h2", text: "Tools, Fixings and Heavy Stock" },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Power tools",
+          "Sell or return boxed stock",
+          "Broken tools go to e-waste; batteries go for battery recycling",
+        ],
+        [
+          "Hand tools",
+          "Sell in lots to trade buyers",
+          "Rusted or broken tools go for scrap metal",
+        ],
+        [
+          "Loose fixings and bins",
+          "Sell by weight or as a lot",
+          "Mixed loose metal goes for scrap",
+        ],
+        [
+          "Pipe, cable and sheet stock",
+          "Sell to trade customers",
+          "Offcuts go for scrap metal or general waste",
+        ],
+        [
+          "Display boards and hooks",
+          "Reuse or sell",
+          "Broken boards go to general waste",
+        ],
+      ],
+      caption: "Most hardware stock is metal, so worn items go for scrap recovery rather than general waste.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" },
+        " covers what happens to metal stock and fittings after collection.",
+      ],
+    },
+    { kind: "h2", text: "Steel Racking and Shop Fittings" },
+    {
+      kind: "ol",
+      items: [
+        "Empty every shelf and bin before any racking comes down.",
+        "Unbolt racking from walls and floors, keeping fixings for the landlord.",
+        "Take racking down from the top beams first, then the uprights.",
+        "Stack beams and uprights by size near the exit.",
+        "Leave built-in counters and fixed shelving for the landlord or fit-out contractor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Hardware and tool shops in Dubai often trade from warehouse-style units in ",
+        { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" },
+        " and ",
+        { text: "Al Furjan", href: "/areas/al-furjan" },
+        ", or from shop fronts serving nearby communities. Roller-shutter units are the easiest to load.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Hardware clearances are heavy. Tell the team about pallets of fixings, pipe stock and steel racking when booking, so enough people and a suitable vehicle are sent.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the shop floor, racking and stockroom when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For counters, tills and general shop fittings, our ",
+        { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" },
+        " covers the rest of the job.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return or sell stock before booking a clearance.",
+    "Keep paint, chemicals and gas cylinders apart for the supplier or a licensed contractor.",
+    "Send rusted tools, loose fixings and metal offcuts for scrap recovery.",
+    "Empty shelves before unbolting and dismantling steel racking.",
+    "Tell the team about heavy stock so enough people and vehicle space are sent.",
+  ],
+  faqs: [
+    {
+      q: "Can a junk removal crew take paint and chemicals from a hardware store?",
+      a: "No. Paints, thinners, adhesives, pesticides and gas cylinders are kept sealed and apart, and go back to the supplier or to a licensed waste contractor rather than into a general collection.",
+    },
+    {
+      q: "What happens to rusted tools and loose fixings?",
+      a: "They go for scrap metal recovery. Bag loose fixings and keep metal items separate from general waste so they can be recycled.",
+    },
+    {
+      q: "Do you dismantle steel shop racking?",
+      a: "Racking should be emptied and unbolted from walls and floors first. Once it is free-standing, it can be dismantled into beams and uprights and collected.",
+    },
+    {
+      q: "Is used hardware store racking worth selling?",
+      a: "Often yes. Sound steel racking and gondola shelving sells to other shops and warehouses, so it is worth listing before booking a clearance.",
+    },
+    {
+      q: "What should we do with power tool batteries?",
+      a: "Remove them, tape the terminals and send them for battery recycling. Broken power tools without batteries go for e-waste recycling.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A hardware store clearance is safe when stock is returned or sold first, chemicals and gas are handled separately, and racking is emptied before it comes down. What remains is mostly metal and fittings, which can leave in one planned visit.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of the shop floor, racking and stockroom, then WhatsApp Us or Call Now. We will plan a collection with enough hands for heavy stock.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "paint-disposal-dubai",
+    "scrap-metal-removal-dubai",
+    "retail-shop-clearance-dubai",
+  ],
+};
+
+export const perfumeAndOudShopClearanceDubai: BlogPost = {
+  slug: "perfume-and-oud-shop-clearance-dubai",
+  title: "Perfume and Oud Shop Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai perfume, oud or fragrance shop at closure or relocation: alcohol-based perfume stock, perfume oils and incense, glass bottles and testers, display cabinets and mirrors.",
+  seoTitle: "Perfume & Oud Shop Clearance Dubai | Stock and Displays",
+  seoDescription:
+    "Clearing a Dubai perfume or oud shop? Return or sell stock, keep flammable perfume apart, wrap glass displays and book one collection for fittings.",
+  featuredImage: "/blog/perfume-and-oud-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Tiered round display of small amber fragrance oil bottles with dropper caps on bands labelled top notes and middle notes",
+  category: "Commercial Junk Removal",
+  tags: [
+    "perfume shop clearance Dubai",
+    "oud shop closing",
+    "fragrance store clear-out",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-21",
+  updatedAt: "2026-12-21",
+  intro:
+    "This guide explains how to clear a perfume, oud or fragrance shop in Dubai when it closes, moves or refits. It covers alcohol-based perfume stock, perfume oils, oud wood and incense, testers and samples, glass bottles, and the mirrored cabinets and counters that fill most fragrance shops, from mall kiosks to souk units.",
+  quickAnswer:
+    "To clear a perfume or oud shop in Dubai, return or sell stock first and keep alcohol-based perfumes sealed and apart, because they are flammable and are not loaded with furniture. Sell or donate sealed oils and incense, empty and wrap glass displays and mirrors, and book one collection for cabinets, counters and fittings.",
+  body: [
+    { kind: "h2", text: "Stock Comes First" },
+    {
+      kind: "p",
+      spans: [
+        "Fragrance stock is valuable and easy to damage. Check what brands and distributors will take back, then sell the rest through a closing sale, to another shop or to a stock buyer.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Return or sell",
+          text: "Sealed, in-date perfumes, oils, oud wood and incense in their original packaging.",
+        },
+        {
+          label: "Keep apart",
+          text: "Alcohol-based perfumes, opened testers and bulk alcohol used for blending. These are flammable and are handled separately from the collection.",
+        },
+        {
+          label: "Clear",
+          text: "Empty bottles, spent testers, damaged packaging and display stock, once all liquids are dealt with.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Why Perfume Is Handled Separately" },
+    {
+      kind: "p",
+      spans: [
+        "Most perfumes contain a high proportion of alcohol, so a shop's stock and blending supplies are flammable. They should never be loaded into a vehicle with furniture and cardboard, or left in a hot car or storeroom.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Keep perfume stock sealed, upright and in a cool, shaded room.",
+        "Return unsold perfume to suppliers or sell it before closing.",
+        "Hand opened testers, bulk alcohol and blending liquids to a licensed waste contractor.",
+        "Never pour perfume or alcohol into drains.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/perfume-and-oud-shop-clearance-dubai-perfume-oil-bottles.webp",
+      alt: "Close view of many glass perfume oil bottles with stoppers and handwritten labels crowded together on a wooden table",
+      caption: "Perfume oils and decanting bottles are sorted, sealed and labelled before the shop is cleared.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "hazardous household waste disposal guide", href: "/blog/hazardous-household-waste-disposal-dubai" },
+        " explains how flammable liquids are handled in Dubai.",
+      ],
+    },
+    { kind: "h2", text: "Glass, Mirrors and Display Cabinets" },
+    {
+      kind: "table",
+      headers: ["Item", "How it is prepared", "Usual route"],
+      rows: [
+        [
+          "Empty glass bottles",
+          "Rinsed and boxed",
+          "Glass recycling where clean, otherwise general waste",
+        ],
+        [
+          "Glass shelves and cabinet doors",
+          "Lifted off, wrapped and stacked upright",
+          "Reuse, glass recycling or disposal",
+        ],
+        [
+          "Mirrored panels",
+          "Unscrewed, wrapped and labelled",
+          "Collected with the fittings",
+        ],
+        [
+          "Freestanding display cabinets",
+          "Emptied, keys removed, doors taped",
+          "Sell, reuse or collect",
+        ],
+        [
+          "Incense burners and decorative items",
+          "Packed in boxes",
+          "Sell, donate or collect",
+        ],
+      ],
+      caption: "Fragrance shops use a lot of glass, so wrapping comes before collection.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guides to ",
+        { text: "glass recycling", href: "/blog/glass-recycling-dubai" },
+        " and ",
+        { text: "mirror and glass furniture disposal", href: "/blog/mirror-and-glass-furniture-disposal-dubai" },
+        " explain how glass is carried and where it goes.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Return or sell stock and hand flammable liquids to a licensed contractor.",
+        "Empty, clean and wrap every glass shelf, door and mirror.",
+        "Wipe tills and card terminals, and return terminals to the provider.",
+        "Agree an out-of-hours loading slot with mall management.",
+        "Book one collection for cabinets, counters and fittings.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Perfume and oud shops trade from malls across Dubai and from units in ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        ", ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ". Send photos of the displays and access when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For general shop fittings, our ",
+        { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" },
+        " covers the rest.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return or sell perfume, oil and oud stock before booking a clearance.",
+    "Keep alcohol-based perfumes sealed and apart, as they are flammable.",
+    "Hand opened testers and blending alcohol to a licensed waste contractor.",
+    "Wrap every glass shelf, door and mirror before collection.",
+    "Agree an out-of-hours loading slot for mall-based shops.",
+  ],
+  faqs: [
+    {
+      q: "Can unsold perfume go in a junk removal collection?",
+      a: "No. Alcohol-based perfume is flammable, so it is returned, sold or handed to a licensed waste contractor rather than loaded with furniture and fittings.",
+    },
+    {
+      q: "What should an oud shop do with leftover oud wood and incense?",
+      a: "Sell sealed stock through a closing sale or to another shop, or donate it. Damaged packaging and spent incense go with the general collection once stock is sorted.",
+    },
+    {
+      q: "Are empty perfume bottles recyclable?",
+      a: "Clean glass bottles can often go for glass recycling once caps, pumps and labels are removed. Bottles with pumps or residue usually go to general waste.",
+    },
+    {
+      q: "How should glass display cabinets be prepared?",
+      a: "Empty them, remove keys, lift out glass shelves and wrap them, then tape the doors shut. Label any cracked glass so the crew can handle it safely.",
+    },
+    {
+      q: "Can a mall perfume kiosk be cleared during opening hours?",
+      a: "Usually not. Most malls only allow bulky removals through service corridors outside trading hours, so collection is normally booked early in the morning or late at night.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A perfume shop clearance is safe when stock is returned or sold, flammable liquids are handled by the right contractor and every piece of glass is wrapped. The cabinets and fittings can then leave in one quick visit.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "Send photos of your displays, cabinets and access, then WhatsApp Us or Call Now. We will schedule a collection once your stock and liquids are dealt with.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "retail-shop-clearance-dubai",
+    "glass-recycling-dubai",
+    "hazardous-household-waste-disposal-dubai",
+  ],
+};
+
+export const carpetAndRugShopClearanceDubai: BlogPost = {
+  slug: "carpet-and-rug-shop-clearance-dubai",
+  title: "Carpet and Rug Shop Clearance Dubai: Heavy Stock and Displays",
+  excerpt:
+    "How to clear a Dubai carpet or rug shop at closure or relocation: valuable handmade rugs, machine-made stock, carpet rolls, display racks and stands, underlay and offcuts.",
+  seoTitle: "Carpet & Rug Shop Clearance Dubai | Stock and Racks",
+  seoDescription:
+    "Clearing a Dubai carpet or rug shop? Sell or consign valuable rugs, roll and tie stock, dismantle display racks and book one collection for the rest.",
+  featuredImage: "/blog/carpet-and-rug-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Close view of a tall stack of folded handwoven rugs in red, cream, green and black geometric patterns",
+  category: "Commercial Junk Removal",
+  tags: [
+    "carpet shop clearance Dubai",
+    "rug store closing",
+    "carpet roll disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-21",
+  updatedAt: "2026-12-21",
+  intro:
+    "This guide explains how to clear a carpet or rug shop in Dubai when it closes, moves or reduces stock. It covers valuable handmade rugs, machine-made stock and carpet rolls, underlay and offcuts, display racks and stands, and how to plan collection of heavy, bulky textile stock from a mall, souk or warehouse unit.",
+  quickAnswer:
+    "To clear a carpet or rug shop in Dubai, sell, consign or transfer valuable handmade rugs first, then sell machine-made stock in bulk. Roll and tie remaining rugs, bag underlay and offcuts, dismantle display racks and swing stands, and book one collection with enough people and vehicle space for heavy rolls.",
+  body: [
+    { kind: "h2", text: "Valuable Rugs Leave First" },
+    {
+      kind: "p",
+      spans: [
+        "Handmade and antique rugs can be worth far more than everything else in the shop combined. These are sold, consigned to another dealer or moved to storage before any clearance is planned.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Handmade and antique rugs",
+          text: "Sell, consign to another dealer or move to secure storage. Never include them in a clearance.",
+        },
+        {
+          label: "Machine-made stock",
+          text: "Sell in bulk to other shops, hotels, offices or trade buyers through a closing sale.",
+        },
+        {
+          label: "Damaged or unsold stock",
+          text: "Donate rugs in usable condition; stained, torn or moth-damaged rugs go for collection.",
+        },
+      ],
+    },
+    { kind: "h2", text: "What a Carpet Shop Holds" },
+    {
+      kind: "p",
+      spans: [
+        "Carpet shops in Dubai trade from souk-style units, mall shops and warehouse showrooms. Stock is heavy and bulky, and a single large wool rug can take two people to carry.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Stacks of folded rugs and rolled stock.",
+        "Carpet rolls on racks or cradles.",
+        "Underlay, grippers and offcuts.",
+        "Swing display stands, wall rails and floor racks.",
+        "Cutting tables, binding machines and measuring tools.",
+        "Counters, seating and storage shelving.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/carpet-and-rug-shop-clearance-dubai-rolled-rug.webp",
+      alt: "Dark red rug rolled tightly with a fringed cream tassel edge hanging loose, resting on a pale floor",
+      caption: "Rugs are rolled tightly and tied before they are carried, which keeps them compact and easier to lift.",
+    },
+    { kind: "h2", text: "Preparing Stock and Displays" },
+    {
+      kind: "ol",
+      items: [
+        "Roll rugs tightly with the pile facing in, and tie each one in two places.",
+        "Bag or bundle underlay and offcuts separately.",
+        "Empty and dismantle swing display stands and wall rails.",
+        "Take carpet rolls off racks and lay them flat near the exit.",
+        "Unbolt floor racks, keeping the fixings for the landlord.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Usable machine-made rugs",
+          "Sell or donate",
+          "Stained, torn or smelly",
+        ],
+        [
+          "Carpet rolls",
+          "Sell to fitters or trade buyers",
+          "Damaged or short ends",
+        ],
+        [
+          "Underlay and offcuts",
+          "Pass on clean pieces",
+          "Used or dirty pieces go to general waste",
+        ],
+        [
+          "Display stands and racks",
+          "Sell or reuse",
+          "Bent or broken; metal goes for scrap",
+        ],
+      ],
+      caption: "Most carpet and underlay is mixed fibre and backing, which is hard to recycle.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "carpet removal guide", href: "/blog/carpet-removal-dubai" },
+        " explains why most carpets cannot go in a recycling bin, and our ",
+        { text: "textile recycling guide", href: "/blog/textile-recycling-dubai" },
+        " covers what fabric can be recovered.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Carpet clearances are heavy and bulky at the same time. Tell the team how many rugs and rolls remain, and the longest roll length, so the right vehicle and enough people are sent.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Shops in malls and towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " usually need a booked service lift or loading bay. Send photos of the stock and racks when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". Large showroom fittings are covered in our ",
+        { text: "showroom clearance guide", href: "/blog/showroom-clearance-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Sell, consign or store valuable handmade rugs before any clearance.",
+    "Sell machine-made stock in bulk to shops, hotels and trade buyers.",
+    "Roll and tie rugs tightly so they are compact and easier to carry.",
+    "Dismantle swing stands and racks, and keep fixings for the landlord.",
+    "Tell the team the number of rugs and the longest roll length when booking.",
+  ],
+  faqs: [
+    {
+      q: "Should valuable handmade rugs be included in a shop clearance?",
+      a: "No. Handmade and antique rugs should be sold, consigned to another dealer or moved to storage first. A clearance covers unsold machine-made stock, offcuts and fittings.",
+    },
+    {
+      q: "Can old carpets and rugs be recycled in Dubai?",
+      a: "Rarely. Most carpets combine mixed fibres with a bonded backing, so they are hard to recycle. Usable rugs are donated, and the rest are collected for disposal.",
+    },
+    {
+      q: "How should rugs be prepared for collection?",
+      a: "Roll each rug tightly with the pile facing in, and tie it in two places. Rolled rugs are compact, easier to carry and less likely to unroll in a lift or corridor.",
+    },
+    {
+      q: "Are carpet display stands worth selling?",
+      a: "Often yes. Swing stands, wall rails and floor racks in good condition sell to other carpet and flooring shops.",
+    },
+    {
+      q: "Can you collect long carpet rolls from a mall unit?",
+      a: "Yes, if the service lift and corridors are long enough. Tell the team the longest roll length when booking so the route can be checked first.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A carpet shop clearance works best when valuable rugs leave first, the rest of the stock is sold or rolled and tied, and displays are dismantled before the crew arrives. With that done, the heavy stock can leave in one well-planned collection.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send photos of your rugs, rolls and racks, then WhatsApp Us or Call Now. We will send a vehicle and team sized for heavy rolled stock.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "carpet-removal-dubai",
+    "textile-recycling-dubai",
+    "showroom-clearance-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  hardwareStoreClearanceDubai,
+  perfumeAndOudShopClearanceDubai,
+  carpetAndRugShopClearanceDubai,
   petShopClearanceDubai,
   printShopClearanceDubai,
   gardenCentreAndPlantNurseryClearanceDubai,

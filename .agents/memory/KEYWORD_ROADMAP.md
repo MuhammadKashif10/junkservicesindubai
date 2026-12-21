@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 708                                                                                                |
-| Published                                                | 450                                                                                                |
+| Total tracked keywords                                   | 711                                                                                                |
+| Published                                                | 453                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 63.6%                                                                                              |
+| Completion percentage                                    | 63.7%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 450 ÷ 708. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-19.
+Completion % = Published ÷ (Published + Remaining) = 453 ÷ 711. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-21.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3048,6 +3048,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 4 total, re-encoded from existing `public/blog/` images under the owner's instruction; provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 706→708, published 448→450, remaining unchanged at 258, completion 63.5%→63.6%. Registry roadmap progress remains 242/500 because both keywords are supplementary.
+- **2026-12-21** — Published supplementary ART-451 `hardware-store-clearance-dubai`, ART-452 `perfume-and-oud-shop-clearance-dubai` and ART-453 `carpet-and-rug-shop-clearance-dubai`, added as Published Keywords rows #209–#211.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 450 existing articles, including ART-446–450 from the parallel 2026-12-18/19 batches. "Hardware store", "perfume shop", "bakhoor", "carpet shop" and "rug shop" had 0 hits. Rejected: toy shops (already rejected 2026-12-17), coffee shops and bakeries (too close to `restaurant-equipment-removal-dubai`) and physiotherapy or dental clinics (too close to `clinic-furniture-disposal-dubai`).
+  - **Distinct intent:** ART-451 owns hardware retail; paint and scrap keep their own guides. ART-452 owns fragrance shops with flammable stock excluded from collection. ART-453 owns rug retailers; single household carpets stay with `carpet-removal-dubai`.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 708→711, published 450→453, remaining unchanged at 258, completion 63.6%→63.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3381,6 +3387,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 206 | music school clearance dubai | Cluster 05 | Published (added 2026-12-18 as ART-448 `music-school-clearance-dubai`; owns music schools: rental instruments returned first, pianos, amps and PA gear, practice rooms) |
 | 207 | call centre clearance dubai | Cluster 05 | Published (added 2026-12-19 as ART-449 `call-centre-clearance-dubai`; owns call centres: phone queues, call recordings, agent kit and bench desk runs) |
 | 208 | appliance repair shop clearance dubai | Cluster 05 | Published (added 2026-12-19 as ART-450 `appliance-repair-shop-clearance-dubai`; owns repair shops: customer repairs, donor machines, spares and sealed circuits) |
+| 209 | hardware store clearance dubai | Cluster 05 | Published (added 2026-12-21 as ART-451 `hardware-store-clearance-dubai`; owns hardware stores: stock returns, paint, chemicals and gas, tools, scrap and racking) |
+| 210 | perfume and oud shop clearance dubai | Cluster 05 | Published (added 2026-12-21 as ART-452 `perfume-and-oud-shop-clearance-dubai`; owns fragrance shops: stock, flammable perfume, oud and incense, glass displays) |
+| 211 | carpet and rug shop clearance dubai | Cluster 05 | Published (added 2026-12-21 as ART-453 `carpet-and-rug-shop-clearance-dubai`; owns rug retailers: valuable rugs first, bulk stock, rolls and display racks) |
 
 ---
 

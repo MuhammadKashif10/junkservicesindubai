@@ -7,12 +7,19 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "call-centre-clearance-dubai",
-  "appliance-repair-shop-clearance-dubai",
+  "hardware-store-clearance-dubai",
+  "perfume-and-oud-shop-clearance-dubai",
+  "carpet-and-rug-shop-clearance-dubai",
 ];
 
-// Local re-encodes under the owner override (sources listed in ARTICLE_REGISTRY.md); no stock photo IDs this batch.
-const SOURCE_IDS = {};
+const SOURCE_IDS = {
+  "hardware-store-clearance-dubai-featured.webp": 16472137,
+  "hardware-store-clearance-dubai-paint-and-chemicals.webp": 1037760,
+  "perfume-and-oud-shop-clearance-dubai-featured.webp": 28664164,
+  "perfume-and-oud-shop-clearance-dubai-perfume-oil-bottles.webp": 18656841,
+  "carpet-and-rug-shop-clearance-dubai-featured.webp": 9678933,
+  "carpet-and-rug-shop-clearance-dubai-rolled-rug.webp": 41010871,
+};
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
 // often belong to unrelated uploads. A near-match must be opened at full size

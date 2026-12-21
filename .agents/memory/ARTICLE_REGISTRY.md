@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 450               |
-| Published Articles                                         | 450               |
+| Total Articles                                             | 453               |
+| Published Articles                                         | 453               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -500,6 +500,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-448 | music school clearance dubai | music-school-clearance-dubai | C05 (supplementary) | Published | 2026-12-18 | 2026-12-18 | 728 |
 | ART-449 | call centre clearance dubai | call-centre-clearance-dubai | C05 (supplementary) | Published | 2026-12-19 | 2026-12-19 | 760 |
 | ART-450 | appliance repair shop clearance dubai | appliance-repair-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-19 | 2026-12-19 | 703 |
+| ART-451 | hardware store clearance dubai | hardware-store-clearance-dubai | C05 (supplementary) | Published | 2026-12-21 | 2026-12-21 | 697 |
+| ART-452 | perfume and oud shop clearance dubai | perfume-and-oud-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-21 | 2026-12-21 | 603 |
+| ART-453 | carpet and rug shop clearance dubai | carpet-and-rug-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-21 | 2026-12-21 | 622 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14109,6 +14112,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-450 Inline | Stacked old microwaves | Override re-encode of local `hazardous-components-in-old-appliances-dubai-stacked-microwaves.webp` | `public/blog/appliance-repair-shop-clearance-dubai-stacked-microwaves.webp` | Old white microwave ovens and a dark countertop oven with dusty doors stacked against a wooden plank wall | `appliance-repair-shop-clearance-dubai-stacked-microwaves.webp` |
 
 **QA Gate Result (§42) — ART-449/450:** see the 2026-12-19 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-451 — hardware-store-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | hardware store clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/hardware-store-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-21 |
+| Last Updated Date | 2026-12-21 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/hardware-store-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("hardware store" and "hardware shop" had 0 hits). Owns hardware stores and tool shops: supplier returns and sell-down, paint, solvents, adhesives, pesticides and gas cylinders kept apart for the supplier or a licensed contractor, power tool battery separation, scrap routes for metal stock and fixings, and emptying and dismantling steel racking. Paint itself stays with `paint-disposal-dubai`; metal routes with `scrap-metal-removal-dubai`. |
+
+### ART-452 — perfume-and-oud-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | perfume and oud shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/perfume-and-oud-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-21 |
+| Last Updated Date | 2026-12-21 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/perfume-and-oud-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("perfume shop" and "bakhoor" had 0 hits, "perfume" 9 passing). Owns perfume, oud and fragrance shops: stock returns and sale, alcohol-based perfume and blending alcohol treated as flammable and handed to a licensed contractor (never loaded with furniture or poured away), oud wood and incense, empty bottles, glass shelving, mirrors and display cabinets, and mall loading slots. General shop fittings stay with `retail-shop-clearance-dubai`. |
+
+### ART-453 — carpet-and-rug-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | carpet and rug shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/carpet-and-rug-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-21 |
+| Last Updated Date | 2026-12-21 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/carpet-and-rug-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("carpet shop" and "rug shop" had 0 hits). Owns carpet and rug retailers: valuable handmade and antique rugs sold, consigned or stored before any clearance, bulk sale of machine-made stock, rolling and tying rugs, underlay and offcuts, dismantling swing stands and racks, and lift checks for long rolls. Single household carpets stay with `carpet-removal-dubai`. |
+
+**Images — ART-451/452/453 (2026-12-21):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84). The ART-451 inline shelf shows ordinary product labels on paint tins and bottles, judged incidental. Rejected: `38575493` and `34462180` (prominent product brand packaging), `19663386` and `30425749` (named luxury perfume brand displays), `30770233` (named perfume brand) and `17155333` (weak crop of three attar bottles).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-451 Featured | Old hardware store with numbered pigeonhole shelving | Priority 2, Pexels `16472137` | `public/blog/hardware-store-clearance-dubai-featured.webp` | Old hardware store interior with numbered wooden pigeonhole shelving full of metal parts, iron wheels and tools stacked beside a tall window | `hardware-store-clearance-dubai-featured.webp` |
+| ART-451 Inline | Shelf of paint tins, glue and chemicals | Priority 2, Pexels `1037760` | `public/blog/hardware-store-clearance-dubai-paint-and-chemicals.webp` | Metal shelf crowded with paint tins, glue bottles, tubes and jars of chemicals in a workshop store room | `hardware-store-clearance-dubai-paint-and-chemicals.webp` |
+| ART-452 Featured | Tiered fragrance oil display | Priority 2, Pexels `28664164` | `public/blog/perfume-and-oud-shop-clearance-dubai-featured.webp` | Tiered round display of small amber fragrance oil bottles with dropper caps on bands labelled top notes and middle notes | `perfume-and-oud-shop-clearance-dubai-featured.webp` |
+| ART-452 Inline | Glass perfume oil bottles with handwritten labels | Priority 2, Pexels `18656841` | `public/blog/perfume-and-oud-shop-clearance-dubai-perfume-oil-bottles.webp` | Close view of many glass perfume oil bottles with stoppers and handwritten labels crowded together on a wooden table | `perfume-and-oud-shop-clearance-dubai-perfume-oil-bottles.webp` |
+| ART-453 Featured | Stack of folded handwoven rugs | Priority 2, Pexels `9678933` | `public/blog/carpet-and-rug-shop-clearance-dubai-featured.webp` | Close view of a tall stack of folded handwoven rugs in red, cream, green and black geometric patterns | `carpet-and-rug-shop-clearance-dubai-featured.webp` |
+| ART-453 Inline | Rolled rug with tassels | Priority 2, Pexels `41010871` | `public/blog/carpet-and-rug-shop-clearance-dubai-rolled-rug.webp` | Dark red rug rolled tightly with a fringed cream tassel edge hanging loose, resting on a pale floor | `carpet-and-rug-shop-clearance-dubai-rolled-rug.webp` |
+
+**QA Gate Result (§42) — ART-451/452/453:** see the 2026-12-21 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 
