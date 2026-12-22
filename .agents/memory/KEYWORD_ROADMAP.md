@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 711                                                                                                |
-| Published                                                | 453                                                                                                |
+| Total tracked keywords                                   | 714                                                                                                |
+| Published                                                | 456                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 63.7%                                                                                              |
+| Completion percentage                                    | 63.9%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 453 ÷ 711. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-21.
+Completion % = Published ÷ (Published + Remaining) = 456 ÷ 714. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-22.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3054,6 +3054,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 708→711, published 450→453, remaining unchanged at 258, completion 63.6%→63.7%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-22** — Published supplementary ART-454 `gaming-and-internet-cafe-clearance-dubai`, ART-455 `party-supplies-and-event-rental-store-clearance-dubai` and ART-456 `bridal-and-abaya-boutique-clearance-dubai`, added as Published Keywords rows #212–#214.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 453 existing articles. "Gaming cafe", "internet cafe", "helium", "bridal", "wedding dress" and "abaya" had 0 hits. Rejected: jewellery and gold shops (valuables and security outside a clearance crew's role), lighting showrooms (too close to ART-436 and `showroom-clearance-dubai`) and mattress shops (too close to the mattress removal guides).
+  - **Distinct intent:** ART-454 owns café-scale gaming venues; single home rigs stay with `game-console-and-gaming-pc-disposal-dubai`. ART-455 owns party and event rental businesses; post-event clean-ups stay with `event-waste-cleanup-dubai`. ART-456 owns boutiques; alterations follow `tailor-shop-clearance-dubai`.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 711→714, published 453→456, remaining unchanged at 258, completion 63.7%→63.9%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3390,6 +3396,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 209 | hardware store clearance dubai | Cluster 05 | Published (added 2026-12-21 as ART-451 `hardware-store-clearance-dubai`; owns hardware stores: stock returns, paint, chemicals and gas, tools, scrap and racking) |
 | 210 | perfume and oud shop clearance dubai | Cluster 05 | Published (added 2026-12-21 as ART-452 `perfume-and-oud-shop-clearance-dubai`; owns fragrance shops: stock, flammable perfume, oud and incense, glass displays) |
 | 211 | carpet and rug shop clearance dubai | Cluster 05 | Published (added 2026-12-21 as ART-453 `carpet-and-rug-shop-clearance-dubai`; owns rug retailers: valuable rugs first, bulk stock, rolls and display racks) |
+| 212 | gaming and internet cafe clearance dubai | Cluster 05 | Published (added 2026-12-22 as ART-454 `gaming-and-internet-cafe-clearance-dubai`; owns gaming and internet cafés: data wiping, PC and monitor resale, chairs, desks and e-waste) |
+| 213 | party supplies and event rental store clearance dubai | Cluster 05 | Published (added 2026-12-22 as ART-455 `party-supplies-and-event-rental-store-clearance-dubai`; owns party and event rental stores: gas cylinders back to supplier, rental furniture, props and linens) |
+| 214 | bridal and abaya boutique clearance dubai | Cluster 05 | Published (added 2026-12-22 as ART-456 `bridal-and-abaya-boutique-clearance-dubai`; owns bridal and abaya boutiques: customer orders, gowns, mannequins, rails and mirrors) |
 
 ---
 

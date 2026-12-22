@@ -36075,7 +36075,651 @@ export const carpetAndRugShopClearanceDubai: BlogPost = {
   ],
 };
 
+export const gamingAndInternetCafeClearanceDubai: BlogPost = {
+  slug: "gaming-and-internet-cafe-clearance-dubai",
+  title: "Gaming and Internet Café Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai gaming café, esports lounge or internet café at closure or refit: gaming PCs and monitors, consoles, gaming chairs, desks, networking kit and customer data.",
+  seoTitle: "Gaming Café Clearance Dubai | PCs, Chairs and Desks",
+  seoDescription:
+    "Clearing a Dubai gaming or internet café? Wipe and sell PCs, sort gaming chairs and desks, recycle broken kit as e-waste and book one collection.",
+  featuredImage: "/blog/gaming-and-internet-cafe-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Row of gaming PCs with glowing keyboards and monitors on a long desk beside red and black gaming chairs under neon lights",
+  category: "Commercial Junk Removal",
+  tags: [
+    "gaming cafe clearance Dubai",
+    "internet cafe closing",
+    "gaming PC disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-22",
+  updatedAt: "2026-12-22",
+  intro:
+    "This guide explains how to clear a gaming café, esports lounge or internet café in Dubai when it closes, upgrades or moves. It covers gaming PCs and monitors, consoles and controllers, gaming chairs and desks, networking and server equipment, and the customer accounts and data that sit on every machine.",
+  quickAnswer:
+    "To clear a gaming or internet café in Dubai, back up what you need, then wipe or remove drives from every PC, console and server. Sell working PCs, monitors and chairs, send broken electronics for e-waste recycling, dismantle desks and booths, and book one collection for furniture, fittings and remaining equipment.",
+  body: [
+    { kind: "h2", text: "Data Comes Off Every Machine First" },
+    {
+      kind: "p",
+      spans: [
+        "Café PCs and consoles hold customer logins, saved payment details in launchers, membership records and game accounts. Every machine is wiped or has its drive removed before it is sold or collected.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Export membership and booking records the business must keep.",
+        "Sign out of game launchers and platform accounts on every station.",
+        "Factory reset consoles and remove linked accounts.",
+        "Wipe or physically destroy drives in PCs, servers and network storage.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        {
+          text: "data destruction for office electronics",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " compares wiping and physical destruction.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep",
+          text: "Membership, booking and payment records the business must retain, exported to secure storage.",
+        },
+        {
+          label: "Wipe",
+          text: "PCs, consoles and network storage that will be sold or reused, with a record of each device wiped.",
+        },
+        {
+          label: "Destroy",
+          text: "Drives from machines that are broken or going for e-waste, removed and physically destroyed.",
+        },
+      ],
+    },
+    { kind: "h2", text: "What a Gaming Café Holds" },
+    {
+      kind: "p",
+      spans: [
+        "Gaming and internet cafés in Dubai sit in malls, community centres and street-level units near student areas and residential towers in ",
+        { text: "JLT", href: "/areas/jlt" },
+        ", ",
+        { text: "JVC", href: "/areas/jvc" },
+        " and ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ". Even a small café can hold dozens of matching stations.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Gaming PCs, monitors, keyboards, mice and headsets.",
+        "Consoles, controllers and lounge TVs.",
+        "Gaming chairs, sofas and bean bags.",
+        "Long desks, booths and partition screens.",
+        "Routers, switches, servers and cabling.",
+        "Counters, snack fridges and signage.",
+      ],
+    },
+    { kind: "h2", text: "Sell, Reuse or Recycle" },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Gaming PCs",
+          "Sell as complete units or parts after wiping",
+          "Dead boards or failed power supplies go to e-waste",
+        ],
+        [
+          "Monitors",
+          "Sell in matching batches",
+          "Cracked or dead screens go to e-waste",
+        ],
+        [
+          "Consoles and controllers",
+          "Sell after a factory reset",
+          "Broken units go to e-waste",
+        ],
+        [
+          "Gaming chairs",
+          "Sell or donate if sound",
+          "Torn upholstery, broken bases or failed gas lifts",
+        ],
+        [
+          "Desks and booths",
+          "Sell or reuse at another site",
+          "Damaged or built-in units",
+        ],
+      ],
+      caption: "Matching batches of PCs and monitors sell far more easily than single units.",
+    },
+    {
+      kind: "image",
+      src: "/blog/gaming-and-internet-cafe-clearance-dubai-gaming-room.webp",
+      alt: "Gaming room with black gaming chairs at long desks holding PCs and monitors, wall-mounted TVs and a lit keyboard in the foreground",
+      caption: "Desks and chairs are collected once every PC has been wiped and removed.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "game console and gaming PC disposal guide", href: "/blog/game-console-and-gaming-pc-disposal-dubai" },
+        " covers individual machines, and our ",
+        { text: "chair disposal guide", href: "/blog/chair-disposal-dubai" },
+        " covers gaming chairs.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Wipe every device and keep a list of what was wiped.",
+        "Sell or transfer working equipment before booking a clearance.",
+        "Box broken electronics and cables together for e-waste.",
+        "Dismantle desks, booths and partitions, and stack chairs.",
+        "Book an out-of-hours loading slot with mall or building management.",
+        "Schedule one collection for furniture and remaining equipment.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the stations, chairs and access when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For general electronics routes, our ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        " explains where e-waste goes.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Wipe or remove drives from every PC, console and server first.",
+    "Sell working PCs and monitors in matching batches.",
+    "Send broken electronics and cables for e-waste recycling.",
+    "Dismantle desks and booths, and stack chairs before collection.",
+    "Book out-of-hours loading for mall-based cafés.",
+  ],
+  faqs: [
+    {
+      q: "Do gaming café PCs need wiping before they are sold?",
+      a: "Yes. Café PCs often hold customer logins and saved account details in game launchers, so wipe or remove the drives before any machine is sold or collected.",
+    },
+    {
+      q: "Are used gaming PCs from a café worth selling?",
+      a: "Often yes, especially in matching batches with monitors. Older machines can also be sold for parts after the drives are wiped.",
+    },
+    {
+      q: "What happens to broken monitors and PCs?",
+      a: "They go for e-waste recycling, where metals and components are recovered. They should not go in general waste.",
+    },
+    {
+      q: "Can you collect gaming chairs and desks?",
+      a: "Yes. Chairs, desks, booths and partitions are collected once equipment is removed. Sound gaming chairs are also worth selling first.",
+    },
+    {
+      q: "Can a mall gaming café be cleared during opening hours?",
+      a: "Usually not. Most malls only allow bulky removals outside trading hours through service corridors, so collection is booked early or late.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A gaming café clearance is safe when every machine is wiped first, working kit is sold in batches and broken electronics go for e-waste. The furniture and fittings can then leave in one planned visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the stations, chairs and access, then WhatsApp Us or Call Now. We will schedule a collection that fits your building's loading times.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "game-console-and-gaming-pc-disposal-dubai",
+    "data-destruction-office-electronics-dubai",
+    "chair-disposal-dubai",
+  ],
+};
+
+export const partySuppliesAndEventRentalStoreClearanceDubai: BlogPost = {
+  slug: "party-supplies-and-event-rental-store-clearance-dubai",
+  title: "Party Supplies and Event Rental Store Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai party supplies shop or event rental business at closure or downsizing: helium cylinders, balloons and decorations, rental chairs and tables, props, backdrops and storage racks.",
+  seoTitle: "Party Supplies & Event Rental Clearance Dubai | Guide",
+  seoDescription:
+    "Clearing a Dubai party shop or event rental store? Return helium cylinders, sell rental furniture, sort props and stock, and book one collection.",
+  featuredImage: "/blog/party-supplies-and-event-rental-store-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Dozens of white plastic stacking chairs piled in tall rows outdoors against a deep blue sky",
+  category: "Commercial Junk Removal",
+  tags: [
+    "party supplies store clearance Dubai",
+    "event rental clear-out",
+    "rental chairs and tables",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-22",
+  updatedAt: "2026-12-22",
+  intro:
+    "This guide explains how to clear a party supplies shop or event rental business in Dubai when it closes, downsizes or moves. It covers helium and gas cylinders, balloons and decorations, rental chairs, tables and linens, props and backdrops, and the racking and storage that hold it all, from a shop front to a warehouse.",
+  quickAnswer:
+    "To clear a party supplies or event rental store in Dubai, return helium and gas cylinders to the gas supplier first, as they belong to the supplier. Sell rental chairs, tables and props in bulk, sort decorations and stock, wash linens for resale or donation, and book one collection for broken items, racking and fittings.",
+  body: [
+    { kind: "h2", text: "Gas Cylinders Go Back to the Supplier" },
+    {
+      kind: "p",
+      spans: [
+        "Helium cylinders used for balloons are usually rented from a gas supplier, not owned by the shop. They go back to that supplier, whether full, part-used or empty, and are never included in a junk collection.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Check cylinder labels and rental agreements for the supplier.",
+        "Close valves fully and remove regulators and filling nozzles.",
+        "Store cylinders upright, secured and out of direct sun until collected.",
+        "Treat disposable helium canisters as the label directs, never with general waste while under pressure.",
+      ],
+    },
+    { kind: "h2", text: "Rental Furniture and Props" },
+    {
+      kind: "p",
+      spans: [
+        "Event rental stock holds real value. Chairs, tables, lounge sets, arches and backdrops sell to other rental companies, venues and planners, especially in matching sets.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Stacking and folding chairs",
+          "Sell in matching sets",
+          "Cracked seats or bent frames",
+        ],
+        [
+          "Banquet and cocktail tables",
+          "Sell or pass on",
+          "Warped tops or broken folding legs",
+        ],
+        [
+          "Arches, backdrops and stands",
+          "Sell to planners or venues",
+          "Damaged frames go for scrap metal",
+        ],
+        [
+          "Table linens and chair covers",
+          "Wash and sell or donate",
+          "Stained or torn; textile recycling",
+        ],
+        [
+          "Themed props",
+          "Sell or donate",
+          "Broken, faded or one-off pieces",
+        ],
+      ],
+      caption: "Matching sets of chairs and tables sell far more easily than odd pieces.",
+    },
+    {
+      kind: "image",
+      src: "/blog/party-supplies-and-event-rental-store-clearance-dubai-folding-chairs.webp",
+      alt: "Row of white wooden folding chairs set out on a lawn beside a chalkboard sign reading thank you for coming",
+      caption: "Rental chairs are counted, sorted by condition and sold in sets before the clearance.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "chair disposal guide", href: "/blog/chair-disposal-dubai" },
+        " covers what happens to chairs that cannot be sold.",
+      ],
+    },
+    { kind: "h2", text: "Balloons, Decorations and Shop Stock" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell or donate",
+          text: "Sealed balloons, banners, tableware and decorations in their packaging.",
+        },
+        {
+          label: "General collection",
+          text: "Opened or damaged stock, used balloons, foil and mixed decorations.",
+        },
+        {
+          label: "Keep apart",
+          text: "Batteries from LED props, fairy lights and remotes, which go for battery recycling.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Return every gas cylinder to the supplier and keep the receipts.",
+        "Sell rental furniture, props and backdrops before booking.",
+        "Wash linens and sort them into sell, donate and textile recycling.",
+        "Stack remaining chairs and tables and dismantle racking.",
+        "Book a loading slot for the shop or warehouse.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Event rental stores in Dubai often use warehouse units in ",
+        { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" },
+        " and other light-industrial areas, while party shops trade from community centres near ",
+        { text: "Al Furjan", href: "/areas/al-furjan" },
+        " and similar neighbourhoods. Send photos of the stock and racking when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For clearing up after an event rather than closing a business, see our ",
+        { text: "event waste cleanup guide", href: "/blog/event-waste-cleanup-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return helium and gas cylinders to the gas supplier; they are never junk.",
+    "Sell rental chairs, tables and props in matching sets.",
+    "Wash linens for resale or donation; recycle damaged textiles.",
+    "Remove batteries from LED props and lights before collection.",
+    "Dismantle racking and stack remaining furniture before pickup day.",
+  ],
+  faqs: [
+    {
+      q: "Can helium cylinders go in a junk removal collection?",
+      a: "No. Helium cylinders are usually rented from a gas supplier and go back to that supplier, full or empty. Pressurised cylinders are never included in a general collection.",
+    },
+    {
+      q: "Is used event rental furniture worth selling?",
+      a: "Often yes. Chairs, tables, arches and lounge sets in matching quantities sell to other rental companies, venues and event planners.",
+    },
+    {
+      q: "What should we do with old table linens and chair covers?",
+      a: "Wash them, then sell or donate those in good condition. Stained or torn linens can go for textile recycling.",
+    },
+    {
+      q: "Do LED props and fairy lights need special handling?",
+      a: "Yes. Remove batteries for battery recycling, and send the lights and props themselves for e-waste or general collection depending on their condition.",
+    },
+    {
+      q: "Can you collect from an event rental warehouse?",
+      a: "Yes. Warehouse units with roller shutters are quick to clear once stock is sorted and racking is dismantled. Tell the team the volume when booking.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A party or event rental clearance is safe and simple once the gas cylinders have gone back and the rental stock is sold. What remains is mostly broken furniture, decorations and racking, which can leave in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of your stock, furniture and racking, then WhatsApp Us or Call Now. We will plan a collection that fits your shop or warehouse.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "event-waste-cleanup-dubai",
+    "chair-disposal-dubai",
+    "retail-shop-clearance-dubai",
+  ],
+};
+
+export const bridalAndAbayaBoutiqueClearanceDubai: BlogPost = {
+  slug: "bridal-and-abaya-boutique-clearance-dubai",
+  title: "Bridal and Abaya Boutique Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai bridal, abaya or fashion boutique at closure or relocation: customer orders and fittings, gowns and garment stock, mannequins, rails, mirrors and fitting rooms.",
+  seoTitle: "Bridal & Abaya Boutique Clearance Dubai | Shop Guide",
+  seoDescription:
+    "Clearing a Dubai bridal or abaya boutique? Settle customer orders, sell or consign gowns, sort rails and mirrors, and book one collection for fittings.",
+  featuredImage: "/blog/bridal-and-abaya-boutique-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Close view of white lace and satin wedding gowns hanging side by side on black hangers along a boutique rail",
+  category: "Commercial Junk Removal",
+  tags: [
+    "bridal shop clearance Dubai",
+    "abaya boutique closing",
+    "fashion boutique clear-out",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-22",
+  updatedAt: "2026-12-22",
+  intro:
+    "This guide explains how to clear a bridal shop, abaya boutique or fashion boutique in Dubai when it closes or moves. It covers customer orders and pending fittings, gowns and garment stock, mannequins and dress forms, rails, mirrors and fitting rooms, with a plan for a mall unit or a villa-style boutique.",
+  quickAnswer:
+    "To clear a bridal or abaya boutique in Dubai, complete or return every customer order first and keep a record. Sell, consign or donate gowns and garments, return supplier stock, wrap mirrors and glass, and book one collection for rails, mannequins, fitting-room furniture and display fittings once all garments have gone.",
+  body: [
+    { kind: "h2", text: "Customer Orders and Fittings Come First" },
+    {
+      kind: "p",
+      spans: [
+        "Bridal and abaya boutiques often hold paid orders, garments in alteration and dresses waiting for a final fitting. Every one of these must be completed, returned or refunded under the boutique's own terms before anything else happens.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "List every open order by customer, deposit and fitting date.",
+        "Contact customers with the closing date and a final collection window.",
+        "Keep customer garments apart from shop stock and record each handover.",
+        "Never include a customer's garment in a clearance.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Alteration work in progress follows the same rules as in our ",
+        { text: "tailor shop clearance guide", href: "/blog/tailor-shop-clearance-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Gowns, Abayas and Garment Stock" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Supplier stock",
+          text: "Return unsold pieces that suppliers or designers will take back, packed as they ask.",
+        },
+        {
+          label: "Owned stock",
+          text: "Sell through a sample sale, consign to another boutique or donate pieces in good condition.",
+        },
+        {
+          label: "Damaged stock",
+          text: "Stained, torn or yellowed garments go for textile recycling rather than donation.",
+        },
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Sample and stock gowns",
+          "Sell through a sample sale or consign to another boutique",
+          "Stained, torn or yellowed beyond cleaning",
+        ],
+        [
+          "Abayas and modest wear",
+          "Sell, return to supplier or donate",
+          "Damaged pieces go for textile recycling",
+        ],
+        [
+          "Veils, accessories and jewellery",
+          "Sell as lots or donate",
+          "Broken items go to general waste",
+        ],
+        [
+          "Fabric and trims",
+          "Sell to tailors and designers",
+          "Small offcuts go for textile recycling",
+        ],
+        [
+          "Garment bags and boxes",
+          "Reuse or pass on",
+          "Damaged bags go to general waste",
+        ],
+      ],
+      caption: "Gowns and abayas in good condition hold value through sample sales, consignment or donation.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "textile recycling guide", href: "/blog/textile-recycling-dubai" },
+        " explains where damaged garments and fabric can go.",
+      ],
+    },
+    { kind: "h2", text: "Mannequins, Rails, Mirrors and Fitting Rooms" },
+    {
+      kind: "image",
+      src: "/blog/bridal-and-abaya-boutique-clearance-dubai-window-mannequin.webp",
+      alt: "Black and white photo of a strapless ball gown with a jewelled bodice on a dress form in a boutique window",
+      caption: "Dress forms and window mannequins are cleared once every gown has been sold, returned or consigned.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Remove every garment from mannequins, dress forms and rails.",
+        "Dismantle freestanding rails and box hangers.",
+        "Unscrew full-length mirrors, wrap them and label any cracks.",
+        "Clear fitting-room seating, stools and podiums.",
+        "Leave fitting-room partitions, built-in wardrobes and fixed mirrors for the landlord or fit-out contractor.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guides to ",
+        { text: "clothes rail disposal", href: "/blog/clothes-rail-disposal-dubai" },
+        " and ",
+        { text: "mirror and glass furniture disposal", href: "/blog/mirror-and-glass-furniture-disposal-dubai" },
+        " cover rails and mirrors in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Bridal and abaya boutiques in Dubai trade from malls, from shop units in ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " and ",
+        { text: "Al Safa", href: "/areas/al-safa" },
+        ", and from towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ". Mall units usually clear outside trading hours.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the rails, mirrors and fitting rooms when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For counters and other shop fittings, our ",
+        { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" },
+        " covers the rest of the job.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Complete or return every customer order before clearing the boutique.",
+    "Sell, consign or donate gowns and abayas in good condition.",
+    "Wrap full-length mirrors and label any cracked glass.",
+    "Fitting-room partitions and fixed mirrors stay with the landlord.",
+    "Book out-of-hours loading for mall boutiques.",
+  ],
+  faqs: [
+    {
+      q: "What should a closing bridal shop do with customers' dresses?",
+      a: "Complete or return every order under the boutique's terms, contact each customer with the closing date and record each handover. Customer garments are never part of a clearance.",
+    },
+    {
+      q: "Can unsold wedding gowns be donated?",
+      a: "Yes. Clean gowns in good condition can be donated or sold through a sample sale or consignment. Damaged gowns go for textile recycling.",
+    },
+    {
+      q: "Are boutique mannequins and dress forms worth selling?",
+      a: "Often yes. Dress forms and display mannequins in good condition sell to tailors, designers and other boutiques.",
+    },
+    {
+      q: "Do you remove fitting-room mirrors?",
+      a: "Freestanding and unscrewed mirrors are collected once wrapped. Mirrors bonded to walls and fitting-room partitions are part of the fit-out and stay with the landlord.",
+    },
+    {
+      q: "Can a mall boutique be cleared during opening hours?",
+      a: "Usually not. Most malls only allow bulky removals through service corridors outside trading hours, so collection is booked early or late.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A boutique clearance starts with customers' orders and ends with the fittings. Once every garment is returned, sold or donated and mirrors are wrapped, the rest of the boutique can leave in one quick visit.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the rails, mannequins and mirrors, then WhatsApp Us or Call Now. We will schedule a collection once your garments have gone.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Al Safa", slug: "al-safa" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "tailor-shop-clearance-dubai",
+    "textile-recycling-dubai",
+    "retail-shop-clearance-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  gamingAndInternetCafeClearanceDubai,
+  partySuppliesAndEventRentalStoreClearanceDubai,
+  bridalAndAbayaBoutiqueClearanceDubai,
   hardwareStoreClearanceDubai,
   perfumeAndOudShopClearanceDubai,
   carpetAndRugShopClearanceDubai,

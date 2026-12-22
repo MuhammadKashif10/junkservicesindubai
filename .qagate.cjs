@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "hardware-store-clearance-dubai",
-  "perfume-and-oud-shop-clearance-dubai",
-  "carpet-and-rug-shop-clearance-dubai",
+  "gaming-and-internet-cafe-clearance-dubai",
+  "party-supplies-and-event-rental-store-clearance-dubai",
+  "bridal-and-abaya-boutique-clearance-dubai",
 ];
 
 const SOURCE_IDS = {
-  "hardware-store-clearance-dubai-featured.webp": 16472137,
-  "hardware-store-clearance-dubai-paint-and-chemicals.webp": 1037760,
-  "perfume-and-oud-shop-clearance-dubai-featured.webp": 28664164,
-  "perfume-and-oud-shop-clearance-dubai-perfume-oil-bottles.webp": 18656841,
-  "carpet-and-rug-shop-clearance-dubai-featured.webp": 9678933,
-  "carpet-and-rug-shop-clearance-dubai-rolled-rug.webp": 41010871,
+  "gaming-and-internet-cafe-clearance-dubai-featured.webp": 9072216,
+  "gaming-and-internet-cafe-clearance-dubai-gaming-room.webp": 6125337,
+  "party-supplies-and-event-rental-store-clearance-dubai-featured.webp": 31761358,
+  "party-supplies-and-event-rental-store-clearance-dubai-folding-chairs.webp": 1339295,
+  "bridal-and-abaya-boutique-clearance-dubai-featured.webp": 5618793,
+  "bridal-and-abaya-boutique-clearance-dubai-window-mannequin.webp": 19815532,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

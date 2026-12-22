@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 453               |
-| Published Articles                                         | 453               |
+| Total Articles                                             | 456               |
+| Published Articles                                         | 456               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -503,6 +503,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-451 | hardware store clearance dubai | hardware-store-clearance-dubai | C05 (supplementary) | Published | 2026-12-21 | 2026-12-21 | 697 |
 | ART-452 | perfume and oud shop clearance dubai | perfume-and-oud-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-21 | 2026-12-21 | 603 |
 | ART-453 | carpet and rug shop clearance dubai | carpet-and-rug-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-21 | 2026-12-21 | 622 |
+| ART-454 | gaming and internet cafe clearance dubai | gaming-and-internet-cafe-clearance-dubai | C05 (supplementary) | Published | 2026-12-22 | 2026-12-22 | 606 |
+| ART-455 | party supplies and event rental store clearance dubai | party-supplies-and-event-rental-store-clearance-dubai | C05 (supplementary) | Published | 2026-12-22 | 2026-12-22 | 585 |
+| ART-456 | bridal and abaya boutique clearance dubai | bridal-and-abaya-boutique-clearance-dubai | C05 (supplementary) | Published | 2026-12-22 | 2026-12-22 | 599 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14173,6 +14176,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-453 Inline | Rolled rug with tassels | Priority 2, Pexels `41010871` | `public/blog/carpet-and-rug-shop-clearance-dubai-rolled-rug.webp` | Dark red rug rolled tightly with a fringed cream tassel edge hanging loose, resting on a pale floor | `carpet-and-rug-shop-clearance-dubai-rolled-rug.webp` |
 
 **QA Gate Result (§42) — ART-451/452/453:** see the 2026-12-21 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-454 — gaming-and-internet-cafe-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | gaming and internet cafe clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/gaming-and-internet-cafe-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-22 |
+| Last Updated Date | 2026-12-22 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/gaming-and-internet-cafe-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("gaming cafe" and "internet cafe" had 0 hits). Owns gaming cafés, esports lounges and internet cafés: keep/wipe/destroy for membership records, launcher accounts and drives, batch resale of PCs and monitors, consoles, gaming chairs, desks and booths, e-waste routing and mall loading. Single home consoles and rigs stay with `game-console-and-gaming-pc-disposal-dubai`. |
+
+### ART-455 — party-supplies-and-event-rental-store-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | party supplies and event rental store clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/party-supplies-and-event-rental-store-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-22 |
+| Last Updated Date | 2026-12-22 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/party-supplies-and-event-rental-store-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("helium" had 0 hits, "party supplies" 1 passing). Owns party shops and event rental businesses: rented helium and gas cylinders returned to the gas supplier and never collected as junk, resale of matching rental chairs, tables, arches and props, linens to resale, donation or textile recycling, batteries from LED props, and racking. Post-event clean-ups stay with `event-waste-cleanup-dubai`. |
+
+### ART-456 — bridal-and-abaya-boutique-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | bridal and abaya boutique clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/bridal-and-abaya-boutique-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-22 |
+| Last Updated Date | 2026-12-22 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/bridal-and-abaya-boutique-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("bridal", "wedding dress" and "abaya" had 0 hits). Owns bridal, abaya and fashion boutiques: completing or returning customer orders and fittings with records, supplier returns, sample sales, consignment and donation of gowns and abayas, textile recycling for damaged stock, mannequins, rails, full-length mirrors, and fitting-room partitions scoped out. Alterations in progress follow `tailor-shop-clearance-dubai`. |
+
+**Images — ART-454/455/456 (2026-12-22):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84). Rejected: `7915213` (film-character statue in shot), `7548036` (balloon display built around a recognisable film character), `39178044` (computer lab rather than a café) and `8459382`/`8516941` (weaker crops than the chosen bridal pair).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-454 Featured | Neon-lit row of gaming PCs and chairs | Priority 2, Pexels `9072216` | `public/blog/gaming-and-internet-cafe-clearance-dubai-featured.webp` | Row of gaming PCs with glowing keyboards and monitors on a long desk beside red and black gaming chairs under neon lights | `gaming-and-internet-cafe-clearance-dubai-featured.webp` |
+| ART-454 Inline | Gaming room with desks, chairs and TVs | Priority 2, Pexels `6125337` | `public/blog/gaming-and-internet-cafe-clearance-dubai-gaming-room.webp` | Gaming room with black gaming chairs at long desks holding PCs and monitors, wall-mounted TVs and a lit keyboard in the foreground | `gaming-and-internet-cafe-clearance-dubai-gaming-room.webp` |
+| ART-455 Featured | Stacks of white plastic chairs | Priority 2, Pexels `31761358` | `public/blog/party-supplies-and-event-rental-store-clearance-dubai-featured.webp` | Dozens of white plastic stacking chairs piled in tall rows outdoors against a deep blue sky | `party-supplies-and-event-rental-store-clearance-dubai-featured.webp` |
+| ART-455 Inline | White folding event chairs on a lawn | Priority 2, Pexels `1339295` | `public/blog/party-supplies-and-event-rental-store-clearance-dubai-folding-chairs.webp` | Row of white wooden folding chairs set out on a lawn beside a chalkboard sign reading thank you for coming | `party-supplies-and-event-rental-store-clearance-dubai-folding-chairs.webp` |
+| ART-456 Featured | Wedding gowns on a boutique rail | Priority 2, Pexels `5618793` | `public/blog/bridal-and-abaya-boutique-clearance-dubai-featured.webp` | Close view of white lace and satin wedding gowns hanging side by side on black hangers along a boutique rail | `bridal-and-abaya-boutique-clearance-dubai-featured.webp` |
+| ART-456 Inline | Ball gown on a dress form in a window | Priority 2, Pexels `19815532` | `public/blog/bridal-and-abaya-boutique-clearance-dubai-window-mannequin.webp` | Black and white photo of a strapless ball gown with a jewelled bodice on a dress form in a boutique window | `bridal-and-abaya-boutique-clearance-dubai-window-mannequin.webp` |
+
+**QA Gate Result (§42) — ART-454/455/456:** see the 2026-12-22 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 
