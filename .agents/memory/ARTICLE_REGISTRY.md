@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 456               |
-| Published Articles                                         | 456               |
+| Total Articles                                             | 459               |
+| Published Articles                                         | 459               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -506,6 +506,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-454 | gaming and internet cafe clearance dubai | gaming-and-internet-cafe-clearance-dubai | C05 (supplementary) | Published | 2026-12-22 | 2026-12-22 | 606 |
 | ART-455 | party supplies and event rental store clearance dubai | party-supplies-and-event-rental-store-clearance-dubai | C05 (supplementary) | Published | 2026-12-22 | 2026-12-22 | 585 |
 | ART-456 | bridal and abaya boutique clearance dubai | bridal-and-abaya-boutique-clearance-dubai | C05 (supplementary) | Published | 2026-12-22 | 2026-12-22 | 599 |
+| ART-457 | escape room clearance dubai | escape-room-clearance-dubai | C05 (supplementary) | Published | 2026-12-23 | 2026-12-23 | 594 |
+| ART-458 | shisha lounge clearance dubai | shisha-lounge-clearance-dubai | C05 (supplementary) | Published | 2026-12-23 | 2026-12-23 | 612 |
+| ART-459 | vending and arcade machine removal dubai | vending-and-arcade-machine-removal-dubai | C03 (supplementary) | Published | 2026-12-23 | 2026-12-23 | 625 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14237,6 +14240,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-456 Inline | Ball gown on a dress form in a window | Priority 2, Pexels `19815532` | `public/blog/bridal-and-abaya-boutique-clearance-dubai-window-mannequin.webp` | Black and white photo of a strapless ball gown with a jewelled bodice on a dress form in a boutique window | `bridal-and-abaya-boutique-clearance-dubai-window-mannequin.webp` |
 
 **QA Gate Result (§42) — ART-454/455/456:** see the 2026-12-22 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-457 — escape-room-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | escape room clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/escape-room-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-23 |
+| Last Updated Date | 2026-12-23 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/escape-room-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("escape room" had 0 hits). Owns escape room venues: selling or transferring complete themes and puzzles, stripping batteries, magnets and controllers for e-waste, wiping control room recordings, and separating freestanding set pieces (collected) from built walls and fixed theming (fit-out contractor). Indoor play venues stay with `soft-play-and-kids-activity-centre-clearance-dubai`. |
+
+### ART-458 — shisha-lounge-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | shisha lounge clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/shisha-lounge-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-23 |
+| Last Updated Date | 2026-12-23 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/shisha-lounge-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("shisha" and "hookah" had 0 hits). Owns shisha lounges and cafés: charcoal fully cooled and bagged before any collection, patio heater gas cylinders returned to the supplier, tobacco stock set aside, pipe and heater resale, majlis seating, cushions, rugs and terraces. Kitchens stay with `restaurant-equipment-removal-dubai`; heaters with `patio-heater-disposal-dubai`. |
+
+### ART-459 — vending-and-arcade-machine-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | vending and arcade machine removal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/vending-and-arcade-machine-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-23 |
+| Last Updated Date | 2026-12-23 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/vending-and-arcade-machine-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary item topic with zero prior ownership ("vending", "claw machine" and "arcade machine" had 0 hits). Owns vending, coffee, arcade and claw machines: operator and lease ownership checks, emptying stock, coins and prizes, defrosting chilled units, moving heavy top-heavy cabinets upright on dollies, refrigerant handling and lift measuring. Full gaming venues stay with ART-454. |
+
+**Images — ART-457/458/459 (2026-12-23):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84). The ART-459 featured vending machines display ordinary product packaging, judged incidental. Rejected: `29483111` (timer with a visible brand name), `18781627` (shisha plate with brand text), `5881427` (prominent drinks brand on machines) and `6071593` (licensed game-franchise artwork).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-457 Featured | Wooden box of antique-style brass keys | Priority 2, Pexels `15446635` | `public/blog/escape-room-clearance-dubai-featured.webp` | Wooden box filled with dozens of ornate antique-style brass keys of different shapes and sizes | `escape-room-clearance-dubai-featured.webp` |
+| ART-457 Inline | Rusty padlocks beside a hammer | Priority 2, Pexels `19208444` | `public/blog/escape-room-clearance-dubai-padlocks-and-tools.webp` | Several old rusty padlocks laid out beside a wooden-handled hammer and a round metal weight on a dark wooden surface | `escape-room-clearance-dubai-padlocks-and-tools.webp` |
+| ART-458 Featured | Lounge seating with patterned cushions | Priority 2, Pexels `30664540` | `public/blog/shisha-lounge-clearance-dubai-featured.webp` | Lounge seating with red and cream patterned cushions along a wall, low tables covered in fringed woven cloths and bottled water on a table | `shisha-lounge-clearance-dubai-featured.webp` |
+| ART-458 Inline | Shisha pipe bowl close-up | Priority 2, Pexels `14443340` | `public/blog/shisha-lounge-clearance-dubai-shisha-pipe.webp` | Close view of a shisha pipe with a white clay bowl and a curved metal heat-management fitting above a silver stem | `shisha-lounge-clearance-dubai-shisha-pipe.webp` |
+| ART-459 Featured | Row of orange drink vending machines | Priority 2, Pexels `32459953` | `public/blog/vending-and-arcade-machine-removal-dubai-featured.webp` | Three orange drink vending machines side by side, their glass fronts filled with rows of bottles and cans above coin slots and dispensing trays | `vending-and-arcade-machine-removal-dubai-featured.webp` |
+| ART-459 Inline | Neon-lit claw machines | Priority 2, Pexels `30351933` | `public/blog/vending-and-arcade-machine-removal-dubai-claw-machines.webp` | Row of claw machines lit in purple and pink neon with soft toys inside their glass cabinets and illuminated control panels below | `vending-and-arcade-machine-removal-dubai-claw-machines.webp` |
+
+**QA Gate Result (§42) — ART-457/458/459:** see the 2026-12-23 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

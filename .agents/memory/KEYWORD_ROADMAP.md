@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 714                                                                                                |
-| Published                                                | 456                                                                                                |
+| Total tracked keywords                                   | 717                                                                                                |
+| Published                                                | 459                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 63.9%                                                                                              |
+| Completion percentage                                    | 64.0%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 456 ÷ 714. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-22.
+Completion % = Published ÷ (Published + Remaining) = 459 ÷ 717. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-23.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3060,6 +3060,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 711→714, published 453→456, remaining unchanged at 258, completion 63.7%→63.9%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-23** — Published supplementary ART-457 `escape-room-clearance-dubai`, ART-458 `shisha-lounge-clearance-dubai` and ART-459 `vending-and-arcade-machine-removal-dubai`, added as Published Keywords rows #215–#217.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 456 existing articles. "Escape room", "shisha", "hookah", "vending", "claw machine" and "arcade machine" had 0 hits. Rejected: co-living and hostels (too close to `staff-accommodation-clearance-dubai`), trampoline parks (covered by ART-421), car washes (chemicals and pressure equipment outside scope) and nail salons (too close to `salon-and-spa-clearance-dubai`).
+  - **Distinct intent:** ART-457 owns themed escape venues with built theming scoped out. ART-458 owns shisha lounges with charcoal, gas and tobacco handled before collection; kitchens and heaters keep their own guides. ART-459 owns individual vending and arcade machines; whole gaming venues stay with ART-454.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 714→717, published 456→459, remaining unchanged at 258, completion 63.9%→64.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3399,6 +3405,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 212 | gaming and internet cafe clearance dubai | Cluster 05 | Published (added 2026-12-22 as ART-454 `gaming-and-internet-cafe-clearance-dubai`; owns gaming and internet cafés: data wiping, PC and monitor resale, chairs, desks and e-waste) |
 | 213 | party supplies and event rental store clearance dubai | Cluster 05 | Published (added 2026-12-22 as ART-455 `party-supplies-and-event-rental-store-clearance-dubai`; owns party and event rental stores: gas cylinders back to supplier, rental furniture, props and linens) |
 | 214 | bridal and abaya boutique clearance dubai | Cluster 05 | Published (added 2026-12-22 as ART-456 `bridal-and-abaya-boutique-clearance-dubai`; owns bridal and abaya boutiques: customer orders, gowns, mannequins, rails and mirrors) |
+| 215 | escape room clearance dubai | Cluster 05 | Published (added 2026-12-23 as ART-457 `escape-room-clearance-dubai`; owns escape rooms: puzzles, electronics, control rooms and freestanding sets vs. built theming) |
+| 216 | shisha lounge clearance dubai | Cluster 05 | Published (added 2026-12-23 as ART-458 `shisha-lounge-clearance-dubai`; owns shisha lounges: cold charcoal, gas cylinders, pipes, majlis seating and terraces) |
+| 217 | vending and arcade machine removal dubai | Cluster 03 | Published (added 2026-12-23 as ART-459 `vending-and-arcade-machine-removal-dubai`; owns vending, coffee, arcade and claw machines: ownership, emptying, defrosting and heavy cabinet moves) |
 
 ---
 

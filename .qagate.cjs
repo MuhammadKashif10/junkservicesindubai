@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "gaming-and-internet-cafe-clearance-dubai",
-  "party-supplies-and-event-rental-store-clearance-dubai",
-  "bridal-and-abaya-boutique-clearance-dubai",
+  "escape-room-clearance-dubai",
+  "shisha-lounge-clearance-dubai",
+  "vending-and-arcade-machine-removal-dubai",
 ];
 
 const SOURCE_IDS = {
-  "gaming-and-internet-cafe-clearance-dubai-featured.webp": 9072216,
-  "gaming-and-internet-cafe-clearance-dubai-gaming-room.webp": 6125337,
-  "party-supplies-and-event-rental-store-clearance-dubai-featured.webp": 31761358,
-  "party-supplies-and-event-rental-store-clearance-dubai-folding-chairs.webp": 1339295,
-  "bridal-and-abaya-boutique-clearance-dubai-featured.webp": 5618793,
-  "bridal-and-abaya-boutique-clearance-dubai-window-mannequin.webp": 19815532,
+  "escape-room-clearance-dubai-featured.webp": 15446635,
+  "escape-room-clearance-dubai-padlocks-and-tools.webp": 19208444,
+  "shisha-lounge-clearance-dubai-featured.webp": 30664540,
+  "shisha-lounge-clearance-dubai-shisha-pipe.webp": 14443340,
+  "vending-and-arcade-machine-removal-dubai-featured.webp": 32459953,
+  "vending-and-arcade-machine-removal-dubai-claw-machines.webp": 30351933,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

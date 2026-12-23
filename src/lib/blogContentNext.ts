@@ -36716,7 +36716,644 @@ export const bridalAndAbayaBoutiqueClearanceDubai: BlogPost = {
   ],
 };
 
+export const escapeRoomClearanceDubai: BlogPost = {
+  slug: "escape-room-clearance-dubai",
+  title: "Escape Room Clearance Dubai: Props, Puzzles and Themed Sets",
+  excerpt:
+    "How to clear a Dubai escape room venue at closure, relocation or a theme change: props and puzzles, locks and electronics, freestanding set pieces, control room equipment and reception furniture.",
+  seoTitle: "Escape Room Clearance Dubai | Props, Sets and Electronics",
+  seoDescription:
+    "Clearing a Dubai escape room? Sell props and puzzles, strip electronics and batteries, separate freestanding sets from fit-out and book one pickup.",
+  featuredImage: "/blog/escape-room-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Wooden box filled with dozens of ornate antique-style brass keys of different shapes and sizes",
+  category: "Commercial Junk Removal",
+  tags: [
+    "escape room clearance Dubai",
+    "themed venue clear-out",
+    "prop and set disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-23",
+  updatedAt: "2026-12-23",
+  intro:
+    "This guide explains how to clear an escape room venue in Dubai when it closes, moves or changes its themes. It covers props and puzzles, padlocks and electronic locks, freestanding set pieces, control room cameras and screens, and reception furniture, and makes clear which themed walls and built sets belong to a fit-out contractor rather than a clearance crew.",
+  quickAnswer:
+    "To clear an escape room in Dubai, sell or transfer working puzzles, locks and props first, then remove batteries, magnets and controllers from electronic puzzles for e-waste. Dismantle freestanding set pieces, leave built walls and fixed theming for a contractor, wipe control room devices and book one collection for the rest.",
+  body: [
+    { kind: "h2", text: "What an Escape Room Venue Holds" },
+    {
+      kind: "p",
+      spans: [
+        "An escape room looks like a set, but most of what fills it is ordinary objects with a few clever electronics. Each room holds furniture, padlocks, boxes, books, decorations and puzzle mechanisms, plus a control room that watches every game.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Escape rooms in Dubai often rent warehouse-style units for their ceiling height and space, or upper floors in leisure buildings near ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", ",
+        { text: "JLT", href: "/areas/jlt" },
+        " and ",
+        { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" },
+        ".",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Padlocks, combination locks, chests and lockable boxes.",
+        "Electronic puzzles with sensors, magnets, keypads and controllers.",
+        "Themed furniture, props, costumes and decorations.",
+        "Freestanding set pieces, false bookcases and movable panels.",
+        "Control room cameras, monitors, speakers and computers.",
+        "Reception counters, lockers, seating and photo props.",
+      ],
+    },
+    { kind: "h2", text: "Sell, Transfer or Strip the Puzzles" },
+    {
+      kind: "p",
+      spans: [
+        "Complete rooms and working puzzles have value to other venues, schools and event companies. Offer whole themes first, then individual puzzles and props.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell or transfer",
+          text: "Complete themes, working electronic puzzles, quality locks and props in good condition.",
+        },
+        {
+          label: "Strip first",
+          text: "Puzzles being cleared: remove batteries, magnets, controllers and wiring for e-waste and battery recycling.",
+        },
+        {
+          label: "Clear",
+          text: "Broken props, worn costumes, damaged decorations and cheap one-off pieces.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/escape-room-clearance-dubai-padlocks-and-tools.webp",
+      alt: "Several old rusty padlocks laid out beside a wooden-handled hammer and a round metal weight on a dark wooden surface",
+      caption: "Metal locks, chains and hardware from cleared puzzles go for scrap metal recovery.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        " and ",
+        { text: "battery disposal guide", href: "/blog/battery-disposal-dubai" },
+        " explain where stripped components go.",
+      ],
+    },
+    { kind: "h2", text: "Freestanding Sets Versus Built Theming" },
+    {
+      kind: "table",
+      headers: ["Item", "Who handles it", "Notes"],
+      rows: [
+        [
+          "Loose props and furniture",
+          "Clearance crew",
+          "Collected once sorted",
+        ],
+        [
+          "Freestanding set pieces and panels",
+          "Venue team dismantles, crew collects",
+          "Unscrew into flat sections",
+        ],
+        [
+          "Built stud walls and fixed theming",
+          "Fit-out contractor",
+          "Construction work, not junk removal",
+        ],
+        [
+          "Hidden doors and wired mechanisms",
+          "Electrician or installer disconnects",
+          "Collected once released",
+        ],
+        [
+          "Control room equipment",
+          "Venue team wipes, crew collects",
+          "Wipe recordings and drives first",
+        ],
+      ],
+      caption: "Anything built into the walls or ceiling is fit-out, not junk.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Freestanding partitions and acoustic screens are covered in our ",
+        { text: "office partition removal guide", href: "/blog/office-partition-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Sell or transfer complete themes and working puzzles.",
+        "Strip batteries, magnets and controllers from puzzles being cleared.",
+        "Wipe control room computers, cameras and recordings.",
+        "Dismantle freestanding set pieces into flat sections.",
+        "Book the loading bay or roller-shutter slot with the landlord.",
+        "Schedule one collection for props, furniture and fittings.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of each room, the control room and the access route when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For indoor play and activity venues, our ",
+        {
+          text: "soft play and kids activity centre clearance guide",
+          href: "/blog/soft-play-and-kids-activity-centre-clearance-dubai",
+        },
+        " covers similar ground.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Sell or transfer complete themes and working puzzles first.",
+    "Strip batteries, magnets and controllers before puzzles are cleared.",
+    "Wipe control room computers, cameras and recordings.",
+    "Built walls and fixed theming are fit-out work for a contractor.",
+    "Dismantle freestanding set pieces into flat sections for collection.",
+  ],
+  faqs: [
+    {
+      q: "Can escape room puzzles be sold to other venues?",
+      a: "Often yes. Complete themes and working electronic puzzles are in demand from other escape rooms, schools and event companies, so list them before booking a clearance.",
+    },
+    {
+      q: "Do you remove themed walls and built sets?",
+      a: "No. Built stud walls, fixed theming and anything set into the structure is fit-out work for a contractor. Freestanding set pieces and loose props can be collected.",
+    },
+    {
+      q: "What happens to the electronics inside puzzles?",
+      a: "Batteries, controllers, sensors and wiring are removed and sent for battery and e-waste recycling, separately from props and furniture.",
+    },
+    {
+      q: "Do control room recordings need deleting?",
+      a: "Yes. Cameras and control room computers may hold recordings of customers, so wipe them or remove and destroy the drives before collection.",
+    },
+    {
+      q: "Can an escape room be cleared in one visit?",
+      a: "Most can, once puzzles are sold or stripped and freestanding sets are dismantled. Larger multi-room venues may need a second visit.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An escape room clearance is mostly about separating what can be reused, what must be stripped and what belongs to the building. Once those are sorted, the props and furniture can leave in one planned collection.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of each room and the access route, then WhatsApp Us or Call Now. We will schedule a collection that fits your venue's loading times.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+  ],
+  relatedArticles: [
+    "soft-play-and-kids-activity-centre-clearance-dubai",
+    "electronics-disposal-dubai",
+    "office-partition-removal-dubai",
+  ],
+};
+
+export const shishaLoungeClearanceDubai: BlogPost = {
+  slug: "shisha-lounge-clearance-dubai",
+  title: "Shisha Lounge Clearance Dubai: Pipes, Seating and Terraces",
+  excerpt:
+    "How to clear a Dubai shisha lounge or café at closure or refit: shisha pipes and bowls, charcoal and heaters, floor seating and cushions, terrace furniture, kitchen and bar equipment.",
+  seoTitle: "Shisha Lounge Clearance Dubai | Pipes, Seating & Terrace",
+  seoDescription:
+    "Clearing a Dubai shisha lounge? Sell pipes, deal safely with charcoal and heaters, sort majlis seating and terrace furniture, and book one pickup.",
+  featuredImage: "/blog/shisha-lounge-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Lounge seating with red and cream patterned cushions along a wall, low tables covered in fringed woven cloths and bottled water on a table",
+  category: "Commercial Junk Removal",
+  tags: [
+    "shisha lounge clearance Dubai",
+    "shisha cafe closing",
+    "majlis seating disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-23",
+  updatedAt: "2026-12-23",
+  intro:
+    "This guide explains how to clear a shisha lounge or shisha café in Dubai when it closes, moves or refits. It covers shisha pipes, bowls and hoses, charcoal and heating equipment, floor seating, cushions and rugs, terrace furniture and heaters, and the kitchen and bar equipment that sit behind the lounge.",
+  quickAnswer:
+    "To clear a shisha lounge in Dubai, make sure all charcoal is fully cold and bagged, and keep tobacco stock apart. Sell clean shisha pipes, heaters and terrace furniture, empty gas from patio heaters and return cylinders, sort cushions and rugs, and book one collection for seating, tables, fittings and kitchen equipment.",
+  body: [
+    { kind: "h2", text: "Charcoal, Heaters and Gas Come First" },
+    {
+      kind: "p",
+      spans: [
+        "Shisha lounges use hot charcoal every day, and charcoal can stay hot for hours. Before any clearance, every burner is switched off, all charcoal is left to cool completely, and cold ash and charcoal are bagged in metal bins or heavy sacks.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Switch off and unplug charcoal heaters and burners, and let them cool fully.",
+        "Bag cold charcoal and ash separately; never load warm ash.",
+        "Close gas cylinders on patio heaters and return them to the gas supplier.",
+        "Keep tobacco stock sealed and apart, and return or dispose of it as the supplier advises.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "patio heater disposal guide", href: "/blog/patio-heater-disposal-dubai" },
+        " explains how gas heaters are prepared.",
+      ],
+    },
+    { kind: "h2", text: "Pipes, Bowls and Lounge Equipment" },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Shisha pipes and bases",
+          "Clean and sell to other lounges",
+          "Cracked glass bases or corroded stems",
+        ],
+        [
+          "Bowls, trays and tongs",
+          "Sell as sets",
+          "Broken or burnt-out pieces",
+        ],
+        [
+          "Hoses",
+          "Usually cleared",
+          "Used hoses are rarely resold",
+        ],
+        [
+          "Charcoal heaters and burners",
+          "Sell if working and clean",
+          "Faulty units go for e-waste",
+        ],
+        [
+          "Glass bases",
+          "Wrap if selling",
+          "Broken glass is boxed and labelled",
+        ],
+      ],
+      caption: "Clean, working pipes and heaters keep resale value; used hoses rarely do.",
+    },
+    {
+      kind: "image",
+      src: "/blog/shisha-lounge-clearance-dubai-shisha-pipe.webp",
+      alt: "Close view of a shisha pipe with a white clay bowl and a curved metal heat-management fitting above a silver stem",
+      caption: "Pipes are emptied, cleaned and sorted for sale before the lounge furniture is cleared.",
+    },
+    { kind: "h2", text: "Seating, Cushions, Rugs and Terraces" },
+    {
+      kind: "p",
+      spans: [
+        "Majlis-style floor seating, cushions and rugs fill most shisha lounges. They absorb smoke and spills, so condition decides whether they can be passed on.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell or reuse",
+          text: "Sound sofa frames, low tables, lanterns and terrace furniture in good condition.",
+        },
+        {
+          label: "Clean first",
+          text: "Cushion covers and rugs that wash well can be resold or donated once cleaned.",
+        },
+        {
+          label: "Clear",
+          text: "Stained or smoke-damaged cushions, worn floor mattresses and broken terrace chairs.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Terrace furniture follows our ",
+        { text: "outdoor furniture removal guide", href: "/blog/outdoor-furniture-removal-dubai" },
+        ", and rugs follow our ",
+        { text: "carpet removal guide", href: "/blog/carpet-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Shisha lounges in Dubai often have large terraces facing promenades and parks in areas such as ",
+        { text: "JBR", href: "/areas/jbr" },
+        ", ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        ". Terrace furniture often has to come through the venue or a service route, so agree timing with the landlord or mall.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Confirm all charcoal is cold, bagged and kept away from fabrics.",
+        "Return gas cylinders and set tobacco stock aside.",
+        "Sell pipes, heaters and terrace furniture that are still in good order.",
+        "Strip cushion covers and roll rugs, and stack low tables.",
+        "Agree a loading time with the landlord or mall, then book one collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the lounge, terrace and kitchen when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". Kitchen and bar equipment is covered in our ",
+        { text: "restaurant equipment removal guide", href: "/blog/restaurant-equipment-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Let all charcoal cool completely and bag cold ash separately.",
+    "Return patio heater gas cylinders to the supplier.",
+    "Keep tobacco stock sealed and apart from the collection.",
+    "Sell clean pipes, heaters and terrace furniture before clearing.",
+    "Clear smoke-damaged cushions and worn floor seating.",
+  ],
+  faqs: [
+    {
+      q: "Can charcoal and ash go in the clearance?",
+      a: "Only when completely cold. Charcoal can stay hot for hours, so let it cool fully, bag it in a metal bin or heavy sack and keep it apart from furniture and fabrics.",
+    },
+    {
+      q: "What happens to gas cylinders from terrace heaters?",
+      a: "Close the valves and return cylinders to the gas supplier. Pressurised cylinders are not included in a junk collection.",
+    },
+    {
+      q: "Are used shisha pipes worth selling?",
+      a: "Clean pipes and bases in good condition often sell to other lounges. Used hoses are usually cleared rather than resold.",
+    },
+    {
+      q: "Can majlis cushions and floor seating be reused?",
+      a: "Sound frames and washable covers can be passed on after cleaning. Cushions with smoke damage, stains or flattened filling are usually cleared.",
+    },
+    {
+      q: "Do you collect terrace furniture from a shisha café?",
+      a: "Yes. Terrace tables, chairs and loungers are collected with the rest of the contents once heaters and gas cylinders have been dealt with.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A shisha lounge clearance is safe when charcoal is cold, gas cylinders have gone back and tobacco is set aside. Sell what still works, and the seating, terrace and fittings can leave in one planned visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the lounge, terrace and kitchen, then WhatsApp Us or Call Now. We will plan a collection around your venue's access and timing.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JBR", slug: "jbr" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "restaurant-equipment-removal-dubai",
+    "patio-heater-disposal-dubai",
+    "outdoor-furniture-removal-dubai",
+  ],
+};
+
+export const vendingAndArcadeMachineRemovalDubai: BlogPost = {
+  slug: "vending-and-arcade-machine-removal-dubai",
+  title: "Vending and Arcade Machine Removal in Dubai",
+  excerpt:
+    "How to remove old vending machines, coffee and snack machines, arcade cabinets and claw machines in Dubai: ownership checks, emptying stock and cash, unplugging refrigeration and moving heavy cabinets.",
+  seoTitle: "Vending & Arcade Machine Removal Dubai | Heavy Cabinets",
+  seoDescription:
+    "Removing a vending, arcade or claw machine in Dubai? Check ownership, empty stock and coins, defrost chilled units and plan the carry for heavy cabinets.",
+  featuredImage: "/blog/vending-and-arcade-machine-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Three orange drink vending machines side by side, their glass fronts filled with rows of bottles and cans above coin slots and dispensing trays",
+  category: "Guides",
+  tags: [
+    "vending machine removal Dubai",
+    "arcade machine disposal",
+    "claw machine removal",
+    "heavy item removal Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-23",
+  updatedAt: "2026-12-23",
+  intro:
+    "This guide explains how to remove old vending machines, coffee and snack machines, arcade cabinets and claw machines in Dubai, from a single unit in an office lobby to a row of games in a leisure venue. It covers who owns the machine, emptying stock, coins and prizes, defrosting chilled units, and moving cabinets that are far heavier than they look.",
+  quickAnswer:
+    "Before removing a vending or arcade machine in Dubai, check whether it belongs to an operator or supplier, who should collect it. For owned machines, empty stock, coins and prizes, unplug and defrost chilled units for a day, remove keys and batteries, and book a collection with enough people and a dolly for heavy cabinets.",
+  body: [
+    { kind: "h2", text: "Check Who Owns the Machine" },
+    {
+      kind: "p",
+      spans: [
+        "Many vending and coffee machines in offices, gyms and residential buildings belong to an operator who stocks and services them. Arcade and claw machines in venues are sometimes leased too. A machine that belongs to someone else goes back to them.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Look for an operator sticker, contact number or asset tag on the cabinet.",
+        "Check service or supply agreements for the machine.",
+        "Ask the operator to collect their own machines before the clearance.",
+        "Only owned machines are included in a junk collection.",
+      ],
+    },
+    { kind: "h2", text: "Empty and Prepare the Machine" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Vending and snack machines",
+          text: "Remove all stock and coins, empty the cash box and leave the doors open to air.",
+        },
+        {
+          label: "Chilled drink machines",
+          text: "Unplug and leave doors open for at least a day so the unit defrosts and dries before moving.",
+        },
+        {
+          label: "Arcade and claw machines",
+          text: "Empty coin boxes and prize cabinets, remove keys and any batteries, and coil power cables.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/vending-and-arcade-machine-removal-dubai-claw-machines.webp",
+      alt: "Row of claw machines lit in purple and pink neon with soft toys inside their glass cabinets and illuminated control panels below",
+      caption: "Claw and prize machines are emptied of prizes and coins, and their glass is checked before moving.",
+    },
+    { kind: "h2", text: "Weight, Glass and Moving the Cabinet" },
+    {
+      kind: "p",
+      spans: [
+        "Vending and arcade cabinets are heavy, tall and top-heavy, with glass fronts and steel frames. A loaded drink machine can weigh several hundred kilograms, so it is always moved upright on a heavy-duty dolly, never tipped onto its glass.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Machine", "Main risk", "How it moves"],
+      rows: [
+        [
+          "Drink and snack vending machines",
+          "Weight and glass front",
+          "Upright on a heavy dolly with straps",
+        ],
+        [
+          "Coffee machines",
+          "Water tanks and grounds",
+          "Drained, emptied and carried upright",
+        ],
+        [
+          "Arcade cabinets",
+          "Top-heavy screen cabinet",
+          "Two or more people, kept upright",
+        ],
+        [
+          "Claw and prize machines",
+          "Large glass panels",
+          "Glass checked and protected, moved upright",
+        ],
+      ],
+      caption: "Measure lifts and doorways first; many machines are taller than standard doors.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Chilled machines contain refrigerant, so they are handled like fridges, as explained in our ",
+        { text: "refrigerator removal guide", href: "/blog/refrigerator-removal-dubai" },
+        ". Broken cabinets go for scrap metal and e-waste recovery.",
+      ],
+    },
+    { kind: "h2", text: "Booking the Removal" },
+    {
+      kind: "ol",
+      items: [
+        "Confirm ownership and send operator machines back.",
+        "Empty stock, coins and prizes, and remove keys and batteries.",
+        "Unplug and defrost chilled machines a day ahead.",
+        "Measure doors, corridors and the service lift.",
+        "Book a service lift or loading slot with building management.",
+        "Schedule the collection and mention each machine's type and size.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Office and building machines in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        " and ",
+        { text: "JLT", href: "/areas/jlt" },
+        " usually need a booked service lift. Send photos when you ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ". A full gaming venue is covered in our ",
+        { text: "gaming and internet café clearance guide", href: "/blog/gaming-and-internet-cafe-clearance-dubai" },
+        ", and staff kitchens in our ",
+        { text: "office kitchen and pantry clearance guide", href: "/blog/office-kitchen-and-pantry-clearance-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Check for an operator or lease before removing any machine.",
+    "Empty stock, coins and prizes, and remove keys and batteries.",
+    "Defrost chilled vending machines for at least a day before moving.",
+    "Move cabinets upright on a heavy dolly; never tip them onto the glass.",
+    "Measure doors and lifts, as many machines are taller than standard doors.",
+  ],
+  faqs: [
+    {
+      q: "Who removes a vending machine in an office building?",
+      a: "If an operator stocks and services it, the operator usually owns it and collects it. Owned machines can be included in a junk removal collection once they are emptied and unplugged.",
+    },
+    {
+      q: "How heavy is a drink vending machine?",
+      a: "Many weigh several hundred kilograms, especially with stock inside. They are moved upright on a heavy-duty dolly with straps and enough people, never tipped onto the glass.",
+    },
+    {
+      q: "Do chilled vending machines need defrosting?",
+      a: "Yes. Unplug them and leave the doors open for at least a day so they defrost and dry, which prevents leaks during the move.",
+    },
+    {
+      q: "Are old arcade cabinets worth selling?",
+      a: "Working cabinets and claw machines often sell to collectors, venues and home buyers. Broken ones go for scrap metal and e-waste recovery.",
+    },
+    {
+      q: "Will a vending machine fit in a service lift?",
+      a: "Often, but measure first. Many machines are taller than standard doorways, so check lift depth, door height and corridor turns before booking.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Removing a vending or arcade machine is straightforward once ownership is clear and the cabinet is emptied, defrosted and measured. With the right dolly and enough hands, even the heaviest machine leaves safely.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the machines and the route out, then WhatsApp Us or Call Now. We will send a team with the right equipment for heavy cabinets.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "refrigerator-removal-dubai",
+    "gaming-and-internet-cafe-clearance-dubai",
+    "office-kitchen-and-pantry-clearance-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  escapeRoomClearanceDubai,
+  shishaLoungeClearanceDubai,
+  vendingAndArcadeMachineRemovalDubai,
   gamingAndInternetCafeClearanceDubai,
   partySuppliesAndEventRentalStoreClearanceDubai,
   bridalAndAbayaBoutiqueClearanceDubai,
