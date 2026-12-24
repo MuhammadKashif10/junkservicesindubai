@@ -37350,7 +37350,632 @@ export const vendingAndArcadeMachineRemovalDubai: BlogPost = {
   ],
 };
 
+export const mallKioskAndCartRemovalDubai: BlogPost = {
+  slug: "mall-kiosk-and-cart-removal-dubai",
+  title: "Mall Kiosk and Cart Removal in Dubai",
+  excerpt:
+    "How to remove a mall kiosk, retail cart or pop-up stand in Dubai at the end of a licence: stock and fixtures, glass and lighting, power disconnection, mall permits and overnight removal.",
+  seoTitle: "Mall Kiosk and Cart Removal Dubai | Pop-Up Stand Guide",
+  seoDescription:
+    "Removing a mall kiosk or retail cart in Dubai? Clear stock, have power disconnected, wrap glass, book the mall's overnight slot and arrange one pickup.",
+  featuredImage: "/blog/mall-kiosk-and-cart-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Bright empty shopping mall walkway with a polished floor, a bench and plant on the left and a standing sign beside shopfronts on the right",
+  category: "Commercial Junk Removal",
+  tags: [
+    "mall kiosk removal Dubai",
+    "retail cart disposal",
+    "pop-up stand removal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-24",
+  updatedAt: "2026-12-24",
+  intro:
+    "This guide explains how to remove a mall kiosk, retail cart or pop-up stand in Dubai when a licence ends, a brand moves or a seasonal stand comes down. It covers clearing stock, having power and lighting disconnected, handling glass and display fittings, and working within the mall's permits and overnight removal windows.",
+  quickAnswer:
+    "To remove a mall kiosk or cart in Dubai, clear all stock first, then have the mall's approved technician disconnect power and lighting. Get the mall's removal permit and overnight slot, wrap glass panels and display cases, dismantle the unit if it comes apart, and book one collection for the frame, fittings and waste.",
+  body: [
+    { kind: "h2", text: "Who Owns the Kiosk" },
+    {
+      kind: "p",
+      spans: [
+        "Some malls provide standard kiosks or carts to tenants, while brands often bring their own custom-built units. Check the licence agreement before anything is removed, because a mall-owned unit stays and only the tenant's stock and fittings leave.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Mall-owned kiosk or cart",
+          text: "Remove stock, signage and the tenant's own fittings, then hand the unit back as the agreement requires.",
+        },
+        {
+          label: "Tenant-owned custom kiosk",
+          text: "The whole unit is removed, either moved to storage or dismantled and collected.",
+        },
+        {
+          label: "Leased display units",
+          text: "Return screens, fridges or display cases to the supplier that owns them.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Clearing Stock, Power and Glass" },
+    {
+      kind: "ul",
+      items: [
+        "Pack or sell remaining stock and return supplier display units.",
+        "Have the mall's approved electrician disconnect power and lighting.",
+        "Remove screens, card terminals and tills, and wipe any data.",
+        "Lift out glass shelves and wrap glass panels and cabinet doors.",
+        "Remove signage and vinyl graphics if the mall requires it.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/mall-kiosk-and-cart-removal-dubai-glass-display-cabinets.webp",
+      alt: "Empty glass display cabinet with pale green frames and a metal handle, its shelves bare and reflecting the shop around it",
+      caption: "Glass cabinets and panels are emptied and wrapped before a kiosk is moved through the mall.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "mirror and glass furniture disposal guide", href: "/blog/mirror-and-glass-furniture-disposal-dubai" },
+        " explains how glass is carried and where it goes.",
+      ],
+    },
+    { kind: "h2", text: "Mall Permits and Overnight Removal" },
+    {
+      kind: "p",
+      spans: [
+        "Malls in Dubai control when and how bulky items move. Kiosks are normally removed after closing, through service corridors and loading docks, with floor protection and a mall security escort where required.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Step", "What to check", "Why it matters"],
+      rows: [
+        [
+          "Removal permit",
+          "Request it from mall management in advance",
+          "No permit usually means no access",
+        ],
+        [
+          "Time slot",
+          "Overnight or early-morning window",
+          "Kiosks cannot move during trading hours",
+        ],
+        [
+          "Route",
+          "Service corridor, goods lift and loading dock",
+          "Kiosks must fit through every door on the route",
+        ],
+        [
+          "Floor protection",
+          "Boards or mats under wheels and dollies",
+          "Mall floors are easily scratched",
+        ],
+        [
+          "Vehicle access",
+          "Loading dock height and bay booking",
+          "Large trucks may not fit some docks",
+        ],
+      ],
+      caption: "Measure the kiosk against the narrowest door on the service route before removal night.",
+    },
+    { kind: "h2", text: "Dismantling and Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Confirm whether the kiosk comes apart into panels or moves in one piece.",
+        "Unscrew counters, canopies and display panels, and bag the fixings.",
+        "Wrap glass and stack panels flat on a trolley.",
+        "Move everything to the loading dock along the approved route.",
+        "Leave the floor clean and hand the space back to mall management.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Malls across Dubai, including those near ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        ", ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        ", run their own permit processes. Send photos and measurements of the kiosk when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For a full shop unit, our ",
+        { text: "retail shop clearance guide", href: "/blog/retail-shop-clearance-dubai" },
+        " covers the wider job, and our ",
+        { text: "perfume and oud shop clearance guide", href: "/blog/perfume-and-oud-shop-clearance-dubai" },
+        " covers a common kiosk trade.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Check whether the kiosk belongs to the mall, the tenant or a supplier.",
+    "Have the mall's approved electrician disconnect power and lighting.",
+    "Get the removal permit and an overnight slot from mall management.",
+    "Wrap glass panels and measure the kiosk against every door on the route.",
+    "Dismantle into panels where possible and protect mall floors.",
+  ],
+  faqs: [
+    {
+      q: "Can a mall kiosk be removed during opening hours?",
+      a: "Usually not. Malls in Dubai normally require kiosks to be removed after closing or early in the morning, through service corridors and loading docks.",
+    },
+    {
+      q: "Who disconnects the power to a kiosk?",
+      a: "The mall's approved electrician or maintenance team. Kiosk lighting and sockets are connected to the mall's supply, so the crew collects the unit only after it is disconnected.",
+    },
+    {
+      q: "Does a mall-owned kiosk get removed too?",
+      a: "No. If the mall owns the kiosk or cart, it stays. Only the tenant's stock, signage and own fittings are removed.",
+    },
+    {
+      q: "Will a kiosk fit through a mall's service corridor?",
+      a: "Often, but measure first. Custom kiosks may need to come apart into panels to pass through doors and goods lifts on the service route.",
+    },
+    {
+      q: "Can custom kiosks be reused?",
+      a: "Sometimes. Sound, well-built kiosks can be stored or sold to another brand. Damaged or branded units are dismantled and collected.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Removing a mall kiosk is mostly about permission and preparation. Clear the stock, get power disconnected, secure the permit and measure the route, and the unit can leave in one overnight visit.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos and measurements of your kiosk with your mall's removal window, then WhatsApp Us or Call Now. We will plan the collection around the mall's rules.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "retail-shop-clearance-dubai",
+    "perfume-and-oud-shop-clearance-dubai",
+    "mirror-and-glass-furniture-disposal-dubai",
+  ],
+};
+
+export const iceCreamAndDessertShopClearanceDubai: BlogPost = {
+  slug: "ice-cream-and-dessert-shop-clearance-dubai",
+  title: "Ice Cream and Dessert Shop Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai ice cream parlour, gelato shop or dessert café at closure or refit: display freezers, soft-serve and gelato machines, chest freezers, counters, seating and leftover stock.",
+  seoTitle: "Ice Cream & Dessert Shop Clearance Dubai | Freezers",
+  seoDescription:
+    "Clearing a Dubai ice cream or dessert shop? Empty and defrost freezers, drain machines, sell working equipment and book one collection for the rest.",
+  featuredImage: "/blog/ice-cream-and-dessert-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Curved glass gelato display freezer with trays of colourful ice cream flavours, each marked with a small round label",
+  category: "Commercial Junk Removal",
+  tags: [
+    "ice cream shop clearance Dubai",
+    "gelato display freezer removal",
+    "dessert cafe closing",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-24",
+  updatedAt: "2026-12-24",
+  intro:
+    "This guide explains how to clear an ice cream parlour, gelato shop or dessert café in Dubai when it closes, moves or refits. It covers display freezers, soft-serve and gelato machines, chest and upright freezers, counters and seating, and leftover stock, with a plan that suits a mall unit or a beachfront kiosk.",
+  quickAnswer:
+    "To clear an ice cream or dessert shop in Dubai, run down or donate stock, then empty, switch off and defrost every freezer for at least a day. Drain and clean soft-serve and gelato machines, sell working equipment, and book one collection for freezers, counters and seating, with refrigerated units handled for refrigerant recovery.",
+  body: [
+    { kind: "h2", text: "Stock and Freezers Come First" },
+    {
+      kind: "p",
+      spans: [
+        "Frozen stock melts fast in Dubai's heat. Plan the last week so stock runs down, then give away or donate what is left before the freezers are switched off.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Stop making new batches a few days before closing and sell down stock.",
+        "Donate sealed, in-date products where possible.",
+        "Bin melted or opened stock in sealed bags on the last day.",
+        "Switch off and unplug every freezer, and leave lids and doors open.",
+        "Let freezers defrost for at least a day, then mop out water and dry them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "freezer removal guide", href: "/blog/freezer-removal-dubai" },
+        " explains how freezers are defrosted and prepared before they move.",
+      ],
+    },
+    { kind: "h2", text: "Display Freezers and Machines" },
+    {
+      kind: "table",
+      headers: ["Equipment", "How it is prepared", "Usual route"],
+      rows: [
+        [
+          "Gelato and scoop display freezers",
+          "Emptied, defrosted, glass wrapped",
+          "Sell if working; otherwise refrigerant recovery and scrap",
+        ],
+        [
+          "Soft-serve machines",
+          "Drained, cleaned and dried",
+          "Sell to another shop or dealer",
+        ],
+        [
+          "Batch freezers and gelato makers",
+          "Drained, cleaned, disconnected from water",
+          "Sell or scrap",
+        ],
+        [
+          "Chest and upright freezers",
+          "Emptied and defrosted",
+          "Sell or refrigerant recovery",
+        ],
+        [
+          "Blenders, waffle irons and toppings units",
+          "Cleaned and boxed",
+          "Sell or e-waste",
+        ],
+      ],
+      caption: "All refrigerated equipment contains refrigerant and is never dumped as general waste.",
+    },
+    {
+      kind: "image",
+      src: "/blog/ice-cream-and-dessert-shop-clearance-dubai-shop-counter.webp",
+      alt: "Man in a white polo shirt working behind a dimly lit ice cream shop counter with a display cabinet in front and equipment along the back",
+      caption: "Counters and back-bar equipment are cleared once freezers are empty and defrosted.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Technician first",
+          text: "Machines plumbed into water or drainage, and any three-phase equipment, are disconnected by a qualified technician.",
+        },
+        {
+          label: "Shop team",
+          text: "Drains, cleans and dries machines, and empties and defrosts freezers.",
+        },
+        {
+          label: "Crew collects",
+          text: "Disconnected freezers and machines, counters, seating, shelving and fittings.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Seating, Counters and Fittings" },
+    {
+      kind: "p",
+      spans: [
+        "Dessert cafés often have bright seating, counters and display shelving. Freestanding furniture can be sold or collected, while built-in counters and fixed joinery stay with the landlord or fit-out contractor.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Sell tables, chairs and stools in matching sets.",
+        "Wrap glass counter tops and display shelves.",
+        "Remove menu screens and wipe tills and card terminals.",
+        "Leave built-in counters, sinks and fixed shelving for the landlord.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Ice cream and dessert shops in Dubai cluster in malls and along beachfront promenades near ",
+        { text: "JBR", href: "/areas/jbr" },
+        ", ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " and ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ". Mall units clear outside trading hours, and promenade units may need a set loading time.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the freezers, machines and access when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". A full commercial kitchen behind the shop is covered in our ",
+        { text: "restaurant equipment removal guide", href: "/blog/restaurant-equipment-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Run down frozen stock and donate sealed products before closing.",
+    "Switch off and defrost every freezer for at least a day before collection.",
+    "Drain and clean soft-serve and gelato machines before they move.",
+    "Refrigerated units go for refrigerant recovery, never general waste.",
+    "Built-in counters and sinks stay with the landlord or fit-out contractor.",
+  ],
+  faqs: [
+    {
+      q: "How long should a display freezer defrost before collection?",
+      a: "At least a day with the power off and lids or doors open. Mop out the water and let it dry so nothing leaks during the move.",
+    },
+    {
+      q: "Are used soft-serve machines worth selling?",
+      a: "Often yes. Working soft-serve and gelato machines sell to other shops, cafés and used equipment dealers, so list them before booking a clearance.",
+    },
+    {
+      q: "What happens to old freezers after collection?",
+      a: "Refrigerated equipment is handled so the refrigerant can be recovered before the metal is recycled. It is never dumped as general waste.",
+    },
+    {
+      q: "Can unsold ice cream be donated?",
+      a: "Sealed, in-date products can sometimes be donated, but frozen stock needs to stay frozen, so arrange collection before the freezers are switched off.",
+    },
+    {
+      q: "Do you remove built-in counters?",
+      a: "No. Built-in counters, sinks and fixed joinery are part of the fit-out and stay with the landlord or fit-out contractor. Freestanding counters can be collected.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An ice cream shop clearance is mostly about timing the freezers. Run down stock, defrost and drain everything, sell what works, and the rest of the shop can leave in one well-planned visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send photos of your freezers, machines and access, then WhatsApp Us or Call Now. We will schedule a collection once the freezers are empty and defrosted.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JBR", slug: "jbr" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "freezer-removal-dubai",
+    "restaurant-equipment-removal-dubai",
+    "refrigerator-removal-dubai",
+  ],
+};
+
+export const recordingStudioClearanceDubai: BlogPost = {
+  slug: "recording-studio-clearance-dubai",
+  title: "Recording Studio Clearance Dubai: Consoles, Monitors and Booths",
+  excerpt:
+    "How to clear a Dubai recording, podcast or post-production studio at closure or relocation: mixing consoles, outboard gear, monitors, computers and client files, acoustic treatment and vocal booths.",
+  seoTitle: "Recording Studio Clearance Dubai | Consoles & Booths",
+  seoDescription:
+    "Clearing a Dubai recording or podcast studio? Sell consoles and outboard gear, back up and wipe client sessions, sort acoustic panels and book a pickup.",
+  featuredImage: "/blog/recording-studio-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Sound engineer in headphones seen from behind at a large mixing console with two screens showing audio editing software in a dark studio",
+  category: "Commercial Junk Removal",
+  tags: [
+    "recording studio clearance Dubai",
+    "podcast studio clear-out",
+    "audio equipment disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-24",
+  updatedAt: "2026-12-24",
+  intro:
+    "This guide explains how to clear a recording, podcast or post-production studio in Dubai when it closes, moves or rebuilds. It covers mixing consoles and outboard gear, studio monitors and computers, client sessions and files, acoustic panels and bass traps, and vocal booths, and makes clear which acoustic construction belongs to a fit-out contractor.",
+  quickAnswer:
+    "To clear a recording studio in Dubai, back up client sessions as agreed, then wipe or destroy every drive. Sell consoles, outboard gear, monitors and microphones, send broken electronics for e-waste, take down freestanding and screwed-on acoustic panels, leave built room-in-room construction for a contractor and book one collection.",
+  body: [
+    { kind: "h2", text: "Client Sessions and Data Come First" },
+    {
+      kind: "p",
+      spans: [
+        "Studio computers and drives hold clients' unreleased music, voice recordings and project files. Before anything is sold or collected, client work is delivered or archived as agreed, and every drive is wiped or destroyed.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Deliver or archive",
+          text: "Send clients their sessions and stems, or archive them under the terms of your agreements.",
+        },
+        {
+          label: "Wipe",
+          text: "Computers, interfaces and storage that will be sold or reused.",
+        },
+        {
+          label: "Destroy",
+          text: "Drives from broken machines or anything going for e-waste.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guide to ",
+        {
+          text: "data destruction for office electronics",
+          href: "/blog/data-destruction-office-electronics-dubai",
+        },
+        " explains the options.",
+      ],
+    },
+    { kind: "h2", text: "Consoles, Outboard Gear and Monitors" },
+    {
+      kind: "table",
+      headers: ["Equipment", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Mixing consoles",
+          "Sell to studios or dealers",
+          "Faulty channels or failed power supplies; e-waste",
+        ],
+        [
+          "Outboard gear and racks",
+          "Sell unit by unit",
+          "Broken units go to e-waste; empty racks to scrap metal",
+        ],
+        [
+          "Studio monitors and subwoofers",
+          "Sell in pairs",
+          "Blown drivers or failed amplifiers; e-waste",
+        ],
+        [
+          "Microphones and stands",
+          "Sell or pass on",
+          "Broken mics to e-waste; bent stands to scrap",
+        ],
+        [
+          "Cables and patch bays",
+          "Sell in bundles",
+          "Damaged cables to e-waste",
+        ],
+      ],
+      caption: "Working studio gear has a strong resale market; broken electronics go for e-waste.",
+    },
+    {
+      kind: "image",
+      src: "/blog/recording-studio-clearance-dubai-outboard-gear.webp",
+      alt: "Rack of outboard audio processors with rows of red and blue knobs and an analogue meter beside a screen showing multitrack audio",
+      caption: "Outboard gear is unracked and sold unit by unit, with broken pieces sent for e-waste.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Instruments and amplifiers follow our ",
+        { text: "musical instrument disposal guide", href: "/blog/musical-instrument-disposal-dubai" },
+        ", and speakers follow our ",
+        { text: "speaker and audio system disposal guide", href: "/blog/speaker-and-audio-system-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Acoustic Treatment and Booths" },
+    {
+      kind: "p",
+      spans: [
+        "Studios are full of acoustic treatment. Freestanding panels, screwed-on absorbers and portable vocal booths can be removed and collected, but room-in-room construction, floated floors and built isolation walls are fit-out work.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Unscrew wall and ceiling panels and bass traps, and stack them flat.",
+        "Dismantle portable vocal booths into their panels.",
+        "Bag loose foam, which usually goes to general waste.",
+        "Leave built isolation walls, floated floors and fixed doors for a contractor.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Deliver or archive client work and wipe every drive.",
+        "Sell consoles, outboard gear, monitors and microphones.",
+        "Box broken electronics and cables for e-waste.",
+        "Remove loose acoustic panels and dismantle portable booths.",
+        "Book a loading slot with the landlord or building management.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Studios in Dubai often sit in media-zone buildings in ",
+        { text: "Dubai Production City", href: "/areas/dubai-production-city" },
+        " and ",
+        { text: "Dubai Design District", href: "/areas/dubai-design-district" },
+        ", or in warehouse units. Send photos of the control room, live room and booths when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". Our ",
+        { text: "photography studio clearance guide", href: "/blog/photography-studio-clearance-dubai" },
+        " and ",
+        { text: "music school clearance guide", href: "/blog/music-school-clearance-dubai" },
+        " cover similar creative spaces.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Deliver or archive client sessions, then wipe or destroy every drive.",
+    "Sell consoles, outboard gear, monitors and microphones before clearing.",
+    "Send broken studio electronics and cables for e-waste recycling.",
+    "Loose acoustic panels and portable booths can be collected.",
+    "Room-in-room construction and floated floors are fit-out work.",
+  ],
+  faqs: [
+    {
+      q: "What should a studio do with client recordings when it closes?",
+      a: "Deliver sessions to clients or archive them under the terms agreed, then wipe or destroy every drive before computers and storage are sold or collected.",
+    },
+    {
+      q: "Is used studio equipment worth selling?",
+      a: "Often yes. Mixing consoles, outboard gear, monitors and microphones have an active resale market among studios, producers and dealers.",
+    },
+    {
+      q: "Can acoustic foam be recycled?",
+      a: "Rarely. Most acoustic foam and panels are mixed materials, so loose foam usually goes to general waste. Panels in good condition can be passed on.",
+    },
+    {
+      q: "Do you remove vocal booths?",
+      a: "Portable vocal booths that come apart into panels can be dismantled and collected. Built isolation booths and room-in-room construction are fit-out work for a contractor.",
+    },
+    {
+      q: "What happens to broken audio equipment?",
+      a: "It goes for e-waste recycling, where metals and components are recovered. Empty steel racks can go for scrap metal.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A recording studio clearance is safe when client work is handled first, valuable gear is sold and broken electronics go for e-waste. With loose treatment taken down and built rooms left to a contractor, the rest can leave in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "Send photos of your control room, live room and booths, then WhatsApp Us or Call Now. We will plan a collection around your building's loading times.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Production City", slug: "dubai-production-city" },
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "musical-instrument-disposal-dubai",
+    "music-school-clearance-dubai",
+    "photography-studio-clearance-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  mallKioskAndCartRemovalDubai,
+  iceCreamAndDessertShopClearanceDubai,
+  recordingStudioClearanceDubai,
   escapeRoomClearanceDubai,
   shishaLoungeClearanceDubai,
   vendingAndArcadeMachineRemovalDubai,

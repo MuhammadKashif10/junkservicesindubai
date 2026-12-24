@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 459               |
-| Published Articles                                         | 459               |
+| Total Articles                                             | 462               |
+| Published Articles                                         | 462               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -509,6 +509,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-457 | escape room clearance dubai | escape-room-clearance-dubai | C05 (supplementary) | Published | 2026-12-23 | 2026-12-23 | 594 |
 | ART-458 | shisha lounge clearance dubai | shisha-lounge-clearance-dubai | C05 (supplementary) | Published | 2026-12-23 | 2026-12-23 | 612 |
 | ART-459 | vending and arcade machine removal dubai | vending-and-arcade-machine-removal-dubai | C03 (supplementary) | Published | 2026-12-23 | 2026-12-23 | 625 |
+| ART-460 | mall kiosk and cart removal dubai | mall-kiosk-and-cart-removal-dubai | C05 (supplementary) | Published | 2026-12-24 | 2026-12-24 | 627 |
+| ART-461 | ice cream and dessert shop clearance dubai | ice-cream-and-dessert-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-24 | 2026-12-24 | 581 |
+| ART-462 | recording studio clearance dubai | recording-studio-clearance-dubai | C05 (supplementary) | Published | 2026-12-24 | 2026-12-24 | 585 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14301,6 +14304,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-459 Inline | Neon-lit claw machines | Priority 2, Pexels `30351933` | `public/blog/vending-and-arcade-machine-removal-dubai-claw-machines.webp` | Row of claw machines lit in purple and pink neon with soft toys inside their glass cabinets and illuminated control panels below | `vending-and-arcade-machine-removal-dubai-claw-machines.webp` |
 
 **QA Gate Result (§42) — ART-457/458/459:** see the 2026-12-23 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-460 — mall-kiosk-and-cart-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | mall kiosk and cart removal dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/mall-kiosk-and-cart-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-24 |
+| Last Updated Date | 2026-12-24 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/mall-kiosk-and-cart-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic ("mall kiosk" had 4 passing hits, none owning the topic; "retail kiosk" 0). Owns mall kiosks, carts and pop-up stands: mall-owned vs. tenant-owned vs. leased units, stock clearance, power disconnected by the mall's approved electrician, glass wrapping, removal permits, overnight slots, service-route measuring and floor protection. Full shop units stay with `retail-shop-clearance-dubai`. |
+
+### ART-461 — ice-cream-and-dessert-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | ice cream and dessert shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/ice-cream-and-dessert-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-24 |
+| Last Updated Date | 2026-12-24 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/ice-cream-and-dessert-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("soft-serve" and "gelato" had 0 hits). Owns ice cream parlours, gelato shops and dessert cafés: running down frozen stock, defrosting display, chest and upright freezers, draining soft-serve and gelato machines, technician disconnection of plumbed equipment, refrigerant recovery, seating and counters with built-in joinery scoped out. Kitchens stay with `restaurant-equipment-removal-dubai`; single freezers with `freezer-removal-dubai`. |
+
+### ART-462 — recording-studio-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | recording studio clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/recording-studio-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-24 |
+| Last Updated Date | 2026-12-24 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/recording-studio-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("mixing desk", "studio monitor" and "acoustic foam" had 0 hits; ART-448 mentions recording computers only in passing). Owns recording, podcast and post-production studios: delivering or archiving client sessions and wiping drives, resale of consoles, outboard gear, monitors and microphones, e-waste routing, loose acoustic panels and portable booths collected, and room-in-room construction scoped out. Instruments stay with `musical-instrument-disposal-dubai`; teaching spaces with ART-448. |
+
+**Images — ART-460/461/462 (2026-12-24):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84). The ART-460 inline was cropped from the left of the frame to exclude a shop decal on the glass; the ART-460 featured shows a small in-mall sign in the background, judged incidental. Rejected: `2954405` (luxury brand storefronts), `3086738` (newsstand covered in magazine titles), `1352278` and `5061033` (near-duplicate gelato shots) and `39332198`/`8133006` (weaker studio crops).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-460 Featured | Empty bright shopping mall walkway | Priority 2, Pexels `32094984` | `public/blog/mall-kiosk-and-cart-removal-dubai-featured.webp` | Bright empty shopping mall walkway with a polished floor, a bench and plant on the left and a standing sign beside shopfronts on the right | `mall-kiosk-and-cart-removal-dubai-featured.webp` |
+| ART-460 Inline | Empty glass display cabinet | Priority 2, Pexels `8681014` | `public/blog/mall-kiosk-and-cart-removal-dubai-glass-display-cabinets.webp` | Empty glass display cabinet with pale green frames and a metal handle, its shelves bare and reflecting the shop around it | `mall-kiosk-and-cart-removal-dubai-glass-display-cabinets.webp` |
+| ART-461 Featured | Gelato display freezer with labelled trays | Priority 2, Pexels `1352271` | `public/blog/ice-cream-and-dessert-shop-clearance-dubai-featured.webp` | Curved glass gelato display freezer with trays of colourful ice cream flavours, each marked with a small round label | `ice-cream-and-dessert-shop-clearance-dubai-featured.webp` |
+| ART-461 Inline | Worker behind an ice cream counter | Priority 2, Pexels `18003564` | `public/blog/ice-cream-and-dessert-shop-clearance-dubai-shop-counter.webp` | Man in a white polo shirt working behind a dimly lit ice cream shop counter with a display cabinet in front and equipment along the back | `ice-cream-and-dessert-shop-clearance-dubai-shop-counter.webp` |
+| ART-462 Featured | Engineer at a mixing console | Priority 2, Pexels `4988139` | `public/blog/recording-studio-clearance-dubai-featured.webp` | Sound engineer in headphones seen from behind at a large mixing console with two screens showing audio editing software in a dark studio | `recording-studio-clearance-dubai-featured.webp` |
+| ART-462 Inline | Outboard gear beside an editing screen | Priority 2, Pexels `7088046` | `public/blog/recording-studio-clearance-dubai-outboard-gear.webp` | Rack of outboard audio processors with rows of red and blue knobs and an analogue meter beside a screen showing multitrack audio | `recording-studio-clearance-dubai-outboard-gear.webp` |
+
+**QA Gate Result (§42) — ART-460/461/462:** see the 2026-12-24 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

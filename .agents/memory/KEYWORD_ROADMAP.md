@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 717                                                                                                |
-| Published                                                | 459                                                                                                |
+| Total tracked keywords                                   | 720                                                                                                |
+| Published                                                | 462                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 64.0%                                                                                              |
+| Completion percentage                                    | 64.2%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 459 ÷ 717. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-23.
+Completion % = Published ÷ (Published + Remaining) = 462 ÷ 720. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-24.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3066,6 +3066,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 714→717, published 456→459, remaining unchanged at 258, completion 63.9%→64.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-24** — Published supplementary ART-460 `mall-kiosk-and-cart-removal-dubai`, ART-461 `ice-cream-and-dessert-shop-clearance-dubai` and ART-462 `recording-studio-clearance-dubai`, added as Published Keywords rows #218–#220.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 459 existing articles. "Retail kiosk", "soft-serve", "gelato", "mixing desk", "studio monitor" and "acoustic foam" had 0 hits; "mall kiosk" appeared only in passing. Rejected: bowling alleys and padel courts (lanes and courts are fixed construction), laser and beauty clinics (too close to `clinic-furniture-disposal-dubai`) and food trucks (vehicle disposal is outside scope).
+  - **Distinct intent:** ART-460 owns mall kiosks and carts; full shop units stay with `retail-shop-clearance-dubai`. ART-461 owns dessert retail with freezer timing; kitchens and single freezers keep their own guides. ART-462 owns commercial studios; teaching spaces and instruments keep their own guides.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 717→720, published 459→462, remaining unchanged at 258, completion 64.0%→64.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3408,6 +3414,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 215 | escape room clearance dubai | Cluster 05 | Published (added 2026-12-23 as ART-457 `escape-room-clearance-dubai`; owns escape rooms: puzzles, electronics, control rooms and freestanding sets vs. built theming) |
 | 216 | shisha lounge clearance dubai | Cluster 05 | Published (added 2026-12-23 as ART-458 `shisha-lounge-clearance-dubai`; owns shisha lounges: cold charcoal, gas cylinders, pipes, majlis seating and terraces) |
 | 217 | vending and arcade machine removal dubai | Cluster 03 | Published (added 2026-12-23 as ART-459 `vending-and-arcade-machine-removal-dubai`; owns vending, coffee, arcade and claw machines: ownership, emptying, defrosting and heavy cabinet moves) |
+| 218 | mall kiosk and cart removal dubai | Cluster 05 | Published (added 2026-12-24 as ART-460 `mall-kiosk-and-cart-removal-dubai`; owns kiosks, carts and pop-up stands: ownership, power disconnection, permits and overnight removal) |
+| 219 | ice cream and dessert shop clearance dubai | Cluster 05 | Published (added 2026-12-24 as ART-461 `ice-cream-and-dessert-shop-clearance-dubai`; owns ice cream and dessert shops: stock run-down, freezer defrosting, machines and refrigerant) |
+| 220 | recording studio clearance dubai | Cluster 05 | Published (added 2026-12-24 as ART-462 `recording-studio-clearance-dubai`; owns recording and podcast studios: client data, studio gear resale, acoustic treatment and booths) |
 
 ---
 
