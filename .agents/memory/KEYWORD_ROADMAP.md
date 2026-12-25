@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 720                                                                                                |
-| Published                                                | 462                                                                                                |
+| Total tracked keywords                                   | 723                                                                                                |
+| Published                                                | 465                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 64.2%                                                                                              |
+| Completion percentage                                    | 64.3%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 462 ÷ 720. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-24.
+Completion % = Published ÷ (Published + Remaining) = 465 ÷ 723. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-25.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3072,6 +3072,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 717→720, published 459→462, remaining unchanged at 258, completion 64.0%→64.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-25** — Published supplementary ART-463 `upholstery-workshop-clearance-dubai`, ART-464 `picture-framing-shop-clearance-dubai` and ART-465 `karaoke-lounge-clearance-dubai`, added as Published Keywords rows #221–#223.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 462 existing articles. "Upholstery shop", "picture framing", "mount board", "mat cutter" and "karaoke" had 0 hits. Rejected: tyre shops (owned by `how-to-dispose-of-tyres-legally-in-dubai` and ART-446), bakeries and cake shops (too close to `restaurant-equipment-removal-dubai`) and cinemas (fixed seating is fit-out).
+  - **Distinct intent:** ART-463 owns upholstery workshops; tailoring and household sofas keep their own guides. ART-464 owns framing businesses; galleries and household frames keep their own guides. ART-465 owns karaoke venues; shisha lounges stay with ART-458.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 720→723, published 462→465, remaining unchanged at 258, completion 64.2%→64.3%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3417,6 +3423,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 218 | mall kiosk and cart removal dubai | Cluster 05 | Published (added 2026-12-24 as ART-460 `mall-kiosk-and-cart-removal-dubai`; owns kiosks, carts and pop-up stands: ownership, power disconnection, permits and overnight removal) |
 | 219 | ice cream and dessert shop clearance dubai | Cluster 05 | Published (added 2026-12-24 as ART-461 `ice-cream-and-dessert-shop-clearance-dubai`; owns ice cream and dessert shops: stock run-down, freezer defrosting, machines and refrigerant) |
 | 220 | recording studio clearance dubai | Cluster 05 | Published (added 2026-12-24 as ART-462 `recording-studio-clearance-dubai`; owns recording and podcast studios: client data, studio gear resale, acoustic treatment and booths) |
+| 221 | upholstery workshop clearance dubai | Cluster 05 | Published (added 2026-12-25 as ART-463 `upholstery-workshop-clearance-dubai`; owns upholstery workshops: customer pieces, foam, fabric, compressors and frames) |
+| 222 | picture framing shop clearance dubai | Cluster 05 | Published (added 2026-12-25 as ART-464 `picture-framing-shop-clearance-dubai`; owns framing shops: customer artwork, sheet glass, moulding and equipment) |
+| 223 | karaoke lounge clearance dubai | Cluster 05 | Published (added 2026-12-25 as ART-465 `karaoke-lounge-clearance-dubai`; owns karaoke venues: AV and data, seating, bar equipment and loose vs. built soundproofing) |
 
 ---
 

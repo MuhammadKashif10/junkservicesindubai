@@ -37972,7 +37972,622 @@ export const recordingStudioClearanceDubai: BlogPost = {
   ],
 };
 
+export const upholsteryWorkshopClearanceDubai: BlogPost = {
+  slug: "upholstery-workshop-clearance-dubai",
+  title: "Upholstery Workshop Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai upholstery or soft-furnishing workshop at closure or relocation: customer furniture, foam stock and offcuts, fabric rolls, frames, staple guns and compressors, sewing machines and benches.",
+  seoTitle: "Upholstery Workshop Clearance Dubai | Foam, Fabric & Frames",
+  seoDescription:
+    "Clearing a Dubai upholstery workshop? Return customer pieces, sell foam and fabric, drain compressors, sort frames and offcuts and book one pickup.",
+  featuredImage: "/blog/upholstery-workshop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Upholstery workers in black shirts spraying adhesive and fitting white foam onto sofa frames in a workshop stacked with yellow foam blocks",
+  category: "Commercial Junk Removal",
+  tags: [
+    "upholstery workshop clearance Dubai",
+    "foam and fabric disposal",
+    "soft furnishing workshop closing",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-25",
+  updatedAt: "2026-12-25",
+  intro:
+    "This guide explains how to clear an upholstery or soft-furnishing workshop in Dubai when it closes, moves or downsizes. It covers customer furniture waiting for collection, foam blocks and offcuts, fabric rolls and trims, stripped frames, air compressors and staple guns, sewing machines and cutting benches, with a plan for a warehouse unit or a small workshop.",
+  quickAnswer:
+    "To clear an upholstery workshop in Dubai, return every customer piece first and keep a record. Sell usable foam blocks and fabric rolls, drain and depressurise air compressors, sell working sewing machines and tools, bag foam offcuts and old covers, and book one collection for stripped frames, benches and fittings.",
+  body: [
+    { kind: "h2", text: "Customer Furniture Comes First" },
+    {
+      kind: "p",
+      spans: [
+        "An upholstery workshop always holds sofas, chairs and headboards that belong to customers. Every piece must go back to its owner, finished or not, or be handled under the workshop's own written terms before anything is cleared.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "List every customer job by receipt, date and contact.",
+        "Contact customers with the closing date and a final collection window.",
+        "Tag each customer piece with the owner's name and keep it apart from workshop stock.",
+        "Never include a customer's furniture in a clearance.",
+      ],
+    },
+    { kind: "h2", text: "Foam, Fabric and Trims" },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Foam blocks and sheets",
+          "Sell to other upholsterers or furniture makers",
+          "Crumbling, yellowed or dirty foam",
+        ],
+        [
+          "Foam offcuts",
+          "Pass on to schools or craft groups if clean",
+          "Small or dirty offcuts go to general waste",
+        ],
+        [
+          "Fabric rolls and leather hides",
+          "Sell to upholsterers, tailors or designers",
+          "Faded, stained or damp rolls",
+        ],
+        [
+          "Old covers stripped from furniture",
+          "Usually cleared",
+          "Textile recycling only if clean and dry",
+        ],
+        [
+          "Webbing, springs and trims",
+          "Sell as lots",
+          "Rusted springs go for scrap metal",
+        ],
+      ],
+      caption: "New foam and fabric hold value; stripped covers and dirty foam rarely do.",
+    },
+    {
+      kind: "image",
+      src: "/blog/upholstery-workshop-clearance-dubai-sofa-repair.webp",
+      alt: "Upholsterer tapping tacks into a pale buttoned sofa back with a small hammer at a workbench",
+      caption: "Customer pieces like this sofa are returned before the workshop's own stock is cleared.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "textile recycling guide", href: "/blog/textile-recycling-dubai" },
+        " explains where clean fabric can go, and our ",
+        { text: "tailor shop clearance guide", href: "/blog/tailor-shop-clearance-dubai" },
+        " covers sewing machines and fabric rolls in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Compressors, Tools and Frames" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Air compressors",
+          text: "Switch off, release all pressure, drain water from the tank and coil hoses before collection.",
+        },
+        {
+          label: "Staple guns and sewing machines",
+          text: "Sell working tools and machines; drain oil from industrial machines and remove needles.",
+        },
+        {
+          label: "Stripped frames",
+          text: "Sound frames can be sold; broken wooden frames go to disposal, metal frames for scrap.",
+        },
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Return every customer piece and keep the records.",
+        "Sell foam, fabric, tools and machines that still have value.",
+        "Depressurise and drain compressors, and coil hoses.",
+        "Bag foam offcuts and stripped covers tightly.",
+        "Stack frames and dismantle cutting benches and shelving.",
+        "Book a loading slot and one collection for the rest.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Upholstery workshops in Dubai often run from warehouse units in ",
+        { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" },
+        " and light-industrial areas, or from small units serving villa communities such as ",
+        { text: "Al Furjan", href: "/areas/al-furjan" },
+        ". Foam is light but bulky, so the right vehicle matters more than weight.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of the workshop, foam stock and frames when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". Old sofas from the workshop floor follow our ",
+        { text: "sofa removal guide", href: "/blog/sofa-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return every customer piece before clearing the workshop.",
+    "Sell usable foam blocks, fabric rolls and leather.",
+    "Release pressure and drain water from air compressors.",
+    "Bag foam offcuts and stripped covers tightly for collection.",
+    "Foam is bulky, so plan vehicle space rather than weight.",
+  ],
+  faqs: [
+    {
+      q: "What should an upholsterer do with customers' unfinished furniture?",
+      a: "Contact every customer with the closing date, return pieces finished or unfinished, and record each handover. Customer furniture is never part of a clearance.",
+    },
+    {
+      q: "Can upholstery foam be recycled in Dubai?",
+      a: "Rarely. Most upholstery foam is collected as general waste. Clean, new foam blocks are better sold to other upholsterers or furniture makers.",
+    },
+    {
+      q: "Do air compressors need preparing before collection?",
+      a: "Yes. Switch them off, release all pressure, drain water from the tank and coil the hoses so the unit is safe to move.",
+    },
+    {
+      q: "Are old furniture frames worth keeping?",
+      a: "Sound hardwood frames can be sold to other upholsterers. Broken wooden frames go for disposal, and metal frames go for scrap metal.",
+    },
+    {
+      q: "Can you collect a large volume of foam?",
+      a: "Yes. Foam is light but bulky, so tell the team the approximate volume when booking so a large enough vehicle is sent.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "An upholstery workshop clearance starts with customers' furniture and ends with foam and frames. Return every piece, sell what has value, make the compressor safe, and the rest can leave in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of the workshop, foam and frames, then WhatsApp Us or Call Now. We will send a vehicle sized for bulky foam and stock.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "tailor-shop-clearance-dubai",
+    "textile-recycling-dubai",
+    "sofa-removal-dubai",
+  ],
+};
+
+export const pictureFramingShopClearanceDubai: BlogPost = {
+  slug: "picture-framing-shop-clearance-dubai",
+  title: "Picture Framing Shop Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai picture framing shop at closure or relocation: customer artwork, glass and acrylic sheets, mount board, moulding lengths and offcuts, mat cutters, underpinners and display frames.",
+  seoTitle: "Picture Framing Shop Clearance Dubai | Glass & Moulding",
+  seoDescription:
+    "Clearing a Dubai framing shop? Return customer artwork, pack glass sheets safely, sell moulding and cutters, sort offcuts and book one collection.",
+  featuredImage: "/blog/picture-framing-shop-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Several empty wooden and metal picture frames of different sizes leaning against a dark brown wall beside a small stone sample",
+  category: "Commercial Junk Removal",
+  tags: [
+    "picture framing shop clearance Dubai",
+    "framing workshop closing",
+    "glass sheet disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-25",
+  updatedAt: "2026-12-25",
+  intro:
+    "This guide explains how to clear a picture framing shop or framing workshop in Dubai when it closes or moves. It covers customer artwork, glass and acrylic sheets, mount board and backing, moulding lengths and offcuts, mat cutters, underpinners and display frames, and how to handle sheet glass safely.",
+  quickAnswer:
+    "To clear a framing shop in Dubai, return every customer artwork and photograph first and keep a record. Pack glass sheets upright between card and tape the edges, sell mat cutters, underpinners and moulding lengths, bag mount board offcuts, box broken glass and label it, and book one collection for benches and fittings.",
+  body: [
+    { kind: "h2", text: "Customer Artwork Comes First" },
+    {
+      kind: "p",
+      spans: [
+        "A framing shop holds customers' paintings, prints, photographs and certificates, often irreplaceable. Every item is returned, framed or unframed, before any clearance, with a record of each handover.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "List every order by customer, item and date.",
+        "Contact customers with the closing date and a final collection window.",
+        "Store artwork flat and away from glass while it waits for collection.",
+        "Never include a customer's artwork or photograph in a clearance.",
+      ],
+    },
+    { kind: "h2", text: "Glass and Acrylic Sheets" },
+    {
+      kind: "p",
+      spans: [
+        "Sheet glass is the main safety risk in a framing shop clearance. Full sheets are sharp, heavy and easy to crack, so they are packed carefully and never loaded loose.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Full sheets",
+          text: "Keep upright in their rack, or pack between card with taped edges, and sell to another framer if possible.",
+        },
+        {
+          label: "Acrylic sheets",
+          text: "Keep the protective film on and sell clean sheets; scratched acrylic goes to general waste.",
+        },
+        {
+          label: "Broken glass and offcuts",
+          text: "Box in strong cartons, tape them shut and label them as glass.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guides to ",
+        { text: "mirror and glass furniture disposal", href: "/blog/mirror-and-glass-furniture-disposal-dubai" },
+        " and ",
+        { text: "glass recycling", href: "/blog/glass-recycling-dubai" },
+        " explain how glass is carried and where it goes.",
+      ],
+    },
+    { kind: "h2", text: "Moulding, Mount Board and Equipment" },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Moulding lengths",
+          "Sell to other framers",
+          "Warped, chipped or short lengths",
+        ],
+        [
+          "Mount board and backing board",
+          "Sell full sheets",
+          "Offcuts go for paper recycling or general waste",
+        ],
+        [
+          "Mat cutters and underpinners",
+          "Sell to framers and art studios",
+          "Broken machines go for scrap metal",
+        ],
+        [
+          "Display and sample frames",
+          "Sell or donate",
+          "Broken frames go to general waste",
+        ],
+        [
+          "Hanging hardware and fixings",
+          "Sell as lots",
+          "Loose mixed metal goes for scrap",
+        ],
+      ],
+      caption: "Framing equipment sells well to other framers; offcuts are usually cleared.",
+    },
+    {
+      kind: "image",
+      src: "/blog/picture-framing-shop-clearance-dubai-moulding-offcuts.webp",
+      alt: "Hands guiding a length of wood through a cutting table in front of shelves packed with short pieces of carved wooden moulding",
+      caption: "Moulding lengths are sold to other framers, while short offcuts are bagged for collection.",
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Return every customer artwork and keep the records.",
+        "Pack glass sheets upright and box broken glass.",
+        "Sell moulding, mount board and equipment.",
+        "Bag offcuts and dismantle benches and shelving.",
+        "Book a loading slot with the landlord or mall.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Framing shops in Dubai trade from malls, gallery districts such as ",
+        { text: "Dubai Design District", href: "/areas/dubai-design-district" },
+        " and shop units in ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ". Send photos of the glass racks, benches and stock when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". Galleries are covered in our ",
+        { text: "art gallery clearance guide", href: "/blog/art-gallery-clearance-dubai" },
+        ", and household frames in our ",
+        { text: "picture frame and wall art disposal guide", href: "/blog/picture-frame-and-wall-art-disposal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Return every customer artwork and photograph before clearing.",
+    "Pack glass sheets upright between card and box broken glass.",
+    "Sell moulding lengths, mat cutters and underpinners to other framers.",
+    "Bag mount board and moulding offcuts for collection.",
+    "Label every box of glass before collection day.",
+  ],
+  faqs: [
+    {
+      q: "What should a framing shop do with uncollected customer artwork?",
+      a: "Contact every customer with the closing date, return items framed or unframed, and record each handover. Customer artwork is never part of a clearance.",
+    },
+    {
+      q: "How should glass sheets be packed for collection?",
+      a: "Keep them upright in their rack or pack them between sheets of card with taped edges. Never stack glass flat or load it loose.",
+    },
+    {
+      q: "Is used framing equipment worth selling?",
+      a: "Often yes. Mat cutters, underpinners and moulding lengths sell to other framers and art studios, so list them before booking a clearance.",
+    },
+    {
+      q: "Can mount board offcuts be recycled?",
+      a: "Plain card offcuts can sometimes go with paper recycling. Coated, foam-cored or glued board usually goes to general waste.",
+    },
+    {
+      q: "Can you collect broken glass?",
+      a: "Yes, when it is boxed in strong cartons, taped shut and labelled. Loose broken glass is not loaded.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A framing shop clearance is safe when customer artwork has gone home and glass is packed properly. Sell the equipment and moulding, bag the offcuts, and the rest can leave in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send photos of your glass racks, benches and stock, then WhatsApp Us or Call Now. We will schedule a collection once customer artwork has been returned.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Design District", slug: "dubai-design-district" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "art-gallery-clearance-dubai",
+    "picture-frame-and-wall-art-disposal-dubai",
+    "mirror-and-glass-furniture-disposal-dubai",
+  ],
+};
+
+export const karaokeLoungeClearanceDubai: BlogPost = {
+  slug: "karaoke-lounge-clearance-dubai",
+  title: "Karaoke Lounge Clearance in Dubai",
+  excerpt:
+    "How to clear a Dubai karaoke lounge or private karaoke rooms at closure or refit: screens, sound systems and microphones, sofas and tables, lighting, bar equipment and soundproofing.",
+  seoTitle: "Karaoke Lounge Clearance Dubai | AV, Sofas & Rooms",
+  seoDescription:
+    "Clearing a Dubai karaoke lounge? Wipe and sell AV systems, sort sofas and tables, separate loose acoustic panels from fit-out and book one pickup.",
+  featuredImage: "/blog/karaoke-lounge-clearance-dubai-featured.webp",
+  featuredImageAlt:
+    "Vintage silver microphone on a stand in front of a glowing neon script sign on a wire grid, beside a microphone arm and a small red teapot",
+  category: "Commercial Junk Removal",
+  tags: [
+    "karaoke lounge clearance Dubai",
+    "karaoke room clear-out",
+    "AV equipment disposal",
+    "commercial clearance Dubai",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-25",
+  updatedAt: "2026-12-25",
+  intro:
+    "This guide explains how to clear a karaoke lounge or a venue with private karaoke rooms in Dubai when it closes or refits. It covers screens and karaoke systems, speakers, amplifiers and microphones, sofas and tables, decorative lighting, bar equipment, and which soundproofing belongs to a fit-out contractor.",
+  quickAnswer:
+    "To clear a karaoke lounge in Dubai, wipe song-system and booking computers, then sell working screens, speakers, amplifiers and microphones. Remove batteries from wireless mics, sort sofas and tables by condition, take down loose acoustic panels, leave built soundproofing for a contractor and book one collection for the rest.",
+  body: [
+    { kind: "h2", text: "AV Systems and Data" },
+    {
+      kind: "p",
+      spans: [
+        "Karaoke rooms are built around AV equipment: wall screens, song-selection systems, speakers, amplifiers, mixers and wireless microphones. Booking computers and some karaoke systems store customer details, so they are wiped before anything is sold.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Equipment", "Best route", "When to clear instead"],
+      rows: [
+        [
+          "Wall screens and TVs",
+          "Sell once unmounted",
+          "Cracked or dead screens go to e-waste",
+        ],
+        [
+          "Karaoke systems and computers",
+          "Wipe, then sell",
+          "Wipe, then e-waste",
+        ],
+        [
+          "Speakers and amplifiers",
+          "Sell in sets",
+          "Blown or faulty units go to e-waste",
+        ],
+        [
+          "Wireless microphones",
+          "Sell with receivers",
+          "Remove batteries; broken mics to e-waste",
+        ],
+        [
+          "Decorative and LED lighting",
+          "Sell or reuse",
+          "Faulty fittings go to e-waste",
+        ],
+      ],
+      caption: "Working AV kit sells well; anything with a plug or battery that fails goes for e-waste.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guides to ",
+        { text: "speaker and audio system disposal", href: "/blog/speaker-and-audio-system-disposal-dubai" },
+        " and ",
+        { text: "TV disposal", href: "/blog/tv-disposal-dubai" },
+        " cover individual items.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Unmount wall screens and brackets once the circuit is safe.",
+        "Coil speaker and microphone cables and bag them by room.",
+        "Keep remote controls, receivers and power supplies with each system.",
+        "Label each room's kit so buyers get complete sets.",
+      ],
+    },
+    { kind: "h2", text: "Sofas, Tables and Bar Equipment" },
+    {
+      kind: "image",
+      src: "/blog/karaoke-lounge-clearance-dubai-red-lounge-seating.webp",
+      alt: "Dim lounge with red upholstered booth seating and tables beneath glowing wall-mounted heaters and a colourful patterned mural",
+      caption: "Booth seating and tables are sorted by condition once the AV equipment has been removed.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell or reuse",
+          text: "Sound sofas, booth cushions, tables and bar stools in good condition.",
+        },
+        {
+          label: "Clear",
+          text: "Stained, torn or sagging sofas, chipped tables and broken stools.",
+        },
+        {
+          label: "Bar equipment",
+          text: "Fridges and glass washers are emptied, defrosted and disconnected before collection.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Soundproofing and Fit-Out" },
+    {
+      kind: "p",
+      spans: [
+        "Private karaoke rooms often have acoustic panels on the walls and ceilings. Screwed-on or freestanding panels can be removed and collected, but built partition walls, acoustic doors and insulated ceilings are part of the fit-out.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Wipe booking and karaoke computers, then unmount screens.",
+        "Sell AV equipment and remove batteries from wireless microphones.",
+        "Empty and defrost bar fridges and disconnect glass washers.",
+        "Unscrew loose acoustic panels and stack them flat.",
+        "Leave built partitions, acoustic doors and fixed ceilings for a contractor.",
+        "Book one collection for sofas, tables and remaining contents.",
+      ],
+    },
+    { kind: "h2", text: "Planning the Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Karaoke venues in Dubai often sit in hotels, malls and leisure buildings near ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", ",
+        { text: "JLT", href: "/areas/jlt" },
+        " and ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ". Most require removals outside opening hours through service lifts.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send photos of each room and the bar when you ",
+        { text: "book a commercial junk removal pickup", href: "/services/junk-removal-dubai" },
+        ". For lounges with majlis seating and terraces, our ",
+        { text: "shisha lounge clearance guide", href: "/blog/shisha-lounge-clearance-dubai" },
+        " covers similar ground.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Wipe booking and karaoke computers before selling AV equipment.",
+    "Remove batteries from wireless microphones.",
+    "Sell working screens, speakers and amplifiers in sets.",
+    "Loose acoustic panels can be collected; built soundproofing is fit-out.",
+    "Empty and defrost bar fridges before collection day.",
+  ],
+  faqs: [
+    {
+      q: "Is used karaoke equipment worth selling?",
+      a: "Often yes. Working screens, speakers, amplifiers and wireless microphone systems sell to other venues, event companies and home buyers.",
+    },
+    {
+      q: "Do karaoke systems hold customer data?",
+      a: "Booking computers and some karaoke systems store customer names, numbers and booking history, so wipe them or remove the drives before they are sold or collected.",
+    },
+    {
+      q: "Can you remove soundproofing from karaoke rooms?",
+      a: "Screwed-on and freestanding acoustic panels can be removed and collected. Built partition walls, acoustic doors and insulated ceilings are fit-out work for a contractor.",
+    },
+    {
+      q: "What happens to old sofas from karaoke rooms?",
+      a: "Sound sofas and booth cushions can be sold or reused. Stained, torn or sagging ones are collected for disposal.",
+    },
+    {
+      q: "Can a karaoke lounge in a hotel be cleared during opening hours?",
+      a: "Usually not. Hotels and malls normally require bulky removals outside opening hours through service lifts and loading docks.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A karaoke lounge clearance is mostly AV and furniture. Wipe and sell the equipment, sort the seating, and leave built soundproofing to a contractor, and the rest can leave in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the rooms, AV equipment and access, then WhatsApp Us or Call Now. We will plan a collection around your venue's hours.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "JLT", slug: "jlt" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "speaker-and-audio-system-disposal-dubai",
+    "shisha-lounge-clearance-dubai",
+    "tv-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  upholsteryWorkshopClearanceDubai,
+  pictureFramingShopClearanceDubai,
+  karaokeLoungeClearanceDubai,
   mallKioskAndCartRemovalDubai,
   iceCreamAndDessertShopClearanceDubai,
   recordingStudioClearanceDubai,

@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 462               |
-| Published Articles                                         | 462               |
+| Total Articles                                             | 465               |
+| Published Articles                                         | 465               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -512,6 +512,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-460 | mall kiosk and cart removal dubai | mall-kiosk-and-cart-removal-dubai | C05 (supplementary) | Published | 2026-12-24 | 2026-12-24 | 627 |
 | ART-461 | ice cream and dessert shop clearance dubai | ice-cream-and-dessert-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-24 | 2026-12-24 | 581 |
 | ART-462 | recording studio clearance dubai | recording-studio-clearance-dubai | C05 (supplementary) | Published | 2026-12-24 | 2026-12-24 | 585 |
+| ART-463 | upholstery workshop clearance dubai | upholstery-workshop-clearance-dubai | C05 (supplementary) | Published | 2026-12-25 | 2026-12-25 | 588 |
+| ART-464 | picture framing shop clearance dubai | picture-framing-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-25 | 2026-12-25 | 568 |
+| ART-465 | karaoke lounge clearance dubai | karaoke-lounge-clearance-dubai | C05 (supplementary) | Published | 2026-12-25 | 2026-12-25 | 558 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14365,6 +14368,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-462 Inline | Outboard gear beside an editing screen | Priority 2, Pexels `7088046` | `public/blog/recording-studio-clearance-dubai-outboard-gear.webp` | Rack of outboard audio processors with rows of red and blue knobs and an analogue meter beside a screen showing multitrack audio | `recording-studio-clearance-dubai-outboard-gear.webp` |
 
 **QA Gate Result (§42) — ART-460/461/462:** see the 2026-12-24 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-463 — upholstery-workshop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | upholstery workshop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/upholstery-workshop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-25 |
+| Last Updated Date | 2026-12-25 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/upholstery-workshop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("upholstery shop" and "foam offcut" had 0 hits; "upholster" appears only as a furniture attribute). Owns upholstery and soft-furnishing workshops: returning customer furniture with records, foam and fabric resale vs. clearance, stripped covers, depressurising and draining air compressors, sewing machines and staple guns, frames and bulky-volume vehicle planning. Tailoring stays with `tailor-shop-clearance-dubai`; household sofas with `sofa-removal-dubai`. |
+
+### ART-464 — picture-framing-shop-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | picture framing shop clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/picture-framing-shop-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-25 |
+| Last Updated Date | 2026-12-25 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/picture-framing-shop-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("picture framing", "mount board" and "mat cutter" had 0 hits). Owns framing shops and workshops: returning customer artwork with records, packing sheet glass upright between card, acrylic sheets, boxing and labelling broken glass, moulding, mount board, mat cutters and underpinners, and offcut routes. Galleries stay with ART-428; household frames with `picture-frame-and-wall-art-disposal-dubai`. |
+
+### ART-465 — karaoke-lounge-clearance-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | karaoke lounge clearance dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/karaoke-lounge-clearance-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-25 |
+| Last Updated Date | 2026-12-25 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/karaoke-lounge-clearance-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic with zero prior ownership ("karaoke" had 0 hits). Owns karaoke lounges and private karaoke rooms: wiping booking and song-system computers, resale of screens, speakers, amplifiers and wireless mics with batteries removed, sofas and booth seating, bar fridges, and loose acoustic panels vs. built soundproofing (fit-out). Shisha venues stay with ART-458. |
+
+**Images — ART-463/464/465 (2026-12-25):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84). The ART-463 featured shows a small logo on a worker's shirt, judged incidental. Rejected: `7218090` (within 200 of recorded `7218121`), `15789101` (brand neon signs), `40927470` (weaker black-and-white crop) and `8357357` (empty room with no lounge context).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-463 Featured | Workers fitting foam onto sofa frames | Priority 2, Pexels `15016524` | `public/blog/upholstery-workshop-clearance-dubai-featured.webp` | Upholstery workers in black shirts spraying adhesive and fitting white foam onto sofa frames in a workshop stacked with yellow foam blocks | `upholstery-workshop-clearance-dubai-featured.webp` |
+| ART-463 Inline | Upholsterer tacking a buttoned sofa | Priority 2, Pexels `279645` | `public/blog/upholstery-workshop-clearance-dubai-sofa-repair.webp` | Upholsterer tapping tacks into a pale buttoned sofa back with a small hammer at a workbench | `upholstery-workshop-clearance-dubai-sofa-repair.webp` |
+| ART-464 Featured | Empty frames leaning on a dark wall | Priority 2, Pexels `10322819` | `public/blog/picture-framing-shop-clearance-dubai-featured.webp` | Several empty wooden and metal picture frames of different sizes leaning against a dark brown wall beside a small stone sample | `picture-framing-shop-clearance-dubai-featured.webp` |
+| ART-464 Inline | Moulding offcuts and a cutting table | Priority 2, Pexels `18947369` | `public/blog/picture-framing-shop-clearance-dubai-moulding-offcuts.webp` | Hands guiding a length of wood through a cutting table in front of shelves packed with short pieces of carved wooden moulding | `picture-framing-shop-clearance-dubai-moulding-offcuts.webp` |
+| ART-465 Featured | Vintage microphone and neon sign | Priority 2, Pexels `3475853` | `public/blog/karaoke-lounge-clearance-dubai-featured.webp` | Vintage silver microphone on a stand in front of a glowing neon script sign on a wire grid, beside a microphone arm and a small red teapot | `karaoke-lounge-clearance-dubai-featured.webp` |
+| ART-465 Inline | Red booth seating under wall heaters | Priority 2, Pexels `11692364` | `public/blog/karaoke-lounge-clearance-dubai-red-lounge-seating.webp` | Dim lounge with red upholstered booth seating and tables beneath glowing wall-mounted heaters and a colourful patterned mural | `karaoke-lounge-clearance-dubai-red-lounge-seating.webp` |
+
+**QA Gate Result (§42) — ART-463/464/465:** see the 2026-12-25 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 
