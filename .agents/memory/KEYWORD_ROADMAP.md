@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 723                                                                                                |
-| Published                                                | 465                                                                                                |
+| Total tracked keywords                                   | 726                                                                                                |
+| Published                                                | 468                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 64.3%                                                                                              |
+| Completion percentage                                    | 64.5%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 465 ÷ 723. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-25.
+Completion % = Published ÷ (Published + Remaining) = 468 ÷ 726. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-26.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3078,6 +3078,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP q84); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 720→723, published 462→465, remaining unchanged at 258, completion 64.2%→64.3%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-26** — Published ART-466 `christmas-tree-disposal-options-dubai`, ART-467 `christmas-tree-removal-dubai` and ART-468 `christmas-tree-collection-dubai` on owner-supplied keywords ("Christmas tree disposal", "Christmas tree removal dubai", "Christmas tree collection"), added as Published Keywords rows #224–#226.
+  - **Owner override of the cannibalization guardrail:** all three keywords are close variants of ART-281 `christmas-tree-disposal-dubai` (removal/collection/disposal are listed synonyms). The owner was shown this and offered an expand-ART-281 option, and chose to publish three new articles anyway. ART-281's slug is taken, so the disposal article uses `christmas-tree-disposal-options-dubai`.
+  - **Distinct intent to limit overlap:** ART-466 is a keep/pass on/mulch/clear decision guide; ART-467 explains the doorstep removal pickup by home type; ART-468 covers collection timing and grouped building, compound and office collections. ART-281 keeps disposal routes. ART-466–468 link to ART-281 and each other, ART-281's `relatedArticles` now lists all three (links-only change, no text edited), and FAQs were written so none repeats an ART-281 question.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 723→726, published 465→468, remaining unchanged at 258, completion 64.3%→64.5%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3426,6 +3432,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 221 | upholstery workshop clearance dubai | Cluster 05 | Published (added 2026-12-25 as ART-463 `upholstery-workshop-clearance-dubai`; owns upholstery workshops: customer pieces, foam, fabric, compressors and frames) |
 | 222 | picture framing shop clearance dubai | Cluster 05 | Published (added 2026-12-25 as ART-464 `picture-framing-shop-clearance-dubai`; owns framing shops: customer artwork, sheet glass, moulding and equipment) |
 | 223 | karaoke lounge clearance dubai | Cluster 05 | Published (added 2026-12-25 as ART-465 `karaoke-lounge-clearance-dubai`; owns karaoke venues: AV and data, seating, bar equipment and loose vs. built soundproofing) |
+| 224 | christmas tree disposal | Cluster 10 | Published (added 2026-12-26 as ART-466 `christmas-tree-disposal-options-dubai` at the owner's request; decision guide: keep, pass on, mulch or clear. Close variant of ART-281, published under owner override) |
+| 225 | christmas tree removal dubai | Cluster 10 | Published (added 2026-12-26 as ART-467 `christmas-tree-removal-dubai` at the owner's request; how a doorstep removal pickup works. Close variant of ART-281, published under owner override) |
+| 226 | christmas tree collection | Cluster 10 | Published (added 2026-12-26 as ART-468 `christmas-tree-collection-dubai` at the owner's request; collection timing and grouped building, compound and office collections. Close variant of ART-281, published under owner override) |
 
 ---
 

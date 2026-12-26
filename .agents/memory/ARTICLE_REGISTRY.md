@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 465               |
-| Published Articles                                         | 465               |
+| Total Articles                                             | 468               |
+| Published Articles                                         | 468               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -515,6 +515,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-463 | upholstery workshop clearance dubai | upholstery-workshop-clearance-dubai | C05 (supplementary) | Published | 2026-12-25 | 2026-12-25 | 588 |
 | ART-464 | picture framing shop clearance dubai | picture-framing-shop-clearance-dubai | C05 (supplementary) | Published | 2026-12-25 | 2026-12-25 | 568 |
 | ART-465 | karaoke lounge clearance dubai | karaoke-lounge-clearance-dubai | C05 (supplementary) | Published | 2026-12-25 | 2026-12-25 | 558 |
+| ART-466 | christmas tree disposal | christmas-tree-disposal-options-dubai | C10 (supplementary) | Published | 2026-12-26 | 2026-12-26 | 700 |
+| ART-467 | christmas tree removal dubai | christmas-tree-removal-dubai | C10 (supplementary) | Published | 2026-12-26 | 2026-12-26 | 659 |
+| ART-468 | christmas tree collection | christmas-tree-collection-dubai | C10 (supplementary) | Published | 2026-12-26 | 2026-12-26 | 619 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14429,6 +14432,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-465 Inline | Red booth seating under wall heaters | Priority 2, Pexels `11692364` | `public/blog/karaoke-lounge-clearance-dubai-red-lounge-seating.webp` | Dim lounge with red upholstered booth seating and tables beneath glowing wall-mounted heaters and a colourful patterned mural | `karaoke-lounge-clearance-dubai-red-lounge-seating.webp` |
 
 **QA Gate Result (§42) — ART-463/464/465:** see the 2026-12-25 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-466 — christmas-tree-disposal-options-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | christmas tree disposal |
+| Topic Cluster | Cluster 10, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/christmas-tree-disposal-options-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-26 |
+| Last Updated Date | 2026-12-26 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/christmas-tree-disposal-options-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owner-requested keyword. Angle: a decision guide (keep and store, pass on, mulch or clear) by tree type, artificial tree storage away from heat and humidity, real trees to green waste or mulch, lights to e-waste and stands to scrap. Practical clearance steps stay with ART-281. **Owner override of the cannibalization guardrail:** the owner asked for these three keywords on 2026-12-26 and, when told that `christmas-tree-disposal-dubai` (ART-281) already owns the topic and that removal/collection/disposal count as close variants, chose to publish three new articles anyway. To limit overlap, each article was given a distinct angle and all four Christmas tree pages cross-link. |
+
+### ART-467 — christmas-tree-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | christmas tree removal dubai |
+| Topic Cluster | Cluster 10, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/christmas-tree-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-26 |
+| Last Updated Date | 2026-12-26 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/christmas-tree-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owner-requested keyword. Angle: how a doorstep removal pickup works, wrapping trees to contain needles, carrying out by home type (tower service lift, townhouse, villa gate, office), preparation steps and January booking. Disposal routes stay with ART-281 and the decision guide with ART-466. **Owner override of the cannibalization guardrail:** the owner asked for these three keywords on 2026-12-26 and, when told that `christmas-tree-disposal-dubai` (ART-281) already owns the topic and that removal/collection/disposal count as close variants, chose to publish three new articles anyway. To limit overlap, each article was given a distinct angle and all four Christmas tree pages cross-link. |
+
+### ART-468 — christmas-tree-collection-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | christmas tree collection |
+| Topic Cluster | Cluster 10, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/christmas-tree-collection-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-26 |
+| Last Updated Date | 2026-12-26 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/christmas-tree-collection-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Owner-requested keyword. Angle: collection timing (late December, first-week-of-January peak, Orthodox Christmas), single homes vs. grouped building and compound collections, large office, hotel and mall display trees collected out of hours, and preparation. No claim is made about any official municipal collection scheme. **Owner override of the cannibalization guardrail:** the owner asked for these three keywords on 2026-12-26 and, when told that `christmas-tree-disposal-dubai` (ART-281) already owns the topic and that removal/collection/disposal count as close variants, chose to publish three new articles anyway. To limit overlap, each article was given a distinct angle and all four Christmas tree pages cross-link. |
+
+**Images — ART-466/467/468 (2026-12-26):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q84; ART-466 inline at q70 to limit file size). None reuses ART-281's images.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-466 Featured | Decorated tree beside an armchair and gifts | Priority 2, Pexels `3314866` | `public/blog/christmas-tree-disposal-options-dubai-featured.webp` | Decorated Christmas tree with silver and gold baubles beside a blue armchair and wrapped gifts in a white room with a wooden barn-door backdrop | `christmas-tree-disposal-options-dubai-featured.webp` |
+| ART-466 Inline | Wood chip mulch | Priority 2, Pexels `4167967` | `public/blog/christmas-tree-disposal-options-dubai-wood-chips.webp` | Close view of a bed of grey-brown wood chips and bark pieces used as garden mulch | `christmas-tree-disposal-options-dubai-wood-chips.webp` |
+| ART-467 Featured | Man carrying a cut evergreen | Priority 2, Pexels `6285001` | `public/blog/christmas-tree-removal-dubai-featured.webp` | Man in a shearling jacket and dark scarf carrying a large cut evergreen tree over his shoulder among other fir trees | `christmas-tree-removal-dubai-featured.webp` |
+| ART-467 Inline | Living room with a decorated tree | Priority 2, Pexels `1652423` | `public/blog/christmas-tree-removal-dubai-living-room-tree.webp` | Living room with a tall decorated Christmas tree by the window, a wooden rocking chair, bookshelves, a fireplace and a television | `christmas-tree-removal-dubai-living-room-tree.webp` |
+| ART-468 Featured | Large display trees in an atrium | Priority 2, Pexels `6315053` | `public/blog/christmas-tree-collection-dubai-featured.webp` | Two large decorated Christmas trees with gold lights and ribbons, one standing and one hanging, inside a glass-walled building atrium strung with lights | `christmas-tree-collection-dubai-featured.webp` |
+| ART-468 Inline | Two men hauling a bundled fir tree | Priority 2, Pexels `5728310` | `public/blog/christmas-tree-collection-dubai-hauling-tree.webp` | Two men in winter clothes hauling a bundled cut fir tree between rows of young evergreens | `christmas-tree-collection-dubai-hauling-tree.webp` |
+
+**QA Gate Result (§42) — ART-466/467/468:** see the 2026-12-26 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

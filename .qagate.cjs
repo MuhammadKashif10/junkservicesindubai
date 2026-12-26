@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "upholstery-workshop-clearance-dubai",
-  "picture-framing-shop-clearance-dubai",
-  "karaoke-lounge-clearance-dubai",
+  "christmas-tree-disposal-options-dubai",
+  "christmas-tree-removal-dubai",
+  "christmas-tree-collection-dubai",
 ];
 
 const SOURCE_IDS = {
-  "upholstery-workshop-clearance-dubai-featured.webp": 15016524,
-  "upholstery-workshop-clearance-dubai-sofa-repair.webp": 279645,
-  "picture-framing-shop-clearance-dubai-featured.webp": 10322819,
-  "picture-framing-shop-clearance-dubai-moulding-offcuts.webp": 18947369,
-  "karaoke-lounge-clearance-dubai-featured.webp": 3475853,
-  "karaoke-lounge-clearance-dubai-red-lounge-seating.webp": 11692364,
+  "christmas-tree-disposal-options-dubai-featured.webp": 3314866,
+  "christmas-tree-disposal-options-dubai-wood-chips.webp": 4167967,
+  "christmas-tree-removal-dubai-featured.webp": 6285001,
+  "christmas-tree-removal-dubai-living-room-tree.webp": 1652423,
+  "christmas-tree-collection-dubai-featured.webp": 6315053,
+  "christmas-tree-collection-dubai-hauling-tree.webp": 5728310,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

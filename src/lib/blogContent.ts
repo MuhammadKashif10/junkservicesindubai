@@ -85359,9 +85359,10 @@ const christmasTreeDisposalDubai: BlogPost = {
     },
   ],
   relatedArticles: [
+    "christmas-tree-removal-dubai",
+    "christmas-tree-collection-dubai",
+    "christmas-tree-disposal-options-dubai",
     "garden-waste-removal-dubai",
-    "what-is-bulky-waste",
-    "dubai-apartment-bin-room-etiquette",
   ],
 };
 

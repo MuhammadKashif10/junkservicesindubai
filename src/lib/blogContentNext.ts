@@ -38584,7 +38584,636 @@ export const karaokeLoungeClearanceDubai: BlogPost = {
   ],
 };
 
+export const christmasTreeDisposalOptionsDubai: BlogPost = {
+  slug: "christmas-tree-disposal-options-dubai",
+  title: "Christmas Tree Disposal: Your Options After the Holidays in Dubai",
+  excerpt:
+    "A decision guide to Christmas tree disposal in Dubai: whether to keep, store, pass on, mulch or clear a real or artificial tree, and what to do with the stand, lights and decorations.",
+  seoTitle: "Christmas Tree Disposal Options Dubai | Keep, Pass On, Clear",
+  seoDescription:
+    "Deciding what to do with your Christmas tree in Dubai? Compare keeping, passing on, mulching and clearing real and artificial trees, stands and lights.",
+  featuredImage: "/blog/christmas-tree-disposal-options-dubai-featured.webp",
+  featuredImageAlt:
+    "Decorated Christmas tree with silver and gold baubles beside a blue armchair and wrapped gifts in a white room with a wooden barn-door backdrop",
+  category: "Guides",
+  tags: [
+    "christmas tree disposal",
+    "artificial christmas tree",
+    "real christmas tree Dubai",
+    "post-holiday clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-26",
+  updatedAt: "2026-12-26",
+  intro:
+    "This guide helps you decide what to do with a Christmas tree once the holidays are over in Dubai. It compares keeping and storing an artificial tree, passing it on, sending a real tree for mulching or green waste, and clearing it altogether, with a quick way to choose for each type of tree, stand and set of lights.",
+  quickAnswer:
+    "For Christmas tree disposal in Dubai, keep an artificial tree if it is complete and you have dry storage, or pass it on while it still looks good. Send a real tree, stripped of decorations, for green waste or mulching. Clear broken artificial trees as general waste, and recycle lights separately as e-waste.",
+  body: [
+    { kind: "h2", text: "Start With the Type of Tree" },
+    {
+      kind: "p",
+      spans: [
+        "The right choice depends on whether the tree is real or artificial, and what condition it is in after the season. Dubai homes mostly use artificial trees, while real trees are usually bought for a few weeks and need a plan before they dry out in air-conditioned rooms.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Tree", "Best option", "When to clear instead"],
+      rows: [
+        [
+          "Artificial tree in good condition",
+          "Keep and store, or pass on",
+          "No storage space and nobody wants it",
+        ],
+        [
+          "Pre-lit artificial tree with working lights",
+          "Keep or pass on",
+          "Lights fail and cannot be repaired",
+        ],
+        [
+          "Damaged or shedding artificial tree",
+          "Clear as general waste",
+          "Always, once lights and metal stand are separated",
+        ],
+        [
+          "Real cut tree",
+          "Green waste or mulching",
+          "Once it starts dropping needles heavily",
+        ],
+        [
+          "Real potted tree",
+          "Keep growing if it is healthy",
+          "Dead or root-bound trees go to green waste",
+        ],
+      ],
+      caption: "Artificial trees are worth keeping or passing on; real trees are best sent for green waste.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "For the practical steps of clearing a tree from a tower or villa, see our main ",
+        { text: "Christmas tree disposal guide", href: "/blog/christmas-tree-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Keeping or Passing On an Artificial Tree" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep and store",
+          text: "Fluff branches back, fold sections, and store the tree in a sealed box or bag in a dry cupboard. Heat and humidity in garages and balconies fade and brittle the needles.",
+        },
+        {
+          label: "Pass on",
+          text: "Complete trees with all sections and a working stand often go to neighbours, schools, offices or community groups looking for a tree next year.",
+        },
+        {
+          label: "Clear",
+          text: "Trees with missing sections, bent hinges, faded colour or dead built-in lights are cleared once the metal stand and lights are removed.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "artificial plant disposal guide", href: "/blog/artificial-plant-disposal-dubai" },
+        " explains why most artificial greenery cannot be recycled.",
+      ],
+    },
+    { kind: "h2", text: "Real Trees, Mulching and Green Waste" },
+    {
+      kind: "p",
+      spans: [
+        "A real tree is natural material and can go with green waste once every ornament, hook, light and piece of tinsel has been removed. Chipped trees can be used as mulch, which is a useful route for villas with gardens.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/christmas-tree-disposal-options-dubai-wood-chips.webp",
+      alt: "Close view of a bed of grey-brown wood chips and bark pieces used as garden mulch",
+      caption: "Real trees stripped of decorations can be chipped into mulch along with other garden waste.",
+    },
+    {
+      kind: "ul",
+      items: [
+        "Strip every decoration, hook and strand of tinsel first.",
+        "Remove the tree from its stand and any metal or plastic base.",
+        "Cut large trees into sections if they will go with garden waste.",
+        "Keep the tree out of the sun once it is down, as dry needles shed fast.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Real trees can be added to a villa garden clear-out, as explained in our ",
+        { text: "garden waste removal guide", href: "/blog/garden-waste-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Stands, Lights and Decorations" },
+    {
+      kind: "ol",
+      items: [
+        "Unplug and remove all lights, and test them before storing.",
+        "Recycle broken lights and battery packs as e-waste.",
+        "Keep metal stands, or send broken ones for scrap metal.",
+        "Pack good decorations in boxes for next year or donate them.",
+        "Bin broken baubles carefully, especially glass ones.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Lights and battery packs follow our ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        ". When you have decided, our ",
+        { text: "Christmas tree removal guide", href: "/blog/christmas-tree-removal-dubai" },
+        " explains how a pickup works, and our ",
+        { text: "Christmas tree collection guide", href: "/blog/christmas-tree-collection-dubai" },
+        " covers timing. To book, ",
+        { text: "arrange a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Keep or pass on complete artificial trees rather than clearing them.",
+    "Store artificial trees in a dry cupboard, away from heat and humidity.",
+    "Send real trees for green waste or mulching once fully stripped.",
+    "Recycle broken lights and battery packs as e-waste.",
+    "Clear damaged artificial trees only after removing lights and stands.",
+  ],
+  faqs: [
+    {
+      q: "Is it better to keep an artificial Christmas tree or replace it?",
+      a: "Keeping it is usually better if it is complete and stored dry. Artificial trees are made of mixed plastics and metal, so replacing them every year creates waste that is hard to recycle.",
+    },
+    {
+      q: "Who takes second-hand artificial Christmas trees?",
+      a: "Neighbours, schools, offices and community groups often welcome complete trees with a working stand, especially in the weeks before the next festive season.",
+    },
+    {
+      q: "Can a real Christmas tree be turned into mulch?",
+      a: "Yes, once every decoration, hook and piece of tinsel is removed. Chipped real trees make useful garden mulch.",
+    },
+    {
+      q: "What should I do with a pre-lit tree whose lights have failed?",
+      a: "If the lights cannot be repaired, cut them off and recycle them as e-waste, then clear the tree and stand separately.",
+    },
+    {
+      q: "Where should I store an artificial tree in Dubai?",
+      a: "In a sealed box or bag in an indoor, air-conditioned cupboard. Garages, balconies and storage cages get hot and humid, which fades and weakens the needles.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Christmas tree disposal starts with a simple choice: keep, pass on, mulch or clear. Most artificial trees deserve another season, real trees belong with green waste, and lights always go to e-waste.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "If you decide to clear your tree, send a photo, then WhatsApp Us or Call Now. We can collect it with other post-holiday items on the same visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "christmas-tree-disposal-dubai",
+    "christmas-tree-removal-dubai",
+    "christmas-tree-collection-dubai",
+  ],
+};
+
+export const christmasTreeRemovalDubai: BlogPost = {
+  slug: "christmas-tree-removal-dubai",
+  title: "Christmas Tree Removal Dubai: How a Pickup Works",
+  excerpt:
+    "How Christmas tree removal works in Dubai: what the crew does, how real and artificial trees are carried out of towers and villas without needle mess, what to prepare and how to book.",
+  seoTitle: "Christmas Tree Removal Dubai | Home Pickup From Your Door",
+  seoDescription:
+    "Need a Christmas tree removed in Dubai? See how a pickup works from towers and villas, how needle mess is avoided, what to prepare and how to book.",
+  featuredImage: "/blog/christmas-tree-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Man in a shearling jacket and dark scarf carrying a large cut evergreen tree over his shoulder among other fir trees",
+  category: "Guides",
+  tags: [
+    "christmas tree removal Dubai",
+    "christmas tree pickup",
+    "real tree removal",
+    "post-holiday junk removal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-26",
+  updatedAt: "2026-12-26",
+  intro:
+    "This guide explains how Christmas tree removal works in Dubai when you want the tree taken away rather than dealing with it yourself. It covers what a removal crew does, how a tree is carried from a tower apartment or villa without leaving needles everywhere, what to prepare before the visit, and how to book a pickup around building rules.",
+  quickAnswer:
+    "Christmas tree removal in Dubai is a doorstep pickup: you strip the decorations, and a crew wraps or bags the tree, carries it out through the service lift or villa door, and takes it for green waste or disposal. Book a service lift slot for towers, and add other post-holiday items to the same visit.",
+  body: [
+    { kind: "h2", text: "What a Christmas Tree Removal Includes" },
+    {
+      kind: "p",
+      spans: [
+        "A removal is a pickup from inside your home, not a kerbside drop. The crew comes to the room where the tree stands, protects the route, and carries the tree out so you do not have to drag it through corridors or lifts yourself.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Real cut trees, wrapped or bagged to contain needles.",
+        "Artificial trees, whole or in sections.",
+        "Tree stands, bases and water trays.",
+        "Boxes, packaging and broken decorations you want cleared.",
+        "Other post-holiday items, such as packaging from gifts.",
+      ],
+    },
+    { kind: "h2", text: "How the Tree Leaves Without Needle Mess" },
+    {
+      kind: "p",
+      spans: [
+        "A dry real tree sheds needles every time it is moved. The crew wraps it in a tree bag or sheet before lifting, keeps the base pointing forward through doorways, and lays protection on floors and inside the lift.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/christmas-tree-removal-dubai-living-room-tree.webp",
+      alt: "Living room with a tall decorated Christmas tree by the window, a wooden rocking chair, bookshelves, a fireplace and a television",
+      caption: "The crew wraps the tree where it stands, then carries it out along a protected route.",
+    },
+    {
+      kind: "table",
+      headers: ["Home type", "How the tree leaves", "What to arrange"],
+      rows: [
+        [
+          "Tower apartment",
+          "Wrapped and carried through the service lift",
+          "Book a service lift slot with building management",
+        ],
+        [
+          "Townhouse",
+          "Wrapped and carried out through the front door",
+          "Clear the hallway and stairs",
+        ],
+        [
+          "Villa with garden",
+          "Through a side gate or front door to the vehicle",
+          "Confirm gate pass and parking",
+        ],
+        [
+          "Office or lobby",
+          "Dismantled or wrapped and moved out of hours",
+          "Agree a loading time with facilities",
+        ],
+      ],
+      caption: "Towers usually need a booked service lift; villas need a clear route to the vehicle.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "access and parking guide", href: "/blog/junk-removal-access-and-parking-dubai" },
+        " covers gate passes, loading bays and lift bookings in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Preparing for the Removal" },
+    {
+      kind: "ol",
+      items: [
+        "Remove every ornament, light, hook and strand of tinsel.",
+        "Drain the water from a real tree's stand to avoid spills.",
+        "Fold down or section an artificial tree if it comes apart.",
+        "Clear a path from the tree to the door.",
+        "Book the service lift or confirm gate access for the visit.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Real trees",
+          text: "Go for green waste or chipping once stripped of decorations.",
+        },
+        {
+          label: "Artificial trees",
+          text: "Damaged ones are cleared as general waste; good ones can be passed on instead.",
+        },
+        {
+          label: "Lights",
+          text: "Kept apart for e-waste recycling, never left on the tree.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Booking a Christmas Tree Removal" },
+    {
+      kind: "p",
+      spans: [
+        "Removals are busiest in the first two weeks of January, especially in villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ", and in towers in ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        ". Booking a few days ahead makes it easier to match your lift slot.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Send a photo of the tree and tell the team whether it is real or artificial when you ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ". If you are still deciding whether to keep it, read our ",
+        { text: "Christmas tree disposal options guide", href: "/blog/christmas-tree-disposal-options-dubai" },
+        ", and for real-tree routes see our ",
+        { text: "Christmas tree disposal guide", href: "/blog/christmas-tree-disposal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "A removal is a pickup from inside your home, not a kerbside drop.",
+    "Real trees are wrapped before moving to contain falling needles.",
+    "Strip all decorations and drain the stand before the crew arrives.",
+    "Book a service lift for towers and confirm gate access for villas.",
+    "Early January is the busiest time, so book a few days ahead.",
+  ],
+  faqs: [
+    {
+      q: "Do you take the tree from inside the apartment?",
+      a: "Yes. A Christmas tree removal is a pickup from the room where the tree stands. The crew wraps it, protects the route and carries it out through the service lift.",
+    },
+    {
+      q: "Will a real tree leave needles in the lift and corridor?",
+      a: "Hardly any, if it is wrapped before it is moved. The crew uses a tree bag or sheet and lays protection in the lift and on floors.",
+    },
+    {
+      q: "Do I need to remove the decorations myself?",
+      a: "Yes. Remove ornaments, lights, hooks and tinsel before the visit, so the tree can go for green waste and nothing breaks during the carry.",
+    },
+    {
+      q: "Can you remove an artificial tree that does not come apart?",
+      a: "Yes. Larger one-piece trees are wrapped and carried out whole, but tell the team the height so the route and lift can be checked first.",
+    },
+    {
+      q: "Can I add other items to a Christmas tree removal?",
+      a: "Yes. Gift packaging, broken decorations, old furniture and other post-holiday items can be collected on the same visit.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Christmas tree removal is simple when the decorations are off, the stand is drained and the lift or gate is booked. The crew handles the wrapping and the carry, and the tree is gone in minutes.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of your tree and your building details, then WhatsApp Us or Call Now. We will match the pickup to your lift slot or gate access.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "christmas-tree-disposal-dubai",
+    "christmas-tree-disposal-options-dubai",
+    "christmas-tree-collection-dubai",
+  ],
+};
+
+export const christmasTreeCollectionDubai: BlogPost = {
+  slug: "christmas-tree-collection-dubai",
+  title: "Christmas Tree Collection in Dubai: Timing for Homes, Buildings and Offices",
+  excerpt:
+    "When and how to arrange Christmas tree collection in Dubai: timing after the holidays, collecting from a single home, a whole building or compound, and large display trees from offices, hotels and malls.",
+  seoTitle: "Christmas Tree Collection Dubai | Homes, Buildings & Offices",
+  seoDescription:
+    "Planning Christmas tree collection in Dubai? See when to book, how buildings and compounds group trees, and how large office and lobby trees are cleared.",
+  featuredImage: "/blog/christmas-tree-collection-dubai-featured.webp",
+  featuredImageAlt:
+    "Two large decorated Christmas trees with gold lights and ribbons, one standing and one hanging, inside a glass-walled building atrium strung with lights",
+  category: "Guides",
+  tags: [
+    "christmas tree collection Dubai",
+    "post-holiday collection",
+    "office christmas tree removal",
+    "building tree collection",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-26",
+  updatedAt: "2026-12-26",
+  intro:
+    "This guide explains how to plan Christmas tree collection in Dubai after the holidays. It covers when to book, how a single household collection differs from grouping trees across a tower or villa compound, and how large display trees and decorations are collected from offices, hotel lobbies and malls.",
+  quickAnswer:
+    "Book Christmas tree collection in Dubai for the first week of January, before trees dry out and peak demand builds. Single homes book a doorstep pickup; buildings and compounds can group trees at one agreed point for a single collection; offices, hotels and malls dismantle large display trees and book an out-of-hours slot.",
+  body: [
+    { kind: "h2", text: "When to Book a Collection" },
+    {
+      kind: "p",
+      spans: [
+        "Real trees dry out quickly in Dubai's air-conditioned homes, and dry trees drop needles everywhere. Most households take trees down in the first week of January, so that is when collections are busiest.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["When", "What to expect", "Tip"],
+      rows: [
+        [
+          "Late December",
+          "Easier to book, fewer collections",
+          "Good for offices closing for the holidays",
+        ],
+        [
+          "First week of January",
+          "Peak demand for household collections",
+          "Book a few days ahead",
+        ],
+        [
+          "Mid-January onwards",
+          "Quieter again",
+          "Real trees may be dry and shedding by now",
+        ],
+        [
+          "Before Orthodox Christmas",
+          "Some households keep trees until early January",
+          "Plan collection for the following week",
+        ],
+      ],
+      caption: "Booking ahead of the first-week rush makes it easier to match lift slots and access.",
+    },
+    { kind: "h2", text: "Single Homes Versus Buildings and Compounds" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Single home",
+          text: "A doorstep pickup booked by the household, often combined with other post-holiday items.",
+        },
+        {
+          label: "Tower or residential building",
+          text: "Building management may agree one collection point and time so trees are not left in corridors or bin rooms.",
+        },
+        {
+          label: "Villa compound",
+          text: "Residents can group trees at an agreed spot near the entrance for a single collection on a set day.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Trees should never be left in bin rooms or pushed down chutes, as our ",
+        { text: "apartment bin room etiquette guide", href: "/blog/dubai-apartment-bin-room-etiquette" },
+        " explains. A grouped collection keeps shared areas clear.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/christmas-tree-collection-dubai-hauling-tree.webp",
+      alt: "Two men in winter clothes hauling a bundled cut fir tree between rows of young evergreens",
+      caption: "Grouping trees at one agreed point lets a building or compound clear them in a single collection.",
+    },
+    { kind: "h2", text: "Offices, Hotels and Malls" },
+    {
+      kind: "p",
+      spans: [
+        "Large display trees in lobbies and atriums are a different job. They are often several metres tall, pre-lit and heavy, and they stand in public areas that stay busy during the day.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Agree an out-of-hours slot with facilities or mall management.",
+        "Remove decorations and disconnect lighting with the venue's electrician.",
+        "Dismantle sectional artificial trees and box what will be reused.",
+        "Wrap real display trees before moving them through public areas.",
+        "Collect broken decorations, packaging and stands in the same visit.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Office decorations can be cleared with other year-end items, as in our ",
+        { text: "office clearance guide", href: "/blog/office-clearance-dubai" },
+        ". Event décor follows our ",
+        { text: "event waste cleanup guide", href: "/blog/event-waste-cleanup-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Preparing Trees for Collection" },
+    {
+      kind: "ul",
+      items: [
+        "Strip every ornament, hook, light and piece of tinsel.",
+        "Remove stands and bases, and drain any water.",
+        "Keep lights apart for e-waste recycling.",
+        "Keep real trees shaded until collection so they do not dry further.",
+        "Flatten decoration boxes and bag packaging for the same pickup.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Collections run across Dubai, including villa communities in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        " and ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " and towers in ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ". To book, ",
+        { text: "arrange collection through our junk removal service", href: "/services/junk-removal-dubai" },
+        ". Our ",
+        { text: "Christmas tree removal guide", href: "/blog/christmas-tree-removal-dubai" },
+        " explains the pickup itself, and our ",
+        { text: "Christmas tree disposal guide", href: "/blog/christmas-tree-disposal-dubai" },
+        " covers where trees go.",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Book collection for the first week of January, ahead of the peak.",
+    "Buildings and compounds can group trees at one agreed point.",
+    "Never leave trees in bin rooms or push them down chutes.",
+    "Large lobby trees are dismantled and collected out of hours.",
+    "Strip decorations and keep lights apart before any collection.",
+  ],
+  faqs: [
+    {
+      q: "When is the best week to book Christmas tree collection in Dubai?",
+      a: "The first week of January is the most popular, so booking a few days ahead is wise. Late December is quieter and suits offices closing for the holidays.",
+    },
+    {
+      q: "Can a whole building arrange one tree collection?",
+      a: "Yes. Building management can agree a single collection point and time, so residents bring trees down together and nothing is left in corridors or bin rooms.",
+    },
+    {
+      q: "How are large office or hotel lobby trees collected?",
+      a: "Decorations are removed, lighting is disconnected by the venue's electrician, and the tree is dismantled or wrapped and moved out of hours through service routes.",
+    },
+    {
+      q: "Can decorations and packaging go in the same collection?",
+      a: "Yes. Broken decorations, flattened boxes and packaging can be collected with the tree. Lights and battery packs are kept apart for e-waste recycling.",
+    },
+    {
+      q: "What if my building does not organise a collection?",
+      a: "You can book a doorstep pickup for your own tree. The crew collects it from your home through the service lift.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Christmas tree collection is mostly about timing and coordination. Book before the January rush, group trees where a building or compound can, and plan large lobby trees out of hours, and everything clears quickly.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Tell us how many trees, where they are and your preferred date, then WhatsApp Us or Call Now. We will plan a collection for your home, building or office.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Business Bay", slug: "business-bay" },
+  ],
+  relatedArticles: [
+    "christmas-tree-disposal-dubai",
+    "christmas-tree-removal-dubai",
+    "christmas-tree-disposal-options-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  christmasTreeDisposalOptionsDubai,
+  christmasTreeRemovalDubai,
+  christmasTreeCollectionDubai,
   upholsteryWorkshopClearanceDubai,
   pictureFramingShopClearanceDubai,
   karaokeLoungeClearanceDubai,
