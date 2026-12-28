@@ -39210,7 +39210,619 @@ export const christmasTreeCollectionDubai: BlogPost = {
   ],
 };
 
+export const christmasLightsAndDecorationDisposalDubai: BlogPost = {
+  slug: "christmas-lights-and-decoration-disposal-dubai",
+  title: "Christmas Lights and Decoration Disposal in Dubai",
+  excerpt:
+    "What to do with old Christmas lights, baubles, wreaths, garlands and festive decorations in Dubai: what to keep, what to pass on, what goes for e-waste and what can be collected after the holidays.",
+  seoTitle: "Christmas Lights & Decoration Disposal Dubai | Guide",
+  seoDescription:
+    "Clearing old Christmas lights and decorations in Dubai? See what to store, pass on or recycle as e-waste, and how to pack broken baubles for collection.",
+  featuredImage: "/blog/christmas-lights-and-decoration-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Tangle of glowing white and red Christmas string lights with clear wires lying on a dark reflective surface",
+  category: "Guides",
+  tags: [
+    "christmas lights disposal Dubai",
+    "festive decoration disposal",
+    "bauble and wreath disposal",
+    "post-holiday clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-28",
+  updatedAt: "2026-12-28",
+  intro:
+    "This guide explains what to do with Christmas lights and festive decorations once the holidays are over in Dubai. It covers string lights and light-up figures, glass and plastic baubles, wreaths and garlands, inflatables and outdoor displays, and how to decide what to store, pass on, recycle or clear.",
+  quickAnswer:
+    "In Dubai, broken Christmas lights, light-up figures and battery packs go for e-waste and battery recycling, not general waste. Store working lights and good decorations in sealed boxes indoors, pass on what you no longer want, box broken glass baubles and label them, and clear worn wreaths and tinsel with a general collection.",
+  body: [
+    { kind: "h2", text: "Sort Decorations Into Four Groups" },
+    {
+      kind: "p",
+      spans: [
+        "Taking decorations down is the easiest time to sort them. Test lights while they are still out, and check every box before it goes back into storage.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Keep",
+          text: "Working lights, unbroken baubles, wreaths and figures you will use next year.",
+        },
+        {
+          label: "Pass on",
+          text: "Decorations in good condition that no longer suit your home, offered to neighbours, schools or community groups.",
+        },
+        {
+          label: "E-waste",
+          text: "Failed string lights, light-up figures, timers, remotes and battery packs.",
+        },
+        {
+          label: "Clear",
+          text: "Broken baubles, flattened tinsel, faded wreaths and torn fabric decorations.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Christmas Lights and Light-Up Decorations" },
+    {
+      kind: "p",
+      spans: [
+        "String lights, light-up reindeer and illuminated stars contain wiring, circuit boards and often batteries. When they stop working, they belong with e-waste rather than general waste.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Unplug everything and remove batteries from battery-powered lights and figures.",
+        "Test each set; keep only the ones that light fully.",
+        "Wind working lights around a card or reel to stop tangles.",
+        "Bag failed lights, timers and adaptors together for e-waste recycling.",
+        "Tape battery terminals and keep batteries apart for battery recycling.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our guides to ",
+        { text: "electronics disposal", href: "/blog/electronics-disposal-dubai" },
+        " and ",
+        { text: "battery disposal", href: "/blog/battery-disposal-dubai" },
+        " explain where these go in Dubai.",
+      ],
+    },
+    { kind: "h2", text: "Baubles, Wreaths and Other Decorations" },
+    {
+      kind: "image",
+      src: "/blog/christmas-lights-and-decoration-disposal-dubai-bauble-tray.webp",
+      alt: "Cardboard storage tray divided into small compartments, each holding a red, blue, pink, silver or white Christmas bauble",
+      caption: "Divided boxes keep good baubles safe in storage; broken ones are boxed and labelled for collection.",
+    },
+    {
+      kind: "table",
+      headers: ["Decoration", "Keep or pass on when", "Clear when"],
+      rows: [
+        [
+          "Glass baubles",
+          "Unchipped with hooks intact",
+          "Cracked or shattered; box and label as glass",
+        ],
+        [
+          "Plastic baubles",
+          "Clean and unfaded",
+          "Faded, split or missing caps",
+        ],
+        [
+          "Wreaths and garlands",
+          "Full and still shaped",
+          "Flattened, shedding or sun-faded",
+        ],
+        [
+          "Tinsel",
+          "Rarely worth storing for long",
+          "Tangled or thinning; general waste",
+        ],
+        [
+          "Inflatables and outdoor figures",
+          "Hold air and the fan works",
+          "Torn fabric goes to general waste; fans and lights to e-waste",
+        ],
+      ],
+      caption: "Glitter, tinsel and mixed-material decorations are hard to recycle and usually go to general waste.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Clean, unbroken glass can sometimes go with glass recycling, as explained in our ",
+        { text: "glass recycling guide", href: "/blog/glass-recycling-dubai" },
+        ". Decorated glass and glitter-coated baubles usually cannot.",
+      ],
+    },
+    { kind: "h2", text: "Storing Decorations in Dubai" },
+    {
+      kind: "ul",
+      items: [
+        "Store decorations indoors in sealed plastic boxes, not cardboard.",
+        "Avoid garages, balconies and storage cages, which get hot and humid.",
+        "Keep lights and batteries apart so batteries cannot leak onto wiring.",
+        "Label boxes by room or type so next year's decorating is quicker.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Decorations are often cleared at the same time as the tree. Our ",
+        { text: "Christmas tree disposal guide", href: "/blog/christmas-tree-disposal-dubai" },
+        " and ",
+        { text: "Christmas tree collection guide", href: "/blog/christmas-tree-collection-dubai" },
+        " cover the tree itself, and our ",
+        { text: "New Year decluttering guide", href: "/blog/new-year-decluttering-dubai" },
+        " covers the wider reset. When you are ready, ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Test lights as they come down and keep only working sets.",
+    "Failed lights, light-up figures and battery packs go for e-waste.",
+    "Box broken glass baubles and label them before collection.",
+    "Tinsel and glitter decorations usually go to general waste.",
+    "Store decorations indoors in sealed boxes, away from heat and humidity.",
+  ],
+  faqs: [
+    {
+      q: "Can broken Christmas lights go in the household bin in Dubai?",
+      a: "No. String lights contain wiring and small electronics, so broken sets go for e-waste recycling. Remove and tape any batteries first.",
+    },
+    {
+      q: "What should I do with broken glass baubles?",
+      a: "Sweep them up carefully, box them in a strong carton, tape it shut and label it as broken glass before collection.",
+    },
+    {
+      q: "Can tinsel be recycled?",
+      a: "Rarely. Tinsel is a mixed plastic and metal film that recycling lines do not accept, so worn tinsel usually goes to general waste.",
+    },
+    {
+      q: "Who takes unwanted Christmas decorations?",
+      a: "Neighbours, schools, community groups and offices often welcome good decorations, especially in the weeks before the next festive season.",
+    },
+    {
+      q: "Can decorations be collected with the Christmas tree?",
+      a: "Yes. Boxed decorations, broken items and packaging can go in the same collection as the tree, with lights kept apart for e-waste.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Christmas decorations are easy to clear when they are sorted as they come down. Keep what works, pass on what you no longer need, send lights for e-waste and box the broken glass, and next year starts with less clutter.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of your boxed decorations and any other post-holiday items, then WhatsApp Us or Call Now. We can collect everything in one visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "christmas-tree-disposal-dubai",
+    "new-year-decluttering-dubai",
+    "electronics-disposal-dubai",
+  ],
+};
+
+export const hotTubAndPortableSpaRemovalDubai: BlogPost = {
+  slug: "hot-tub-and-portable-spa-removal-dubai",
+  title: "Hot Tub and Portable Spa Removal in Dubai",
+  excerpt:
+    "How to remove an old hot tub, portable spa or inflatable spa from a Dubai villa or terrace: draining, electrical disconnection, cutting acrylic shells, and what stays with a built-in jacuzzi.",
+  seoTitle: "Hot Tub & Portable Spa Removal Dubai | Villa and Terrace",
+  seoDescription:
+    "Removing a hot tub or portable spa in Dubai? Drain it, have power disconnected, check the route and know what stays with built-in jacuzzis before pickup.",
+  featuredImage: "/blog/hot-tub-and-portable-spa-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "White hot tub with jets set into a rooftop terrace overlooking the sea and hills at sunset",
+  category: "Guides",
+  tags: [
+    "hot tub removal Dubai",
+    "portable spa disposal",
+    "inflatable spa disposal",
+    "villa garden clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-28",
+  updatedAt: "2026-12-28",
+  intro:
+    "This guide explains how to remove an old hot tub or portable spa from a Dubai villa, townhouse or terrace. It covers inflatable spas, freestanding acrylic hot tubs and the built-in jacuzzis that stay with the property, and walks through draining, electrical disconnection, route planning and what happens to the shell and equipment.",
+  quickAnswer:
+    "To remove a hot tub in Dubai, drain it fully and have an electrician isolate and disconnect the power. Inflatable spas are deflated, dried and collected; freestanding acrylic tubs are carried out whole if the route allows or cut into sections. Built-in jacuzzis set into concrete or tiling are construction work and stay with a contractor.",
+  body: [
+    { kind: "h2", text: "Which Type of Hot Tub You Have" },
+    {
+      kind: "table",
+      headers: ["Type", "How it is built", "How it leaves"],
+      rows: [
+        [
+          "Inflatable spa",
+          "PVC liner with a separate pump and heater unit",
+          "Drained, deflated, dried and folded",
+        ],
+        [
+          "Freestanding acrylic hot tub",
+          "Acrylic shell on a frame with cabinet panels, pumps and heater",
+          "Carried whole on a dolly, or cut into sections",
+        ],
+        [
+          "Swim spa",
+          "Long acrylic shell, often several metres",
+          "Usually cut into sections on site",
+        ],
+        [
+          "Built-in jacuzzi",
+          "Set into concrete, tiling or a deck",
+          "Construction work; contractor only",
+        ],
+      ],
+      caption: "Only portable and freestanding tubs are collected; built-in jacuzzis are part of the property.",
+    },
+    {
+      kind: "image",
+      src: "/blog/hot-tub-and-portable-spa-removal-dubai-built-in-tub.webp",
+      alt: "Round concrete plunge tub with a mesh cover set into a brick patio beside a covered seating area, barbecue and garden lawn",
+      caption: "Tubs built into concrete or tiling like this one are construction work and are left for a contractor.",
+    },
+    { kind: "h2", text: "Draining and Disconnecting" },
+    {
+      kind: "p",
+      spans: [
+        "A full hot tub holds a large volume of water, so it must be completely drained before it can move. Hot tubs are also wired into the home's electrics, so power is isolated and disconnected by a qualified electrician before anyone touches the cabinet.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Switch off the tub at the isolator and have an electrician disconnect the supply.",
+        "Drain the water using the drain valve or a submersible pump into an approved drain.",
+        "Remove filters, cover and steps, and wipe the shell dry.",
+        "Unplug and drain inflatable spa pumps and heaters.",
+        "Leave the tub open to dry for a day before collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Inflatable spas are prepared much like an inflatable pool, as our ",
+        { text: "inflatable pool disposal guide", href: "/blog/inflatable-pool-disposal-dubai" },
+        " explains.",
+      ],
+    },
+    { kind: "h2", text: "Getting the Tub Out of a Villa or Terrace" },
+    {
+      kind: "p",
+      spans: [
+        "Freestanding hot tubs are wide and heavy, and many were craned or carried in before landscaping was finished. Measure every gate, side passage and doorway before collection.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Route is wide enough",
+          text: "The drained tub is tipped onto its side, strapped to a dolly and carried out whole.",
+        },
+        {
+          label: "Route is too narrow",
+          text: "The acrylic shell and frame are cut into sections on site, with pumps and heater removed first.",
+        },
+        {
+          label: "Rooftop or upper terrace",
+          text: "Sectioning is usually the only option, unless a crane or lift is available.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Villa communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", ",
+        { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" },
+        " and ",
+        { text: "Emirates Hills", href: "/areas/emirates-hills" },
+        " often require a gate pass and set working hours for removals.",
+      ],
+    },
+    { kind: "h2", text: "Where the Parts Go" },
+    {
+      kind: "ul",
+      items: [
+        "Pumps, heaters and control panels go for e-waste recycling.",
+        "Metal frames and fittings go for scrap metal recovery.",
+        "Acrylic shells and insulation foam usually go to general waste.",
+        "Covers and inflatable liners go to general waste.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Pool loungers and outdoor furniture cleared at the same time follow our ",
+        { text: "sun lounger and pool furniture removal guide", href: "/blog/sun-lounger-and-pool-furniture-removal-dubai" },
+        ". Send photos of the tub and the route out when you ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Drain the hot tub completely before collection.",
+    "An electrician must isolate and disconnect the power first.",
+    "Measure gates and passages; narrow routes mean cutting the shell.",
+    "Built-in jacuzzis are construction work and stay with a contractor.",
+    "Pumps and heaters go for e-waste; frames go for scrap metal.",
+  ],
+  faqs: [
+    {
+      q: "Can you remove a hot tub that is still full of water?",
+      a: "No. The tub must be fully drained first, as a full hot tub is far too heavy and unstable to move safely.",
+    },
+    {
+      q: "Who disconnects the hot tub's electrics?",
+      a: "A qualified electrician. Hot tubs are usually hardwired, so the supply is isolated and disconnected before the crew handles the cabinet.",
+    },
+    {
+      q: "Will my hot tub fit through the villa gate?",
+      a: "Measure the narrowest point on the route. If the tub on its side will not fit, the shell and frame can be cut into sections on site.",
+    },
+    {
+      q: "Do you remove built-in jacuzzis?",
+      a: "No. Jacuzzis set into concrete, tiling or decking are construction work for a contractor. Freestanding and inflatable tubs can be collected.",
+    },
+    {
+      q: "Can an old inflatable spa be reused?",
+      a: "If the liner holds air and the pump and heater work, it can be sold or passed on. Torn liners go to general waste and faulty pumps to e-waste.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Removing a hot tub is mostly about preparation. Drain it, have the power disconnected and measure the route, and a freestanding or inflatable spa can leave in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of the hot tub and the route to your gate, then WhatsApp Us or Call Now. We will plan the removal once it is drained and disconnected.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+    { anchor: "Emirates Hills", slug: "emirates-hills" },
+  ],
+  relatedArticles: [
+    "inflatable-pool-disposal-dubai",
+    "sun-lounger-and-pool-furniture-removal-dubai",
+    "villa-junk-removal-dubai",
+  ],
+};
+
+export const homeCinemaSeatingAndReclinerRemovalDubai: BlogPost = {
+  slug: "home-cinema-seating-and-recliner-removal-dubai",
+  title: "Home Cinema Seating and Recliner Removal in Dubai",
+  excerpt:
+    "How to remove home cinema seats, power recliners and recliner sofas in Dubai: unplugging motors, separating linked seats, getting heavy chairs out of media rooms and what happens to the parts.",
+  seoTitle: "Home Cinema Seating & Recliner Removal Dubai | Guide",
+  seoDescription:
+    "Removing home cinema seats or power recliners in Dubai? Unplug motors, separate linked rows, plan the carry from media rooms and book one pickup.",
+  featuredImage: "/blog/home-cinema-seating-and-recliner-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Two rows of red leather home cinema recliners with cup holders in front of red velvet curtains in a private media room",
+  category: "Furniture Removal",
+  tags: [
+    "home cinema seating removal Dubai",
+    "recliner removal Dubai",
+    "power recliner disposal",
+    "media room clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-28",
+  updatedAt: "2026-12-28",
+  intro:
+    "This guide explains how to remove home cinema seating, power recliners and recliner sofas in Dubai. It covers unplugging motors and USB power, separating linked rows of seats, getting heavy chairs out of basement and upstairs media rooms, and what happens to the frames, mechanisms and leather.",
+  quickAnswer:
+    "To remove home cinema seating in Dubai, unplug every power recliner at the wall and disconnect the transformers. Unbolt linked seats into single chairs, remove backrests where they lift off, and plan the carry from the media room. Working seats can be sold; motors go for e-waste and steel mechanisms for scrap.",
+  body: [
+    { kind: "h2", text: "What Home Cinema Seating Includes" },
+    {
+      kind: "p",
+      spans: [
+        "Home cinema seats are heavier and more complex than ordinary sofas. Most have steel reclining mechanisms, and power recliners add motors, transformers and USB ports. Rows of two to five seats are often bolted together with shared armrests.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Single power or manual recliners.",
+        "Linked rows of cinema seats with shared consoles.",
+        "Recliner sofas and corner units.",
+        "Riser platforms and ottomans.",
+        "Transformers, cables and LED cup-holder lighting.",
+      ],
+    },
+    { kind: "h2", text: "Preparing Recliners for Removal" },
+    {
+      kind: "ol",
+      items: [
+        "Close every recliner fully before unplugging it.",
+        "Switch off and unplug transformers at the wall, and coil the cables.",
+        "Unbolt linked seats at the console or armrest brackets.",
+        "Lift off backrests where the model allows, which halves the weight.",
+        "Empty consoles and storage arms, and remove cup holders.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Massage chairs are a separate case with heavier motors, set out in our ",
+        { text: "massage chair removal guide", href: "/blog/massage-chair-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Getting Seats Out of a Media Room" },
+    {
+      kind: "image",
+      src: "/blog/home-cinema-seating-and-recliner-removal-dubai-cinema-room.webp",
+      alt: "Home cinema room with brown leather recliners facing a large projector screen, a ceiling-mounted projector and framed posters on grey walls",
+      caption: "Media rooms in basements or upper floors often mean narrow stairs, so seats are separated before carrying.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Media rooms in Dubai villas are often in basements or on upper floors, and seats were sometimes assembled inside the room. Separated chairs with backrests removed fit through most doors and stairwells.",
+      ],
+    },
+    {
+      kind: "table",
+      headers: ["Seating", "Typical approach", "What to check"],
+      rows: [
+        [
+          "Single recliner",
+          "Carried whole or with back removed",
+          "Door width and stair turns",
+        ],
+        [
+          "Linked cinema row",
+          "Unbolted into single seats",
+          "Bracket bolts and shared consoles",
+        ],
+        [
+          "Recliner sofa",
+          "Backs removed where possible, carried by two",
+          "Weight and stairwell width",
+        ],
+        [
+          "Riser platform",
+          "Dismantled if freestanding",
+          "Built-in risers are fit-out",
+        ],
+      ],
+      caption: "Fixed risers and built-in joinery stay with the property.",
+    },
+    { kind: "h2", text: "Sell, Donate or Clear" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell",
+          text: "Working power recliners and cinema rows in good leather sell well second-hand.",
+        },
+        {
+          label: "Donate",
+          text: "Sound manual recliners and recliner sofas can go to families or charities.",
+        },
+        {
+          label: "Clear",
+          text: "Cracked leather, failed motors or broken mechanisms; motors go for e-waste and steel for scrap.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Projectors, screens and speakers leaving at the same time follow our guides to ",
+        { text: "projector and screen disposal", href: "/blog/projector-and-screen-disposal-dubai" },
+        " and ",
+        { text: "speaker and audio system disposal", href: "/blog/speaker-and-audio-system-disposal-dubai" },
+        ". Villas in ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " and ",
+        { text: "Emirates Hills", href: "/areas/emirates-hills" },
+        " often clear a whole media room in one visit. To book, ",
+        { text: "arrange a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Close and unplug every power recliner before moving it.",
+    "Unbolt linked cinema rows into single seats.",
+    "Lift off backrests where possible to halve the weight.",
+    "Working power recliners sell well second-hand.",
+    "Motors go for e-waste and steel mechanisms for scrap metal.",
+  ],
+  faqs: [
+    {
+      q: "How heavy is a power recliner?",
+      a: "Power recliners are heavier than standard armchairs because of their steel mechanism and motor. Removing the backrest, where the model allows, makes the carry much easier.",
+    },
+    {
+      q: "Do linked cinema seats come apart?",
+      a: "Usually yes. Rows are joined with brackets or bolts at the consoles or armrests and can be separated into single seats for carrying.",
+    },
+    {
+      q: "Can a recliner with a broken motor be repaired or sold?",
+      a: "Sometimes. If the frame and leather are good, a replacement motor may be worth fitting. Otherwise the motor goes for e-waste and the chair is cleared.",
+    },
+    {
+      q: "Do you remove built-in cinema risers?",
+      a: "No. Risers built into the floor or room are fit-out work. Freestanding platforms can be dismantled and collected.",
+    },
+    {
+      q: "Can you remove seating from a basement media room?",
+      a: "Yes. Seats are separated and backs removed where possible so they fit up stairwells. Mention the room's location when booking.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Home cinema seating is heavy but straightforward once it is unplugged and separated. Sell the good seats, send motors for e-waste, and the rest of the media room can be cleared in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of your seating and the route out of the room, then WhatsApp Us or Call Now. We will bring enough hands for heavy recliners.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Emirates Hills", slug: "emirates-hills" },
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+  ],
+  relatedArticles: [
+    "massage-chair-removal-dubai",
+    "projector-and-screen-disposal-dubai",
+    "sofa-removal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  christmasLightsAndDecorationDisposalDubai,
+  hotTubAndPortableSpaRemovalDubai,
+  homeCinemaSeatingAndReclinerRemovalDubai,
   christmasTreeDisposalOptionsDubai,
   christmasTreeRemovalDubai,
   christmasTreeCollectionDubai,

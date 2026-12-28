@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 468               |
-| Published Articles                                         | 468               |
+| Total Articles                                             | 471               |
+| Published Articles                                         | 471               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -518,6 +518,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-466 | christmas tree disposal | christmas-tree-disposal-options-dubai | C10 (supplementary) | Published | 2026-12-26 | 2026-12-26 | 700 |
 | ART-467 | christmas tree removal dubai | christmas-tree-removal-dubai | C10 (supplementary) | Published | 2026-12-26 | 2026-12-26 | 659 |
 | ART-468 | christmas tree collection | christmas-tree-collection-dubai | C10 (supplementary) | Published | 2026-12-26 | 2026-12-26 | 619 |
+| ART-469 | christmas lights and decoration disposal dubai | christmas-lights-and-decoration-disposal-dubai | C10 (supplementary) | Published | 2026-12-28 | 2026-12-28 | 604 |
+| ART-470 | hot tub and portable spa removal dubai | hot-tub-and-portable-spa-removal-dubai | C06 (supplementary) | Published | 2026-12-28 | 2026-12-28 | 617 |
+| ART-471 | home cinema seating and recliner removal dubai | home-cinema-seating-and-recliner-removal-dubai | C02 (supplementary) | Published | 2026-12-28 | 2026-12-28 | 531 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14493,6 +14496,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-468 Inline | Two men hauling a bundled fir tree | Priority 2, Pexels `5728310` | `public/blog/christmas-tree-collection-dubai-hauling-tree.webp` | Two men in winter clothes hauling a bundled cut fir tree between rows of young evergreens | `christmas-tree-collection-dubai-hauling-tree.webp` |
 
 **QA Gate Result (§42) — ART-466/467/468:** see the 2026-12-26 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-469 — christmas-lights-and-decoration-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | christmas lights and decoration disposal dubai |
+| Topic Cluster | Cluster 10, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/christmas-lights-and-decoration-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-28 |
+| Last Updated Date | 2026-12-28 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/christmas-lights-and-decoration-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary seasonal item topic ("christmas lights" had 0 hits; decorations only in passing in `new-year-decluttering-dubai`). Owns festive decorations: keep/pass on/e-waste/clear sorting, failed lights, light-up figures and battery packs to e-waste and battery recycling, glass vs. plastic baubles, wreaths, tinsel and inflatables, and indoor storage away from Dubai heat. Trees stay with ART-281 and ART-466–468. |
+
+### ART-470 — hot-tub-and-portable-spa-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | hot tub and portable spa removal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/hot-tub-and-portable-spa-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-28 |
+| Last Updated Date | 2026-12-28 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/hot-tub-and-portable-spa-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential item topic ("hot tub" 2 passing hits, "jacuzzi" 0). Owns inflatable spas, freestanding acrylic hot tubs and swim spas: full drainage, electrician isolation and disconnection, route measuring and on-site sectioning, built-in jacuzzis scoped out as construction work, and e-waste, scrap and general waste routes. Inflatable pools stay with `inflatable-pool-disposal-dubai`. |
+
+### ART-471 — home-cinema-seating-and-recliner-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | home cinema seating and recliner removal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/home-cinema-seating-and-recliner-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-28 |
+| Last Updated Date | 2026-12-28 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/home-cinema-seating-and-recliner-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential item topic ("theatre seating" and "cinema seating" had 0 hits; "recliner" only in passing). Owns home cinema rows, power and manual recliners and recliner sofas: closing and unplugging, transformers, unbolting linked rows, removing backrests, carrying from basement and upstairs media rooms, fixed risers scoped out, and resale vs. e-waste and scrap routes. Massage chairs stay with `massage-chair-removal-dubai`; sofas with `sofa-removal-dubai`. |
+
+**Images — ART-469/470/471 (2026-12-28):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads; an image-generation connector was available this session but was not used, as it would spend the owner's credits without approval. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q82). The ART-471 inline shows small framed posters on the media room wall, judged incidental. Rejected: `247354` and `1764094` (weaker crops), `8112664` (outdoor bathtub, not a hot tub).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-469 Featured | Tangled glowing string lights | Priority 2, Pexels `19708914` | `public/blog/christmas-lights-and-decoration-disposal-dubai-featured.webp` | Tangle of glowing white and red Christmas string lights with clear wires lying on a dark reflective surface | `christmas-lights-and-decoration-disposal-dubai-featured.webp` |
+| ART-469 Inline | Baubles in a divided storage tray | Priority 2, Pexels `10424669` | `public/blog/christmas-lights-and-decoration-disposal-dubai-bauble-tray.webp` | Cardboard storage tray divided into small compartments, each holding a red, blue, pink, silver or white Christmas bauble | `christmas-lights-and-decoration-disposal-dubai-bauble-tray.webp` |
+| ART-470 Featured | Terrace hot tub at sunset | Priority 2, Pexels `24807141` | `public/blog/hot-tub-and-portable-spa-removal-dubai-featured.webp` | White hot tub with jets set into a rooftop terrace overlooking the sea and hills at sunset | `hot-tub-and-portable-spa-removal-dubai-featured.webp` |
+| ART-470 Inline | Built-in concrete plunge tub on a patio | Priority 2, Pexels `9890203` | `public/blog/hot-tub-and-portable-spa-removal-dubai-built-in-tub.webp` | Round concrete plunge tub with a mesh cover set into a brick patio beside a covered seating area, barbecue and garden lawn | `hot-tub-and-portable-spa-removal-dubai-built-in-tub.webp` |
+| ART-471 Featured | Rows of red leather cinema recliners | Priority 2, Pexels `9131040` | `public/blog/home-cinema-seating-and-recliner-removal-dubai-featured.webp` | Two rows of red leather home cinema recliners with cup holders in front of red velvet curtains in a private media room | `home-cinema-seating-and-recliner-removal-dubai-featured.webp` |
+| ART-471 Inline | Home cinema room with projector | Priority 2, Pexels `8583821` | `public/blog/home-cinema-seating-and-recliner-removal-dubai-cinema-room.webp` | Home cinema room with brown leather recliners facing a large projector screen, a ceiling-mounted projector and framed posters on grey walls | `home-cinema-seating-and-recliner-removal-dubai-cinema-room.webp` |
+
+**QA Gate Result (§42) — ART-469/470/471:** see the 2026-12-28 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

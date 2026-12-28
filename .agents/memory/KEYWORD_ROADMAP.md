@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 726                                                                                                |
-| Published                                                | 468                                                                                                |
+| Total tracked keywords                                   | 729                                                                                                |
+| Published                                                | 471                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 64.5%                                                                                              |
+| Completion percentage                                    | 64.6%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 468 ÷ 726. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-26.
+Completion % = Published ÷ (Published + Remaining) = 471 ÷ 729. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-28.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3084,6 +3084,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 723→726, published 465→468, remaining unchanged at 258, completion 64.3%→64.5%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-28** — Published supplementary ART-469 `christmas-lights-and-decoration-disposal-dubai`, ART-470 `hot-tub-and-portable-spa-removal-dubai` and ART-471 `home-cinema-seating-and-recliner-removal-dubai`, added as Published Keywords rows #227–#229.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 468 existing articles. "Christmas lights", "jacuzzi", "theatre seating" and "cinema seating" had 0 hits; "hot tub" and "recliner" appeared only in passing. Rejected: bunk beds (owned by `bed-removal-dubai`), table tennis tables (covered by `foosball-and-games-table-disposal-dubai`) and exercise bikes (covered by `gym-equipment-removal-dubai`).
+  - **Distinct intent:** ART-469 owns decorations and lights; trees keep ART-281 and ART-466–468. ART-470 owns hot tubs and spas; inflatable pools keep their own guide. ART-471 owns cinema seating and recliners; massage chairs and sofas keep their own guides.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 726→729, published 468→471, remaining unchanged at 258, completion 64.5%→64.6%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3435,6 +3441,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 224 | christmas tree disposal | Cluster 10 | Published (added 2026-12-26 as ART-466 `christmas-tree-disposal-options-dubai` at the owner's request; decision guide: keep, pass on, mulch or clear. Close variant of ART-281, published under owner override) |
 | 225 | christmas tree removal dubai | Cluster 10 | Published (added 2026-12-26 as ART-467 `christmas-tree-removal-dubai` at the owner's request; how a doorstep removal pickup works. Close variant of ART-281, published under owner override) |
 | 226 | christmas tree collection | Cluster 10 | Published (added 2026-12-26 as ART-468 `christmas-tree-collection-dubai` at the owner's request; collection timing and grouped building, compound and office collections. Close variant of ART-281, published under owner override) |
+| 227 | christmas lights and decoration disposal dubai | Cluster 10 | Published (added 2026-12-28 as ART-469 `christmas-lights-and-decoration-disposal-dubai`; owns festive lights and decorations: sorting, e-waste, baubles and storage) |
+| 228 | hot tub and portable spa removal dubai | Cluster 06 | Published (added 2026-12-28 as ART-470 `hot-tub-and-portable-spa-removal-dubai`; owns portable and freestanding hot tubs: draining, disconnection, sectioning, built-ins scoped out) |
+| 229 | home cinema seating and recliner removal dubai | Cluster 02 | Published (added 2026-12-28 as ART-471 `home-cinema-seating-and-recliner-removal-dubai`; owns cinema seating and power recliners: unplugging, separating rows, media room carries) |
 
 ---
 

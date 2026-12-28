@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "christmas-tree-disposal-options-dubai",
-  "christmas-tree-removal-dubai",
-  "christmas-tree-collection-dubai",
+  "christmas-lights-and-decoration-disposal-dubai",
+  "hot-tub-and-portable-spa-removal-dubai",
+  "home-cinema-seating-and-recliner-removal-dubai",
 ];
 
 const SOURCE_IDS = {
-  "christmas-tree-disposal-options-dubai-featured.webp": 3314866,
-  "christmas-tree-disposal-options-dubai-wood-chips.webp": 4167967,
-  "christmas-tree-removal-dubai-featured.webp": 6285001,
-  "christmas-tree-removal-dubai-living-room-tree.webp": 1652423,
-  "christmas-tree-collection-dubai-featured.webp": 6315053,
-  "christmas-tree-collection-dubai-hauling-tree.webp": 5728310,
+  "christmas-lights-and-decoration-disposal-dubai-featured.webp": 19708914,
+  "christmas-lights-and-decoration-disposal-dubai-bauble-tray.webp": 10424669,
+  "hot-tub-and-portable-spa-removal-dubai-featured.webp": 24807141,
+  "hot-tub-and-portable-spa-removal-dubai-built-in-tub.webp": 9890203,
+  "home-cinema-seating-and-recliner-removal-dubai-featured.webp": 9131040,
+  "home-cinema-seating-and-recliner-removal-dubai-cinema-room.webp": 8583821,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
