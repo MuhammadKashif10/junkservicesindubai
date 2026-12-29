@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "christmas-lights-and-decoration-disposal-dubai",
-  "hot-tub-and-portable-spa-removal-dubai",
-  "home-cinema-seating-and-recliner-removal-dubai",
+  "home-sauna-removal-dubai",
+  "mobility-aid-and-hospital-bed-disposal-dubai",
+  "hoverboard-and-electric-skateboard-disposal-dubai",
 ];
 
 const SOURCE_IDS = {
-  "christmas-lights-and-decoration-disposal-dubai-featured.webp": 19708914,
-  "christmas-lights-and-decoration-disposal-dubai-bauble-tray.webp": 10424669,
-  "hot-tub-and-portable-spa-removal-dubai-featured.webp": 24807141,
-  "hot-tub-and-portable-spa-removal-dubai-built-in-tub.webp": 9890203,
-  "home-cinema-seating-and-recliner-removal-dubai-featured.webp": 9131040,
-  "home-cinema-seating-and-recliner-removal-dubai-cinema-room.webp": 8583821,
+  "home-sauna-removal-dubai-featured.webp": 15857059,
+  "home-sauna-removal-dubai-sauna-interior.webp": 17227605,
+  "mobility-aid-and-hospital-bed-disposal-dubai-featured.webp": 8415571,
+  "mobility-aid-and-hospital-bed-disposal-dubai-adjustable-bed.webp": 4966406,
+  "hoverboard-and-electric-skateboard-disposal-dubai-featured.webp": 5488809,
+  "hoverboard-and-electric-skateboard-disposal-dubai-rider-on-deck.webp": 9509413,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

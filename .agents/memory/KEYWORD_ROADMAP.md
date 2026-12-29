@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 729                                                                                                |
-| Published                                                | 471                                                                                                |
+| Total tracked keywords                                   | 732                                                                                                |
+| Published                                                | 474                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 64.6%                                                                                              |
+| Completion percentage                                    | 64.8%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 471 ÷ 729. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-28.
+Completion % = Published ÷ (Published + Remaining) = 474 ÷ 732. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-29.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3090,6 +3090,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 726→729, published 468→471, remaining unchanged at 258, completion 64.5%→64.6%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-29** — Published supplementary ART-472 `home-sauna-removal-dubai`, ART-473 `mobility-aid-and-hospital-bed-disposal-dubai` and ART-474 `hoverboard-and-electric-skateboard-disposal-dubai`, added as Published Keywords rows #230–#232.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 471 existing articles. "Sauna", "hoverboard", "skateboard", "rollator", "commode" and "mobility aid" had 0 hits; "wheelchair" and "hospital bed" appeared only in `decluttering-before-surgery-dubai`, which is about preparing a home, not clearing equipment. Rejected: home punching bags (heavy bags owned by `martial-arts-and-boxing-gym-clearance-dubai`), and pool tables, pianos, aquariums, wine coolers and freezers (all already have articles).
+  - **Distinct intent:** ART-472 is sauna-only; hot tubs keep ART-470. ART-473 owns equipment clearance; household preparation keeps the surgery and elderly-parents guides. ART-474 owns boards; e-scooters keep ART-387.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 729→732, published 471→474, remaining unchanged at 258, completion 64.6%→64.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3444,6 +3450,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 227 | christmas lights and decoration disposal dubai | Cluster 10 | Published (added 2026-12-28 as ART-469 `christmas-lights-and-decoration-disposal-dubai`; owns festive lights and decorations: sorting, e-waste, baubles and storage) |
 | 228 | hot tub and portable spa removal dubai | Cluster 06 | Published (added 2026-12-28 as ART-470 `hot-tub-and-portable-spa-removal-dubai`; owns portable and freestanding hot tubs: draining, disconnection, sectioning, built-ins scoped out) |
 | 229 | home cinema seating and recliner removal dubai | Cluster 02 | Published (added 2026-12-28 as ART-471 `home-cinema-seating-and-recliner-removal-dubai`; owns cinema seating and power recliners: unplugging, separating rows, media room carries) |
+| 230 | home sauna removal dubai | Cluster 06 | Published (added 2026-12-29 as ART-472 `home-sauna-removal-dubai`; owns infrared, panel and barrel saunas; built-in saunas scoped out) |
+| 231 | mobility aid and hospital bed disposal dubai | Cluster 08 | Published (added 2026-12-29 as ART-473 `mobility-aid-and-hospital-bed-disposal-dubai`; owns wheelchairs, walkers and home hospital beds: rentals, donation, sectioning; clinical waste excluded) |
+| 232 | hoverboard and electric skateboard disposal dubai | Cluster 03 | Published (added 2026-12-29 as ART-474 `hoverboard-and-electric-skateboard-disposal-dubai`; owns hoverboards and e-skateboards: lithium battery checks, preparation, resale vs. e-waste) |
 
 ---
 

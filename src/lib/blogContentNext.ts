@@ -39819,7 +39819,607 @@ export const homeCinemaSeatingAndReclinerRemovalDubai: BlogPost = {
   ],
 };
 
+export const homeSaunaRemovalDubai: BlogPost = {
+  slug: "home-sauna-removal-dubai",
+  title: "Home Sauna Removal in Dubai: Cabins, Barrel and Infrared Saunas",
+  excerpt:
+    "How to remove a home sauna in Dubai: infrared cabins, panel-built indoor saunas and outdoor barrel saunas, from disconnecting the heater to dismantling panels and what stays as fit-out.",
+  seoTitle: "Home Sauna Removal Dubai | Infrared, Cabin & Barrel Saunas",
+  seoDescription:
+    "Removing a home sauna in Dubai? See how infrared, cabin and barrel saunas are disconnected, dismantled and collected, and which built-in saunas stay.",
+  featuredImage: "/blog/home-sauna-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Round wooden barrel sauna with an arched door on a timber deck beside rattan chairs and a deckchair among tall trees",
+  category: "Guides",
+  tags: [
+    "home sauna removal Dubai",
+    "infrared sauna disposal",
+    "barrel sauna removal",
+    "villa clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-29",
+  updatedAt: "2026-12-29",
+  intro:
+    "This guide explains how to remove a home sauna in Dubai, whether it is a plug-in infrared cabin in a spare room, a panel-built indoor sauna, or a barrel sauna on a villa terrace. It covers disconnecting the heater, dismantling panels and benches, getting sections out of the house, and which saunas count as fit-out rather than furniture.",
+  quickAnswer:
+    "To remove a home sauna in Dubai, have an electrician disconnect any hardwired heater, then dismantle the sauna in the reverse order it was built: benches, roof, walls and floor. Infrared cabins come apart in panels; barrel saunas unbolt into staves and end walls. Saunas built into walls or tiling are fit-out work.",
+  body: [
+    { kind: "h2", text: "Types of Home Sauna" },
+    {
+      kind: "table",
+      headers: ["Sauna", "How it is built", "How it leaves"],
+      rows: [
+        [
+          "Infrared cabin",
+          "Clip-together wooden panels with carbon or ceramic heaters, often plug-in",
+          "Unclipped into panels, roof and floor",
+        ],
+        [
+          "Indoor panel sauna",
+          "Pre-built wall and roof panels with a heater and stone basket",
+          "Heater disconnected, panels unbolted",
+        ],
+        [
+          "Outdoor barrel sauna",
+          "Curved staves held by steel bands, on a timber cradle",
+          "Bands released, staves and end walls separated",
+        ],
+        [
+          "Built-in sauna",
+          "Framed into the walls of a room, often tiled or clad",
+          "Fit-out work for a contractor",
+        ],
+      ],
+      caption: "Freestanding saunas come apart and are collected; saunas built into a room are fit-out.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Saunas are common in villas and penthouses, often alongside a hot tub. If both are going, our ",
+        { text: "hot tub and portable spa removal guide", href: "/blog/hot-tub-and-portable-spa-removal-dubai" },
+        " covers the tub.",
+      ],
+    },
+    { kind: "h2", text: "Disconnecting the Heater" },
+    {
+      kind: "p",
+      spans: [
+        "Traditional sauna heaters draw a lot of power and are usually hardwired to their own circuit. Infrared cabins are often plug-in, but larger models can be hardwired too.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Switch off the sauna at its isolator or breaker.",
+        "Have a qualified electrician disconnect any hardwired heater and cap the supply.",
+        "Let the heater and stones cool fully before handling.",
+        "Lift the stones out into a sturdy box; they are heavy.",
+        "Remove the control panel, lights and heater from the wall panels.",
+      ],
+    },
+    { kind: "h2", text: "Dismantling Panels, Benches and Barrels" },
+    {
+      kind: "image",
+      src: "/blog/home-sauna-removal-dubai-sauna-interior.webp",
+      alt: "Interior of a wooden sauna with tiered slatted benches, timber-clad walls and ceiling and a heater guard in the corner",
+      caption: "Benches, backrests and heater guards come out first, then the wall and roof panels.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Infrared cabin",
+          text: "Remove the bench and backrest, unclip the roof, then lift each wall panel out of the floor channel. Heater wiring runs through panel connectors, so unplug these as you go.",
+        },
+        {
+          label: "Indoor panel sauna",
+          text: "Remove benches and duckboards, unscrew the roof, then unbolt wall panels from each other, starting opposite the door.",
+        },
+        {
+          label: "Barrel sauna",
+          text: "Remove the door and benches, release the steel bands, then separate staves and end walls. Older barrels may need staves cut if the timber has swollen.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Barrel saunas sit on villa terraces and gardens in communities such as ",
+        { text: "Emirates Hills", href: "/areas/emirates-hills" },
+        ", ",
+        { text: "Al Barari", href: "/areas/al-barari" },
+        " and ",
+        { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" },
+        ", where gate passes and working hours apply.",
+      ],
+    },
+    { kind: "h2", text: "Reuse and Where the Parts Go" },
+    {
+      kind: "ul",
+      items: [
+        "Working infrared cabins with all panels can be sold or passed on.",
+        "Heaters, control panels and infrared emitters go for e-waste recycling.",
+        "Steel bands, bolts and heater casings go for scrap metal recovery.",
+        "Untreated timber panels and benches can go for wood recycling where accepted.",
+        "Sauna stones can be reused in gardens or cleared with general waste.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Heaters and controls follow our ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        ", and metal parts our ",
+        { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" },
+        ". Send photos of the sauna, its heater and the route out when you ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Hardwired sauna heaters must be disconnected by an electrician.",
+    "Let the heater and stones cool fully before dismantling.",
+    "Infrared cabins unclip into panels; barrel saunas unbolt into staves.",
+    "Saunas framed into a room's walls are fit-out work.",
+    "Heaters go for e-waste, steel bands for scrap and timber for wood recycling.",
+  ],
+  faqs: [
+    {
+      q: "Can I unplug an infrared sauna myself?",
+      a: "If it has a standard plug, yes. If it is wired into a fused spur or its own circuit, have an electrician disconnect it before the cabin is dismantled.",
+    },
+    {
+      q: "How long does it take to dismantle a home sauna?",
+      a: "A two-person infrared cabin usually comes apart in under an hour. Larger panel saunas and barrel saunas take longer, especially if bolts have rusted or timber has swollen.",
+    },
+    {
+      q: "Is an old infrared sauna worth selling?",
+      a: "Often, if every panel, the bench and the heaters are present and working. Missing panels or failed emitters make resale unlikely.",
+    },
+    {
+      q: "What happens to the sauna stones?",
+      a: "They can be reused in a garden or water feature, or cleared with general waste. Lift them out in a sturdy box before the heater is moved.",
+    },
+    {
+      q: "Do you remove saunas built into a room?",
+      a: "No. Saunas framed into the walls, tiled or clad are fit-out work for a contractor. Freestanding cabins, panel saunas and barrel saunas can be collected.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A home sauna comes out cleanly once the heater is disconnected and cool. Dismantle it in reverse, sell a working cabin if you can, and send heaters for e-waste and timber for recycling.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send photos of your sauna and heater, then WhatsApp Us or Call Now. We will plan the dismantling and collection once the power is disconnected.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Emirates Hills", slug: "emirates-hills" },
+    { anchor: "Al Barari", slug: "al-barari" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  relatedArticles: [
+    "hot-tub-and-portable-spa-removal-dubai",
+    "gym-equipment-removal-dubai",
+    "villa-junk-removal-dubai",
+  ],
+};
+
+export const mobilityAidAndHospitalBedDisposalDubai: BlogPost = {
+  slug: "mobility-aid-and-hospital-bed-disposal-dubai",
+  title: "Mobility Aid and Home Hospital Bed Disposal in Dubai",
+  excerpt:
+    "What to do with wheelchairs, walkers, rollators, shower chairs and home hospital beds in Dubai once they are no longer needed: returning rentals, donating, cleaning and arranging collection.",
+  seoTitle: "Mobility Aid & Hospital Bed Disposal Dubai | Home Guide",
+  seoDescription:
+    "Clearing a wheelchair, walker or home hospital bed in Dubai? Return rentals, donate what works, clean equipment and arrange collection of the rest.",
+  featuredImage: "/blog/mobility-aid-and-hospital-bed-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Close view of an empty folding wheelchair with a black fabric seat and padded armrests being pushed by its handles",
+  category: "Guides",
+  tags: [
+    "wheelchair disposal Dubai",
+    "hospital bed removal",
+    "mobility aid donation",
+    "home care equipment",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-29",
+  updatedAt: "2026-12-29",
+  intro:
+    "This guide explains what to do with mobility aids and home care equipment in Dubai once they are no longer needed, after a recovery, a move to care, or the loss of a family member. It covers wheelchairs, walkers and rollators, shower chairs and commodes, and electric home hospital beds, and how to return, donate or clear each one.",
+  quickAnswer:
+    "First check whether the equipment was rented or supplied on loan, and return it to the provider. Clean and donate working wheelchairs, walkers and beds to charities, clinics or families who need them. Clear damaged items, with motors and batteries sent for e-waste. Medicines, sharps and clinical waste are not collected with household items.",
+  body: [
+    { kind: "h2", text: "Check Whether It Was Rented or Loaned" },
+    {
+      kind: "p",
+      spans: [
+        "Hospital beds, pressure mattresses and electric wheelchairs are often rented from a medical supplier or provided through insurance. Before anything is cleared, check the paperwork, as rented equipment must go back to the supplier.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Look for a rental agreement, delivery note or supplier label on the frame.",
+        "Call the supplier to arrange collection of rented items.",
+        "Keep remotes, chargers and side rails together for the return.",
+        "Only owned equipment goes for donation or disposal.",
+      ],
+    },
+    { kind: "h2", text: "What Can Be Donated" },
+    {
+      kind: "table",
+      headers: ["Item", "Donate when", "Clear when"],
+      rows: [
+        [
+          "Manual wheelchair",
+          "Brakes work, tyres hold and the seat is intact",
+          "Frame bent or upholstery torn",
+        ],
+        [
+          "Walker or rollator",
+          "Frame straight and brakes or glides work",
+          "Frame cracked or wheels seized",
+        ],
+        [
+          "Shower chair or commode",
+          "Rarely accepted for hygiene reasons",
+          "Usually cleared after cleaning",
+        ],
+        [
+          "Electric home hospital bed",
+          "Motor, remote and rails work",
+          "Motor failed or frame damaged",
+        ],
+        [
+          "Electric wheelchair or scooter",
+          "Battery and controller work",
+          "Battery swollen or controller dead",
+        ],
+      ],
+      caption: "Working frames and beds are often welcome; bathroom aids are usually cleared.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Charities, community groups, care homes and clinics often welcome working equipment. Our ",
+        { text: "decluttering for elderly parents guide", href: "/blog/decluttering-for-elderly-parents-dubai" },
+        " covers the wider family conversation.",
+      ],
+    },
+    { kind: "h2", text: "Moving a Home Hospital Bed" },
+    {
+      kind: "image",
+      src: "/blog/mobility-aid-and-hospital-bed-disposal-dubai-adjustable-bed.webp",
+      alt: "Electric adjustable hospital bed with side rails and a blue mattress beside a large window in a bright room",
+      caption: "Electric beds are lowered, unplugged and split into head and foot sections before carrying.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Lower the bed to its flattest, lowest position using the remote.",
+        "Unplug it and coil the motor cable and remote.",
+        "Remove the mattress, side rails and any lifting pole.",
+        "Split the frame into head and foot sections where the model allows.",
+        "Carry sections out through the service lift or front door.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Standard beds and mattresses follow our ",
+        { text: "bed removal guide", href: "/blog/bed-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Cleaning and What We Cannot Collect" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Clean first",
+          text: "Wipe frames, handles, armrests and bed rails with household disinfectant, and let them dry before collection.",
+        },
+        {
+          label: "Batteries",
+          text: "Remove batteries from electric wheelchairs and scooters where possible and keep them apart for battery recycling.",
+        },
+        {
+          label: "Not collected",
+          text: "Medicines, needles and sharps, dressings and other clinical waste go back to a pharmacy or clinic, not in a household collection.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Batteries follow our ",
+        { text: "battery disposal guide", href: "/blog/battery-disposal-dubai" },
+        ". When the owned equipment is ready, ",
+        { text: "arrange a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ". We collect across Dubai, including ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ", ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " and ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Check for rental or loan paperwork before clearing anything.",
+    "Return rented beds and wheelchairs to the supplier.",
+    "Donate working wheelchairs, walkers and beds after cleaning.",
+    "Send batteries and motors for e-waste and battery recycling.",
+    "Medicines, sharps and clinical waste go back to a pharmacy or clinic.",
+  ],
+  faqs: [
+    {
+      q: "Who takes used wheelchairs in Dubai?",
+      a: "Charities, community groups, care homes and clinics often accept working manual wheelchairs. Clean the chair and check the brakes and tyres first.",
+    },
+    {
+      q: "Can a home hospital bed be collected from an apartment?",
+      a: "Yes. The bed is lowered, unplugged and split into sections where possible, then carried out through the service lift. Rented beds go back to the supplier instead.",
+    },
+    {
+      q: "Can shower chairs and commodes be donated?",
+      a: "Rarely, because of hygiene concerns. Most are cleaned and cleared rather than donated.",
+    },
+    {
+      q: "What happens to electric wheelchair batteries?",
+      a: "They are removed where possible and kept apart for battery recycling. Swollen or damaged batteries should not be charged or stored indoors.",
+    },
+    {
+      q: "Do you collect medicines or medical waste?",
+      a: "No. Medicines, needles, dressings and other clinical waste go back to a pharmacy, clinic or hospital. We collect the equipment itself, cleaned and dry.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Clearing mobility aids is often part of a difficult time. Return what was rented, pass on what still works, and the rest can be collected in one calm visit.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "Tell us which items you have and where they are, then WhatsApp Us or Call Now. We will collect the equipment with care and at a time that suits your family.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+  ],
+  relatedArticles: [
+    "decluttering-for-elderly-parents-dubai",
+    "decluttering-before-surgery-dubai",
+    "bed-removal-dubai",
+  ],
+};
+
+export const hoverboardAndElectricSkateboardDisposalDubai: BlogPost = {
+  slug: "hoverboard-and-electric-skateboard-disposal-dubai",
+  title: "Hoverboard and Electric Skateboard Disposal in Dubai",
+  excerpt:
+    "How to dispose of old hoverboards, self-balancing boards and electric skateboards in Dubai: lithium battery safety, spotting damaged packs, preparing boards for collection and passing on working ones.",
+  seoTitle: "Hoverboard & Electric Skateboard Disposal Dubai | Guide",
+  seoDescription:
+    "Getting rid of a hoverboard or electric skateboard in Dubai? Check the battery, keep damaged boards out of bins and chutes, and book a safe pickup.",
+  featuredImage: "/blog/hoverboard-and-electric-skateboard-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Two children crouching on self-balancing hoverboards on a painted court under a road overpass",
+  category: "Guides",
+  tags: [
+    "hoverboard disposal Dubai",
+    "electric skateboard disposal",
+    "lithium battery safety",
+    "e-waste recycling",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-29",
+  updatedAt: "2026-12-29",
+  intro:
+    "This guide explains how to dispose of hoverboards, self-balancing boards and electric skateboards in Dubai once children outgrow them or they stop working. It covers why their lithium batteries need care, how to spot a damaged pack, how to prepare a board for collection, and when a working board is better passed on.",
+  quickAnswer:
+    "Hoverboards and electric skateboards contain lithium-ion batteries, so they never go in household bins or garbage chutes. Stop charging any board with a swollen, hot or smelly battery and store it outdoors away from anything flammable. Working boards can be sold or passed on; the rest go for e-waste and battery recycling.",
+  body: [
+    { kind: "h2", text: "Why Boards Need Careful Disposal" },
+    {
+      kind: "p",
+      spans: [
+        "Every hoverboard and electric skateboard runs on a lithium-ion battery pack. A crushed or punctured pack can overheat and catch fire, which is why boards must never be put in building bins, chutes or compactors.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Self-balancing hoverboards with a battery inside the central shell.",
+        "Hoverboard go-kart attachments with their own frames.",
+        "Electric skateboards and longboards with a battery under the deck.",
+        "Single-wheel boards and electric unicycles.",
+        "Chargers, remotes and spare batteries.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "The same battery rules apply to e-scooters, as our ",
+        { text: "electric scooter disposal guide", href: "/blog/electric-scooter-disposal-dubai" },
+        " explains.",
+      ],
+    },
+    { kind: "h2", text: "Check the Battery First" },
+    {
+      kind: "table",
+      headers: ["Sign", "What it means", "What to do"],
+      rows: [
+        [
+          "Shell bulging or cracked",
+          "The battery may be swelling",
+          "Stop charging; keep it outdoors and apart",
+        ],
+        [
+          "Hot when not in use",
+          "Internal fault",
+          "Unplug, move outdoors, do not charge again",
+        ],
+        [
+          "Chemical or burning smell",
+          "Cell damage",
+          "Keep it away from people and flammable items",
+        ],
+        [
+          "Will not charge but looks normal",
+          "Worn battery or failed charger",
+          "Safe to collect as e-waste",
+        ],
+        [
+          "Works normally",
+          "Battery healthy",
+          "Sell, pass on or keep",
+        ],
+      ],
+      caption: "Mention any swelling, heat or smell when booking, so the board is handled apart from other items.",
+    },
+    { kind: "h2", text: "Preparing a Board for Collection" },
+    {
+      kind: "image",
+      src: "/blog/hoverboard-and-electric-skateboard-disposal-dubai-rider-on-deck.webp",
+      alt: "Young girl in a beige trench coat standing on a white self-balancing board on a timber rooftop deck with city buildings behind",
+      caption: "Outgrown boards in working order are often better sold or passed on than recycled.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Switch the board off and unplug the charger.",
+        "Let it sit unused for a day if it was ridden or charged recently.",
+        "Keep the charger and remote with the board for recycling or resale.",
+        "Do not open the shell or try to remove the battery yourself.",
+        "Store it on a hard floor away from sofas, curtains and heat until collection.",
+      ],
+    },
+    { kind: "h2", text: "Sell, Pass On or Recycle" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell or pass on",
+          text: "Working boards with a charger often sell second-hand or suit younger children in the family or neighbourhood.",
+        },
+        {
+          label: "Recycle",
+          text: "Boards that no longer charge go for e-waste recycling, where batteries, motors and circuit boards are separated.",
+        },
+        {
+          label: "Handle apart",
+          text: "Swollen or damaged boards are collected separately and kept away from other items in the vehicle.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Outgrown toys and ride-ons can follow our ",
+        { text: "toy recycling and donation guide", href: "/blog/toy-recycling-and-donation-dubai" },
+        ", and loose batteries our ",
+        { text: "battery disposal guide", href: "/blog/battery-disposal-dubai" },
+        ". Families in ",
+        { text: "JVC", href: "/areas/jvc" },
+        ", ",
+        { text: "Mudon", href: "/areas/mudon" },
+        " and ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " often clear boards with other outgrown items. To book, ",
+        { text: "schedule a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Hoverboards and e-skateboards never go in bins or garbage chutes.",
+    "Stop charging any board that is swollen, hot or smells of chemicals.",
+    "Do not open the shell or remove the battery yourself.",
+    "Working boards can be sold or passed on with their charger.",
+    "Mention battery damage when booking so the board is handled apart.",
+  ],
+  faqs: [
+    {
+      q: "Can I put an old hoverboard in the building garbage chute?",
+      a: "No. Its lithium battery can catch fire if crushed or punctured, so hoverboards must stay out of bins, chutes and compactors.",
+    },
+    {
+      q: "What should I do with a hoverboard that has a swollen battery?",
+      a: "Stop charging it, move it outdoors onto a hard surface away from anything flammable, and mention the swelling when you book collection.",
+    },
+    {
+      q: "Should I remove the battery before collection?",
+      a: "No. Opening the shell can damage the cells. Leave the battery inside and keep the board switched off until it is collected.",
+    },
+    {
+      q: "Is a hoverboard that will not charge still recyclable?",
+      a: "Yes. Boards with worn batteries or failed chargers go for e-waste recycling, where the battery, motors and circuit boards are separated.",
+    },
+    {
+      q: "Can you collect hoverboards with other toys and furniture?",
+      a: "Yes, as long as the battery is undamaged. Damaged boards are kept apart from other items during the collection.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Hoverboards and electric skateboards are fun until they are outgrown or stop charging. Check the battery, keep boards out of bins and chutes, pass on working ones, and send the rest for e-waste recycling.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Tell us how many boards you have and whether any battery is damaged, then WhatsApp Us or Call Now. We will collect them safely with any other items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+  ],
+  relatedArticles: [
+    "electric-scooter-disposal-dubai",
+    "battery-disposal-dubai",
+    "toy-recycling-and-donation-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  homeSaunaRemovalDubai,
+  mobilityAidAndHospitalBedDisposalDubai,
+  hoverboardAndElectricSkateboardDisposalDubai,
   christmasLightsAndDecorationDisposalDubai,
   hotTubAndPortableSpaRemovalDubai,
   homeCinemaSeatingAndReclinerRemovalDubai,

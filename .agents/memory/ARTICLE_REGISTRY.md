@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 471               |
-| Published Articles                                         | 471               |
+| Total Articles                                             | 474               |
+| Published Articles                                         | 474               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -521,6 +521,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-469 | christmas lights and decoration disposal dubai | christmas-lights-and-decoration-disposal-dubai | C10 (supplementary) | Published | 2026-12-28 | 2026-12-28 | 604 |
 | ART-470 | hot tub and portable spa removal dubai | hot-tub-and-portable-spa-removal-dubai | C06 (supplementary) | Published | 2026-12-28 | 2026-12-28 | 617 |
 | ART-471 | home cinema seating and recliner removal dubai | home-cinema-seating-and-recliner-removal-dubai | C02 (supplementary) | Published | 2026-12-28 | 2026-12-28 | 531 |
+| ART-472 | home sauna removal dubai | home-sauna-removal-dubai | C06 (supplementary) | Published | 2026-12-29 | 2026-12-29 | 635 |
+| ART-473 | mobility aid and hospital bed disposal dubai | mobility-aid-and-hospital-bed-disposal-dubai | C08 (supplementary) | Published | 2026-12-29 | 2026-12-29 | 562 |
+| ART-474 | hoverboard and electric skateboard disposal dubai | hoverboard-and-electric-skateboard-disposal-dubai | C03 (supplementary) | Published | 2026-12-29 | 2026-12-29 | 568 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14557,6 +14560,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-471 Inline | Home cinema room with projector | Priority 2, Pexels `8583821` | `public/blog/home-cinema-seating-and-recliner-removal-dubai-cinema-room.webp` | Home cinema room with brown leather recliners facing a large projector screen, a ceiling-mounted projector and framed posters on grey walls | `home-cinema-seating-and-recliner-removal-dubai-cinema-room.webp` |
 
 **QA Gate Result (§42) — ART-469/470/471:** see the 2026-12-28 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-472 — home-sauna-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | home sauna removal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/home-sauna-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-29 |
+| Last Updated Date | 2026-12-29 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/home-sauna-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary residential item topic ("sauna" had 0 hits). Owns infrared cabins, indoor panel saunas and outdoor barrel saunas: electrician disconnection of hardwired heaters, cooling and lifting out stones, reverse-order dismantling, and e-waste, scrap and wood routes. Saunas framed into a room are scoped out as fit-out work. Hot tubs stay with ART-470. |
+
+### ART-473 — mobility-aid-and-hospital-bed-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | mobility aid and hospital bed disposal dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/mobility-aid-and-hospital-bed-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-29 |
+| Last Updated Date | 2026-12-29 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/mobility-aid-and-hospital-bed-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary topic (wheelchairs, walkers and hospital beds appeared only in passing in `decluttering-before-surgery-dubai`; "rollator", "commode" and "mobility aid" had 0 hits). Owns returning rented or loaned equipment, donation criteria, lowering and sectioning electric home hospital beds, cleaning, and battery removal. States plainly that medicines, sharps and clinical waste are not collected. Written in a sensitive tone; CTA is "Speak With Our Team". |
+
+### ART-474 — hoverboard-and-electric-skateboard-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | hoverboard and electric skateboard disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/hoverboard-and-electric-skateboard-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-29 |
+| Last Updated Date | 2026-12-29 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/hoverboard-and-electric-skateboard-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary item topic ("hoverboard", "skateboard" and "self-balancing" had 0 hits). Owns hoverboards, go-kart attachments, electric skateboards and single-wheel boards: lithium battery risk in bins and chutes, a battery-condition table, preparation without opening the shell, and resale vs. e-waste. E-scooters stay with ART-387 `electric-scooter-disposal-dubai`. |
+
+**Images — ART-472/473/474 (2026-12-29):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q82; ART-472 featured at q70 to limit file size). The ART-472 featured barrel sauna carries a small carved "Sauna" sign (generic word, no brand). Rejected: `19980238` (within 200 of recorded `19980200`), `4894772` (Segway-branded title), Onewheel photos (brand), `12081338` (hospital ward look).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-472 Featured | Barrel sauna on a timber deck | Priority 2, Pexels `15857059` | `public/blog/home-sauna-removal-dubai-featured.webp` | Round wooden barrel sauna with an arched door on a timber deck beside rattan chairs and a deckchair among tall trees | `home-sauna-removal-dubai-featured.webp` |
+| ART-472 Inline | Sauna interior with benches | Priority 2, Pexels `17227605` | `public/blog/home-sauna-removal-dubai-sauna-interior.webp` | Interior of a wooden sauna with tiered slatted benches, timber-clad walls and ceiling and a heater guard in the corner | `home-sauna-removal-dubai-sauna-interior.webp` |
+| ART-473 Featured | Empty folding wheelchair | Priority 2, Pexels `8415571` | `public/blog/mobility-aid-and-hospital-bed-disposal-dubai-featured.webp` | Close view of an empty folding wheelchair with a black fabric seat and padded armrests being pushed by its handles | `mobility-aid-and-hospital-bed-disposal-dubai-featured.webp` |
+| ART-473 Inline | Electric adjustable bed by a window | Priority 2, Pexels `4966406` | `public/blog/mobility-aid-and-hospital-bed-disposal-dubai-adjustable-bed.webp` | Electric adjustable hospital bed with side rails and a blue mattress beside a large window in a bright room | `mobility-aid-and-hospital-bed-disposal-dubai-adjustable-bed.webp` |
+| ART-474 Featured | Children on hoverboards | Priority 2, Pexels `5488809` | `public/blog/hoverboard-and-electric-skateboard-disposal-dubai-featured.webp` | Two children crouching on self-balancing hoverboards on a painted court under a road overpass | `hoverboard-and-electric-skateboard-disposal-dubai-featured.webp` |
+| ART-474 Inline | Girl on a self-balancing board | Priority 2, Pexels `9509413` | `public/blog/hoverboard-and-electric-skateboard-disposal-dubai-rider-on-deck.webp` | Young girl in a beige trench coat standing on a white self-balancing board on a timber rooftop deck with city buildings behind | `hoverboard-and-electric-skateboard-disposal-dubai-rider-on-deck.webp` |
+
+**QA Gate Result (§42) — ART-472/473/474:** see the 2026-12-29 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 
