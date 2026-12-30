@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "home-sauna-removal-dubai",
-  "mobility-aid-and-hospital-bed-disposal-dubai",
-  "hoverboard-and-electric-skateboard-disposal-dubai",
+  "artificial-grass-removal-dubai",
+  "neon-and-led-sign-disposal-dubai",
+  "trophy-and-award-disposal-dubai",
 ];
 
 const SOURCE_IDS = {
-  "home-sauna-removal-dubai-featured.webp": 15857059,
-  "home-sauna-removal-dubai-sauna-interior.webp": 17227605,
-  "mobility-aid-and-hospital-bed-disposal-dubai-featured.webp": 8415571,
-  "mobility-aid-and-hospital-bed-disposal-dubai-adjustable-bed.webp": 4966406,
-  "hoverboard-and-electric-skateboard-disposal-dubai-featured.webp": 5488809,
-  "hoverboard-and-electric-skateboard-disposal-dubai-rider-on-deck.webp": 9509413,
+  "artificial-grass-removal-dubai-featured.webp": 347138,
+  "artificial-grass-removal-dubai-turf-close-up.webp": 14169364,
+  "neon-and-led-sign-disposal-dubai-featured.webp": 6835991,
+  "neon-and-led-sign-disposal-dubai-script-sign.webp": 8296426,
+  "trophy-and-award-disposal-dubai-featured.webp": 29707905,
+  "trophy-and-award-disposal-dubai-gold-medal.webp": 7267547,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

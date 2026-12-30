@@ -40416,7 +40416,614 @@ export const hoverboardAndElectricSkateboardDisposalDubai: BlogPost = {
   ],
 };
 
+export const artificialGrassRemovalDubai: BlogPost = {
+  slug: "artificial-grass-removal-dubai",
+  title: "Artificial Grass Removal in Dubai: Lifting and Clearing Old Turf",
+  excerpt:
+    "How to remove old artificial grass from a Dubai villa garden, terrace or balcony: when turf has worn out, how it is cut into rolls, what happens to infill and underlay, and what stays with a landscaper.",
+  seoTitle: "Artificial Grass Removal Dubai | Old Turf Lifted & Cleared",
+  seoDescription:
+    "Replacing worn artificial grass in Dubai? See how old turf is lifted, cut into rolls and cleared from villas, terraces and balconies, and what to prepare.",
+  featuredImage: "/blog/artificial-grass-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Strip of artificial grass behind a border of ornamental grasses at the edge of a tiled swimming pool",
+  category: "Guides",
+  tags: [
+    "artificial grass removal Dubai",
+    "artificial turf disposal",
+    "villa garden clear-out",
+    "balcony turf removal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-30",
+  updatedAt: "2026-12-30",
+  intro:
+    "This guide explains how to remove old artificial grass in Dubai, whether it covers a villa lawn, a pool surround, a terrace or a balcony. It covers how to tell when turf has reached the end of its life, how it is lifted and rolled, what happens to sand infill and underlay, and where removal stops and landscaping begins.",
+  quickAnswer:
+    "To remove artificial grass in Dubai, clear furniture and planters off the turf, then cut it into strips about one metre wide, roll each strip tightly and tape it. Loose infill is swept or bagged, and underlay is lifted and rolled separately. Regrading or replacing the base underneath is landscaping work.",
+  body: [
+    { kind: "h2", text: "When Artificial Grass Needs Replacing" },
+    {
+      kind: "p",
+      spans: [
+        "Dubai's sun is hard on synthetic turf. Strong UV, high summer temperatures and sand all wear fibres down faster than in milder climates.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Fibres are flattened, brittle or faded to a pale yellow-green.",
+        "Bald patches show the backing through the pile.",
+        "Seams are lifting or edges are curling.",
+        "The turf smells or drains poorly after watering or cleaning.",
+        "Roots or weeds are pushing through the backing.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Turf is often lifted when tenants move out, as worn grass is a common point in ",
+        { text: "end-of-tenancy disputes", href: "/blog/common-end-of-tenancy-disputes-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "How Old Turf Is Lifted and Rolled" },
+    {
+      kind: "ol",
+      items: [
+        "Move furniture, planters, play equipment and barbecues off the turf.",
+        "Pull up edge pins, nails or staples around the border.",
+        "Cut the turf from the back into strips about one metre wide.",
+        "Roll each strip tightly, grass side in, and tape the roll.",
+        "Lift the underlay or shock pad and roll it separately.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/artificial-grass-removal-dubai-turf-close-up.webp",
+      alt: "Close view of dense green artificial grass fibres with a few brown thatch strands",
+      caption: "Old turf is cut from the back into narrow strips, rolled grass side in and taped.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Play equipment and sandpits that sit on the turf are cleared first, as in our ",
+        { text: "trampoline and play equipment removal guide", href: "/blog/trampoline-and-play-equipment-removal-dubai" },
+        " and ",
+        { text: "sandpit disposal guide", href: "/blog/sandpit-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Turf, Infill and Underlay" },
+    {
+      kind: "table",
+      headers: ["Layer", "What it is", "How it leaves"],
+      rows: [
+        [
+          "Artificial grass",
+          "Plastic fibres stitched into a latex or polyurethane backing",
+          "Cut into strips, rolled and taped",
+        ],
+        [
+          "Infill",
+          "Silica sand or rubber granules brushed into the pile",
+          "Shaken out, swept and bagged",
+        ],
+        [
+          "Underlay or shock pad",
+          "Foam sheet, often under turf on balconies and play areas",
+          "Lifted and rolled separately",
+        ],
+        [
+          "Base",
+          "Compacted sand or crushed stone",
+          "Left in place; regrading is landscaping work",
+        ],
+      ],
+      caption: "Old turf usually goes to general waste, as mixed fibres and backing are hard to recycle.",
+    },
+    { kind: "h2", text: "Villas, Terraces and Balconies" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Villa lawn",
+          text: "Rolls are heavy once sand is trapped in the backing, so they are cut narrower and carried out through a side gate.",
+        },
+        {
+          label: "Terrace or roof",
+          text: "Turf is often laid loose over tiles, so it lifts quickly; rolls go down through the service lift.",
+        },
+        {
+          label: "Balcony",
+          text: "Small interlocking turf tiles unclip and stack, while glued turf needs the adhesive left for a contractor.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Turf is often cleared with other garden items in communities such as ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", ",
+        { text: "Mudon", href: "/areas/mudon" },
+        " and ",
+        { text: "DAMAC Hills", href: "/areas/damac-hills" },
+        ". Our ",
+        { text: "garden waste removal guide", href: "/blog/garden-waste-removal-dubai" },
+        " covers real plants. Send photos and the area in square metres when you ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Dubai sun and sand wear artificial grass down faster than milder climates.",
+    "Cut turf into strips about one metre wide and roll it grass side in.",
+    "Bag loose infill and roll underlay separately.",
+    "Regrading or replacing the base is landscaping work.",
+    "Old turf usually goes to general waste, as it is hard to recycle.",
+  ],
+  faqs: [
+    {
+      q: "How long does artificial grass last in Dubai?",
+      a: "It depends on quality and use, but strong sun, heat and sand shorten its life. Fading, brittle fibres and bald patches are signs it needs replacing.",
+    },
+    {
+      q: "Can I roll up artificial grass myself?",
+      a: "Yes, for small areas. Larger lawns are heavy once sand is trapped in the backing, so cut narrower strips and get help lifting them.",
+    },
+    {
+      q: "What happens to the sand infill?",
+      a: "As much as possible is shaken out of the turf and bagged. It can be reused in the garden or collected with the rolls.",
+    },
+    {
+      q: "Can old artificial grass be recycled?",
+      a: "Rarely. Mixed plastic fibres and latex backing are hard to separate, so most old turf goes to general waste. Turf in good condition can be reused for pet areas or play corners.",
+    },
+    {
+      q: "Do you level the ground after removing turf?",
+      a: "No. We lift and clear the turf, infill and underlay. Regrading, compacting or relaying the base is a job for a landscaper.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Removing artificial grass is mostly about cutting it into manageable rolls. Clear the surface, roll the turf and underlay, bag the infill, and the garden is ready for the landscaper.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send photos of the turf and the area in square metres, then WhatsApp Us or Call Now. We will lift, roll and clear it in one visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "DAMAC Hills", slug: "damac-hills" },
+  ],
+  relatedArticles: [
+    "garden-waste-removal-dubai",
+    "trampoline-and-play-equipment-removal-dubai",
+    "sandpit-disposal-dubai",
+  ],
+};
+
+export const neonAndLedSignDisposalDubai: BlogPost = {
+  slug: "neon-and-led-sign-disposal-dubai",
+  title: "Neon and LED Sign Disposal in Dubai: Home and Shop Signs",
+  excerpt:
+    "How to dispose of glass neon signs, LED neon flex signs and illuminated shop signs in Dubai: telling them apart, handling glass tubes and transformers, taking signs down and what can be sold or recycled.",
+  seoTitle: "Neon & LED Sign Disposal Dubai | Glass Neon, LED Flex Signs",
+  seoDescription:
+    "Getting rid of a neon or LED sign in Dubai? Tell glass neon from LED flex, handle tubes and transformers safely and book collection for home or shop.",
+  featuredImage: "/blog/neon-and-led-sign-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Dark brick wall decorated with glowing neon-style signs shaped like lips, a cloud, a heart with an arrow and a rainbow",
+  category: "Guides",
+  tags: [
+    "neon sign disposal Dubai",
+    "LED sign disposal",
+    "shop sign removal",
+    "e-waste recycling",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-30",
+  updatedAt: "2026-12-30",
+  intro:
+    "This guide explains how to dispose of neon and LED signs in Dubai, from a decorative neon word in a bedroom to an illuminated sign from a café or shop. It covers how to tell glass neon from LED neon flex, why tubes and transformers need care, how signs come down from walls, and what can be sold, recycled or cleared.",
+  quickAnswer:
+    "Unplug the sign and check whether it is glass neon or LED flex. Glass neon tubes are fragile and the transformer runs at high voltage, so wrap the sign whole and never break the tubes. LED signs, power supplies and light boxes go for e-waste recycling. Working signs often sell second-hand.",
+  body: [
+    { kind: "h2", text: "Glass Neon or LED Flex?" },
+    {
+      kind: "table",
+      headers: ["Type", "How to tell", "Disposal route"],
+      rows: [
+        [
+          "Glass neon",
+          "Hard, hot-to-touch glass tubes with a separate heavy transformer",
+          "Wrapped whole; tubes and transformer recycled as e-waste",
+        ],
+        [
+          "LED neon flex",
+          "Soft silicone tubing on an acrylic backboard, with a small plug-in adaptor",
+          "E-waste recycling",
+        ],
+        [
+          "Light box sign",
+          "Printed face on a metal or plastic box lit from inside",
+          "E-waste for the lights; metal frame for scrap",
+        ],
+        [
+          "Channel letters",
+          "Individual 3D letters with LEDs inside, mounted on a façade",
+          "Taken down by the signage contractor; letters collected afterwards",
+        ],
+      ],
+      caption: "Most decorative signs sold in recent years are LED flex rather than glass neon.",
+    },
+    { kind: "h2", text: "Handling Glass Neon Safely" },
+    {
+      kind: "p",
+      spans: [
+        "Glass neon tubes are thin and break easily, and some colours contain small amounts of mercury. The transformer steps power up to a high voltage, so a sign should only be handled when it is unplugged and cool.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Switch off and unplug the sign, and let the tubes cool.",
+        "Leave the tubes attached to their frame or backboard.",
+        "Wrap the whole sign in bubble wrap or a blanket, with card over the tubes.",
+        "Tape the transformer cable to the frame so it cannot swing.",
+        "Label the package as glass neon, fragile.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If a tube does break, ventilate the room and sweep the pieces into a sealed container, as you would a broken fluorescent tube. Our ",
+        { text: "light bulb disposal guide", href: "/blog/light-bulb-disposal-dubai" },
+        " covers the same care.",
+      ],
+    },
+    { kind: "h2", text: "Taking Signs Down From Walls" },
+    {
+      kind: "image",
+      src: "/blog/neon-and-led-sign-disposal-dubai-script-sign.webp",
+      alt: "Warm orange LED neon-style sign reading Believe in your on a light wall, with its clear acrylic backboard visible",
+      caption: "LED flex signs hang from clear acrylic backboards on small stand-off screws.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Home signs",
+          text: "Most hang on two screws, stand-offs or a chain; lift them off, unplug the adaptor and fill the holes before move-out.",
+        },
+        {
+          label: "Shop interior signs",
+          text: "Wall-mounted LED and neon signs inside cafés, salons and shops come down with the rest of the fit-out items during a clearance.",
+        },
+        {
+          label: "Façade signs",
+          text: "Signs fixed to the building exterior or wired into the mains are removed by a signage contractor, then collected.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Neon and LED signs are common in venue clear-outs, as in our ",
+        { text: "karaoke lounge clearance guide", href: "/blog/karaoke-lounge-clearance-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Sell, Recycle or Clear" },
+    {
+      kind: "ul",
+      items: [
+        "Working decorative signs sell well second-hand, especially custom words and shapes.",
+        "Business signs with a brand name are usually not resold and go for recycling.",
+        "LED flex, adaptors and light box electronics go for e-waste recycling.",
+        "Aluminium and steel frames go for scrap metal recovery.",
+        "Acrylic backboards and plastic faces go to general waste if they cannot be reused.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Electronics follow our ",
+        { text: "electronics disposal guide", href: "/blog/electronics-disposal-dubai" },
+        ". We collect signs from homes and businesses across Dubai, including ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " and ",
+        { text: "JVC", href: "/areas/jvc" },
+        ". To book, ",
+        { text: "arrange collection through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Check whether a sign is glass neon or LED flex before moving it.",
+    "Unplug glass neon, let it cool and wrap it whole without breaking tubes.",
+    "LED signs, adaptors and light boxes go for e-waste recycling.",
+    "Façade and mains-wired signs come down with a signage contractor.",
+    "Working decorative signs often sell second-hand.",
+  ],
+  faqs: [
+    {
+      q: "Can a neon sign go in the household bin?",
+      a: "No. Glass neon tubes are fragile and can contain mercury, and both neon and LED signs contain electronics, so they go for e-waste recycling instead.",
+    },
+    {
+      q: "How do I know if my sign is real neon?",
+      a: "Real neon uses rigid glass tubes that get warm and runs from a heavy transformer. LED flex signs use soft silicone tubing on an acrylic board with a small plug-in adaptor.",
+    },
+    {
+      q: "What should I do if a neon tube breaks?",
+      a: "Open windows, keep people and pets away, and sweep the glass into a sealed container without using a vacuum. Label it as broken neon before collection.",
+    },
+    {
+      q: "Can you take down a sign from a shop front?",
+      a: "Signs fixed to the façade or wired into the mains are removed by a signage contractor. Once they are down, we collect them with the rest of the shop clearance.",
+    },
+    {
+      q: "Are old LED signs worth selling?",
+      a: "Often, if they work and the design is decorative rather than a business name. Custom words, shapes and colours sell well second-hand.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Neon and LED signs are easy to clear once you know which type you have. Wrap glass neon whole, send electronics for e-waste, sell the working pieces, and leave façade signs to a contractor.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send a photo of your sign and tell us whether it is glass neon or LED, then WhatsApp Us or Call Now. We will collect it with care.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Appliance Disposal Dubai", slug: "appliance-disposal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "light-bulb-disposal-dubai",
+    "electronics-disposal-dubai",
+    "karaoke-lounge-clearance-dubai",
+  ],
+};
+
+export const trophyAndAwardDisposalDubai: BlogPost = {
+  slug: "trophy-and-award-disposal-dubai",
+  title: "Trophy and Award Disposal in Dubai: Keep, Repurpose or Clear",
+  excerpt:
+    "What to do with old trophies, medals, plaques and awards in Dubai: deciding what to keep, photographing the rest, reusing cups and figures, separating metal and marble, and clearing a whole cabinet.",
+  seoTitle: "Trophy & Award Disposal Dubai | Medals, Plaques and Cups",
+  seoDescription:
+    "Clearing old trophies, medals and plaques in Dubai? Keep the meaningful ones, photograph the rest, reuse parts and clear the remainder in one pickup.",
+  featuredImage: "/blog/trophy-and-award-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Rows of gold and silver trophy cups with blue and gold columns lined up on a table",
+  category: "Decluttering",
+  tags: [
+    "trophy disposal Dubai",
+    "medal and plaque disposal",
+    "sentimental decluttering",
+    "school and club clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-30",
+  updatedAt: "2026-12-30",
+  intro:
+    "This guide explains what to do with old trophies, medals, plaques and awards in Dubai. It covers deciding which ones to keep, recording the rest before they go, reusing cups and figures, how different materials are separated, and clearing a large collection from a home, school or sports club.",
+  quickAnswer:
+    "Keep a small number of trophies that mean the most, and photograph the rest with their engraving. Ask whether the original club or school wants team trophies back. Cups and figures can go to craft or reuse projects; metal parts go for scrap and the rest is cleared with general waste.",
+  body: [
+    { kind: "h2", text: "Decide What to Keep" },
+    {
+      kind: "p",
+      spans: [
+        "Trophies build up over years of school sports, clubs and work. Children grow up, families downsize and cabinets fill, but the memory matters more than the object.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Keep one or two trophies from each sport, year or achievement.",
+        "Photograph every trophy you let go, with its engraving readable.",
+        "Keep medals in a frame or box, where they take little space.",
+        "Ask grown-up children before clearing their trophies.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "decluttering sentimental items guide", href: "/blog/decluttering-sentimental-items-dubai" },
+        " and ",
+        { text: "empty nest decluttering guide", href: "/blog/empty-nest-decluttering-dubai" },
+        " cover the harder decisions.",
+      ],
+    },
+    { kind: "h2", text: "Return, Reuse or Repurpose" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Return",
+          text: "Perpetual and team trophies sometimes belong to the club, league or school. Ask whether they want them back.",
+        },
+        {
+          label: "Reuse",
+          text: "Some trophy shops and community clubs reuse cups, bases and figures for new awards. Ask locally before clearing.",
+        },
+        {
+          label: "Repurpose",
+          text: "Cups make planters or pen pots, and figures suit craft projects or school art rooms.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/trophy-and-award-disposal-dubai-gold-medal.webp",
+      alt: "Gold first-place medal with an embossed number one hanging from a red ribbon against a pale blue background",
+      caption: "Medals take little space in a frame or box, so they are often kept while larger trophies go.",
+    },
+    { kind: "h2", text: "What Trophies Are Made Of" },
+    {
+      kind: "table",
+      headers: ["Part", "Usual material", "Where it goes"],
+      rows: [
+        [
+          "Cup or figure",
+          "Plastic with metallic coating, or metal",
+          "Metal for scrap; coated plastic to general waste",
+        ],
+        [
+          "Column and riser",
+          "Plastic or metal tube",
+          "Separated where possible",
+        ],
+        [
+          "Base",
+          "Marble, stone, wood or heavy plastic",
+          "Stone and wood to general waste unless reused",
+        ],
+        [
+          "Plaque",
+          "Wood or glass with an engraved metal plate",
+          "Metal plate for scrap; glass boxed if broken",
+        ],
+        [
+          "Medal",
+          "Zinc alloy or other metal with a fabric ribbon",
+          "Metal for scrap; ribbon to general waste",
+        ],
+      ],
+      caption: "Most modern trophies are coated plastic, which cannot be recycled as metal.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Solid metal trophies and plates follow our ",
+        { text: "scrap metal removal guide", href: "/blog/scrap-metal-removal-dubai" },
+        ". Glass awards and framed certificates follow our ",
+        { text: "picture frame and wall art disposal guide", href: "/blog/picture-frame-and-wall-art-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Clearing a Large Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Sort trophies into keep, return, reuse and clear groups.",
+        "Photograph everything in the clear group.",
+        "Wrap glass and crystal awards so they do not break in transit.",
+        "Box small trophies and medals so they travel safely.",
+        "Clear the display cabinet or shelves in the same collection if they are going too.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Schools and clubs clearing trophy cabinets can combine them with other furniture, as in our ",
+        { text: "school furniture removal guide", href: "/blog/school-furniture-removal-dubai" },
+        ". Families in ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        ", ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        " and ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " often clear them during a downsize. To book, ",
+        { text: "schedule a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Keep a few meaningful trophies and photograph the rest.",
+    "Ask clubs and schools whether team trophies should go back.",
+    "Cups and figures can be reused or repurposed.",
+    "Metal parts go for scrap; coated plastic goes to general waste.",
+    "Wrap glass and crystal awards before collection.",
+  ],
+  faqs: [
+    {
+      q: "Can old trophies be recycled?",
+      a: "Partly. Solid metal cups, plates and medals can go for scrap metal. Most modern trophies are coated plastic on stone or wood bases, which usually go to general waste.",
+    },
+    {
+      q: "Does anyone reuse old trophies?",
+      a: "Some trophy shops, community clubs and schools reuse cups, bases and figures for new awards. Ask locally before clearing a large collection.",
+    },
+    {
+      q: "Should I keep my children's trophies?",
+      a: "Ask them first. Many families keep one or two from each sport or year and photograph the rest, so the memory stays without the clutter.",
+    },
+    {
+      q: "What about glass and crystal awards?",
+      a: "Wrap them carefully before collection. Broken glass awards are boxed, taped and labelled so nobody is cut during handling.",
+    },
+    {
+      q: "Can you collect a trophy cabinet with the trophies?",
+      a: "Yes. Display cabinets, shelves and the trophies themselves can all be collected in one visit from a home, school or club.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Trophies hold memories, but the memory does not need the whole cabinet. Keep the few that matter, photograph the rest, return or reuse what you can, and clear the remainder in one visit.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Tell us roughly how many trophies, plaques and cabinets you have, then WhatsApp Us or Call Now. We will collect them carefully in one visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "The Springs", slug: "the-springs" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+  ],
+  relatedArticles: [
+    "decluttering-sentimental-items-dubai",
+    "empty-nest-decluttering-dubai",
+    "scrap-metal-removal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  artificialGrassRemovalDubai,
+  neonAndLedSignDisposalDubai,
+  trophyAndAwardDisposalDubai,
   homeSaunaRemovalDubai,
   mobilityAidAndHospitalBedDisposalDubai,
   hoverboardAndElectricSkateboardDisposalDubai,

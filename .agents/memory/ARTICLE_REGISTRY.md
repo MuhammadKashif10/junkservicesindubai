@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 474               |
-| Published Articles                                         | 474               |
+| Total Articles                                             | 477               |
+| Published Articles                                         | 477               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -524,6 +524,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-472 | home sauna removal dubai | home-sauna-removal-dubai | C06 (supplementary) | Published | 2026-12-29 | 2026-12-29 | 635 |
 | ART-473 | mobility aid and hospital bed disposal dubai | mobility-aid-and-hospital-bed-disposal-dubai | C08 (supplementary) | Published | 2026-12-29 | 2026-12-29 | 562 |
 | ART-474 | hoverboard and electric skateboard disposal dubai | hoverboard-and-electric-skateboard-disposal-dubai | C03 (supplementary) | Published | 2026-12-29 | 2026-12-29 | 568 |
+| ART-475 | artificial grass removal dubai | artificial-grass-removal-dubai | C06 (supplementary) | Published | 2026-12-30 | 2026-12-30 | 590 |
+| ART-476 | neon and led sign disposal dubai | neon-and-led-sign-disposal-dubai | C06 (supplementary) | Published | 2026-12-30 | 2026-12-30 | 630 |
+| ART-477 | trophy and award disposal dubai | trophy-and-award-disposal-dubai | C08 (supplementary) | Published | 2026-12-30 | 2026-12-30 | 567 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14621,6 +14624,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-474 Inline | Girl on a self-balancing board | Priority 2, Pexels `9509413` | `public/blog/hoverboard-and-electric-skateboard-disposal-dubai-rider-on-deck.webp` | Young girl in a beige trench coat standing on a white self-balancing board on a timber rooftop deck with city buildings behind | `hoverboard-and-electric-skateboard-disposal-dubai-rider-on-deck.webp` |
 
 **QA Gate Result (§42) — ART-472/473/474:** see the 2026-12-29 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-475 — artificial-grass-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | artificial grass removal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/artificial-grass-removal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-30 |
+| Last Updated Date | 2026-12-30 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/artificial-grass-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary garden topic ("artificial grass/turf" appeared only in passing in tenancy, play and garden-item guides). Owns signs of worn turf in Dubai sun, cutting and rolling strips, infill and underlay, and villa vs. terrace vs. balcony logistics. Regrading or relaying the base and glued-down balcony turf adhesive are scoped out as landscaping or contractor work. Real plants stay with `garden-waste-removal-dubai`. |
+
+### ART-476 — neon-and-led-sign-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | neon and led sign disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/neon-and-led-sign-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-30 |
+| Last Updated Date | 2026-12-30 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/neon-and-led-sign-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary item topic ("neon" had 3 passing venue mentions; no sign article existed). Owns glass neon vs. LED flex vs. light box vs. channel letters, safe wrapping of glass neon (mercury and high-voltage transformer), broken-tube cleanup, home vs. shop interior vs. façade signs (façade and mains-wired signs scoped to a signage contractor), and resale vs. e-waste and scrap routes. |
+
+### ART-477 — trophy-and-award-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | trophy and award disposal dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/trophy-and-award-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-30 |
+| Last Updated Date | 2026-12-30 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/trophy-and-award-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary decluttering topic ("trophies" had 1 passing hit, "trophy" and "medal" 0). Owns keep/photograph decisions, returning perpetual and team trophies, reuse and repurposing, a materials table (coated plastic vs. metal, stone and wood bases, plaques, medals) and clearing whole cabinets from homes, schools and clubs. Sentimental decision-making stays with `decluttering-sentimental-items-dubai`. Category set to "Decluttering". |
+
+**Images — ART-475/476/477 (2026-12-30):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q80; ART-475 inline at q66 to limit file size). The ART-476 inline shows the generic phrase "Believe in your" (no brand); the featured crop shows a partial generic word at the top edge. Rejected: `10815750` (rows of statuettes resembling a film award, IP), `15747701` (wine glass, bar association), `36346064` and `5820029` (download returned HTTP 503).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-475 Featured | Artificial grass beside a pool | Priority 2, Pexels `347138` | `public/blog/artificial-grass-removal-dubai-featured.webp` | Strip of artificial grass behind a border of ornamental grasses at the edge of a tiled swimming pool | `artificial-grass-removal-dubai-featured.webp` |
+| ART-475 Inline | Artificial grass close-up | Priority 2, Pexels `14169364` | `public/blog/artificial-grass-removal-dubai-turf-close-up.webp` | Close view of dense green artificial grass fibres with a few brown thatch strands | `artificial-grass-removal-dubai-turf-close-up.webp` |
+| ART-476 Featured | Neon-style shapes on a brick wall | Priority 2, Pexels `6835991` | `public/blog/neon-and-led-sign-disposal-dubai-featured.webp` | Dark brick wall decorated with glowing neon-style signs shaped like lips, a cloud, a heart with an arrow and a rainbow | `neon-and-led-sign-disposal-dubai-featured.webp` |
+| ART-476 Inline | Script LED sign on acrylic | Priority 2, Pexels `8296426` | `public/blog/neon-and-led-sign-disposal-dubai-script-sign.webp` | Warm orange LED neon-style sign reading Believe in your on a light wall, with its clear acrylic backboard visible | `neon-and-led-sign-disposal-dubai-script-sign.webp` |
+| ART-477 Featured | Rows of trophy cups | Priority 2, Pexels `29707905` | `public/blog/trophy-and-award-disposal-dubai-featured.webp` | Rows of gold and silver trophy cups with blue and gold columns lined up on a table | `trophy-and-award-disposal-dubai-featured.webp` |
+| ART-477 Inline | Gold medal on a red ribbon | Priority 2, Pexels `7267547` | `public/blog/trophy-and-award-disposal-dubai-gold-medal.webp` | Gold first-place medal with an embossed number one hanging from a red ribbon against a pale blue background | `trophy-and-award-disposal-dubai-gold-medal.webp` |
+
+**QA Gate Result (§42) — ART-475/476/477:** see the 2026-12-30 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

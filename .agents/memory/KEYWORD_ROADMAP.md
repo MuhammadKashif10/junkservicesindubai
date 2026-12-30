@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 732                                                                                                |
-| Published                                                | 474                                                                                                |
+| Total tracked keywords                                   | 735                                                                                                |
+| Published                                                | 477                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 64.8%                                                                                              |
+| Completion percentage                                    | 64.9%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 474 ÷ 732. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-29.
+Completion % = Published ÷ (Published + Remaining) = 477 ÷ 735. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-30.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3096,6 +3096,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 729→732, published 471→474, remaining unchanged at 258, completion 64.6%→64.8%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-30** — Published supplementary ART-475 `artificial-grass-removal-dubai`, ART-476 `neon-and-led-sign-disposal-dubai` and ART-477 `trophy-and-award-disposal-dubai`, added as Published Keywords rows #233–#235.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 474 existing articles. "Trophy" and "medal" had 0 hits and "trophies" 1; "neon" appeared only in passing in three venue clearances; "artificial grass/turf" appeared only in passing in seven unrelated guides. Rejected: home safes, dressing tables, ceiling fans, kitchen gadgets, pottery wheels and 3D printers (all already owned by existing articles).
+  - **Distinct intent:** ART-475 owns turf removal; real plants keep `garden-waste-removal-dubai`. ART-476 owns signs; bulbs and tubes keep `light-bulb-disposal-dubai`. ART-477 owns trophies and awards; sentimental decision-making keeps `decluttering-sentimental-items-dubai`.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 732→735, published 474→477, remaining unchanged at 258, completion 64.8%→64.9%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3453,6 +3459,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 230 | home sauna removal dubai | Cluster 06 | Published (added 2026-12-29 as ART-472 `home-sauna-removal-dubai`; owns infrared, panel and barrel saunas; built-in saunas scoped out) |
 | 231 | mobility aid and hospital bed disposal dubai | Cluster 08 | Published (added 2026-12-29 as ART-473 `mobility-aid-and-hospital-bed-disposal-dubai`; owns wheelchairs, walkers and home hospital beds: rentals, donation, sectioning; clinical waste excluded) |
 | 232 | hoverboard and electric skateboard disposal dubai | Cluster 03 | Published (added 2026-12-29 as ART-474 `hoverboard-and-electric-skateboard-disposal-dubai`; owns hoverboards and e-skateboards: lithium battery checks, preparation, resale vs. e-waste) |
+| 233 | artificial grass removal dubai | Cluster 06 | Published (added 2026-12-30 as ART-475 `artificial-grass-removal-dubai`; owns lifting and clearing old turf, infill and underlay; base regrading scoped out) |
+| 234 | neon and led sign disposal dubai | Cluster 06 | Published (added 2026-12-30 as ART-476 `neon-and-led-sign-disposal-dubai`; owns glass neon and LED signs: safe wrapping, e-waste, façade signs scoped to contractors) |
+| 235 | trophy and award disposal dubai | Cluster 08 | Published (added 2026-12-30 as ART-477 `trophy-and-award-disposal-dubai`; owns trophies, medals and plaques: keep, return, reuse, materials, cabinet clear-outs) |
 
 ---
 
