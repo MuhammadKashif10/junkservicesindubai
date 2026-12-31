@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "artificial-grass-removal-dubai",
-  "neon-and-led-sign-disposal-dubai",
-  "trophy-and-award-disposal-dubai",
+  "futon-and-guest-bed-disposal-dubai",
+  "wedding-dress-and-formalwear-disposal-dubai",
+  "board-game-and-puzzle-disposal-dubai",
 ];
 
 const SOURCE_IDS = {
-  "artificial-grass-removal-dubai-featured.webp": 347138,
-  "artificial-grass-removal-dubai-turf-close-up.webp": 14169364,
-  "neon-and-led-sign-disposal-dubai-featured.webp": 6835991,
-  "neon-and-led-sign-disposal-dubai-script-sign.webp": 8296426,
-  "trophy-and-award-disposal-dubai-featured.webp": 29707905,
-  "trophy-and-award-disposal-dubai-gold-medal.webp": 7267547,
+  "futon-and-guest-bed-disposal-dubai-featured.webp": 41387396,
+  "futon-and-guest-bed-disposal-dubai-floor-mattress.webp": 9497355,
+  "wedding-dress-and-formalwear-disposal-dubai-featured.webp": 4374417,
+  "wedding-dress-and-formalwear-disposal-dubai-sequin-gowns.webp": 31083468,
+  "board-game-and-puzzle-disposal-dubai-featured.webp": 207924,
+  "board-game-and-puzzle-disposal-dubai-puzzle-pieces.webp": 30708396,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 735                                                                                                |
-| Published                                                | 477                                                                                                |
+| Total tracked keywords                                   | 738                                                                                                |
+| Published                                                | 480                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 64.9%                                                                                              |
+| Completion percentage                                    | 65.0%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 477 ÷ 735. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-30.
+Completion % = Published ÷ (Published + Remaining) = 480 ÷ 738. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-31.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3102,6 +3102,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 732→735, published 474→477, remaining unchanged at 258, completion 64.8%→64.9%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2026-12-31** — Published supplementary ART-478 `futon-and-guest-bed-disposal-dubai`, ART-479 `wedding-dress-and-formalwear-disposal-dubai` and ART-480 `board-game-and-puzzle-disposal-dubai`, added as Published Keywords rows #236–#238.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 477 existing articles. "Wedding dress", "evening gown", "jigsaw", "folding bed" and "trundle" had 0 hits; "futon" and "board game" 2 passing hits each. Rejected: a New Year's Eve party cleanup article (owned by `event-waste-cleanup-dubai`), and a Murphy/wall bed article (0 hits, but no usable photos, so it was replaced by ART-480).
+  - **Distinct intent:** ART-478 owns fold-away guest beds; sofas and full beds keep their own guides. ART-479 owns formalwear; everyday clothing keeps the clothing and textile guides. ART-480 owns games and puzzles; general toys keep `toy-recycling-and-donation-dubai`.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 735→738, published 477→480, remaining unchanged at 258, completion 64.9%→65.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3462,6 +3468,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 233 | artificial grass removal dubai | Cluster 06 | Published (added 2026-12-30 as ART-475 `artificial-grass-removal-dubai`; owns lifting and clearing old turf, infill and underlay; base regrading scoped out) |
 | 234 | neon and led sign disposal dubai | Cluster 06 | Published (added 2026-12-30 as ART-476 `neon-and-led-sign-disposal-dubai`; owns glass neon and LED signs: safe wrapping, e-waste, façade signs scoped to contractors) |
 | 235 | trophy and award disposal dubai | Cluster 08 | Published (added 2026-12-30 as ART-477 `trophy-and-award-disposal-dubai`; owns trophies, medals and plaques: keep, return, reuse, materials, cabinet clear-outs) |
+| 236 | futon and guest bed disposal dubai | Cluster 02 | Published (added 2026-12-31 as ART-478 `futon-and-guest-bed-disposal-dubai`; owns futons, sofa beds, folding and trundle beds and air mattresses) |
+| 237 | wedding dress and formalwear disposal dubai | Cluster 08 | Published (added 2026-12-31 as ART-479 `wedding-dress-and-formalwear-disposal-dubai`; owns storing, selling, donating and repurposing formalwear) |
+| 238 | board game and puzzle disposal dubai | Cluster 08 | Published (added 2026-12-31 as ART-480 `board-game-and-puzzle-disposal-dubai`; owns complete-set checks, donation, spare parts and paper recycling) |
 
 ---
 

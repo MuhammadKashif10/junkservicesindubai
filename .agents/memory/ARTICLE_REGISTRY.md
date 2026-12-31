@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 477               |
-| Published Articles                                         | 477               |
+| Total Articles                                             | 480               |
+| Published Articles                                         | 480               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -527,6 +527,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-475 | artificial grass removal dubai | artificial-grass-removal-dubai | C06 (supplementary) | Published | 2026-12-30 | 2026-12-30 | 590 |
 | ART-476 | neon and led sign disposal dubai | neon-and-led-sign-disposal-dubai | C06 (supplementary) | Published | 2026-12-30 | 2026-12-30 | 630 |
 | ART-477 | trophy and award disposal dubai | trophy-and-award-disposal-dubai | C08 (supplementary) | Published | 2026-12-30 | 2026-12-30 | 567 |
+| ART-478 | futon and guest bed disposal dubai | futon-and-guest-bed-disposal-dubai | C02 (supplementary) | Published | 2026-12-31 | 2026-12-31 | 588 |
+| ART-479 | wedding dress and formalwear disposal dubai | wedding-dress-and-formalwear-disposal-dubai | C08 (supplementary) | Published | 2026-12-31 | 2026-12-31 | 547 |
+| ART-480 | board game and puzzle disposal dubai | board-game-and-puzzle-disposal-dubai | C08 (supplementary) | Published | 2026-12-31 | 2026-12-31 | 552 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14685,6 +14688,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-477 Inline | Gold medal on a red ribbon | Priority 2, Pexels `7267547` | `public/blog/trophy-and-award-disposal-dubai-gold-medal.webp` | Gold first-place medal with an embossed number one hanging from a red ribbon against a pale blue background | `trophy-and-award-disposal-dubai-gold-medal.webp` |
 
 **QA Gate Result (§42) — ART-475/476/477:** see the 2026-12-30 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-478 — futon-and-guest-bed-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | futon and guest bed disposal dubai |
+| Topic Cluster | Cluster 02, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/futon-and-guest-bed-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-31 |
+| Last Updated Date | 2026-12-31 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/futon-and-guest-bed-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary furniture topic ("futon" 2 passing hits, "folding bed", "trundle" and "air mattress" effectively 0; "sofa bed" only in passing in `sofa-removal-dubai`). Owns futons, sofa beds, folding guest beds, trundle beds and air mattresses: a type table, pass on vs. clear vs. split, folding and strapping for lifts, and scrap, wood, e-waste and general waste routes. Standard sofas stay with `sofa-removal-dubai`, full beds with `bed-removal-dubai`. |
+
+### ART-479 — wedding-dress-and-formalwear-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | wedding dress and formalwear disposal dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/wedding-dress-and-formalwear-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-31 |
+| Last Updated Date | 2026-12-31 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/wedding-dress-and-formalwear-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary decluttering topic ("wedding dress", "evening gown", "tuxedo" and "bridesmaid" had 0 hits). Owns keep decisions, storing a kept dress in Dubai humidity, selling, donating and repurposing formalwear, and textile recycling for damaged pieces. Everyday clothing stays with `clothing-waste-disposal-dubai` and `textile-recycling-dubai`. Category set to "Decluttering"; CTA "Speak With Our Team". |
+
+### ART-480 — board-game-and-puzzle-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | board game and puzzle disposal dubai |
+| Topic Cluster | Cluster 08, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/board-game-and-puzzle-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2026-12-31 |
+| Last Updated Date | 2026-12-31 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/board-game-and-puzzle-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary decluttering topic ("board game" 2 passing hits, "jigsaw", "card game" and "playing cards" 0; "puzzle" mainly in `escape-room-clearance-dubai`). Owns checking sets for missing pieces, donating complete games and puzzles, reusing spare parts, paper recycling for boxes, boards and cardboard pieces, and games cupboard clear-outs. General toys stay with `toy-recycling-and-donation-dubai`. Category set to "Decluttering". |
+
+**Images — ART-478/479/480 (2026-12-31):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q80). Topic change: a planned Murphy/wall bed article was dropped because Pexels had no real wall-bed photos and the nearest candidate (`6489099`) was within 200 of recorded IDs `6489084`/`6489090`; it was replaced by ART-480. Also rejected: `36217104` (download returned 404) and Monopoly-branded photos.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-478 Featured | Opened sofa bed in an apartment | Priority 2, Pexels `41387396` | `public/blog/futon-and-guest-bed-disposal-dubai-featured.webp` | Grey sofa bed opened out and made up with white sheets and pillows in a bright apartment beside a small dining table and blue curtains | `futon-and-guest-bed-disposal-dubai-featured.webp` |
+| ART-478 Inline | Mattress on a wooden floor | Priority 2, Pexels `9497355` | `public/blog/futon-and-guest-bed-disposal-dubai-floor-mattress.webp` | Mattress made up with white sheets and pillows on a wooden floor beside cream curtains and a panelled white door | `futon-and-guest-bed-disposal-dubai-floor-mattress.webp` |
+| ART-479 Featured | Wedding dress by a window | Priority 2, Pexels `4374417` | `public/blog/wedding-dress-and-formalwear-disposal-dubai-featured.webp` | Full white wedding dress skirt hanging in front of a bright window with sheer white curtains | `wedding-dress-and-formalwear-disposal-dubai-featured.webp` |
+| ART-479 Inline | Sequinned gowns on a rail | Priority 2, Pexels `31083468` | `public/blog/wedding-dress-and-formalwear-disposal-dubai-sequin-gowns.webp` | Sequinned evening gowns in gold, green and navy hanging on wooden hangers along a clothing rail | `wedding-dress-and-formalwear-disposal-dubai-sequin-gowns.webp` |
+| ART-480 Featured | Pawns and a die on a game board | Priority 2, Pexels `207924` | `public/blog/board-game-and-puzzle-disposal-dubai-featured.webp` | Coloured plastic pawns and a die on a blue board game printed with circles and coloured spaces | `board-game-and-puzzle-disposal-dubai-featured.webp` |
+| ART-480 Inline | Loose jigsaw pieces | Priority 2, Pexels `30708396` | `public/blog/board-game-and-puzzle-disposal-dubai-puzzle-pieces.webp` | Close view of a heap of loose jigsaw puzzle pieces in white, grey and green | `board-game-and-puzzle-disposal-dubai-puzzle-pieces.webp` |
+
+**QA Gate Result (§42) — ART-478/479/480:** see the 2026-12-31 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

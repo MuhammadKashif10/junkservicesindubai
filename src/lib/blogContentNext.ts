@@ -41020,7 +41020,620 @@ export const trophyAndAwardDisposalDubai: BlogPost = {
   ],
 };
 
+export const futonAndGuestBedDisposalDubai: BlogPost = {
+  slug: "futon-and-guest-bed-disposal-dubai",
+  title: "Futon and Guest Bed Disposal in Dubai: Sofa Beds, Air Beds and Folding Beds",
+  excerpt:
+    "How to clear futons, sofa beds, folding guest beds, trundle beds and air mattresses in Dubai once guests stop visiting or the spare room changes: what can be passed on, how each folds down and what is collected.",
+  seoTitle: "Futon & Guest Bed Disposal Dubai | Sofa Beds and Air Beds",
+  seoDescription:
+    "Clearing a futon, sofa bed, folding bed or air mattress in Dubai? See what can be passed on, how each folds down for the lift and how to book a pickup.",
+  featuredImage: "/blog/futon-and-guest-bed-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Grey sofa bed opened out and made up with white sheets and pillows in a bright apartment beside a small dining table and blue curtains",
+  category: "Furniture Removal",
+  tags: [
+    "futon disposal Dubai",
+    "sofa bed removal",
+    "air mattress disposal",
+    "guest room clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-31",
+  updatedAt: "2026-12-31",
+  intro:
+    "This guide explains how to clear guest beds in Dubai, from a futon in a home office to a sofa bed in a studio, a folding bed in a storage cupboard or an air mattress that no longer holds air. It covers which can be passed on, how each folds down for the lift, and what happens to frames, mechanisms and mattresses.",
+  quickAnswer:
+    "Fold futons, sofa beds and folding beds closed and strap them so they cannot spring open. Pass on clean, working guest beds to friends, families or charities. Air mattresses that leak go to general waste with their pumps sent for e-waste. Metal frames and sofa bed mechanisms go for scrap metal.",
+  body: [
+    { kind: "h2", text: "Types of Guest Bed" },
+    {
+      kind: "table",
+      headers: ["Guest bed", "What it is", "How it leaves"],
+      rows: [
+        [
+          "Futon",
+          "Thick mattress on a wooden or metal frame that folds into a sofa",
+          "Mattress and frame separated; frame unbolted",
+        ],
+        [
+          "Sofa bed",
+          "Sofa with a fold-out metal mechanism and thin mattress inside",
+          "Closed, strapped and carried as one piece",
+        ],
+        [
+          "Folding guest bed",
+          "Metal frame on castors that folds in half with the mattress",
+          "Folded, strapped and wheeled out",
+        ],
+        [
+          "Trundle bed",
+          "Low pull-out bed stored under a single bed",
+          "Drawer frame removed and mattress carried separately",
+        ],
+        [
+          "Air mattress",
+          "Inflatable PVC bed with a built-in or separate pump",
+          "Deflated, folded and bagged",
+        ],
+      ],
+      caption: "Most guest beds fold down, so they fit service lifts once strapped closed.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Standard sofas follow our ",
+        { text: "sofa removal guide", href: "/blog/sofa-removal-dubai" },
+        ", and full-size beds our ",
+        { text: "bed removal guide", href: "/blog/bed-removal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Pass On or Clear?" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Pass on",
+          text: "Clean futons, sofa beds and folding beds that open and close smoothly suit students, new arrivals and families setting up a spare room.",
+        },
+        {
+          label: "Clear",
+          text: "Stained or sagging mattresses, bent folding frames, stuck mechanisms and air beds that no longer hold air.",
+        },
+        {
+          label: "Split",
+          text: "A good futon frame can be passed on while a worn mattress goes; a sofa bed mattress can be replaced rather than the whole sofa.",
+        },
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/futon-and-guest-bed-disposal-dubai-floor-mattress.webp",
+      alt: "Mattress made up with white sheets and pillows on a wooden floor beside cream curtains and a panelled white door",
+      caption: "Floor mattresses and futon pads are rolled or folded and tied before they leave the room.",
+    },
+    { kind: "h2", text: "Preparing Guest Beds for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Strip sheets, covers and pillows, and wash or bag them.",
+        "Fold sofa beds and folding beds closed and strap them shut.",
+        "Lift futon mattresses off the frame, fold them and tie them.",
+        "Deflate air mattresses fully, fold them and bag them with the pump.",
+        "Book the service lift if you live in a tower.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bedding and pillows follow our ",
+        { text: "duvet and bedding disposal guide", href: "/blog/duvet-and-bedding-disposal-dubai" },
+        " and ",
+        { text: "cushion and pillow disposal guide", href: "/blog/cushion-and-pillow-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Where the Parts Go" },
+    {
+      kind: "ul",
+      items: [
+        "Steel sofa bed mechanisms and folding frames go for scrap metal.",
+        "Wooden futon frames go for wood recycling where accepted.",
+        "Worn foam mattresses and futon pads go to general waste.",
+        "Built-in air mattress pumps go for e-waste recycling.",
+        "PVC air mattresses go to general waste, as they are rarely recycled.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Guest beds are often cleared from studios and home offices, as in our ",
+        { text: "studio apartment clearance guide", href: "/blog/studio-apartment-clearance-dubai" },
+        ". We collect across Dubai, including ",
+        { text: "JVC", href: "/areas/jvc" },
+        ", ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Al Furjan", href: "/areas/al-furjan" },
+        ". To book, ",
+        { text: "arrange a pickup through our furniture removal service", href: "/services/furniture-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Fold and strap sofa beds and folding beds before they are moved.",
+    "Clean, working guest beds are worth passing on.",
+    "Split futons: keep or pass on a good frame, clear a worn mattress.",
+    "Deflate air mattresses and send built-in pumps for e-waste.",
+    "Steel mechanisms and frames go for scrap metal.",
+  ],
+  faqs: [
+    {
+      q: "Can a sofa bed fit in a service lift?",
+      a: "Usually, once it is closed and strapped. Measure the lift and doorways if the sofa bed is a large three-seater or corner unit.",
+    },
+    {
+      q: "Is it worth replacing a sofa bed mattress instead of the whole sofa?",
+      a: "Often. If the frame, upholstery and mechanism are sound, a new mattress can give a sofa bed years more use.",
+    },
+    {
+      q: "Can an air mattress be recycled?",
+      a: "Rarely. Most are PVC, which recycling lines do not accept, so leaking air beds go to general waste. Built-in electric pumps go for e-waste.",
+    },
+    {
+      q: "Who takes second-hand futons?",
+      a: "Students, new arrivals and families furnishing a spare room often want clean futons. Charities may accept them if the mattress is in good condition.",
+    },
+    {
+      q: "Do I need to take a futon apart before collection?",
+      a: "Lift the mattress off and fold it. The frame can be collected whole if it fits through the door, or unbolted if not.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Guest beds fold away for a reason, and that makes them easy to clear. Strap them shut, pass on the good ones, deflate the air beds and the spare room is free again.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of your guest bed and your building details, then WhatsApp Us or Call Now. We will collect it with any other items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Sofa Removal Dubai", slug: "sofa-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Al Furjan", slug: "al-furjan" },
+  ],
+  relatedArticles: [
+    "sofa-removal-dubai",
+    "bed-removal-dubai",
+    "duvet-and-bedding-disposal-dubai",
+  ],
+};
+
+export const weddingDressAndFormalwearDisposalDubai: BlogPost = {
+  slug: "wedding-dress-and-formalwear-disposal-dubai",
+  title: "Wedding Dress and Formalwear Disposal in Dubai: Keep, Sell or Donate",
+  excerpt:
+    "What to do with a wedding dress, evening gowns, suits and party wear in Dubai once they are no longer worn: keeping and storing, selling, donating, repurposing fabric and clearing what is past saving.",
+  seoTitle: "Wedding Dress & Formalwear Disposal Dubai | Sell or Donate",
+  seoDescription:
+    "Clearing a wedding dress, evening gowns or suits in Dubai? See how to store, sell, donate or repurpose formalwear, and what to do with damaged pieces.",
+  featuredImage: "/blog/wedding-dress-and-formalwear-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Full white wedding dress skirt hanging in front of a bright window with sheer white curtains",
+  category: "Decluttering",
+  tags: [
+    "wedding dress donation Dubai",
+    "formalwear disposal",
+    "evening gown resale",
+    "wardrobe decluttering",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-31",
+  updatedAt: "2026-12-31",
+  intro:
+    "This guide explains what to do with a wedding dress and other formalwear in Dubai once it is no longer worn. It covers wedding gowns, evening dresses, suits, tuxedos and embellished party wear, and walks through keeping and storing, selling, donating, repurposing the fabric and clearing pieces that are past saving.",
+  quickAnswer:
+    "Store a wedding dress you want to keep clean, in a breathable garment bag away from heat and humidity. Sell or donate gowns, suits and party wear that are clean and undamaged. Repurpose fabric from damaged dresses into keepsakes. Clothing that is stained, torn or mouldy goes for textile recycling.",
+  body: [
+    { kind: "h2", text: "Decide What to Keep" },
+    {
+      kind: "p",
+      spans: [
+        "Formalwear is often bought for one occasion and kept for years. A wedding dress may hold real meaning, while bridesmaid dresses, party outfits and spare suits usually do not.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Keep pieces with lasting meaning, such as a wedding dress or a parent's outfit.",
+        "Keep one or two versatile formal outfits you wear each year.",
+        "Let go of outfits that no longer fit, have dated or were bought for one event.",
+        "Photograph sentimental pieces before they go.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "decluttering a wardrobe guide", href: "/blog/decluttering-a-wardrobe-dubai" },
+        " and ",
+        { text: "decluttering sentimental items guide", href: "/blog/decluttering-sentimental-items-dubai" },
+        " cover the wider decisions.",
+      ],
+    },
+    { kind: "h2", text: "Storing a Dress You Keep" },
+    {
+      kind: "ol",
+      items: [
+        "Have the dress professionally cleaned so stains do not set.",
+        "Store it in a breathable cotton garment bag or acid-free box, not plastic.",
+        "Keep it in an air-conditioned cupboard, away from sunlight and humidity.",
+        "Pad folds with acid-free tissue to prevent creases and yellowing.",
+        "Check it once a year for marks or moth damage.",
+      ],
+    },
+    { kind: "h2", text: "Sell, Donate or Repurpose" },
+    {
+      kind: "image",
+      src: "/blog/wedding-dress-and-formalwear-disposal-dubai-sequin-gowns.webp",
+      alt: "Sequinned evening gowns in gold, green and navy hanging on wooden hangers along a clothing rail",
+      caption: "Embellished gowns in good condition often sell or find a new owner through donation.",
+    },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "Notes"],
+      rows: [
+        [
+          "Wedding dress",
+          "Sell, donate or repurpose",
+          "Recent designs in good condition sell best",
+        ],
+        [
+          "Evening gowns and party wear",
+          "Sell or donate",
+          "Check sequins and beading are intact",
+        ],
+        [
+          "Suits and tuxedos",
+          "Donate or sell",
+          "Welcome for job seekers and graduates",
+        ],
+        [
+          "Bridesmaid dresses",
+          "Sell as a set or donate",
+          "Matching sets sell more easily",
+        ],
+        [
+          "Damaged formalwear",
+          "Repurpose or textile recycling",
+          "Lace and silk can be reused for keepsakes",
+        ],
+      ],
+      caption: "Clean, undamaged formalwear has the most options; damaged pieces can still be repurposed.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell",
+          text: "Pre-loved bridal shops, consignment stores and online resale groups suit wedding dresses and designer gowns.",
+        },
+        {
+          label: "Donate",
+          text: "Charities and community groups often welcome formalwear for people attending interviews, graduations and celebrations.",
+        },
+        {
+          label: "Repurpose",
+          text: "Lace, silk and satin can become christening gowns, cushion covers, ring pillows or framed keepsakes.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Clearing What Is Past Saving" },
+    {
+      kind: "p",
+      spans: [
+        "Stained, torn or mould-damaged formalwear can still go for textile recycling rather than general waste, as our ",
+        { text: "textile recycling guide", href: "/blog/textile-recycling-dubai" },
+        " explains. Garment bags, hangers and boxes leaving at the same time follow our ",
+        { text: "clothes hanger disposal guide", href: "/blog/clothes-hanger-disposal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Formalwear is often cleared with a full wardrobe during a move or downsize in ",
+        { text: "Emirates Hills", href: "/areas/emirates-hills" },
+        ", ",
+        { text: "Downtown Dubai", href: "/areas/downtown-dubai" },
+        " and ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ". To book, ",
+        { text: "schedule a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Keep a few meaningful pieces and photograph the rest.",
+    "Store a kept wedding dress clean, in breathable fabric, away from humidity.",
+    "Sell or donate clean, undamaged gowns, suits and party wear.",
+    "Repurpose lace, silk and satin from damaged dresses.",
+    "Stained or torn formalwear goes for textile recycling.",
+  ],
+  faqs: [
+    {
+      q: "Can I donate a wedding dress in Dubai?",
+      a: "Yes. Charities and community groups often accept clean wedding dresses in good condition. Call ahead to check what they accept.",
+    },
+    {
+      q: "Is my old wedding dress worth selling?",
+      a: "Often, if it is a recent design, clean and undamaged. Pre-loved bridal shops, consignment stores and online resale groups are good places to start.",
+    },
+    {
+      q: "How should I store a wedding dress in Dubai's climate?",
+      a: "Clean it first, then store it in a breathable cotton bag or acid-free box in an air-conditioned cupboard. Plastic bags trap humidity and can yellow the fabric.",
+    },
+    {
+      q: "What can I make from an old wedding dress?",
+      a: "Lace, silk and satin can become christening gowns, cushion covers, ring pillows, keepsake bears or framed pieces.",
+    },
+    {
+      q: "What happens to formalwear that is damaged?",
+      a: "Stained, torn or mouldy pieces go for textile recycling, where fabric is sorted for reuse or processing, rather than general waste.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Formalwear deserves a second life. Keep what matters, store it well, sell or donate the rest, and recycle what is past saving.",
+    ],
+  ],
+  cta: {
+    heading: "Speak With Our Team",
+    paragraphs: [
+      [
+        "If you are clearing a full wardrobe, WhatsApp Us or Call Now. We will collect clothing, garment bags, hangers and furniture in one visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Emirates Hills", slug: "emirates-hills" },
+    { anchor: "Downtown Dubai", slug: "downtown-dubai" },
+    { anchor: "Jumeirah", slug: "jumeirah" },
+  ],
+  relatedArticles: [
+    "decluttering-a-wardrobe-dubai",
+    "textile-recycling-dubai",
+    "clothing-waste-disposal-dubai",
+  ],
+};
+
+export const boardGameAndPuzzleDisposalDubai: BlogPost = {
+  slug: "board-game-and-puzzle-disposal-dubai",
+  title: "Board Game and Jigsaw Puzzle Disposal in Dubai",
+  excerpt:
+    "What to do with old board games, jigsaw puzzles and card games in Dubai: checking for missing pieces, passing on complete sets, reusing parts, recycling boxes and clearing a games cupboard.",
+  seoTitle: "Board Game & Jigsaw Puzzle Disposal Dubai | Donate, Recycle",
+  seoDescription:
+    "Clearing old board games and jigsaw puzzles in Dubai? Check for missing pieces, pass on complete sets, recycle the boxes and clear the rest in one go.",
+  featuredImage: "/blog/board-game-and-puzzle-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Coloured plastic pawns and a die on a blue board game printed with circles and coloured spaces",
+  category: "Decluttering",
+  tags: [
+    "board game disposal Dubai",
+    "jigsaw puzzle donation",
+    "toy decluttering",
+    "games cupboard clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2026-12-31",
+  updatedAt: "2026-12-31",
+  intro:
+    "This guide explains what to do with old board games, jigsaw puzzles and card games in Dubai. It covers checking sets for missing pieces, passing on complete games, reusing parts, how boxes and pieces are recycled, and clearing a full games cupboard during a declutter or move.",
+  quickAnswer:
+    "Check each game and puzzle for missing pieces. Pass on complete sets to friends, schools, community groups or charities. Keep spare dice, timers and counters for other games. Flatten cardboard boxes and boards for paper recycling; plastic pieces from incomplete games usually go to general waste.",
+  body: [
+    { kind: "h2", text: "Check Every Set First" },
+    {
+      kind: "p",
+      spans: [
+        "Games and puzzles are only useful to someone else if they are complete. Check each one before deciding where it goes.",
+      ],
+    },
+    {
+      kind: "ol",
+      items: [
+        "Count pieces against the list printed on the box or rules.",
+        "Check cards, money and tokens are all there and not water-damaged.",
+        "Confirm the rules or instructions are inside.",
+        "For puzzles, check the bag is sealed or trust a completed count.",
+        "Tape each box shut so pieces do not fall out in transit.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/board-game-and-puzzle-disposal-dubai-puzzle-pieces.webp",
+      alt: "Close view of a heap of loose jigsaw puzzle pieces in white, grey and green",
+      caption: "A puzzle with even one missing piece is hard to pass on, so check before donating.",
+    },
+    { kind: "h2", text: "Pass On, Reuse or Clear" },
+    {
+      kind: "table",
+      headers: ["Item", "Best route", "Notes"],
+      rows: [
+        [
+          "Complete board games",
+          "Donate or sell",
+          "Classic family games are always in demand",
+        ],
+        [
+          "Complete jigsaw puzzles",
+          "Donate or swap",
+          "Puzzle swaps are popular in many communities",
+        ],
+        [
+          "Incomplete games",
+          "Reuse parts, then clear",
+          "Dice, timers and counters suit other games or classrooms",
+        ],
+        [
+          "Puzzles with missing pieces",
+          "Crafts or paper recycling",
+          "Pieces suit art projects; boxes recycle",
+        ],
+        [
+          "Card games",
+          "Donate if complete",
+          "Worn or incomplete decks go to general waste",
+        ],
+      ],
+      caption: "Complete sets have the most options; incomplete ones can still give up useful parts.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Schools and nurseries",
+          text: "Often welcome complete games and spare dice, counters and timers for classroom activities.",
+        },
+        {
+          label: "Community groups",
+          text: "Residents' groups and libraries sometimes run game and puzzle swaps.",
+        },
+        {
+          label: "Charities",
+          text: "Accept complete, clean sets; call ahead as many do not take puzzles that are not sealed.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Toys and books leaving at the same time follow our ",
+        { text: "toy recycling and donation guide", href: "/blog/toy-recycling-and-donation-dubai" },
+        " and ",
+        { text: "book recycling and donation guide", href: "/blog/book-recycling-and-donation-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "What Can Be Recycled" },
+    {
+      kind: "ul",
+      items: [
+        "Cardboard boxes, game boards and puzzle pieces go with paper recycling if clean and dry.",
+        "Paper money, score pads and rules go with paper recycling.",
+        "Plastic pawns, dice and tokens are rarely recyclable and usually go to general waste.",
+        "Electronic games with batteries or timers go for e-waste recycling.",
+        "Foil, laminated or glittery boxes usually go to general waste.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Our ",
+        { text: "paper recycling guide", href: "/blog/paper-recycling-dubai" },
+        " covers cardboard and paper in more detail.",
+      ],
+    },
+    { kind: "h2", text: "Clearing a Games Cupboard" },
+    {
+      kind: "p",
+      spans: [
+        "Games cupboards fill up as children grow, so a full clear-out often happens with a kids' room declutter, as in our ",
+        { text: "decluttering a kids' room guide", href: "/blog/decluttering-a-kids-room-dubai" },
+        ". Families in ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", ",
+        { text: "Mudon", href: "/areas/mudon" },
+        " and ",
+        { text: "The Springs", href: "/areas/the-springs" },
+        " often clear games with shelving and toy storage. To book, ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Check every game and puzzle for missing pieces first.",
+    "Pass on complete sets to schools, groups or charities.",
+    "Keep spare dice, timers and counters from incomplete games.",
+    "Cardboard boxes, boards and puzzle pieces go with paper recycling.",
+    "Plastic pieces from incomplete games usually go to general waste.",
+  ],
+  faqs: [
+    {
+      q: "Can jigsaw puzzles be recycled?",
+      a: "Usually, yes. Most puzzle pieces and boxes are cardboard and can go with paper recycling if clean and dry. Glossy or foil-coated puzzles may not be accepted.",
+    },
+    {
+      q: "Will charities take board games with missing pieces?",
+      a: "Rarely. Most only accept complete sets. Keep useful parts from incomplete games and recycle the boxes instead.",
+    },
+    {
+      q: "What can I do with spare game pieces?",
+      a: "Dice, timers, counters and pawns suit other games, classroom activities or craft projects. Schools and nurseries often welcome them.",
+    },
+    {
+      q: "How do I know if a used puzzle is complete?",
+      a: "The only sure way is to finish it or count the pieces against the number on the box. If you are unsure, say so when passing it on.",
+    },
+    {
+      q: "Can you collect games with a toy cupboard or shelving?",
+      a: "Yes. Boxed games, puzzles, toy storage and shelving can all be collected in one visit.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Board games and puzzles are easy to pass on when they are complete. Check the pieces, donate full sets, keep the useful spares and recycle the boxes.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Tell us what you are clearing from the games cupboard and kids' room, then WhatsApp Us or Call Now. We will collect it all in one visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "House Clearance Dubai", slug: "house-clearance-dubai" },
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Mudon", slug: "mudon" },
+    { anchor: "The Springs", slug: "the-springs" },
+  ],
+  relatedArticles: [
+    "toy-recycling-and-donation-dubai",
+    "decluttering-a-kids-room-dubai",
+    "book-recycling-and-donation-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  futonAndGuestBedDisposalDubai,
+  weddingDressAndFormalwearDisposalDubai,
+  boardGameAndPuzzleDisposalDubai,
   artificialGrassRemovalDubai,
   neonAndLedSignDisposalDubai,
   trophyAndAwardDisposalDubai,
