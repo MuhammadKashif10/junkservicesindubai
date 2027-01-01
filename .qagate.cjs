@@ -7,18 +7,18 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "futon-and-guest-bed-disposal-dubai",
-  "wedding-dress-and-formalwear-disposal-dubai",
-  "board-game-and-puzzle-disposal-dubai",
+  "car-roof-box-and-roof-rack-disposal-dubai",
+  "motorcycle-helmet-and-riding-gear-disposal-dubai",
+  "beach-and-snorkel-gear-disposal-dubai",
 ];
 
 const SOURCE_IDS = {
-  "futon-and-guest-bed-disposal-dubai-featured.webp": 41387396,
-  "futon-and-guest-bed-disposal-dubai-floor-mattress.webp": 9497355,
-  "wedding-dress-and-formalwear-disposal-dubai-featured.webp": 4374417,
-  "wedding-dress-and-formalwear-disposal-dubai-sequin-gowns.webp": 31083468,
-  "board-game-and-puzzle-disposal-dubai-featured.webp": 207924,
-  "board-game-and-puzzle-disposal-dubai-puzzle-pieces.webp": 30708396,
+  "car-roof-box-and-roof-rack-disposal-dubai-featured.webp": 37727136,
+  "car-roof-box-and-roof-rack-disposal-dubai-bike-on-roof-rack.webp": 12940840,
+  "motorcycle-helmet-and-riding-gear-disposal-dubai-featured.webp": 17533722,
+  "motorcycle-helmet-and-riding-gear-disposal-dubai-cycling-helmets.webp": 12956080,
+  "beach-and-snorkel-gear-disposal-dubai-featured.webp": 21630945,
+  "beach-and-snorkel-gear-disposal-dubai-beach-chairs.webp": 8851852,
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

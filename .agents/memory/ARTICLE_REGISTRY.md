@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 480               |
-| Published Articles                                         | 480               |
+| Total Articles                                             | 483               |
+| Published Articles                                         | 483               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -530,6 +530,9 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-478 | futon and guest bed disposal dubai | futon-and-guest-bed-disposal-dubai | C02 (supplementary) | Published | 2026-12-31 | 2026-12-31 | 588 |
 | ART-479 | wedding dress and formalwear disposal dubai | wedding-dress-and-formalwear-disposal-dubai | C08 (supplementary) | Published | 2026-12-31 | 2026-12-31 | 547 |
 | ART-480 | board game and puzzle disposal dubai | board-game-and-puzzle-disposal-dubai | C08 (supplementary) | Published | 2026-12-31 | 2026-12-31 | 552 |
+| ART-481 | car roof box and roof rack disposal dubai | car-roof-box-and-roof-rack-disposal-dubai | C06 (supplementary) | Published | 2027-01-01 | 2027-01-01 | 569 |
+| ART-482 | motorcycle helmet and riding gear disposal dubai | motorcycle-helmet-and-riding-gear-disposal-dubai | C03 (supplementary) | Published | 2027-01-01 | 2027-01-01 | 575 |
+| ART-483 | beach and snorkel gear disposal dubai | beach-and-snorkel-gear-disposal-dubai | C06 (supplementary) | Published | 2027-01-01 | 2027-01-01 | 559 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14749,6 +14752,67 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-480 Inline | Loose jigsaw pieces | Priority 2, Pexels `30708396` | `public/blog/board-game-and-puzzle-disposal-dubai-puzzle-pieces.webp` | Close view of a heap of loose jigsaw puzzle pieces in white, grey and green | `board-game-and-puzzle-disposal-dubai-puzzle-pieces.webp` |
 
 **QA Gate Result (§42) — ART-478/479/480:** see the 2026-12-31 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-481 — car-roof-box-and-roof-rack-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | car roof box and roof rack disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/car-roof-box-and-roof-rack-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2027-01-01 |
+| Last Updated Date | 2027-01-01 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/car-roof-box-and-roof-rack-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary item topic ("roof box", "roof rack", "cargo box" and "car cover" had 0 hits). Owns checking fit for a new car, selling with keys and fitting kits, dismantling boxes, bars and bike carriers, and scrap vs. general waste routes, including basement parking bay collection. Bicycles stay with `bicycle-disposal-dubai`; tyres with `how-to-dispose-of-tyres-legally-in-dubai`. Car batteries were deliberately left out because existing articles state they are not loaded on general collections. |
+
+### ART-482 — motorcycle-helmet-and-riding-gear-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | motorcycle helmet and riding gear disposal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/motorcycle-helmet-and-riding-gear-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2027-01-01 |
+| Last Updated Date | 2027-01-01 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/motorcycle-helmet-and-riding-gear-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary item topic ("motorcycle" 2 passing hits, "helmet" 4, "riding gear" 0). Owns helmet retirement (crash, hard drop, age around five years, hedged to maker guidance), why used helmets should not be resold or donated, cutting chin straps, pass-on criteria for jackets, gloves, boots and trousers, and e-waste for intercoms. Covers cycling helmets too. E-scooters stay with ART-387. |
+
+### ART-483 — beach-and-snorkel-gear-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | beach and snorkel gear disposal dubai |
+| Topic Cluster | Cluster 06, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/beach-and-snorkel-gear-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2027-01-01 |
+| Last Updated Date | 2027-01-01 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/beach-and-snorkel-gear-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary item topic ("snorkel", "scuba", "wetsuit", "bodyboard", "beach chair" and "windbreak" had 0 hits). Owns sun and salt wear, pass on vs. clear for beach chairs, umbrellas, pop-up tents, cool boxes and carts, masks, fins, wetsuits and bodyboards, rinsing and drying, and scrap vs. general waste routes. Kayaks and boards stay with `kayak-paddleboard-and-surfboard-disposal-dubai`, tents with `camping-gear-and-tent-disposal-dubai`, garden umbrellas with `garden-parasol-disposal-dubai`. |
+
+**Images — ART-481/482/483 (2027-01-01):** Six images total (1 featured + 1 inline per article). New Pexels photos (Priority 2, Pexels License, free for commercial use, no attribution required) under the owner's earlier approval of Pexels downloads. IDs came from `WebSearch` restricted to pexels.com, were checked against all recorded IDs (no exact or within-200 match), downloaded from `images.pexels.com`, viewed before use, and re-encoded via `sharp` (16:9 crop, 1280×720, WebP q80). The ART-481 featured shows a soft cargo bag on roof bars rather than a hard roof box; the ART-481 inline shows a small partial sticker on the car's rear window. Rejected for visible brands: `19292925` (car badge), `15433608`, `9827688`, `30663266` and `28104636` (helmet and glove brand logos), `30801659` (branded cool box). Also rejected: `4828999` (rack brand visible), `5490216` and `14090894` (weaker fit).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-481 Featured | Car with a cargo bag on roof bars | Priority 2, Pexels `37727136` | `public/blog/car-roof-box-and-roof-rack-disposal-dubai-featured.webp` | Aerial view of a silver car parked beside a fence with a black soft cargo bag strapped to its roof bars | `car-roof-box-and-roof-rack-disposal-dubai-featured.webp` |
+| ART-481 Inline | Bike in a roof carrier | Priority 2, Pexels `12940840` | `public/blog/car-roof-box-and-roof-rack-disposal-dubai-bike-on-roof-rack.webp` | Green mountain bike clamped upright in a roof-mounted bike carrier on the roof bars of a white car with pine trees behind | `car-roof-box-and-roof-rack-disposal-dubai-bike-on-roof-rack.webp` |
+| ART-482 Featured | Retro helmet on a motorcycle seat | Priority 2, Pexels `17533722` | `public/blog/motorcycle-helmet-and-riding-gear-disposal-dubai-featured.webp` | Close view of an olive retro full-face motorcycle helmet with a dark visor resting on a motorcycle seat against a blurred green background | `motorcycle-helmet-and-riding-gear-disposal-dubai-featured.webp` |
+| ART-482 Inline | Cycling helmets on handlebars | Priority 2, Pexels `12956080` | `public/blog/motorcycle-helmet-and-riding-gear-disposal-dubai-cycling-helmets.webp` | Three cycling helmets in grey, lime green and a colourful pattern hung on the handlebars of bicycles | `motorcycle-helmet-and-riding-gear-disposal-dubai-cycling-helmets.webp` |
+| ART-483 Featured | Snorkel mask and fins on sand | Priority 2, Pexels `21630945` | `public/blog/beach-and-snorkel-gear-disposal-dubai-featured.webp` | Snorkel mask with a snorkel tube resting on a pair of turquoise diving fins on white sand | `beach-and-snorkel-gear-disposal-dubai-featured.webp` |
+| ART-483 Inline | Beach chairs under an umbrella | Priority 2, Pexels `8851852` | `public/blog/beach-and-snorkel-gear-disposal-dubai-beach-chairs.webp` | Beach umbrella shading two folding beach chairs and a small table on a wide sandy beach beside the sea | `beach-and-snorkel-gear-disposal-dubai-beach-chairs.webp` |
+
+**QA Gate Result (§42) — ART-481/482/483:** see the 2027-01-01 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

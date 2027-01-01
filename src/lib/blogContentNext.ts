@@ -41630,7 +41630,602 @@ export const boardGameAndPuzzleDisposalDubai: BlogPost = {
   ],
 };
 
+export const carRoofBoxAndRoofRackDisposalDubai: BlogPost = {
+  slug: "car-roof-box-and-roof-rack-disposal-dubai",
+  title: "Car Roof Box and Roof Rack Disposal in Dubai",
+  excerpt:
+    "What to do with old roof boxes, roof bars, bike carriers, cargo bags and car covers in Dubai after selling a car or changing models: checking fit, selling, dismantling and clearing them from a garage or storage cage.",
+  seoTitle: "Car Roof Box & Roof Rack Disposal Dubai | Bike Carriers",
+  seoDescription:
+    "Clearing an old roof box, roof bars or bike carrier in Dubai? Check if it fits another car, sell or pass it on, and clear the rest from your garage.",
+  featuredImage: "/blog/car-roof-box-and-roof-rack-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Aerial view of a silver car parked beside a fence with a black soft cargo bag strapped to its roof bars",
+  category: "Guides",
+  tags: [
+    "roof box disposal Dubai",
+    "roof rack disposal",
+    "bike carrier disposal",
+    "garage clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2027-01-01",
+  updatedAt: "2027-01-01",
+  intro:
+    "This guide explains what to do with car roof boxes, roof bars, bike carriers, soft cargo bags and car covers in Dubai once they no longer fit your car. It covers checking whether they suit another model, selling or passing them on, taking them apart, and clearing them from a villa garage, storage cage or parking bay.",
+  quickAnswer:
+    "First check whether your roof box, bars or carrier fit your new car, as many use universal clamps. Sell or pass on working accessories with their keys, fitting kits and instructions. Damaged boxes and bars are taken apart, with aluminium and steel sent for scrap metal and plastic shells cleared as general waste.",
+  body: [
+    { kind: "h2", text: "Check Whether It Still Fits" },
+    {
+      kind: "p",
+      spans: [
+        "Roof accessories are often left behind when a car is sold. Before clearing them, check whether they fit the next car.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Roof boxes with universal U-bolt or quick-grip clamps fit most roof bars.",
+        "Roof bars depend on the car's roof type: raised rails, flush rails, fixed points or a bare roof.",
+        "Fitting kits and foot packs are often model-specific, so check the part number.",
+        "Tow-bar bike carriers need a tow bar on the new car.",
+      ],
+    },
+    { kind: "h2", text: "Sell, Pass On or Clear" },
+    {
+      kind: "table",
+      headers: ["Accessory", "Sell or pass on when", "Clear when"],
+      rows: [
+        [
+          "Hard roof box",
+          "Shell uncracked, lid closes and both keys are present",
+          "Shell cracked, hinges broken or keys lost",
+        ],
+        [
+          "Roof bars",
+          "Straight, with feet, fitting kit and locks",
+          "Bent, corroded or missing parts",
+        ],
+        [
+          "Bike carrier",
+          "Clamps, straps and locks all work",
+          "Arms bent or straps perished",
+        ],
+        [
+          "Soft cargo bag",
+          "Zips work and fabric is sound",
+          "Torn, faded or mouldy",
+        ],
+        [
+          "Car cover",
+          "Clean and intact",
+          "Torn or sun-rotted",
+        ],
+      ],
+      caption: "Keys, fitting kits and instructions make roof accessories far easier to sell.",
+    },
+    {
+      kind: "image",
+      src: "/blog/car-roof-box-and-roof-rack-disposal-dubai-bike-on-roof-rack.webp",
+      alt: "Green mountain bike clamped upright in a roof-mounted bike carrier on the roof bars of a white car with pine trees behind",
+      caption: "Roof-mounted bike carriers clamp onto roof bars, so the bars and carriers often go together.",
+    },
+    { kind: "h2", text: "Taking Accessories Apart" },
+    {
+      kind: "ol",
+      items: [
+        "Unlock and open the roof box, and remove the clamps from inside the base.",
+        "Loosen the roof bar feet and lift the bars off the roof, keeping the fitting kit together.",
+        "Release bike carrier arms and wheel straps, and fold them flat.",
+        "Tape any loose bolts and keys into a bag attached to the item.",
+        "Fold soft cargo bags and car covers and tie them.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Bicycles leaving at the same time follow our ",
+        { text: "bicycle disposal guide", href: "/blog/bicycle-disposal-dubai" },
+        ". Old tyres need a separate route, as our ",
+        { text: "tyre disposal guide", href: "/blog/how-to-dispose-of-tyres-legally-in-dubai" },
+        " explains.",
+      ],
+    },
+    { kind: "h2", text: "Where the Parts Go" },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Scrap metal",
+          text: "Aluminium roof bars, steel clamps and bike carrier frames go for scrap metal recovery.",
+        },
+        {
+          label: "General waste",
+          text: "ABS or polystyrene roof box shells, rubber pads and worn fabric covers.",
+        },
+        {
+          label: "Resale",
+          text: "Working boxes, bars and carriers with keys and fitting kits often sell quickly second-hand.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Roof boxes are bulky and often stored in garages and storage cages, so they are usually cleared with other items, as in our ",
+        { text: "garage clean-out guide", href: "/blog/garage-clean-out-dubai" },
+        " and ",
+        { text: "storage cage clearance guide", href: "/blog/apartment-storage-cage-clearance-dubai" },
+        ". We collect across Dubai, including ",
+        { text: "Arabian Ranches", href: "/areas/arabian-ranches" },
+        ", ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " and ",
+        { text: "Motor City", href: "/areas/motor-city" },
+        ". To book, ",
+        { text: "arrange a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Check whether roof accessories fit your next car before clearing them.",
+    "Keep keys, fitting kits and instructions with each item.",
+    "Working boxes, bars and carriers sell well second-hand.",
+    "Aluminium and steel parts go for scrap metal.",
+    "Plastic shells and worn fabric go to general waste.",
+  ],
+  faqs: [
+    {
+      q: "Will my old roof box fit my new car?",
+      a: "Often, if the new car has roof bars. Most roof boxes use universal clamps. The roof bars themselves depend on the roof type and may need a new fitting kit.",
+    },
+    {
+      q: "Can I sell a roof box without keys?",
+      a: "It is much harder. Buyers want both keys, and replacement keys or lock barrels add cost. Search the car and garage for spare keys before listing.",
+    },
+    {
+      q: "Can roof bars be recycled?",
+      a: "Yes. Most roof bars are aluminium or steel and go for scrap metal once the plastic end caps and rubber pads are removed.",
+    },
+    {
+      q: "What happens to a cracked roof box?",
+      a: "The metal clamps and hardware go for scrap and the plastic shell is cleared as general waste, as most shells are not recycled.",
+    },
+    {
+      q: "Can you collect from a basement parking bay?",
+      a: "Yes, where the building allows access. Tell us the level and whether a parking access card or gate pass is needed.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Roof accessories outlive the cars they were bought for. Check the fit, sell what works with its keys and kit, and send the rest for scrap or collection.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of your roof box, bars or carrier and where they are stored, then WhatsApp Us or Call Now. We will collect them with any other garage items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Arabian Ranches", slug: "arabian-ranches" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Motor City", slug: "motor-city" },
+  ],
+  relatedArticles: [
+    "bicycle-disposal-dubai",
+    "garage-clean-out-dubai",
+    "apartment-storage-cage-clearance-dubai",
+  ],
+};
+
+export const motorcycleHelmetAndRidingGearDisposalDubai: BlogPost = {
+  slug: "motorcycle-helmet-and-riding-gear-disposal-dubai",
+  title: "Motorcycle Helmet and Riding Gear Disposal in Dubai",
+  excerpt:
+    "What to do with old motorcycle helmets, cycling helmets, riding jackets, gloves and boots in Dubai: why crashed or expired helmets should not be resold, what gear can be passed on and how it is cleared.",
+  seoTitle: "Motorcycle Helmet & Riding Gear Disposal Dubai | Guide",
+  seoDescription:
+    "Clearing old motorcycle or bike helmets and riding gear in Dubai? See why crashed helmets should not be resold, what to pass on and how to clear the rest.",
+  featuredImage: "/blog/motorcycle-helmet-and-riding-gear-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Close view of an olive retro full-face motorcycle helmet with a dark visor resting on a motorcycle seat against a blurred green background",
+  category: "Guides",
+  tags: [
+    "motorcycle helmet disposal Dubai",
+    "bike helmet disposal",
+    "riding gear donation",
+    "garage clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2027-01-01",
+  updatedAt: "2027-01-01",
+  intro:
+    "This guide explains what to do with old motorcycle helmets, cycling helmets and riding gear in Dubai. It covers when a helmet has reached the end of its safe life, why crashed helmets should never be resold or donated, which jackets, gloves and boots can be passed on, and how helmets and gear are cleared.",
+  quickAnswer:
+    "Replace and clear any helmet that has been in a crash or dropped hard, or that is past the maker's recommended life, usually around five years. Never sell or donate those helmets. Riding jackets, gloves, boots and trousers in good condition can be sold or passed on. Damaged gear goes for textile recycling or general waste.",
+  body: [
+    { kind: "h2", text: "When a Helmet Should Be Retired" },
+    {
+      kind: "p",
+      spans: [
+        "A helmet protects by absorbing an impact once. The foam liner compresses and does not recover, even when the outer shell looks perfect. Age, heat and sweat also weaken liners and straps over time.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "It has been in any crash, or dropped hard onto a hard surface.",
+        "It is past the maker's recommended replacement age, often around five years.",
+        "The liner is crumbling, loose or compressed.",
+        "The shell is cracked, or the chin strap and buckle are worn.",
+        "It no longer fits snugly after the padding has packed down.",
+      ],
+    },
+    { kind: "h2", text: "Why Used Helmets Should Not Be Resold" },
+    {
+      kind: "p",
+      spans: [
+        "Hidden damage cannot be seen from outside, and a buyer has no way to know a helmet's history. For that reason, crashed, dropped or expired helmets should be cleared, not sold or donated. Many charities do not accept used helmets at all.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/motorcycle-helmet-and-riding-gear-disposal-dubai-cycling-helmets.webp",
+      alt: "Three cycling helmets in grey, lime green and a colourful pattern hung on the handlebars of bicycles",
+      caption: "Cycling helmets follow the same rule: retire them after any crash or once the liner ages.",
+    },
+    { kind: "h2", text: "Riding Gear You Can Pass On" },
+    {
+      kind: "table",
+      headers: ["Item", "Pass on when", "Clear when"],
+      rows: [
+        [
+          "Riding jacket",
+          "Zips work, armour present, no torn seams",
+          "Abrasion damage, torn or missing armour",
+        ],
+        [
+          "Gloves",
+          "Palms and seams intact",
+          "Worn through or split",
+        ],
+        [
+          "Boots",
+          "Soles, zips and buckles sound",
+          "Split soles or broken closures",
+        ],
+        [
+          "Riding trousers",
+          "Fabric and knee armour intact",
+          "Crash-damaged or torn",
+        ],
+        [
+          "Helmet",
+          "Only if new, unused and in its box",
+          "Any crash, drop or ageing liner",
+        ],
+      ],
+      caption: "Protective clothing can have a second life; helmets usually cannot.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Sell",
+          text: "Clean, undamaged jackets, gloves and boots sell well to new riders.",
+        },
+        {
+          label: "Keep the armour",
+          text: "Removable back and shoulder armour can be reused in another jacket if it is undamaged.",
+        },
+        {
+          label: "Clear",
+          text: "Crash-damaged gear goes for textile recycling where accepted, otherwise general waste.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Clearing Helmets and Gear" },
+    {
+      kind: "ol",
+      items: [
+        "Cut the chin strap on any helmet being cleared so nobody reuses it.",
+        "Remove visors, intercom units and batteries; send electronics for e-waste.",
+        "Bag jackets, gloves and boots separately from helmets.",
+        "Label anything being sold or passed on so it is not cleared by mistake.",
+        "Add other garage items to the same collection.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Damaged textiles follow our ",
+        { text: "textile recycling guide", href: "/blog/textile-recycling-dubai" },
+        ", and bicycles and e-scooters our ",
+        { text: "bicycle disposal guide", href: "/blog/bicycle-disposal-dubai" },
+        " and ",
+        { text: "electric scooter disposal guide", href: "/blog/electric-scooter-disposal-dubai" },
+        ". We collect across Dubai, including ",
+        { text: "Motor City", href: "/areas/motor-city" },
+        ", ",
+        { text: "Dubai South", href: "/areas/dubai-south" },
+        " and ",
+        { text: "JVC", href: "/areas/jvc" },
+        ". To book, ",
+        { text: "schedule a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Retire any helmet after a crash, a hard drop or once it passes its recommended age.",
+    "Never sell or donate a used helmet with an unknown history.",
+    "Undamaged jackets, gloves and boots can be sold or passed on.",
+    "Cut the chin strap on helmets being cleared.",
+    "Intercom units and batteries go for e-waste recycling.",
+  ],
+  faqs: [
+    {
+      q: "How long does a motorcycle helmet last?",
+      a: "Many makers recommend replacing a helmet about five years after first use, or sooner if it has been in a crash, dropped hard or shows a worn liner. Check the maker's guidance for your model.",
+    },
+    {
+      q: "Can I donate my old helmet?",
+      a: "Usually not. Hidden damage cannot be seen, so most charities refuse used helmets. Only new, unused helmets in their box are suitable to pass on.",
+    },
+    {
+      q: "Can helmets be recycled?",
+      a: "Rarely. The shell, foam liner and fabric padding are bonded together. Visors and metal parts can be separated, but most helmets go to general waste.",
+    },
+    {
+      q: "Is a dropped helmet still safe?",
+      a: "A hard drop onto concrete can damage the liner without visible marks. If in doubt, replace it. A helmet is too important to risk.",
+    },
+    {
+      q: "What about helmet intercoms and cameras?",
+      a: "Remove them before the helmet is cleared. Working units can be reused on a new helmet; faulty ones go for e-waste recycling.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "A helmet does its job once. Retire crashed and ageing helmets, pass on good riding gear, and clear the rest with the garage.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Tell us what helmets, gear and garage items you are clearing, then WhatsApp Us or Call Now. We will collect everything in one visit.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Motor City", slug: "motor-city" },
+    { anchor: "Dubai South", slug: "dubai-south" },
+    { anchor: "JVC", slug: "jvc" },
+  ],
+  relatedArticles: [
+    "bicycle-disposal-dubai",
+    "electric-scooter-disposal-dubai",
+    "textile-recycling-dubai",
+  ],
+};
+
+export const beachAndSnorkelGearDisposalDubai: BlogPost = {
+  slug: "beach-and-snorkel-gear-disposal-dubai",
+  title: "Beach and Snorkel Gear Disposal in Dubai",
+  excerpt:
+    "What to do with old beach chairs, umbrellas, beach tents, cool boxes, snorkels, masks, fins, wetsuits and bodyboards in Dubai: rinsing off salt and sand, passing on good gear and clearing what is worn out.",
+  seoTitle: "Beach & Snorkel Gear Disposal Dubai | Chairs, Fins, Wetsuits",
+  seoDescription:
+    "Clearing old beach chairs, umbrellas, snorkels, fins or wetsuits in Dubai? Rinse off salt, pass on good gear and clear worn items in one pickup.",
+  featuredImage: "/blog/beach-and-snorkel-gear-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Snorkel mask with a snorkel tube resting on a pair of turquoise diving fins on white sand",
+  category: "Guides",
+  tags: [
+    "beach gear disposal Dubai",
+    "snorkel and fins disposal",
+    "wetsuit recycling",
+    "beach chair disposal",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2027-01-01",
+  updatedAt: "2027-01-01",
+  intro:
+    "This guide explains what to do with old beach and snorkel gear in Dubai. It covers beach chairs, umbrellas, pop-up beach tents, cool boxes and beach carts, and snorkels, masks, fins, wetsuits and bodyboards, with how to tell what is worth passing on and how salt, sand and sun-damaged gear is cleared.",
+  quickAnswer:
+    "Rinse beach and snorkel gear in fresh water and dry it before deciding. Pass on clean masks, fins, wetsuits and chairs in good condition to friends, schools or clubs. Clear sun-rotted fabric, rusted frames and cracked plastic; aluminium and steel frames go for scrap, and neoprene and plastic usually go to general waste.",
+  body: [
+    { kind: "h2", text: "How Dubai Sun and Salt Wear Gear Out" },
+    {
+      kind: "p",
+      spans: [
+        "Beach gear takes a beating from strong sun, salt water and sand. Fabric fades and tears, steel frames rust, rubber perishes and sand gets into every joint.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Chair and umbrella fabric turns brittle and splits after seasons of UV.",
+        "Steel frames and umbrella ribs rust where the coating chips.",
+        "Silicone mask skirts and fin pockets harden and crack.",
+        "Wetsuit neoprene loses stretch and seams open.",
+        "Cool box hinges and seals fail, and lids warp.",
+      ],
+    },
+    { kind: "h2", text: "Pass On or Clear?" },
+    {
+      kind: "table",
+      headers: ["Item", "Pass on when", "Clear when"],
+      rows: [
+        [
+          "Beach chairs and umbrellas",
+          "Frame straight, fabric intact",
+          "Rusted frame or torn fabric",
+        ],
+        [
+          "Pop-up beach tents",
+          "Poles and fabric sound, folds correctly",
+          "Broken poles or sun-rotted fabric",
+        ],
+        [
+          "Cool boxes and beach carts",
+          "Lid seals, wheels turn",
+          "Cracked body or seized wheels",
+        ],
+        [
+          "Masks, snorkels and fins",
+          "Skirt soft, strap and lens intact",
+          "Hardened silicone or cracked lens",
+        ],
+        [
+          "Wetsuits and bodyboards",
+          "No tears, zips work, board not split",
+          "Open seams or snapped boards",
+        ],
+      ],
+      caption: "Rinse and dry gear first; salt and sand make good items look worse than they are.",
+    },
+    {
+      kind: "image",
+      src: "/blog/beach-and-snorkel-gear-disposal-dubai-beach-chairs.webp",
+      alt: "Beach umbrella shading two folding beach chairs and a small table on a wide sandy beach beside the sea",
+      caption: "Folding chairs, umbrellas and tables pile up in garages and storage cages after years of beach days.",
+    },
+    { kind: "h2", text: "Preparing Gear for Collection" },
+    {
+      kind: "ol",
+      items: [
+        "Rinse everything in fresh water and let it dry fully in the shade.",
+        "Shake sand out of tents, bags and chair pockets.",
+        "Fold chairs and umbrellas closed and tie them in bundles.",
+        "Empty and dry cool boxes so they do not smell in storage.",
+        "Bag masks, snorkels and fins together, and label what is being passed on.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Pass on",
+          text: "Schools, scout groups, dive and swim clubs and families often welcome clean snorkel sets, fins and children's wetsuits.",
+        },
+        {
+          label: "Scrap metal",
+          text: "Aluminium and steel chair frames, umbrella poles and cart frames.",
+        },
+        {
+          label: "General waste",
+          text: "Sun-rotted fabric, perished rubber, neoprene and cracked plastic.",
+        },
+      ],
+    },
+    { kind: "h2", text: "Clearing Beach Gear With Other Items" },
+    {
+      kind: "p",
+      spans: [
+        "Beach gear is often cleared with other outdoor equipment. Kayaks and boards follow our ",
+        { text: "kayak, paddleboard and surfboard disposal guide", href: "/blog/kayak-paddleboard-and-surfboard-disposal-dubai" },
+        ", tents and camp kit our ",
+        { text: "camping gear and tent disposal guide", href: "/blog/camping-gear-and-tent-disposal-dubai" },
+        ", and garden umbrellas our ",
+        { text: "garden parasol disposal guide", href: "/blog/garden-parasol-disposal-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Families in ",
+        { text: "Jumeirah", href: "/areas/jumeirah" },
+        ", ",
+        { text: "Dubai Marina", href: "/areas/dubai-marina" },
+        " and ",
+        { text: "Palm Jumeirah", href: "/areas/palm-jumeirah" },
+        " often clear beach kit from storage cages and garages. To book, ",
+        { text: "book a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Rinse and dry beach and snorkel gear before deciding what to keep.",
+    "Pass on clean masks, fins, wetsuits and chairs to schools, clubs or families.",
+    "Sun-rotted fabric and perished rubber go to general waste.",
+    "Aluminium and steel frames go for scrap metal.",
+    "Clear beach gear with kayaks, camping kit and garden items in one visit.",
+  ],
+  faqs: [
+    {
+      q: "Can old wetsuits be recycled?",
+      a: "Rarely. Neoprene is hard to recycle, so worn wetsuits usually go to general waste. Wetsuits in good condition can be passed on, and offcuts suit craft or padding projects.",
+    },
+    {
+      q: "Who takes second-hand snorkel gear?",
+      a: "Schools, scout groups, swim and dive clubs and families often welcome clean masks, snorkels and fins. Rinse and dry them first.",
+    },
+    {
+      q: "What do I do with a rusted beach umbrella?",
+      a: "Remove the fabric canopy, which goes to general waste, and send the metal pole and ribs for scrap metal.",
+    },
+    {
+      q: "Can cool boxes be recycled?",
+      a: "Hard plastic cool boxes with foam insulation are rarely recycled and usually go to general waste. Electric cool boxes go for e-waste.",
+    },
+    {
+      q: "Can you collect from a building storage cage?",
+      a: "Yes. Tell us the storage level and whether access needs arranging with building management.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Beach gear works hard in Dubai's sun and salt. Rinse it, pass on what still works, and clear the rest in one go.",
+    ],
+  ],
+  cta: {
+    heading: "Book a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of your beach and snorkel gear and where it is stored, then WhatsApp Us or Call Now. We will collect it with any other outdoor items.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Garden Waste Removal Dubai", slug: "garden-waste-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Jumeirah", slug: "jumeirah" },
+    { anchor: "Dubai Marina", slug: "dubai-marina" },
+    { anchor: "Palm Jumeirah", slug: "palm-jumeirah" },
+  ],
+  relatedArticles: [
+    "kayak-paddleboard-and-surfboard-disposal-dubai",
+    "camping-gear-and-tent-disposal-dubai",
+    "garden-parasol-disposal-dubai",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  carRoofBoxAndRoofRackDisposalDubai,
+  motorcycleHelmetAndRidingGearDisposalDubai,
+  beachAndSnorkelGearDisposalDubai,
   futonAndGuestBedDisposalDubai,
   weddingDressAndFormalwearDisposalDubai,
   boardGameAndPuzzleDisposalDubai,

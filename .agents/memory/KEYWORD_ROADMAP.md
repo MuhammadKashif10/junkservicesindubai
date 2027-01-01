@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 738                                                                                                |
-| Published                                                | 480                                                                                                |
+| Total tracked keywords                                   | 741                                                                                                |
+| Published                                                | 483                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 65.0%                                                                                              |
+| Completion percentage                                    | 65.2%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 480 ÷ 738. Last synced against `ARTICLE_REGISTRY.md`: 2026-12-31.
+Completion % = Published ÷ (Published + Remaining) = 483 ÷ 741. Last synced against `ARTICLE_REGISTRY.md`: 2027-01-01.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3108,6 +3108,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 735→738, published 477→480, remaining unchanged at 258, completion 64.9%→65.0%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2027-01-01** — Published supplementary ART-481 `car-roof-box-and-roof-rack-disposal-dubai`, ART-482 `motorcycle-helmet-and-riding-gear-disposal-dubai` and ART-483 `beach-and-snorkel-gear-disposal-dubai`, added as Published Keywords rows #239–#241.
+  - **Selection reasoning:** the tracked roadmap remains exhausted, so ownership checks covered exact phrases and close variants across all 480 existing articles. "Roof box", "roof rack", "riding gear", "snorkel", "wetsuit" and "beach chair" had 0 hits. Rejected: car batteries (existing articles say they are not loaded on general collections), and wheelbarrows, pressure washers and stepladders (all already have articles).
+  - **Distinct intent:** ART-481 owns car roof accessories; bicycles and tyres keep their own guides. ART-482 owns helmets and riding gear; e-scooters keep ART-387. ART-483 owns beach and snorkel gear; kayaks, tents and garden parasols keep their own guides.
+  - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP); provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 738→741, published 480→483, remaining unchanged at 258, completion 65.0%→65.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3471,6 +3477,9 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 236 | futon and guest bed disposal dubai | Cluster 02 | Published (added 2026-12-31 as ART-478 `futon-and-guest-bed-disposal-dubai`; owns futons, sofa beds, folding and trundle beds and air mattresses) |
 | 237 | wedding dress and formalwear disposal dubai | Cluster 08 | Published (added 2026-12-31 as ART-479 `wedding-dress-and-formalwear-disposal-dubai`; owns storing, selling, donating and repurposing formalwear) |
 | 238 | board game and puzzle disposal dubai | Cluster 08 | Published (added 2026-12-31 as ART-480 `board-game-and-puzzle-disposal-dubai`; owns complete-set checks, donation, spare parts and paper recycling) |
+| 239 | car roof box and roof rack disposal dubai | Cluster 06 | Published (added 2027-01-01 as ART-481 `car-roof-box-and-roof-rack-disposal-dubai`; owns roof boxes, roof bars, bike carriers, cargo bags and car covers) |
+| 240 | motorcycle helmet and riding gear disposal dubai | Cluster 03 | Published (added 2027-01-01 as ART-482 `motorcycle-helmet-and-riding-gear-disposal-dubai`; owns helmet retirement, no-resale rule and riding gear pass-on) |
+| 241 | beach and snorkel gear disposal dubai | Cluster 06 | Published (added 2027-01-01 as ART-483 `beach-and-snorkel-gear-disposal-dubai`; owns beach chairs, umbrellas, tents, cool boxes and snorkel gear) |
 
 ---
 
