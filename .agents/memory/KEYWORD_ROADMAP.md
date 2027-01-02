@@ -32,8 +32,8 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 743                                                                                                |
-| Published                                                | 485                                                                                                |
+| Total tracked keywords                                   | 744                                                                                                |
+| Published                                                | 486                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
 | Completion percentage                                    | 65.3%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
@@ -41,7 +41,7 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 485 ÷ 743. Last synced against `ARTICLE_REGISTRY.md`: 2027-01-02.
+Completion % = Published ÷ (Published + Remaining) = 486 ÷ 744. Last synced against `ARTICLE_REGISTRY.md`: 2027-01-02.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3120,6 +3120,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 4 total, all owner-supplied; provenance and privacy edits recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 741→743, published 483→485, remaining unchanged at 258, completion 65.2%→65.3%. Registry roadmap progress remains 242/500 because both keywords are supplementary.
+- **2027-01-02 (second entry)** — Published supplementary ART-486 `weather-damaged-sofa-removal-dubai`, added as Published Keywords row #244.
+  - **Selection reasoning:** the owner asked for a third article for the day; the topic fits the two remaining usable owner-supplied photos. "Indoor sofa", "weather-damaged" and "sofa outside" had 0 hits across all 485 existing articles.
+  - **Distinct intent:** owns indoor sofas left outside; general sofa collection and purpose-made outdoor furniture keep their own pages.
+  - **Images:** exactly 2, both owner-supplied; provenance recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 743→744, published 485→486, remaining unchanged at 258, completion unchanged at 65.3%. Registry roadmap progress remains 242/500 because the keyword is supplementary.
 
 ## Cannibalization guardrails
 
@@ -3488,6 +3494,7 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 241 | beach and snorkel gear disposal dubai | Cluster 06 | Published (added 2027-01-01 as ART-483 `beach-and-snorkel-gear-disposal-dubai`; owns beach chairs, umbrellas, tents, cool boxes and snorkel gear) |
 | 242 | exhibition stand and display disposal dubai | Cluster 05 | Published (added 2027-01-02 as ART-484 `exhibition-stand-and-display-disposal-dubai`; owns portable event kit stored in offices) |
 | 243 | delivery packaging removal dubai | Cluster 09 | Published (added 2027-01-02 as ART-485 `delivery-packaging-removal-dubai`; owns packaging left after new furniture and appliance deliveries) |
+| 244 | weather-damaged sofa removal dubai | Cluster 03 | Published (added 2027-01-02 as ART-486 `weather-damaged-sofa-removal-dubai`; owns indoor sofas left on terraces and balconies) |
 
 ---
 

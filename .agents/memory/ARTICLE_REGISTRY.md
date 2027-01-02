@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 485               |
-| Published Articles                                         | 485               |
+| Total Articles                                             | 486               |
+| Published Articles                                         | 486               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -535,6 +535,7 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-483 | beach and snorkel gear disposal dubai | beach-and-snorkel-gear-disposal-dubai | C06 (supplementary) | Published | 2027-01-01 | 2027-01-01 | 559 |
 | ART-484 | exhibition stand and display disposal dubai | exhibition-stand-and-display-disposal-dubai | C05 (supplementary) | Published | 2027-01-02 | 2027-01-02 | 689 |
 | ART-485 | delivery packaging removal dubai | delivery-packaging-removal-dubai | C09 (supplementary) | Published | 2027-01-02 | 2027-01-02 | 635 |
+| ART-486 | weather-damaged sofa removal dubai | weather-damaged-sofa-removal-dubai | C03 (supplementary) | Published | 2027-01-02 | 2027-01-02 | 757 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14848,7 +14849,7 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | Author | The Junk Services Dubai Team (`editorial-team`) |
 | Notes | Supplementary topic. Owns packaging left after new furniture and appliance deliveries: crew take-back, keeping boxes for returns, sorting cardboard, polystyrene, film and foam, and oversized piles by home type. House-move cartons stay with `moving-boxes-and-packing-material-disposal-dubai`; clearing the old item first stays with `making-room-for-new-furniture-dubai`. |
 
-**Images — ART-484/485 (2027-01-02):** Four images total (1 featured + 1 inline per article). Owner-supplied photos attached to the request with the instruction to use the relevant ones, so nothing was generated or downloaded (owner override of the §40 priority order). Each was viewed, cropped to 16:9 and re-encoded via `sharp` (1280×720 WebP). Engraved award text, a phone label and a courier label were blurred, and a plot number was cropped out. Six supplied photos were not used: `cc4e0c17` (looks like renovation waste, out of scope, and shows a vehicle plate), `227763b8` and `0b393619` (sofa already covered; camera watermark and a reflected person), `804e6489` (meeting table already covered), `0d4eb7c5` (prominent third-party branding) and `14696397` (readable shipping labels and brands).
+**Images — ART-484/485 (2027-01-02):** Four images total (1 featured + 1 inline per article). Owner-supplied photos attached to the request with the instruction to use the relevant ones, so nothing was generated or downloaded (owner override of the §40 priority order). Each was viewed, cropped to 16:9 and re-encoded via `sharp` (1280×720 WebP). Engraved award text, a phone label and a courier label were blurred, and a plot number was cropped out. Six supplied photos were not used in these two articles: `cc4e0c17` (looks like renovation waste, out of scope, and shows a vehicle plate), `227763b8` and `0b393619` (later cropped and used for ART-486), `804e6489` (meeting table already covered), `0d4eb7c5` (prominent third-party branding) and `14696397` (readable shipping labels and brands).
 
 | Image | What it shows | Priority/source | Local path | Alt text | Filename |
 |---|---|---|---|---|---|
@@ -14858,6 +14859,31 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-485 Inline | Cartons and bubble wrap on a balcony | Owner-supplied, upload `a39000fd` | `public/blog/delivery-packaging-removal-dubai-balcony-cartons.webp` | Balcony filled with torn cardboard cartons, bubble wrap and plastic bags stacked against a railing next to a folded drying rack | `delivery-packaging-removal-dubai-balcony-cartons.webp` |
 
 **QA Gate Result (§42) — ART-484/485:** see the 2027-01-02 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-486 — weather-damaged-sofa-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | weather-damaged sofa removal dubai |
+| Topic Cluster | Cluster 03, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/weather-damaged-sofa-removal-dubai` |
+| Status | Published |
+| Publication Date | 2027-01-02 |
+| Last Updated Date | 2027-01-02 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/weather-damaged-sofa-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary topic ("indoor sofa", "weather-damaged" and "sofa outside" had 0 hits). Owns indoor sofas left on terraces, balconies and gardens: weather damage, foam and frame checks, save vs. remove, and preparation. General sofa collection stays with the `sofa-removal-dubai` pages, and rattan, teak and patio sets with `outdoor-furniture-removal-dubai`. |
+
+**Images — ART-486 (2027-01-02):** Two owner-supplied photos from the same request as ART-484/485, cropped to 16:9 and re-encoded via `sharp` (1280×720 WebP). The crops remove the camera watermark from both and a reflected person from the inline photo.
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-486 Featured | Sofa with cushions lifted on a terrace | Owner-supplied, upload `0b393619` | `public/blog/weather-damaged-sofa-removal-dubai-featured.webp` | Grey fabric three-seat sofa on a tiled villa terrace with its seat cushions lifted upright beside an artificial grass lawn | `weather-damaged-sofa-removal-dubai-featured.webp` |
+| ART-486 Inline | Front of the sofa with a frayed arm | Owner-supplied, upload `227763b8` | `public/blog/weather-damaged-sofa-removal-dubai-worn-arm.webp` | Front view of a grey woven fabric sofa with three loose seat cushions and frayed threads along the edge of one arm | `weather-damaged-sofa-removal-dubai-worn-arm.webp` |
+
+**QA Gate Result (§42) — ART-486:** see the second 2027-01-02 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

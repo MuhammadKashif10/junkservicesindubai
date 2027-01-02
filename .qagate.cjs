@@ -6,16 +6,11 @@ const path = require("path");
 const fs = require("fs");
 const ts = require("typescript");
 
-const SLUGS = [
-  "exhibition-stand-and-display-disposal-dubai",
-  "delivery-packaging-removal-dubai",
-];
+const SLUGS = ["weather-damaged-sofa-removal-dubai"];
 
 const SOURCE_IDS = {
-  "exhibition-stand-and-display-disposal-dubai-featured.webp": "owner-upload-5f399bac",
-  "exhibition-stand-and-display-disposal-dubai-display-screen.webp": "owner-upload-5acaf25b",
-  "delivery-packaging-removal-dubai-featured.webp": "owner-upload-7f36478a",
-  "delivery-packaging-removal-dubai-balcony-cartons.webp": "owner-upload-a39000fd",
+  "weather-damaged-sofa-removal-dubai-featured.webp": "owner-upload-0b393619",
+  "weather-damaged-sofa-removal-dubai-worn-arm.webp": "owner-upload-227763b8",
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs
