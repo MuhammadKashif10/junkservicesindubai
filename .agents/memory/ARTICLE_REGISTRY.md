@@ -29,8 +29,8 @@ must stay in sync (see [Maintenance](#maintenance)).
 
 | Metric                                                     | Value             |
 | ---------------------------------------------------------- | ----------------- |
-| Total Articles                                             | 483               |
-| Published Articles                                         | 483               |
+| Total Articles                                             | 485               |
+| Published Articles                                         | 485               |
 | Draft Articles                                             | 0                 |
 | Updated Articles (refreshed since first publish)           | 0                 |
 | Completion Percentage (of the 500-article net-new roadmap) | 48.4% (242 / 500) |
@@ -533,6 +533,8 @@ Quick-reference table for article selection and duplicate-checking. Full detail 
 | ART-481 | car roof box and roof rack disposal dubai | car-roof-box-and-roof-rack-disposal-dubai | C06 (supplementary) | Published | 2027-01-01 | 2027-01-01 | 569 |
 | ART-482 | motorcycle helmet and riding gear disposal dubai | motorcycle-helmet-and-riding-gear-disposal-dubai | C03 (supplementary) | Published | 2027-01-01 | 2027-01-01 | 575 |
 | ART-483 | beach and snorkel gear disposal dubai | beach-and-snorkel-gear-disposal-dubai | C06 (supplementary) | Published | 2027-01-01 | 2027-01-01 | 559 |
+| ART-484 | exhibition stand and display disposal dubai | exhibition-stand-and-display-disposal-dubai | C05 (supplementary) | Published | 2027-01-02 | 2027-01-02 | 689 |
+| ART-485 | delivery packaging removal dubai | delivery-packaging-removal-dubai | C09 (supplementary) | Published | 2027-01-02 | 2027-01-02 | 635 |
 
 ⚠️ = flagged in [Notable Findings](#notable-findings) below — read before treating these as clean precedent.
 
@@ -14813,6 +14815,49 @@ Rejected from the same local pool: `scratch/px-18379886.jpg`, `px-18699670.jpg` 
 | ART-483 Inline | Beach chairs under an umbrella | Priority 2, Pexels `8851852` | `public/blog/beach-and-snorkel-gear-disposal-dubai-beach-chairs.webp` | Beach umbrella shading two folding beach chairs and a small table on a wide sandy beach beside the sea | `beach-and-snorkel-gear-disposal-dubai-beach-chairs.webp` |
 
 **QA Gate Result (§42) — ART-481/482/483:** see the 2027-01-01 sync log entry in `KEYWORD_ROADMAP.md`.
+
+### ART-484 — exhibition-stand-and-display-disposal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | exhibition stand and display disposal dubai |
+| Topic Cluster | Cluster 05, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/exhibition-stand-and-display-disposal-dubai` |
+| Status | Published |
+| Publication Date | 2027-01-02 |
+| Last Updated Date | 2027-01-02 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/exhibition-stand-and-display-disposal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary commercial topic ("exhibition stand", "pop-up display" and "trade show" had 0 hits). Owns portable event kit stored in offices: testing frames, keep vs. clear for pop-up displays, roll-up banners, trolley cases, counters and event screens, and separating graphics, frames and electronics. Custom-built stands are stated as the stand contractor's job. Full identity changes stay with `office-rebrand-clearance-dubai`, event-day waste with `event-waste-cleanup-dubai`, screens with `tv-disposal-dubai` and `projector-and-screen-disposal-dubai`. |
+
+### ART-485 — delivery-packaging-removal-dubai
+
+| Field | Value |
+|---|---|
+| Primary Keyword | delivery packaging removal dubai |
+| Topic Cluster | Cluster 09, supplementary |
+| Search Intent | Informational / Transactional-adjacent |
+| URL / Slug | `/blog/delivery-packaging-removal-dubai` |
+| Status | Published |
+| Publication Date | 2027-01-02 |
+| Last Updated Date | 2027-01-02 |
+| FAQ Included | Yes (5) |
+| Featured Image | `/blog/delivery-packaging-removal-dubai-featured.webp` |
+| Author | The Junk Services Dubai Team (`editorial-team`) |
+| Notes | Supplementary topic. Owns packaging left after new furniture and appliance deliveries: crew take-back, keeping boxes for returns, sorting cardboard, polystyrene, film and foam, and oversized piles by home type. House-move cartons stay with `moving-boxes-and-packing-material-disposal-dubai`; clearing the old item first stays with `making-room-for-new-furniture-dubai`. |
+
+**Images — ART-484/485 (2027-01-02):** Four images total (1 featured + 1 inline per article). Owner-supplied photos attached to the request with the instruction to use the relevant ones, so nothing was generated or downloaded (owner override of the §40 priority order). Each was viewed, cropped to 16:9 and re-encoded via `sharp` (1280×720 WebP). Engraved award text, a phone label and a courier label were blurred, and a plot number was cropped out. Six supplied photos were not used: `cc4e0c17` (looks like renovation waste, out of scope, and shows a vehicle plate), `227763b8` and `0b393619` (sofa already covered; camera watermark and a reflected person), `804e6489` (meeting table already covered), `0d4eb7c5` (prominent third-party branding) and `14696397` (readable shipping labels and brands).
+
+| Image | What it shows | Priority/source | Local path | Alt text | Filename |
+|---|---|---|---|---|---|
+| ART-484 Featured | Exhibition trolley cases in an office | Owner-supplied, upload `5f399bac` | `public/blog/exhibition-stand-and-display-disposal-dubai-featured.webp` | Two black cylindrical trolley cases with zip lids and pull handles standing on grey office carpet beside a light wood cabinet | `exhibition-stand-and-display-disposal-dubai-featured.webp` |
+| ART-484 Inline | Office screen on a cabinet | Owner-supplied, upload `5acaf25b` | `public/blog/exhibition-stand-and-display-disposal-dubai-display-screen.webp` | Flat screen television with a remote control on a light wood office cabinet next to a paper guillotine and a desk phone | `exhibition-stand-and-display-disposal-dubai-display-screen.webp` |
+| ART-485 Featured | Furniture cartons and foam by a villa bin | Owner-supplied, upload `7f36478a` | `public/blog/delivery-packaging-removal-dubai-featured.webp` | Empty furniture cartons, white polystyrene sheets and plastic wrap piled beside a green wheelie bin outside a villa | `delivery-packaging-removal-dubai-featured.webp` |
+| ART-485 Inline | Cartons and bubble wrap on a balcony | Owner-supplied, upload `a39000fd` | `public/blog/delivery-packaging-removal-dubai-balcony-cartons.webp` | Balcony filled with torn cardboard cartons, bubble wrap and plastic bags stacked against a railing next to a folded drying rack | `delivery-packaging-removal-dubai-balcony-cartons.webp` |
+
+**QA Gate Result (§42) — ART-484/485:** see the 2027-01-02 sync log entry in `KEYWORD_ROADMAP.md`.
 
 ## Notable Findings
 

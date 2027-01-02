@@ -32,16 +32,16 @@ Claude's memory) — those govern _how_ a page is structured. This file governs 
 
 | Metric                                                   | Value                                                                                              |
 | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Total tracked keywords                                   | 741                                                                                                |
-| Published                                                | 483                                                                                                |
+| Total tracked keywords                                   | 743                                                                                                |
+| Published                                                | 485                                                                                                |
 | Remaining (Not Published)                                | 258                                                                                                |
-| Completion percentage                                    | 65.2%                                                                                              |
+| Completion percentage                                    | 65.3%                                                                                              |
 | Suppressed (excluded from totals — see below)            | 39                                                                                                 |
 | Topic clusters                                           | 10 (originally 50 keywords each in the Remaining set; 264 remain after the latest 2026-10-06 sync) |
 | Commercial-intent remaining (Transactional + Commercial) | ~97 (two Transactional rows flipped 2026-10-08: C02 #18, C05 #23)                                  |
 | Informational + Comparison remaining                     | 161                                                                                                |
 
-Completion % = Published ÷ (Published + Remaining) = 483 ÷ 741. Last synced against `ARTICLE_REGISTRY.md`: 2027-01-01.
+Completion % = Published ÷ (Published + Remaining) = 485 ÷ 743. Last synced against `ARTICLE_REGISTRY.md`: 2027-01-02.
 
 **Note on the 500-article roadmap framing**: the source PDF calls this a "500-article" plan — that figure is the
 _net-new_ keyword count only (22 pre-existing Published keywords were excluded from it by design). `ARTICLE_REGISTRY.md`
@@ -3114,6 +3114,12 @@ fryer and kitchen gadget disposal dubai`** (Low). Both need a check before draft
   - **Images:** exactly 2 per article, 6 total, new Pexels photos (Priority 2) checked against all recorded IDs, viewed and re-encoded via `sharp` (1280×720 WebP); provenance recorded in `ARTICLE_REGISTRY.md`.
   - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
   - Updated Summary: tracked 738→741, published 480→483, remaining unchanged at 258, completion 65.0%→65.2%. Registry roadmap progress remains 242/500 because all three keywords are supplementary.
+- **2027-01-02** — Published supplementary ART-484 `exhibition-stand-and-display-disposal-dubai` and ART-485 `delivery-packaging-removal-dubai`, added as Published Keywords rows #242–#243.
+  - **Selection reasoning:** topics were chosen to fit photos the owner supplied with the request. "Exhibition stand", "pop-up display" and "trade show" had 0 hits across all 483 existing articles; delivery packaging appeared only in passing. Sofas, meeting tables and office cabinets were ruled out because they already have articles.
+  - **Distinct intent:** ART-484 owns portable event kit; office rebrands, event-day waste and projectors keep their own guides. ART-485 owns packaging from new deliveries; house-move cartons keep ART-398.
+  - **Images:** exactly 2 per article, 4 total, all owner-supplied; provenance and privacy edits recorded in `ARTICLE_REGISTRY.md`.
+  - **QA:** `.qagate.cjs` and `npm run build` passed with 0 failures.
+  - Updated Summary: tracked 741→743, published 483→485, remaining unchanged at 258, completion 65.2%→65.3%. Registry roadmap progress remains 242/500 because both keywords are supplementary.
 
 ## Cannibalization guardrails
 
@@ -3480,6 +3486,8 @@ removal) have no obviously matching slug in the current `SERVICES[]` array — t
 | 239 | car roof box and roof rack disposal dubai | Cluster 06 | Published (added 2027-01-01 as ART-481 `car-roof-box-and-roof-rack-disposal-dubai`; owns roof boxes, roof bars, bike carriers, cargo bags and car covers) |
 | 240 | motorcycle helmet and riding gear disposal dubai | Cluster 03 | Published (added 2027-01-01 as ART-482 `motorcycle-helmet-and-riding-gear-disposal-dubai`; owns helmet retirement, no-resale rule and riding gear pass-on) |
 | 241 | beach and snorkel gear disposal dubai | Cluster 06 | Published (added 2027-01-01 as ART-483 `beach-and-snorkel-gear-disposal-dubai`; owns beach chairs, umbrellas, tents, cool boxes and snorkel gear) |
+| 242 | exhibition stand and display disposal dubai | Cluster 05 | Published (added 2027-01-02 as ART-484 `exhibition-stand-and-display-disposal-dubai`; owns portable event kit stored in offices) |
+| 243 | delivery packaging removal dubai | Cluster 09 | Published (added 2027-01-02 as ART-485 `delivery-packaging-removal-dubai`; owns packaging left after new furniture and appliance deliveries) |
 
 ---
 

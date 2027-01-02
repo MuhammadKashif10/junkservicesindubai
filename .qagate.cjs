@@ -7,18 +7,15 @@ const fs = require("fs");
 const ts = require("typescript");
 
 const SLUGS = [
-  "car-roof-box-and-roof-rack-disposal-dubai",
-  "motorcycle-helmet-and-riding-gear-disposal-dubai",
-  "beach-and-snorkel-gear-disposal-dubai",
+  "exhibition-stand-and-display-disposal-dubai",
+  "delivery-packaging-removal-dubai",
 ];
 
 const SOURCE_IDS = {
-  "car-roof-box-and-roof-rack-disposal-dubai-featured.webp": 37727136,
-  "car-roof-box-and-roof-rack-disposal-dubai-bike-on-roof-rack.webp": 12940840,
-  "motorcycle-helmet-and-riding-gear-disposal-dubai-featured.webp": 17533722,
-  "motorcycle-helmet-and-riding-gear-disposal-dubai-cycling-helmets.webp": 12956080,
-  "beach-and-snorkel-gear-disposal-dubai-featured.webp": 21630945,
-  "beach-and-snorkel-gear-disposal-dubai-beach-chairs.webp": 8851852,
+  "exhibition-stand-and-display-disposal-dubai-featured.webp": "owner-upload-5f399bac",
+  "exhibition-stand-and-display-disposal-dubai-display-screen.webp": "owner-upload-5acaf25b",
+  "delivery-packaging-removal-dubai-featured.webp": "owner-upload-7f36478a",
+  "delivery-packaging-removal-dubai-balcony-cartons.webp": "owner-upload-a39000fd",
 };
 
 // Proximity is a proxy for "same shoot", not proof of it: adjacent Pexels IDs

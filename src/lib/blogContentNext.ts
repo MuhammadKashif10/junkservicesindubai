@@ -42222,7 +42222,440 @@ export const beachAndSnorkelGearDisposalDubai: BlogPost = {
   ],
 };
 
+const exhibitionStandAndDisplayDisposalDubai: BlogPost = {
+  slug: "exhibition-stand-and-display-disposal-dubai",
+  title: "Exhibition Stand and Display Disposal in Dubai",
+  excerpt:
+    "What to do with old pop-up displays, roll-up banners, carry cases, counters and event screens stored in a Dubai office: checking what can be reused, separating graphics from frames and clearing the rest.",
+  seoTitle: "Exhibition Stand & Display Disposal Dubai | Old Event Kit",
+  seoDescription:
+    "Old pop-up displays, roll-up banners and trolley cases filling your Dubai office? See what to reuse, how to split frames from graphics, and how to clear it.",
+  featuredImage: "/blog/exhibition-stand-and-display-disposal-dubai-featured.webp",
+  featuredImageAlt:
+    "Two black cylindrical trolley cases with zip lids and pull handles standing on grey office carpet beside a light wood cabinet",
+  category: "Guides",
+  tags: [
+    "exhibition stand disposal Dubai",
+    "pop-up display disposal",
+    "roll-up banner disposal",
+    "office storage clear-out",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2027-01-02",
+  updatedAt: "2027-01-02",
+  intro:
+    "This guide is for Dubai companies with old exhibition kit sitting in an office: pop-up display frames, roll-up banners, trolley cases, folding counters, brochure racks and event screens. It covers what to keep for the next show, how to separate graphics from hardware, and how to clear what is left.",
+  quickAnswer:
+    "Open every case and test the frame before deciding. Keep sound frames, as many take new graphics. Remove printed panels and banners that show old branding, then sort aluminium and steel for scrap metal, screens and lights for electronics recycling, and torn fabric, vinyl and worn cases for general collection.",
+  body: [
+    { kind: "h2", text: "Open the Cases Before You Decide" },
+    {
+      kind: "p",
+      spans: [
+        "Exhibition kit is packed away after a show and often forgotten. The cases look alike from outside, so open each one and build the display once. Ten minutes on the office floor shows whether it is worth keeping.",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Pop-up frames should open fully, lock and stand without leaning.",
+        "Magnetic bars, hooks and feet should all be in the case.",
+        "Roll-up banners should retract smoothly and stay upright on their pole.",
+        "Trolley cases need working wheels, zips and handles.",
+        "Spotlights and screens should power on with their own cables.",
+      ],
+    },
+    { kind: "h2", text: "Keep, Pass On or Clear" },
+    {
+      kind: "table",
+      headers: ["Item", "Keep or pass on when", "Clear when"],
+      rows: [
+        [
+          "Pop-up display frame",
+          "Opens, locks and has all its bars",
+          "Joints snapped or bars missing",
+        ],
+        [
+          "Roll-up banner stand",
+          "Spring works and the graphic can be replaced",
+          "Spring gone or base cracked",
+        ],
+        [
+          "Trolley case",
+          "Wheels, zips and handles work",
+          "Shell split or wheels seized",
+        ],
+        [
+          "Folding counter or brochure rack",
+          "Stable, clean and unbranded",
+          "Panels chipped or hinges broken",
+        ],
+        [
+          "Event screen or spotlight",
+          "Powers on with its cables",
+          "Cracked, dead or missing its power supply",
+        ],
+      ],
+      caption: "A working frame is often worth keeping even when its graphics are out of date.",
+    },
+    {
+      kind: "p",
+      spans: [
+        "Ask your print supplier whether your frame model still takes new panels. If your whole company identity has changed, our ",
+        { text: "office rebrand clearance guide", href: "/blog/office-rebrand-clearance-dubai" },
+        " covers stationery, uniforms and signs as well.",
+      ],
+    },
+    { kind: "h2", text: "Separate Graphics, Frames and Electronics" },
+    {
+      kind: "ol",
+      items: [
+        "Take photos of each display and note which case it belongs to.",
+        "Remove fabric, vinyl and laminated panels from the frame.",
+        "Cut or fold graphics that carry old logos, staff photos or contact details so they cannot be reused.",
+        "Collapse the frame and tie it closed.",
+        "Bundle screens, lights, remotes and cables together in a labelled box.",
+        "Empty the case pockets of business cards, visitor lists and badges.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Visitor lists and lead forms hold personal details, so shred them instead of leaving them in a case.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/exhibition-stand-and-display-disposal-dubai-display-screen.webp",
+      alt: "Flat screen television with a remote control on a light wood office cabinet next to a paper guillotine and a desk phone",
+      caption: "Screens used at events go with electronics, not with the banners and frames.",
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Scrap metal",
+          text: "Aluminium pop-up frames, banner poles and bases, and steel counter legs.",
+        },
+        {
+          label: "Electronics",
+          text: "Screens, spotlights, media players, chargers and cables.",
+        },
+        {
+          label: "Paper recycling",
+          text: "Clean, unlaminated brochures, flyers and cardboard mailing tubes.",
+        },
+        {
+          label: "General collection",
+          text: "Vinyl banners, laminated panels, torn fabric graphics and broken cases.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "Screens follow our ",
+        { text: "TV disposal guide", href: "/blog/tv-disposal-dubai" },
+        ", and projectors have their own ",
+        { text: "projector and screen guide", href: "/blog/projector-and-screen-disposal-dubai" },
+        ".",
+      ],
+    },
+    { kind: "h2", text: "Clearing Event Kit From an Office" },
+    {
+      kind: "p",
+      spans: [
+        "Line the cases up near the service lift, count them and check whether your building needs a gate pass for outgoing items. Mark anything staying, since a full case and an empty one look the same. If the kit shares a room with old files and furniture, clear it in one visit using our ",
+        { text: "office storeroom guide", href: "/blog/office-storeroom-clearance-dubai" },
+        ".",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "We collect portable displays and loose event items. Custom-built stands are a different job and are normally taken down at the venue by the contractor who built them. Our team covers offices across the city, including ",
+        { text: "Business Bay", href: "/areas/business-bay" },
+        ", ",
+        { text: "Dubai Internet City", href: "/areas/dubai-internet-city" },
+        " and ",
+        { text: "Dubai Investment Park", href: "/areas/dubai-investment-park" },
+        ". To book, ",
+        { text: "arrange a pickup through our junk removal service", href: "/services/junk-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Build each display once before deciding whether to keep it.",
+    "A sound frame can often take new graphics.",
+    "Cut up graphics that show old logos or contact details.",
+    "Metal frames, electronics and vinyl go by separate routes.",
+    "Check case pockets for visitor lists and badges.",
+  ],
+  faqs: [
+    {
+      q: "Can I put new graphics on an old pop-up display?",
+      a: "Often, yes. Many frames accept replacement panels if the joints and magnetic bars are sound. Give your printer the frame model and measurements before you throw it out.",
+    },
+    {
+      q: "Can roll-up banners be recycled?",
+      a: "Partly. The aluminium base and pole can go for scrap metal once the graphic is removed. The printed vinyl or polyester sheet usually goes with general waste.",
+    },
+    {
+      q: "Do you take empty exhibition trolley cases?",
+      a: "Yes. Empty or full cases can be collected with other office items. Tell us how many there are and roughly how tall they are.",
+    },
+    {
+      q: "What should we check before clearing old event kit?",
+      a: "Look for hired items, laptops, badges, visitor lists and cables that belong to kit you are keeping. Return anything hired to its supplier first.",
+    },
+    {
+      q: "Can you collect a display straight from an exhibition hall?",
+      a: "It depends on the venue's access rules and move-out times. It is usually easier to bring portable kit back to the office and have it collected there.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Old event kit takes up space because nobody is sure what is inside the cases. Open them, keep the frames that still work, and send the rest out in one sorted load.",
+    ],
+  ],
+  cta: {
+    heading: "Arrange Collection",
+    paragraphs: [
+      [
+        "Send a photo of your cases and displays with your building name and floor, then WhatsApp Us or Call Now. We will plan the collection around your office access times.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+    { anchor: "Waste Removal Dubai", slug: "waste-removal-dubai" },
+    { anchor: "Same Day Junk Removal Dubai", slug: "same-day-junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "Business Bay", slug: "business-bay" },
+    { anchor: "Dubai Internet City", slug: "dubai-internet-city" },
+    { anchor: "Dubai Investment Park", slug: "dubai-investment-park" },
+  ],
+  relatedArticles: [
+    "office-rebrand-clearance-dubai",
+    "office-storeroom-clearance-dubai",
+    "projector-and-screen-disposal-dubai",
+  ],
+};
+
+const deliveryPackagingRemovalDubai: BlogPost = {
+  slug: "delivery-packaging-removal-dubai",
+  title: "Delivery Packaging Removal in Dubai: Boxes, Foam and Plastic",
+  excerpt:
+    "How to deal with the cartons, polystyrene, plastic wrap and foam left behind after new furniture and appliances are delivered in Dubai: what to keep for returns, how to sort it and when to book a collection.",
+  seoTitle: "Delivery Packaging Removal Dubai | Boxes, Foam & Plastic",
+  seoDescription:
+    "New furniture or appliances delivered in Dubai? Learn which boxes to keep for returns, how to sort cardboard, foam and plastic, and how to clear the rest.",
+  featuredImage: "/blog/delivery-packaging-removal-dubai-featured.webp",
+  featuredImageAlt:
+    "Empty furniture cartons, white polystyrene sheets and plastic wrap piled beside a green wheelie bin outside a villa",
+  category: "Guides",
+  tags: [
+    "delivery packaging removal Dubai",
+    "furniture packaging disposal",
+    "polystyrene disposal",
+    "cardboard collection",
+  ],
+  authorId: "editorial-team",
+  publishedAt: "2027-01-02",
+  updatedAt: "2027-01-02",
+  intro:
+    "This guide covers the packaging left after new furniture, appliances or children's items are delivered to a Dubai home: large cartons, polystyrene, plastic wrap, foam and straps. It explains what to keep until the return period ends, how to sort each material, and what to do when the pile will not fit in your bin.",
+  quickAnswer:
+    "Ask the delivery team to take the packaging before they leave. If it stays, keep the original box until the return period ends, then flatten clean cardboard for recycling, bag loose foam and plastic, and remove address labels. Book a collection when the pile is too large for your villa bin or building bin room.",
+  body: [
+    { kind: "h2", text: "Ask the Delivery Team First" },
+    {
+      kind: "p",
+      spans: [
+        "Some retailers take packaging away when their own crew assembles the item. Others leave it at the door. Check when you order, and remind the crew before they start unpacking. Courier deliveries normally leave everything with you.",
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "If an old item is leaving on the same day, our guide to ",
+        { text: "making room for new furniture", href: "/blog/making-room-for-new-furniture-dubai" },
+        " explains how to time both.",
+      ],
+    },
+    { kind: "h2", text: "What to Keep Before You Clear" },
+    {
+      kind: "p",
+      spans: [
+        "Do not clear the packaging within the first hour. Check these points first:",
+      ],
+    },
+    {
+      kind: "ul",
+      items: [
+        "Inspect the item for damage and photograph the box if it arrived crushed.",
+        "Read the return terms, as some sellers ask for the original packaging.",
+        "Find the manual, warranty card, spare screws and assembly keys.",
+        "Search foam blocks and plastic bags for small parts.",
+        "Keep TV and appliance boxes if you expect to move home soon.",
+      ],
+    },
+    { kind: "h2", text: "Sort the Packaging by Material" },
+    {
+      kind: "table",
+      headers: ["Material", "How to prepare it", "Usual route"],
+      rows: [
+        [
+          "Cardboard cartons",
+          "Flatten, keep dry and remove loose plastic",
+          "Cardboard recycling",
+        ],
+        [
+          "Polystyrene blocks",
+          "Keep in large pieces and bag the crumbs",
+          "General waste unless a recycler accepts it",
+        ],
+        [
+          "Bubble wrap and film",
+          "Shake clean and bag separately",
+          "Reuse, or plastic recycling where accepted",
+        ],
+        [
+          "Foam sheets and corners",
+          "Stack and tie together",
+          "Reuse or general waste",
+        ],
+        [
+          "Wooden pallets and battens",
+          "Stack flat with any nails facing down",
+          "Reuse or wood recycling",
+        ],
+      ],
+      caption: "Wet or food-stained cardboard is not suitable for recycling.",
+    },
+    {
+      kind: "ol",
+      items: [
+        "Peel off or black out labels showing your name, phone number and address.",
+        "Slit the tape and flatten each carton along its folds.",
+        "Stack flat cardboard by size and tie it with string.",
+        "Put loose foam beads and plastic in closed bags before moving them outside.",
+        "Keep the stack clear of doors, corridors and fire exits.",
+      ],
+    },
+    {
+      kind: "image",
+      src: "/blog/delivery-packaging-removal-dubai-balcony-cartons.webp",
+      alt: "Balcony filled with torn cardboard cartons, bubble wrap and plastic bags stacked against a railing next to a folded drying rack",
+      caption: "Unflattened cartons fill a balcony quickly, and loose foam beads blow away in the wind.",
+    },
+    { kind: "h2", text: "When the Pile Is Too Big for the Bin" },
+    {
+      kind: "p",
+      spans: [
+        "One wardrobe or dining set can fill a household bin with cardboard alone. The right step depends on where you live.",
+      ],
+    },
+    {
+      kind: "groups",
+      items: [
+        {
+          label: "Apartments",
+          text: "Ask building management where large cartons go. Never push them into the waste chute, where they can jam.",
+        },
+        {
+          label: "Villas",
+          text: "Keep the bin lid closed and the pavement clear. Store flat cardboard in the garage until it is collected.",
+        },
+        {
+          label: "Several deliveries",
+          text: "When furnishing a whole home, wait until the last item is assembled and clear everything in one visit.",
+        },
+      ],
+    },
+    {
+      kind: "p",
+      spans: [
+        "For shared bin rooms, see our ",
+        { text: "bin room etiquette guide", href: "/blog/dubai-apartment-bin-room-etiquette" },
+        ". Cartons from a house move are covered in our ",
+        { text: "moving boxes guide", href: "/blog/moving-boxes-and-packing-material-disposal-dubai" },
+        ". We collect packaging across Dubai, including ",
+        { text: "JVC", href: "/areas/jvc" },
+        ", ",
+        { text: "Dubai Hills Estate", href: "/areas/dubai-hills-estate" },
+        " and ",
+        { text: "Dubai South", href: "/areas/dubai-south" },
+        ". To clear it on the same trip as an old sofa or bed, ",
+        { text: "book our furniture removal service", href: "/services/furniture-removal-dubai" },
+        ".",
+      ],
+    },
+  ],
+  keyTakeaways: [
+    "Ask whether the delivery crew removes packaging before you order.",
+    "Keep the original box until the return period ends.",
+    "Check foam and bags for screws, keys and manuals.",
+    "Remove labels that show your name and address.",
+    "Clear several deliveries in one collection.",
+  ],
+  faqs: [
+    {
+      q: "Do furniture stores in Dubai take the packaging away?",
+      a: "Some do, mainly when their own team assembles the item. It varies by retailer and order type, so confirm it when you book the delivery.",
+    },
+    {
+      q: "How long should I keep the box for a new appliance?",
+      a: "Keep it at least until the seller's return period ends and you have tested the appliance. Check the terms on your receipt, as they differ between sellers.",
+    },
+    {
+      q: "Can cardboard with tape on it still be recycled?",
+      a: "Small amounts of tape are normally fine. Pull off long strips, plastic film and foam, and keep the cardboard dry.",
+    },
+    {
+      q: "Is it safe to leave delivery boxes in the corridor overnight?",
+      a: "No. Boxes in a corridor can block an escape route and feed a fire. Keep them inside your home until they can go to the bin room or be collected.",
+    },
+    {
+      q: "Can you collect packaging and old furniture together?",
+      a: "Yes. Send photos of both so we can bring the right vehicle and clear everything in one visit.",
+    },
+  ],
+  finalThoughts: [
+    [
+      "Packaging is easiest to deal with on delivery day, while the crew is still there. If it stays behind, check it for parts, flatten it, remove your details and clear it in one go.",
+    ],
+  ],
+  cta: {
+    heading: "Schedule a Pickup",
+    paragraphs: [
+      [
+        "Send a photo of the boxes and foam with your community or building name, then WhatsApp Us or Call Now. We can collect the packaging with any old furniture that is leaving.",
+      ],
+    ],
+  },
+  relatedServices: [
+    { anchor: "Furniture Removal Dubai", slug: "furniture-removal-dubai" },
+    { anchor: "Garbage Removal Dubai", slug: "garbage-removal-dubai" },
+    { anchor: "Junk Removal Dubai", slug: "junk-removal-dubai" },
+  ],
+  relatedAreas: [
+    { anchor: "JVC", slug: "jvc" },
+    { anchor: "Dubai Hills Estate", slug: "dubai-hills-estate" },
+    { anchor: "Dubai South", slug: "dubai-south" },
+  ],
+  relatedArticles: [
+    "moving-boxes-and-packing-material-disposal-dubai",
+    "making-room-for-new-furniture-dubai",
+    "dubai-apartment-bin-room-etiquette",
+  ],
+};
+
 export const nextBlogPosts: BlogPost[] = [
+  exhibitionStandAndDisplayDisposalDubai,
+  deliveryPackagingRemovalDubai,
   carRoofBoxAndRoofRackDisposalDubai,
   motorcycleHelmetAndRidingGearDisposalDubai,
   beachAndSnorkelGearDisposalDubai,
